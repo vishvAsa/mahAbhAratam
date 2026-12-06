@@ -120,6 +120,20 @@ shows it is due to an exceptional cause – अतिशयितहेतुस
 
 ओ भगवंतने, निन्नल्लि भक्तियुंटागुवदक्कागि, निनगॆ दास्य माडबेकॆंब शेषत्वज्ञानदल्लि सक्तरागिरुववर, इदरिंद बाह्य विषयानुभवगळल्लि वैराग्यवुळ्ळ निन्न भक्तर मनॆगळल्लि ऒंदु हुळद जन्मवागलि उंटागलि, कीटजन्मवन्नु मुख्य मागि एकॆ हेळल्पट्टितॆंदरॆ, मार्जालादि जन्मवादरॆ आस्थळदिंद हॊरटुहोग बहुदु, हल्लि, जिरळॆ अथवा बेरॆ सण्ण हुळवादरॆ आ मनॆयन्नु बिट्टु भागवत संसर्गदिंद दूरवागि तॆरळुवदिल्लवॆंबभिप्रायदिंद हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+42 Or else (he will be born) in a great family of yogins having wisdom That birth which 18 of this kind, that is, indeed, very difficult to obtain in this world.
+
+If one who is ripe in yoga wavers from it, he will be born in a family of yogins having wisdom,310 that is, of those who perform yoga and are themselves capable of giving instruction in yoga. Thus, these two kinds of births-in the family of those who are fit to practise yoga and in that of yogins-are difficult to get for ordinary men (who are interested only in the body and the material world) in the world. This (ae, such a birth) indeed is achieved by the greatness of yoga.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Or he takes his birth in family enlight- ened Yogins But such a birth in this world is rare to get.
+
+If one - Yoginaam - slips from the right path while at an advanced stage of Yoga, he will be born into a family of Yogins practising Yoga and capable of teaching Yoga.
+</details>
 </details>
 
 **तद् एतद् उभय-विधं योग-योग्यानां योगिनां च कुले** जन्म लोके **प्राकृतानां** दुर्लभतरम्; एतत् **तु योग-माहात्म्य-कृतम्।**
@@ -147,6 +161,20 @@ Thus, these two types of birth - one in the family of those who are fit to pract
 vall.
 । भा, तत्र - जन्मनि, तमेव पौत्वदैहिक योगविषयं बुद्धि संयोगं लभते । ततस्सु प्रबुद्ध वतूय स्पंसिद्ध यतते । यथा नान फलवन्नु ई श्लोक मत्तु मुंदिन श्लोकद अर्थदिंद, व्यक्तपडिसुत्तारॆ. हे कुरुनंदन - ओ कुरुवंशोत्पन्ननाद अर्जुनने, तत्र - हागॆ प्राप्त
 वागुव जन्मदल्लि पौर दैहिकं - हिंदिन जन्मसंबंधवाद, तं - आ योगाभ्यासवन्नु कुरितु, बुद्धि संयोगं - ज्ञानप्राप्तियन्नु, लभते - आ योग भ्रह्मनु हॊंदुवनु, ततः - अनंतर अथवा अल्लिंद मुंदक्कॆ ऎंदरॆ योगाभ्यासदबुद्धि संयोग उंटाद नंतर, भूयः - पुनः ततो भूयः - हिंदिन जन्म दल्लि माडिदुदक्किंत अधिकवागि ऎंदु कॆलवरु अर्थमाडिरुत्तारॆ. संसिद्ध निर्विघ्नवाद योगसिद्धियुंटागुवदक्कागि ऎंदरॆ हिंदॆ विघ्न बंदहागॆ ईग विघ्नगळु यावुदु उंटागद हागॆ इदु सं ऎंब उपसर्गद अर्थवु, यतते च- प्रयत्नवन्नू कूड माडुत्तानॆ; अदेनु हिंदॆ विघ्न उंटागि योगभ्रष्टनाग लिल्लवे ? ईगलू एकॆ हागॆये ई जन्मदल्लू कूड योगभ्रष्टनागकूडदु,? ऎंब पूरै पक्षक्कॆ समाधानवन्नु हेळुत्तारॆ. सः-आ योगभ्रष्टनु, तेनैव पूराभ्यासेन आ हिंदिन जन्मदल्लि माडिद पूर्वद स्वल्प मट्टिगॆ आचरिसिद योगाभ्यासदिंदले, अवरोपि-अस्वतंत्रनागि आ विषयदल्लि आतनु मनस्सन्निड दिद्दरू कूड, प्रियते - सॆळॆयल्पडुत्तानॆ, अदरल्लि मनस्सन्निडुव हागॆ प्रेरिसल्पडुत्तानॆंब भाववु. अवनु बेडवॆंदिद्दरू कूड आ योग माहात्म, यिंदुंटाद बुद्धि संयोगद बलदिंद अदरल्ले प्रवरिसुत्तानॆ. हिंदॆ बिट्टिद्द योगाभ्यासवन्नु अनुष्ठिसि निर्विघ्नवागि योग पूर्तियन्नु हॊंदुवनु. इदरल्लि ईषदपि संदेहविल्लवु ऎंदु हि शब्दवन्नु प्रयोगिसिरुत्तारॆ. इदक्कॆ बेकादष्टु निदर्शन उंटॆंब भाववु. ॥४॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+310. Sri Sankara describes the yogins mentioned in this stanza as poor in worldly possessions Birth in their family is more difficult of attainment than birth in a family of prosperous yogins.  
+311. As in the cases of Adi Bharata, Vidura and Bhisma (T. C.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These two types of birth viz. families fit to practise Yoga, and accomplished Yogins - are rare among common people in this world.
+
+Yoga being extremely efficacious, even such 'a rare blessing' is achieved with its practice (42).
 </details>
 </details>
 </details>

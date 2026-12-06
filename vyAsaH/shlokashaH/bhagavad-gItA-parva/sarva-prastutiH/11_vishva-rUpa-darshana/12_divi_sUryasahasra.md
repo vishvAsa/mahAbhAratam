@@ -91,6 +91,22 @@ The Tejas of Bhagavan cannot be determined by saying सहस्र - as this m
 
 भाष्यार्थवु:- ई श्लोकाभिप्रायवेनॆंबुदन्नु तिळिसुव संदर्भदल्लि साविर ऎंदरॆ असंख्यात सूर्यरु एककालदल्लि उदिसिदरॆ ऎष्टु तेजस्सुंटागु इदो, अष्टु प्रकाशवुळ्ळदु ऎंदु सहस्र संख्यॆयन्नु पयोगिसिद अभिप्राय वन्नु तिळिसुत्तारॆ. तेजसः-आ विश्वरूपिय तेजस्सिन, अपरिमितत्ववन्नु दर्श नार्थमिदम् - प्रदर्शिसुवदक्कागि इदन्नु हेळिदुदागिरुत्तदॆ. आदुदरिंद ऒट्टु तात्पर्यवेनॆंदरॆ, अक्षय तेजरूप मत्यर्थ- नाशरहितवाद परि पूर्णवागि स्वल्पवू क्षीणदॆशॆये इल्लदिरुव तेजस्सुळ्ळदु ऎंबर्थवु, अथवा परि पूर्णवागि स्वल्पवू न्यूनतॆयिल्लद तेजस्सुळ्ळ स्वरूपवुळ्ळदुदु ऎंदागलि अर्थ माडबहुदु. ई संदर्भदल्लि छांदोग्य श्रुतियु (३१३.७) अथ यदतः सरो दिवॊ ज्योतिर्दप्यते विश्वतः पृषु सल्वतः सृषु अनुत्तमे मत्तमेषु लोकेषु इदं वाव तम्मदिद मन्मनः पुरुषो ज्योतिः” ऎंबुदु अनुसंधेयवु. समस्त व्यष्टि समष्टि तत्वगळिगिंतलू हॊरगिरुव, मत्तु अदक्किंतलू अप्राकृत स्थान विशेषक्किंतलू आचॆगू देदीप्यमाननागि ज्योतियागिरुव परमात्मने कुक्षियल्लियू इरुव वैश्वानरशब्द वाच्यनादवनु ऎंबुदु तात्पर्यवु. “नतत्र सूरॊभाति” ऎंदु हेळि “तस्यभासा स मिदं विभाति” ऎंब “ज्योतिषां जोतिः” ऎंब प्रमाणगतार्थवु इल्लियू हेळल्पट्टितु. इंतह निरतिशयदीप्तिमत्ववु, जगदेककारणनागि भक्तरिंद उपा स्यनागि, सर्वाभीष्ट फलप्रदनागिरुव परम पुरुषनिगॆ मात्रवे सल्लुत्तदॆंदु ज्योतिश्चरणाभिधानात् ऎंदु ब्रह्मसूत्रदल्लि हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 If the splendour of a thousand suns were to rise up, all at once, in the heavens, it would be (somewhat) like the splendour of that Mighty One
+
+This is for the purpose of showing that His splendour 18 infinite.
+
+The meaning is that it (s e, the form) 18 of the nature of undiminishing light
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** - tadhaa sa hrishta - If thousand suns were to burst forth all at once, the resultant effulgence , even that could hardly match the splendour of the Lord;
+
+This was just to show that the Lord's grandeur / splendour is infinite and that the resplendent form is imperishable (12).
+</details>
 </details>
 </details>
 

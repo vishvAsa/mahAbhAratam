@@ -100,6 +100,18 @@ Meaning of मुख is उपाय or means. Swamy Deshika quotes from नि�
 
 कराः करॆयोग8 - हीगीग हिंदॆ हेळल्पट्ट बहु प्रकारवागिरुव कर्म योगगळु, इल्लि यज्ञशब्द दिंद ऐच्छिक कर्मयोग प्रभेदगळे हेळल्पट्टवु, ब्रह्म मुख्य वितताः ऎंदरॆ आत्मयाथाता वाप्ति साधन तयास्थिताः- आत्म याथात्मवन्नु हॊंदलु साधनवॆंदु स्थापिसि हेळल्पट्टवु. इल्लि मुख वॆंदरॆ उपायवॆंबर्थक्कॆ निघंटु इरुवदरिंद साधनवॆंदु अर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 Thus, various kinds of sacrifices have been spread out as the means for (the attainment of) the brahman Know all of them as based on (daily) rituals Knowing thus, you will become liberated
+
+Thus, indeed, many kinds of karma-yoga are spread out as the means for the attainment of the brahman That is, they stand as
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Many such forms of sacrifices have been set forth Vedas as means of reaching Brahman (individual self in its own nature Know that all these are born of actions. Knowing thus you will be freed from bondage
+</details>
 </details>
 
 **तान्** उक्त-लक्षणानुक्त-भेदान् कर्म-योगान् **सर्वान् कर्म-जान् विद्धि --**  
@@ -146,6 +158,18 @@ Karmayoga and the nitya-naimittika karmas are needed for those karmayogas also. 
 
 आदुदरिंद ब्रह होमुखे ऎंदरॆ आत्मप्रापु, पाये ऎंदु व्याख्यान माडिरुत्तारॆ, ब्रह्म शब्दवु मथावित आत्मस्वरूपवन्नु बोधिसुत्तदॆ; र्ता ऎंदरॆ उक्त लक्षर्णा उक्तभेर्दा मेलॆ हेळल्पट्ट ऎरडुविध ज्ञानाकारत्व वुळ्ळ लक्षणगळन्नू भेदगळन्नू उळ्ळ, सर््र ऎंदरॆ र्सा करयोर्गा - समस्त कर्मयोगगळन्नू, करर्जा निद्दि ऎंदरॆ अहरहरनुष्टिय मान नित्य नैमित्तिक कर्मजर्ा निद्दि - प्रतिदिनवू अनुष्ठिसल्पडुव नित्य नैमित्तिक कर्म गळिंदुंटादवॆंदु तिळि; एवं ज्ञाता ऎंदरॆ यथोक्त प्रकारेण अनुष्ठाय हिंदॆ उपदेशिसिद प्रकार अनुष्टिसि, ज्ञानवेतक्कॆंदरॆ अनुष्ठानक्कागि ऎंब भाव नॆयिंद हागॆ व्याख्यानवु, मोक्ष से - मोक्षवन्नु हॊंदुत्तीयॆ. नानाविध कर्मयोगगळॆल्ला, करर्जा - कर्मगळिंद, उत्पन्नवादवु ऎंदु हेळिरुवद रिंद करॆ शब्दक्कॆ नित्य नैमित्तिक कर्मगळॆंदे अर्थ माडबेकागिदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the means for the realisation of the true nature of the individual self 204 Know all these karma-yogas, which have been previously defined and previously classified, as based on rituals That 18, know them as based on the obligatory and occasional rites which are practised day by day. Knowing thus, performing the rituals in the manner mentioned, you will become liberated
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Various kinds of Karma Yogas previously defined lead to 'realisation of the true nature of self' as spelt out in 'Brahmanomukhe vithathah'.
+
+Knowing that the forms of Karma Yoga born of actions, resulting from occasional and obligatry daily rites and observing them you will achieve release (32).
+</details>
 </details>
 
 **एवं ज्ञात्वा** यथोक्त-प्रकारेणानुष्ठाय विमोक्ष्यसे।
@@ -171,6 +195,15 @@ It has been stated that actions have the form of knowledge because of the inclus
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अह रह संध्यामुपासीत इत्यादि विधिवाक्यगळिरुवदरिंद नित्य नैमित्तिक कर्मगळन्नु अनुष्ठिसलेबेकॆंबुदु एर्पट्टितु. हागॆ आनुष्ठिसुवदरिंद कर्मयोगनिष्पत्ति युंटागुत्तदॆ. पापगळॆल्ला नशिसि होगुत्तवॆ. सतोष उंटागुत्तदॆ. अनं तर भक्तियोगदल्लि अन्वयवू योग संसिद्धियू ऒदगि मोक्षप्राप्तिगॆ कारण भूतवागुत्तदॆ. हागॆ नित्यनैमित्तिक कर्मगळ अनुष्ठानविल्लदिद्दरॆ कर्म योगक्कॆ अर्हतॆये इल्लदे होगुत्तदॆ. यावविधवाद पुरुषार्थवू इल्लवु. इद ल्लदॆ भगवदाज्ञातिलंघन माडिदुदरिंद भगवनि ग्रहक्कॆ गुरियागुव प्रवा यवू उंटॆंबुदू सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been stated that ritual, on account of the inclusion of knowledge in it, 18 of the form of knowledge He (Sri Krana) now proceeds to speak of the primacy of the element of knowledge in such ritual which includes knowledge within itself
+
+**Notes:**  
+206 TC quotes a lexicon as authority for taking mukha' in the verne to stand for" the means " The brakman here is the individual self Sri Sankara and Sri Madhva understand by it the Vedas and the Supreme Self respectively' 207 The two terms, sarvath' and 'akhilar', in the verse mean 'all' they are taken to stand for all types of karma-yoga and all other means to knowledge of the self  
+208. That is, it leads to the vision of the self (T. C). Sri Madhva comments that culmination in knowledge is leading to knowledge as the fruit Sri Sankara takes knowledge to be the means to emancipation
 </details>
 </details>
 </details>

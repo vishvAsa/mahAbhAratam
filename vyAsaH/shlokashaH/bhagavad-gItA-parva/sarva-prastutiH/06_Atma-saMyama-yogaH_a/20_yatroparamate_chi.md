@@ -64,6 +64,18 @@ title = "20 यत्रोपरमते चित्तम्"
 
 [[२२-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The state in which the mind, curbed by the practice of Yoga, becomes still and where the self is seen by the self, one is delighted by the self only.
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **योगसेवया** हेतुना सर्वत्र **निरुद्धं चित्तं यत्र** योगे **उपरमते** -- अतिशयित-सुखम् इदम् एवेति रमते;

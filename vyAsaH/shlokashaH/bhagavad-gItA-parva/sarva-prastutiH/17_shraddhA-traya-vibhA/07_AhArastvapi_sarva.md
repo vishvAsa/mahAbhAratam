@@ -127,6 +127,22 @@ Sloka
 
 मनस्सु ; मनस्सु निम्मलवागिरलु आहारवु सात्विकवागिरबेकु. हागॆ मनो नैरल्यविल्लदिरलु कारणवु राजस तामसाहार सेवनॆयिंद ऎंदु हेळि यज्ञ दान तपस्सुगळु तत्त्वधिकारिगळिंद माडल्पडतक्कवुगळु मूरु विधगळॆंदु उप देशिसुत्तारॆ. आहारोपि-आहारवू कूड, तु शब्दक्कॆ अपि ऎंदु अर्थमाडिरु तारॆ. सत्वस्य ऎंदरॆ प्राणिजातस्य-प्राणवर्गक्कॆ, सत्यादिगुणत्रयायेन सत्व रजस्तमस्सॆंब मूरु गुणगळ संबंधदिंद त्रिविधः-मूरु विधवागि, प्रियोभवति इष्टवादुदागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 The food dear to all is also of three kinds, so too (are) sacrifice, penance and charity Hear about this distinction among them.
+
+Even the food dear to the entire host of (all) beings 18 of three kinds, on account of its link with the three gunas consisting of the sattva and others So too, indeed, sacrifice is also of three kinds Lakewise penance and charity (are of three kinds). Hear about this distinction among them That is, hear about this distinction, which is to be (lit being) stated about these foods, sacrifices, penances and gifts, based on the differences arising from the sattva and other gunas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Food also which is dear to all is of three kinds. Likewise sacrifice, austerity and gifts are of three kinds now listen about
+
+232
+
+Foods which are bitter, sour, very salty, overhot, very pungent, dry and burning are all dear to Raajasika men; they produce suffering, grief and sickness.
+</details>
 </details>
 
 तथैव यज्ञो ऽपि त्रिविधः; **तथा तपो दानं च।**  
@@ -175,6 +191,20 @@ Purity comes to food when it is associated with राजस and तामस na
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तथैव-आ मेरिगॆ, यजॆपि त्रिविधः यज्ञवू कूड मूरु विधवु ; तथा-हागॆये, तपस्य दानवू सह ; तेषा भेदमिमंशृणु ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ ; तेषां ऎंदरॆ आहार यज्ञतपोदानानां..आहार यज्ञ तपोदानगळ, सत्वादिभेदेन-सत्वरज मोभेददिंद, इमं-ई ऎंदरॆ उच्चमानं-मुंदॆये हेळल्पडुव, भेदं शृणु-व्यत्यासवन्नु हेळुवॆनु केळु. अवनवन पूरैकरवासनाद्वारा, तम्म तलानुभवक्कागि, इंतह सात्विक राजस तामस आहारगळन्नु सेविसुवनु ; अदन्नु हेळुवॆनु केळु ऎंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+821 Each guna, through experiences characterised by it, gives rise to a vásand this in turn creates a taste for what is similar or concordant In this way, foods of a particular kind are dear to persons characterised by a particular guna (T C)  
+822 T C quotes texts from works on the gurveda system of medicine to show that things having sweet taste are the most nourishing and healthy. Energy is explained as the strengthening of the vital force and the digestive system, while the state of health is one of the humours in equilibrium Such foods give rise to enduring effects in the form of tissues in the body and of health and strength.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Differentiating the sacrifices as per Gunas, prescribed by the shaastras, the Lord decribes the three types of food as the Satthva etc., as having the source in food. Chandogya Up. declares:........ The mind consists of food (6.5.4), and 'when the food is pure man becomes pure' (7.26.2).
+
+The food is 'sarvasysa' is dear to the whole lot of all creatures and is of three types as it is associated with the three Gunas, Satthva etc. Likewise the sacrifices are of three types; and austerity and charity too. Teshaam' meaning food, sacrifice, austerity and charity and mutual differences arising out of Gunas like Satthva etc; imam - listen about the differences as follows (7):
 </details>
 </details>
 </details>

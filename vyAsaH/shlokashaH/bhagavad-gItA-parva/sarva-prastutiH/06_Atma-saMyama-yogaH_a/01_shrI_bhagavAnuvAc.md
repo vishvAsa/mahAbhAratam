@@ -122,6 +122,28 @@ Bhashyakarar mentions योगाभ्यासविधि as the main teachi
 
 अदरल्लिरबेकाद कर्ना॰शगळ ज्ञानांशगळू अनुष्टिसुव प्रकारगळू सह हिंदॆ हेळल्पट्टवु. ऎंब तात्पर्यवु. हीगॆ हिंदॆ हेळिदुदन्नु सूचिसि मुंदॆ हेळुवदन्नु तिळिसु त्तारॆ. इदानीं - ईग ई अध्यायदल्लादरो, ज्ञानयोग क योग साध्यात्मावलोकन रूप योगाभ्यास विधिः- ज्ञानयोग मत्तु कर्मयोग गळिंद साध्यवाद आत्मावलोकनरूपवाद आत्मचिंतनद अभ्यासद विधियु, उच्यते - हेळल्पडुत्तदॆ. इल्लि आत्म चिंतन प्रकारवन्नु हेळुव संदर्भदल्लि योगाभ्यासविधि रुच्यते ऎंदु हेळिरुवदु श्री यामुनेयरवर ई आरनॆय अध्यायद सङ्गह श्लोकवन्नु मनस्सिनल्लिट्टु हेळिद प्रयोगवागिरुत्तदॆ. इल्लि योगवु यावुदु ऎंदरॆ प्रकृतिवियुक्त दिव्यात्म स्वरूपद अनुसंधानवे, अभ्यास वॆंदरॆ इल्लि आत्मध्यानवु. ऒंदे हेळल्पडुवदु इन्नेनु इल्लवो ऎंदरॆ, इदु मुख्यवादुदरिंद इदे मुख्यवागि हेळल्पट्टितु. अदक्कॆ संबंधिसिद इतर विषय गळू हेळल्पट्टवॆंदु तिळिसुत्तारॆ. तत्र-आ संदर्भदल्लि, करयोगस्य निरपेक्ष साधनत्वं - कर्मयोगवन्नु इन्नु यावुदर अपेक्षॆयिल्लदॆ साधिसबहुदॆंबु दन्नु, मुख्यवागि इल्लि हेळबेकादुदु ज्ञानयोगद अपेक्षॆ इल्लदेनॆ साधिस बहुदॆंबुदन्नु, दृढयितुं - समर्थनॆ माडुवदक्कागि, ज्ञानाकार - अंत र्गत आत्म याथात्मादिरूप ज्ञानवन्नु ऒळगॊंड, कर्मयोगवु, योग शिरस्कः - आत्म चिंतनवे प्रधानवादुदागि, अनद्यते - अनुवादमाडल्पडु इदॆ. ई अध्यायदल्लि हेळल्पडुवदॆल्लवन्नू हेळदॆ ई अध्यायावतारिकॆयल्लि, मुख्यवादुदु आत्मचिंतन विधियादुदरिंद अदु मात्रवे हेळल्पट्टितु. मॊदलु ऒंभत्तु, श्लोकगळल्लि हिंसॆ हेळिदर्धवे अनुवादमाडुत्तदॆंदु, तत्र ऎंदारंभिसि हेळुत्तारॆ. ई प्रथमश्लोकद पूर्वार्धदिंद ज्ञानाकारवन्नॊळ गॊंड कर्मयोगद अनुवादवू, उत्तरार्धदिंद नैरपेक्षवू हेळल्पडुत्तदॆ. करफलं ऎंदरॆ, स्वरादिकं - स्वर्गवे मॊदलाद फलवन्नु, आनाश्रितः - आश्र यिसदवनागि, अपेक्षिसदवनागि, कारं ऎंदरॆ कानुष्ठानमेव कारं- कर योगानुष्ठानवन्नु माडुवदे उचितवु ; सात्मना - सर्वप्रकारदिंदलू, अस्मत्सु हृद्भत परम पुरुषाराधन तया ननगॆ परम सुहृत्तागिरुव परम पुरुषन आराधनॆयागुवदरिंद हिंदिन अध्यायद कॊनॆय श्लोकद (अनुवादवु) करॆव मनु प्रयोजनं - कर्मानुष्ठानवे ननगॆ प्रयोजनवे विना न
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+1 He who, not depending on the fruits of works, performs works, (regarding such performance) as an end in itslef, is a sannyāsın and a yogin but not one who has no sacrificial fire, nor one who does not per- form (prescribed) duties
+
+What has been taught so far is harma-yoga with all its essentials and auxiliarios Now the process of the yoga which is of the nature of the vision of the self and which can be attained by means of jana- yoga and karma-yoga is discussed There it is sought to establish firmly the character of harma-yoga as a self-sufficient way (for the realisation of the self), for this purpose, harma-yoga is referred to again as being of the form of knowledge and as having for its crown the 18101
+
+of yoga
+
+He who, without depending upon such fruits of works as Seniga, performs works, thinking, "The carrying out of works alone is the purpose (karya)266 Works by themselves are an end to me, because of their constituting the worship of the Supreme Person who 18 our loving friend in every way.2 267 There is nothing (ulterior) to be attained by means of these (works) "-(he who performs works thus) he is a sannyasin, that is, one intent on jana-yoga, and also a yogin, that is, one intent on karma-yoga The meaning is that he is devoted to both these, which constitute the means for achieving the yoga which is of the nature of the vision of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: He who does his duty without expecting the fruits of actions is sannyaasin and Yogin, and not the one who has merely renounced the sacred fire and also all activity.
+
+'Karmaphalam' meaning he who expecting heaven as the fruits of his works, performs them thinking that works are a sole aim as they mean worshipping the Supreme Lord, who is our friend in every respect.
+
+Thinking that there is nothing to be got other than Him, if he works, he, a sannyaasin, is not only devoted to Jnaana Yoga but also to Karma Yoga.
+</details>
 </details>
 
 आत्मावलोकन-रूप-योग-साधन-भूतोभय-निष्ठ इत्य् अर्थः।
@@ -163,6 +185,11 @@ Karmayoga as a means does not need the intervention of Jnanayoga to achive that 
 
 आ कर्मानुष्ठानदिंद साध्यवागि फलरूपवागि यावुदू इल्लवॆंदु, यः क करोति - याव कर्मयोगियु करानुष्ठानवन्नु माडु वनो, स सन्यासी च ऎंदरॆ कर्मसन्यासमाडिद ज्ञाननिष्ठनू हौदु, योगी च-कर्मयोगनिष्ठनूहौदु, आत्मावलोकनरूपवाद योगसाधनभूत-ऎंदरॆ आत्मचिंतनक्कॆ साधनभूतवाद उभयनिष्ठ इत्यर्थ8 ऎरडु निष्ठॆयुळ्ळवनॆंबभिप्रा यवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such a Karma Yogin being intent on both enables himself attainment of Yoga, that is of the form of the 'vision of self'.
+</details>
 </details>
 
 **न निरग्निर् न चाक्रियः** -- न चोदित-यज्ञादि-कर्मस्व् अप्रवृत्तः, न च केवल-ज्ञान-निष्ठः।  
@@ -203,6 +230,26 @@ again. (Yoga in primary sense is आत्मपरमात्मनोर्�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऒब्बने एककालदल्लि ज्ञानयोगक्कू कर्मयोगक्कू अधिकारि हेगॆ ऎंब शणा निवृत्त र्थवागि आत्मावलोकनक्कॆ बेकाद ज्ञाननिष्ठॆ कर्मनिष्ठॆ ऎरडू इरु ववनॆंदु हेळल्पट्टितु. इदरिंदॆ ज्ञानयोगद अपेक्षॆयिल्लदे कर्मयोगद ज्ञा नाकारदिंदले आत्मावलोकनवु सिद्धिसुत्तदॆंबुदू सूचितवु. न निरग्नि र्नजा क्रियः ऎंदरॆ न चोदित यज्ञादि करस्व प्रवृतः-शास्त्रदल्लि विधिसल्पट्ट अग्नि मू लकवागि नडॆयबेकाद पंचमहायज्ञगळिंद कूडिद यज्ञ यागादि कर्मगळल्लि प्रवृत्ति इल्लदवनू अल्लवु ऎंदरॆ अग्नि मूलकवागि नडॆयुव यज्ञ यागादि कर गळल्लि अधिकारवू उंटॆंब भाववुन च केवल ज्ञाननिष्ठ- आतनु बरी ज्ञाननिष्ठॆ युळ्ळवनु मात्रवे अल्लवु, तस्य हि ज्ञाननिष्ठन - अवनिगादरो ऎंदरॆ ज्ञान योगिगादरो, ज्ञान निष्ठॆ मात्रवे, करयोगनिष्ठ तु-कर्मयोग निष्ठनि गादरो, उभय मत्यभिप्रायः - ज्ञाननिष्ठॆ कर्मनिष्ठॆ ऎरडू उंटॆंबभि प्रायवु, ज्ञानयोगनिष्ठनिगादरो ऒंदु मात्रवे उंटु, करयोगनिष्ठनि गादरो ऎरडू उंटॆंब भाववु. करस्वरूपत्यागमाडदॆ कफलत्याग माडिद कयोगि ईग ज्ञानयोगनिष्ठनू हौदु, कयोगनिष्ठनू हौदॆंदु इद रिंद हेळल्पट्टितु. कयोगियन्ने सन्यासि ऎंदु हेळिरुवदरिंद सन्यासाश्र मियु ऎंदु अम्म माडलु साध्यवे इल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"But not one who has no sacrificial fire, nor one who does not perform (prescribed) duties. "28 That is, not one who has not taken up the performance of ordained works like sacrifices etc., nor one who is devoted to mere knowledge The purport is that for such a person there is only the discipline of knowledge, while for one intent on karma- yoga there are both (knowledge and works)
+
+He (Si Krsna) teaches (now) that there is also (an element of) knowledge in the larma-yoga with the characteristics already described
+
+a acura sfa siguta a fafa quser i
+
+**Notes:**  
+205 The summary of Chapter VI given here is based on GS 10. In the opening verse here, the first line refors again to karma-yoga as of the form of know lodge, while the second shows karma-yoga to be self-sufficient  
+206 Karyam' is thus interpreted Sri Sankara takes it to moan what is laid down in the astras as obligatory 267. de V 29.  
+268 Sri Sankara thinks that the karmin is here praised as having the worth of both the sannyasin (who has no sacred fires) and the yogin (who has no duties) Sri Ramanuja perhaps equates the sannyasin with the man without sacrificial fires and the man without duties with ono practising mere jnana-yoga Alter natively, the more jñāna yogin may be indicated as one devoid of sacred fires and ordained works.  
+269 The word, sankalpa', which ordinarily means' desire' is thus ex plained Fade Note 191 under IV 19 Sri Sankara takes' sankalpa to mean attachment' and explains it as attachment to fruits'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Not he who has renounced sacred fires / works and neither he who devotes himself to mere knowledge, and in contrast to them a Karma Yogin has both knowledge and works (1).
 </details>
 </details>
 

@@ -116,6 +116,13 @@ Il call ।l
 
 भाष्यार्थवु:-मामेव-नन्नन्ने, इल्लिरुव अवधारणदिंद आर्थवागि तोरिबरुवदन्नु सूचिसुत्तारॆ. सत्य संकल्पं-सत्यवाद संकल्पवन्नु हॊंदिरु वनन्नु, इदरिंद तन्न संकल्पानुसार नडॆसिकॊळ्ळुव सामर्थ्यवु हेळल्पट्टितु, मत्तु परम कारुणिकं-निरतिशय कारुण्यवुळ्ळवनन्नू, मत्तु अनालोचित विशेषाशेष लोकशरण्यं-आलोचिसल्पडद एनॊंदू विशेषविल्लदिरुव, ऎंदरॆ एनॊंदू तारतम्यविल्लदॆ समस्त जनरिगू रक्षकनागिरुव नन्नन्नु, येयारु, शरण॰ प्रपद्यंतॆ-प्रपदन मूलक शरणहॊंदुत्तारो, ते-अवरु, मदीयां गुणमयां मायां-मूलदल्लि मायां ऎंदु इष्टु मात्रवे इदॆ, हिंदॆ हेळल्पट्टिदुदे इल्लियू हेळल्पट्टु, इन्नॊंदुसारि, अदु मिथॆयल्ल सत्यवॆंदु स्थापिसुवदक्कागि आ ऎरडु विशेषणगळु पूर्वार्धदल्लि हेळिदुदन्नु ज्ञापिसुत्तारॆ, ननगॆ अ पृथक्षिद्द विशेषणवागि शरीरवागिरुव चेतनन कर्मानुगुण सुख दुःखा नुभवक्कागि एर्पडिसल्पट्ट प्रकृतियन्नु, तरंति-दाटुत्तारॆ, ऎंदरॆ माया मुत्सज्य-प्रकृति संबंध दोषदिंद बिडल्पट्टवरागि मामेवोपासते इत्यर्थ-नन्नन्ने निर्विघ्नवागि उपासनॆयन्नु माडुत्तारॆंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** This divine energy of Mine comprising the three modes the divine Maaya of Mine is hard to overcome but those who have surrendered unto Me can easily go beyond it.
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 ॥7.14॥ **ममैषा गुण-मयी** सत्त्व-रजस्-तमो-मयी **माया**  
@@ -158,6 +165,13 @@ Il call ।l
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उपा सना विरोधि पापगळिंद बिडल्पट्टवरागि उपासनॆ माडि उपासनद निष्पत्ति यन्नु हॊंदुत्तारॆंब भाववु. भक्तियोगवन्नु हेळबेकाद प्रकरणवादुद रिंद हीगॆ व्याख्यानवु. इल्लि अनालोचित विशेषाशेषलोकशरण्यनु ऎंदु हेळिरुवदरिंद प्रपदनवु अंगवागि उपासनक्कॆ अनुग्राहकवॆंदु इष्टु मात्रवे हेळिबिट्टरॆ, ई विशेषणवु सार्थक्यवन्नु हॊंदुवुदिल्लवु, एकॆंदरॆ सर्वरिगू आतनु शरण्यनागुवदिल्लवु, शैवर्णिकराद उपासकरिगॆ मात्रवे शरण्यनु आगु तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 For this maya of Mine made of the three gunas, for purposes of play, is difficult to get over
+
+This maya of Mine is made up of the gunas, that 18, 18 made up of sattva, rajax and tamas Because it is dari, made by Me the player (devena),344 that is, while engaged m sport-therefore, it is duratyaya 345 hard to get over by all
 </details>
 </details>
 
@@ -210,6 +224,17 @@ The meaning of the word माया is explained as विचित्रका
 उपासनक्कॆ सामर्थ्यरूपवाद अधिकारविल्लदवरिगू कूड ई प्रपदनवु अंगिरूपदल्लि उपासनद अवेक्षॆयिल्लदेने उपायवु ऎंब भावदिंद हागॆ प्रयोगवु. वेदांत संग्रहदल्लि श्री यतिवर्यरिगॆ हागॆये अभिप्रायवु. * प्रपत्ति मंतरेण मोक्षासिद्द प्रमाणमाह दैवी हैषा गुणमया” इत्यादिना” ऎंदु हेळिरुत्तारॆ. इदर उपपादनॆगॆ हिंदॆ ७६७-७६८ नॆय पुट गळन्नु परांबरिसि. अनालोचित विशेष शरण्यनॆंबुदन्नु पापिष्ठनाद क्षत्र
 
 बंधुविन मत्तु सुकृतियाद पुंडरीकन वृत्तांतगळिंद ग्रहिसबहुदु. इदू अल्लदॆ काक, गजेंद्र, विभीषण, प्रौपदि मुंताद वृत्तांतगळिंदलू ग्रहिस बहुदु. सर्वॆश्वरने “यदिवा रावणयं” ऎंदु हेळिरुवदे, अनालो चित विशेष शरण्यनॆंबुदन्नु व्यक्तगॊळिसुत्तदॆ. इल्लि तरंति ऎंदु हेळिरुवदरिं दलू मिथ्यात्वक्कॆ अनुकूलविल्लवु. एनू इल्लदे इरुवदन्नु दाटुवॆनॆंबुदु दुर्योदननु राजसूय सभॆयल्लि नीरिल्लद कडॆ नीरु इदॆ ऎंब भ्रांतियिंद दाटि, बिद्दु, दौपदि मॊदलादवर अपहास्यक्कॆ गुरियादहागॆ परिहासविषयवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This can be denoted by the word,, māyā', like the magic weapons of Asuras and Raksasas, on account of (its) having the power of producing wonderful results As for example, in passages like the following Then, the excellent discus, Sudarsana, directed by the Lord to his (te. Prahla la's) protection, appeared garlanded in fire The thousand mayas (or wonderfully created weapons) of Sambara were destroyed, one after another by that quickly moving (discus), protecting the body of the body" (VP I 19 19-20) 346
+
+RAMARBON BHASHYA
+
+This maya of the Lord which is essentially real and which is made up of the gunas, is alone taught in passages like "Understand then māyā to be the prakṛts and the Possessor of the māyā to be the Groat Lord" (Svet Up IV 10) Its function is to hide the essential nature of the Lord and to create the state of mind that its own essential nature 18 enjoyable Hence, the entire universe, deluded by the maya (or the prakrti) belonging to the Lord, does not understand the Lord to be of the nature of bliss unbounded in excellence
+
+He (Sri Krona) pomts out the way to get free of the māyā
 </details>
 </details>
 
@@ -267,6 +292,21 @@ And so it is in secondary sense when used in respect of false objects. It is lik
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शरणागतिय मूलक आश्रयिसल्पडुवनल्लि मुख्यवागि कॆलवु गुणगळिरबेकु. अवु गळु यावुवॆंदरॆ (१) केळिदुदन्नु कॊडुव सामर्थ्यविरबेकु ; मत्तु कॊडु तेनॆंदु हेळिदुदन्नु नडॆसिकॊडुव स्थिर संकल्पविरबेकु. कॊडलु सामर्थ्यवे इल्लदवरन्नु आश्रयिसि फलवेनु ? आदुदरिंद अन्यदेवतॆगळु मोक्षवन्नु कॊडुव सामर्थ्यवे इल्लदवरु, मुमुक्षुविनिंद आश्रयिसल्पडलनर्हरु; आदुदरिंद सत्य संकल्पनॆंदु हेळिदरु. सामर्थ्यवेनो इरबहुदु. ईतन दैन्यदॆशॆयन्नु कंडु मरुगदवनु एनन्नु कॊट्टानु? परम कारुण्यवुळ्ळवनादरॆ अपेक्षितवा दुदन्नु कॊडबहुदु. आदुदरिंद परम कारुणिकं ऎंब प्रयोगवु. साधा रणवागि लोकदल्लि न्यायाधिपतियु शक्तनागियू इरबहुदु, परमकारुणिक नागियू इरबहुदु. आदरॆ कॆलवु निबंधनॆगळिगॆ ऒळपट्टिरुवदरिंद अपराधि यन्नु क्षमिसुव स्वातंत्र्यविल्लदिरबहुदु. स्वतंत्रनाद सवॆश्वरनु क्षमागुण भूमिष्ठनागिरुवदरिंद, अनालोचित विशेषालोकशरण्यनु; तानु “सर्व लोक शरण्यनॆंदु" हेळिकॊंडु तन्नल्लि शरणागतियन्नु माडिदरॆ * अभयं सर्वभूतेष्टो ददात तं नम” ऎंदु हेळिदवनु ; हागादरॆ, परम पापियु शरणागतनादरू आतनन्नु रक्षिसिबिडुवनो ? ऎंदरॆ रक्षिसुव नंदु “यदिवारावणयं” ऎंदु हेळिरुवदरिंद, अनालोचित विशेषा लोकशरण्यन, न जातिभेदं न कुलं न लिंगं न गुणक्रियाः । न देश काल् नावां योगोह्यय मपेक्षते ऎंदु हेळिरुव हागॆ ई शरणा गतियु जाति, कुल, लिंग, गुणक्रिया, अवस्थादिगळ उत्कर्षवन्नु अवेक्षिसुवदिल्ल वादुदरिंद अनालोचित विशेषाशेषलोक शरण्यनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+this māyā
+
+Those who take refuge with Me entirely, they cross beyond
+
+Those who take refuge with Me alone-(Me) who will the truth, who have the highest mercy, and who am the refuge of all beings without exception and without regard to their particular qualities,
+
+they cross over this maya of Mine, which is made up of the gunas The meaning 18: They worshup Me alone, giving up the
+
+māyā"
+
+He (Sri Krona) here explains why all men do not take refuge in the Lord, so as to be led on to the worship of the Lord
 </details>
 </details>
 
@@ -331,6 +371,15 @@ Sloka 14 – second half
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि हेळल्पट्ट कारुण्यवू अदर प्रिय सहोदरियाद क्षमा इवॆरडू इल्लद पक्षदल्लि ईतर कल्याणगुणग ळॆल्लवू तम्म महिमॆयन्नु कळॆदुकॊळ्ळुत्तिद्दवु. ई सर्वशक्ततॆयिंद कूडिद सत्य संकल्पतॆयू, क्षमागुणदिंद सेरिद कारण्यवू इरुवदरिंदले ऎल्लरू शर णागतियन्ननुष्ठिसि आश्रयिसलु अर्हनु, ऎंब भाववू तोरिबरुत्तदॆ, इल्लि उपपादितवागिरुव ई शरणागतियु समर्थनिगॆ गुरूपायवाद उपासनॆगॆ अंगवागि इल्लि हेळल्पट्टिरुत्तदॆ. इदू अल्लदॆ श्री यतिवर्यरे अनुग्रहिसिरुव गद्यत्रयदल्लि ई शरणागतियु, असमर्थनिगॆ लघपायवागि अंगिरूपदल्लि उप देशिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+347 The point here is that maya' never means illusion The mayas of Sambara, destroyed by the divine discus, could not have been illusions. Those who practise indrajala or illusionist magic create real knowledge in the minds of the spectators, even though the object of the knowledge is unreal. T C refers to the minor expedients of political policy known as indrajala and maya Of these two artifices, maya transforms a thing into something different from what it is, while indrajala makes a thing appear different Here, too,' maya' means something real In consonance with the usage in all other contexts, we must hold that the magician is called the possessor of måyå because of the in- -cantations and herbs he uses They are mayas, real things having the power of producing wonderful effects If we take may to mean illusion in this case, we -cannot account for its use to denote the real weapons of Sambara and others  
+348 The prapatis mentioned here is an element of upăsană (7 C)  
+349 Four kinds of evil doers are to be understood here, on analogy with the four kinds of devotees mentioned in the next verse (7C) Sri Sankara and Sri Madhva do not adopt this classification  
+350 The greater the knowledge, the greater the sinfulness (7 C)
 </details>
 </details>
 

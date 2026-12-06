@@ -102,6 +102,23 @@ Sloka 17.1 17.1
 
 हेळल्पट्टवु, निष्पलत्वं-फलसिद्धिराहित्यवन्ने, हृदि निधाय-मनस्सिनल्लिट्टव रागि, इदु मुंदॆ हेळल्पडुत्तदॆंब भाववु. अर्जुन प्रश्नॆयाद अशास्त्री यकरवु श्रद्धा युक्तवागि माडिदरू, अदक्कू निष्पलत्ववु हेळल्पडुवदॆंदु श्रीयवररु इल्लिये तिळिसिरुत्तारॆ; हृदिनिधाय ऎंब प्रयोगदिंद, अशा स्त्रीयकरानुष्ठानदिंदले आसुरवागि निष्पलत्ववु एल्पट्टिरुवदरिंद अदरल्लि श्रद्धा ऎंबुदरिंद एनॊंदू गुणक्कॆ कारणवे इल्लवु. हागॆये फलदल्लि तारतम्यक्कू कारणविल्लवागि प्रश्नॆये एळलु कारणविल्लवॆंब भाववन्नु सूचिसुत्तदॆ. एतक्कॆंदरॆ अवुगळु राजस तामसगळादुदरिंद निष्पलत्ववन्नु मनस्सिनल्लिट्टु, शास्त्रीयव शास्त्रदल्लि विहितवागिरुव श्रद्धॆगेनॆ, गुणतः-सात्विक राजसतामस गुणभेदद मूलक, विध्यं-मूरु विधगळन्नुळ्ळ भाववन्नू, उपपादिसुवदक्कागि ऎंदरॆ मूरु विध फलवुळ्ळ भाववन्नू, तावदाह-मॊदलु हेळुत्तारॆ. श्रद्धॆ यु शास्त्र विहितवादुदरल्लादरू मूरु विध, अवुगळल्लि राजस तामस श्रद्धॆगळिगॆ निष्पलत्ववू, सात्विकश्रद्धॆगॆ सफलत्ववू हेळल्पडुत्तवॆ ऎंब भाववु. राजस तामसविधानगळू शास्त्रपूरकवादुदु हेगॆ ऎंदरॆ, वेदगळल्लि अवुगळू कूड राजसतामसाधिकारि गळिगनुगुणवागि हेळल्पट्टिवॆ. ई अभिप्रायवु हिंदॆये गुण्य विषयावेदा निगुभवार्जुन (गी-२. ४५) ऎंबल्लि हेळल्पट्टिरुत्तदॆ ऎंब भाववु. ई प्रश्नॆयल्लि अर्जुननु तन्न मंदबुद्दियन्नु प्रकटिसिरुत्तानॆ ऎंदु हेळुवरु. ई अभिप्रायवु सरियल्लवु. एकॆंदरॆ अर्जुनन प्रश्नॆगळॆल्ला पू पक्ष रीतियल्लि शास्त्राभिप्राय स्थापनॆगॆ बहु उपयुक्तगळागिरुवुदरिंद-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+1 But what is that, O Krana, in which they remain --those who disregarding the commands of the scriptures, worship with faith? Is it sattva, rajas, or tamas?
+
+Those who worship with faith, disregarding the commands of the scriptures what is that in which they remain? Is it sattva? Or 18
+
+it rajas, or tamas! 'Nitha' means 'this' Sthts' 18 that in which Sattva and other qualities alone are mentioned here The meaning is do they remain in sattes or in rajas or
+
+one remains
+
+asmatha in tamas?
+
+Questions having been put to Him in this manner, the Lord. keeping in His mind the fruitlessness of faith in what is not ordained in the sastras and of worship and other rites actuated thereby, and with a view to show that the triple division according to the gunas pertains only to sacrifices and other rituals prescribed in the sāstras, teaches here that faith in what is ordained in the sãstrax is of three kinds 10
+</details>
 </details>
 
 ॥17.1॥ **अर्जुन उवाच** --  
@@ -128,6 +145,11 @@ Arjuna said Those who, 'filled with faith but laying aside the injunctions of th
 
 तेषां निष्ठा का? किं सत्वम्? आहो स्वित् रजः? अथ तमः? – what is their position of their action ction – is it satva or rajas or tamas?
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna Said: What is the situation, O Krishna, or basis of those who leave aside the principles of the Shaastra, yet worship with faith? Is it satthva, Rajas or Tamas?
 </details>
 </details>
 
@@ -160,6 +182,21 @@ Here addressing Bhagavan as Krishna has a meaning – The निरुक्त�
 Sloka
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+807. Vide G. 8 21  
+808 Here and under the next verse T C clearly explains the purport of Arjuna's question Religious rituals not ordained in the scriptures are seen to be performed with faith by intelligent men When not intended for wordly welfare, they must have supernatural effects As contrasted with scripturally sanctioned rites, they may have less lasting or less valuable fruits Because of the association with faith, such rituals tend to be adftrika because they are non-scriptural, they may be tamasa On account of the mixture of both these tendencies, they may be rajasa  
+809 Sri Sankara thinks that the question refers to those who, from observing the conduct of wise persons, resort to worship with faith, though ignorant of the injunctions of the astras regarding such worship It cannot, he says, refer to those who, while knowing the bistras, disdain their injunctions, for such persons cannot be said to possess faith Sri Madhva thinks that the question relates to those who disregard the injunctions of the scriptures through ignorance.  
+810 What has been taught in AVI 23 is reiterated Arjuna has not forgotten the teaching He may take it to mean that the results of rituals not enjoined by the astras are inferior  
+811 Sri Sankara defines svabhava as the impression of good and other kinds of action, done in past births, which becomes manifest at the time of death TC says that arabkávà hore means a characteristic attribute, hence its identi hoation with ruci, which leads to raddha
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna queried : What is the position (nishtaa) of those, who are filled with faith but put aside the Vedic injunctions and perform sacrifices etc.?
+</details>
 </details>
 
 एवं पृष्टो भगवान् अशास्त्र-विहित-श्रद्धायास् तत्-पूर्वकस्य च यागादेर् निष्फलत्वं हृदि निधाय  
@@ -171,6 +208,15 @@ Sloka
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus estioned, the Lord, for affirming the futility of faith and of sacrifices not enjoined in the Sastras, and in order to show that the triple division in accordance with the Gunas refers only to sacrifices etc., enjoined in the Sastras - expounds here the threefold nature of faith enjoined in the Sastras:
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Is their nishtaa one of Satthva, Rajas or Tamas?
+
+In which do they abide ?
+
+(1).
 </details>
 </details>
 </details>

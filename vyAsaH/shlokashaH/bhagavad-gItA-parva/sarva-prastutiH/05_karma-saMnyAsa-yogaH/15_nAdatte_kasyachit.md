@@ -108,6 +108,24 @@ Vishnu purana.
 
 तेन - अदरिंद ऎंदरॆ ज्ञानावरण रूपेण कर्मणा - ज्ञानक्कॆ आच्छादनवन्नुंटुमाडुव कर्मदिंद देवादि देह संयोग - देव मनुष्यमॊदलाद देहप्राप्तियू, तदात्माभिमानरूप मोह - आ आ दॆ हगळ अभिमानरूपवाद मोहवू कूड जायते - उंटागुत्तदॆ; आ कर्म संबंधदिंदुंटादुदे ई जि वनिगॆ उंटाद देहवू,आ देहाभिमानदिंदुंटाद मोहवू ऎंब भाववु. इदरिंद इवु ई जीवात्मन परिशुद्ध स्वरूप प्रयुक्त वल्लवॆंबुदू सूचितवु. तनगॆ बेकादवनिगॆ दुःखोपशमनवन्नु माडुवदू तन्न शत्रुविगॆ सुखगळन्नु होगलाडिसुवदू कूड हिंदिन श्लोकदल्लि हेळिदहागॆ कर्ममूलक उंटाद देहद व्यापारवे विना तन्न स्वरूप प्रयुक्तवल्लवु. ई कर्मवासनॆयु तन्न स्वरूपज्ञानवन्नु संकोचपडिसुवदरिंद तानु माडिदॆ नॆंब भ्रमॆयु उंटागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 He (e., the master soul) who 18 not limited to any particular locality of space,234 does not take away 285 the sin of any one, nor even the good fortune Knowledge is enveloped by that which 18 opposed to knowledge Laving beings are deluded by this (enemy of knowledge)
+
+He (the master self) is not limited to any particular locality of space He is not to be met somewhere only. The bodies of the gods etc do not constitute lus particular region Hence he is not the kinsman of any one, noi the enemy of any one
+
+For this reason, he does not take away, that is, does not remove the evil, that 18, the sorrow of any one such as his son who is regarded with affection on account of his being related to him Nor does he take away, that 18, remove the good fortune, that is, the happiness of any one who 18 regarded mumically
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The omnipresent one, the Lord, takes away neither the sin nor the virtue of any one. Real knowledge is covered by ignorance; the beings are thereby constantly falling a prey to delusion.
+
+The all - pervading 'Aathmani (vibhu) is not restricted to spaces within the bodies of gods, men etc. 'kasyachith' meaning one cannot remove the sins of the one related like a son, nor does It snatch the happiness of anyone.
+
+This 'vibhu' is not related to anyone.
+</details>
 </details>
 
 सर्वम् इदं वासना-कृतम्।
@@ -117,6 +135,11 @@ Vishnu purana.
 <details><summary>आदिदेवानन्दः</summary>
 
 All this is the effect of Vasanas or subtle impressions of Prakrti.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The effects are due to subtle impressions of Prakriti (vaasanas).
 </details>
 </details>
 
@@ -202,6 +225,22 @@ The meaning of नञ् which is negation in अज्ञान – is not ज�
 
 ई श्लोकदल्लिरुव शक्ति शब्दक्कॆ शरीर अथवा अंशवॆंबर्थवु. विष्णु शक्तियु मूरु विधवादुदॆंदू अदरल्लि अमूल्यवाद ब्रह्मसज्ञतवादुदु पंच विकारग ळिंदलू शून्यवादुदु, रूपवल्लदुदु स्वयं प्रकाशवागि ज्ञान ज्ञानगुणदिंद निरूपणीयवादुदॆंदु हेळल्पट्टितु. ई चराचर जगत्तॆल्ला ई शक्तियिंद कूडि दुदु ऎरडनॆयदु क्षेत्रज्ञाख्याशक्तियु, मूरनॆयदु अविद्या कर्मवॆंबुदु ; ई समस्त शरीरवन्नू आक्रमिसुव अविद्या कर्मदिंद यावाग क्षेत्रज्ञ शक्तियु आवरिसल्पडुत्तदो प्रवाहरूपदिंद बरुव समस्त संसार तापवन्नू हॊंदुत्तदॆ. आ अविद्या कर्मशक्तियिंद ई क्षेत्रज्ञ शक्तिय ज्ञानवु तिरोहितवागुवदरिंद सत्व भूतगळल्लि तरतम भाववु तोरिबरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All this is produced by unconscious subtle impressions In the case of one whose essential nature is such, how do these preverted subtle impressions arise? "Knowledge 18 enveloped by that which 18 opposed to knowledge." His knowledge is enveloped, that is, con- tracted by a series of previous karmas which are opposed to knowledge-contracted so that he might become fit to experience their own results. By this karma, which is in the form of a veil over knowledge, union with the bodies of the gods etc and the delusion which is in the form of mistaking such bodies for the self are produced In consequence there will arise the unconscious subtle impression of such misapprehensions of the self and the unconscious subtle im- pression in favour of activities suitable thereto, from these subtle impressions (arise) misapprehension of the self in what is its opposite and the undertaking of works.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+How are these vaasanas which are contrary to Jnaana produced?
+
+Ajnaanenaavrtham Jnaanam - meaning that is the result of past karmas and to enable experiencing his own karmas the 'jnaana' is covered by ignorance- this Karma contracts the knowledge and in order that a person' may be qualified to experience the fruits of his karmas.
+
+It is this karma which, contracting Knowledge, can join the jiva' of the bodies of gods, etc. leads to mistaking the bodies for selves.
+
+Such misconception or misapprehension leads to Vaasanas and actions corresponding to them originate.
+</details>
 </details>
 
 इति पूर्वोक्तं स्वकाले सङ्गमयति —
@@ -227,6 +266,18 @@ Sri Krsna now brings into proper seence what has been taught before in the follo
 
 आदुदरिंद ई अज्ञानवॆंदरॆ ज्ञान विरोधियाद अविद्यॆयिंद ज्ञानवु संकुचितवागिरुत्तदॆंबुदु भाववु. आदरॆ ई आत्मस्वरूपवु ज्ञानरूपवागि अमोघवादुदरिंद इंतह संसार तापग ळन्नु हॊंदुवदक्कू आत्माभिमान कर्माभिमानगळिगू योग्यनल्लवॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) now proceeds to bring together in their proper temporal sequence what has been taught before in "You will com- pletely cross over all sin solely with the help of the best of knowledge" (IV. 36), "The fire of knowledge reduces all karma to ashes in the same way" (IV. 37), and " For there is no purifier equal to knowledge" (IV. 38),236
+
+**Notes:**  
+236. Thus far, the varieties of the meditation on the self not being the agent, mentioned in Chapter III, have been described Now the particular kind of knowledge referred to in Chapter IV is investigated (TC)  
+237. Parash', rendered supreme', is taken as an adjective qualifying 'knowledge'. Sri Sankara, however, takes as a noun in the objective case, meaning supreme reality'. This Supreme Reality is conceived as shining in knowledge.
+</details>
+
+
+
 </details>
 </details>
 

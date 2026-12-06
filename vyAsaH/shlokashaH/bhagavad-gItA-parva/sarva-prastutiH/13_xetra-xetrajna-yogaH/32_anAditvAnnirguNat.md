@@ -74,6 +74,16 @@ This 'supreme self' (Atman) has been defined as having a nature different from t
 
 मात्मा ऎंब प्रयोगदिंद ई सल्पादिरूप करत्ववु उंटु ऎंदे हेळु वदरिंद एनॊंदू विरोध विल्लवु. इदु नमगॆ समंजसवे. धररूपवाद ज्ञान प्रकाशवु आत्मनिगॆ उंटु ऎंदु ऒप्पुव नमगॆ इवु परस्परविरुद्ध वल्लवु ; निर्गुण वाददल्लादरो बोधजनन प्रवृतादिगळु कूडुवदिल्लवागि सामंजसवन्नु उपपादिसुवदु साध्यवल्लवु. ई संदर्भदल्लि निर्गुणवादवन्नु कापाडिकॊळ्ळु वदक्कागि निर्गुणवाददवरिगॆ इष्टविल्लद भाववाद ऎरडु आत्मरु नम्म क्षेत्रदल्लि द्दारॆंब विषयवन्नु अकरिसबेकागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+31 This supreme self, though remaining in the body, sa immutable on account of its being without beginning: and neither acts, nor gets stained, O Arjuna (Kaunteya), in virtue of its being free from the gunas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The moment the man perceives the diversified existence of all beings as rooted in the Supreme Being, and spreading forth of all beings from It alone, that very moment he attains Brahman
+</details>
 </details>
 
 **शरीरस्थो ऽप्य् अनादित्वाद्** अनारभ्यत्वाद् **अव्ययः** व्यय-रहितः।
@@ -132,6 +142,16 @@ Because It is 'free from Gunas,' being devoid of Sattva and other Gunas of Prakr
 
 (१) परः पराणां सकला न यश क्षेशा दय स्पून्ति परावरेशे पररू अवरू इवरिगॆल्ला ईशनु ऎंदु हेळिरुवदरिंद भेदवु व्यक्तवु. (२) “प्रधान पुरुष चापि प्रविश्या च्छया हरिः” (वि. पु. १, २. २९) श्री महाविष्णुव स्वसल्प मात्रदिंदले प्रकृति जीवात्मरन्नु अनुप्रवेशवन्नु माडिरुत्तानॆ ऎंबुदरिंद जीवात्म परमात्म भेदवू सत्यत्ववू एर्पट्टवु. (३) श्री व्यासमह र्षियु आदिपर्वदल्लि ईक्षेत्रदल्लिरुववरु इब्बरु ऎंदु शकुंतळोक्तियिंद व्यक्त पडिसुत्तारॆ. तन्नन्नु मदुवॆ माडिकॊंडु मरॆतुहोद पतियाद दुष्यननु, पट्ट महिषियागबेकॆंब आशॆयिंद असतियागिरु ऎंदु निंदिसलु, आकॆयु हेळुत्ताळॆ.-“एकोहमति च मनसे त्वं नकृ च्छयम् वे कविं पुराणं।यो वेदिता करणः पापकस्य तस्यानिके त्वं कृजिनं करोषि” एकान्यवागि बंदु मदुवॆ माडिकॊंडु, अदरिंद ई पुत्रनु जनिसिद्दरू, यारू कंडवरिल्लवॆंदु तिरस्कारवन्नु माडिबिडोणवॆंदेनादरू ऎणिसु तीयो, हागादरॆ, एकोहमति च मन्यसेत्वं - नीनु ऒब्बने आग इद्दुदु ऎंदु तिळिदिरुवॆयो, न हृच्छयं नेतृ कविं पुराणं-सर्वज्ञनागि सनातनागिरुव निन्न हृदय गुहॆयन्ने आलयवागि माडिकॊंडिरुव परम पुरुषनन्नु नीनु अरिययो, यो वेदिता करणः पापकस्य : अवनु ऎंतवनॆंदरॆ यारु पापकर्मवन्नॆसगिदरू अदन्नु सर्वज्ञनादुदरिंद मॊदलु तिळियुववनु, तस्यानिके तु वजिनं करोषि-अंतवन सविापदल्लि आतनु साक्षियागि नोडुत्तिरुवागले, मदुवॆयन्नु माडिकॊळ्ळलिल्लवॆंदु सुळु हेळुवदरिंदल्लदॆ नन्नन्नु अनाथळागिबिडुव उद्देश्यवुळ्ळ वनादुदरिंद पापवन्नु माडिरुत्तीयॆ ऎंदु हेळिरुत्ताळॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This supreme self has been described as having an essential nature distinct from that of the body. Though remaining in the body, it immutable, that is, devoid of liability to decay, by reason of its being beginningless, that is, such as cannot have begun (to live at any parti- cular moment) On account of its being without the gunas, that is, being devoid of the sattva and other gunas of the prakrts, it does not act, nor does it get stained that is, it does not get stained by the qualities of the body.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Aatman, the Supreme Self, which is different from the body but existing in the body is imperishable, unalterable and beginningless (not created at any point of time), enjoying freedom from gunas of the Prakriti like sattva etc, it acts not, nor gets 'tainted' (31).
+</details>
 </details>
 
 यद्यपि निर्गुणत्वान् न करोति, नित्य-संयुक्तो देह-स्वभावैः कथं न लिप्यत इत्य् अत्राह --
@@ -154,6 +174,17 @@ Granted that the self being without Gunas, does not act; but how is it possible 
 ई प्रमाणगळॊंदिगॆ ऒंदु युक्तिवादवन्नू हेळबहुदु, हेगॆंदरॆ ? बेरॆ यॊब्बनु स्वामियागि, निस्समाभ्यधिकनागिरुव पुरुषोत्तमनिद्द पक्षदल्लि दास नाद तानु नाने परमात्मनॆंदु हेळिकॊंडरॆ, हागॆ हेळिकॊंड पौंड्रक वासु देवन विषयदल्लि श्री कृष्णनिगॆ निग्रह बुद्धियुंटाद हागॆ, भगवन्निग्रहक्कॆ पात्र रागुवॆवु. हागिल्लदॆ ऒब्बने परमात्मनिद्दु इन्नु यावुदू इल्लवादरॆ, तानु तनगेने दासनॆंदु हेळिकॊंड हागागुवदरिंद एनॊंदू प्रत्यवायक्कॆ अन काशविल्लवु, आदुदरिंद स्वामिभत्य संबंधवन्नु हेळुव ननगॆ नम्म सिद्धाव असत्यवादरू भगवग्रहद भयविल्लवु. अतवादावलंबिगळिगॆ, अवर
 
 सिद्धानवु असत्यवादरॆ, भगवग्रहभयविद्दे इरुत्तदॆ. मत्तु इतररु यारू इल्लदॆ, परमात्मनॊब्बनेयादरॆ निस्समाभ्यधिकत्ववन्नु हेळुव श्रुतिगॆ ताने गति हेगॆ ? हीगॆ श्रुतिगळिगॆ मुख्यार्थगळन्नु त्यागमाडि लाक्षणि कार्यवन्नु हेळुवदु युक्तवे ? आदुदरिंद जीवात्म परमात्म भेदवन्नु अकरिसुवदे युक्तवादुदु, आदुदरिंद परमात्मनु स्वामियु, नावु आतनिगॆ दासरु ऎंब नम्म सिद्दांतवन्नु अवलंबिसुवदरल्लि सत्व क्षेम उंटु. देहाव सान कालदल्लागलि, सत्वमात्मन संजातं स्वामित्वं ब्रह्मणि स्थितम्” ऎंब मत्तु, आत्मदास्यं हरेः स्वाम्यं स्वभावंच सदास्कर,” ऎंब स्मृतिय हितोप देशानुगुणवागियू “यमोवैवस्वतो राजा यस्तवैष हृदि स्थितः” ऎंदु मनुस्मृतियल्लि हेळिरुव हागॆयू, हृदिय गुहॆयल्लिरुव हारा वतारियन्नु स्मरिसुत्ता तमेव शरणंगच्छ सत्वभावेन भारत ऎंबल्लि हेळिरुव हागॆ, आतनल्लि शरणागतियन्ननुग्गिसिदरॆ सत्व श्रेयस्सिगू भागियागुवनु. हीगॆ ऎल्लरू आतनन्नु शरण हॊंदि मच्चळवन्नु हॊंदलॆंबुवदे ई लेखकन आशयवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Granted that the self, by reason of its being free from the gunas, does not act but how is it that it is not stained when it is eternally
+
+associated with the qualities of the body? In reply, Ho (Sri Krsna) here says):
+
+**Notes:**  
+692 The self is subtler than the ether and even its ultimate source, the primordial prakrt.  
+693. According to Sri Sankara, the simile of the sun in this verse shows that there is only one petrin for all bodies and that He romains uncontaminated. Verse 34]
 </details>
 </details>
 </details>

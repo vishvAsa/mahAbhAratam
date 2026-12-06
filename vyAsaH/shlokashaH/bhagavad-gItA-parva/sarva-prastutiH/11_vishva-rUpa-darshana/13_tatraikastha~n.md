@@ -90,6 +90,26 @@ I will teach you my auspicious vibhutis’, 'अहमात्मा गुड�
 
 त्मकं प्रकृति पुरुषरूपवाद, सत्यगळाद अचित्तू चित्तू इवुगळिंद कूडिकॊं डिरुव, कृतजगत् -समस्त जगत्तन्नू, हीगॆल्ला ऎल्लि हेळिदॆ ऎंदरॆ हिंदॆ हेळिद प्रमाणगळन्नु दाहरिसि तोरिसुत्तारॆ. “ अहं सस्य प्रभवो मत्त *त्वं प्रवरते” ऎंदू, हन्नके कथयिष्कामि विभूती रात्मन शुभाः.” ऎंदू, इत्यादिना इवुगळन्ने मॊदलु माडिकॊंडु, “ नतद विनायत्सा स्मया भूतं चराचर॰ट् विष्टभ्याहमिदं कृष्णं एकांशनस्थितो जगत्” इत्यनेन ऎंदु मुगिसि, उदितम् हेळल्पट्टिदुदन्नु ऎंब तात्पर्यवु, इंतह समस्त जगत्तन्नू, एकस्थ आ शरीरद ऒंदु भागदल्लिरुवदन्नागि, पांडव- पांडुतनयनाद अर्जुननु, अवनु ऎंतवनॆंदरॆ, भगवत्पसाददिंद, लब्ब- पडॆयल्पट्ट, तद्दर्शनानुगुण आतनन्नु साक्षात्करिसलु योग्यवाद, दिव्य चक्षुः अप्राकृतवाद चक्षुस्सन्नु हॊंदिदवनु, आ कारणदिंदले, आपश्यत्-कंडनु. इदक्कू मुंदिन ऎरडु श्लोकगळिगू तात्सर चंद्रिका व्याख्यानवु इरुवदिल्लवु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 In the body of the God of gods, Arjuna (Pandava) then saw there remaining in a particular place the whole universe divided in various ways
+
+There, in the supernatural body of the God of gods, which is infinite in length and extent, which has countless stomachs, faces and eyes, the splendour of whose light is beyond measure, which has countless divine weapons, which has countless divine ornaments suitable to itself, is wearing divine garlands and apparel, is anointed with celestial perfumes, and is full of all wonders-(in that body) the son of Pandu (Arjuna), with the eyes obtained through the grace of the Lord and suitable for seeing Him, saw the whole universe consisting of the prakrts and the selves, remaining in one place, that 18, in one (small) portion, (he saw it as) divided in various ways, differentiated into the varied and amazing classes of enjoyers with Brahma at the head and including the gods, animals, men, immovable things and the like, and the places of enjoyments, such as the earth, the mid-world above, Svarga, Pätäla, Atala, Vitala, Sutala, and such other worlds, and also enjoyments and instruments of enjoyment (he saw thus the whole universe) as described in such passages as those beginning with, "I am the source of everything everything proceeds from Me" (X 8), "Right gladly will I tell you the auspicious objects of My will to rule" (X 19), "I am the Self, O Guḍākesa, seated in the hearts of all embodied beings" (X 20), and "I am Visnu among the Adityas." (X. 21), and ending with "There 18 nothing, movable or unmovable, that can exist without Me " (X. 39.), and "I stand controlling and regulating all this universe with but a fraction (of My power)" (X 42)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There in that form concentrated at one place , Arjuna could in the Universal form of the Lord unlimited expansions of the Universe;
+
+There in that form Arjuna beheld - endless length and breadth, countless hands, stomach, faces, eyes, exquisite splendour, divine weapons and ornaments galore, garlands, garments, celestial scents and wonders.
+
+With the divine eyes, he saw the whole Universe having prakriti ( material nature) and selves, all at one single point,
+
+and the Universe having sub-divisions comprising varied groups like those of Brahma, gods, animals, men, immovables, etc and places of experiences like earth, ether, Rasaathala, Athala, Vithala, Suthala and the like.
+
+He saw the Universe as described in previous slokas (texts): 10.8, 10.19, 10.20, 10.21, 10.39 and 10.42: summarising them - I am the origin of all; I am the self seated in the hearts of all beings; of Adityas, I am Vishnu ; Nothing moving or non-moving exists without Me ; and I sustain this whole Universe with a single fraction of Myself (13).
+</details>
 </details>
 </details>
 

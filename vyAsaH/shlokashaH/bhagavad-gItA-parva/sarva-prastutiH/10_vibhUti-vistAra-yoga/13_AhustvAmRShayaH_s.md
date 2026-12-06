@@ -88,6 +88,18 @@ Thyself hast declared to Me, as in:—
 
 [[१२-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** All the grant sages such as Naarada, Asita, Devala, Vyaasa proclaim likewise. You Yourself too proclaim this to Me.
+
+The rishis who know the high truth that You are the Supreme Brahman proclaim of You as the eternal principal Lord. So do sages Naarada, Asita, Devala, Vyaasa; The Lord of Mahalakshmi and Milky ocean has descended to Mathura forsaking the serpent-couch. Those who are well-versed in Vedas and Vedanta declare You to be the pure, the most - (sanaathana) eternal dharma - purest among -auspicious among the auspicious, holiest among the holy. The vanaparva of Mahabharatha proclaims the Aadhideva, Mahaayogi Madhusudhana that is, wherever He resides that place is holier than the holiest (13).
+</details>
 </details>
 
 </div>

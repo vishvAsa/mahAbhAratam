@@ -102,6 +102,16 @@ The aspects of एकत्व and पृथक्त्व can also be told as 
 
 अप्रस्तुतवादुदु ऎंदु इदरिंद हेळिदंतायितु ; अहमेव च मंत्रः - यज्ञ साधकगळाद मंत्रवू कूड नाने ; यज्ञवू, यज्ञ परिकर द्रव्यगळू ताने ऎंदु हेळिदुदन्नु अर्थमाडिकॊळ्ळबहुदु ; अहमेवनः हेगॆ ऎंदा क्षेपणॆ बरबहुदॆंदु योचिसि, अदर समाधानक्कागि च शब्द वॆंदु भाविसत कद्दु; यज्ञसाधकवाद मंत्रवू नाने ऎंब भाववु ; आ मंत्रवु यज्ञ निप्प तियन्नुंटुमाडुवदू कूड तन्न माहात्मियिंदले ऎंब भाववु. अहमे वाज्यम् - तुप्प रूपवाद हविस्कॊ नाने ; मुंदॆ अग्नियु नाने ऎंदु हेळ ल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 I am the fire-sacrifice I am the (daily) sacrifice I am the offering to the manes I am the herb (or grains) (offered as oblation) I am the sacred hymn I am Myself the ghee I am the fire and I am (the rite of) the burnt offering 432
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I am the vedic ritual, the sacrifice, the offering to the manes (departed), the healing herb, the foodgrain, the Mantra, clarified butter, the fire, the offering (oblations).
+</details>
 </details>
 
 **अहम्** एव **स्वधा** पितृ-गण-पुष्टि-दायिनी;  
@@ -157,6 +167,22 @@ I am the Mantra. I alone am the clarified butter. This implies other illustratio
 
 अज्य मात्र हेळिदुदु, विशेष विधिशेष निषे धार्थः ऎंब न्यायद प्रकार, मिक्क ऎल्ला यज्ञ परिकरणगळन्नु व्यावर्तिसि हेळितॆंदु भाविसतक्कद्दल्लवु ऎंदु तिळिसुवदक्कागि, प्रदर्शनार्थमिदं ऎंब प्रयोगवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am the fire-sacrifice that is, I am Jyotistoma and similar Vedic sacrifices I alone am the great sacrifice (which is fivefold and has to be carried out daily) It is I who am the radha oblation which nourishes the class of the manes I am the herb, that is, I am the oblation 1 alone am the sacred hymn 1 alone am the ghee This Is only for the purpose of illustration The meaning is And I alone am the oblation consisting of the soma creeper and similar things I am the ahavaniya 433 and similar fires And it is I who am the ritual of offering oblations into the fire
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Aham Karthuhu - I am the Vedic sacrifice like jyothistoma.
+
+I am the five-fold great sacrifices.
+
+I am the haviss herb (Aushadha).
+
+I am the mantra ; I am the clarified butter.
+</details>
 </details>
 
 **अहम्** आहवनीयादिको **ऽग्निः**, होमश् च **अहम्** एव।
@@ -187,6 +213,13 @@ Sloka
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तम्म अभिप्रायवन्नु मुंदॆ व्यक्तपडिसुत्तारॆ, सोमादिकंच हविरह मेवेत्यर्थ8 - सोमलतारस मॊदलाद हविन्नू कूडा नाने ऎंब तात्पर्यवु; आह माहवनीयादिकॊगित - नाने आहवनीयवे मॊदलाद अग्नियु, होमाग्नियु मूरु विधवादुदरिंद आदिशब्दवु, इन्नु ऎरडु अग्निगळु गार्हपत्य, दक्षिण, ऎंबुदागि ऎल्ला अग्निगळाद बडबाग्नि, वैद्युताग्नि, जाठराग्नि मत्तु पंचभूतदल्लि ऒंदाद अग्नियू ऎल्लवू आतनिगॆ शरीरवादरू यज्ञ प्रका रणानुगुणवागि होमाग्नियॆंदु व्याख्यान माडल्पट्टितु, होमश्चाहमेव इदु हुत शब्दद अर्थवु, होम माडोणवू कूड नाने, हुत वॆंदरॆ हविस् ऎंदु अर्थ माडबहुदु हवित्तू हिंदॆये हेळल्पट्टिरुवदरिंद इल्लि हुतवॆंदरॆ होम माडुवदु ऎंदु अर्थ माडिरुत्तारॆ. हीगॆ अधियज्ञनु हिंदॆ ताने ऎंदु हेळिदुदन्नु इल्लि समर्थनॆ माडिरुत्तारॆ. यज्ञ क्कू यज्ञ परिकरगळिगू साधन गळिगू हीगॆ ऎल्लक्कू ताने आत्मनॆंदू, तन्निंदले यज्ञनिष्पत्तियू, यज्ञ भोक्तावू ताने, अदरिंद तृप्तनागुवनू ताने ऎंबुदु अधियज्ञदल्लि ज्ञात व्यांशवु. इंतह ज्ञानवु भक्तियोगनिष्ठनिगॆ आवश्यकवु. इंतह ज्ञानवुंटाग बेकादरॆ विश्वशरीरकत्व, विश्वात्मकत्व ज्ञानविद्दरॆ ऎंदरॆ विश्वतोमुखज्ञान विद्दरॆ अदु लभिसुत्तदॆंब भाववु ॥ १६ ।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am the fire known as 'Aahavaneeya'.
+
+I am homa Myself (16).
 </details>
 </details>
 </details>

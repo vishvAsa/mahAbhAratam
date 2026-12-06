@@ -68,6 +68,13 @@ title = "19 श्री भगवानुवाच"
 
 ई विभूति वर्गवु लीलाविभूति नित्य विभूति ऎंदु ऎरडागि विभक्तवॆंदु श्री पराशरभट्टरु “हेलायामखिल॰ चराचरमिदं भोगे विभूतिः परा? ऎंदु सृष्टिगॆ ऒळगाद लीला विभूति ऎंदू हागॆ सृष्टिगॆ ऒळगागद नित्यविभूति ऎंदू ऎरडु विधवॆंदू, “पादोस्य विश्वाभूतानि त्रिपादना मृतं दिवि” ऎंब पुरुष सूक्त विभागद रीत्या हेळिरुत्तारॆ. आदरॆ ईग श्री कृष्णनु विस्तरिसि उपदेशिसुवदु लीलाविभूतिये नित्यविभूतिये ऎंदु प्रश्निसिदरॆ, माहात्मयिंद प्रधानवादुदु ऎरडु विभूतियल्लू इरुवदरिंद ऎरडन्नू सेरिसि हेळुत्तारॆ. आदरॆ अर्जुननु लीलाविभूतिगॆ सेरिदवनादुदरिंद प्राधा न्यतः लीलाविभूतिगॆ संबंधिसिदवुगळे हेळल्पडुवुवु. इदरिंद नित्यविभू तिगॆ सेरिद विरजा, ऐरमदीय, सहस्रतूणीर मंटपादिगळू नित्यसूरिगळू सह एकॆ हेळल्पडलिल्लवॆंदु आक्षेपिसतक्कद्दल्लवु. ऎष्टु प्रकृतवो अष्टु मात्रवे उपदेशिसल्पट्टिरुत्तदॆ. उपदेश सत्वस्ववु अदरल्लि अडगिरलु प्रकरणविल्लवु. अनंतु, गायत्रि, रामः, कालः, विष्णु, एकमकरं, वैनतेयः, वासु देवः, (परं) तेजः, इत्यादिगळाद मुंदॆ हेळुववुगळु नित्यगळादवॆंदु भाविसतक्कद्दु. इल्लि शुभाः विभूति ऎंदु हेळिरुवदरिंद, अशुभविभूतियू बेकादष्टु उंटु; चेतन वग्गदल्लि शुभरादवरु नित्यरू मुक्तरू, नारद, व्यास मॊदलाद महर्षिगळू लोकाधिपतिगळू मॊदलादवरू उंटु ; अशुभरल्लि असुर राक्षसरू लोककंटकराद नराधमरू ऎल्ला उंटु ; इंतह सुकृति दुष्कृतिगळ करानुगुण भोगक्कागि शुभाशुभ अचिड्वर्गवू विविध विचित्रवागि अनंतवागिवॆ. ईग अर्जुननिगॆ मुख्यवागि तिळिसतक्कद्दु यावुवॆंदरॆ शुभगळाद विभूतिगळल्लि प्रधानवागि माहात्मयुळ्ळवु यावुवु ऎंबुदु मात्र हेळल्पडु ववु. अंतह श्लाघनीयविभूतिगळिगॆल्ला नानु अंतरात्मवागि नियामकनॆंब भाववन्निट्टु नन्नन्नु ध्यानिसु ऎंदु उपदेशिसुत्तारॆ, ॥१९॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+19 Right gladly will I tell you, O Arjuna (Kurusrestha), the auspicious objects of My will to rule, taking into consideration ther importance There is no end to an extensive description of (the objects of) My (will to rule)
+</details>
 </details>
 
 
@@ -90,6 +97,18 @@ The Lord said O Arjuna, I shall tell you My auspicious manifestations - those th
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:-सत्येश्वरनाद श्री कृष्णनु तन्न प्रिय भक्तनिगॆ अतृप्ति युंटागिदॆयॆंबुदन्नु तिळिदवनागि, अदरिंद प्रसन्ननागि, इंतह श्रद्धॆयुळ्ळवनिगॆ हॆच्चिन उपदेशवु सार्थकवॆंदु भाविसिदवनागि, तन्न विभूतियन्नु समग्रवागि उपदेशिसुवदू आतनु अदन्नॆल्ला केळि तिळियुवदू ऎरडू असाध्यवॆंदुयोचिसि विभूतिगळल्लि कॆलवु महत्तादवुगळु यावुवॆंबुदन्नु तिळिसुत्तारॆ हे कुरु श्रेष्ठ-कुरुकुलदल्लि श्रेष्ठ नाद अर्जुनने, मदीया-नन्न संबंधवाद संबंधवु हेगॆंदरॆ, शरीरात्मभावदिंद, नन्न संबंधवाद ननगॆ अपृथक्सिद्द विशेषणगळाद, कल्याणीर्विभू:-शुभकरगळाद विभूतिगळन्नु, प्राधान्यतः- मुख्यवादवुगळु यावुवो अवु, ते अनसूयवागि, श्रद्धाळुवागि, इन्नू हॆच्चागि तिळियबेकॆंब आसक्तियुळ्ळ निनगॆ, कथयिष्यामि-निन्न अपेक्षानुगुण
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"1
+
+O best of Kurus, I will tell you of the auspicious objects of My will to rule, taking into consideration their importance
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Yes will tell you, Arjuna My splendorous manifestations that are prominent, in broad detail. There is no limit to My magnitude I am the supersoul Arjuna, seated in the hearts of all beings; I alone am the beginning, the middle and the end of all beings
 </details>
 </details>
 
@@ -123,6 +142,11 @@ The term 'Pradhanya' connotes pre-eminence. For it will be said, 'Know Me to be 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वॆंब प्रयोगदिंद, उत्कर्ष विवक्षितः-उत्कृष्टतॆयन्नु हेळुव अभिप्रायवु. अदन्नु हेगॆ हेळुत्तीरि ऎंदरॆ अदक्कॆ साधकवागि प्रमाणवन्नु उदाहरिसुत्तारॆ. (१) पुरोधसां च मुख्यं मां” “पुरोहितरुगळल्लि मुख्यनागि ऎंदरॆ उत्कृष्टनाद बृहस्पति ऎंदु नन्नन्नु तिळि” इल्लि प्रधान शब्दद हागॆ मुख्य शब्दवू उत्कृष्टतॆयिंद मुख्यत्ववन्नु सूचिसुत्तदॆ. हागॆ बृहस्पति शब्ददल्लि बृहत् शब्दवू, पतिशब्दवू सह, उत्कृष्टतॆयन्ने बोधिसुत्तवॆ. “ इति हि वक्ष्यते ” हीगल्लवे मुंदॆ हेळल्पडुत्तदॆ. इदरिंद उत्कृष्टवादुवुगळन्ने श्री कृष्णनु बोधिसुत्तानॆंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O kurushreshta, I shall speak about the main Vibhoothis - it will be mentioned later that 'know Me as the chief among priests'.
 </details>
 </details>
 
@@ -231,6 +255,24 @@ Bhagavan being pleased with Arjuna as he wanted to know more addresses him menti
 
 सिरुवुदरिंद, विभूतित्ववॆंदरॆ सर्वभूतगळ नियमनवॆंदे अर्थवॆंब भाववु. आदरॆ हिंदॆ ७ने श्लोकदल्लि विभूति शब्दक्कॆ अर्थमाडिदुदक्कू इदक्कू एनादरू व्यत्यास उंटो ? ऎंदरॆ ऎरडर तात्पर्यवू ऒंदे ऎंदु तिळिसुत्तारॆ. तथा- हागॆये, तत्र.आ संदर्भदल्लि, योगशब्द निर्दिष्टं - योगशब्ददिंद हेळल्पट्ट स्पष्टत्यादिक - सृष्टि माडुवुदे मॊदलादुवन्नू, विभूति शब्ददिंद निर्दि स्वं हेळल्पट्ट, तत्रवर ०च - अवुगळ नियमन, इति हि उक्तं ऎंदल्लवॆ इल्लि हेळिदुदु ; इष्टे अल्लवु, हिंदॆ ८ नॆय श्लोकदल्लू ई तात्सरवे बोधि सल्पट्टिरुत्तदॆंदु हेळुत्तारॆ. पुनश्च- पुनः “अहं सस्य प्रभवः” ऎंब श्लोकदल्लि “ नानु सर्वसृष्टिगू कारणनु, नन्निंदले आ सृष्टिसल्पट्टिदुदॆल्ला प्रवरिसुत्तवॆ, हीगीग तिळिदवरागि संडितराद ज्ञानिगळु, ध्यानक्कॆ योग्यवाद मनोभावगळिंद सेरिदवरागि उपासिसुत्तारॆ” इति ऎंदु हेळल्पट्टिरुत्तदॆ. हीगॆ इवॆरडु श्लोकगळन्नु श्री यतिवररु इल्लि उदाहरिसिरुवुदु श्री कृष्ण भगर्वारवर अभिप्रायानुसारवागि, ७ नॆय श्लोकदल्लि हेळिद योगं विभूतिंच ऎंब पदगळ तात्सरवन्ने, अहं सत्व प्रभवः ऎंबल्लि अनुवाद माडिरुव अर्थवन्ने अनुसरिसि, योग शब्दक्कॆ इष्टादिकं ऎंब भाष्य वन्नू, मत्तस्सत्वं प्रवरते ऎंबल्लि तोरिबरुव अर्थवन्ने अनुसरिसि विभूति शब्दक्कॆ आतनिंद प्रवरत्वं ऎंदु भाष्यवन्नू दयपालिसिरुत्तारॆ. हिंदॆ ७ नॆय श्लोकदल्लि एतां विभूतिं योगं च ऎंबल्लि विभूतिं ऎंबुदक्कॆ ऐश्वरं ऎंदु हेळि, अदु ऎंताद्दॆंदरॆ सत्वस्य मदायत्त स्थिति प्रवृत्ति रूपा॰ विभूतिं ऎंदु इल्लिनहागॆये अल्लियू व्याख्यानवु. आदरॆ योग शब्दक्कॆ आग हेय प्रत्यनीक कल्याणगुणरूपं योगं च ऎंदु हेळि, इल्लि स्पष्टत्यादि योग ऎंदु भाष्य बरॆदिरुवुदु सरिये ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By the word, 'pradhanya' (importance), eminence is intended to be indicated For it will be stated, " (Know) Me as the chief among family priests" (X 24) I shall speak of some of the objects of My rule which are eminert in the world It is not possible to speak of or listen to (them) in detail, because of their being endless The quality of being a vibhuti 18 the same as being under control 505 because of the expository statement, "Whoever knows truly this sovereign power and associa- tion (with auspicious qualities) which characterise Me" (X 7), after stating that various kinds of mental dispositions like intelligence, etc, of all beings arise only from Me
+
+Accordingly, it has been stated, there506 that being the creator, etc, 18 indicated by the word, yoga', and that being their impeller 18 indicated by the word, 'vrbhuts' Again (it has been taught) "I am the source of everything everything proceeds from Me-
+
+thinking thus, the men of wisdom worship Me, with the (appropriate) mental state (of devotion)" (X 8)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Vibhootis are too vast to be covered in detail.
+
+'Vibhootithvaa' means being controlled by the Lord (also termed 'niyaamya') - for the mental disposition of all creatures emanate from Me.
+
+'Yoga' connotes 'creation' and its getting actuated is conveyed by 'Vibhoothi'.
+</details>
 </details>
 
 
@@ -257,6 +299,21 @@ Again it is stated: 'I am the origin of all; from me proceed everything; thinkin
 विभूतित्व इवुगळिंद युक्तनाद परिपूर्ण परब्रह्मनॆंब ज्ञान विरबेकॆंबुदु मुख्याशयवु; हीगॆ गीतॆयल्लि विशिष्टाद्वतभाववे बोधितवे विना, निर्गुणत्ववन्नागलि विभूतियाद जगत्तिन मिथ्यात्ववन्नागलि ऎल्लियू बो धिसिल्लवु. हीगॆ ऎरडु श्लोकक्कू ऐककंठदिंद हागॆ अर्थमाडिरुवदेनो युक्तवॆंदु भाविसोण. इन्नु यारादरू ज्ञानिगळु विभूतिशब्दक्कॆ हागॆ अर्थ माडिरुत्तारॆये ? नियमनवागलि, नियाम्यवर्गवॆंदागलि विभूतिशब्दक्कॆ रूढियल्लुंटो? ऎंदु केळिदरॆ, श्री व्यासर तंदॆगळाद श्री पराशररू हागॆये प्रयोगिसिरुत्तारॆ.
 
 (१) ब्रह्मा दक्षादयः कालस्तथैवाखिलजनवः । विभूतयो हरेरेता जगतसृष्टि हेतवः ॥ विष्णु र्मनादयः काल स्सत्वभूतानि च द्विज । स्थिते र्निमित्रभूतस्य विषरेताविभूतयः। रुद्रः कालान्त काद्याक्ष समस्ताव जंतवः । चतुर्था प्रलयाय्कता जनार्दन विभूतयः॥ सृष्टि स्थिति लयगळिगॆ कारणभूतगळाद विभूतिगळु इल्लि हेळल्पट्टवु. आदरॆ इल्लि विष्णुवू कूड विभूतियु हेगॆ ऎंब संशयवु बाधिसबहुदु, श्रीवरवर मुनीश्वररु इदक्कॆ समाधानवागि, विष्णु शब्ददिंद विष्णुविन अवताररूप दिव्य मच्चळविग्रहवन्नु विभूतित्तेन परिगणनॆयॆंदु उपदेशिसिरुत्तारॆ. आदुदरिंद विभूतिशब्दक्कॆ नियाम्य वर्ग मत्तु प्रवरत्व ऎंबर्थगळु रूढियल्लू सह उंटॆंबुदु एर्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) clearly declares in regard to this that the gover- nance of all beings through impelling (their activities) 18 by remaining their Self and that being the creator, protector and destroyer of everything is indicated by the word, 'yoga'
+
+**Notes:**  
+507. The sense in which all things animate and inanimate are conceived of as the body of the Lord is defined under 8 B. (II 1. 9) "That substance which, in regard to all things as can be accomplished by it, is completely (and always) capable of being controlled and supported by an intelligent soul and which has its essential nature solely subservient unto the glory of that (individual soul)-that (substance) is the body of that (intelligent soul)" See 8 B II. Note 789 for an explanation of this definition.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The wise worship Me thinking that I am the origin of the entire Universe; everything emanates from Me!
+
+The Lord avers that being seated as their self He rules from within and that Yoga connotes creation, sustentation and dissolution of everything (19).
 </details>
 </details>
 </details>

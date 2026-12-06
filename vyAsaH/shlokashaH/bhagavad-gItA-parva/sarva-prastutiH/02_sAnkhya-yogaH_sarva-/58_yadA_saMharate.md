@@ -135,6 +135,22 @@ The last stage is वशीकारसंज्ञा – In this state the ent
 
 ३. मूरनॆय अवस्थॆयल्लि, दोषशेषवू पक्ववादरू, अनादियागि विष यानुभव माडिद वासना मात्र जीवात्मनन्ननुभविसुव ज्ञानवन्नु बाधिसलु यत्निसबहुदु. आ संधर्भदल्लि निरतिशयानंद स्वरूपनाद आत्मनन्नु, ईतनि गुंटागिरुव ज्ञानवु प्रीतिसुवहागॆ माडुत्तदॆ, हेगॆंदरॆ पुरुषनन्नु द्वेषिसुव युवतिगॆ, पुरुषनन्नु पुनः पुनः नोडुवदरिंद पुरुषनल्लि अनुरागवु हुट्टुव हागॆ, ई ज्ञाननिष्यन ज्ञानवु आत्मनन्नु प्रीतिसलु अपेक्षिसुत्तदॆ. हीगॆ माडुत्ता क्रमवागि इरुव वासना शेषवन्नु बेरु सहित कित्तु हाकुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+58. When he withdraws the senses everywhere from the objects of the senses, even as a tortoise withdraws sts (protruding) limbs, then has understanding is firmly established
+
+He who withdraws well the senses everywhere from the objects of the senses, just when the senses attempt to cont wet the objects of the senses-in the way in which a tortoise (withdraws its protruding) limbs and fixes his mind on the self, he too is of steady understanding 84
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When one is able to withdraw his senses from sense objects on every side just like a tortoise draws its limbs within the shell, then his wisdom is firmly set.
+
+The Lord goes to mention the subsequent lower state.
+
+When one is able to draw back senses when they come in contact with sense objects just like a tortoise drawing its limbs, and can fix his mind on the self, he also is of firm wisdom.
+</details>
 </details>
 
 एवं चतुर्विधा ज्ञान-निष्ठा पूर्व-पूर्वोत्तरोत्तर-निष्पाद्या इति प्रतिपादितम्।  
@@ -153,6 +169,19 @@ Thus there are four stages of devotion to knowledge, each stage being perfected 
 ४. नाल्कनॆय अवस्थॆयल्लि हीगॆ ऎल्ला वासनॆयु कळॆदु होगुवदरिंद परम वैराग्यवु प्राप्तवागुत्तदॆ. इदक्कॆ वशिकार संज्ञावस्थॆयॆंदु हॆसरु. ज्ञान निष्ठॆय पराकाष्ठादरॆयु, इदु योगवॆंब आत्मावलोकनवन्नु साधिसुत्तदॆ. ई अवलोकनवु परंपरॆयागि निरतिशय पुरुषार्थ भूत मोक्षक्कॆ कारणभूतवादु दागुत्तदॆ. इदरल्लि जीवात्मसाक्षात्कारवे परमानंद रूपवागि, ऎल्लादरल्ल अत्यंत विरक्तियुंटागि विषयगळ मध्यॆ तानु इद्देनॆंब स्मृतिये इल्ल दीन: हागॆ आगुत्तदॆ. अथवा इन्नॊंदु विधवागियू मेलिन नाल्कु अवस्थॆगळुंटॆंदु हेळबहुदु, हेगॆंदरॆ :- मॊदलिन अवस्थॆयल्लि कामगळल्लि रागवु तुंबा प्रचुरवागिद्दरू अवु गळन्नु निग्रहिसोणवु, ऎरडनॆय अवस्थॆयल्लि सण्णलेशदिंद विषयानुभवविद्दरू अवुगळल्लि तुंबा स्नेहविल्लदिरोणवु, मूरनॆय अवस्थॆयल्लि कामगळु हागॆ तोरिबंदरू अवुगळल्लि निस्स॰गतॆयु, नाल्कनॆय अवस्थॆयल्लि कामगळ ज्ञानवे इल्लदिरुव परम वैराग्यावस्थॆयु. इवुगळल्लि ३ नॆय मत्तु ४ नॆ अवस्थॆगळल्ले वैराग्रवु उत्पन्नवागि मनस्सु आत्मस्वरूपद ध्यान साक्षात्कारगळुंटागुवदरिंद अंतह अधिकारिगळ मुंदॆ ६९ नॆय मत्तु ७० नॆय श्लोकगळल्लि श्लाघिसल्पट्टरु त्तारॆ. हीगॆ नाल्कु अनसॆगळिंद ज्ञानयोग निष्ठन उत्कृष्ट स्वरूपवु अर्जु ननिगॆ स्थितप्रज्ञस्य काभाषा ऎंब प्रश्नॆगॆ उत्तरवागि हेळल्पट्टितु. क भाषा- आतनिगॆ स्थित प ज्ञनॆंब व्यवहारवु एकॆ ऎंबुदक्कॆ ४ नॆ न पराकाष्ठा दॆशॆ माद ४ नॆ ५५ नॆ : श्लोकवु उत्तरवु. हागॆये मिक्क मूरु पश्नॆगळिगू इदरल्ले उत्त रवु दॊरॆ मुत्तदॆ. किं प्रभाषेत ऎंब प्रश्नॆगॆ आत्मनेनात्मनातुष्ट ऎंबु दरिंद उत्तरवु दॊरॆयुत्तदॆ; निरतिश नानंदस्वरूपनाद जीवात्मनल्लि तुष्टना दुदरिंद “आश्चर्यद वृदति” (गी, २, २९.) ऎंदु हिंदॆ हेळिरुवहागॆ, आत्म स्वरूपवु अत्यश्चरवादुदॆंदु हेळुवरु. किमासीत ऎंबुदक्कू आत्मवा तनातुष्ट ऎंबल्ले उत्तरवु लभिसुत्तदॆ; आत्मानुसंधानवे अदक्कॆ उत्तरवु ; आ आत्मस्वरूप साक्षात्करणक्कॆ बेकाद स वृत्तियिंद प्रजेतकिं ऎंबुदक्कॆ उत्तरवू सिक्कुत्तदॆ, ५६, ५७, ५२नॆय श्लोकगळादरो आ तिरज्ञन पूर्व पूर्वावस्थॆग इन्नु बोधिसुत्तवॆयॆंदु भाविसतक्कद्दागिरुत्तदॆ. कॆलवरु ई मेलॆ हेळिरुव
 
 नाल्कु अवस्थॆगळू यतियन्नु कुरितु हेळिदवु ऎंदु हेळुत्तारॆ इदक्कॆ आधार वेनो तिळियलिल्लवु; ऎल्ला आश्रमिगळिगू इवु अन्वयिसुवहागॆ तोरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus (these) four kinds of devotion to knowledge are to be under- stood as (so many stages), each succeeding stage giving rise to the stage mentioned previous to it 85 Now He (Sri Krsna) speaks of the difficulty of attaining firm devotion to knowledge and of the means of attaining it
+
+**Notes:**  
+84 The initial stage, yatamana, is one of effort at turning the senses inwards 85 The four stages set out above also answer the four questions asked by Arjuna about the sage of steady understanding He is such that his sole delight is in self realisation, he speaks only about the self, his sitting is intended only for meditation on the self, and if he moves about, that also 18 only to subserve self-realisation (T() Save through
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus these are the 'four stages of devotion to knowledge' each one leading to higher stage of perfection (58).
 </details>
 </details>
 </details>

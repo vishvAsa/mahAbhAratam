@@ -116,6 +116,22 @@ Hiranyakashipu by letting venomous snakes towards him and when they were biting 
 
 सल्वा मनोगर्ता कार्मा - समस्त मनस्सिगॆ उंटागबहुदाद कामग ळन्नू, यदा - यावाग, प्रकर्षण जहाति - सवासनवागि पुनः अच्चुरिसद हागॆ बिट्टु बिडुत्तानो, तदा - आग, आयं - ईतनु, स्थितप्रज्ञ इत्यु च्यते - संपूर्ण स्थितप्रज्ञनॆंदु हेळल्पडुवनु; ज्ञाननिष्ठा कायम् - ज्ञान योगद सर्वोत्कृष्टवाद अवस्थॆयु इदु. इल्लि सर्व शब्द विद्दरू आत्मवति रिर्क्ता र्सा मनोगर्ता ऎंदु सचार्थवन्नु प्रकरणानुगुणवागि माडिरुत्तारॆ. सर्व मनोगत कामगळल्लि आत्म ध्यानवू सेरिदुदरिंद, अदन्नू त्यजिसुवनॆंदु अर्थमाडिदरॆ प्रकरणविरुद्धवागुवदरिंद, आत्मव्यतिरिर्क्ता ऎंब प्रयोगवु. हीगॆये शास्त्रगळल्लि अनेक कडॆगळल्लि सर्व शब्दक्कॆ कॆलवन्नु व्याव रिसि सज्जु चितार्थवन्नु प्रकरणानुगुणवागि हेळबेकागि बरुत्तदॆ. इदे ग्रंथ दल्ले सर्वधर्रापरित्यज्य ऎंबल्लियू कॆलवन्नु व्यावर्तिसि प्रकरणानुगुणवागि अर्थमाडबेकागि बरुत्तदॆ. इदक्कॆ दृष्टानवागि उपन्यासकरू सभाध्यक्षरू कार्यदर्शिगळू बंदिरुवदरिंद सर्वरू ऒळगॆ दयमाडिसबेकु ऎंदरॆ आ सत्व शब्दक्कॆ उपन्यासकरन्नू सभाध्यक्षरन्नू कार्यदर्शिगळन्नू व्यावर्तिसि अर्थहेळ बेकादुदु प्रकरणदिंद सिद्धवु. हागॆये इल्लियूऎंदु भाविसतक्कद्दु. आत्म न्यवात्मना तुष्ट - जीवात्मन विषयदल्ले मनस्सिनिंद संतोषगॊंडवनागि सर्त्वा कार्मा यदाप्रजहाति ऎंदु अन्वयिसिदरॆ स्वतः आत्मव्यतिरिक्त ऎंब भिप्रायवु व्यक्तपडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+55 When one completely gives up all the desires which have affected his mind, 0 Arjuna (Partha), and becomes pleased in himself with himself then he is said to be of steady understanding
+
+When one becomes pleased in lumself with aimself, that is, with his mind resting solely on the self withan himself and in consequence of this pleasure gives up entirely all the other desires which have affected his mind then he is spoken of as a man of steady under- standing This is the climax of firm devotion to knowledge (ie, jñāna- yoga) 81
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: When a man thoroughly renounces all the desires of the mind, O Arjuna, and when he is satisfied himself with him- self, then he is said to be of firm wisdom.
+
+Now descirbed is his conduct, from which can be inferred his nature - 'Aathmanyevaathmana' - when his mind depends on the self within himself, (i.e. he is satisfied in himself with himself), and arising out of that contentment drives away all the desires of the mind, which 'are different from the state of the mind, then this man is said to be sthithaprajna or man of firm wisdom'.
+</details>
 </details>
 
 ज्ञान-निष्ठा-काष्ठेयम्।  
@@ -137,6 +153,11 @@ This is the highest form of devotion of knowledge.
 
 इति। ऐहिकामुष्मिक-सकल-फल-विमुखस्य यस् तेषु फलेषु सवासन-राग-त्यागः, सा वशीकरण-सञ्ज्ञेत्य् उच्यत इत्यर्थः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is the highest state of jnaana nishte - devotion to knowledge (55).
+</details>
 </details>
 
 अनन्तरं ज्ञान-निष्ठस्य ततो ऽर्वाचीनादूर-विप्रकृष्टावस्था उच्यते --  
@@ -151,6 +172,11 @@ Then, the lower state, not far below it, of one established in firm wisdom, is d
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मनस्सन्नु जीवात्म स्वरूपानुसंधानदल्लिडुववनु इतर सर्व ऐहिकगळल्लि संपूर्णवागि ज्ञानविल्लदिरुव इंतह पराकाष्ठादॆशॆयु साध्यवो ऎंदरॆ श्री देशिकरवरु प्रह्लादन परमानंद दॆशॆयन्नु दृष्टांतवागि उदाहरिसिरुत्तारॆ “नविवेदात्मनो गात्रं तत्त्याह्लादसंस्थितः” (वि. पु. १ १९. ३९) कृष्णनल्ले मनस्सन्निट्टु अंतह ध्यानदिंद परमानंदवन्नु हॊंदिद वनादुदरिंद, सर्पगळु देहवन्नु कच्चिदरू तिळियदे होदनॆंदु हेळल्प ट्टिरुत्तदॆ. ॥५॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then, the state next below that of one established in knowledge and not far separated from it, is spoken of
 </details>
 </details>
 </details>

@@ -80,6 +80,18 @@ When the quality of satva is high (means suppressing rajas and tamas),
 
 योगवु, (२) आत्म निक्षेपरूपवाद भरन्यासवु. इवुगळल्लि गीतॆयल्लि मुख्यवागि हेळिरुवदु भक्तियोगवु, इदु एतक्कॆंदरॆ, गांडीववन्नु बिसाडिद अर्जुनन कैयल्लि गांडीववन्नु तॆगॆदुकॊंडु युद्ध माडिसुवदक्कॆ अनुकूलवाद कर्म योगवु ई भक्तियोगक्कॆ अण्ण वादुदरिंद ई भक्तियोगवे मुख्यवागि हेळल्प ट्टितु. ११नॆ अध्यायद ५३-५४नॆय श्लोकगळिंद इदु सुस्पष्टवु. मत्तु ९,२२ रल्ल १८, ६५रल्लू सह उपपादितवु. हागॆये भरन्यासवू सह कॆलवु स्थळगळल्लि प्रा संगिकवागि हेळल्पट्टिरुत्तदॆ. हिंदॆ प्राप्तस्थळगळल्लि सूचिसिरुवॆवु. अर्जुनने ऎरडु सल अंतह प्रपत्तियन्नु अनुष्ठिसिरुत्तानॆ. आदरॆ मोक्षक्कागि माडलिल्लवु. गि इतर फलगळिगागि माडिरुत्तानॆ. २, ७, मत्तु ११. ५३. ५४नॆय शोक गळन्नु नोडि.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 However, if the embodied self meets with dissolution when the sattva is dominant, then it reaches the stainless groups of those who know the highest
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** If the embodied self meets with dis- solution when Sattva predominates, he attains the pure higher worlds of the great sages.
+
+When Sattva is predominant, if the embodied self dies, It reaches higher regions conducive to knowledge - that means he will be reborn in such families which have the knowledge of self and performing good acts he acquires the knowledge of self (14).
+</details>
 </details>
 
 सत्त्वे प्रवृद्धे **तु** मृत आत्म-विदां कुलेषु जनित्वा  
@@ -111,6 +123,14 @@ Through the grace of Bhagavan such a one would get the ultimate benefit is the b
 अर्जुननु अर्जुननु भक्तियोगद दुस्तरत्वदिंद शोकिसलागि, मोक्ष क्कागि कूड माडबहुदॆंबुदु “सत्वर्धा” ऎंब गीता १८. ६६ नॆय श्लोकगळल्लि बहु स्वारस्यवागि सूचितवु. अल्लि विस्तरवागि सूचिसुवॆवु. अदू अल्लदॆ ७-१४ रल्लि “मामेव ये प्रपद्यने माया मेतां तरते” ऎंबल्लि सुस्पष्टवु. मुंदॆ श्लोकतात्पर्यवन्नु हेळुत्तारॆ. स निवृतु - सत्वगुणवादरो वृद्धि हॊंदलागि, मृतः - अंतह स्थितियल्लि देह वियोगवन्नु हॊंदिदवनु, आत्मविदां कुलेषु जीवात्मस्वरूपद याथा त्म ज्ञानवुळ्ळवर समूहदल्लि, जनिता - हुट्टिदवनागि, आत्मयाथात्मज्ञा साधनेषु - आत्म याथात्मज्ञानवन्नु संपादिसिकॊडुव ऎंदरॆ अदक्कॆ कारण भूतवाद, पुण्य करसु - पुण्य कर्मगळल्लि {(भगवद्भागवताराधन रूपगळाद पुण्य कर्मगळल्लि, अधिकरोति - अधिकारवन्नु हॊंदुवनु ऎंदरॆ अनुष्ठानवुळ्ळ वनागुवनु, इत्युं भवति ऎंदु हेळिदंतायितु, ऎंब तात्पर्यवु, सत्य
 
 कवुळ्ळ साधुगळ मध्यॆ इद्दरॆ ईतनिगॆ उपायानुष्ठान द्वारा मोक्ष प्राप्ति युंटागुत्तदॆंबुदरल्लि संदेह विल्लवॆंब तात्परवु. आत्म याथात्म ज्ञान प्राप्तिगॆ ईतनु सुकृतगळन्नु माडिरबेकॆंदु तिळिसुवदक्कागि पुण्यकरसु अधिक रोति ऎंब भाष्यवु. यावाग सुकृतियादनो आवाग विष्णुविन कटाक्षवू, साति कर आभिमुख्यवू, तन्मूलक आचार प्राप्तियू, आ आचारानुग्रहदिंद उप्प यानुष्ठान सिद्धियू, ऎल्लवू लभिसुत्तवॆ ऎंब अभिप्रायदिंद उत्तमविदां लोर्का प्रतिपद्यते ऎंबुदक्कॆ आत्मयाथात्मज्ञान साधनेषु पुण्यकरसु अधिकरोति ऎंदु तात्प ल्यार्थवन्नु सूचिसुत्तारॆ-यावाग सुकृतियादनो आग ऎल्लवू भगवंतन कटाक्ष मूलक सिद्धिसुत्तवॆ ऎंब तात्सरवू सूचितवु. इदरिंद रजोगुण तमोगुण विवृद्धियिरुववरिगॆ इंतह सुकृतवु इल्लवॆंबुदू सह बोधितवु. ॥ १४ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+When the sattva has become dominant, then while the sativa con- tinues to be dominant, if the embodied self meets with dissolution, that is, with death, it reaches the stainless lokas718 of those who know the highest. that is, it attains the groups of those who know the truth about the self and who are free from ignorance What is said amounts to this. One who has died when the sattva is dominant 18 born in the families of those who know the self and becomes qualified for performing those auspicious works which are the means for attain- ing the knowledge of the truth about the self
+
+**Notes:**  
+718. Sri Sankara interprets "attains the worlds of those who know the mahat and other principles ".
 </details>
 </details>
 </details>

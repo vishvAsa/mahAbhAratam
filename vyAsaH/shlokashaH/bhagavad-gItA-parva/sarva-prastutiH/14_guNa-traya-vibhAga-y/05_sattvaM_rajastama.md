@@ -115,6 +115,24 @@ Then some karmas would yield their fruits and come to an end. When the karmas re
 
 पाधिना - क्षेत्रदल्लिरुव उपाधि मूलकवागिये, निबद्ध॰त्यरः - इव नन्नु ई त्रिगुणगळु बंधिसुत्तवॆ ऎंब तात्सरवु. ई क्षेत्रोपाधियु तप्पि होदरॆ, पुनर्जन्मवू संसार बंधवू, इल्लवु ऎंब भाववु. ई सत्वरजस्तमो गुणगळु प्रकृतियागिरुव अवस्थॆयल्लि अव्यक्तगळॆंदू, महदादि विकारगळुंटागि पंच भूत एकादशेंद्रियगळागि परिणमिसि देहरूपवन्नु हॊंदिदाग प्रकृतिय धरगळु व्यक्तवागुत्तदॆंदु हेळिरुत्तारॆ. इदु मूलदल्लि ऎल्लि तोरिबरुत्तदॆ ऎंदरॆ प्रकृति संभ्रवाक ऎंदु हेळि, देहे देहिनं ऎंदु प्रयोगिसिरुवदरिंद, प्रकृतियु देह रूपदल्लि परिणतवादाग व्यक्तवॆंबुदु सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 Sattva, rayas and tamas are the gunas which spring from the prakrts They bind in the body, O mighty-armed (Arjuna), the body- owning self, which (in essence) is immutable
+
+Sattva, rayas and tamas are the three gunas of the prakrts arising from its essential nature and are particular manifestations of its
+
+traits. They are to be ascertained only through such (of their) effects as (mental) illumination. They are not apparent in the causal state, but are apparent in the modifications beginning with the mahat They bind this body-owing self, which is associated with bodies such as those of gods, men, and others made up of the modifications of the prakrts beginning with the mahat and ending with the elements, which is immutable, that is, which is not in itself liable for association with the gunas; and which resides in the body. The meaning is that they bind it through the adventitious condition of its residing in the body 708
+
+He (Sri Krepa) speaks of the distinguishing characheristics of the sattva, the rajas and the tamas and their modes of binding (the self)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Prakriti consists of three modes viz. Sattva, Rajas and Tamas. These three Gunas born of Nature tie down the imperishable soul to the body.
+
+He goes on to teach that the cause of extending births as devas etc., at the start of a cycle of creation is their union with Prakriti as per their Karmas.
+</details>
 </details>
 
 प्रकाशादि-कार्यैक-निरूपणीयाः
@@ -241,6 +259,20 @@ For the Atman who is ज्ञानस्वरूपि of the nature of consc
 आदुदरिंदले प्रकृत्यवस्थायां अनुद्योताः ऎंदू, महदादिषु उद्यो ताः ऎंदू, व्याख्यानवु, निबद्ध॰ति - कट्टुत्तवॆ ऎंब प्रयोगवु, प्रकृतियु मायावागि मिथ्यारूपवादुदु ऎंबवादक्कॆ विरुद्धवादुदु. ऒब्ब साधुमनुष्य नन्नु कळ्ळरु हग्गदिंद कट्टिदहागॆ, सत्यवाद प्रकृतियु ई आत्मनन्नु बंधिसुत्तदॆ बंधिसिरुवदु सुळ्ळादरॆ, बिडिसिकॊळ्ळुवदॆंदरेनु ? ई सळ्ळाद बंधद विमोचनॆ गागि श्री कृष्ण भगर्वारवरु इंतह कष्ट, साध्यवाद उपायवाद भक्तियोग वन्नु एकॆ उपदेशिसबेकु ? नमगादरो बंधवु निश्चयवु. ऒळ्ळॆ नूलु हग्ग दिंद बिगुवागि कट्टिद हागॆ बंधवु. बंधवु मिथ्यारूपवागिद्दरॆ ऎल्ला बंध गळू ऒंदे विधवागिरुत्तिद्दवु. मुंदॆ मूरु श्लोकगळ मूलक सत्वरजस्तमो गुणगळ बंधगळल्लि वैलक्षण्यवन्नु हेळुत्तारॆ. इवॆल्ला मायावादक्कॆ अनुकूल विल्लवु, गीतॆयल्लि निर्गुणवादक्कू मिथ्यावादक्कू जीवपरमात्म क्यवादक्कू ऎल्लियू अनुकूलविल्लवॆंदे प्राप्त स्थळगळल्लि तोरिसिरुत्तेवॆ. इंतह प्रबल बंधद विमोचनॆगॆ प्रबलोपायवे बेकु ; आदुदरिंद साद्योपाया नुष्ठानगळाद भक्ति प्रपत्ति मार्गगळिंदले मोक्षवॆंबुदू वाक्य जन्यज्ञानमात्र दिंदल्लवॆंबुदू नमगॆ समंजसवु. अदैतसिद्दानक्कादरो, प्रकृति संभवा ऎंदरॆ भगवन्माया संभवा ऎंदर्थमाडि, निबद्ध॰ति इव ऎंदु मूल दल्लिल्लद इव शब्दवन्नु अध्याहार माडिकॊंडु अर्थ माडलु कष्ट पट्टिरुत्तारॆ. माया शब्दक्कू सह अवरु हेळुव अर्थवल्लवु. श्रुतियल्लि माया शब्दक्कॆ मायांतु प्रकृतिं निद्दि ऎंदु द्रव्य परवागिये अर्थमाडल्पट्टिरुत्तदॆ.
 
 ई आत्मनन्नु अव्ययं ऎंदु स्वरूपपरिणामविल्लद ज्योतिषां ज्योतिः ऎंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. इंतह परिशुद्धनिगॆ विकार उंटागि गुणगळिंद बंध हेगॆ ? ऎंदरॆ, देहिनं ऎंदु अदक्कागिये हेळल्पट्टितु, देहदिंदले स्वभावपरिणामरूपवाद ज्ञानतिरोधान उंटागिदॆ, बहु प्रकाशवुळ्ळ अमोघ वज्रवु कॆसरिनल्लि बिद्दरॆ अदर प्रकाशक्कॆ हेगॆ कुंदकवो, हागॆये ई आत्मनु देह वॆंब गुंडियल्लि बिद्दिरुवदरिंद आतन धरभूतज्ञानक्कॆ तिरोधानवु. देहवु बिट्टु होगि बंधवन्नु तप्पिसिकॊंडरॆ, वज्रद कॆसरन्नु होगलाडिसिदरॆ, अदु प्रकाशिसुव हागॆ, ई जीवात्मनु प्रकृति वियुक्त दॆशॆयल्लि निरतिशय तेज स्सन्नु हॊंदुत्तानॆ. आदुदरिंद अव्ययं - ऎंदरॆ ज्ञानसंचक्कॆ अनर्ह नॆंब भावनॆयिंद, स्वतः गुणसंबंधानर्हं ऎंदु व्याख्यानवन्नु माडिरु तारॆ. देहे वर्तमानं निबद्ध॰ति ऎंदु हेळिरुवदरिंद देहदिंदिरुव वरॆगू ई बंधवु जन्मजन्मगळिगू तप्पिद्दल्लवॆंदू, देहवु बिट्टु होगुवहागॆ माडिकॊंडु, पुनर्जन्मविल्लदहागॆ, साद्योपायानुष्ठानवाद भक्तियोगादि गळिंद माडिकॊंडरॆ, आग बंधविल्लवॆंबुदू सूचितवु. निबद्धंतीव ऎंदु अर्थमाडुववरिगॆ बंधवु मिथ्यावादुदरिंद, यावागलू मोक्षवे.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+702. Sativa, rajas and tamas are conceived in the Sankhys and the Vedanta as respectively the constituent elements and attributes of the prakrsts or material Nature. Satten makes for a steady and balanced condition of matter Rajas stimulates energetic and constructive activity. Tamas is responsible for inertia and disintegration. It is thought that the universe has evolved from undifferen- tiated primordial matter through the interplay of the gunas Owing to a belief in a close correspondence between physical constitution and moral tempers. ment, it is also thought that the three gunas stand for distinctive moral attributes And it is these moral traits that Sri Krepa now proceeds to discuss Thus, though the gunas are material, they have psychological and moral aspects and effects. To quote Professor M Rangacharya: "In Sanskrit metaphysics, the concept of matter is given a more extended significance than is warranted by our common usage. It is held that the field of matter includes much that we are apt to look on as psychological In fact, experience in this world is conceived to be due largely to the association of the soul with matter, and hence much of our thinking and feeling in this life is held to be material "(L G III, p 100) According to Sri Sankara, sattva, rayas and tamas are called gunas, not because they are qualities or attributes, but because the Sankhyas have chosen that particular word as a technical term to indicate them He also adds that the individual self is seemingly bound by these gunas, and that on this basis the one Atman is said to be bound.  
+703 TC. points out that this is in reply to Sri Sankara's view that the gunas merely seem to bind The immutability of the self here has special reference to its being free from loss of knowledge on account of its association with the prakrti. Verue 7]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The three gunas, Sattva, Rajas and Tamas which are Prakriti's characteristics can be seen through effects like 'luminosity' and not seen in its unevolved state; they are apparent when Prakriti gets transformed as Mahat etc., and they bind the self present in bodies of devas, men etc (composed of such transformations with Mahat and finishing with five elements).
+
+Binding of self by gunas arises due to limitations of Its living in the body (5).
 </details>
 </details>
 

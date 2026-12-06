@@ -46,6 +46,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 [[२६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 
@@ -65,6 +70,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 एवम् उत्तरत्र विद्वान्, अज्ञानाम् इति शब्दयोर् अपि द्रष्टव्यम्।  
 अत्यन्तानात्म-ज्ञताव्युदासायाकृत्स्न-शब्दः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** As the ignorant perform their duties with attachment, O Arjuna, so should men act without any the wise attachment, seeking manitenance of the world order.
+</details>
 </details>
 
 **कर्मणि सक्ताः** कर्मण्य् अवर्जनीय-सम्बन्धा
@@ -81,6 +91,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 पूर्वोक्तं प्रकृति-सम्बन्धेन कर्मणो ऽवर्जनीयत्वं  
 "सक्ताः" इत्यनेन विवक्षितम् इत्य् अभिप्रायेणाह —  
 कर्मण्य्-अवर्जनीय-सम्बन्धा इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'avidhvaamsaha' meaning those who do not know 'the truth about self' - they are 'yoked' to work inseparably.
 </details>
 </details>
 
@@ -129,6 +144,13 @@ Because of their incomplete knowledge of the self, they are not alified for Jnan
 
 इत्यभिप्रयन् वाक्यार्थम् आह — आत्मनीत्यादिना कुर्याद् इत्यन्तेन।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such ones are not qualified for Jnaana Yoga which is practising knowledge about self.
+
+They are qualified for Karma Yoga and practise it for the vision of the self and similarly the virtuous ones, should practise Karma Yoga, being unattached to work but for the vision of the self.
+</details>
 </details>
 
 
@@ -165,6 +187,13 @@ Because of their incomplete knowledge of the self, they are not alified for Jnan
 <details><summary>आदिदेवानन्दः</summary>
 
 As they should practise Karma Yoga for the vision of the self in the same manner Karma Yoga should be practised by one who is recognised as virtuous, who is unattached to work by reason of the vision of the self, and who wishes that his conduct should give guidance to others in virtuous conduct. In this way he should protect the world from chaos by his example. Such a person, even though alified for Jnana Yoga, should practice Karma Yoga.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The latter, giving guidance to others in virtuous conduct should protect the world from chaos with their example.
+
+They, though fit for Jnaana Yoga, should Practise Karma Yoga (25).
 </details>
 </details>
 </details>

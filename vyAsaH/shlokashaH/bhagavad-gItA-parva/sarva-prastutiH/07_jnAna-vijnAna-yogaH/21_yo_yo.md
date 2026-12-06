@@ -80,6 +80,11 @@ My devotees may like to worship other Gods. Whichever God they want to worship w
 
 तस्याZजानतोपि, ऎंब अभिप्रायवू द्योतितवागुत्तदॆ. ज्योतितवागुत्तदॆ. आग मुंदिन श्लोकदल्लि हेळिरुव मव विहिर्ता ऎंबुदक्कनुगुणवागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 Whichever devotee desires to worship with faith whatever mani- festation (of Mine)-in relation to every such devotee, I make that same farth of his unshakable and firm.
+</details>
 </details>
 
 ता अपि देवता मदीयास् तनवः --
@@ -121,6 +126,18 @@ These divinities too constitute My body as taught in the Sruti text like: 'He wh
 सप्त ध्यायवु
 
 ऎंदु हेगॆ हेळुत्तारो हागॆये नावु अन्यदेवतॆय परमात्म नंदे हेळुत्तेवॆ ऎंदु आक्षेप तंदरॆ, आग अन्यदेवता श्रयण माडिदवरन्नु हृतज्ञान रॆंदु एकॆ श्रीकृष्ण भगर्वारवरु निंदिसिदरु ? अ॰तवरू अन्यदेवतॆ गळू कूड परमात्म भेदवे ऎंब अदैतज्ञानदिंद भाविसुवदरिंद बहु प्राज्ञरल्लवे ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+whom the sun does not
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Whatever demigod (which forms My sharira) a devotee chooses to worship, I make his faith in it steadfast in that very form.
+
+As declared in the texts (e.g. Brih. Up. 3.7.9 says: He who is dwelling in the sun, whom the sun does not know, whose body is the sun) all the divinities constitute My 'sharira'.
 </details>
 </details>
 
@@ -171,6 +188,21 @@ When one garlands another person, the garland is decorating the body of the pers
 * हृतज्ञानाः ” ऎंदु निकृष्ट भावदिंद निंदिसबहुदो ? ऎंदु केळुवॆवु. अदक्कॆ अवरु अनेक ब्रह्मविद्यॆगळाद आदित्यादिगळल्लि ई भाववे उंटल्ला? इदु उत्कृष्ट ज्ञानवल्लवो ? ऎंदरॆ अंतवरन्नु मुंदॆ (९, २४) रल्लि * नतुमामभिजान तप्पेनातवन्तिते ” ऎंदु पुनः निंदिसिरुवदु हेगॆ ? ऎंदु केळुवॆवु. आगलि परमात्मनिगॆ ई अन्यदेवतॆगळु शरीरवॆंबुदेनो ऒप्पोण. शरीरक्कॆ माडिद अर्चनादिगळिंद परमात्मनु प्रीतनागि “ श्रद्धां विदधामि” ऎंदू मुंदिन श्लोकदल्लि “ लभते च ततः कार्मा ” हेळिरुवदु हेगॆ न्यायवु ? ऎंदाक्षेपिसिदरॆ शरीरद मेलॆ हाकिद पुष्प मालिकॆ गळिंद राजन आत्मवु प्रीतवागि मालिकॆयन्नु समर्पिसिदवन कोरिकॆयु हेगॆ नॆरवेरुत्तदो हागॆ ऎंदु भाविसतक्कद्दु. मदीया स्तनव इत्य जानन्न पि- ई अन्यदेवतॆगळॆल्ला नन्न शरीरवॆंदु तिळियदे इद्दरू, यः यः भक्त- याव याव भक्तनु, यां यां - याव याव, मदीयां आदित्यादिकां तनुं - अन्यदेवतॆयाद आदित्यने मॊदलाद नन्न शरीरवन्नु श्रद्धयागित्तु मिच्छति - श्रद्धॆयिंद उपासनॆगॆ अंगवागि पूजॆयन्नु माडलु इच्छिसुत्तानो, तस्य तस्याजान तोपि - हीगॆ तन्न शरीरवॆंदु तिळियदिरुव आ आ अधिकारिगू कूड, मत्त नुविषय्कॆ पाश्रद्दा - नन्न शरीरवाद ई अन्यदेवतॆयन्नु कुरितद्दु
 
 श्रद्धॆयु, इत्यह मनुसंधाय - हीगॆ नानु भाविसिदवनागि, तामेव अंतह श्रद्धॆयन्ने, अचलां ऎंदरॆ निश्चिफ्ट् ० - विघ्नगळॊंदू इल्लद हागॆ स्थिरवादुदागि, अहं विदधामि - नानु माडुवॆ – ई भाष्यदल्लि अन्य देवता भजनवन्नु माडुव ई अधिकारियु, आ अन्यदेवतॆयु भगवंतनिगॆ शरीरवॆंब ज्ञानविल्लदॆ इरुवनॆंदु हेळिरुत्तारॆ; एकॆंदरॆ आ अन्यदेवतॆयु भगवंतनिगॆ तनुवॆंदु उपासनॆयन्नु माडिदुदेयादरॆ प्रतर्दनादि विद्यॆगळल्लिन हागॆ परमापासनॆयॆंदे ऎनिसिकॊळ्ळुत्तदॆ. आदुदरिंदले मदीयास्तनव इत्य जानन्नपि ऎंब प्रयोगवु. (गी, ९. २४) नॆय श्लोकदल्लि “ नतु मा मभिजान तप्पेन ” ऎंबल्लि ई अभिप्रायवु व्यक्तवु, हागॆ आ अधिकारिगॆ तनुतेन ज्ञानविल्लदिद्दरॆ, मूलदल्लि तनु ऎंब शब्दवु अनुपपन्नवल्लवो ? मत्तु निररकवल्लवो ? तनु शब्दक्कॆ बदलागि देवतां ऎंब प्रयोगविरबेका गित्तल्लवे ? ऎंदरॆ सत्येश्वरनाद तानु एतक्कागि, अन्यदेवतॆयन्नु ईतनु आराधिसुवाग, ईतनिगॆ श्रद्धॆयन्नु हॆच्चिसतक्कद्दु ऎंब प्रश्नॆगॆ समाधानवागि तनु ऎंब प्रयोगवु. तन्न शरीरवन्नु आराधिसिदने ऎंदु अदु सरियाद मार्गवल्लदिद्दरू, अभिमानदिंद आतन श्रद्धॆयन्नु अचलां निधधामि ऎंदु हेळिकॊंडरॆंब भाववु. “ मत्तनु विषय्कॆ षा श्रद्धॆत्यह मनुसंधाय ” वॆंबुदरिंद ई मेलिनभिप्रायवु व्यक्तवु. श्रद्धॆयन्नु अचलवागि माडुत्तेनॆ ऎंदरॆ प्रतिबंधकविल्लदॆ फल लाभवुंटागुवहागॆ माडुत्तेनॆंबर्थवु ; अदक्का गिये अचलां ऎंबुदक्कॆ निर्विघं ऎंब व्याख्यानवु. ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+These gods also are My manifestations, as taught in Śrut texts like "He who, dwelling in the sun, know, whose body is the sun" (Brh Up. III. 7. 9) Whichever devotee desires to worship with faith whatever manifestation of Mine, such as the sun, even though not knowing (these gods) to be My mani festations, I consider this faith to relate to My manifestations, even
+
+though he is ignorant of it, and make that same faith of his unshakable and firm, that is, free from interruptions.
+
+**Notes:**  
+360. Tasyaradhanam may be split up as (i) tasya irudhanam' or (ii) tasyah radhanam In the former case, tasya', the genitive singular of the third personal pronoun, is in the masculine gender It cannot refer to' tanu Dera' may be understood as the or 'deva', both of which are feminine In the latter case, the ་ equivalent of those, and the pronoun can refer to it pronoun is feminine, but the word following it is rarely used Sri Sankara explains lasya devalalanvāk ārȧdhanam" But no grammatical notes are given. In the second line of the verso, combining hitin' into the single word, 'Astin', though possible, is disapproved of by Sri Sankara
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If one seeks to worship, say Indra, I make his faith steadfast: despite he not knowing that divinity is also My form, I make his worship obstacle-free (21).
 </details>
 </details>
 </details>

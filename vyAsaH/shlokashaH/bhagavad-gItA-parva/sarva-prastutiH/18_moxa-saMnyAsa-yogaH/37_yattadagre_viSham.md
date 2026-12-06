@@ -110,6 +110,22 @@ The avatarika indicates what is going to be told next. It is going to be told th
 यत्तत् – Such addressing as यत्, तत् indicates it is well known in shruti etc. Like shruti says यतो वा इमानि भूतानि जायन्ते, तत् ऐक्षत, etc. विषमिव – This indicates that it seems as though it has only harmful effect. That means for the dullminded ones it does not appeal. That is explained in bhashya as दुःखमिव भवति. अभ्यासबलेन विविक्तात्मस्वरूपाविर्भावः अमृतोपमं भवति - There is no object such as sukha which gets transformed into amruta. So it is explained like this. The experience of the nature of the Self which happens from repeated practice is like amruta.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 Which is like porson at the beginning and is comparable to nectar at the culmination and which arises from the tranquil state of the mand concentrating on the self-that pleasure said to be characterised by the
+
+nativa
+
+That pleasure, which at the beginning, at the time of starting yoga, is like poison, that is, seems like pain on account of its requiring great efforts for its attainment, and also on account of the nature (of the self) in separation (from the prakrts) never having been experienced which at the culmination, that is, at the time of yielding results, when, by the strength of practice, there is the manifestation of the essentia! nature (of the self) in separation, becomes like nectar-that (pleasure) 18 born of the tranquil state of mind concentrating on the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Such joy, though appearing as poison in the beginning, becomes nectar in the end; that joy born out of serene state of mind focussing on the self is said to be Saathvika.
+
+'agre' meaning-'at the beginning', that pleasure which appeared to be painful because of strenuous efforts, when self is still not experienced, turns after long practice into happy 'experience of the
+</details>
 </details>
 
 **परिणामे ऽमृतोपमं** -- परिणामे विपाके अभ्यास-बलेन विविक्तात्म-स्वरूपाविर्भावे अमृतोपमं भवति;
@@ -165,6 +181,18 @@ but which after long practice fructifies in the blissful experience of the self
 It is said that such sukha is equal to amruta as it gets rid of old age, death etc. and it is most enjoyable and impossible to leave once experienced. And the experience of the bliss of Paramatman is included in the experience of the true nature of the Self as subservient to only Bhagavan and hence is not separately told here.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The intellect having the self for its subject is atmabuddhs Its tranquil state (prasada) is its being withdrawn from all other subjects The pleasure which is born of the experience of the self in its distinct nature with the help of an intellect withdrawn from all other subjects becomes like nectar 5 That pleasure is said to be characterised by the sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+self'-that joy emanating from a screne mind is saathvika'.
+
+'Aathma Buddhi prasaadajham'-when all objects are withdrawn from Buddhi, serenity results and the subsequent joy, like nectar, is Saathvika (37).
+</details>
 </details>
 
 निवृत्त-सकलेतर-विषय-बुद्ध्या विविक्त-स्वभावात्मानुभव-जनितं सुखम् अमृतोपमं भवति **तत् सुखं सात्त्विकं प्रोक्तम्**।
@@ -191,6 +219,13 @@ The joy born of the experience of the self in its distinct nature, when all obje
 
 तत् सुखं सात्त्विकं प्रोक्तम् – such sukha is said to be saatvika sukha.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+895 This pleasure is like nectar because it saves one (in due course) from the recurring cycle of birth, old age and death, and because it is so enjoyable that it cannot be given up (TC) Sri Sankara explains that this pleasure may be taken as arising from the purity of one's buddhs, or from the tranquillity of a mind having the Self for its subject or support.  
+896 T C quotes V P (I 17 60, 68) to show that specific conditions are required for sense-objects yielding pleasure-for example, the presence of thirst or hunger for getting pleasure from water or food, of cold weather for getting pleasure from a fire and so on
 </details>
 </details>
 </details>

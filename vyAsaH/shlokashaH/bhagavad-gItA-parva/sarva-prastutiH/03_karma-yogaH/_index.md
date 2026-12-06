@@ -91,6 +91,22 @@ g. “रसं हैवायं लक्षानंदी भवति” (
 
 दुदन्ने अवु यावुदॆंदरॆ प्रापु - प्राप्तवाद, पत्यगात्मनः - जीवात्मन, दर्शनं - साक्षात्कारवु, ससाधनं यथातथा - साधनवाद उपासनॆयॊंदिगॆ सेरिरोण हेगो हागॆ, अथवा आ जीवात्म दर्शनक्कॆ साधनदॊंदिगॆ इरोण हेगो हागॆ, प्रपंचयति - उपपादिसि हेळुत्तारॆ. हीगॆ छांदोग्य कठश्रुति वाक्यगळिंद तन्न आत्म दर्शनवु भक्तु पायक्कॆ अण्णनॆंदू परमात्मन उखास नक्कॆ याव फलवो तन्न आत्मदर्शनक्कू अदे फलवु ऎंदु हेळल्पट्ट दुदन्ने इल्लि श्रीकृष्णनु अर्जुननिगॆ उपदेशिसुत्तानॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In
+
+What has been taught is to be understood in this manner order to speak about bhakti (or meditation with love) which is unswerv- ing and unceasing, which is expressible by knowledge (vedana), worship (upasana), meditation (dhyana) and such other term, and which forms the means for the attamment of the Highest Person (Purusottama), who is the Supreme Brahman, and is described in the Vedanta, on account of (His) bemg the goal of all persons seeking mohsa, as being free from the least trace of all blemishes like ignorance and endowed with a multitude of innumerable auspicious qualities, unbounded and unsurpassed, (in order to teach such bhakti) the realisation of the real nature of the seeking self has been taught (in the second chapter), which (realisation) forms part of it (ie, bhakti) as stated in the teaching of Prajapati, beginning with He who is the self is devoid of sm etc (Chand Up VIII 71) and other texts, and which is accomplishable by an t-yoga brought about by (the performance of) work without attachment to (its), fruits, after (acqunng) a knowledge of its (e the self's) being eternal 96
+
+?>
+
+In the teaching of Prajapati, indeed, the realisation of the essential nature of the kings If On account of its being subordinate to the knowledge of the Supreme Brakman, expressed in the teaclung with reference to the Dshara (or the Brahmin as the ether of space within the heart) has been spoken about thus He who, after learning about the self, meditates on hum" (Ibud) Then the nature of the individual self as transcending the states of wakefulr ess and deep sleep and as bemg incorporeal, is taught then it is concluded with a mention of the fruits of the Dahara-vidya thus In this very manner, tlas same individual self (or samprasāda), rising up from this body, attams the Supreme Laght and becomes mamfest in this true nature (Chand Up VIII 12 2) P7
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'The vision of the real nature of seeker's self has been taught in chapter 2. This vision which is an aid to teaching Bhakti, comprises i) vedana (knowledge) ii) upaasana (worship), meditation (dhyaana) etc - these are the means to realise the Supreme Person, or the Supreme Brahman who, free from all blemishes like avidya (nescience) is endowed with innumerable kalyaana gunas (auspicious qualities) unsurpassed and not restricted by any limitation.
+</details>
 </details>
 
 तद् एवं मुमुक्षुभिः प्राप्यतया  
@@ -242,6 +258,11 @@ Brahma, Vishnu and Shiva and they are all set to naught. The various views are t
 एकस्यैव जगदुपादाननिमित्तत्वम् – Brahman only is the material and efficient or intelligent cause of the universe.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+samprasida', literally means that which is pure and serone, 'panishad to signify the individual self Se Note 501 in
+</details>
 </details>
 
 अन्यत्रापि,
@@ -384,6 +405,34 @@ whatever one medidates on he attains that – shows paramatmopasana leads to par
 तदुपासनम् उपासनस्य च भक्तिरूपतां प्रतिपाद्य – The kathopanishat mantra महान्तं विभुमात्मानम् मत्वा – talks of upasana. The mantra नायमात्मा shows that upasana has to be bhaktirupa. It is not केवलश्रवण-मनन-निधिध्यासन but भक्त्याख्य-वरणीयताहेतु-गुणविशेष-विधि. This is told in shribhashya etc. 'विज्ञानसारथिर्यस्तु मनः प्रग्रहवान्नरः । सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥' (क॰ उ॰ 1।3।9)
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Elsewhere, too, in passages beginning with, "The wiseman gives up joy and sorrow after knowing God through that knowledge (of the self) which is derived from yogic self-concentration" (Kath Up. II. 12), the knowledge of the individual soul is laid down as essential by (the words), 'through knowledge derived from yogic self-concentration', on account of (its) being accessory to the knowledge of the Supreme Brahman enjoined in (the words), 'after knowing God' The essential nature of the individual soul is then investigated in such other passages "Neither the individual soul is born, nor does he die " (Ibid II 18)
+
+Then, beginning with (the statement), "He is subtler than the most subtle" (Ibid II. 20), by means of such passages as "The wise man, after knowing Him to be the Self who is great and omnipresent, does not grieve" (Ibid II. 22) and "This Self cannot be gained by reflection on Vedic teaching (pravachana), nor by steady meditation (medha), nor by largely hearing (the scriptures) Whomsoever this (Self) chooses, by him alone is He reached To him this Self reveals His own form" (Ibid II 23), the nature of the Supreme Self, His worship and the nature of that worship as of the form of loving devotion are all expounded 98 (The whole teaching) is concluded with (mention of) the fruits of the science of the Supreme Brahman by (the passage)- - "But that man who has discriminative knowledge for his charioteer, and the mind (or the internal organ of attention) for his reins he reaches the other end of the road (on which he is journeying), and that is the supreme abode of Vishnu " (Ibid III 9)99
+
+Hereafter, in the next four chapters (of the Gita), this realisation of the individual self by the seeker (after God), along with the means of accomplishing the same, is fully explained
+
+98 This passage has been interpreted in the Sribhashya and other works as enjoining bhakts, because of its dismissal of mere arava a, manana (pravachana) and nidhidhyāsana (medha) as of no use (7 C)
+
+99 The passage in the Kath Up starts with a mention of the knowledge of God and ends with a statement of the fruits of such knowledge The mention therein of the realisation of the self without any separate results of its own makes it an essential pre-requisite of God-realisation This same teaching is elaborated in this context in the Gata, where the words of the Kajh Up are reproduced with some additions and omissions Here, too, then the knowledge of the self 18 taught similarly (TC) Verse 2]
+
+**Notes:**  
+96 The reference here is to the ('hindogya Upanishad (VIII 7-12), where Prajapati teaches in several stages the persistently questioning Indra the essential nature of the individual self Sri Ramanuja sums up this teaching and points out that it is subordinate to the Dahara dya (or meditation as a me uns of salvation on the Brahman as the other of space within the cavity of the heart) taught a little earlier in the Upanishade the Daharudhikar a of the Sribhashya (I 3, 13-22) for a fuller discussion Sutras 18 and 19 de il particularly with the teaching of Prajapati  
+97 The term, but is used in the SB, Vol II
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Chandogya Upanishad covers the instruction of Prajapathi on the vision of self; its texts 8.7.1 and 8.7.6 are relevant here: 'He who is the self devoid of evil'; 'he who knowing the essential nature of self meditates on It'. The vision of the self is attainable through Jnaana Yoga resulting from actions without attachment to fruits following the knowledge acquired on 'self's eternality'. As per Prajapathi knowing the nature of the self is 'subsidiary' to the knowledge of Supreme Brahman as covered in Dahara Vidya (Ch.Up)- Brahman as the subtle space within the heart - 'he who knowing the essential nature of the self meditates on It'. It is bodiless and 'transcends' the states of waking / dreaming / sleep. Similarly the 'individual self rising from the body reaches the Supreme Light and manifests Itself in Its own true
+
+form'
+
+J
+
+On the 'knowledge of the individual self, Kathopanishad says 'By knowledge brought about by Yogic concentration (1.2.12); the individual self is not born nor dies (1.2.18) ; He is more minute than the minute (1.2.20). This Upanishad also states the nature of meditation as Bhakti : "After knowing Him to be the self, omnipresent, the wise man does not grieve......(1.2.22). Declaring that Vedic teaching or meditation can get this self' 'this
+</details>
 </details>
 
 > विज्ञान-सारथिर् यस् तु  
@@ -449,6 +498,13 @@ So this way, by examining the उपक्रम and उपसंहार of th
 
 The words इदमेव are significant. It means this in the next four chapters also anything told about परमात्मन् and HIS ध्यान are to be taken as useful for attaining प्रत्यगात्मदर्शन just like earlier what was told ‘युक्त आसीत मत्परः’. The word प्रपञ्चयति shows there is no पुनरुक्ति and it means explaining the same in detail and more clearly etc.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Upanishad says'
+
+'whomsoever this Self chooses, by
 </details>
 </details>
 </details>

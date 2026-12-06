@@ -84,6 +84,11 @@ He who is free from 'desires', i.e., who has no longing for anything except the 
 
 भाष्यार्थवु:- अनपेक्ष ऎंदरॆ आत्म व्यतिरिक्त कृतो वस्तुनि अन पेक्षः - प्रत्यगात्मनल्लद इतर समस्त वस्तुगळल्लि अपेक्षॆयिल्लदवनागियू, इद रिंद परमात्म, सण्ण, गुरूपसदनादिगळु व्यावर्तिसि हेळल्पडलिल्लवु. तन्न कर्मयोगॆ उपासनगळिगॆ साधनवागि हेळल्पट्टवु यावुदू व्यावर्तिसि हेळ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 That devotee of Mine who has no desires, who is pure, skilled, indifferent and free from distress and who gives up all undertakings- he dear to Me
+</details>
 </details>
 
 **शुचिः** -- शास्त्र-विहित-द्रव्य-वर्धित-कायः;
@@ -112,6 +117,11 @@ who is 'pure', namely, whose body is nourished on the food prescribed by the Sas
 
 ल्पडलिल्लवॆंदू, भाविसतक्कद्दु ; शुचिः - ऎंदरॆ शास्त्रविहित द्रव्य वरित कायः- शास्त्रदल्लि विहितवॆंदु हेळल्पट्ट मार्गदिंद आर्जित द्रव्यदिंद वृद्धि हॊंदिद शरीरवुळ्ळवनागियू, राजस तामसाहारगळन्नु त्याग माडि, धर्मयुक्तवाद मार्गदिंद संपादिसिद धनदिंदुंटाद आहारदिंद देहवन्नु बॆळॆसिदरॆ अदु सत्वमार्गदल्ले प्रवर्तिसुवहागॆ माडि, मनो बुद्धिगळु मलरहितगळागि परि शुद्धवागिरुवदरिंद, ईतनु शुचियागिरुवनु ; आ आहारवू कूड भगवन्निवेदित वागि संस्कारवन्नु हॊंदिद्दरॆ परम पावनत्ववु उंटागि ई योगनिष्ठनन्नु सरियाद मार्गदल्लि प्रवर्तिसुवहागॆ माडुत्तदॆ. कुमार्गदिंद संपादिसिद द्रव्यदिंदुंटाद आहारवु राजस तामस भागगळन्नु हॆच्चिसि, ईतन आत्मनाशक्कॆ कारणवागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who has no desires, that is, who has no desires with reference to everything other than the self who is pure, that is, whose body has been nourished by things enjoined (as fit for the purpose) in the sastras who is skilled, that is, who is competent in doing actions enjoined by the sastras who is indifferent everywhere (e, about other things) who is free from distress at the sufferings from heat, cold, contact with rough things and such other experiences which
+</details>
 </details>
 
 **दक्षः** -- शास्त्रीय-क्रियोपादान-समर्थः,
@@ -131,6 +141,11 @@ who is an 'expert' namely, who is an expert in performing actions prescribed by 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिंदले प्रपन्नरु सिक्किदवर मनॆगळल्लॆल्ला ऊटमाडलु भयपट्टु अंतह अन्नवन्नु स्वीकरिसुवदिल्लवु. इदु हागिरलि, होटॆलिन तिंडि गळ कालवु ईग प्राप्तवागिरुवदरिंद, इदरिंदुंटागुव अनर्थवु इष्टॆंदु हेळले कॆलसविल्लवु ; स्वर्णस्तेयियाद अक्कसालॆयु कॊट्ट धनदिंद ऒब्ब शिष्यनु तन्न परमनिष्ठॆयुळ्ळ आचारनाद यतिगॆ माडिद आतिथ्यदिंद, यतिगॆ बुद्धि भ्रम वुंटागि, अवरु चिन्नद सरवन्नु कद्दरॆंब इतिहास उंटु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who wants nothing, is pure both internally and externally, is expert and impartial, has risen above distraction; has renounced the feeling of doership - he is dear to Me.
 </details>
 </details>
 
@@ -181,6 +196,16 @@ who is free from 'agony', i.e., of pain caused by heat, cold, contact with coars
 
 दक्षः ऎंदरॆ, शास्त्रीय क्रियोपाबान समर्थः - शास्त्रीयवागि तानु माडबेकागिरुव कर्मगळन्नु शास्त्रानुगुणवागि नडॆसुवदरल्लि समर्थनु, ऎल्ला शास्त्रीय कर्म गळु विवक्षितवल्लवु ; तनगॆ बेकादवु मात्रवे परिग्राह्यवॆंदु भाविसतक्कद्दु, अन्यदासीनः - इतर क्रियॆगळल्लि उदासीननागिरुवनागियू, गतव्यथ ऎंदरॆ व्यथॆयिल्लदवनागि, एतरल्लि व्यथॆयिल्लदवनागि ऎंदरॆ हेळुत्तारॆ-शास्त्रीय क्रियानिर्वृत्ताववर्जनीय शीतोष्ण परुषस्पर्शादि दुःखेषु व्यथॆरहितः शास्त्रदल्लि हेळिरुवदक्कॆ सरियागि कर्मगळन्नु नॆरवेरिसुवदरल्लि शीतोष्ण रूपदल्लि यागलि कठिन स्वर्शवे मॊदलादवुगळ मूलक उंटागुव व्यथॆयिल्लदवनागियू, प्रातस्नानादिगळु बहु तण्णगॆ केशावहवागिरबहुदु, मध्यान्न कळॆदनंतर ऊटवु आयासवन्नुंटुमाडबहुदु, इंतवुगळन्नु प रि ग णि स दॆ इरुवव नागियू, ऎंबर्थवु, सारंभ परित्यागी ऎंदरॆ शास्त्रीय व्यतिरिक्त सत्व करा रंभ परित्यागी - शास्त्रीयगळल्लद इतर समस्त करगळ प्रारंभवन्नू परित्याग माडिदवनागि ; इवनिगॆ ऎंतह करारंभगळु योग्यवु, ऎंदरॆ, शास्त्रविहितगळाद आज्ञानुज्ञा र रूपगळाद करगळू, आचार् गुरु मातापितृ शुशूषादि करगळू, लोकहितकरवाद करगळू, इवुगळ आरंभगळु परित्यागवल्लवु ; इतर करगळ आरंभवीग परित्याग माडतक्कवुगळु ; देव पितृकाराभ्यां न
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+cannot be avoided us the course of carrying out works onjoined by the sastras who gives up all undertakings, that is, who gives up all undertakings which consist of actions other than those enjoined in the sastras--he who is such a devotee of Mine, bo is dear to me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who has no 'apeksha'(desire)in things other than self, does not grow his body with foods banned by shaastras, adept in doing things as per shaastras and abjuring those going against them, totally unaffected by effects following performance of rites like heat, cold, unpleasant touch etc., prescribed in shaastras, and does not undertake anything prohibited in the saastras, he is dear to Me (16).
+</details>
 </details>
 
 **सर्वारम्भ-परित्यागी** -- शास्त्रीय-व्यतिरिक्त-सर्व-कर्मारम्भ-परित्यागी;
@@ -219,6 +244,13 @@ Bhagavan’s grace.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मदितव्यं ऎंदू, मातृदेवोभव पितृ देवोभव, आचारदेवोभव अतिथिदेवोभव ऎंब विधिवाक्यगळु इरुवदरिंद, इंतह करारंभ परित्यागवू सात्मना कूडदु ; इंतवुगळन्नु व्यावरिसि हेळिदुदु सारंभ परित्यागि ऎंब प्रयोगवॆंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+612 TC quotes Ch Up (VIII 4 1) "To one who attains the Bridge (or the Brahman) there is no old age, no death, no grief, no meritorious deed, no sinful deed all sins turn away from him Even mieritorious or virtuous deeds are called 'sin' here because they produce, when performed with a view to ensure happiness here or to win Srarga effects which under salvation  
+613 T (states that, according to Yadavaprakasa, verses 18 and 19 refer to the retic
 </details>
 </details>
 

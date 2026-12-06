@@ -109,6 +109,22 @@ And, it is due to the bondage of karma samsaara has come and not due to अन�
 
 भाष्यार्थवु :-आत्मरुगळ विषयदल्लि शोकिसलु निमित्तविल्लवु ऎंदु हेळलु हॊरटु आत्मनित्यत्ववन्नु उपदेशिस तारॆ. एर्क देहे वर्तमानस्य देहिनः - ऒंदे देहदल्ले इरुव मनुष्यनिगॆ, अर्ग्नि देहे ऎंदु मूलदल्लिरुवदरिंद एर्क देहे ऎंबर्थवु तोरिबरुत्तदॆ. कौमारावस्थां विहाय - बाल्या वस्थॆयन्नु बिट्टु, यौवनाद्यवस्था प्रास् - यौवनवे मॊदलाद अवस्थॆगळु क्रमवागि उंटागलागि, आत्मनः स्थिरत्व बुद्धा - आत्मनु नित्यनागि निर्विकारनु ऎंब बुद्धियिंद, आत्मानष्ट इति - आत्मनु हीगॆ नष्टवागुत्ता बंदनॆंदु, यथा नशोचति - हेगॆ शोकिसुवदिल्लवो, देहाद्देहांतर प्राप्ता वसि - ई देहदिंद बेरॆ देह उंटादरू कूड, तथैव - हागॆये, स्थिर आति - आत्मनु नित्यना दुदरिंद स्थिरनॆंदु तिळिदु, बुद्दि र्मा - प्राज्ञनु, (इदु धीर शब्दार्थवु), न शोचति - शोकिसुवदिल्लवु. अतः - आदुदरिंद, आत्मनां नित्यत्वात् - आत्मरु नित्य रादुदरिंद, आत्मानः - आत्मरुगळु, न शोकस्थानं - शोकक्कॆ विषयरल्लवु. आदुदरिंद ईग माडतक्कद्देनु ऎंदरॆ मुंदिन श्लोकवु तिळिसुत्तदॆ. एतावद कत्रव्यं - इष्टु मात्रवे ईग माडतक्कद्दागिरुत्तदॆ, एनॆंदरॆ :- आत्मनां इत्यादि - जीवात्मरुगळू कूड नित्यरेयादुदरिंद, अनादि कवश्य तया - अवरिगुंटाद अनादिकरगळिगॆ अवरु वशरागिरुवदरिंद, ताचित देहसंसृष्णानां – अवरवरुगळ करगळिगॆ योग्यवाद देहयुक्तरागि जनिसि,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Just as there are for the embodied soul childhood, youth and senility in the body, similarly there is (also) the attainment of another body (after death) One who is brave does not get perplexed at it
+
+37 points out that the argument is here directed against the school of Advaitins who locate aridya in the Brahman (They are dealt with at some- length under NB II, 1 15) Some of them hold the view that the Brahman associated with andya, becomes a single jita that the other jiras are the products of his illusion, being like persons seen in a dream, and that on his awakening to true knowledge, the universe cease to be, like the dream world Four alter natives now present themselves in the context of Sri Krsna teaching Arjuna The teacher may be either this jua or one seen by him the same is the case with the disciple also 1f Sri Kisna is that single jiva, on becoming enlightened, He could not teach But if He is an imagined jura, then His knowledge cannot bring the universe to an end, even as the knowledge of a person seen in a dream cannot stop the dream But His knowledge may well help some one else to acquire enlightenment If it is argued that teaching is possible this way, the answer is that, there being nothing to indicate that Arjuna 19 the single va, he too is only an imagined self Both the teacher and the disciple being imagined, there is no point in teaching on being taught
+
+Because of the conviction that the soul is enduring one does not regret that the soul is lost, when an embodied soul dwelling in a body gives up the state of childhood and attains youth and other states; Aimilarly, indeed, the wise man, knowing the soul to be enduring, does not grieve, when there is (for the soul) the attainment of another body from (this) body Hence, as the souls are eternal, the souls are not (fit) objects for grief
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Just as boyhood, youth and old age are attributed to the self through this body, even so it passes to another body. A wise man is not bewildered by that.
+
+Just as one does not grieve over body, giving up boyhoods, attains other states like youth and old age because the self is eternal, so also wise men, for the same reason, do not lament when the self passes from the present body to the next body.
+</details>
 </details>
 
 एतावद् अत्र कर्तव्यम् --  
@@ -162,6 +178,21 @@ That time the body which causes bondage will become the means for liberation and
 एतावद कत्रव्य-आत्मनां नित्याना मेना नादिकरवश्यतया तत्त रोचित देह संसृष्णानां तैव देहै र्बंध निवृये तास्त्री यं स्ववचितं युद्दादिक मनभि संहितफलं कर कुश्व ता मवर नीयतया इ रिंद्रिया‌ स्पा शीतोष्णादि प्रयुक्त सुख दुःखदा भवन्ति, तेतु यावच्छास्त्रीय कर समाप्ति कंतव्या इति.
 
 तैरेव देहै - आ देहगळिंदले, बंधनिवृत्तये - आ देहगळिंदुंटाद बंधवु निवृत्तिसुवदक्कागि, शास्त्रीयं - शास्त्र सम्मतवाद, स्वव-चितं - क्षत्रियनाद तन्न वर्णक्कॆ योग्यवाद, युद्धादिकं - युद्धवे मॊदलादवुगळन्नु, इल्लि शास्त्रीयं कट्टि ऎंदु हेळिदुदरिंद अंतह आज्ञारूप करगळन्नु माडिये तीरबेकु, हागॆ माडदे इद्दरॆ भगवंतन आज्ञॆयन्नु मारिदवनागि शिक्षॆगॆ गुरि यागुवनॆंबुदु सूचिसल्पट्टितु. आदि शब्ददिंद, ऒंदु वेळॆ ब्राह्मण वैश्यादि गळागिद्दरॆ, आया वरोचित करगळु हेळल्पट्टवु, अनभिसंहित फलं कर - फलाभिसंधियिल्लदॆ इरुवहागॆ करवन्नु, कुरतां माडुववरिगॆ, अवर नीय तया - तप्पिदल्लवादुदरिंद, इंद्रियॊ-इंद्रियगळ मूलकवागि, इंद्रियार साः - शब्दादि विषय संबंधगळु, शीतोष्णादिगळ प्रयुक्तवाद सुखदुःख गळन्नीयुवुवु आगुववु. केतु - हागॆ अवश्यानुभवगळाद विषयसंबंधगळु यावच्छास्त्रीय करसमाप्ति - ऎल्लियवरॆगू अवरुगळ शास्त्र सम्मतवाद स्वव “चित करसमाप्तियागबेको आवरॆगू, कंतव्या इति - सहिसतक्कवुगळु, इदु नमह्यति ऎंदु मूलदल्लिरुव प्रयोगदिंदलू मत्तु मुंदिन श्लोकदल्लि रुव तितिक्षक्कॆ ऎंबुदरिंदलू उंटागुव अर्थवु. इदीग कर्तव्यांशवॆंब भाववु. ई नित्यराद आत्मरुगळिगॆ प्रकृति संबंधदिंद करगळू अनादियागि संबंधिसिवॆ. ई करगळिगनुसारवागि ई आत्मरुगळिगॆ इंद्रियगळिंद सेरिद देह प्राप्ति यु. मनुष्यादि जन्मगळल्लि सत्येश्वरनु करानुगुणवागि दयपालिसिद देहगळिंद ऎरडु कॆलसगळागतक्कद्दु. (१) प्रारब्ध कानुगुणवागि सुखदुःखोस भोगगळिगॆ ई देहगळु साधकगळु. इवुगळन्नु “अवश्यमनुभोक्तव्यं कृतं कर शुभाशुभं” ऎंदु हेळिरुव मेरॆगॆ अनुभविसिये तीरबेकु. इदन्ने अवर नीयतया ऎंदू, तेतु कंतव्याः ऎंदू हेळिदरु. (२) स्वामियु तन्न निद्देतुक कृपॆयिंद कॊट्ट शरीरगळे इवरुगळिगॆ परम नियस्सिगू कूड उपकारकगळागि माडिकॊळ्ळलॆंबभिप्रायदिंद कॊट्टिरुवनु. आदुदरिंद स्ववरो चित करगळन्नु फलाभिसंधिरहितवागि माडलेबेकु. बिट्टरॆ प्रत्यवाय उंटु. ई युद्ध माडुवदक्किंत भिक्षाटनॆयन्नादरू माडबहुदु ऎंदु हेळलु साध्यविल्लवु. तन्नन्नु ई जीवात्मरॆल्ला हॊंदलॆंबुदे सत्येश्वरन आशयव इदन्नू माडुवदल्लदॆ, अदुवरॆगू उंटागबहुदाद प्रारब्धकर फलगळाद सुखदुःखादिगळन्नु सहिसिकॊळ्ळतक्कद्दु. इवे ईग कर्तव्यांशगळॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This much is what ought to Le done here The eternal souls, on account of their being subject to beginningless karma, become endowed with bodies suitable to their respective karmas In order to get rid of (the) bondage (of karma), they perform, with the aid of these same bodies, and without attachment to results, war and such other duties and rites as are prescribed in the sastras and are appropriate to one's caste (Even to such aspirants for emancipation) contacts of sense-objects with the senses (in the course of the performance of their duties) become the bestowers of pleasure and pain, arising from cold, heat and such other experiences, as they are unavoidable But these (pleasurable and other sensations) are to be borne calmly till the duties enjoined in the sastras are accom- plished (S1 Krsna) explains this matter immediately afterwards
+
+**Notes:**  
+39 The term mitra in matrasparsah has been interpreted in varioue ways the senses (Sri Sankara), the objects of the scnses (Sri Madhva), and the 'qualities' known as satha, rajas and famas belonging to matter
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Only this much requires to be done here - as the selves which are eternal get bonded to bodies dictated by their karmas, in order to do away with bondage with the bodies, the embodied beings. should perform such duties as one in keeping with their varnas (castes), with detachment to the fruits therefrom.
+
+Even to them the feeling of pleasure and pain, cold and heat etc arising out of contact with sense objects, will be there but these are to be endured till the 'acts enjoined in the scriptures' come to an end (13).
 </details>
 </details>
 

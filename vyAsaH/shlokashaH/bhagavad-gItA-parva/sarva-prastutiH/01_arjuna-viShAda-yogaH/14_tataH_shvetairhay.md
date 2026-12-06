@@ -84,6 +84,18 @@ Then, Bhagavaan Sri-Krishna (MaaDhava – Sri-Mahaa-Lakshmi’s Husband, where a
 
 [[१३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Then, Sri Krishna and Arjuna, seated in a glorious chariot drawn by white horses blew their celestial conches,
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

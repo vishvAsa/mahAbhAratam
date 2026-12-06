@@ -59,6 +59,15 @@ Among birds, I am Garuda.
 
 भा. अनर्थ प्रेप्पुतया गणियतां मध्यॆ. कालः-मृत्युरहम् 1 ३० ॥ आतन वादक्कॆ विरुद्धवु. कालः कलयतामहं अनर्थवन्नुंटु माडुववर मध्यॆ, मरण देवात्मकनू नाने. “ अहमेनाक्षयः कालः” ऎंदु (गी. १० ३३) मु॰दॆ हेळिरुवदरिंद कालतत्वात्मकनॆंदु अर्थमाडलु साध्यविल्लवु मत्तु कालशब्दक्कॆ यमनॆंदु अर्थमाडोणवॆंदरॆ हिंदॆये यमस्स॰यमका महं ऎंदु हेळल्पट्टिरुवदरिंद साध्यविल्लवु. आदुदरिंद मरणक्किंत हॆच्चाद अनर्थावह वादुदु यावुदू इल्लवादुदरिंद कालाभिमानिदेवतॆ ऎंदे अर्थ माडुवदे उचितवु. इल्लि कालशब्बवु ऒब्ब पुरुष विशेषवन्नु सूचिसुत्तदॆंदु अर्थमाडुवदु, कलयतां ऎंब प्रयोगदिंद व्यक्तवु, कालक्कॆ वश पट्टु ऎल्लवू नाशवागुत्तदॆंबुदु “कालु पचति” इत्यादि प्रयोगदिंद व्यक्तपडुवद रिंद कालवॆंदरॆ संवत्सरयुगवे मॊदलाद कालवु सूचिसल्पट्टितॆंदु भाविसु वरु. इदू अल्लदॆ अचेतनवाद कालक्कॆ कलयकां ऎंबल्लि तोरिबरुव गणियि तृत्ववु इरुवदिल्लवु, एकॆंदरॆ कालवॆल्ला ऒंदे.. आग निर्धारणषष्ठियल्लदॆ बेरॆ अर्थवन्नु हेळबेकागुत्तदॆ. आग कालोहं ऎंदु इष्टे हेळबहुदागित्तु. कलयाळि ऎंबुदर अर्थ स्वारस्यवु व्यक्तपडुवदिल्लवु आग बहुवचनवू व्यर्थ वागुत्तदॆ. आ कारणगळिंद कालवॆंदरॆ कालाभिमानदेवतॆ ऎंदु अर्थमाडि, कलयतां ऎंदरॆ नाशमाडुव अधिकारिगळल्लि ऎंदु निर्धारण पष्ट र्थवन्नु हेळुवदु उचितवु. मृगाणां-मृगगळल्लि, मृगेंद्रोहं अवुगळिगॆ राजनाद सिंहवू नाने, ऎंदरॆ सिंहात्मकनू नाने सरि; मृगगळल्लॆल्लावहा पराक्रम वुळ्ळ दादुदरिंद अदक्कॆ माहात्मयु, वैनतेयश्च पक्षिणां - पक्षिगळल्लॆल्ला श्रेष्ठनाद गरुत्माननू नाने; ऎंदरॆ गरुत्मात्मकनू नाने: श्रीमहाविष्णुविगॆ वाहनवागि, गरुडा निलयोश्च ऎंब प्रयोगदल्लि तोरिबरुव शीघ्र गमनकालदिंदलू, अमृत कलशवे मॊदलादवन्नु तंद पराक्रमदिंदलू, इन्नू इतर इतिहासगळिंदलू, माहात्मयु. मत्तु अण्णगळॆल्ला वेद मयत्ववॆंब प्रसिद्धियिंदलू, माहात्मियु; “पक्षीच शाखानिलयं प्रविष्टः (सुंदर) ऎंबल्लि सूचिसल्पट्ट शुभ सूचक पक्षियागियू माहात्मियु; आदुद रिंद श्रेष्ठ विभूतियागि अदरॊंदिगॆ सामानाधिकरण्यवु बोधिसल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of Detr, I am Prahlada I am
+
+And I am the lion among beasts
+
+30 And among the descendants Death (Kala) among those who count and (Garuda) the son of Vinata among birds
+</details>
 </details>
 
 अनर्थ-प्रेप्सुतया गणयतां मध्ये **कालः** मृत्युर् अहम्।
@@ -101,6 +110,22 @@ Lion is well known as king of animals and among birds, Vainateya is well known f
 रामश्यतामहं । जाह्नवी ॥
 
 अवकाशविल्लद हागॆ मरणवु माडुवदरिंद, अनर्थप्रेप्पुतया गणयतां ऎंब व्याख्यानवु. आगलि, भूत भविष्यद्वर्तमानद कालवॆंदु अर्थमाडोण वॆंदरॆ मुंदॆ ३३नॆय श्लोकदल्लि “आहमेवाक्षयः कालः” ऎंदिरुवदरिंद, आ अर्थवु इल्लिगॆ सरिहोगुवदिल्लवु. आदुदरिंद आ अर्थगळन्नॆल्ला बिट्टु काल पुरुषनॆंदु अर्थ माडुवदु युक्तवॆंदु भाविसि, कलयतां- अनर्थवन्नुंटु माडुववर मध्यॆ, कार्ल ऎंदरॆ मृत्युदेवतॆयु नाने ऎंदु हेळिदरॆंदु अर्थ माडतक्कद्दे समंजसवादुदु ऎंब भावदिंद मृत्युरहम् ऎंब व्याख्यानवु. आदरॆ मुंदॆ ३४नॆय श्लोकदल्लि “मृत्युस्सत्वहराहम्” ऎंदिरुवदरिंद पुनरुक्तियल्लवो ? ऎंदरॆ इल्लि निर्धारण षष्ठ र्थवन्नु प्रकटिसि अनर्थगळन्नु उंटुमाडुव अधिकारगळ मध्यॆ प्रामुख्यवु हेळल्पट्टितु. अल्लियादरो निर्धारणार्थविल्लदॆ बरी सामानाधिकरण्यवन्नु हेळि, समस्तानर्थवू मृत्युविगॆ स्थापिसल्पट्टितु, मुख्यवागि सत्व प्राणहरत्ववु अल्लि उपदेशिसल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among those who count with the desire to cause evil, I am Death 516
+
+**Notes:**  
+516 Yama mentioned in verse 29 is the god of death Apparently, some more in his establishment whose duty it is to calculate the date of death of everyone is meant here.  
+517. By Rama 'is meant the incarnation of the Lord as the son of Dasaratha As He is the Lord Himself, He cannot be the member of a class. Hence the commentary here suggests that I am Rama among those who bear weapons means nothing more than I am Rama who bears weapons To show that the principle involved in this statement is not different from that in other state- ments in this chapter, it is pointed that just as an attribute is mentioned here, even so the individual selves mentioned earlier are attributes.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among the daityas (demons) I am the devoted Prahlaada; among reckoners I am Time; among the beasts I am Lion and among birds, I am Garuda, the son of Vinutha
+
+In the midst of those who are given to causing evil, I am the god of death (an emissary of the god keeping records is referred to) (30).
 </details>
 </details>
 </details>

@@ -66,6 +66,18 @@ Our strength under Bhīshma's command would seem inefficient before their streng
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Inadequate is this army force of ours, which is guarded by Bhishma while that guarded by Bhima, that is, their force is adequate.
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

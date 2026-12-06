@@ -81,6 +81,20 @@ Yama says secretly in his ears that he is the lord of only those who are not Vis
 
 भाष्यार्थवु, मानसतपस्सिगॆ बेकाद लक्षणगळु हेळल्पडुत्तवॆ मनः प्रसाद ऎंदरॆ मनसः क्रोधादिरहितत्वं मनस्सु क्रोधादिगळिल्लदिरो णवु, अंतह मनस्सिन प्रसन्नतॆयु, सौम्य त्वं ऎंदरॆ मनसः परेषां अभ्यु दयप्रावण्यं-इतररिगॆ श्रेयस्सुंटागुवदरल्लि मनस्सिन आशॆयु, मनः प्रसादवॆंबुदरिंद इतररिगॆ अहितवन्नुंटुमाडुवदरल्लि मनस्सिगॆ इष्टविल्ल दिरुव भाववन्नू, सौमत्वं ऎंबुदरिंद इतररिगॆ हितमाडुवदरल्ले इष्ट विरुव भाववन्नू हेळिदंतायितु. श्री पराशररु मनस्स म्यत्वविद्दु दादरॆ मनुष्यनिगॆ रूपसौम्यत्ववू इरुत्तदॆंदू, अदु * वसति हृदि सनातने च भवति पुमागतोस्य सौम्य रूपः ” (वि. पु. ३. ७. २४) ऎंबल्लि, साधा रणवागि यावन मनस्सु सनातननाद परमात्मनल्लि सक्तवागिरुत्तदो अदक्कॆ सौम्यत्ववू तन्मूलकरूपसौम्यत्ववू उंटॆंदु हेळल्पट्टिरुत्तदॆ ; मौनं
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 Calmness of mind, benignity, silence, self-restraint and purely of heart-(all) this is spoken of as the austerity of mind.
+
+to the welfare of enemies
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Speaking words which cause по annoyance (fear etc) and are truthful, agreeable and beneficial, and chanting of scriptures, are termed the austerity of speech.
+
+Manaḥ prasaadah - mind free from wrath; saumyathva practising benevolence with mind concerned with good of others; maunam - controlling speech with mind; aathma vinigrahah focusing mental activity on the object of contemplation
+</details>
 </details>
 
 **मौनं** मनसा वाक्-प्रवृत्ति-नियमनम्;  
@@ -155,6 +169,16 @@ Sloka
 भावसंशुद्धि ऎंदरॆ आत्मव्यतिरिक्त विषयदल्लि चिन्नाविल्लोदिरोणवु ; एतत्-इष्टु लक्षणवुळ्ळदुदु, मानसं तप उच ते-मनस्सिन तपस्सु ऎंदु हेळल्पडुत्तदॆ. भावसंशुद्दि ऎंबल्लि भावशब्दवु अभिप्रायवन्नु कुरितु हेळुत्तदॆ. मुंदॆ १८नॆय अध्यायद १४, १५नॆय श्लोकगळल्लि ऒंदु काव्यरूप प्रवृत्तिगॆ शरीरवाल्मनस्सॆल्ला बेकागिरुवाग तपस्सु शारीरवॆंदू वाह्मयवॆंदू मानसवॆंदू माडिद विभागद अभिप्रायवेनु ? ऎंदरॆ, ऎल्लवू ऒट्टिगॆ आवश्यकवागिद्दरू आया लक्षणगळु प्राधान्यदिंद शरीरवात्मनस्सुगळिगॆ सेरिदवु ऎंदु विभजिसि हेळु वदक्कागि मात्रवे विना अन्यथा अल्लवु. यन्मनसाध्यायते तद्वाचा वदति तक्करणा करोति ऎंब प्रमाणवे मेलिन अभिप्रायवन्नु समर्थिसु तदॆ. मुंदिन श्लोकदल्लि ई अभिप्रायवन्नु मनस्सिनल्लिये त्रिविधं तपः ऎंदु शरीरवात्मन संबंधि तपस्सुगळु ऒट्टिगॆ हेळल्पट्टवु.
 
 110e11
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Calmness of mind, that is, freedom of the mind from anger and other disturbing feelings benignity, that is, the mind being devoted silence, that is, restraining by the mind the tendency to indulge in speech self-restraint (atma-vinigraha). that is, fixing the activity of the mind on the object of meditation purity of heart, that 18, being free of thinking about subjects other than the self-all this is the austerity of mind
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+bhaavasamshuddih - pure mind thinking about self only - all these form the austerity of mind (16).
 </details>
 </details>
 </details>

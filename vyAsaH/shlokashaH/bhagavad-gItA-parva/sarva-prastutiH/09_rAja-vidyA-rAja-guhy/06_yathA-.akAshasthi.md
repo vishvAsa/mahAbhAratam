@@ -93,6 +93,20 @@ The fact of Vayu being in Akasha is not the example to show all beings are exist
 
 एकॆंदरॆ आकाशक्कॆ वायुवन्नु नियमिसोणवे मॊदलाद शक्ति इल्लवादुदरिंद. श्री व्यासोक्तियु बहु गूढवादुदरिंद ई श्लोकक्कॆ समंजसार्थवु हेगॆ ? ऎंदरॆ, वाय्याकाश दृष्टांतदल्लि परमात्मन सङ्कल्पानु सार हेगॆ आकाशदल्लिरुव वायुविन प्रवृत्तियन्नु ऊहिसबहुदो, हागॆये समस्त भूतगळ स्थिति प्रवृत्तिगळू परम पुरुषाधीनवॆंबुदन्नु सुलभवागि ग्रहि सबहुदु ऎंब तात्पर्यवन्नु ई दृष्टांत मूलक सूचिसुत्तारॆ. अनालंबने आकाशे-आधारवे काणदिरुव आकाशदल्लि, मर्हा वायु-महत्ताद वेगवुळ्ळ वायुवु, यथा - हेगॆ, स्थितिः - इरुवदागि, सत्र गच्छति - ऎल्ला कडॆयल्लू होगुत्तदो, बीसुत्तदो, इदु, सत्रग ऎंबुदर व्याख्यानवु, वायुदृष्टां ताभिप्रायवन्नु व्यक्तपडिसुत्तारॆ. सतु वायुर्निरालंबनः - आ वायुवा दरो हीगॆ आकाशदल्लि आधारवे इल्लदिरुविकॆयुन्नुळ्ळद्दागि, मदाय स्थितिः- हीगॆ अधीनवाद स्थितियुळ्ळदॆंदु, अवश्याभ्यु पगमनीयः - आवश्यकवागि ऒप्पले बेकागि, मय्यव धृत इति - नन्निंदले ऎंदरॆ नन्न सज्जल्पदिंदले धरि सल्पट्टिरुत्तदॆंदु तोरिबरुत्तदो, एव मेव - अदे रीतियल्ले, साणि भूतानि - समस्त भूतगळू, तैरदृष्टे मयि - अवुगळिंद काणल्पडदे इरुव नन्नल्लि ऎंदरॆ वायुविन प्रवृत्तियल्लि नानु हेगॆ अदृष्टनागिद्दरू अदर कार्यवु आश्चर्यवागि नडॆयुत्तदो, हागॆये अदृष्टनागि, स्थितानि - सा धीनवागिरुववुगळागि, मय्यव धृता नीतुप धारय - नन्निंदले धरिसल्पडु ववु ऎंदु तिळियुवनागु, आकाशस्मितवायुवु निरालंबवागिरुवहागॆ तोरि, प्रबल कार्यगळन्नु माडुत्तिरुवदन्नु कंडु सत्येश्वर सङ्कल्पायत्तवागल्लवे वायु प्रवृत्तियु ऎंदु हेगॆ ऊहिसल्पडुत्तदो हागॆये इन्नू इतर निदर्श नगळल्लू अवश्य ऊहिसतक्कद्दॆंबुदन्नु व्यक्तपडिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 In the manner in which (under My direction and control) the air, which is of great power, remains always in the ether and moves everywhere, bear in mind that all beings abide in Me in the same manner.
+
+Bear in mind that in the manner in which, in the ether of space, which offers no support, the air which is of great power remains and moves everywhere, and that this air, which is without support, 18 necessarily to be regarded as being dependent on Me for its existence and comprehended as being supported by Me alone-(bear in mind) that in this very manner all things remain in Me, who am not seen by them, and that they are supported by Me alone.450
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Understand, just as the mighty air blowing everywhere rests in the sky likewise all created beings abide in Me.
+
+The mighty air blowing everywhere in the ether has no support and it has got to be admitted it depends on Me and sustained by Me.
+</details>
 </details>
 
 **तथा** एव **सर्वाणि भूतानि** तैर् अदृष्टे मयि स्थितानि मयैव धृतानि -- **इत्य् उपधारय।**
@@ -113,6 +127,11 @@ Even so know that all entities abide in Me, who am invisible to them, and that t
 
 एवमेव सर्वाणि भूतानि तैः अदृष्टे मयि स्थितानि मया एव धृतानि इति उपधारय – In the same way all beings existing in ME unseen by them, know well that they are all supported by ME only.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly I support all beings who abide in Me and to whom I am invisible.
 </details>
 </details>
 
@@ -174,6 +193,16 @@ Sloka
 
 श्रुतिरसि भाविसतक्कद्दु. मर्हा ऎंबल्लि हेळल्पट्ट वायुविन महत्वक्कू कूड स्वामि सल्पवे कारणवॆंदू भाविसतक्कद्दागिरुत्तदॆ. वायुवे वृक्ष गृहादिगळन्ने उरुळिसि बिडुव अत्याश्चर्यवाद प्रवृत्तियन्नु हॊंदिरुवाग पक्षिमॊदलादवु गळु चेतनगळागि आकाशदल्लि संचरिसुव आश्चर्यकरवाद प्रवृत्तियुळ्ळोणवू कूड नन्न सज्जल्प दिंदले ऎंदू ऊहिसबहुदॆंब भाववु. यथा हु र्नॆद विदः - वेदएत्तुगळु हेगॆ हेळुत्तारॆंदरॆ? इल्लि वेदवित्तुगळु ऎंदु हेळिरुव दरिंद आस्तिकरागि वेदप्रामाण्यवन्नंगीकरिसि परमात्म माहात्मियन्नु वेद मूलक तिळिदवरॆंब भाववु ; बरी वेदाध्ययनवन्नु मात्र माडुव शक्तियुळ्ळ वरु वेदवित्तुगळल्लवु; सुम्मने वेदभारवन्नु हॊत्तवरु मात्रवे अवरु, वेदवित्तॆंदरॆ वेदार्थवित्तुगळु, वेदगळ अर्थगळन्नु सर्व समंजसवागि यथार्थवागि तिळिदवरु, हागॆये अनुष्ठानपररू सह. “मेघोदयः - आकाशवु निर्मलवागिये इरुवाग एकाएकी घाळियॊंदिगॆ मेघगळ प्रादुर्भा नवू, सागरसन्निवृत्तिः - ई भूमियन्नॆल्ला मुळुगिसि बिडुवष्टु उदकवु समु द्रदल्लिद्दु बहु ऎत्तरवाद तरंगगळिंद घोषिसुत्ता बंदु समुद्रद दडवन्नु बंदु सेरिदनंतर वेलातिक्रमवन्नु माडदे हिंतिरुगि होगोणवू, इ॰ दोर्विभागः - चंद्रन क्षिप्तवाद, क्रमवागि १५ दिनगळिगॆ ऒंदावर्ति कलाक्री णदरॆ वृद्धि दशॆगळू, स्पुरितानिवायो - मरमनॆ मॊदलादवुगळन्नॆल्ला नॆलसम माडुवहागॆ शक्तियुळ्ळ चंडमारुतद घोषवू, (ई अभिप्रायवे ई श्लोकदल्लू उपपादितवागिरुवदु) विद्युद्विभंगः- विपरीत तंडियागिरुव रात्रि वेळॆयल्लू प्रवाहरूपदल्लि मळॆ सुरियुत्तिरुवाग एकाएकि बहळ दहन शक्ति मत्तु गर्जनॆयिंद अनेक अनाहुतगळन्नुंटुमाडुव शिडिलिन हॊडॆतवू, उष्णर र्गति8 - सूर्यनगतियू हागॆये अनेक अनाहुतवन्नुंटुमाडुव भूकं पवू, अग्नि पर्वतादिगळू, कामनबिल्लु, ग्रहणगळू, इवॆल्लवू, विद्दो - सर्व व्यापियाद सर्वशक्तनाद श्रीमहाविष्णुविन, विचित्राः मायाः - विचित्र सृष्टि शक्तिये मूलवाद संकल्पवुळ्ळवुगळु, प्रभवंति-आगलु योग्यगळु, इल्लि विष र्माया - ऎंबुदक्कॆ विष्णुविन मिथ्यारूप व्यापारगळॆंदु अर्थहेळलु साध्यविल्लवु. विष्णुविन अत्यद्भुत चेष्टॆगळु मिथ्यगळु ऎंदु हेळिदरॆ, विष्णु वु दोषयुक्तनॆंदु हेळिदंतागुवदु. सत्य सज्जल्पन प्रवृत्तिगळॆल्ला सत्यवादवु गळे,, मिध्यॆयल्लवु. आग आतन दिव्य चेष्टॆगळन्नु बोधिसुव पुराणेतिहासग ळॆल्ला मिथियादवुगळॆंदु हेळुवदरिंद, अवुगळु उपादेयवल्लवॆंदागुत्तदॆ. सर्वव्यापियागि सर्वशक्तनाद सर्वॆश्वरन सल्पदिंदले ऎल्ला प्रवृत्तिगळु ऎंबुदक्कॆ मुंदॆ श्रुति प्रमाणगळन्नु दाहरिसुत्तारॆ.-हीगॆ श्रुतिय उदाहर णॆयिंद मुंदिन ऎरडु ऎरडु श्लोकगळल्लू उपपादिसुव अभिप्रायवन्नू
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Accordingly, the knowers of the Vedas have said. "The coming forth of clouds, the retreat of the ocean (from the shores), the phases of the moon, the agitated movements of the air, the play of lightning, the movement of the sun, (all these) varied and wonderful manifesta- tions of power spring from Visnu" (?) The meaning 18 that they are the great miracles which are peculiar only to Visqu. The Srutis also teach to the same effect as in the following and other texts "In- deed, under the supreme command of this Indestructible One, O Garg, the sun and the moon stand well supported" (Brh Up III.89): and "Through fear of Him, the wind blows; from (that) fear the sun rises through fear of Him Agni and Indra (perform their respective duties)" (Tartt Up II 81)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"The clouds, binding oceans' waters, moon's phases, the gale, lighting, sun's movements are marvels of Vishnu's power' declare the knowers of Vedas.
+</details>
 </details>
 
 श्रुतिर् अपि --
@@ -201,6 +230,11 @@ The Srutis and other texts also declare likewise: 'Verily, O Gargi, at the ;nd o
 
 सूचिसुत्तारॆ. श्रुतिरसि - श्रुतियू कूड ई अभिप्रायवन्ने उपपादिसुत्तदॆ. हेगॆंदरॆ, “ओ गार्गिये ऎंदु संबोधिसि याज्ञवल्क रु उपदेशिसुत्तारॆ, एतस्यवा अक्षरस्य - ई नाशरहितनाद परमात्मन, प्रशासने - प्रकृष्टवाद आज्ञॆयिंदले, इदरिंद आतन सासार नियमनवे हेळल्पट्टितु, सूरा चंद्रमसौ विकृत् तिष्ठतः - सूर्य चंद्ररु ई अप्रतिहत संल्पक्कॆ अधी नरागि, विकृत् तिष्ठतः, विशेषवागि धरिसल्पट्टवरागिद्दारॆ, ऎंदरॆ आतनिंद निय मिसल्पट्टवरागि तमगॆ वहिसल्पट्ट कार्यगळन्नु नडॆसुत्तारॆंब भाववु. हागॆये मुंदॆ श्रुतियु द्यावापृथिविगळु, निमिष मॊदलुगॊंडु संवत्सरादि कालविशेषगळू, पर्वतगळिंद नदिगळु प्रवहिसोणवू, मनुष्यरु माडुव दान यज्ञादिगळु अवुगळल्लि नडॆयुव देव पितृ प्रशंसॆगळू सर्ववू आतन सङ्कल्पा धीनवॆंदु उपदेशिसुत्तदॆ. हागॆये तैत्तरीय श्रुतियन्नु उदाहरिसुत्तारॆ. “भीषा स्माद्वातः पवते - वायुदेवतॆयु ई सत्येश्वरन भयदिंदले बीसु तानॆ., भीषोदेति सूरः - सूरनु आतन भयदिंदले उदयिसुत्तानॆ. भीषास्मा दग्निश्चंद्र - ईतन भयदिंदले अग्नियु सुडुत्तानॆ, इंद्रनु मळॆयन्नु वर्षिसुत्तानॆ, मृत्यु र्धावति पंचमः ऎंदु मुंदॆ श्रुतिवाक्यवि रुत्तदॆ. इत्यादिका - इवे मॊदलाद प्रमाणगळुंटु. इल्लि भयवेतक्कॆंदरॆ, आतन सङ्का नुसार नडॆयदे होदरॆ भगवन्निग्रहक्कॆ आयादेवतॆगळु गुरिया गुवुवु ऎंबुदागि भयवु. ई अभिप्रायवन्ने स्वामि निगमांतदेशिकरवरु अभीतवस्त्रदल्लि “मगुत्तरणि पावक त्रिदिश नाथकालादय स्पृकृत्यवधि कुश्वते त्वदपराधतो भिभ्यतः” ऎंदु उपपादिसिरुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Brihadaaranyaka Upanishad (3.8.9) says "at the command of that Imperishable (akshara), the sun and moon stand apart".
+</details>
 </details>
 
 सकलेतर-निरपेक्षस्य भगवतः सङ्कल्पात् सर्वेषां स्थितिः प्रवृत्तिश् चोक्ता; तथा तत्-सङ्कल्पाद् एव सर्वेषाम् उत्पत्ति-प्रलयावपीत्य् आह --
@@ -215,6 +249,16 @@ It has been declared that the existence and acts of all beings originate by the 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆये “तच्छा सनाति वृत्त किं भवष्यतीति यतोमहतो भयाद्व निवोत्थितात्म ॐ जगंपते” ऎंदु उपपादिसल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been stated that the existence and activity of all beinga arise from the will of the Lord who is independent of all others He (Sri Krsna now) teaches that the production and destruction of all beings also arise from His will only
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord now goes to say that the origin and dissolution of all entities are due to His sankalpa (6).
 </details>
 </details>
 </details>

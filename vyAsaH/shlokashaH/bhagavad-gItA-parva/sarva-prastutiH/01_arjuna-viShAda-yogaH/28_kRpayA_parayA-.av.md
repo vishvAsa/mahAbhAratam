@@ -77,6 +77,18 @@ Arjuna was overwhelmed with great compassion and sorrowfully told Bhagavaan Sri-
 
 हे केशव - ब्रह्मरुद्ररिगू सह स्वामियाद श्री कृष्णने, विपरीतानि-अनर सूचकगळाद, निमित्तानि च-शकुनगळन्नू कूड, पश्यामि नोडुत्तिद्देनॆ; आहवे युद्धदल्लि, स्वजनं-स्वकीयराद जनवाद कौरवरन्नु, हत्वा - कॊंदु, श्रेयः-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: Krishna, seeing my friends and relatives present before me, eager to fight
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

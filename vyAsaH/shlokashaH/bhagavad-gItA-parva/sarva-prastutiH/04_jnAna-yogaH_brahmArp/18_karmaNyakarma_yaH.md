@@ -92,6 +92,16 @@ The gist is that while doing karmayoga, one has to contemplate on the knowledge 
 
 भाष्यार्थवु:-हिंदिन श्लोकदल्लि प्रतिज्ञा वाक्य रूपदल्लि बोद्ध व्यांशवु कर अक विकरगळल्लॆल्ला उंटॆंदु हेळिदुदन्ने, ई श्लोकदिंद आरंभिसि अंतह बोद्ध व्यांशवु यावुदॆंबुदन्नु उपपादिसि हेळुत्तारॆ.-अकर शब्दन- अक शब्ददिंद अत्र - ई करयोगवन्नु पदेशिसुव प्रकरणदल्लि, कतरत् - कानुष्ठानक्किंत बेरॆयादुदु, प्रस्तुतं - कर्मयोगप्रकरणक्कॆ बेकादुदु, आत्मज्ञानं - आत्मयाथात्म ज्ञानवु, उच्यते - हेळल्पडुत्तदॆ, कल्मणि - म लव कर्मणि ऎंबुदक्कॆ, करणिय माणे एव ऎंदु व्याख्यानवु, कर्म योगद कर्मवु अनुष्ठिसल्पडुवागले, आत्मज्ञानं यः पत्येत् ..
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18. He who can see non-action in action and also action in non- action, he is wise among men He is worthy and has fulfilled all work 190
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who action in action and action in non -action is wise among men . He is fit to be liberated as he has performed all actions.
+</details>
 </details>
 
 **कर्मणि** क्रियमाण एवात्म-ज्ञानं **यः पश्येद्,  
@@ -119,6 +129,13 @@ The gist is that while doing karmayoga, one has to contemplate on the knowledge 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 क्रियमाणेहि करणि - कर्मयोगद कर्मगळु अनु ष्टिसल्पडुवागले, कॆरॆभूतात्मयाथात्मानुसंधानेन - कावाद आत्मन याथाळ्मॆय अनुसंधानदिंद, तदुभयं - कर्मक्कॆ ज्ञानविशिष्टतॆयू ज्ञा नक्कॆ कर्मविशिष्टतॆयू, संपन्न भवति - सेरिदुदु ऎंदरॆ सिद्धिसिदुदागुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord now speaks on what requires to be done in regard to action and non-action:
+
+Non-action was defined as 'knowledge of the self', and distinct from action.
 </details>
 </details>
 
@@ -167,6 +184,18 @@ What is the import of this saying; What is taught here is this: One can perceive
 
 बेरे कारणदिंद ऎरडू ऒट्टिगिरलसाध्यवॆंदरॆ, स्वरूपभेददिंद ऎरडू ऒट्टिगिर लसाध्यवे ? इल्लवे परस्पर विरोधभावदिंदले ? ऎंदु प्रश्निसबेकागुत्तदॆ. मॊदलनॆय कारणवल्लवु, एकॆंदरॆ एककालदल्ले नोडुवदु, माता डुवदु ऎल्ला साध्यवादुदरिंद ; विरुद्ध भावदिंद ऎंदरॆ गमनस्थान वॆरडक्कू हेगॆ विरोधविल्लवो हागॆ ज्ञान कर्मगळिगॆ विरोधविल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Here, by the, word 'non-action", the knowledge of the self which is different from action and which is the subject under dis- cussion, 18 meant What is stated by saying, "he who can see know- ledge of the self even while work is being done," and "he who can see action while engaging in non-action, that is, the knowledge of the self"? What is taught there is (that they mean respectively) "he who can see, through the constant meditation on the truth about the self, the work itself that is being done to be of the form of knowledge", and "he who can see this knowledge, on account of its being included in karma-yoga, to be of the form of karma" Both these (1 e, action being qualified by knowledge and knowledge being qualified by action) are brought about by meditation, while work is done, on the true nature of the self who has become the agent (of the work) Thus, he who can see the action which contains within itself the constant meditation on the reality of the self, he is wise, that is, he knows the entire meaning of the sastras
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The statement' He who sees non-action in action and also action in non-action' signifies he who can see 'knowledge of the self' as the action is taking place and see action during non action which is 'knowledge of the self'.
+
+In other words: one can see -i) by constantly contemplating on the truth about the self that action being done is in itself a form of knowledge, and ii) also that this knowledge is karma as it is contained in Karma Yoga.
+</details>
 </details>
 
 क्रियमाणे हि कर्मणि कर्तृ-भूतात्म-याथात्म्यानुसन्धानेन तद् उभयं सम्पन्नं भवति।
@@ -195,6 +224,15 @@ Both these (i.e., action in the form of knowledge and knowledge in the form of a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदू अल्लदॆ कर्मानुष्ठानदल्लि आत्मयाथात्मज्ञानद उपयोगवेनु ? ऎंदु केळ बहुदु. ऒंदु कार्यसिद्धिगागि माडुव प्रयत्नगळॊंदिगॆ ईश्वर ध्यानवू सह हेगॆ उपयोगवो हागॆ ऎंब भाववु. सर्पदष्टनादवनिगॆ चिकित्सॆयॊंदिगॆ गरुडध्यानवू सह हेगॆ समंजसवो हागॆये ऎंब भाववु. मुंदिन श्लोक दल्लि कर्मानुष्ठानदॊंदिगॆ आत्म याथात्मज्ञानवु हेगॆ कूडुत्तदॆंदु हेळुव संदर्भदल्लि ई ई ज्ञानदिंदागुव प्रयोजनवू हेळल्पडुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among men,
+
+he is worthy, that is, fit to attam mokşa And he alone has carried out all work, that is, fulfilled the entire purpose of the sastras
+
+He (Sri Krsna) hete explans how the form of knowledge is attamed by work which is actually being done
 </details>
 </details>
 
@@ -237,6 +275,17 @@ What was told in previous sloka as कर्मणो ह्य पि बोद
 
 एवं - हीगॆ, आत्म याथात्मानुसंधानगर्भ॰ - आत्म याथात्मानुसंधान वन्नु ऒळगॊंडिरुवदु, करॆ - करयोगवु ऎंदु, यः पश्यत् - यावनु तिळियुवनो, सः - अवनु, बुद्धि र्मा - प्रकृष्टवाद बुद्धियुळ्ळवनु, ऎंदरॆ, कृत शास्त्रार्थवित् - समस्त शास्त्रार्थवन्नू तिळिदवनु, मनुष्यषु - मनु ष्यरल्लि, सः - अवनु, युक्त - योग्यनु, यावुदक्कॆ योग्यनॆंदु तिळिसुवद क्कागि, मोक्षायार्ह8-मोक्षवन्नु भक्ति मार्गदमूलक हॊंदलु योग्यनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+190 In a long commentary on this verse, Sri Sankara says that seeing non-action (or rather inaction) in action means the realisation that action belongs to the body and not to the Supreme Atman Seeing action in non-action means the realisation that non-action, like action, is attributed falsely to the Supreme Self, when one feels happy at the cessation of the activities of the body or the mind According to Sri Madhva, this verse teaches that the Lord is the real agent of all actions attributed to the individual self. And even when the individual self 18 inactive as during sleep, the Lord is incessantly carrying on His activities.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Both the above are 'accomplished' by contemplating on the true nature of self while the work is being done.
+</details>
 </details>
 
 स एव **कृत्स्न-कर्म-कृत्** कृत्स्न-शास्त्रार्थ-कृत्।
@@ -262,6 +311,11 @@ He alone has fulfilled all actions, i.e., carried out the entire purpose of the 
 
 । प्रकाश सिद्धान रीत्या ऎरडू उपायगळो ऎंदरॆ करवु अवु ज्ञा ज्ञानरूप उपा सनवु आयु. हीगॆ आज्ञा भावदल्लि सहायगळु, इदक्कॆ प्रमाणगळु- “ कषाये कभिप ततोज्ञानं प्रवरते, ततोमां तत्त्व तोज्ञात्वा निशते तद नरम् ” (गी.१८-५५) आ कारणदिंद श्रुत प्रकाशिकॆयल्लि भक्ति जन्यज्ञानवाव्यव हितोपायप्प मनगम्यते” उपासनवे उपायवॆंदु स्पुटवागि हेळिरुवद रिंद करयोगदिंद साध्यवाद भक्तियोगवे उपायवागि एकशास्त्रवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, the one who can perceive actions as described above is wise and knows the shaastras well.
+</details>
 </details>
 
 प्रत्यक्षेण क्रियमाणस्य कर्मणो ज्ञानाकारता कथम् उपपद्यते इत्य् अत्राह --
@@ -276,6 +330,11 @@ How is the form of knowledge accomplished through works which are obviously acti
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इदरिंद कयोगवू ज्ञानयोगवू सह उपायगळु ऎंब वादवु संपूर्णवागि निर इवु. हीगॆ एकशास्त्र” वॆंदु ई“योगशास्त्र”वन्नु श्री यतिवररु हेळिरुवद रिंद, “करज्ञान मुपासनंच” ऎंब श्लोकदल्लि (उपाय विभाग, पुट ९१०) ई मूरू उपायगळॆंदु श्री देशिकरवरु श्री यतिवय्यर अभिप्रायक्कॆ विरुद्ध वागि हेळिदरॆंदु कॆलवरु अन्वयिसुवदु तुंबा अन्यायवाद विषयवु. “स्वधर ज्ञानवै राग्य साध्यभक्तिक गोचरः” ऎंब श्री यामुनेय दिव्य सूक्तिगू विरुद्ध वु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He is fit for release (18).
 </details>
 </details>
 </details>

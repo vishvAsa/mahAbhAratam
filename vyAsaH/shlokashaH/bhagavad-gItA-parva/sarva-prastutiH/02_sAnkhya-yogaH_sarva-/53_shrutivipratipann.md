@@ -172,6 +172,28 @@ OR, because श्रवण is told as श्रुतिविप्रति�
 Here it is shown that there are three पर्वभेदs for ज्ञान – First the तत्त्वज्ञान from शास्त्र, then its उपासन which is of the form of स्मृतिसंततिरूप, then through that साक्षात्कार. असङ्गकर्मानुष्ठानेन निर्मलीकृते मनसि यदा नि ला निश्च स्थास्यति तदा योगम् – The निर्वचन of समाधिः is समाधीयते अस्मिन् आत्मज्ञानम् इति समाधिः मनः - तैलधारावदविच्छिन्नस्थितिहेतुता is told as असङ्ग.. etc. आत्मावलोकनम् अवाप्स्यसि – The word योग means आत्मावलोकन here as per Bhashya. The word योग has the fruit that is attained through नि लबुद्धि of the form of ज्ञानयोग and hence आत्मावलोकन is told. It is told that योगः सन्नहनोपाय-ध्यान-सङ्गति-युक्तिषु (नामलिङ्गानुशासन). Three doubts may arise here – when योग is उपाय how can it be told as फल? Also there will be आत्माश्रयदोष as karmayoga which is आत्मज्ञानपूर्वक has आत्मज्ञान as साध्य. The third is that a स्थितप्रज्ञ does अनुष्ठान through श्रवण-मनन. How can स्थितप्रज्ञता be told as अनुष्ठानसाध्या? So what is this योग which does not seem to be different from नि लप्रज्ञास्थिति but which is told to be attained by it? This is answered in the summary further:
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+53 When your intelligence, well convinced by hearing (from Me) and firmly fixed, stands unshaken in concentrated attention (samadhi), then you will attain the vision of the self (yoga)
+
+When
+
+'Sruti' (here) means 'hearing' (and not the Vedas) your intelligence, which, by hearing (the truth) from us, has become
+
+greatly convinced, which has for its object the eternal, unsurpassed and subtle principle of the self belonging to a species different from all others, and which of iteself is firmly fixed, that is, invariable in form- (when your intelligence which is of this kind) stands unshaken in attentive concentration, purified by the performance of work without attachment, then you will attain to yoga, which is the direct perception of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When your intellect is no longer confused by hearing conflicting statements, and is firmly placed in Me and stands concentrated in mind, then you will attain the vision of the self.
+
+Performance of duty taught in the text 2. 39: 'Now listen to this with regard to Karma Yoga......... based on 'the knowledge of the of real nature of the self, leading to the goal of self- realisation', is being taught by the Lord presently.
+
+Mark, here 'shruthi' means 'shravana' - hearing and not the Vedas.
+
+Listening to Me if your intellect has become enlightened specially 'having for its object', the extraordinary, eternal, unsurpassed and subtie self, then it stands unshaken (firmly, fixed) 'True Yoga comprising vision of the self will result from a concentrated mind purified by actions (duties) done without attachment.
+</details>
 </details>
 
 एतद् उक्तं भवति --  
@@ -206,6 +228,16 @@ What is said is this: Karma Yoga, which presupposes the knowledge of the real na
 - शास्त्रजन्यात्मज्ञानपूर्वककर्मयोगः स्थितप्रज्ञताख्यज्ञाननिष्ठाम् आपादयति,ज्ञाननिष्ठारूपा स्थितप्र स्थितप्रज्ञता तु योगाख्यम् आत्मावलोकनं साधयति इति – The word कर्मयोग and योगाख्यम् आत्मावलोकनम् clarify the first doubt. आत्माश्रयदोष is set to naught by शास्त्रजन्य-आत्मज्ञानपूर्वककर्मयोगः - the आत्मज्ञान that is required for कर्मयोग is शास्त्रजन्य and the आत्मावलोकन is साध्य of कर्मयोग and that is स्थितप्रज्ञताख्य ज्ञाननिष्ठा and योग is आत्मावलोकन and that is फल – so there is no विरोध. The third doubt is set to naught by the words आत्मज्ञान (which is श्रवणमात्रसिद्ध) and ज्ञाननिष्ठा (which is तत्त्वनिश्चय) – this is told in तात्पर्यचन्द्रिका as श्रवणमात्रसिद्धतत्त्वनिश्चय-ज्ञानयोगविषयाभ्याम्. First शास्त्रतः तत्त्वज्ञानम्, तत्पूर्वक-कर्मयोगः, स्थितप्रज्ञताख्यज्ञाननिष्ठा (स्मृतिसन्ततिरूपमुपासनम्), तन्मूलः साक्षात्कारः. Thus we can see ज्ञानपर्वभेद differences in the degree of आत्मज्ञान in these phases. The आत्मज्ञान first can be had only from शास्त्र – नायं भूत्वा भविता वा न भूयः, अजो नित्यः शाश्वतोयं पुराणः - all these were told – only through the shastra this atma jnaana can be had. There is no other way. Just knowing atman exists is not sufficient, atma’s svarupa has to be know well from shastra. Then with that buddhi karmayoga has to be done and then mind gets rid of the impurities of the nature of moha and it becomes pure. Then continuous remembrance will be possible. Then finally atmasaakshaatkaara will happen.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is said amounts to this Karma-yoga, which is preceded by a knowledge of the real nature of the self, based on the sastras leads to a firm devotion to knowledge known as the state of steady understanding and the state of steady understanding, which is in the form of devotion to knowledge, brings about the vision of the self known as yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+What has been stated is: Karma Yoga evolved out of scriptures with knowledge of the self as the goal produces' 'sthitha prajnatha' or the state of firm wisdom- (of the form of devotion to knowledge leading to vision of the self, called Yoga here) (53).
+</details>
 </details>
 
 एवम् उक्तः पार्थो निःसङ्ग-कर्मानुष्ठान-रूप-कर्म-योग-साध्य-स्थितप्रज्ञतायाः  
@@ -216,6 +248,15 @@ What is said is this: Karma Yoga, which presupposes the knowledge of the real na
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna, thus taught, estions about the nature of 'firm wisdom' which constitutes the means for the attainment of Yoga and which itself is attainable through Karma Yoga which consists in work with detachment, and also about the mode of behaviour of a man of 'firm wisdom.'
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Having been taught thus, Arjuna (Partha) questions about the nature of the steady understanding which forms the means for the accomplishment of yoga and which is attainable by means of karma-yogu characterised by work without attachment, and also about the mode of conduct of the man of steady understanding
+
+**Notes:**  
+79 First, the knowledge of truth gained from the Sustras then meditation in the form of a succession of memories, then and through it direct vision Such are the stages of jn nu (TC)  
+80 T C points out that all the three modes of action through speech, body and mind must be deemed to be comprised in the three questions asked about the speaking, sitting and moving of the man of steady understanding Speaking 18 action through speech, going action through the body Sitting' therefore should mean action through the mind, that is, meditation while sitting
 </details>
 </details>
 </details>

@@ -117,6 +117,22 @@ karma, it cannot be without sankalpa. It is also not फलसङ्कल्प
 
 ऎंदु ताळि ऎंबल्लि कामरूप सल्पवॆंदु समासमाडलु साध्यविल्लवु, आग ऎरडू पठ्यायपदवागुत्तदॆ; कामगळ सल्पवु काम सङ्कल्पवॆंदु षष्ठि तत्पुरुषवू सरिहोगुवदिल्लवु एकॆ ऎंदरॆ तत्पुरुषार्थदल्लि ऒंदु पदक्कॆ प्राधान्यवु, द्वंद्व समासमाडिदरॆ सरसवाद ऎरडु शब्दगळ प्राधानवू उंटागुवदरिंद, काम वरि ताः, स्वल्पवरि ताश्च ऎंदु व्याख्यानमाडि सल्प शब्दक्कॆ व्युत्पत्ति मूलक अर्थ हेळिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 He all of whose undertakings are free from desire (for fruits) and a delusive identification (of the body with the self), whose karma has been burnt up by the fire of knowledge, him the wise describe as a rational and discriminating sage
+
+In respect of an aspirant after mokea, all undertakings of actions in the form of obligatory, occasional and optional rites, accomplished through the gathering of the materials therefor and such other secular pursuits, are free from desire in the sense that they are free from attach- ment to results They are also free from a delusive identification 191 That conception of the mind which looks upon one's self as the same as the prakṛts and its gunas is a delusive identification (Actions free therefrom) are free from it by being constantly associated with meditation on the real nature of the self as different from the prakti Those who know the truth call him (se the aspirant after molea) who does work in this way and whose previous karmas have become burnt up by the fire of that knowledge which is about the real nature of the self and which is included in action, a rational and discriminat- ing sage Thus the character of having the form of knowledge arises
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Even the wise call him sage, whose every undertaking is free from desire and delusion ( identifying body with the self) whose actions are burnt up in the fire of knowledge .
+
+The Lord classifies the form of knowledge 'accomplished through works' which is clearly performance of activities:
+
+With the mumukshu, aspirant for release, (whose 'sarve' meaning beginning with money-earning worldly karma towards) the obligatory / occasional etc acts are free from desire, i.e. not attached to fruits and without 'any delusive identification' i.e. sankalpa, if the mind identifies the self with Prakriti and Gunas.
+</details>
 </details>
 
 प्रकृत्या तद्-गुणैश् चात्मानम् एकीकृत्यानुसन्धानं सङ्कल्पः,  
@@ -151,6 +167,11 @@ If the mind identifies the self with Prakrti and its Gunas, it is Sankalpa, i.e.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि सल्प शब्दक्कॆ कर्ममाडबेकॆंब सङ्कल्पवॆंबर्थवल्लवु. आग सल्पवे इल्लदिरुवदरिंद कर्मवे इल्लवागुत्तदॆ. इल्लि सं ऎंदरॆ एकीका रफ्तु, कल्पवॆंदरॆ भ्रांति ज्ञानवु, आदुदरिंदले प्रकृतियिंदलू प्रकृतिय गुणगळिंदलू आत्मनन्नु एकीकरसोणवु. देहवे आत्मा ऎंब भ्रमॆयु कर्मकरत्वदल्लि स्वतंत्रनॆंब ज्ञानवू, कर्मप्रकरणदल्लि कामवॆंदरॆ फल संगवादुदरिंद काम नरि त ऎंबुदरिंद फलस विवरि ता व्याख्यानमाडिरुत्तारॆ; इंतह भ्रमॆयुळ्ळ ज्ञानविल्लदिद्दरॆ आतनु पंडितनॆनिसुव नॆंब भाववु. हागादरॆ अंतह भ्रमारहित ज्ञानवॆंताद्दॆंदरॆ, प्रकृतियुक्त आत्मस्वरूपवु ज्ञानत्व, आनंदत्यादिगळिंद महापरिशुद्धवादुदु. आत्म निगॆ पुर्मा ऎंदु हॆसरु ; एकॆंदरॆ आतनु महापरिशुद्धनु, आतनु “न देवो ननरोन तिर च पादपः” देवनू अल्लवु, मनुष्यनल्लवु इतर प्राणियू अल्लवु, गिडवू अल्लवु, हागादरॆ इवुगळॆल्ला एनु ऎंदरॆ शरीर गळु, करॆयोनयः , कर्म मूलकवागि बंदवु ऎंदु महर्षियु हेळिरु तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Real and genuine Karma Yoga is rid of that Sankalpa through 'contemplation on the real nature of the self as distinct from Prakriti'.
 </details>
 </details>
 
@@ -188,6 +209,20 @@ Those who know the truth call him a sage, who acts in this way and whose previou
 हीगॆ आत्मस्वरूपद याथात्मवन्नु बल्लवनु पंडितनु; देहवु हेय वादुदु, आत्मनु पवित्रनु ऎंब विवेक ज्ञानयुक्तनु. ऊहापोह बुद्धिगॆ पंडा ऎंब हॆसरु, अदन्नुळ्ळवनु पंडितनु. इंतह ज्ञानदिंदुंटागुव प्रयो जनवेनु ऎंबुदन्नु तिळिसुवदक्कागि तत्वज्ञरु अंतह पंडितनन्नु ज्ञानाग्नि दग कल्याणनॆंदु हेळुत्तारॆंदु उपदेशिसल्पट्टितु.ई आत्म याथात्म ज्ञानवॆंब अग्नियिंद सुट्टु होद समस्त प्राचीन कर्मगळुळ्ळवनॆंदु शास्त्रज्ञरु हेळुत्ता रॆंदु तिळिसल्पट्टितु. इल्लि कर्मशब्दक्कॆ कर्मयोगारंभक कर्मवॆंबर्थवल्लवु, आग करयोगवे इल्लवागि निष्पलवादुदागुत्तदॆ. मुंदॆ माडुव पापकर्म वॆंदू ई कर शब्दक्कॆ हेळलागुवदिल्लवु; ई विद्या माहाळ्मॆयिंद उत्तरा घवु उंटागदॆये इरबहुदु; आदुदरिंदले दग कर्माणं ऎंबल्लि कर्म शब्दक्कॆ प्राचीन करवॆंदु व्याख्यानमाडिरुत्तारॆ. ई प्राचीनकरगळु, ईतन कयोगारंभक्कॆ प्रतिबंधकगळाद प्राचीनकरगळॆंदु अम्म हेळबहुदु. या वाग आत्मयाथात्मज्ञानदॊंदिगॆ कयोगवु आरंभिसल्पट्टितो आग योगा रंभनिष्पत्तिगळुंटागि प्राचीन सत्वकगळ नाशवु उंटागुत्तदॆंदादरू अल्प माडबहुदु, इल्लि बुधाः ऎंबुदक्कॆ तत्वज्ञाः ऎंदु व्याख्यानमाडिरु त्तारॆ. प्राप्य स्वरूपवन्नू, प्रास्ताविन स्वरूपवन्नू, प्रास्तावादवनु प्राप्य वन्नु हॊंदुव उपायवन्नू, अदरिंदुंटागुव फलवन्नू, आ फलक्कॆ विरोधिगळु यावुवु ऎंबुदन्नू, हीगॆ शास्त्रगळल्लि हेळिरुव ऐदु विषयगळन्नु चन्नागि
 
 परिशीलिसि तिळिदवरु. हीगॆ करयोगक्कॆ ज्ञानाकारतॆयू उंटु ऎंदू अद रिंद प्राचीनकरगळॆल्ला क्रमेण तॊलगुवुवॆंदू हेळल्पट्टि तॆंदु “अतः” ऎंदा रंभिसि निगमन माडि हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+to action
+
+**Notes:**  
+191 Sri Sankara interprets kama-sankalpa-varystäh as those free from desires and the acts of volition they give rise to T. O explains the meaning of 'sankalpa' thus 'Sark' indicates identification, kalpa' is delusive knowledge  
+192. This means that barma-yoga is directing the activities of the senses on to things favourable for the realisation of the knowledge of the self (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who acts thus is called a sage and his previous karmas are burnt up 'by the fire of knowledge of the real nature of the self 'emanating from his actions; he is a true Karma Yogin (19).
 </details>
 </details>
 

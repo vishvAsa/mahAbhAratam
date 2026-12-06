@@ -44,6 +44,11 @@ title = "24 उत्सीदेयुरिमे लोका"
 
 [[२३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Yet for the
+</details>
 </details>
 
 ॥3.24॥ **अहं** कुलोचितं **कर्म** **न** चेत् **कुर्याम्**  
@@ -59,6 +64,11 @@ title = "24 उत्सीदेयुरिमे लोका"
 सर्वेषां शास्त्रार्थानां सर्वैर् निश्चेतुम् अशक्यत्वाच्  
 छिष्टाचार-दत्त-दृष्टीनाम् उक्ताया अनुवृत्तेः प्रकारम् आलोच्योक्तं  
 **मदाचारेत्यादि**।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** If I did not engage in action scrupulously at any time, men would follow My path.
 </details>
 </details>
 
@@ -76,6 +86,20 @@ If I do not do the work suitable to My station in life, likewise all the virtuou
 
 विशरणाद्यर्थासम्भवात् पुरुषार्थहानाऽपुरुषार्थप्राप्तिरूपो नाश इहोत्साद इत्याह **नष्टा भवेयुर्** इति।  
 "असन्न् एव" (तै.आ.6) इत्य्-आदिवद् एतत्।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 For, if at any time, I do not keep Myself engaged in work without andiffrence, men will follow My path, O son of Prtha (Arjuna), in every respect
+
+24 These men will go to run if I do not do work be the maker of confusion and shall destroy these people
+
+I shall (then)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Should I fail to do work appropriate to My station in life, then even the virtuous men following My example will neglect their duties and on that account they would be destroyed and be lost.
 </details>
 </details>
 
@@ -97,6 +121,18 @@ Thus I would be bringing about chaos among all virtuous men on account of My fai
 +++(विहितस्य)+++ अकरणस्योत्साद-हेतुत्वे +++(सति)+++  
 अवान्तर-व्यापारः **सङ्करः**।  
 स च ब्राह्मणादि-धर्मस्य युद्ध-निवृत्त्य्-आदेः क्षत्रियादिभिर् अनुष्ठानम्।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If 1, the Lord of all, whose will is (unfailingly) true, and whose sport is the creation, sustentation and dissolution of the universe camed out by My will, even though I am born at My pleasure as a mortal man to help the world,134 -1f 1, having descended among men in the house of Vasudeva who is the foremost among wise men, do not keep Myself engaged without indifference at all times in work appropinate to that family then, the wise men who do not know everything (in the sastras) will follow this path of Mine who am the son of Vasudeva the foremost among the wise men thinking that m every way this lone 1s the righteous course And they will attam hell, not having won the self through failure to perform what ought to be done and also through the sin arising from (such) non-performance of duty
+
+If I do not do the work appropriate to (My) famuly, in that way alone all the wise men, determining their duties by depending on My practice, will go to run simply from not domg (their duties) That 18, they will become lost And I shall become the maker of confusion to all wise men by failure to protect the code of conduct prescribed in the sastras For this very reason I shall be destroying all these people 135 Even so, if you, being Arjuna, the son of Pandu,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus due to My failure to conduct Myself as ordained in scriptures, will result in chaos amongst all virtuous men who will be ruined by Me.
 </details>
 </details>
 
@@ -158,6 +194,23 @@ Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the for
 **स्वाधिकारम् अजानन्त** इति।  
 तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the younger brother of Yudhisthira and the leader of the wise claim the privilege of following jana-yoga, then wise aspirants for molşa, who do not know everything and follow your practice, not knowing their own qualifications and not exerting themselves, according to their fitness, to practise devotion to karma, will be ruined Therefore, work alone should be done by one who is worthy of being distinguished as
+
+Wise
+
+**Notes:**  
+133 TC cites VP (VI 7 71-2) as an interesting parallel passage 134. An echo of F P (V 30 80) See Note 8 above on p 4.  
+135 Failure to perform the rituals and duties proper to one's caste and stage of life causes spiritual damage through the intermediate state of confusion of duties A Ksatriya giving up fighting in war, which is what a Brahmin's duty 18, offers an illustration of such confusion From such confusion follows disqualification for the performance of enjoined duties and rituals This consti- tutes the spiritual damage (TC)  
+136 T C here anticipates and argues against a modern view that the Gita teaches the gospel of the pursuit of worldly or secular activity The unlearned men of verse 26 are not the worldly-minded, and the work to which they are attached is not secular activity Were it so, the wise would be called upon to indulge in secular activities giving up religious duties and works This goes against the entire trend of the teaching so far Moreover, the context here 19 concerned with the nature of the self and the means for self realisation It is pointed out therefore that the unlearned are those having imperfect knowledge of the self, and the work to which they are attached is enjoined duty and rite.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly if you Arjuna, a son of Paandu and a brother of the most virtuous Yudhishtira claim fit enough to follow Jnaana Yoga, (fail to do your duty) then the virtuous aspirants not understanding their competence would, to follow your way, give up the practice of Karma Yoga and will be lost.
+</details>
 </details>
 
 
@@ -174,6 +227,11 @@ Therefore work should be done by one who is recognised as learned and worthy.
 <details><summary>वेङ्कटनाथः</summary>
 
 "लोकसङग्रहं" 3।20 इत्यादिनोक्तम् उपसंहरति अत इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence even the one recognised as learned should 'do work' (24).
 </details>
 </details>
 </details>

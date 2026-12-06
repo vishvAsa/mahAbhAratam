@@ -74,6 +74,24 @@ something which is not seen sofar. So Indra sends Agni, Vayu etc ….
 
 भाष्यार्थवु :- मुंदॆ १०-१९रल्लि प्राधान्यतः ऎंदु तन्न विभूतिगळल्लि प्रधानवादुदन्नु हेळुवॆनु ऎंदु मुंदॆ उपपादिसि हेळुवहागॆ, हिंदॆयू प्रधानवादुवुगळ सत्तॆयल्ला तन्न अधीवादुदॆंदु हेळिदरु. अदु हेगॆ ऎंदरॆ अवुगळिगॆल्ला तानू आत्मवागिरुव विश्वतोमुखत्वदिंद ऎंदु तिळिसिदरु. ईश्लोक दल्लियादरो सत्व प्रवृत्तिगळू अनुकूल प्रतिकूल रूपदल्लिरुवुवुगळॆल्ला तन्न अधीनवे ऎंदु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 I send out heat I withhold and let out rain 1 alone am that which is opposed to death and (I am) (that which causes) death 0 Arjuna, (I am) that which exists and also that which does not exist
+
+ト
+
+It is
+
+It 14 I who, in the forms of fire, the sun, etc send out heat I who withhold rain at the commencement of summer
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I radiate heat and withhold and send forth the rain. I am immortality as well as death personified. O Arjuna I am being and non-being both.
+
+Through Agni, sun, I produce heat, withhold rain during summer, pour out rain during rainy season.
+</details>
 </details>
 
 **अमृतं चैव मृत्युश् च** येन जीवति लोको येन च म्रियते, तद् उभयम् अप्य् अहम् एव।
@@ -149,6 +167,18 @@ Sloka
 
 सदसच्चाह मेव - सत् असत्‌ ऎरडू नाने, ऎंदरॆ सद्यद्वा ते - ई वत्रमानकालदल्लि यावुदु इरुत्तदो अथवा असत्यततीतमनागत॰च - यावुदु ईगिल्लदॆ भूत कालदल्लागलि इद्द, भविष्यत्कालदल्लागलि इरुव सावस्थावस्थित चिद चिद्दस्तु शरीरतया - समस्तगळाद अवस्थॆगळल्लू इरुव समस्त चिद चिद्वस्तुगळन्नू शरीरवागि हॊंदिरुवदरिंद, तत्तप्प कारोहमेव - आया प्रकारवागिरुवनु नाने ; श्री पराशरु, “यदस्तियनास्ति च विप्रवर” ऎंबल्लि (वि. पु २-१२-३८) *आस्ति नास्ति” शब्दगळल्लि अ शब्ददिंद हेळल्पडुव स्वरूप पिकारविल्लदिरुव चिद्वर्गवॆल्लवू, नास्ति शब्द वाच्यवाद समस्त अचेनवर्गवू श्री महाविष्णुवे ऎंदु तम्म प्रिय शिष्यराद मैत्रेयरिगॆ उपदेशिसिरुत्तारॆ; इदू एतरिंद ऎंदरॆ विष्णुवु सत्व विश्वक्कू आत्मावादुदरिंद, हीगॆ विश्वतोमुख त्ववु अल्लियू उपपादितवु. किमत्रबहुनोन ऎंबुदरिंद, सदसच्चाह मेव ऎंदु सामानाधिकरण्यक्तियु निगमन माडल्पट्टितॆंदु तिळिसुव संदर्भ दल्लि, आहंक्रतुः ऎ॰दारंभि, सदसच्चाहं ऎंदु पूरैसिदुदर अभिप्राय वेनॆंबुदन्नु मुंदिन वाक्यदिंद स्पष्ट पडिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the same way, it is who let out rain during the ramy season I alone am that which is opposed to death and am also death I alone am that by which the world lives and that by which it dies 49 Why say more (about this)? It is I who am both that which exists and that which does not exist That which exists is what is in existence at the prescat time That which does not exist is what has already taken place and what has not yet taken place The morning is that, on accourt of (all) .telligent and non-intelligent tbmgs existing in all st. tes bemg My body, Lalone am existent, having all things for My mode: 440 In this way, they 441 too worlup Me, continuously meditating, through the realisation of (My) oneness, that because of the entire universe as differentiated mto names and form, marked by diversity in various ways, being My body, I alone exist having them for My mode, 442
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am both the conditions, those by which men live and those by which they die; what is present is Myself and what existed and that yet to come are all Myself.
+
+Sentient and non- sentient entities constitute My body.
+</details>
 </details>
 
 एवं बहुधा पृथक्त्वेन विभक्त-नाम-रूपावस्थित-कृत्स्न-जगच्-छरीरतया तत्-प्रकारो ऽहम् एवावस्थित इत्य् एकत्व-ज्ञानेनानुसन्दधानाश् च माम् उपासते, ते एव महात्मानः।
@@ -181,6 +211,11 @@ Bhagavan says in the 10th chapter that HE will tell about the primary ones among
 
 अनुसंधान माडुववरागि, मामुपासते - आ महात्मराद ज्ञानिगळु नन्नन्नु उपासनॆयन्नु माडुत्तारॆ. आदुदरिंद शरीरात्मभावदिंद एकत्वानुसंधानवे समंजसवाद एकत्ववे विना स्वरूपैक्य रूप एकत्वदिंद सामानाधिकरण्यवु सिद्दि सुवदिल्लवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The wise worship Me realising that my essential unity in terms of the entire universe replete with names and forms and abounding in pluralities forming My body (19).
+</details>
 </details>
 
 एवं महात्मनां ज्ञानिनां भगवद्-अनुभवैक-भोगानां वृत्तम् उक्त्वा, तेषाम् एव विशेषं दर्शयितुम् अज्ञानां काम-कामानां वृत्तम् आह --
@@ -197,6 +232,13 @@ Thus, after depiciting the character of the noble-minded, whose enjoyment consis
 विशिष्टाद्रॆत भावक्कॆ मात्रवे गीता वाक्यगळु सर्वसमंज सवा गुत्तवॆंबुदन्नु इल्लियू इन्नू अनेक कडॆगळल्लू ऊहिसबहुदु. साक्षात्तागि स्वरूपैक्यवु ऎल्लियू बोधिसल्पडलिल्लवु. भेदवु ग्रंथादियल्लि ग्रंथ मध दल्लि अनेक कडॆगळल्लू उपसंहारदल्लि उपपादितवॆंदु हिंदॆये प्रदर्शिसिरु तेवॆ. हागादरॆ ऐक्य हेगॆ ऎंदरॆ शरीरात्मभावदिंदुंटागुव विशिष्टतॆयिंद ऐक्यवु. इदीग १५ नॆय श्लोकद एकन पृथन ऎंब पदगळ
 
 अर्थवॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, after having expounded the mode of life of the great-minded sages, whose enjoyments consist only of the experience of the Lord, and in order to demonstrate their greatness, He (Sri Krana) proceeds to
+
+ate the mode of life of the ignorant who seek after objects of desire
 </details>
 </details>
 </details>

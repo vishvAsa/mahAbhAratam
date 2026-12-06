@@ -97,6 +97,20 @@ Because of My being very dear to them, they are unable to find support for their
 
 भाष्यार्थवु:-“भजनन्यमनसः” ऎंबुदरिंद अनन्य मनस्करागि नन्नन्नु उपासिसुत्तारॆंदु हिंदिन श्लोकदल्लि हेळल्पट्टितु. इंतह अत्यर प्रीत्यतिशय लक्षणॆयुळ्ळ अवस्थॆयिंद प्रेरितवादवु यावुवॆंदरॆ कीर्तन, श्रवण, नमस्कारादिगळॆंदु ई श्लोकदल्लि हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 Those (who wish to be) in constant union (with Me), worship Me, out of devotion, always singing My praises, putting forth endeavours (to serve Me) with firm resolution, and bowing to Me in reverence
+
+Those in union (with Me), that is, those who desire eternal union (with Me) and who are resolved on service to Me with all their heart and soul, worship Me always On account of My being exceedingly dear to them they are unable to find sustenance for their souls even for the atomic fraction of a moment without singing My praises, putting forth endeavours (to serve Me) and bowing (to Me) m reverence
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Others too who engage themselves in sacrifice by cultivation of knowledge worship Me as one in many ways taking
+
+with Unable to spell out as to in what measure I am dear to them, they cannot sustain themselves even for a moment without singing praises to Me.
+</details>
 </details>
 
 मद्-गुण-विशेष-वाचीनि मन्-नामानि स्मृत्वा पुलकित-सर्वाङ्गा हर्ष-गद्गद-कण्ठाः श्रीराम-नारायण-कृष्ण-वासुदेवेत्य् एवम्-आदीनि **सततं कीर्तयन्तः,**
@@ -179,6 +193,16 @@ they are
 तथैव - हागॆये ऎंदरॆ यावागलू अदन्ननुसरिसिये, ऎंदरॆ यावागलू एकांतभक्तियिंदले मत्तस्वरनादि केपु - ऎल्ला कर्मगळाद नन्न आराधनॆ मॊदलादवुगळल्ल, तदुपकारकेषु - आ आराधनॆगळिगॆ उपकारकगळाद, भवननंदनवनकरणादि केषु च - देवालय, हूतोट मॊदलादवुगळन्नु निर्मिसुवदरल्लू सह. दृढव्रताः यतमानाः - दृढसङ्कल्पयुक्तरागि यत्निसुव, भक्तिभारावन मितमनो बुद्ध भिमान पदद्वय करद्वयशिरोभि रत्नांगै - मूलद भक्ता नमस्यंतश्च ऎंबुदक्कॆ इदु व्याख्यानवु, नमस्कारवु, अष्टांगयुक्त वागियू भक्तियु निरतिशयवादुदरिंद अदर भारदिंद देहवॆल्ला नम्रवागिरबे कॆंदु तिळिसुत्तारॆ. भक्तिय भारदिंद बग्गिद; मनस्क, बुद्धि, अभिमान, ऎरडु कालुगळु, ऎरडु कैगळु, शिरस्सु हीगॆ ऎंटु अण्णगळुळ्ळवनागि, हीगॆ दंडवत्पणा मवन्नु माडबेकॆंदू, भूमियु अ॰तह भक्तिपारवश्यदिंद प्रणामक्कॆ उचितवे ऎंदु कूड पर्यालोचिसदॆ नमस्कारमाडबेकॆंदु मुंदॆ तिळिसु तारॆ.-अचित पांसु कर्दम शरादिके धरातले दंडवत्पणिपतंतः मरळु कॆसरु चुच्चुव सण्ण बॆणचुकल्लु मॊदलादवुगळुळ्ळद्दॆंदू पर्या
 
 लोचनॆयिल्लदॆ भूमियल्लि ऒंदु दंडदहागॆ बिद्दु प्रणाम माडुववरागि, सततं मां - यावागलू नन्नन्नु हीगॆ सततं ऎंबुदन्नु ऎल्लदक्कू अन्न यसतक्कद्दॆंब भाववु इदु “क्षणाणुवापि” ऎंब प्रयोगदिंद ई अन्वयवु व्यक्तपडुत्तदॆ. नित्ययुक्ता ऎंदरॆ नित्ययोगं कांक्षमाषाः - श्रीयःप्रतियॊंदिगॆ दिव्य वैकुंठदल्लि नित्य योगवन्नु अपेक्षिसुववरागि, आत्मां तं - तम्म आत्म विरुववरॆगू ऎंदरॆ आत्मनु हेगॆ नित्यवो हागॆ सदा, मद्धास्य व्यवसायिनी- नन्नल्लि अवरिगिरुव स्वाभाविक दास्य कृषियन्नु माडुत्ता, ऎंदरॆ दास व्यवसायवु कैर्याभिवृद्धियल्लि परिणतियन्नु हॊंदुवदरिंद कैर्याभिवृद्धियन्नॆसगुवरागि, अथवा आत्मांतं - देहविरुववरॆगू, उपा सते - उपासनॆयन्नु माडुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Ro- membering My names which are expressive of particular qualities of Mine, they always utter Narayana, Krsna, and Vasudeva, and such other names, with every part of their bodies thrilled and their voices made low and indi tinct with joy In the very same manner, (te, with devotion at all times) they put forth endeavours (to serve Me), in works done for My sake, such as worship, and in other activities helpful to them, such as the making of temples and gardens (attached) thereto) The eight orgens430 the manas, the buddhi the ahankara, the two feet, the two hands and the head having been made to bend down by the weight of loving devotion, they prostrate themselves on the very earth like a stick (falling down), not caring for dust, wot mud, small stones and similar things therem
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Chanting My names conveying My special attributes, goose pimples appearing on their body they happily cry out Narayana, Krishna, Vaasudeva etc. They undertake activities for My sake like building temples, cultivating flower plants and prostrate ignoring dust, mud and gravel with ashtaanga - manas, Buddhi, Ahankaara, the two feet, two hands and the head.
 </details>
 </details>
 
@@ -266,6 +290,17 @@ Aspiring for eternal communion with Me, desiring eternal union with Me, they wor
 ततस्स वासुदेवति विद्व द्वि: परि पठ्यते” ईतनु समस्त स्थळदल्लि इरुवदरिंदलू समस्तवू ईतनल्लिरुवद रिंदलू वासुदेवनु ऎंदु हेळल्पट्टिरुत्तदॆ. “वासनाद्वासुदेवस्य वासि तंते जगत्रयं । सत्वभूतानिवासोसि वासुदेव नमोस्तुते” ऎंब व्यासोक्तियू वासुदेव शब्दद निर्वचनवन्नु बोधिसुत्तदॆ. हीगॆ भगवन्नाम गळु अमोघार्थगळुळ्ळद्दागि सर्वेश्वरन स्वरूप रूपगुण चेष्टितगळन्नु हॊगळुत्तवॆ. इंतह भगवन्नामगळ अमोघार्थगळन्नु ग्रहिसुव आशॆयुळ्ळ वरु विष्णु सहस्रनामवन्नु भाष्यदॊंदिगॆ सेविसतक्कद्दु.
 
 हीगॆ कीर्तन मॊदलादवुगळन्नु ईतनु गोप्यवागि नडॆसुवनू अल्लवु. यावाग आतनल्ले सततं सर्वदा मनस्सु सक्तवायितो आग आतनु निर्लज्जनागि आतन नामगळन्नु घट्टियागि उच्चरिसु वनु, हुच्चनहागॆ लज्जॆयिल्लदॆ गानमाडुवनु, बालन हागॆ नर्तनमाडुवनु, इंतह अवस्थॆगळू सह प्राप्तवागुत्तवॆंबुदू सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+430 Vide Sattvata-samhstä (VI 187) for a description of this kind of prostra tion with eight organs Note that it is described here as impelled by devotion
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They aspire for eternal union with Me (14).
 </details>
 </details>
 </details>

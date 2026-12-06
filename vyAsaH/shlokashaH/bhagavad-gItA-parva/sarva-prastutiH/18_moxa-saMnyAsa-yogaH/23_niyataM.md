@@ -102,6 +102,16 @@ Sloka
 
 भाष्यार्थवु-सात्विक कल्मद लक्षणवन्नु तिळिसुत्तारॆ. नियतं ऎंदरॆ स्ववर्णाश्रमोचितम् , अधिकारियाद तन्न वर्णाश्रमद धरगळिगॆ योग्य वादुवागियू, सण्णरहितं ऎंदरॆ कत्यादि सङ्गरहितं - कत्ववे मॊद लाद सण्ण विल्लदुदागियू, इल्लि आदिपददिंद ममता हेळल्पट्टितु, हिंदॆ ३नॆय अध्यायद ३०नॆय श्लोकदल्लू, पुनः ई अध्यायद आरनॆय श्लोकदल्लू कर दल्लि करत्वममता फलत्यागगळिरबेकॆंदु हेळल्पट्टवु ; ई श्लोकद अफल प्रेप्पुना ऎंबुदरिंद फलत्यागवु हेळल्पडुवदरिंद इल्लि सण्णरहितं ऎंबल्लि कत्व मत्तु ममता इल्लदिरुवदागियू, ऎंदु इष्टु मात्रवे अर्थवु, मत्तु अरागद्वेषतः कृतं, ' ऎंदरॆ कीरिरागात् अकीरिद्वेषाच न कृतं - कीरियु बेकॆंब आशॆयंदलागलि, अथवा प्राप्तवागिरुव अपयशस्सिनल्लि द्वेष भावदिंदलागलि, माडल्पडदे इरुवदागियू, इदर तात्परवन्नु व्यक्तपडिसु त्तारॆ, अदंभेन कृतमित्यर्थः – दंभक्कागि माडिदुदल्लवॆंब भाववु, ख्याति पूजॆगळिगागि माडिदुदल्लवॆंब तात्परवु. हागादरॆ कार माडुववनभाववु हेगिर बेकॆंदरॆ हेळुत्तारॆ-अफलप्रेपुना ऎंदरॆ अफलाभिसंधिना . फलाभि संधि इल्लदे इरुववनिंद, कार मितेवकृतं - माडल्पडतक्कदु ऎंबिष्टु मात्र भावनॆयिंद माडल्पट्टद्दागियू, यत्नर - याव कर उंटो, तत्सा कमुच्यते - अदु सात्विकवॆंदु हेळिसिकॊळ्ळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 That work 18 said to be characterised by the sattva which is obliga- tory, devoid of attachment and is carried out without desire or aversion by one who does not long for its frusts
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That action ordained by the scriptures is said to be Saatthvika which is not accompanied by the sense of
+</details>
 </details>
 
 **अरागद्वेषतः कृतं** कीर्ति-रागाद् अकीर्ति-द्वेषाच् च न कृतम्;  
@@ -137,6 +147,18 @@ and 'without desire or aversion' means that it is not done through desire to win
 
 मोक्षार्थिगॆ पर ब्रह्म विषयक सज्जि उंट ; मत्तु प्रतियॊंदु करवु, यावुदो ऒंदु उद्देशदिंदले माडल्पडुत्तदॆ ; मोक्षार्थियू मोक्षकामनॆयिंदल्लवे कर वन्नु ऎसगुवनु ; हीगिरुवाग सण्णरहितं ऎंदू अदागकृतं ऎंदु हेळि दुदर अभिप्रायवेनु? ऎंदरॆ अदक्कागि कत्यादिसङ्गरहितं ऎंदू, कीरि रागात् नकृतं ऎंदू व्याख्यान माडिरुत्तारॆ ; कीरागविल्लदॆ माडतक्कद्दॆंब व्याख्यानवेनो सरिहोयितु, आ कीर्ति द्वेषाच्च न कृतं ऎंब व्याख्यानवु हेगॆ ? अकीरिय द्वेष बेडवॆंदरॆ अकीरि इरबहुदो ऎंदरॆ, अर्थवु हाग इवु ; ईतनु नियतकानुष्ठान माडुवनल्लवॆंब अकीरियल्लि द्वेषबुद्धियिंद माडिदरॆ, आग दंभक्कागि आचरिसुवनॆंदागुत्तदॆ ; हागॆ माडल्पडदिरुव करवु ऎंब भाववु. ऒट्टु तात्सरवन्नु अदंभेनकृतं ऎंदु व्यक्तपडिसिरुत्तारॆ. हिंदॆ १६-१८नॆय श्लोकदल्लि राजसतपस्सिन लक्षणवन्नु हेळुवाग “तपो दंणीन चैवयत्” ऎंबल्ले तोरिबरुवहागॆ, दंभदिंद माडिद करवाग कूड दॆंदु हागॆ व्याख्यानवु, अथवा इन्नॊंदु विधवागियू नयनवन्नु माड बहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That which is obligatory, that is, is appropriate to one's caste and stage of life is devoid of attachment, that 18, 18 devoid of attach- ment such as that of agency and is carried out without desire or aversion, that 18, is not performed through desire for fame and a version from ill fame, or, in other words, is performed without ostentation and is performed by one who does not long for its fruits, that is, by one who does not aim at obtaining the fruits and is actuated by the conviction that it ought to be done that (work) is said to be characterised by the sattva
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That act which is undertaken through sheer ignorance (delusion), without regard to consequences, loss, injury and one's capacity, is declared as Taamasika.
+
+That doer (agent) is said to be Saathvika who, free from attachment, unegotistic and endowed with firmness and vigour and is unswayed by success or failure.
+</details>
 </details>
 
 **अफलप्रेप्सुना** अफलाभिसन्धिना कार्यम् इत्य् एव कृतं **यत् कर्म, तत् सात्त्विकम् उच्यते।**
@@ -170,6 +192,11 @@ ch karma is said to be saatvika.
 हेगॆंदरॆ ? विहितकरगळादरू रागद्वेषादिगळिगॆ वशवागिरबहुदु; * हेगॆंदरॆ? पुत्रकामनॆयिंद माडुव पुत्रकामेष्ठियू शास्त्रविहितकरवे, कॆलवु अधिकारिगळिगॆ ऎंदे नियतवागिरबहुदु ; अंतह करवु सण्ण फलरहितगळल्लदॆ, राग प्राप्तवादुदरिंद, अदु सात्विकवागलारदु ऎंब तात्परवु: कामेप्पुना - कृतवादरॆ मुंदॆ राजसवॆंदु हेळल्पडुत्तदॆ. हागॆये शास्त्र विहित करवु द्वेषदिंदलू माडल्पडबहुदु. परीक्षिद्राजन सर्पयागवू, श्री पराशररिंद माडल्पट्ट राक्षसनाश सत्रवू, सह द्वेषप्रेरितवादुवादुदरिंद सात्विकवाग लारवु; इ॰तह रागद्वेषगळिरकूडदॆंदु अरागद्वेषतः कृतं ऎंब प्रयो गवॆंदागलि भाविसबहुदु ; इवुगळल्लि मॊदलिन अर्थवे युक्तवागि तोरुत्तदॆ.
 
 आदुदरिंद करवु सात्विकवागबेकादरॆ अधिकारिगॆ नियतवागिरुवदू अल्लदॆ रागद्वेषादिगळिल्लदॆ, कत्व ममता फलाभिसंधिगळिल्लदॆ इरबेकु. आग अद रिंद ईश्वरानुग्रह उंटागतक्कद्दागि अंतह करवु निरतिशय श्रेयस्सिगॆ सहकारियागुत्तदॆ ऎंबुदु तात्परवु. हीगॆ इल्लि सात्विकत्याग भाववु करकॆ हेळल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Niyatham' meaning obligatory work appropriate to one's varna and stage in life (aashrama) which when done without attachment to doership, without desire for fame and dislike to acquire notoriety, and without ostentation, is said to be Saatthvika (23).
 </details>
 </details>
 </details>

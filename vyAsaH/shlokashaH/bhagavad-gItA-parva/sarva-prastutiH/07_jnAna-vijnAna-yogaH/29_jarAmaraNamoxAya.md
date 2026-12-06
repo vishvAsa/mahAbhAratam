@@ -81,6 +81,27 @@ This and the next sloka are introducing the topic of the next chapter. Here य�
 
 भाष्यार्थवु :- जरामरण मोक्षाय - जरामरणद मोक्षक्कॆ ऎंदरॆ प्रकृति नियुक्तात्म स्वरूप दर्शनाय - प्रकृतियिंद बिडल्पट्ट जीवात्मद स्वरूपद दर्शनक्कागि, मामाश्रि - निन्नल्लि अज्जि प्रपत्तियन्नु अनुष्ठिसि, ये यत - यारु अराधनॆ मूलक उपासनक्कागि यत्निसुवरो, ते अवरु, तन्नह्मविदुः - आ समष्टिरूप जीवात्म तत्त्ववन्नु तिळियुत्तारॆ. अध्यात्मंच कृत् निदुः - अध्यात्मवन्नु संपूर्णवागि तिळियुत्तारॆ, कम्मचाखिलं विदुः- कर समस्तवन्नू तिळियुत्तारॆ ॥ २९ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29. Those who resort to Me and endeavour for liberaison from old age and death (ie, the state of kawalya)-they know that brahman (or the self), all about what is connected with the self and the whole of harma (or activities leading to rebirth).
+
+Those who resort to Me and endeavour for (the attainment of) liberation from old age and death, that is, for the vision of the real nature of the self in a state of separation from the prakrts-they know that brahman (or the self) They also know all about what dwells with the self They further know the whole of karma (of activities leading to rebirth.)870
+
+ये
+
+enforganfoda an enferum à fag: 1
+
+**Notes:**  
+370 Tad-brahma, adhyatma and karma are explained in the commentary on VIII. 8
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who have taken refuge in Mc, strive for liberation from old age and . They know brahman (the Absolute self), nature of that self and activities leading to rebirth (karma aspects)
+
+Whoever takes refuge in Me and makes efforts for deliverance from old age and death i.e. for knowing the real nature of self as distinct from Prakriti they come to know Brahman besides the individual self and karma aspects (this type of attainment goes by the name 'kaivalya') (29).
+</details>
 </details>
 </details>
 

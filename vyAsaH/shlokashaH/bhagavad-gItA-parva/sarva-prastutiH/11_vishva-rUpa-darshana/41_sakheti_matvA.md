@@ -78,6 +78,20 @@ Infinite power, boundless valour, being the Inner Self of everything, being the 
 
 भाष्यार्थवु :- हिंदॆ ४० नॆय श्लोकदल्लि अर्जुननु स्वामिय महिमॆ यन्नु अनवीर्यामि तविक्रमस्तं सर्व॰ समापोषि ततोसि सर्व ऎंदु कॊंडाडिदुदन्नु ज्ञापिसि, प्रथमतः “अजानता महिमानं तवेमं मया” ऎंबुदक्कॆ व्याख्यानवन्नु दयपालिसुव संदर्भदल्लि महिमॆ ऎंता द्दॆंबुदन्नु अनुवादमाडि हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41 Not knowing this572 greatness of Yours, and ether through want of consideration or through affection looking upon You as a friend, whatever has been said by me rudely such as (addressing You as) "0 Krona, O Yadava. O friend",
+
+43 And whatever disrespect has been shown to You in fun, while playing, reclining, sitting together or dining, whether alone or in the presence of (companions)- for all these, O being from whom there can be no fall, I crave pardon of You who are immeasurable
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (11.41):** thus You are everything (40 )
+
+Not aware of Your greatness comprising infinite powers, limitless bravery, You being the inner self of everything / the creator of the Universe and either through ignorance or considering as a friend or negligence through intimacy I, discourteously called out for You as 'O Krishna, O Yaadava, O my friend'.
+</details>
 </details>
 
 **अजानतया मया प्रमादात्** मोहात् **प्रणयेन** चिर-परिचयेन **वा सखा** इति मम वयस्य इति **मत्वा**  
@@ -119,6 +133,13 @@ Sloka
 
 तव-सर्वॆश्वरनाद निन्न अनंतवीर इवेनु, अमितविक्रमत्ववेनु, इवुगळिगॆ अर्थवु हिंदॆ बरॆयल्पट्टिरुत्तदॆ, सर्वांतरात्मत्व, स्पष्टत्यादिक-समस्त विश्ववन्नु सृष्टि सोण, आदिशब्ददिंद, पालन प्रळयवे मॊदलादवु, यो महिमा याव महिमॆयुंटो, तमिमं-अंतह इदन्नु, अजानता तिळियदिरुव, मया नन्नि॰द, प्रमा दात् ऎंदरॆ मोहात्-भ्रमॆयिंदलू मत्तु प्रणयेन ऎंदरॆ चिरपरि चयेन वा बहुकालदिंद बंद परिचयदिंदलू, सखेति-ऎंदरॆ मम वयस्य इति-नन्न स्नेहितनॆंदु, मत्सा-भाविसि हे कृष्ण हे यादव हे सखेति-ऎलो कृष्णने, यादवने, स्नेहितने ऎंबदागि, त्वयि इंतह अपार महिमॆयुळ्ळ निन्नल्लि, प्रसभं ऎंदरॆ विनयापेतं-विनय भावविल्लदॆ ऎंदरॆ अहंकारदिंद, यदु.यावुदु हेळल्पट्टितो, मत्तु यज्ञ-याव परिहासार्थ - परिहासक्कागि, सर्वदैव सत्कारोर्हं - यावागलू सत्कारक्के योग्यनाद नीनु, असत्यतोसि - तिरस्करिसल्पट्टिरुत्तीये, सह कृतेषु विहारशय्यासन भोजनेषु चऒट्टिगॆ माडल्पट्ट आटवेनु, मल गोणवेनु, असनदल्लि कूतिरोणवेनु, भोजनवेनु, इवुगळल्लॆल्ला, एका “वा इन्नु यारू इल्लदॆ, नाविब्बरे एकानवागिरुवागलागलि, समक्षंवा इतरर समक्षदल्ले यागलि, यदसतृतोसि- तिरस्करिसल्पट्टिरुवॆ ऎंबुदु यावु दुंटो, तत्सर्वं-अवॆल्लवन्नू, अप्रमेयं-अ परिच्छेद्यनाद, त्वां- निन्नन्नु, अहं महापराधियाद नानु, कामये-क्षमॆयन्नु केळिकॊळ्ळुत्तेनॆ. तुंबा परिचयविद्दु विहार शय्यासन भोजन कालगळिगॆ ऒट्टिगिरुवदरिंद, तुंबा महिमॆयुळ्ळवनल्लि गौरववु कम्मियागुवदॆंबुदु लोकदल्लि प्रसिद्धवु. हित्त लिन गिड मद्दल्लवॆंदु हेळुव लोकोक्तियुंटु. हागॆ अर्जुननु कृष्णनिगॆ सोदरत्तॆयमगनागि हीगॆ संबंधविद्दुदरिंद आहारविहार शय्यादिगळल्लि ऒट्टिगॆ अन्वयविद्दुदरिंद श्री कृष्ण भगर्वारवर अतिमानुषदिव्य चेष्टितॆगळु प्रसिद्धवागि द्दरू, अवर परत्ववन्नु मरॆतु, मोहदिंद सरियाद सत्कारवन्नु तोरिसदे इरुव अपराधक्कागि क्षमॆयन्नु बेडुत्तानॆ. परतत्ववन्नु वसुदेवनु मनॆ यल्ले इट्टु कॊंडिद्दरू तीर्थयात्रा कालदल्लि अनेक ऋषिगळॆल्ला सेरिरुवाग,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Your greatness 16 such that it consists of infinite power, un- measured heroism being the Inner Self of all, being the creator and similar glories by me who did not know this, thinking of You as a friend, whether out of want of consideration, that is, out of delusion,
+
+or through affection, that is, through long acquaintance, whatever had been said rudely, that is, without showing proper deference, such as (addressing You as) "O Krapa, O Yadava. O friend": and whatever disrespect had been shown in fun to You. who are worthy of being honoured at all times whatever disrespect had been shown to You, while playing, reclining, sitting or dining together, whether alone678 or in the presence of (companions),- for all these, I crave pardon of You who are immeasurable
+</details>
 </details>
 
 **यच् च** परि**हासार्थं** सर्वदैव सत्कारार्हस् त्वम् **असत्कृतो ऽसि;**  
@@ -151,6 +172,20 @@ wh while sporting, lying down, sitting or dining together either in privacy or w
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आतनु श्री नारदरन्नु प्रश्निसुत्तानेनॆंदरॆ - कर्मगळिंद कर्मनाशवु, “ करणा कल्मनिर्हारो यथास्कान्न दुष्क ताम् ” (१०.८४, २९) हेगॆ उंटागुत्तदॆ ? अदन्नु दयमाडि तिळिसि. कॆसरन्नु कॆसरिनिंद तॊळॆयबहुदे ऎंदु केळलु ; आग नारदरु नक्कु “ सन्निकृष्टो हि मत्ता नामनादरण कारणम्” महिमॆयुळ्ळ वस्तुवु तुंबा समीपदल्लिद्दरॆ, अदर माहात्म यन्नु भाविसदे तिरस्कार उंटागुत्तदॆ ; लोकगुरुवु मनॆयल्लिद्दरू, आत नन्नु बिट्टु नन्नन्नु केळुत्तीये ऎंदु हेळि, उत्तरवन्नु हेळुत्तारॆ. *वर्णाश्रमगळिगॆ विहितवाद कर्मगळन्नु फलाभिसंधि रहितनागि अनुष्ठिसि, सर्व कर्माराध्यनाद श्रीकृष्णनल्लि समर्पिसिदरॆ, उपायानुष्ठानक्कॆ प्रतिबंधक गळाद पुण्य पाप कर्मगळ नाश उंटागुत्तदॆंब तात्पर्यवु. हीगॆ अनुष्ठ सिद नित्यकर्मानुष्ठानवु कॆसरल्लवु. चन्नागि पवित्रीकरिसुव शक्तियुळ्ळदु ऎंबदागि श्री नारदरु हेळिदरु, अदु कर्दमवागुवदिल्लवु. गंगानदिय पुण्यतीर्थदहागॆ अकर्दमवु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+573 Eka' is understood by Sri Madhva as an epithet of Sri Krupa, meaning the only doer' Jayatirtha's gloss explains that e' stands for cha' in the sense of one' and' ka' for' door'  
+574 Priya priyayari ass is construed by Sri Ramanuja as priyah priyaya arhass and by Sri Sankara as priyah priyayah arham In the latter case, Sn Kreps is entreated to forgive Arjuna as a lover forgives his beloved Both constructions are not free from grammatical difficulty
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I crave for Your forgiveness for having shown disrespect while jesting relaxed, playing, sitting or eating, and while alone or in company of many friends.
+
+You are incomprehensible (41 and 42).
 </details>
 </details>
 </details>

@@ -58,6 +58,11 @@ The nature of the knowledge which exists at the last moment is that it leads to 
 It is not that the nature of final thought is such with respect to Bhagavan. It is the nature of final thought common to everything (सर्वसाधारणस्वभाव of अन्तिमस्मृति). The word अन्ते in mula means the same as what was told in previous sloka as अन्तकाले. The power of the final thought is reminded here.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6. Remembering whichsoever attributes one gives up the body at the end (of one's life), those very same attributes one attains, O Arjuna (son of Kunts), he having constantly meditated upon them
+</details>
 </details>
 
 **अन्ते** अन्त-काले **यं यं वापि भावं स्मरन् कलेवरं त्यजति तं तं** भावम् **एव** मरणानन्तरम् **एति।**
@@ -98,6 +103,18 @@ Anything whether good or bad can become the object of thought.
 
 मेति अप्रत्ययल्लि पूरभावित विषय एव जायते ॥६॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+At the end, at the time of the end of life, remembering whatsoever attributes one gives up the body, he attams those very same attributes after death.381 And the last thought arises only in respect of a subject proviously meditated upon
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ever absorbed in its thought
+
+Clarifying further, Sri Krishna says that it is 'the nature of one's thought
+</details>
 </details>
 
 अन्त्य-प्रत्ययश् च पूर्व-भावित-विषय एव जायते।
@@ -126,6 +143,14 @@ The final thought arises only with reference to objects pervioulsy ruminated upo
 
 तिद्दुदर विषयक्कनुगुणवागिये हुट्टुत्तदॆयष्टॆ. आ भावना वासनानु गुण वाद आकारवन्नु हॊंदुत्तानॆंब भाववु. ई श्लोकवु साधारणवागि हेळिदुव रिंद सर्वरिगू अन्वयिसुत्तदॆ हेगॆंदरॆ ज्ञानियागि परमात्मनन्ने सदा भावि सुत्ता आतन सायुज्यवन्नु हॊंदबेकॆंब भावनॆयु इद्दु दादरॆ, अन्निम स्वर णॆयु हागॆये उंटागि, आ भावनॆगॆ अनुरूपवाद फलवे उंटागुत्तदॆ. जिज्ञासुवागि परमातॊ पासनॆयन्नु माडुववनिगॆ सदापरिशुद्धात्म प्राप्तियन्नु हॊंदबेकॆंब भावनॆयिरुवदरिंद परिशुद्धात्म स्वरूपवन्नॆ हॊंदुवनु. ऐश्व ब्यार्थियु परमात्मनन्नु उपासिसुवाग ऐश्वर्य प्राप्तिय भावनॆये सदा इरु वदरिंद मरणानंतर अ॰तह प्राप्तिगनुगुणवाद जन्मवन्नॆत्तुवनु. परमात्म नन्नु उपासिसदे इरुव इतररू सह यावागलू याव मनोरथवुंटाग बेकॆंब भावनॆयन्नु इट्टिरुत्तारो, अदन्ने स्मरिसुत्ता प्राणवन्नु बिडुवरु. आदुदरिंद अंतह भावनॆगॆ अनुगुणवाद जन्मपॆत्तुवरु. इष्टु अभिप्रायवू ई श्लोकदल्लि गर्भितवु. आदुदरिंद ई श्लोकवु हिंदिन श्लोकद अनुवादवू अल्लदॆ, इन्नू हॆच्चु अभिप्राय गर्भितवागि साधारणवागि ऎल्लरिगू अन्वयिसुव हागॆ उपपादनॆ ऎंदू भाविसतक्कद्दु. इदरिंद अनिम प्रत्ययवु तुंबा मुख्यवॆंदु एर्पट्टितु. इतर सुकृतगळिद्दरू कूड, मुंदॆ ऒडनॆये उंटा गुव फलवादरो अभ्यस्त भावनॆगनुगुणवागि प्राप्तवागुव अमस्मृतिगनु सारवागि फलवुंटागुत्तदॆंदु एर्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+381 Sri Sankara renders remembering whatsoever god 'Bhara' is taken by 7 (to bo srabhitra, which is horo translated as attributes" Attributes' imply the substratum thoroof  
+382 The means may be annamarata and the fruits thereof the dedication of the manas and intellect to the Lord (T()  
+383 Dedication of the manas is continuous remembering, that of the intellect farm faith that the Lord will give the desired fruits (7' C) 384. 4o, in the verse may be an attribute of Arjuna, he being described as free of doubts Alternatively it may mean (There is) no doubt '. 4 Verse 10]
+</details>
 </details>
 
 यस्मात् पूर्व-कालाभ्यस्त-विषय एवान्त्य-प्रत्ययो जायते --
@@ -140,6 +165,11 @@ As the final thought results only about an object previously contemplated upon,
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिंदले आदिभरतरिगॆ परमात्म पासनरूपवाद महत्ताद सुकृतविद्दरू अम स्मृतियु मृगद विषयवादु दरिंद मृगजन्मवन्नु हॊंदिदरु. अनिम स्मृतियु आवश्यकवॆंदु भाविसि कॊनॆगॆ ऎल्लि बरुवदिल्लवो ऎंदु आळ्वारवरु अप्पोदैप्पोदे शल्लि वैर्त्ते” (पॆरि. तिरु, ४. १०. १) अनिम स्मरणॆयु बरुत्तदो इल्लवो ऎंबुदक्कागि ईगले निन्नन्नु स्मरिसुत्ता नामोच्छारणादिगळन्नु माडिरुत्तेनॆ” ऎंबुदरिंद ई अभ्यासदिंद मुंदक्कॆ अनिम स्मरणॆयु उंटागुत्तदॆंब भाववू सूचितवु. यावाग प्रपन्ननागि परमात्मनन्नु आश्रयिसिदनो, अंतवनिगॆ कृपासागरवु अनुग्रहिसि, अन्निष्टु स्मरणॆयन्नुंटुमाडि, परमगतियन्नु हॊंदिसुवनॆंदु श्री वराहपुराण वाक्यविरुत्तदॆ. स्थिते मनसि सुस्वस्थ शरीरे सति यो नरः । धातु साम्य तेस्मा विश्व रूपंच मामजम् । ततस्तं प्रियमा णंतु काष्ठ पाषाण सन्निभम् । अहं स्मरामि मद्भक्तम् नयामि परमा॰गतिवर् ” ऎंदु इरुत्तदॆ. ॥ ६ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+that leads to assuming a like form': "At the end", that is while quitting the body with whatever last thought one had, to that alone one goes or enters- that is, the object previously contemplated upon (6).
 </details>
 </details>
 </details>

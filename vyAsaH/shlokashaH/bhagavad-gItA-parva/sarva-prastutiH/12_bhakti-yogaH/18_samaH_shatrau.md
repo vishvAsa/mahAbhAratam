@@ -57,6 +57,20 @@ Karmanishtha who has bhakti is dear to ME.
 
 ऎल्लवू नडॆयुत्तदॆ; इदक्कॆ तानु परिताप पडुवदु व्यर्थवू ऎंब ज्ञानविद्दु दादरॆ, ऎरडरिंदलू ईतन मनस्सु विकारवन्नु हॊंदुवदिल्लवु. स्तुतियिंद हर्षवू, निंदॆयिंद खेदवू प्राप्तवागुवदिल्लवु. ईग नावु बरॆयुव भाष्यवु सरियल्लवॆंदु कॆलवरु निंदिसबहुदु, बहु श्चान्यवागिदॆ ऎंदु कॆलवरु स्तोत्र माडबहुदु, सर्वेश्वरनिगॆ दासभूतनागि अवनु दयपालिसिद शास्त्र जन्य ज्ञान, विवेक जन्य ज्ञानगळ मूलक अवने निंतु बरॆसुवनादुदरिंद निंदॆयिंद खेद ऎल्लवु, श्लाघनॆयिंद हर्षविल्लवु; हीगॆ भावनॆयन्नु हॊंदिरुवने तुल्यनिंदा स्तुतियागुवनु. हीगॆल्ला भावनॆयिंद कूडिद्दरॆ स्थिरमतियागुवनु, परमात्म नल्ले इडल्पट्ट बुद्धियुळ्ळवनागुवनु, इंतह कर्मयोगनिष्ठॆयिरुव भक्ति र्मा - भक्तियोगनिष्ठनु ऎंदरॆ उपासकनु यारो, अवनु ननगॆ प्रिय नागुवदरिंद अवनिगॆ अनुग्रहवॆंबुदु सिद्धवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 H who is alike to for and friend, as also in honour and dishonour, who is alike in cold and heat and pleasure and 18 free from all attachments
+
+parn who
+
+14 To whom censure and praise are equal who is silent (when prassed blamed) content with anything whatever, who has no home, and who is of a steady mind and devoted to Me he is dear to Me 613
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (12.18):** He who is alike to friend and foe, equi- poised in honour and dishonour heat and cold, happiness and distress and other contrary experiences and free from all attachments - Who takes fame and infamy alike is silent and satisfied with anything does not care for a home, has firmness of mind
+</details>
 </details>
 
 "अद्वेष्टा सर्व-भूतानाम्" (गीता 12।13) इत्यादिना शत्रु-मित्रादिषु द्वेषादि-रहितत्वम् उक्तम्।  
@@ -108,6 +122,16 @@ It was told previously as ‘ It was told previously as ‘one who does not have
 
 कॊळ्ळुवदू, इतरर द्रव्यवू तनगॆ सुलभवागि सिक्किद्दरू अदन्नु अपहरिसदिरु वदू श्लाघनीयवादवुगळल्लवे ? ऎंब तात्पर्यवु. इल्लि श्री यतिवर्यरु “ततोप्यतिरिक्त विशेष” वॆंब प्रयोगदिंद १३-१४नॆय श्लोकगळल्लि हेळल्पट्ट अवस्थॆगिंत उत्तरोत्तर श्लोकगळल्लि हेळल्पट्टवु श्लाघितरवादुदॆंदू,, कर्म योगवु सिद्धिसुत्ता बरुवदर उपपादनॆयॆंदू, सुलभवागि ग्रहिसबहुदु. शीतोष्ण मॊदलादवुगळु दूरदल्लिरुवाग समभावदिंदिरबेकॆंब भावनॆगिं तलू, अवुगळ सान्निध्य उंटादाग अंतह भावनॆयु श्लाघतरवु. हीगॆये इतर संदर्भदल्लि ऊहिसतक्कद्दॆंब भावदिंद अवुगळिगॆ व्याख्यानवन्नु दयपा लिसलिल्लवागि तोरुत्तदॆ. इल्लि मौनी ऎंबुदरिंद मननवन्नु हेळबेकादुदि अवु, एंंदरॆ स्थिरमतिः ऎंबुदरिंद आतनल्ले इडल्पट्ट मनस्सु बुद्धियुळ्ळवना गुवदरिंद, मनन शीलत्ववु हेळिदंतॆयायितु, मुनिय भाववन्नु हॊंदिद वनु मौनि ऎंदु अर्थमाडुवदु इल्लिगॆ सरियल्लवु. मनी ऎंदरॆ मूक8- मातनाडदे इरुववनॆंदु अर्थमाडुवदु परस्परबोधॆ सतत कीर्तनॆ मॊदला दवुगळिरबेकॆंदु हेळिद उपदेशक्कॆ विरुद्धवागुत्तदॆ. काल विशेषगळल्लि मौन व्रतवन्न वल॰बिसतक्कद्दॆंदे अर्थ माडबहुदु, आदरॆ आ अर्थवु युक्तवादरू पूर्वोत्तरहेळिदवुगळिगॆ सण्णतियु एर्पडुवदिल्लवु. लोकदल्लि निंदिसुवरन्नु निंदिसुवरु, स्तोत्र माडिदवरन्नु स्तोत्रमाडुवरु, आकारणदिंद तुल्यनिंदा स्तुतियु हेगॆ ऎंदरॆ आ संदर्भगळल्लि मौनियागिरुवदे ; ऎरडक्कू मनस्सन्नु कॊडदे सुम्मनिरुवदु ऎंदु अर्थवन्नु माडबहुदु. संतुष्टॊ येन केनचित् ऎंबुदु हिंदॆ संतुष्ट कृततं योगी ऎंदु १४नॆय श्लोकदल्लि हेळिरुवदरॊंदिगॆ पुनरुक्तिवारणॆगागि, तुल्यनिंदास्तुतियॊंदिगेनॆ स॰तु स्टोयेन केनचित् ऎंबुदन्नू अन्वयिसबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By the passage beginning with, "He who has no hatred in relation to all beings' (XII 13), has been taught freedom from hatred and other such feelings towards foes, friends etc Here it Is taught that the possession of everness of mind, even when they (se, such persons) are near, is far superior to that (ie, the qualities taught above) One who has no home is one who 18 free from attach- ment to home and such other things because of his being of a steady mind in relation to the relf On account of this, he is alike even in honour and dishonour He who is like this and is full of devotion
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the text 12 - 13, it was stated that the one who does not hate either friends or foes as being dear to Him and now it is taught that such an one should practise equipoise when such persons
+</details>
 </details>
 
 आत्मनि स्थिर-मतित्वेन निकेतनादिष्व् असक्त इत्य् **अनिकेतः;**
@@ -155,6 +179,18 @@ Who has no 'home', namely, who is not attached to home, etc., as he possesses fi
 लाभस॰
 
 तुष्टः ऎंबल्लि हेळिरुव हागॆ, स्वामियिंद अनुग्रहिसल्पट्टदुदरल्लि तृप्तनागि, आत्मनि स्थिरमतिन - आत्मावलोकनदल्ले स्थिरवाद बुद्दि इरोणद रि॰द, निकेतनादिष्टु - मनॆ मॊदलादवुगळल्लि, असक्त - सण्णरहितनाद वनु यारो, इति अनिकेतः - आतनु अनिकेतनॆंदु हेळिसिकॊळ्ळुवनु, इल्लि तत्संबंध फलगळु क्षणिकगळादुदरिंद इवु आदिशब्द प्रयोगवु, इल्लि अनिकेतः ऎंदु हेळिरुवदरिंद सन्यासिगॆ मनॆयिल्लदॆ मूरु दिनगळिगिंत हॆच्चागि ऒ॰दु स्थळदल्लिरकूडदॆंब विधि इरुवदरिंद इदु सन्यासिय विषयवॆंदु अभिप्रायपडुवदु युक्तवल्लवु ; वैराग्यविरुव मोक्षार्थियू गृहस्थनागिद्दरू मनॆय संबंध' विषयगळिंद दूरीकृतनागिरुवदु आवश्यकवु. गृहस्थराद
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(for Me), he is de to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who follow this path / nectar of devotional service as set forth above and endowed with full faith making Me the supreme goal they are extremely dear to Me.
+
+are present before him. 'Who is superior to those having a general equanimous temperament' mentioned before?' One without attachment for home, has firmness of mind opposite self, is same in honour and dishonour and filled with devotion to Me, he is dear to Me.
 </details>
 </details>
 
@@ -204,6 +240,11 @@ Because the aspect of honour and dishonor is mentioned here which are सन्�
 
 राजरू, राज्यवन्नु तम्म मक्कळल्लि ऒप्पिसिबिट्टु, अरण्यक्कॆ होगि वैराग्यदिंद उपायानुष्ठानवन्नु माडि मुक्तियन्नु हॊंदिदरॆंदु, इतिहासगळल्लि उपपादि तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsne) sums up in accordance with the beginning (of this chapter), demonstrating the superiority of one devoted to the discipline of devotion to this devotee of the self 614
+</details>
 </details>
 
 **अस्माद् आत्म-निष्ठान् मद्-भक्ति-योग-निष्ठस्य श्रैष्ठ्यं प्रतिपादयन् यथोपक्रमम् उपसंहरति --**
@@ -220,6 +261,18 @@ Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now conclud
 पुनरुक्ति दोषवन्नु कॆलवरु आरोपिसबहुदॆंदु भाविसि अदन्नु परिहरिसुत्तारॆ.
 
 इक्षाकु वंशीयर चरित्रॆयन्नु बरॆयलु माहात्म एनु ऎंदु हेळुव संदर्भदल्लि, ई गृहस्थराद राजरु “वार्धके मुनिवृत्तीनां योगेनां ते तनुत्य जां” (रघुवंश प्रथमसर्गवु अरमनॆ राज्य मॊदलादवुगळल्लि संबंधवन्नु त्यजिसि, भक्तियोगदिंद मुक्तियन्नु हॊंदिरुत्तारॆंदु कविश्रेष्ठनु श्लाघिसिरुत्तानॆ. मनॆयन्नु बिट्टु होगुवदरल्ल, काविशाट, त्रिदंड, कमंड लुगळ धारणॆयल्लू वैराग्यविरुवदिल्लवु. मनोबुद्धिगळ मूलक वैराग्य वुंटागतक्कद्दादुदरिंद, मनॆयल्लिद्दु कॊंडे मनॆय संबंधगळल्लि अप्तनागदॆ वैराग्यभावदिंदिरबहुदॆंदु सूचिसुवदक्कागि, निकेतनादिष्टु असक्त - ऎंब व्याख्यानवु, हीगॆ गृहस्थाश्रमदल्ले इद्दु कॊंडे निर्लिप्तरागि परमश्रेयस्सन्नु साधिसिकॊळ्ळबहुदॆंब भाववन्नु मनस्सिनल्लिये मोक्षधरदल्लि गृहस्थाश्रमवु महत्ताद आश्रमवॆंदु कॊंडाडल्पट्टिरुत्तदॆ. विभीषणनु शरणागतियन्नु मुष्ठि सुवाग “परित्यक्ता मयालंका मित्राणि च धनानिवै” ऎंदु परम वैराग्य वन्नु प्रदर्शिसिदुदुरिंद ईतनु लंकाराज्याधिपतियागिये इद्दरू ईतनल्लि वैराग्य उंटॆंदु भाविसि, लक्ष्मणनन्नु करॆदु. “समुद्रालमानय । तेन चेमं महाप्राज्ञं अभिषिंच विभीषणं” ऎंदु हेळि लंकाराज्यद पट्टाभि षेकवन्नु माडिसिदनु. परमवैराग्यनिधिगळाद श्री देशिकरु यत्याश्रमवन्नु अवलंबिसलिल्लवु. आदुदरिंद “अद्वेषा” ऎंदु आरंबिसि हेळिदुदॆल्ला अक्षरो पासकनाद सन्यासियन्नु कुरितु हेळिदुदु ऎंब कॆलवर अभिप्रायक्कॆ आधारवे इल्लवु. सन्यासिगळू गृहस्थरू सह ब्रह्मविद्यॆयल्लि समवागि अधिकारिगळॆंबुदु उपनिषत्तु मत्तु सूत्राभिप्रायवु. ॥ १९, १९ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+614 At the beginning of this Chaper one who meditates on the self with a view to attain kaivalya has heen taught to be inferior to the follower of bhakts yoga Then the attributes of one meditating on the wolf as a part of karma-yoga have been described Now the Chapter concludes with praise of the follower of /kas's yoga  
+615. Sri Ramanuja takes the person referred to in verse 20 as the follower of karma yoga described in verses 13-19 This view allows full force being given to the disjunctive particle, tu, in the verse It stresses also the distinction between the devotees of this verse who are exceedingly dear to the Lord, and the devotee of verses 13-19 who 18 merely dear Sri Sankara and Sri Madhya regard verses 13-20 as dealing with a single subject
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As stated in text 2, the Lord concludes after propounding the superiority of Bhakti-nishta over Atma-nishta (18, 19).
 </details>
 </details>
 </details>

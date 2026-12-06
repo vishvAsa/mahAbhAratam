@@ -76,6 +76,20 @@ Sloka 44 – second half
 
 भाष्यार्थवु :- अल्पवाद सुकृतक्कू कूड विच्छित्तियु ऎंदिगू इल्लवॆंदू, विच्छत्तियादुदन्नु पुनः संघटनॆयन्नु माडुव कृपा मत्तु शक्तियू तम्मल्लि उंटॆंदु हेळिकॊळ्ळुत्तारॆ. योगारंभ अथवा योगांत्यदल्लि विच्छित्तियुंटा दवनिगू श्रेयस्सुंटॆंदु हेळिदुदु हागिरलि ; योगविषय जिज्ञासुवू कूड अंतह श्रेयस्सन्ने तम्म कृपाप्रभावदिंद हॊंदुवनॆंदु हेळुत्तारॆ. ई अधिकारियु यारु ऎंबुदन्नु मॊदलु तिळिसुत्तारॆ. हागॆये जिज्ञासु शब्दाभिप्रेतवादुदन्नु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 There he recovers the association of that disposition of mind belonging to his previous embodiment and then, O Arjuna (Kuru- nandana), (he) endeavours again for complete success in yoga
+
+For, even though lacking in self-control, he is carried way by the force of that same practice (of yoga) which he had before Even he who 18 merely desirous of knowing (the nature of) yoga, transcends the verbal brahman
+
+There, in that birth (in the family either of those fit for yoga or of those practising and teaching yoga), he recovers the association of the very same disposition of mind in regard to yoga which he had in a previous embodiment Then he endeavours again for complete success (in yoga), like one who has slept and awakened He so endeavours as not to be overcome by obstacles This men who has fallen off from yoga, even though lacking in self-control, is carried away towards yoga alone by the force of that same practice which he had before, that is, by the earlier practice relating to yoga The meaning is that this greatness of yoga is well known 311
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** By virtue of his earlier practice he is drawn forward even agaisnt his will. Even though he is an inquisitive enquirer
+</details>
 </details>
 
 अप्रवृत्त-योगो योग-**जिज्ञासुर् अपि** ततश् चलित-मानसः पुनर् अपि ताम् एव जिज्ञासां प्राप्य,  
@@ -118,6 +132,18 @@ Even a person, who has not engaged in Yoga but has only been desirous of knowing
 तिळिसुत्तारॆ. प्रकृतिबंधाद्वि मुक्त: - देहद बंधदिंद बिडल्पट्ट, देवन नुष्यादि शब्दाभिलाषानरं - आ दशॆयल्लि ई आत्मनु देवतॆयु, ई आत्मनु मनु 4ने मॊदलाद शब्दगळिंद हेळिसिकॊळ्ळलु अनर्हवागिरुव, ज्ञानानंदक तानं - ज्ञानानंदादिगुणगळिगॆ मुख्य वृत्तियागिरुव, आत्मानं जीवात्मस्वरूप वन्नु, प्रास्तोतीत्यरः-हॊंदुवनु ऎंबर्थवु; आत्मसाक्षात्काररूप योगसिद्धि यन्नु हॊंदुवनॆंब भाववु. आत्मनु ज्ञानानंद स्वरूपनॆंबुदक्कॆ “नायं देवो नमक्कॊवा न तिरक्षावरोपिवा । ज्ञानानन्नमय स्वात्मा शेषोहि परमात्मनः” ॥ ऎंब प्रमाणवु अनुसंधेयवु. भाष्यदल्लि कर योगारिकं योगमनुष्ठाय ऎंबल्लिन आदि शब्ददिंद कर्मयोगानंतर माडबहुदाद ज्ञानयोगवू हेळल्पट्टितु. ज्ञानयोगदल्लिळिदु आत्म चिंतन माडलु शक्ति इद्द पक्षदल्लि अदन्नू अनुष्ठिसुवनॆंब तात्पर्यवु.
 
 ई श्लोकार्धदल्लि तोरिबरुव अधिकारियु अप्रवृत्तयोगनॆंदु हेळलु साधनवेनॆंदरॆ, योगभ्रष्टन विषयवन्नु हेळि, अनंतर अपि शब्ददॊंदिगॆ जिल्ला सु ऎंदु सन् प्रत्ययविरुवदरिंदलू, याव विषयदल्लि जिज्ञासुः ऎंदरॆ योगस्य ऎंदु हेळिरुवदरिंदलू, अप्रवृत्तयोगनु; हीगॆ आत्मचिंतनरूप योग विषयवाद जिज्ञासुविगू कूड योगभ्रष्टनिगॆ याव सुकृतगळुंटॆंदु हेळिदॆनो, अवु इवनिगू कूड उंटॆंदु हेळुव सण्णतिये साधनवु. इल्लि योगस्य जिज्ञासुः ऎंबल्लि कर्मणि षष्टि यल्लवु, संबंध सामान्य षष्टि ऎंदु तिळिसुवदक्कागि योगे जिज्ञासुरसि ऎंब व्याख्यानवु. हिंदिन जन्मदल्लि मा डिद सुकृत दुष्कृतगळिगॆ मुंदिन जन्मदल्लि भगवदनुग्रह निग्रहरूप फलगळु तप्पिद्दल्लवादुदरिंद, अंतह फलगळन्नुंटुमाडुव शक्तियु ई अधिकारियन्ननु सरिसि बरुत्तवॆंबुदन्नु तिळिसुवदक्कागि संस्कार वासना शब्दगळन्नु प्रयोगिसुव वाडिकॆयुंटु; संस्कार शब्दवन्नु सुकृतद संदर्भदल्ल, वासनाशब्दवन्नु दुष्ट तदल्ल, अथवा सुकृत दुष्कृतवॆरडर संदर्भदल्लू प्रयोगिसुत्तारॆ. आत्मानुभव विषयवाद जिज्ञासॆयू कूड सुकृतवादुदरिंद अंतह जिज्ञासद संस्कारबल दिंद भगवदनुग्रहरूपवाद योगदल्लि प्रवृत्तियुंटागुत्तदॆंबुदु तात्पर्यवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Even he who has not engaged himself in yoga, but has merely been desirous of knowing (the nature of) yoga, and then has had his mind straying away, gets once again the same desire to know (yoga) he then performs (the) yoga of which the initial step is taken with karma-yoga and (he), thereafter, transcends the verbal brahman31 The verbal brahman (or the big thing which is describable by words) is the brahman which is capable of being spoken of by the words 'gods', 'men', 'earth', sky', 'Svarga' etc-namely, the prakrts The meaning is that, becoming free from the bondage of the prakrty, he attains the self which is incapable of being spoken of by the words, 'gods', 'men', etc, and which is the seat exclusively of knowledge and bliss
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(This applies to) even for that person who just desires knowing Yoga but not followed it up; even he will get the same desire to practise it.
+
+He starts practising its first stage viz. Karma Yoga and goes beyond 'shabhdha Brahman' (Brahman denotable by words), which can manifest as gods, men, earth, sky, heaven etc viz Prakriti - that is, breaking from the bonds of Prakriti just described, he achieves the self comprising wholly of knowledge and blissfulness (44).
 </details>
 </details>
 
@@ -203,6 +229,12 @@ Bhashyakarar gives the meaning of प्रकृति. Even in Bhagavadgita, t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 प्रकृतिये सर्वक्कू शब्दयो ग्रतॆ ऎंदरॆ व्यवहार योग्यतॆ यन्नुंटुमाडुत्तदॆ; भोग्य, भोगोपकरण भोगस्थानादिगळॆल्ला प्रकृतियुक्तवागि व्यवहारक्कॆ योग्यवागिरुवदरिंद शब्द ब्रह्म वॆंदॆरॆ नामरूपगळन्नु॰टुमाडि व्यवहरिसलु योग्यतॆयन्नुंटुमाडुव प्रकृतियु ऎंबर्थवु. “सर्वाणि रूपाणि विचित्य धीरः, नामानि कृता” ऎंबिवे मॊदलाद श्रुति मूलकवागि विभक्तवाद नामरूप प्राप्तियू देव मनुष्य, पृथिवी, अंतरिक्ष, स्वर्गादि व्यवहारगळू प्रकृतिय मूलकवादुदरिंद शब्द ब्रह्मक्कॆ व्याख्यानवागि देव मनुष्य पृथिव्यंतरिक्ष स्वरादि शब्दाथिलासयोग्य ब्रह्म- प्रकृतिः, ऎंबदागि विवरिसल्पट्टितु. इदन्नु आवर्तते ऎंदरॆ पकृति वियुक्त आत्मसाक्षात्कार दशॆयन्नु हॊंदुत्तानॆंब अर्थवु. इंतह योग संसिदि यन्नु हॊंदुवदु योगद आरंभद दरॆयल्लागलि विपाकावस्थॆय स्वल्प पूत्वदल्लि यल्लागलि योगभ्रष्टनादवनु हॊंदुवनु ऎंबुदु मात्रवे अल्लवु ; इन्नू योगाभ्यासवन्नु आरंभि सदॆ योगदल्लि प्रवर्तिसबेकॆंब जिज्ञासवू कूड मुंदिन जन्मदल्लि योग संसिद्धियन्नु हॊंदुवनॆंबुदु सरियाद अर्थवागि तोरुत्तदॆ. प्रकरणक्कू सङ्गतिगू समंजसवादुदागुत्तदॆ. श्री कृष्णनु करुणामहोदधि ऎंदू आगुत्तदॆ. ब्रह्मशब्दक्कॆ प्रकृतियॆंबर्थदल्लि ई गीतॆयल्ले प्रयोगविरुत्तदॆ ऎंदु मेलॆ तिळिसिरुत्तेवॆ. अथवा, “ब्राह्मणेषु च विद्वांसो विद्वत्तु कृत बुद्ध यः कृतबुद्दिपु कारः करषु ब्रह्मवादिनः” ऎंदु हेळिदव हागॆ जिज्ञासुः ऎंदरॆ ब्रह्मजिज्ञासुवु ऎ॰दु अर्थमाडि, आतन: ऎल्लरि गिंतलू अधिकनॆंदु अतिवरते ऎंब प्रयोगवु ऎंदु अर्थमाडुत्तेवॆ, ऎंदरॆ अर्थवेनो चॆन्नागि तोरुत्तदॆ, आदरॆ शब्दब्रह्म वॆंबल्लि शब्द ब्रह्मवादियु ऎंदु अध्याहारमाडिकॊळ्ळबेकादुदू, अप्रस्तुत प्रकरणवू, पूरोत्तर श्लोकगळिगॆ सण्णति इल्लदिरोणवू, इत्यादि दोषगळुंटागुत्तवॆ. ॥४४॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+312. Sabda-brahman', regarded as the brahman which consists of words', is understood by Sri Sankara as the fruit of the observance of works prescribed in the Vedas', and by Jayatirtha, annotating Sri Madhva's commentary on the Gita, as the mandates and prohibitions enjoined by the Vedas' T thus sets out the points in favour of Sri Ramanuja's interpretation Sabda-brahman' cannot mean the Supreme Brahman, nor the self nor the Vedas because of its being transcended Nor can it mean the rituals of the Vedas or their fruits, as this involves a secondary sense of the word, brahman', which has to be further extended figuratively Nor again is it the mere knowledge arising from words Moreover, brakman' is often used in the sense of prakrts, and the prakrts can be transcended.
 </details>
 </details>
 </details>

@@ -111,6 +111,20 @@ Karmayoga.
 
 संसिद्ध : कालेनात्मनि निंदति” (गी, ४, ३८.) मत्तु ऒंदन्ने अनुष्ठिसिदरू आत्मप्राप्तियुंटॆंदू अनेक कडॆगळल्लि हेळिरुत्तदॆ हेगॆंदरॆ- “लोकेर्स्म द्विविधानिष्ठा” (३. ३) साध्य साधन भावदल्लि ऎरडू बेकाद पक्षदल्लि, द्विविधा निष्ठा हेगायितु? एकमप्यास्थित-ऒंदरनुष्ठानवे साकॆंदु ई श्लोकदल्ले हेळि रुत्तदॆ. इदर मुंदिन श्लोकदल्लू “योग युक्त मुनिब्र्रह्म नचिरे णाधिगच्छति” ऎंबुदरिंदलू व्यक्तवु. आदुदरिंद समुच्चयाभिप्रायदिंदलू एकत्ववु कूडुवदिल्लवु. आ कारणदिंदले “फलभेददिंद पृथक् ऎंदु अर्थ माडि हागॆ हेळुववरु विवेक ज्ञानविन्नू उंटागद बालरॆंदु हेळल्प ट्टितु.ऎरडक्कू फल ऒंदे ऎंबुदु मुंदिन शोकदल्लू व्यक्तवु, यां पैः प्राप्यते स्थानं तद्योगैरसि गम्यते । एकं सांख्यं च योगं च यःपश्यति सपश्यति ऎंबल्लि फलवु ऒंदे ऎंदु हेळल्पट्टिरुत्तदॆ. इल्लि बाला; न पंडिताळि ऎंब प्रयोगगळिरुवदरिंदलू, मुंदिन श्लोकदल्लि मुनि ऎंदिरुवदरिंदलू, कॆलवरु ई मूरु पदगळ प्रयोगविरुव श्रुतियाद “तस्माद्राह्मणः पांडित्यं निद बालैन तिष्टा सेत्, बाल्यंच पांडित्यं च निद्वि द्याथमुनिः, अमौनं च मौनं चनिल्विद्याथ ब्राह्मणः” (बृ.५.५.५१) ऎंबुदर उपपादनवॆंदु शंकिसबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 (Ignorant) children declare that Sankhya (or karma-yoga) and Yoga or (juana-yoga)221 are different, but not those possessed of true wisdom He who adopts well even one (of them) obtains the fruit of both
+
+Those who declare jñāna-yoga and karma-yoga are different on account of difference in results-they are children, that is,persons with imperfect knowledge They are not those possessed of true wisdom they do not know the whole truth The meaning is that they are not possessed of true wisdom who say that karma-yoga brings about only jñāna-yoga, that jñana-yoga alone brings about the vision of the self and that the two are thus different on account of difference in their fruits As both have only the vision of the self as the fruit, one who adopts well only one of them, on account of both having the same fruit, obtains that fruit only
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Only those who are ingnorant speak of saankhya (Jnaana Yoga) and Yoga (Karma Yoga) as distinct; he who is firmly set in one, attains the fruit of both.
+
+Thus declared is the mutual independence of Jnaana and Karma Yogas.
+</details>
 </details>
 
 कर्म-योगो ज्ञान-योगम् एव साधयति, ज्ञान-योगस् त्व् एक आत्मावलोकनं साधयतीति  
@@ -136,6 +150,11 @@ The meaning is that they do not possess true knowledge, who say that Karma Yoga 
 
 अथमुनि: - परब्रह्म दिव्य मंगळ विग्रहवन्नु मननमाडुव शीलवुळ्ळवनाग तक्कद्दु, इत्यादि; प्रस्तुत विषयवु ज्ञानयोगक्किंतलू कर्मयोगवु सुकर वॆंदु हेळुव विषयक्कॆ ई श्रुतियु अप्रस्तुतवु. हीगॆ गुरूपदेशद संस्कार रहितरागि पूर्ण शास्त्रज्ञानविल्लद अपंडितरू अदरिंद विवेकशून्यरू आद बाल समानरु ज्ञानयोग कर्मयोगगळॆरडू पृथक्कॆंदु हेगॆ हेळुवरॆंदरॆ, मु॰दिन वाक्यदिंद उपपादिसि तिळिसुत्तारॆ करयोगो....साधयति - कर्म योगवु ज्ञानयोगवन्नु मात्रवे साधिसि कॊडुत्तदॆ; ऎंदरॆ आत्मावलोकन वन्नु ताने स्वतंत्रवागि साधिसिकॊडलारदॆंबुदु अवर तप्पाद अभिप्रायवु. नाल्कनॆय अध्यायदल्लि कर्मयोगवे आत्मावलोकनक्कॆ साधकवागुत्तदॆंदु उपदेशिसिरुत्तारॆ. ज्ञानयोगर्क - ज्ञानयोगवादरो अदु ऒंदे, आत्मावलोकनम् साधयतीति - आत्मावलोकनवन्नु साधिसुत्तदॆंदु, हीगॆ तयो 8 - आ कर्मयोग ज्ञानयोगगळ, फलभेदेन फलभेददिंद पृथ वदः - बेरॆ बेरॆ ऎंदु हेळुववरु, न पंडित8 - पंडितरल्लवु, इत्यर्थ- ऎंब तात्पर्यवु, कर्मयोगवु ज्ञानयोग ऒंदन्ने साधिसुत्तदॆंदू, ज्ञान योग ऒंदे आत्मावलोकनक्कॆ साधनवॆंदू पंडितरल्लदवर अभिप्रायवॆंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those are ignorant like children who say that Karma Yoga and Jnaana Yoga are different due to different results, as they think the latter alone leads to the vision of self and Karma Yoga leads to Jnaana Yoga.
+</details>
 </details>
 
 **उभयोः** आत्मावलोकनैक-फलयोर् एक-फलत्वेन **एकम् अप्य् आस्थितः** तद् एव **फलं** लभते।
@@ -160,6 +179,11 @@ But on the contrary as both have only the vision of the self as the fruit, a per
 
 योगः प्रत्युः” ऎंब सूत्रदल्लि हिरण्य गर्भ प्रणीतवाद योगशास्त्रवु खंडिसल्पट्टिरुत्तदॆ. भारत शापर्वदल्लि “बहवः पुरुषा रार्ज सांख्य योगविचारिणः । नैत इच्छंति पुरुषमेकं कुरुकुलोद्भव” ॥ (शास्त्रि ३५१, २) इवरिब्बरू जीवशब्द वाच्यनादवनिगिंत बेरॆयाद सर्वॆश्वरनन्नु अज्‌करिसदे इरुवदरिंद इवरिब्बरन्नू दूषिसिरुत्तारॆ. आ सिद्धांतगळु उपा देयगळल्लवादुदरिंद अवु इल्लि हेळल्पट्टवॆंदु अभिप्रायपडलु साध्यवल्लवु. आदुदरिंद इल्लि "ज्ञानयोगेन सांखानां क योगेन योगिनां ऎंदु हिंदॆ हेळिरुवदरिंद, सा॰ख्यरु ऎंदरॆ आत्म याथात्मवन्नु साक्षात्करि सुव ज्ञानयोगनिष्ठरु, योगिगळॆंदरॆ, कर्मयोग निष्ठरु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But both have the 'vision of self' as the fruit and an aspirant extablished in any one of them gets the common fruit (4).
+</details>
 </details>
 
 **एतद् एव विवृणोति --**
@@ -169,6 +193,11 @@ But on the contrary as both have only the vision of the self as the fruit, a per
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further expounds the same:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) further explains the same
 </details>
 </details>
 </details>

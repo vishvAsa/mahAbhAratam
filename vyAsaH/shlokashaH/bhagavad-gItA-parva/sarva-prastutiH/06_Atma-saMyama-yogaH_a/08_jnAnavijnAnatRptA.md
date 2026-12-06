@@ -94,6 +94,18 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 विज्ञान means the specific aspects such as the Self is eternal, of the nature of supreme bliss and so on which are very essential for one desirous of liberation.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 The yogin whose mind is satisfied with positive knowledge (of the self) and knowledge of distinction (of the self from other things), who is established in the self in sts pure state, whose senses are conquered, and to whom a clod of earth, a stone and gold are equal (in value)-he is spoken of as fit for yoga
+
+That karma-yogin whose mind is satisfied with positive knowledge and knowledge of distinction278 that is, whose mund is satisfied with (positive) knowledge about the true nature of the self and with know- ledge of distinction about (its) nature being distinct from that of the prakrti who is established in the self in its pure form, that 18, who 1 established in the self which is of the form of knowledge common to all and continuing through all states like those of the god etc. 279 whose senses are conquered thereby deed and to whom a clod of earth,a stone and gold are equal, that is, who finds equal use in a clod of earth, a stone and gold on account of his lacking the feeling about particular material things that they are enjoyable, because of his devotion to the true nature of the self as distinct from the prakṛt-hore (such a karma-yogin) is spoken of as being fit for yoga, that is, fit for the prac tice of yoga which is of the form of the vision of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For one who has conquered the mind and who is serene, the great self is well secured in the midst of pairs of opposites like cold and heat, pleasure and pain, and honour and dishonour.
+</details>
 </details>
 
 **कूटस्थः** देवाद्यवस्थास्व् अनुवर्तमानः सर्व-साधारण-ज्ञानैकाकारात्मनि स्थितः,  
@@ -144,6 +156,11 @@ and to whom 'earth, stone and gold are of eal value' because of his lack of inte
 इति शङ्का-निराकरणाय **प्रकृतीत्यादि-सम-प्रयोजन** इत्य् अन्तम् उक्तम्।  
 लोष्टाश्म-भेदवद् अश्म-काञ्चनादि-भेदे ऽपीत्य् अनेक-दृष्टान्ताभिप्रायः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Moreover
+</details>
 </details>
 
 यः कर्म-योगी, स **युक्त इत्य् उच्यते** -- आत्मावलोकन-रूप-योगाभ्यासार्ह उच्यते।  
@@ -167,6 +184,18 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 
 स युक्त इति उत्यते – आत्मावलोकनरूप-योगाभ्यासार्ह इति उच्यते – The word युक्तः has the meaning योग्यः here. One who is qualified for practicing Yoga or meditation.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+278 Jiana' is explained by Sri Sankara as knowledge as taught by tho bastras and guana' as its realisation in experience Sri, Madhva explains 'myñana' as special kinds of knowledge or as direct vision of the Lord  
+279 Sri Sankara takes kūlastha' to mean one who is unshakable', whale Sri Madhva glosses it as one free from change' or one like the enter of space' Sri Ramanuja's interpretation is justified by TC whether kufa' means an anvil, a pank, the position of the founder of a family or uniformity
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Karma Yogin, with mind sated with the knowledge of self (real nature of the self) and that of the difference of Its nature with Prakriti has his senses controlled; to whom earth/stone/gold are of equal value- such a Karma Yogin is said to be "integrated" - fit to practise Yoga (of the nature of the vision of self) (8).
 </details>
 </details>
 </details>

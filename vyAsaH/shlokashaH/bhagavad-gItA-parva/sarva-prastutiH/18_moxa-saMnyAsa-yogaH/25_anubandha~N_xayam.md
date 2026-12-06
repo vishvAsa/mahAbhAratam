@@ -85,6 +85,18 @@ Sloka 18.25 18.25
 
 भा. कृतेकरण्यनुबद्धनानं दुःखवनु बंधः, क्षयः - करणि क्रिय माणे अर्थविनाशः, हिंसा - तत्र प्राणि पीडा, पौरुषं - आत्मनः कर समाजन सामर्थ्य, एतानि आनपेक्ष-अनिम्म श्य, मोहात् - परम पुरुष क त्याज्ञानाक्, यत्करारभ्यते, तामस मुच्यते ॥२५॥ ज्ञतॆयिंद ऎंदरॆ, हीगॆ दुःखवुंटु, धनप्रियवुंटु, परमपुरुषानुग्रहविर बेकु, इत्यादि ज्ञानगळिल्लदॆ ताने निरूहिसिबिडुत्तेनॆ ऎंब भ्रमदिंद, यर याव कत्मवु, आरभ्यते - आरंभिसल्पडुत्तदो, तत् - अंतह करवु, तामस मुच्यते - तामसवॆंदु हेळिसिकॊळ्ळत्तदॆ. इंतह तामसकरवु कैगूडुवदे दुर्लभवु ; दुःखवन्नु सहिसिकॊळ्ळुव मनस्थॆर्यविल्लवु ; पूरैसलु द्रव्यवु सालदु ; तनगू पररिगू पीडायुक्तवागिरबहुदु ; परम पुरुषन प्रीतियन्नु संपादिसिकॊळ्ळलिल्लवादुदरिंद कल्मक्कॆ सत्तये इल्लवु ; इंतह करवु ऎंदि गादरू कार् कारियागुव संभववे इल्लवु. राजसवु नश्वर फलवन्नादरू कॊडबहुदु ; तामस करक्कॆ फलवे इल्लवु ; भगवदनुग्रहविल्लदॆ, निग्रहवू उंटागबहुदु; अंतह कल्मवु अनिष्ट फलवन्नु कॊडबहुदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 That action is said to be characterised by the tamas which is begun through delusion, without regard to consequences, loss, injury (to others) and one's own competence
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** aversion, by one seeking no return.
+
+In regard to performing a Karma or act - the pain which follows is 'anubandhe', loss loss of wealth involved; injury-pain caused to living beings while working; capacity - ability to complete it.
+</details>
 </details>
 
 **हिंसा** तत्र प्राणि-पीडा;
@@ -172,6 +184,20 @@ Whenever an act is begun without consideration of these and from delusion, viz.,
 80p. 96]
 
 इदो, अदु तामसकरवॆंदु हेळिसिकॊळ्ळुत्तदॆंब भाववु. हिंदॆ दैवं चैवात्र पंच मम् (गी, १८-१४) ऎंबल्लि करवु सफलवागि नडॆयबेकादरॆ ऐदु हेतुगळु आवश्यकवॆंदु हेळुव प्रकरणदल्लि परम पुरुषन सल्पवु प्रधान कारणवु. आ भावनॆयिल्लदॆ ताने माडुवॆनॆंब मोहबुदि यिंद माडुवदरिंद मोहात् ऎंबुदक्कॆ हागॆ व्याख्यानवु. ॥२५॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The consequences refer to the pain which follows from the work done Loss 18 the destruction of wealth while the work 18 being (arried out. Injury is the affliction caused to living creatures in it Competence is the ability to finish the work Whatever work in begun without regard to,882 that 18, without taking into consideration all these, from delusion, that is, from ignorance about the agency of the Supreme Person--that (work) is said to be characterised by the
+
+tamas
+
+geberg isaganet qegeengemfac. I
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If the above factors are not considered before starting it and the agency of Supreme Person is ignored, the act is termed Taamasika (25).
 </details>
 </details>
 </details>

@@ -83,6 +83,13 @@ Know as Myself the Field-knower also who is the only form of the Knower in all t
 
 स्कूलावस्थस्य - स्कूल रूपदल्लिरुव, नामरूप विभाग विभक्तस्य - नाव रूपवन्नु हॊंदुवद कागि विभागवन्नु हॊंदिरुव, चिद चिद्द स्तुनः - चिद चिद्वस्तुगळिगॆ आत्मतया वस्ता नात् .
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 And know, O Arjuna (Bharata) the hṣetrayna within all bodies also to be Myself That knowledge which 18 of the body and the knower of the body 18, in My view, (the highest) knowledge
+
+Know as Myself the ketrajña also who is of the sole form of the knower in all bodies like those of gods and men That is, know him as having Me for his Self By the word 'also' (api) in
+</details>
 </details>
 
 क्षेत्रज्ञं च **अपी**त्य् अपि-शब्दात्  
@@ -99,6 +106,16 @@ By the expression 'also' (Api) in, 'Know Me also (Api) as the Field-Knower,' it 
 <details><summary>वेङ्कटनाथः</summary>
 
 अनुक्त-समुच्चयार्थो ऽपिशब्दः, अन्यथा निरर्थकत्व-प्रसङ्गाद् इत्य् अभिप्रायेणाह -- **क्षेत्रज्ञं चापीत्य् अपि-शब्दाद्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"And
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O scion of Bharata, know Me also, the Field - Knower, in all the Fields (bodies). And it is the knowledge of the Field and its Knower, in My opinion, the true Knowledge.
 </details>
 </details>
 
@@ -133,6 +150,16 @@ Just as the body, on account of its being the attribute of the knower, cannot ex
 - सूक्ष्मदॆशॆयल्लि तमस्सॆंदु हेळिकॊळ्ळुवदरल्लि सरिसुवववागि, यामृत्यु
 
 (४२) *तत् - ई मिथुनादि लक्षण वुळ्ळ जगत्तु, चिदचिदात्मकवाद जगत्तु ऎंब तात्परवु, त ऎंदरॆ तदा - सृष्टिगॆ मॊदलु, अवा कतवासीत् - नामरूपवन्नु हॊंदलु योग्यतॆ यिल्लदॆ अध्यक्तवागित्तु, ऎंदरॆ अव्यक्त शरीरकनाद परब्रह्मवागित्तु ऎंब भाववु, तत् - आ अव्याकृत शरीरकनाद परब्रह्मवु, नामरूपा भ्यां - नाम रूप गळन्नु हॊंदुवदरि॰द, व्याक्रियत - व्याकृतवायितु, विविच्य समनात् कृत मासीत् - बेरॆ बेरॆ वस्तुवागि माडल्पट्टिदुदु आयितु, ऎंदरॆ स्कूल चिद चिन्नु शरीरकनादनु ऎंब ताक्षरवु” इत्य त्रासि उम् - ऎंदु इल्लियू कूड हेळल्पट्टितु. आत्मावागि ई चिरचितुगळ अनुप्रवेशवे सामानाधिकर ई ण्यक्कॆ हेतु ऎंबुदु तैत्तरीयदल्लि बहु स्पुटवागि तोरिबरुत्तदॆंब भावदिंद उदाहरिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the kaetrajña also," it is made out by implication that it has been taught, "know the ketra (or the body) also to be Myself" 622 Just as the body, by reason of its having primarily the character of an attribute of the kṣetrayña, cannot exist independently of it, and hence can be denoted only through a grammatical equation with it, know that likewise hoth the ketra and the kşetragña, by reason of their having primarily the character of My attributes, cannot exist independently of Me and therefore can be denoted only by means of a grammatical equation with Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+[The commentary for the next text is the longest and Ramanuja has marshalled many Upanishads to advance interpretations of Kshetra and Kshetrajna w. r. t i) body and soul (jiva) and ii) Isvara (Brahman) and jiva - cum - prakriti (body)] · 182
 </details>
 </details>
 
@@ -231,6 +258,15 @@ Both the Ksetra (Field) which is an aggregate of earth etc., and the Ksetrajna (
 
 हीगॆ चिदचित्तुगळॊडनॆ यावागलू सेरिये परमात्मनु इद्दुदादरॆ, सवि शेषने आयितु ; परब्रह्मनु सगुणनु ऎंदे हेळबेकायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The Srut texts declare that the Letra, which is an aggregate of the earth and other elements, and also the Letraga have the
+
+Such 18
+
+Lord for their Self, on account of their being fundamentally of the essential nature of the Lord's body in such passages as that begining from, "He who dwelling in the earth is within the earth, whom the earth does not know, whose body the earth is and who rules the earth from within, He is your Internal Ruler and Immortal Self" (Brh. Up. III. 7. 3), and ending with, "He who dwelling in the individual self is within the self, whom the self does not know, whose body the solf is, and who rules the self from within, He is your Internal Ruler and Immortal Self" (Madh. Brk. Up III. 7 22) It is this abidance of the Lord as the Self of all knowers of bodies by reason of His being their internal controller, which is the cause of His being denoted by grammatical equations with them
+</details>
 </details>
 
 इदम् एवान्तर्यामितया सर्व-क्षेत्रज्ञानाम् आत्मत्वेनावस्थानं  
@@ -269,6 +305,16 @@ It is the dwelling in of the Lord as the Self of all the knowers of the bodies (
 
 (५१) “मृत्यो – मृत्तु मापोति य इह नानेव पश्यति” (५२) * नेहनानास्ति किंचन, (५३) “यत्र हि दैतमिव भवति ततर इतरं पश्य, यत्र त्वस्य स माव भूतन कं पश्यति इत्यादिना ; नपुनः “बहुस्यां नॆंदु सल्लिसिदनु. (५०) “तत - आ प्रकारवाद बगत्तू, नामरूपा ब्यां व्याक्रियत - स्पष्टवागि नामरूप विशेषदिंद व्यवहरिसलु योग्य वाद व्यक्तवाद अनस्थॆयन्नु भगवत्सल्पदिंद हॊंदितु.” इति - ऎंबदागि ब्रह्मव - परब्रह्म, स्वसङ्कल्ला तन्न सज्जल्प मूलकवागि, विचित्र रत्रस रूपाया - विचित्रवाद स्थावर जमरूपवन्नु हॊंदोणदरिंद, नाना प्रकारवागि, व्यवस्थितमिति व्यवस्थॆयन्नु हॊंदितादुदरिंद, तत्पत्यनीकाब्र ह्मा त्मकवस्तु नानात्वमतत्त्वमिति - अदक्कॆ विरुद्ध अदक्कॆ एरुद्धवागि परब्रह्मनु आत्मवागद इरुव वस्तुवु नानावागि तोरुवदॆंबुदु निश्चयवादरल्लवॆंदु, प्रतिषिध्यते- निराकरिसि हेळिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+While teaching earlier and later to the effect, "I am the Self, O Gudakesa! seated in the hearts of all beings" (X. 20), "There 18 nothing, movable or immovable that can exist without Me " (X 39), and "I stand regulating and controlling all this universe with but a fraction (of My power)" (X 42.) in the middle He denotes (Himself) by grammatical equations in "I am Visnu among the Adityas" (X 21), and similar statements, 613
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+We have seen that the self (Kshetrajna) is different from the body which is an object of knowledge. Now the Lord says: Know Me also as Kshetrajna (Field - knower), The knower, in all the bodies 'ensouled by me', just as the body, which forms the attribute of the self, cannot exist separately (ref. text 1); so also the Field and the Field knower, being My attributes, cannot exist separate from Me. Both the Field (inanimate) and the Field knower (jiva) 'have the Lord for their self' or both forming His body. Brih. Upanishad says "He who is within the earth ........ whose body is the earth controls (it) from within - He is your Controller and the Immortal self" and again "He who dwelling as the self within; whom the self does not know, whose body the self is. He is Your Inner Controller". Thus the Lord dwelling as the self of all knowers (jivas)of all bodies (Fields)and being the Inner Controller is said to be in co-ordinate predication (samanaadhikaranya) with them! In the text (10.20) the Lord had said : O Arjuna, I dwell in the hearts of all entities'; again in 10.42. 'Is there any moving or non- moving entity without Me ? There is none'. Again the use of co-ordinate
+</details>
 </details>
 
 **यद्** इदं **क्षेत्र-क्षेत्रज्ञयोर्** विवेक-विषयं तयोर् मद्-आत्मकत्व-विषयं च **ज्ञानम्** उक्तम्,  
@@ -300,6 +346,11 @@ In the teachings concerning the difference between the body and its knower and c
 - हागॆ शरीरात्म भावविरुवदरिंद सर्वनिया मकनागिरुव, शाश्वतं - नित्यनाद, शिवं - मंगळकरनाद, अचुतं - नाश रहितनागिरुव अथवा भक्तानुग्रह रूप तन्न स्थिरसल्पदिंद जारदे इरुववनु इंतह भगवंतनन्नु उपासिसतक्कद्दॆंबभाववु (१४) ज्ञाऽ - ऒब्ब यावागलू सर्वज्ञनाद सर्वॆश्वरनु, इन्नॊब्बनु अज्ञनाद बद्धात्मनु; ईतनू ज्ञानस्वरूपनू मत्तु धर्मभूत ज्ञानदिंद शोभिसुववन्नु, अज्ञनु हेगॆ ऎंदरॆ बद्ददॆशॆयल्लि सुषुप्ति, मरण, मूर्छा प्रलयगळल्लि अत्यंत अज्ञत्ववू, जागर स्वप्नावस्थॆगळल्लादरो वितवागि ज्ञान प्रसरणवू, हीगॆ ज्ञानतिरोहितत्वविरु वदरिंद अज्ञनु ; मुक्त जीवनादरो सत्येश्वरन हागॆये सत्वज्ञनु, इल्लि श्रुतियु बद्ध जीवनन्नु कुरितु हेळुव संदर्भवादुदरिंद अज्ञनॆंदु हेळितु.
 
 ऎल्लि ऎंदरॆ प्रमाणगळन्नु उदाहरिसुत्तारॆ. ५१) * इह - पॆरिननल्लि, यः - यावनु, नाने पश्यति - नाना भाववाद भेद नानेव वन्नॆ ऎंदरॆ अब्रत्मकवागि नानावागि पश्यति - काणुवनो, सः - आतनु, मृतळ मृत्यु मापोति-संस: रदिंद संसारवन्नु हॊंदुत्तानॆ. पुनःपुनः जन्मवॆत्तानॆ. मुंद “मनस्यॆनद माव्यं नेह साना सि किंचन, स्ति ऎंदिरुत्तदॆ. हागादरॆ ऎल्लादक्कू आत्मवागि अवने इद्दानॆंदायितु, अ॰त वनु एकॆ काणुवदिल्लवॆंदरॆ, इदं - ई परमात्मस्वरूपव, मनव आप्तव्यं- परिशुद्ध वाद मनस्सिनिंद मात्रवे हॊंदतक्कद्दु. आदुदरिंदले (५२) “नेह नाना कि॰चन” परमात्मनल्लि नाना भाववे इल्लव ; काणुवदॆल्ला परमात्मने सरि ऎंदरॆ ब्रह्मात्मकवॆंब भावन, आदुदरिंदले इन्नॊ॰दु कडॆयल्लियू “खल्विदं ब्रह्म” (छां ३-१४-१) इवॆल्लवू परमात्मनिगॆ शरीरवागि आतने आत्मावागिरुवदरिंदले इवॆल्लवू परमात्मने ऎंबुदे सरियु ऎंदु हेळि नानावु निषेधिसल्पट्ट उत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That knowledge relating to discrimination between the body and the knower of the body and relating to both of them having Me as their Self, which has been taught-in My view, that alone is knowledge worthy of being acquired
 </details>
 </details>
 
@@ -371,6 +422,18 @@ Some (the followers of Advaita and Bhedabheda) say: The sentence 'And know Me as
 
 (5) मुक्तनिगॆ देहात भ्रमविरुवदिल्ल. वॆंदु हेळि, अनंतर ई वाक्यदल्लि स्वनिष्ठताभ्रम निवृत्तियु उपपादिसल्पडु तदॆ.-यत्र - याव अवस्थॆयल्लि जैतनिवभवति - स्वनिष्ठॆयिंद ऎंदरॆ स्वातंत्र दिंद, परमात्मनिगिंत बेरॆयादवनॆंदु आयितो, ऎंदरॆ तानु स्वतंत्र नॆंदायितो, तत् - तदा, आग, इतरः – भिन्नात्मकनागि, इतरं पश्यति - भिन्ना तकनन्नागि नोडुवनु.........युतु - यावाग अस्य - इवनिगॆ, सत्वं - ई समस्त जगत्तू, आवाभूत् - ऎल्ल कालदल्ल, भगवदेकात्मकवॆंदु एर्प ट्टितो, तत् - तदा, आग, केनक॰ पश्यत्, केन - भिन्नात्मकवाद याव इंद्रियद मूलक, कं पत्येत् - भिन्नात्मकनाद यारन्नु ताने काणुवनु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Some say: "By the grammatical equation, 'Know also the knower of the body to be Myself,' oneness (between the individual self and the Supreme Self) is to be understood Hence it is to be granted (even by you) that only for the Lord who is Existence, through ignorance, the state of the kpetrayña (se, the individual soul) arises as it were (and not in real truth). This teaching of oneness is for removing that (ignorance). By this teaching of the Lord, who 18 most worthy of confidence, the delusion of being the ketrajña comes to an end, just as by means of the teaching of one who is worthy of confidence, which is to the effect, This is a rope, and not a serpent,' there is cessation of the delusion of (cognising a rope as) a serpent "
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+that there is difference between Kshetra (body) and Kshetrajna (knower), and that both of them have Me as their self, is one of unity as per co-ordinate predication', is taught as My view (matham). Followers of Advaita and Bhedaabheda state 'Know Me as the Knower amounts to reducing Isvara (the Lord) to individual self, that is, imparting identity between individual self and Supreme S Self
+
+notion 'through nescience (ajnaana)'. And this Text according to them seeks to do away with that nescience. Just as the statement 'this is a rope, and not a snake' does away with the delusion of a snake so also the Lord's teaching here does away with the "wrong that individual self (kshetrajna) is different from Him". Such interpreters require to be questioned as follows: Has the nescience (ajnaana) of the Lord Himself not done away with by the correct knowledge of the self? If Yes, how can there be duality viz Arjuna, the one being taught, and the teaching action and 'super-imposing' a false form on the self. If the Lord's nescience has not been done away with it is not possible for Him
+</details>
 </details>
 
 ते प्रष्टव्याः -- अयम् उपदेष्टा भगवान् वासुदेवः परमेश्वरः  
@@ -427,6 +490,11 @@ Such interpreters are to be estioned thus: Is this Teacher, Bhagavan Vasudeva, t
 
 ऎंदरॆ हेळु तारॆ-अस्या मेवोपनिषदि - ई सुबालोपनिषत्तिनल्ले (३३) “प्रळय क्रम वन्नु उपदेशिसुव संदर्भदल्लि, अव्यक्तवु अक्षरवॆंबुवदरल्लि लय हॊंदुत्तदॆ, अक्षरवु तमस्सिनल्लि लयहॊंदुत्तदॆ", इतिवचनात् - ऎंब वाक्यविरुवदरिंद ; हिंदॆ अव्यक्त, अक्षरगळु शरीरवॆ॰दु हेळि, ईग अव्यक्तवु अक्षरदल्ल, अक्षरवु तमस्सिनल्लू लयहॊंदुत्तदॆंदु क्रमवागि हेळिरुवदरिंद, मृत्युवन्नु हेळुव स्थळदल्लि तमश्यब्दवन्नु उपयोगिसिरुवदरिंद तमसू मृत्युवू पराय पदग ळॆंदु भाविसतक्कद्दॆंब भावव. हागॆये सत्व शरीरत्ववू सात्मकत्ववू बेरे - कडॆयल्लू उपपादितवॆंदु प्रमाणवन्नु उदाहरिसुत्तारॆ (३४) “जनाना॰ - समस्त जीवात्मरुगळिगू अन्तः प्रविष्टः - ऒळगॆ प्रवेशिसिदवनागि, सात्मा ऎल्लरिगू आतावागि, शास्ता - शासनमाडुववनु नियमिसुववनु” इति च - ऎंबदागियू, श्रुतियु उपदेशिसिरुत्तदॆ. परमात्मनिगॆ आत्मत्ववन्नु बोधि सुव श्रुतिवाक्यवादुदरिंद इदन्नु मुख्यवागि उदाहरिसिरुत्तारॆ. नृपन हागॆ बरी शास्तावू अल्लवु ; मत्तु गगनदहागॆ बरि व्यापकनू अल्लवु ; ऎंदू इरुवदरिंद अन्न प्रविष्ट श्यास्ता जनानां साता” ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+They are to be questioned thus: "Is this Teacher, the Lord, Vasudeva, the Supreme Ruler, one whose ignorance has come to an end on account of the direct perception of the real nature of the Self! Or is He not so ?"
+</details>
 </details>
 
 निवृत्ताज्ञानश् चेत्,  
@@ -450,6 +518,13 @@ If His nescience has been sublated, then the perception of duality like Arjuna a
 ज्ञाता च कञ्चिद् अर्थम् अन्यथा मन्येत, न तु ज्ञाप्ति-मात्रम्।  
 **कौन्तेयादी**त्यादि-शब्देन जिघांसित-धार्तराष्ट्रादि-ग्रहणम्।  
 **उपदेशादी**त्यादि-शब्देन सारथ्यादेर् अपि सङ्ग्रहः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If He is one whose ignorance has come to an end, then the perception of differences among Arjuna (Kaunteya) and others and activities like teaching them, etc, do not become possible on account of the impossibility of superimposing on the Self, which is nothing but pure, unqualified consciousness, the form of anything other than itself In case He is one whose ignorance has not come to an end, because of His not having had a direct perception of the Self, then merely because of His being ignorant, there can be no teaching (by Him) in regard to the knowledge of the Self. For it has been declared (earlier in the Gita) "The wise who see the truth (se., have had direct vision of the self) will teach you knowledge" (IV 34) There- fore, arguments of this kind are to be disregarded as having been set up to the delusion of the world by ignorant men, who have not taken into consideration the opposition (to their teachings) from the Vedas, the Smrtis, the Itshäsas, the Puranas, logic, and their own words 425
+
+62The truth here is this Some scriptural passages, such as the following among others, speak of the distinction in nature between
 </details>
 </details>
 
@@ -525,6 +600,11 @@ Thus, the polemics of this nature are to be ignored as having been set forth to 
 
 अंतह सङ्कल्पदिंद सृष्टु न्मुखनाद परम पुरुषनदॆशॆयिंद, एतद्ध ह्म नामरूपमन्नंच - अन्न शब्ददिंद निर्दिष्टवाद, अव्याकृत शब्ददिंद हेळिसि कॊळ्ळुव ब्रह्मवॆंदरॆ प्रकृतियू, अदर मूलकवागि नामरूपवन्नु हॊंदिरुव, अन्नंच - भोग्य वस्तुवू भोक्तावाद बद्धात्मनू सह, जायते - उत्पन रागुत्तारॆ” इति ऎंबदागि ब्रह्मशब्द प्रयोगविदॆ ऎंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+to teach the knowledge about self. 'Ignore such controversial debates by ingnorant ones which mislead the world and are against the teachings of Vedas, Smritis, Itihaasas, the Puraanas, logic and' their own words'.
+</details>
 </details>
 
 **सिद्धान्तः -- चिद्-अचिद्-ईश्वर-स्वरूप-विवेकः**
@@ -598,6 +678,11 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 
 गळुंटॆ ऎंदरॆ “ एतत् सत्यं ब्रह्मपुरं आनामा समाहिता एष आत्मा” ऎंदु हेळि, मुंदॆ “अपहत पाष्मा ऎंबि वाक्यविरुत्तदॆ, एतत् सत्यं - हीगॆ देहानश्वरियागिद्दरू, ई परब्रह्मवु निश्चिकारनु, ब्रह्म पुरं - ई परब्रह्मनॆ परिपूर्णवाद पुरवु, अर्सि - ई परब्रह्मनल्लि, कामा - काव्य इति कामा ऎंब व्युत्पत्तियिंद, कल्याणगुणगळु, समाहिताः - परि पूर्णवागि सेरिवॆ, आतनु ऎंतवनु मत्तु याव तानिरुव स्थानद गुणगळिंद सेरिदवनु, याव कल्याणगुणगळि॰द कूडिदवनु ऎंबुदन्नु श्रुतियु तिळिसुत्तदॆ * अपहत पाप्पा?-जीवात्मन सुकृत दुष्कृतरूप हेय गुण स॰ब॰दविल्लदवनु, विजरोनिमृत्युर्निशोको विजिनतो? पिपासः - जीवन जरामरण शोक गळु हसिवु नीरडिकॆ इवुगळिल्लदवनु, इंतह हेय संबंधवेनू इल्लवु,” इ) हेयगुर्णा प्रतिषिध्य-हीगॆ हेयगुणगळु यावुवू इल्लवॆंदु निषेधिसि हेळि, आर्सि कामास्स माहिताः- ईतनल्लि कल्याणगुणगळु तुंबिवॆ ऎंदु तिळिसि, कल्याण गुणाकरत्ववु हेळल्पट्टितल्ला अदरल्लि ऒंदॆरडु यावुवु ऎंब अपेक्षॆयल्लि सत्य काम सत्यसल्प”ऎंदु श्रुतियु इष्टु मात्र हेळितु, सत्य कामः ऎंबल्लि कामशब्दक्कॆ मेलॆ हेळिदरीत्या गुणगळॆंबर्थवु कूडुवदिल्लवु, कूडिदरू पुनरुक्ति रूप दोषवु, आदुदरिंद भोग्य भोगोपकरण भोगस्थान रूपगळाद नित्यगळाद कामास्स, आतन नित्य विभूतियल्लिवॆ ऎंबर्थवु, आदुदरिंद सत्यकाम शब्ददिंद परिपूर्णवाद नित्य विभूतियॊंदिगॆ विशिष्टतॆयू हेळल्पट्टितु सत्यसति- अप्रतिहत सज्जनु, आतन सल्पक्कॆ यावुदॊंदु तडॆयू इल्लदवनु,” इति - ऎंबदागि कल्याणगुणगळन्नु, विदधातीयं शु तिरेव - ई श्रुतिये ऒंदे ई वाक्यदल्ले हेय प्रत्यनीकत्ववन्नू कल्याणगुणाकरत्ववन्नू हेळि,हीगॆ परिपूर्ण नागि चेतनन सर्वाभीष्टगळन्न सल्लिसुवॆनु ऎंदु मुंदॆ इरुत्तदॆ, आदुदरिंद ई श्रुतिरेव - ई छांदोग्य श्रुतिवाक्यवे, सामानॆ ना नगतं - सामान्य वागि ई निर्गुण शब्ददिंद तोरि बरुव, गुणनिषेधवु, हेयगुण निषेध विषयवॆंदु व्यवस्थापयति - व्यवस्थॆ माडि हेळिरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The tattva (truth) is this:]
+</details>
 </details>
 
 > अस्मान् मायी सृजते विश्वम् एतत् तस्मिंश् चान्यो मायया सन्निरुद्धः॥ (श्वे॰ उ॰ 4।9)  
@@ -654,6 +739,11 @@ The truth is this: Some of the Sruti texts declare that non-conscient matter, th
 (५०) ३. ३.४.७. (५१) कथॆ, २,४.१०. (५२) कठ २४१०, (५३) ४. ४-४-१४.
 
 काणलारनु ऎंब भाववु.” इत्यादिना - इवे मॊदलाद प्रमाणगळिंद, नानात्ववु प्रतिष्ठिते - ऎंदु हिंदॆ इरुवदरॊंदिगॆ अन्वय वु. नानात्ववु इल्लवॆ॰बुदर अभिप्रायवु जगत्तिन सत्वक्कू एकात्म कत्र उंटॆंदू भिन्नात्मकत्वविल्लवॆंदू, निषेधिसिदुदरिंद जगत्तिन नानावस्तुगळे इल्ल वॆंदू, अवुगळॆल्ला मिथ्य ऎंदु हेळलिल्लवॆंदू, उपदेशिसुत्तारॆ. हागॆ जगत्ति नल्लि नानारूपवस्तुगळे इल्लदिद्दरॆ, एकात्मकत्ववन्नु हेगॆ ताने उपपादिसलु साध्यवु ? ई नानात्वद निषेधवु, नाना प्रकारगळाद वस्तुगळॊंदिगॆ इरुवदु इदरिंद निषेधिसल्पडलिल्लवॆंदु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. ई भिन्नात्म कत्र वेनो निषेधिसल्पट्टिदुदु सरिये, आदरॆ इन्नु यावुदु निषेधिसल्पडलिल्ल वॆंदरॆ “बहुस्यां प्रजायेय” इत्यादि श्रुतिसिद्धं - इवे मॊदलाद श्रुति गळिंद स्थापिसल्पट्ट, स्व सल्प कृष्णं - तन्न सज्जदिंद माडल्पट्ट, ब्रह्मणः- परब्रह्मन, नानानामरूप भान-नाना विधवादनामरूपगळन्नु हॊंदु वदरिंद, नाना प्रकारत्वमसि - नानावाद ई चिदचिद्रूप विशेषणगळॊंदिगॆ अवुगळिगॆ आत्मावागि सेरिरुवदू कूड, नपुनः निषिदते - निशेधिसल्पट्टिरु वदिल्लवु इदक्कॆ हेतुवन्नु हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the non-intelligent thing (or matter), the intelligent thing (or the Individual self) and the Supreme Brahman as consisting in their possessing (respectively) the character of being the object of enjoy- mont, the character of being the enjoyer and the character of being the Supreme Ruler:-"Out of this prakrti (or material Nature), he who is the Possessor of māyā (s.e., the Lord) croates this world, wherein another (s.e., the individual self) is bound down by maya (Svet. Up IV. 9), "Understand then maya to be the prakrts and the Possessor of maya to be the Great Lord" (Ibid IV 10), "The destructible is the prakrts; the immortal and tue indestructible 18 the hara (se., the individual self); and the Lord alone rules over the destructible antity (or the prakrts) and the individual self" (Ibid I. 10)-Here by the oxpression, "The immortal and the indestructible 18 the hara," the enjoyer (or the individual self) is pointed out, he 18 (called) 'hara' because the individual self utilises the prakyti as an object of his own enjoyment 627
 </details>
 </details>
 
@@ -723,6 +813,18 @@ Again, 'He is the cause, the Lord of the lord of senses' (Ibid., 6.9); 'He has n
 नन्नन्न न्यू अभिचाकशीति” (१९) अजामॆकां लोहित
 
 देवं मुच्यते सठ्य पाश्” ऎंदिरुत्तदॆ. अंतह जगत्कारणवागिरुव देव नन्नु इन्नु ऎंतवनॆ॰दरॆ, ज्ञानरूपवाद ध्यानदिंदले प्राप्यनु, अंतवनन्नु उपासनॆय मूलक साक्षात्करिसिदरॆ सर्व बंधगळिंदलू बिडल्पडुवनु ऎंबर्थवु.. इल्लि परमात्मनु ऒब्बने ऎंदू बद्ध जीवरू अनेकरु, आतनिगॆ अधीनरागि, आतनन्नु उपासिसुवदरिंद सर्वाभीष्टगळन्नू हॊंदुवरु, कॊनॆगॆ मोक्षवन्नू हॊंदुवरु ऎंदु हेळल्पट्टिरुत्तदॆ. कॊडुवनॊब्बनु. आभीष्टगळन्नु हॊंदुवरु अनेकरॆंदु भेदवु उपदेशिसल्पट्टितु. (१६) भोक्ता ई बद्धात्मनु, भोग- भोग्यवस्तुवॆंदरॆ तन्नॊंदिगेने सेरि तनगॆ बंधवन्नुंटुमाडिरुव वस्तुवन्नू, प्रेरितारंच कर्मानुगुणवागि ई भोग्यवस्तुवन्नु अनुभविसुव भोक्तावागि तनगॆ प्रेरित आद सर्वॆश्वरनन्नू, हीगॆ मूरु तत्वगळिगू इरुव परस्पर वैलक्षण्यवन्नु मत्वा-तिळिदवनागि, “सत्वं प्रोक्तं त्रिविधं ब्रहमेत ऎंदु मुंदॆ इरुत्तदॆ; इंतह वैलक्षण्य ज्ञानदॊंदिगॆ परमात्मनन्नु साक्षात्क रिसिदवनु परब्रह्मनिगॆ समनागुवनु, इल्लियू त्रिविधं ऎंदु हेळिरुवदरि॰द तत्वत्रयगळुंटॆंदु हेळल्पट्टितु, परमात्मनॊब्बने तक्र, इन्नॆल्ला विध्यॆयु, ऎंब वादवु इदरिंद निरसन माडल्पट्टितु. (१७) आत्मानं - इदर हिंदिन वाक्यदल्लि ई जीवात्मनु हंसपक्षिय हागॆ ई स.सार का॰तारदल्लि अलॆयुत्ता नॆंदु हेळि रुत्तदॆ, आदुदरिंद हीगॆ अलॆयुव तनगॆ आ तावागि करानु सार भ्रमिसुव हागॆ माडुव प्रेरितारं - नियामकनाद सश्वरनन्नु पृथक् - स्वरूप स्वभावगळल्लि बेरॆ बेरॆ ऎंदु मत्ता तिळिदवनागि, जुष्ट स्तत सेनामृतत्व मेति- इंतह वैलक्षण्य ज्ञानदिंद कूडि ध्यानमाडिदरॆ आग अद रिंद परमात्मनु प्रीतनागुवदरिंद आतनन्नु हॊंदि मुक्तियन्नु हॊंदुत्तानॆंब तात्सरवु. हीगॆ मूरु तत्त्वगळुंटॆंदू, चिदचित्तुगळिगॆ आतनु आत्मावागि प्रेरिता ऎंदू, ई उपनिषद्वाक्यगळु बोधिसुत्तवॆ. ई भेद ज्ञानवे मो हेतुवॆंदु ई उपनिषत्तु व्यक्तवागि हेळुवदरिंद, ऐक्यवॆंब वाक्य जन्य ज्ञान दिंदले मोक्षवॆंदु हेळुववर अभिप्रायवु दूरीकृतवु. मुक्तिदश यल्लियू जीव परमात्मरुगळु स्वरूपतः बेरॆये ऎंबुदु इदरिंद सिद्धवु. (१८) “तयो8 - सुपर शब्ददिंद करज्ञानगळॆंब ऎरडु रॆक्कॆगळुळ्ळ पक्षिगळॆंदु रूपकमाडि हेळल्पट्ट ऎरडु विध आत्मरुगळल्लि, अन्यः - ऒब्बनाद बद्धात्मनु पिप्पलं साद्वि - तन्न करफलवन्नु बहु रुचियादुदॆंदु अनुभविसुवनु, इदु सुकृत फलवु स्वादुवॆंदु अनुभविसुवनॆंदु हेळिदुदु दुष्कृत फलवन्नु स्वादुवल्लवॆंदू अनुभविसुवनॆंदु हेळुवदक्कू उपलक्षणवु. आतनॊंदिगे इरुव
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Again,) "He is the cauro, Ho 18 the Lord of (the individual self who 18) the lord of the senses, He has no progenitor and no superior" (Ibid. VI 9); "He is the Lord of the prakrt and the individual self, and 18 the regulator of the qualities (of the prakrtı)" (Ibid VI. 16), "Him who is the Lord of the universe, the ruler over the individual selves, the eternal, the auspicious and the inexhaustible' (M När XI. 3); "The two unborn, the Knower (or the Lord) and the ignorant (or the individual self), are the sovereign and the subject' (Svet Up I 9), "The Eternal among those who are eternal, the Intelligent One among those who are intelle. t, the One who grants the desires of the many" (Ibd VI. 13 and Kath Up V 13), "Know- ing the enjoyer (or the individual self), the object of enjoyment (or the prakrt) and the Impeller (or the Lord) (Svet Up I 12), "Regarding the individual self and the Impeller to be different, and being therefore blessed by Him, he attains immortality" (Ibad I 6), "One of the two eats the sweet peppala fruit, while the other shines in splendour without eating at all" (Ibid IV 6 and Mund Up III 1.1);
+
+(Again,) "There is one unborn female bong (aja) who 18 red, white and black and who produces numerous offspring of the same kind as herself, there is another unborn being, male (aja), who loves her and is close to her, there 18 yet another male unborn being (aja), who, after having enjoyed her, gives her up " (Ibad IV. 5),30 "The cow (1 e, the prakrts) has no beginning and end, 18 the mother and source of all beings (s e, is the author of general creation and of secon- dary creation)" (Chu Up 5), and "On the same troe, the individual self sits immersed in grief, and being ignorant and powerless, he grieves When he sees another, the Lord, to be fully satisfied, then he (also), relieved from grief, attains His glory" (Svet Up IV 7)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Some Shruthi texts say that achith (non - living matter)and chith (living entity - the individual self) and the Parabrahman (Supreme Brahman) are different w. r. t Bhogya (object of enjoyment), Bhoktaa (the enjoyer - subject) and Isvara (Supreme Ruler) thus: Svetaasvatara from Prakriti wherein another (individual self) is confined by Maaya. Up (4.9) says 'The possessor of Maaya projects/creates this world The same Upanishad (4.10) says know that i) Maaya to be Prakriti and ii) possessor of Maaya to be Maheshwara (The great Lord); Prakriti is perishable, and the individual self known as 'Hara' is immortal; and the Lord rules over both of these (Sv. Up. 1.10). The immortal /imperishable Hara is the enjoyer (bhoktaa). Hara is so called since 'it seizes matter as an object of Its own experience'. The same Upanishad declares: 'He is the cause, the Lord of the Lord of senses, has no originator /or Lord, is ruler of Prakriti/the individual self; Lord of Qualities. He is the Lord of the Universe, the eternal, auspicious, unchanging' says Maha-narayanopanishad (13.3). Sv. Upanishad again, says: 'He is the constant among constants; the individual self........ blessed by Him attains Immortality; of these two, 'one eats pippala fruit and the other does not' (Mundaka Up. 3. 1. 1). One unborn female, red/white/black, gives rise to many creatures, like herself; another unborn loves her; yet another male unborn enjoys her and gives her up' Chandogya Up. says that the cow (Prakriti) has neither end nor beginning; the source of all entities.
 </details>
 </details>
 
@@ -816,6 +918,24 @@ The following passages of the Gita are alos to the point: 'This Prakrti, thus di
 
 इल्लि श्रुतिरेव ऎंब अवधारणवन्नु उपयोगिसिरुविदर अभिप्रायवु, एनॆ॰दरॆ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Here also (in the Gita) there are the following passages to the same effect "This prakrts, thus divided into eight principles con- sisting of the ahankara (and others), is Mine" (VII 4), "This 18 My lower prakrts But know, O mighty-armed (Arjuna), that which Is other than this (lower one), which is life-constituting
+
+to be the higher prakrt belonging to Me" (VII 5), "At the conclusion of a kalpa (which brings the life of a Brahma to an end), all beings, O Kaunteya, (are caused to) get into My prakrt I agam croato them at the commencement of the (first) halpa (of the next Brahmä) Utilising the prakrt which is My own, I again and again croate this entire body of beings which is helpless on account of subjection to the prakrts" (IX 78), "With Me as the witnessing overlord, the prakrti gives birth to the world with (all its) movable and immovable beings Indeed, for this reason it is, O Kaunteya, that the world goes on undergoing its transformations" (IX 10), "Understand also that the prakrts and the individual self are, indeed--even both of them-without beginning" (XIII 19), "The womb (from which the universe is born) is the great brahman (or prakrts) of Mine I impregnate it And from it, O Bharata, is the birth of all beings
+
+18 (XIV. 3) The meaning (of the last-quoted verse) is this "That great brahman of Mine which is the source of this world and is called the prakrts and which is a non-intelligent entity representing the elements in a subtle state-in it I place the embryo known as the intelligent thing. From thence, that is, from the connection between the intelligent and non-intelligent things which is caused by Me, there results the origin of all these beings that begin with the gods
+
+and end with immovable things and that are all thus mixed up with what is non-intelligent (s.e., matter)." In the Brudi also the subtle base of the material elements is denoted as the brahmon thus: "From Him proceeds the undifferentiated creation (brahman), as also the world of matter and soul (anna) characterised by name and form' (Mund. Up I. 1.9)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Gita texts 7. 4-5, 9. 7-8, 9. 10, 13.10, 14. 13 talk about Prakriti thus: "Prakriti split eight- fold comprising Ahankaara etc is Mine, which is My lower Prakriti; know My Prakriti, comprising living entities, to be distinct from this, and it sustains the Universe; O Arjuna at the end of a cycle all material manifestations enter into My nature; I create again at the beginning of a cycle; with recourse to Prakriti, I send forth repeatedly all this host of things; controlled by Me, from
+
+Prakriti is born all moving and non-moving things and owing to this, 'does the world spin'. Prakriti as also the individual self are eternal. The Lord's womb: The great Brahman (Prakriti) is My womb in which I lay the 'germ' from which all beings are born. This is the womb of this world, Prakriti, non-sentient matter with elements in a subtle state, wherein I lay the germ known as sentient entity. Thus by the combination of sentient and non sentient entities, 'willed by Me', are born the gods down to immobile things combined with non- sentient matter. Mundaka Up. says 'From Him are issued Brahman and also the world of matter and soul (Anna)with names and forms '(tasmaadhetad brahmanaamaroopam annam jaayathe). In this manner shruthi texts say that 'bhoktr' and 'bhogya' in sentient and non- sentient forms respectively constitute His sharira, the self of all. (we have already quoted from Br. Up, which is repcated here: He who dwelling in the self etc.,). Taittiriya Aranyaka says: 'Having entered all the creatures, He rules as the self of all'. Some shruthis go to say He Himself is both 'cause and effect' states of the World. "There was only 'sath (being) initially ..'; it thought, may I become many; all creatures have their root in the 'sath'......... have 'sath' as their support that is existence". He is the self. 'That you are Svetaketu' (Ch. Up. 6.2.1.3,
+</details>
 </details>
 
 **शरीरात्म-भाव-प्रतिपादिकाः श्रुतयः**
@@ -881,6 +1001,11 @@ Likewise, Sruti Texts declare that the Supreme Person constitutes the Self of al
 
 महतोभूतस्य निश्वसिकं मेतप्पगैदः” इत्यादिना । एवं चिद चि विश्वराणां स्वरूप भेद स्वभाव भेदंच वदन, कार कारण भाव, कार कारण रतन्नत्वं वदनांच सासां श्रुती ना नविरोधः, चिदचितो8 परमात्मन सत्वदा शरीरात्मभावं शरीर भूतयो: कारणदशायां नामरूपविभागानर्ह सूक्ष्मदशा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly, several (other) scriptural passages declare that the Highest Person forms the Self (of all), and that the intelligent and non-intelligent things have no separate existence from Him, because those intelligent and non-intelligent things, which exist in the form of the enjoyer and the thing enjoyed and which exist in all conditions, constitute the body of the Highest Person, and are, in consequence, subject to His control. These begin with. "He who, dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, and who internally rules the earth-He is your Internal Ruler and Immortal Self)" and conclude with, "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self and who internally rules the self, He 18 your Internal Ruler and Immortal Self" (Madh Brk Up III 73-22)
+</details>
 </details>
 
 तथा
@@ -934,6 +1059,11 @@ Likewise another passage declares: 'He who is moving withing the earth, to whom 
 
 सत्वज्ञनाद जीवात्मनु प्रकृति शरीरवन्नु हॊंदिदाग जन संकोचवुंटागि स्वभाववु बदलायिसुत्तदॆयल्ला, स्वभावा सरवॆंदु हेगॆ हेळल्पट्टितॆंदु आक्षेपिसिदरॆ, वज्रवु कॆसरल्लि बिद्दरॆ प्रकाशक्कॆ प्रतिबंधवे विना, वज्रक्कॆ कांतियु होगलिल्लवॆंबुदु तॊळॆदरॆ तिळियुत्तदॆ. देह मूलक ज्ञानक्कॆ तिरोधानवु मात्रवे; ई प्रकृति संबंधवु तॊलगि होदरॆ स्वस्वरूपा विर्भाववु तानागिये उंटागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To the same effect 18 the passage beginning with, "He who is moving whithin the earth, whose body is the earth, whom the earth does not know He who is moving within the mrtyu (or the prakrts), whose body is the mytyu, whom the mytyu does not know. He Is the Internal Self of all beings, He is devoid of sins, He is the Divine Lord, He is the one Narayana" (Sub Up VII. 1) Here the word, 'mrtyu' (or 'death '), means that subtle non-intelligent thing which 18 expressed by the word, 'tamas', because in this very Upangad it is stated, "The avyakta is absorbed into the akşora, and the akpara 18 absorbed into the tamas" (Ibid. II), and because it is stated also (elsewhere) "He who has entered within, is the ruler of things that are born and is the Self of all" (Tastt. Ar III 21).
+</details>
 </details>
 
 **कार्यावस्थ-कारणावस्थ-ब्रह्म-सामानाधिकरण्यम्**
@@ -986,6 +1116,11 @@ Therefore, the Supreme Person, who posseses conscient and non-conscient entities
 
 मुंदॆ हीगॆ श्रुतिगळिगॆल्ला मुख्यार्थवन्ने सामान्यवागि तम्म सिद्दान रीत्या हेळि, श्रुति वाक्यगळिगॆ इतररु हेळुवहागॆ बाध, बाधकगळन्नु कल्पिसदॆ, परस्पर साम॰जस्यवे हेळल्पडुत्तदॆंदुतिळिसि मेलॆ उपपादिसि स्थापिसिद अभिप्राय गळन्नु सण्ण हिसि हेळि, तम्म उपन्यासवन्नु निगमनमाडुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, the Highest Person Himself who, by having the intelligent and non-intelligent things existing in all conditions as His body, owns them as His modes, exists in the form of the world in its condition as cause as well as in its condition as effect. Accordingly, with the object of making this very thing known, some scriptural passages
+</details>
 </details>
 
 तथा
@@ -1016,6 +1151,11 @@ Elsewhere is the following text beginning with, 'He desired, "May I become many"
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई संदर्भदल्लि “यथन क्रियते ज्योत्सा मल प्रकाळ नाणेः । दोष प्रहाणान्न ज्ञान मात्मनः कुरुते तथा” ऎंब विष्णु धर श्लोकवु अनुसंधेयवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+say that the world in its oondition as cause and also in its condition as effect is He Himself. They are those which begin with, "Existence alone, my dear child, this was in the beginning, one only without a second It thought, 'May I become manifold and be born' It created tejas" (Ch Up VI 2. 1, 3), and (ond with), "All these things which are born, my dear one, have their origin in the Sat (se, the Existent One), have their abode in the Sat and are established in the Sat All this has That (Brahman) for its Self That (Brahman) 18 existence He is the Self That you are, O Svetaketu" (Ch Up. VI 8 4, 6-7) To the same effect is the following (soriptural passage) beginning with, 'He willed, 'May I become manifold and be born' He performed tapas Having performed tapas, He created all this," and concludes with, "While being the unchangeable individual self (satya) and the changeable matter (anria), He has remained true to His own natore" (Tatt Up II 6 1)
 </details>
 </details>
 
@@ -1086,6 +1226,22 @@ The difference in nature between conscient and unconscient entities and the Supr
 
 मुंदॆ, निर्गुणनॆंदु हेळिदरॆ परमात्म स्वरूप शोधक वाक्यगळाद “सत्यं ज्ञान मनंतं ब्रह्म ” इत्यादिगळू कूड परमात्मनन्नु बोधिसलारदे होगुववु; आगलि, इवुगळु विशेषणगळु ऎंदु नावु भाविसुवदिल्लवु; इवु स्वरूप मात्रवन्ने बोधिसुत्तवॆ; सत्यत्व ज्ञानत्यादिगुणगळन्नु बोधिसुवदिल्लवॆंदु हेळुवॆवु; आदुदरिंद, ज्ञानस्वरूपं ब्रह्म इष्टु मात्रवे नम्म अभि वॆंदरॆ अदू सह कूडुवदिल्लवॆंदारंभिसि हेळुत्तारॆ. परब्रह्मनु ज्ञानस्वरूप नॆंदू, आतनिगॆ ज्ञातृत्ववू उंटॆंदू हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The distinction in nature that exists between the intelligent and non-intelligent things (on the one hand) and the Highest Person (on the other hand), and which is learnt from other scriptural passages as well, is brought to mind here also (e, in the following passage). "Entering into these three 'deities' (s.e, the elements of tejas, water and earth) as the individual self which is Myself (qualified by it as body), I evolve the differentiations of name and form" (Ch. Up VI 3 2), and also in the passage "Having created that, He entered into the same (world) Having entered into that (world), He became the sat and the tyat non-intelligent thing.
+
+He became the intelligent thing and the While thus being the unchangeable individual self and the changeable matter, He has remained true to H's own nature" (Tantt. Up II 6 1).
+
+The idea that the individual self has the Brahman for its Self, as made out from the expression, "Entering as this individual self, which is Myself" (Ch Up VI. 3 2)-that is understood to be depen- dent upon the relation of soul and body (existing between the Brahman and the individual self); because that expression bas to import the
+
+same meaning as this passage Having entered into that (world). He became the sat and the tyat 634 He became the intelligent thing and the non-intelligent thing" (Tartt Up II 6 1) That differentiation of names and form which is exactly of this very land is mentioned here also "Indeed, this was then undifferentiated It has now been different inted by means of names and forms' (Brk Up I 4 7)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+devatas - earth, water, tejas as living self, I shall divide them into name and form and having entered it, He became sathya (individual self) and Anruta (matter). Before creation it was 'avyaakrutha' (undifferentiated), primordial matter with Brahman as its Aatma; it has now been 'differentiated 'with name and form, with such and such as its name and such and such as its form. The 'differentiated' names and forms are due to 'the individual selves having Him for their self, that is, He entering into the entities. The Supreme self, 'qualified' by individual selves and non -sentient Imatter is Himself' both the cause and effect. In the subtle state Brahman has both sentient beings and insentient matter as sharira, His body and constitutes 'the cause of all'. It is a composite entity and the individual natures of Prakriti, individual selves and Isvara do not get mixed up - this is said to be absolutely 'tenable'. The
+</details>
 </details>
 
 **कार्य-कारण-भावः -- उपादानत्वम् असङ्करश् च**
@@ -1138,6 +1294,11 @@ Therefore, He who exists in the states of effect and cause, and who has the cons
 एवं - ई प्रकारवागि, नावु हिंदॆ उपपादिसिद रीतियल्लि, चिदचदीश्व राणां - चित्, अचित्, ईश्वररॆंब तात्रयगळ, स्वरूप भेदवन्नू स्व स्वभाव भेदवन्नू सह, वदनां - हेळुत्तिरुव, कार कारणभाव - सत्वश्वरनिगॆ कारण मत्तु कारभाववन्नू, मत्तू कारकारणयो रनन त्वं कारवू कार निवू ऒंदे ऎंदू सह, वदनिनांच-हेळुत्तिरुव, विशिष्टादैत सिद्दा गळाद तमगू तम्म सिद्धानवन्नवलंबिसिदवरिगू, सासांश्रुतीनां अनि रोधः - समस्त श्रुतिगळ विरोधविल्लवु. सत्व श्रुतिगळू तमगॆ समंजसवु ऎंब भाववु हागल्लदॆ तक, जगत्यादि अभिप्रायगळुळ्ळवरिगू, करै कारणगळिगॆ अनरत्ववन्नु हेळदे इरुववरिगू सह, परस्पर श्रुतिगळ व्याघातवु तप्पु ऎंब भावदिंद सासां श्रुतीनां अविरोधः ऎंब प्रयोगव.
 
 स्वरूप शोधक श्रुतिगळे इतररिगॆ विरोधवु. परमात्मनु ज्ञानस्वरूप मात्रवे ज्ञातावल्लवॆंदु हेळुवदरिंद आतनु विज्ञान ऎंदु हेळुव श्रुति प्रमाणगळिगॆ विरोधवु. तमगादरो अंतह विरोधवु यावुदू इल्लवॆंब भाववु. आतनु हेयप्रतनिकन्नु, कल्याणगुणाकरनु, ऎंदु बोधिसुव श्रुतिगळु नमगॆ समंजसवु, इतररु अविद्या गृहीतनॆंदु हेळुवदरि॰दलू, निर्गुणनॆंदु हेळुवदरिंदलू, विरुद्धवादवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus He who exists in the condition of effert, who exists in the condition of cause, and who owns the intelligent things and the non- intelligent things in their gross and subtle states as His body-He is the Highest Person alone Therefore, for the reason that the effect 18 nothing other than the cause (modified), and that, in consequence, the effect becomes known when the cause is known, the desired knowledge of all things as resulting from the knowledge of one thing is possible and very appropriate In the passage, "Entering into these three deities as this individual self, which 18 Myself (qualified by it as body), I evolve the differentiations of name and form" (Ch Up VI 3 2), all the non-intelligent things are referred to by the expression, "the three deities", 635 and then the differentiation of names and forms 18 said to result from the fact of the individual selves, which have him for their Self, entering into those things
 </details>
 </details>
 
@@ -1213,6 +1374,21 @@ Brahman Himself constitutes the material cause of the world, because Brahman, wh
 बालस्य युवत्वापत्तौ बाल-शरीरस्य तद्-अभिमानि-चेतनस्य च यथा स्वभाव-सङ्करो नास्ति,  
 तद्वद् अत्रापीत्य् अभिप्रायेण -- **सङ्घातस्योपादानत्वेने**त्य् उक्तम्।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus all significant words signify only that Highest Self who 18 associated with the individual selves and non-intelligent matter Therefore, the equating of the word which denotes an effect with the word which denotes the Highest Self in the condition of cause, has a real and natural significance Thus that Brahman, who owns the intelligent and non-intelligent things in their gross and subtle states as His modes (He) 18 Himself the effect and the cause, and accordingly the world has the Brahman for its material cause The Brahman Himself forms the material cause of the world for the reason that the Brahman who owns the intelligent things and the non-intelligent things in their subtle state as His body, constitutes the cause (of all), nevertheless, by virtue of the material cause (of the world), being a composite thing (made up of the individual selver, the prakṛts and
+
+BAMANABHARA
+
+ΓΕΝΤΩ
+
+LARARY
+
+No 12608
+
+the Brahman), the absence of mixing up of the natures of the Batman and of the intelligent as well as of the non-intelligent things is perfectly possible and appropriate.
+</details>
 </details>
 
 यथा शुक्ल-कृष्ण-रक्त-तन्तु-सङ्घातोपादानत्वे ऽपि विचित्र-पटस्य  
@@ -1273,6 +1449,16 @@ Thus, for example, although the material cause of a multi-coloured cloth is a co
 
 पट दृष्टांतदल्ल, अच - ई दार्ष्ट॰तवाद परम पुरुष जगत्तिन संदर्भ दल्ल, तुल्यः - समानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, for instance, although a variegated woven cloth has for its material cause a mixture of white, black and red threads, the association of whiteness and the qualities of other such colours 18 to be found confined only to the region where a particular land of thread exists, and accordingly, in the condition of effect also, there 18 no fusion of the colours in all the parts (of the cloth) Similarly, although the world has for its material cause the mixture of the intelligent thing, the non-intelligent thing and the Lord, nevertheless, in its condition as an effect also, there is no fusion of the characteristick of the enjoyer, of the thing enjoyed and of the controller, etc These threads which are capable of existing independently, when they are Occasionally brought together by the will of man, acquire the character of a causo and (also) the character of an effect But here ( e, in the case of the world) there is this much peculiarity, namely, that the intelligent and the non-intelligent things existing in all conditions acquire their character of being things, only because they form the modes of the Highest Person through constituting His body, and that therefore the Highest Person who has those things as His modes is always denoted by all words The existence of distinctions in nature and the fact that there is no mixing up are both alike here (ie, in the case of the production of the world) as well as there (ie, in the case of the production of the variegated cloth)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+example of the material cause of various coloured threads used to make a cloth and in the final state of effect 'there is no mixing up of colours. Though the threads can exist by themselves they are drawn together by some one's will. In the case of sentient and non-sentient entities, however, both cause and effect conditions draw their 'existential nature' only 'from and as' His modes (Prakaaras) forming His Sharira - differneces in respective natures stand as such.
+</details>
 </details>
 
 एवं च सति परस्य ब्रह्मणः कार्यानुप्रवेशे ऽपि स्वरूपान्यथाभावाभावाद् अविकृतत्वम् उपपन्नतरम्।  
@@ -1306,6 +1492,11 @@ Such being the case, though the Supreme Brahman enters the effect, owing to abse
 अदक्कॆ प्रमाणवागि उदाहरिसुत्तारॆ. “ उपदेश तेजा नं ज्ञानि नस्तत्वदर्शिनः” इति ह्युम् - तत्व याथात्मवन्नु तिळिद प्राज्ञरु निनगॆ सरियाद ज्ञानवन्नु उपदेशिसुवरु, ऎंदल्लवे हिंदॆ हेळिरुवदु ?
 
 ई श्लोकदिंद स्वरूप एकारहॊंदुव प्रकृतिगू, स्वरूप विकार विल्लद जीवात्मवर्गक्कू आया जीवात्मर करानुसारवागियू परमात्मन सल्प मूलकवागियू, विचित्र सृष्टियॆंबुदू, हीगॆ हेळिदुदरिंद परस्पर वैलक्षण्य भाववुळ्ळवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This being the case,636 although the Supreme Brahman enters into the production of an effect, there being no transformation of His own nature, the immodifiability (of the Supreme Brahman) 18 well established The condition of an effect is also very appropriate (in relation to the Brahman), for the reason that He is the Self 7 of the intelligent and the non-intelligent things in their gross state when they are differentiated by the divisions of names and forms Indeed, to become an effect is nothing other than passing into another condition
 </details>
 </details>
 
@@ -1345,6 +1536,16 @@ The various scriptural statements that the Supreme Brahman is without attributes
 आग क्रियॆये इल्लदिरुवदरिंद इदु सरियागि तोरुवदिल्लवु, एकॆ॰दरॆ मुंदॆ क्षरा तान् ऎंदु द्विवचनवु हेळिरुवदरिंद, इवॆरडू ऎरडु वाक्यगळिंद हिंदिन वाक्य दल्लि विधेयवागिर बेकॆंबुदु व्यक्तवु. क्षगं प्रधानं ऎंदु ऒंदु वाक्यवागि, प्रकृति विषयवु हेळल्पट्टितु.
 
 निर्विकारनागि, “सच्च - यावागलू ऒंदे विधवाद स्वरूप वुळ्ळ चेतनात्मकनागियू, त्यच - पूर्व पूर्वावस्थॆयन्नु बिट्टु स्वरूप विकार हॊंदुव अचेतनात्मकनागियू हीगॆ नानु रूपगळन्नु हॊंदिरुव स्थितियुळ्ळवनागि, अभवत् - हीगॆ इवुगळॊंदिगॆ सेरिरुव परमात्मनादनु. सत्यंच - निर्विकार स्वरूपवुळ्ळ चेतनात्मकनागियू, अमृतंच , स्वरूप विकारविरुवदरिंद इदु इंताद्दॆंदु हेळलु साध्यविल्लद अचेतनात्मक नागियू सत्यवभवत् - निर्विकारनाद परमात्मनु आदनु, ऎंबर्थवु- चेतनाचेतनगळू परमात्मनॆ' ऎंदु सामानाधिकरण्यवु, आतनु अवुगळिगॆ अनुप्रवेशदिंद आत्मावागिरुवदरिंद हेळल्पट्टिरुत्तदॆ. इल्लि सत्यमभव ऎंबुदरिंद हीगॆ चिदचित्तुगळिगॆ आत्मावागि, अवुगळॊंदिगॆ परमात्मनुसेरि इद्दरू हेम रहितनु, निर्विकारनु ऎंदु उपदेशिसल्पट्टितु. मुंदॆ "यदिदं किंच तत्सत्यमित्याचक्षते” ऎंदु मुंदिदॆ. हीगॆ जगत्तिनल्लिरुवदु यावुदुंटो अदॆल्ला आ निर्विकारनाद परमात्मने ऎंदु शास्त्रज्ञरिंद हेळल्पडुत्तदॆ ऎंब र्थवु” इति हीगॆ श्रुतियु मुगिसिरुत्तदॆ. आदुदरिंद सामानाधिकरण्यक्कॆ हेतुवु अपृथक्षिद्ध विशेषणरूपदल्लि शरीरात्मभाववु ऎंदु निर्धरिसल्पट्टितु. बेरे प्रकरणगळल्लि हेळल्पट्ट घटक श्रुतिगळ मूलक ई भेदा भेटि श्रुति विरोधविल्लवॆंबुदु तोर्पडिससबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The scriptural statements declaring absence of attributes (in the Brahman) are also appropriate, because the Supreme Person is not in association with evil qualities. This scriptural passage which, in the portion- "He (ie, the Self) is devoid of rins, free from death, free from sorrow, free from hunger, free from thirst"- negatives all evil qualities (in relation to the Brahman), and then lays down (HIE) auspicious qualities thus "He (the Self) desires the truth and wills the truth" (Ch Up VIII 15),-(this ecriptural passage) alone settles that the negation of qualities which is declared elsewhere in the scriptures and is understood to be applicable in a general sense, relates (only) to evil qualities
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to statements in some shruthis declaring Him as attributeless, it is to be understood that He is devoid of 'evil attributes'- free from evil, non-aging, death - free, free from sorrow/ hunger/thirst. 'Guna - nisheda' refers to negation of evil attributes. He is full of kalyaana gunas (auspicious attributes). Chandogya Up. (8.7.1) talks of Him as one 'whose desire and will are real'.
 </details>
 </details>
 
@@ -1410,6 +1611,18 @@ The doctrine that Brahman is of the nature of knowledge is also ite appropriate,
 (४५) श्वेत, ६, ८.
 
 दैव - नानाविधवागियू इरुवदागि, शू यते - श्रुतिगळल्लि हेळल्पट्टिदॆ, आ शक्तिय स्वाभाविकी - स्वाभाविकवादुदे, ज्ञानद मत्तु आ बलद क्रिया- व्यापारवु स्वाभाविक - आतनिगॆ स्वाभाविक - आतनिगॆ सहजवादुदे” ऎंदू, (४६) (४६) विज्ञा तारं सरज्ञादिगळु परमात्मनन्नु, इदरिंद ज्ञातृत्ववु हेळल्पट्टितु, चीन विजानीयात् - आतनन्नु आतनन्नु आश्रयिसि उपासनवल्लद बेरॆ याव उपायदिंद साक्षातरिसलु साध्यवु ? ऎंदरॆ परमापासन मत्तु तप्पिस «तॆ इवॆरडू इल्लदॆ आतनु वशनागुवदिल्लवॆंब भाववु ; केवल यज्ञदानादि गळिंद आतनु प्रसन्ननागुवदिल्लवॆंबुदू सूचितवु” इत्यादिकारि - इवे मॊद लाद प्रमाणगळु, ज्ञातृत्व नावेदय - परमातन्निगॆ ज्ञातृत्व उंटॆंबु दन्नु तिळिसुत्तवॆ. अदैतिगळु आतनु बरी ज्ञानस्वरूपने विना ज्ञा ज्ञातृत्व विल्लवॆंदु हेळुवदरिंद आ अभिप्रायवु ई श्रुत्यर्थगळिगॆ विरोधवॆंब भाववु. `भक्तरुगळु अनुष्ठिसुव उपायवन्नु तिळियुव ज्ञातृत्ववे इल्लवॆंदरॆ भक्तर उपायानुष्ठानवे निरर्थकवॆंदु हेळिदंतायितॆंब भाववु. आदरॆ कॆलवु कडॆ आतनु ज्ञानवॆ ऎंदु श्रुतियु हेळिदॆयल्लाऎंदरॆ आतनु ज्ञानस्वरूपनू हौदु ऎंदु तिळिसुवदक्कागि हागॆ प्रयोगवॆंदु हेळि, धस्वरूपवू ज्ञानरूपवादुदु, धरवू ज्ञानरूपवादुदु ऎंदु तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The statement that the Brahman possesses the nature of intelligence is quite appropriate, because it amounts to saying that the true nature of the Brahman who is omniscient and omnipotent, who 18 opposed to all that is evil, and who is the mine of all auspicious qualities, is capable of being described only as intelligence, and that He has the nature of intelligence for the reason that He possesses self-luminousness The following scriptural passages, along with others" He who understands all and who knows all" (Mund Up I 19), "His supreme power is revealed, indeed, as varied and natural and as consisting of knowledge, strength and action (S'vet. Up VI 8), and "My dear one, by what means has one to know the knower?" (Brh Up II 4 14)-teach that the Brahman is the knower, and this passage-" (The Brahman) 18 Existence, Knowledge (and In- finity)" (Tartt Up II 11), and others (teach that the Brahman) has the essential nature of intelligence, because He can be described only as intelligence, and because also He is self-luminous
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Talking of Brahman's nature of knowledge, as being omniscient, and other attributes like omnipotency, being full of auspicious attributes and free from evil ones also are to be considered as coming under knowledge; hence His nature is knowledge, more so because He possesses 'self - luminosity'. Shruthis say: He who is all-knowing His high power as consisting of knowledge........ Brahman is ......
+
+existence, knowledge and Infinity.
 </details>
 </details>
 
@@ -1477,6 +1690,26 @@ In the texts 'He desired, "May I become many" ' (Tai. U., 2.6.1), 'It thought, "
 
 भ, 'तन्नाम रूप भ्यां व्याक्रियत” इति, ब्रह्मव स्वसाचि) स्थिरत्रस रूपतया ना ना प्रकार मनस्थित मिति, तत्र का ब्रह *क वस्तु नाना त्वमतु मिति, प्रतिषिध्यते.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the passages--"He willed, 'May I become many (Tartt Up. II 61), "It thought, 'May I become many" (Ch Up IV 23), and "It is differentiated by means of names and forms" (Brh Up I 4.7)-(it is declared) that the Brahman Himself exists, of His own free will, in various modes by reason of His possessing the wonderful unchangeable things and changeable things as His body, and that, in consequence, it is false to hold what is opposed to this, to the effect that there is manifoldness of things not having the Brahman for their Self.38
+
+Therefore it is this (rareal manifoldness of things) that 18 negatived in the following and other passages "He who sees this world as though it were manifold (or varied) obtains death from death (te, passes from one embodiment to another in samsara) There is nothing here that 18 many and varied" (Brk Up VI. 4 19 and Kath Up IV 10), "But where there is duality (or the sense of being independent of the Brahman) as it were there one sees
+
+But where to one all this becomes the Self
+
+there
+
+another by what (indepondent organ) can one (independently) see what (inde- pendent thing)? Who shall know which by what?" (Brk Up II 4 14 and IV 5 15) On the contrary, it is not also that manifold modality of the Brahman which is due to His assumption of various names and forms, which is established in scriptural passages such as, "May I become manifold and be born" (Tast Up II 6 1 and Ch Up VI 2 3), and in others, and which (again) is due to His own free will-(it is not this modality) that is negatived This (manifold modality) is proved to be existent in the commencement of even that passage which negatives (manifoldness) by saying, "But where to one all this becomes the Self (there who shall see whom by what and who shall know which by what)?" (Brh Up II 4 14 and IV. 5 15), and (it is also established to be existent) by means of the following and other passages "He who knows all things to be apart from Him, him will all things abandon " (Ibid II 4 6 and IV 5 7),659 "That which is this Rg- Veda is the breath of Him, that Great Being" (Ibid Up II 4 10) "
+
+of this
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'sokaamayatabahusyaam'...... 'tannaamaroopabhyaam vyaakriyatha' both meaning that the Lord desired 'may I beccome many. It became distinguished by names and forms'. Brahman exists dictated by His own will 'in a wonderful plurality of His own modes' with moving and non-moving entities forming His body.
+</details>
 </details>
 
 **उपसंहारः**
@@ -1538,6 +1771,45 @@ The object of this long polemical passage is to refute the Advaitic interpretati
 शरीरात्मभाववन्नु बोधिसुव श्रुतिगळन्नु (सुबाल ७ मत्तु बृह ५.७) हिंदॆये उदाहरिसि, ई श्रुतिगळिगॆ तावु प्रामुख्यतॆयन्नु कॊट्टिरुवदरिंद तन्न सिद्धानक्कॆ श्रुति विरोधविल्लदॆ, ऐक्य भेद श्रतिगळिगॆ सह समंजसार्थगळु दॊरॆयुत्तवॆ. मिथ्यावाददल्लि शरीरात्मभाववे कूडुवदिल्ल, मिथियादुदु शरीर वॆ॰दु हेळुवदू, आ मिण्णॆयादुदक्कॆ सत्येश्वरनु आत्मनॆंदु हेळुवदू, सह असंगतवु ऎंब भाववु. हागॆये आतन कारभूतवादुदू मिथ्य ऎंदादरॆ, कार कारणानन्यत्ववन्नु अवरु ऒप्पिकॊंडरू समंजसवागुवदल्लवु.
 
 परब्रह्मनु अविद्यागृहीतनागि जीवनागि तोरुत्तानॆंदू आतनु करफल भाक्कागिद्दानॆंदू, हीगॆ परमात्मने दोषयुक्तनागिद्दानॆंदू, हेळलु प्रथ मतः प्रमाणवे इल्लवु; ऎरडनॆयदु हेय प्रत्यनीकनिगॆ सदोषयुक्ततॆयन्नु स्थापिसिदंतागुत्तदॆ. परिदृश्यवाद जगत्तु मिथ्य ऎंबुदक्कॆ प्रमाणगळुंटु, ऎंदरॆ आ प्रमाणगळिगॆ अर्थगळु हागल्लवु ऎंदु हेळि सरियाद अर्थवन्नु प्रथमसूत्रद भाष्यद सिद्दाप्तभागदल्लि उपपादिसि तिळिसिरुत्तारॆ. आदुदरिंद मिथा वादवु श्रुतिगळिगॆ परस्पर विरोधवन्नुंटुमाडुत्तदॆंदु तोरिसिरुत्तारॆ, जग निथ्या दृश्यतात ऎंबल्लि हेतुवे दोषयुक्तवादुदॆंदु तोरिसिरुत्तारॆ. हागॆये श्रुतिगळु हेळुव सामानाधिकरणक्कॆ ऐक्यदल्लि मात्रवे तात्परवॆंदु हेळि, लाक्षिणि कार्थवन्नु हेळुवदरल्लि सामानाधिकरण्यद लक्षणवे इल्लवायितु, नावुगळु हेळुव सामानाधिकरण्यद अर्थवु, मुख्यार्थवुळ्ळद्दागियू, सामा नाधिकरण शब्दद लक्षणानुगुणवागियू, अनेक श्रुतिगळु हेळुव शरीरात्म भाववन्ननुसरिसिरुवदागियू इरुत्तदॆंब तात्परवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus there is no contradiction whatsoever in relation to all those scriptural passages which speak of such distinctions in essence and in nature as exist between the intelligent thing (or the individual self). the non-intelligent thing (or the prakrts) and the Lord, and (there is no contradiction also) in regard to those scriptural passages which
+
+speak of the relation of cause and effect (as existing between the Brahman and the universe) and (also in regard to those which speak) of the identity of the effect with the cause The relation of body and soul exists at all times between the intelligent thing and the non- intelligent thing (on the one hand) and the Supreme Self (on the other) This 18 made out by means of the scriptural passages which declare that those things which form the body (of the Lord), acquire, when in the condition of cause, that subtle state which is incapable of being differentiated by means of names and forms, and acquire (again), when in the condition of effect, such a gross state as is capable of that (differentiation by names and forms)
+
+Therefore, there 18 seen to be no room whatsoever for maintaining the view (of the Advartins) which imposes ignorance on the Brahman, and the view (of Bhaskara) which brings about distinctions in the Brahman Himself by means of limiting conditions, and all those other Views (such as those of Yadavaprakasa and others) which are based on fallacious reasoning and are contradictory to (the teaching of) all the scriptures Thus, let thus overlong discussion come to an end
+
+**Notes:**  
+623. Thus these grammatical equations are shown to be based on the fact that the Lord abides as the Self in all. See Notes 507 and 509.  
+624. The Advatns and the followers of the schools of Bhaskara and Yadavaprakasa are meant.  
+625 This sentence is apparently a reply to Sri Sankara's severe strictures, in his commentary on XIII. 2, against all those who do not accept the doctrines of Advaita TC here soaks to sustain the claim made here that other schools of Vedanta contradict scripture and logic and that there are also self contradictions involved in them  
+626 From here the rest of the commentary on this verse is practically identical with a passage in the section dealing with Nvartakănupapatti in the Mahanddhanta of the Jynasadhkarana of the Sribharya See 8. B. I., pp. 199-209 TC here explains how this section of the commentary effectively answers the following important criticisms against Vigtadvasta (i) The absolute distinction between the Brahman and the world contradicts (a) the scriptural teaching that the causal Brahman attains name and form in His state as effect, (b) the declaration that by knowing Him all things become known, (c) the gram- matical equations between the world and the Brahman, (d) Brahman being the material cause of the world, and (e) the effect always being a modification of the cause. (11) There are difficulties in looking upon the creation of the world as having been carried out by the Lord, the selves and the prakrts either separately or together (111) The immutability of the Brahman and His possession at all times of suspicious attributes go against some taxts (iv) A logical principle is contradicted when it is not conceded that the attributes of the Brahman are declared only to be negated later. (v) There is self-contradictoriness in the view that the Brahman is at the same time distinct from all things and is their Self.  
+627 The conventional meaning of hara' 18' Siva Hert the etymological meaning is required to suit tho context  
+628. Sativa, ra,as and tamas are meant  
+829. The self and the Lord in a single body are figured as two birds on a single be. Of these, the self oats the pippala, which is the fruit of his karma The Lord remains free and resplendent  
+630. The female is the prakrts, her lover is the individual self who is bound in asmara, the other male being the released solf  
+631. See Note 337. Verse 2]  
+632 Here the performance of tapas or austerities merely means' meditating' or' thinking'.  
+633 The reference is to the elements of tegas, water and earth, as presided over by minor deities or the Supreme Person. This Chandogya text states the resolve of the Lord to differentiate. Bee 8. B. (II. I. 5 and II. 4. 17)  
+634 Sat' here means the individual self as it is not capable of undergoing transformations tynt' refers to the prakrts which goes through transformations  
+633 Though mention is made only of the three elements of tegas, water and earth, they are taken to be illustrative of all matter  
+636 That is, as the texts declaring the Brahman to be immodifiable relate to His essential nature, and those describing Him as the material cause or the effect refer to Him as qualified by the attributes of individual selves and matter.  
+637 The Brahman is the effect in the sense that He sustains and controls mattor and the individual selves in the state of effect  
+638 The manifoldness which is denied is that which fails to recognise that at the same time the universe is one with the Brahman in that it has Him for its Self See S B (1 4 19-22) for a discussion of the Brh Up. texts  
+639 Disparagement of the knowledge of anything as dissociated from the Brahman is made here See 8 B (I 4 19)  
+640. Under 8 B (I. 4. 19) it is explained that a this passage the Brahman's attribute of being the cause of the world is declarea  
+641. Distinction in svarspa and srabkáva may be taken to relate to those connected with the dharmin and the dharmas possessed by such dharman. That is, distinctions in essential nature and in the attributes possessed are meant. In regard to each of the Lord, the individual self and matter, the attributes (dharmas) are different, and the essential nature of the possessor of the attributes (dhorn) 18 different.  
+642. The senses and other things are later pointed out to have the keetra as their substratum. See under verse 5.  
+643 The purpose is in the mind of the Lord (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Emphasizing that there is no contradiction in the texts of various shruthis they rightly declare difference among the sentient/non- sentient entities and the Lord whose body these are. They further establish that they, acquiring causal condition, are a subtle state where they cannot be distinguished, while in effect state (that is after creation) they assume a gross state having names and forms.
+
+Ramanuja declares categorically that "nescience cannot be attributed to Brahman as in Advaita etc and all these are the result of 'unsound logic' and not as per shruthis; in fact they violate the shruthis. He lets the polemics end here" (2).
 </details>
 </details>
 </details>

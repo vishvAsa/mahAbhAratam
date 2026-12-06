@@ -123,6 +123,18 @@ It is said – ‘पत्रेषु पुष्पेषु फलेषु
 
 वन्नु, अलभमानतया - हॊंददे इरुवदरिंद, तदेक प्रयोजनः - आ समर्पणॆये स्वयं प्रयोजनवागि ऎंदरॆ इन्नु याव फलवन्नू कोरदॆ ऎंब भाववु, यः - याव महात्मनु, मे - ननगॆ, पत्रादिगळन्नु, ददाति कॊडुत्तानो, तस्य - अंतह, प्रयतात्मनः - परिशुद्धात्मनाद, हेगॆ परिशुद्ध नॆंदरॆ, तत्पदानैक प्रयोजनत्व रूपशुद्ध युक्त मनसः – आ पत्रादियन्नु समर्पिसुवदे परम प्रयोजनवॆंदु भाविसिरुवदरिंद परिशुद्ध मनस्कन, तत् अदन्नु, भक्तु पहृतं - भक्तियिंद समर्पिसल्पट्टु दुदरिंदले, अहं - नानु, आश्चामि-भुजिसुवॆनु, अकरिसुवॆनु, “पत्रेषु पुषु फलेषु तोये स्वतलषु सदैव सत्तु भकलभ्य पुरुषपुराणे मु किम र्थ॰क्रियते नयत्न?” ऎंब नारसिंह पुराण श्लोकवु अनुसंधेयवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26. Whore offers to Me with loving devotion a leaf, a flower, a fruit (or) water I enjoy this offering made with devotion by ham who is pure-minded
+
+Whoever offers to Me with lovmg devotion a leaf, or a flower, or a fruit or water which can be easily obtamed that is, whoever gives Me a leaf or some simular thing, unable, on account of My being exceedingly doar to him, to sustain himself without giving it, and hold 11g such giving to be his sole purpose that (offoring), oftered with such a kind of loving devotion, of the pure-minded person, whose mund has attained purity in the form of having such en offing as its sole purpose I enjoy it as if I was attaming a desired object lying far beyond the range of My hopes even hough I, who am the Lord of
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Whoever offers to Me with true bhakti a leaf, a flower, a fruit or water, I accept it - the devotee cannot sustain without making such offering.
+</details>
 </details>
 
 अत्यर्थ-मत्-प्रियतया तत्-प्रदानेन विना आत्म-धारणम् अलभमानतया तद्-एक-प्रयोजनो यो मे पत्रादिकं ददाति,
@@ -246,6 +258,16 @@ I, the Lord of the universe, whose sport consists in the origin, maintenance and
 
 गुणगळ समूहगळुळ्ळवनु, अनवधिका.... वरमानोपि - अवधियिल्लद अतिशय वाद आनंदद स्वानुभवदल्लिद्दरू कूड, मनोरथपथदूरवर्ति प्रियं प्रावा श्रामि - तनगॆ अभिलषितवादुदक्कॆ तुंबा दूरवागिद्द प्रियवस्तु वन्नु हॊंदिद तॆरदि परिग्रहिसुवॆनु. इल्लि फलंवा तोयंवा अक्षामि ऎंदरॆ सरिहोगुत्तदॆ. आदरॆ पत्रंवा पुष्पंवा अश्चामि ऎंदु हेळिरुवदु हेगॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+all, whose sport is the maintenance, sustentation and dissolution of the universe, whose desires are all fulfilled, whose will is unfailingly trus and who have innumerable multitudes of auspicious qualities of unlimited excellence, (even though I am all this and) remain in My own natural bliss which is of unlimited excellence Accordingly, it has been declared in (the) Moksa-dharma (section of the Mahabharata) Whatever rites are performed by those whose intellects are concen- trated in exclusive devotion, all these the Lord Himself receives on His head" (M B XII 353 64) 451
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I, the Lord of the Universe with leelas of origin, maintenance and dissolution, and innumerable kalayanagunas and bliss personified, accept and enjoy such offering.
+</details>
 </details>
 
 यथोक्तं मोक्षधर्मे --  
@@ -298,6 +320,11 @@ This is as told in Mokshadharma, ‘whatever acts of worship are performed by th
 
 धर्म प्रमाणवन्नु मुंदॆ उदाहरिसुत्तारॆ. “एकान्तगत बुद्धिभिः - एका वन्नु हॊंदिद मनस्सिनिंद, परमात्मध्यान ऒंदरल्ले सक्तवाद बुद्धियुळ्ळव रिंद, इदरिंद अत्यर्थ भक्तिये मुख्यवादुदॆंदू भोधिसल्पट्टितु, याक्रिया -याव आराधन रूपक्रियॆगळु, संप्रयक्तास्सु - चन्नागि अनुष्ठिसल्पट्टवो, ताः सा - अवॆल्लवन्नू, देवः - परम महात्मयिंद प्रकाशिसुव भगवंतनु, अथवा परिपूर्णकामनागि इवॆल्लवू बरी लीलॆयागिरुववनु, स्वयम् - ताने, राजनिगॆ यारादरू हार निंबॆहण्णुगळन्नु समर्पिसिदरॆ हत्तिरविरुव परि वारदल्लि यारन्नादरू तॆगॆदुकॊळ्ळुव हागॆ माडबहुदु, ईतनादरो, ताने स्वतः “शिरसा प्रतिकृष्णाति” इति-परमादरदिंद शिरसा वहिसुवनॆंदु हेळल्पट्टि रुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Mokshadharma (in Mahabharata Shantiparva 340.64) declares "The Lord Himself 'accepts on His head "worshipful acts by those whose mind is centered in devotion”.
+</details>
 </details>
 
 यस्माज् ज्ञानिनां महात्मनां वाङ्-मनसागोचरो ऽयं विशेषस्  
@@ -315,6 +342,21 @@ Sri Krsna proceeds to say: As there is this distinctive excellence, incomprehens
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ईतनु यावाग एकांत भक्तियिंद समर्पिसिदनो, आग अदु परम ग्राह्यवागि अदन्नु ताने शिरसा परिग्रहिसुवनु ऎंबुदु तात्पर्यवु. फलांतर दल्लि अपेक्षॆयुळ्ळ अधिकारिगळु समर्पिसिद्दॆल्ला स्वयंशिरसा ग्राह्यवागुवदिल्लवु. इवॆल्ला स्वामिय चरणारविंददल्लि सुम्मनॆ बीळुवुवु ऎंदु (१) तत्त्व॰ देव देवस्य चरणावु पतिष्ठते ” ऎंदु अदे प्रकरणदल्ले हिंदिन श्लोकदल्लि हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) now says "For whatever reason there is this distinctive excellence, which is beyond the range of speech and mind, for the great-minded men of wisdom, for that same reason do you also become a man of wisdom with your self and all that belongs to it bent by the weight of devotion as described earlier, 52 and always engaged in the uttering of My names, service, worship, and prostration (to Mc) and similar things, carry out your secular work and religious rites, obligatory and occasional, in this way
+
+**Notes:**  
+451 The previous verse refers to the havya and karya offered according to rules-that is, the offerings of those who worship with desire for fruits-as remaining at the feet of the Lord But the offerings of the disinterested devotees are received on His head  
+452 See page 257  
+453 TC states that this stanza with the verbs changed from the second to the first person and addressed to the Lord, is used by some devotees It would run thus Yat karomi vadaśnamı yaj juhomi dadamı yat Yat tapasy ami Bhagavan tat karomi tvad-arpanam
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord asks Arjuna to follow the example of a jnaani who excels with incomprehensible speech and mind and having everything about himself 'stooping'; dedicating it with Bhakti and singing My praises, worshiping Me and become likewise a jnaanin (26).
 </details>
 </details>
 </details>

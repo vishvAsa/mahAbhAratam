@@ -105,6 +105,20 @@ a मुमुक्षु – one who is desirous of getting Liberation, things
 
 क्रमिसि, अदन्नु उपपादिसुत्तारॆ. वस्तुवु तन्नदल्लदिरोणवागि, मत्तु इतररदागिद्दु इतर प्रयोजनक्कागि उद्देशिसल्पट्टिदुदन्नु तन, प्रयोजन क्कागि उपयोगिसिकॊंडरॆ आग चौर्यवागुत्तदॆंब भाववु. ई अभिप्रायवन्नु “अन्यदीये”ऎंदारंभिसिद वाक्यदिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 For the gods, prepitusted by means of the sacrifice, will give you the enjoyments desired (by you) He who enjoys what are given by them without offering unto them in return is undoubtedly a thref
+
+"Propitiated by means of the sacrifice", that is, worshipped through the sacrifice, the gods, who have Me for then Self, "will give you the enjoyments desired (by you)" Whatever enjoyments are desired by men intent on achieving moksa, which is distinguished as the highest object of human pursuit, all those enjoyments, the gods, previously propitiated by one sacrifice after another, bestow on them That is, whatever is needed for more and more worship, all those enjoyments they bestow on you Whoever njoys the enjoyments given (to him) by them (e, the gods) for the purpose of propitiating them without offering unto them in return, he is undoubtedly a thief 'Theft' means, indeed, the entertainment of the idea of one's own property in regard to a thing which is another's and is intended solely for the use of that other, and the appropriation of the same for one's own selfi The purport is that there arises to such a person rot
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The gods pleased by the sacrifices will surely bestow on you unasked all the enjoyments you desire. He who enjoys the bounty of the gods without giving them anything in return is cetainly thief
+
+'yajnabhaavithaaha' means those worshipped by yajnas, devatas having Me as their self will fulfil your wants means, those enjoyments required by those desiring 'moksha' will be granted by the devatas who were worshipped in the part with yajnas; also meaning they will grant your desires with the yajnas yet to be performed.
+</details>
 </details>
 
 स्वाराधनार्थतया  
@@ -189,6 +203,16 @@ Paramatman and meant for His service, as our own and that we are the Lord of our
 
 वस्तुवेनो इतररदु आगि तन्न वशदल्ले इरबहुदु; अदु तन्नदु ऎंब भावनॆयु यावाग उंटायितो आग अदु चौर्यवागुत्तदॆ; अदक्कागिये स्वकीयता बुद्धिं कृत्वा ऎंब प्रयोगवु तन्नदल्लदुदन्नु तन्नदॆंदु भाविसिदरॆ चौर्यवु. हीगॆये ई जीवात्मनु परमा त्मन स्वत्तु ; ई भावनॆगॆ बदलागि ई जीवात्मनु, ताने स्वतंत्रनॆंदु भाविसिबिट्टरॆ, आग चोर कृत्यवायितु ऎंदु श्री व्यास महर्षियु “योन्यथा समाता नं योन्यथा प्रतिपद्यते । किंतेन न कृतं पापं चोरेणातापहारिणा” (भार. आदिपर्व शकुंतलोपाख्यान मत्तु उद्योग, ४२. ३५,) ऎंबल्लि उपपा दिसिरुत्तारॆ. परमात्मन स्वत्ताद जीवात्मनन्नु अन्यथा भाविसोणवु हेगॆ चोरकृत्यवो, हागॆये अन्यथा उद्देसिसल्पट्ट परर वस्तुवन्नु तन्न उदर भरणक्कागि उपयोगिसुवदु चौर्यवॆंब भाववु: आदरॆ देवतॆगळु दृष्टि मॊद लादवुगळ मूलक कॊडुव अन्न पानादिगळु मनुष्यनिगागिये इरुवाग, आद रिंद अवरिगॆ मर्यादॆ माडिदरॆ माडबहुदु, बिट्टरॆ बिडबहुदु ; अदु हेगॆ चौर्यवादीतु; वस्तुवेनो परमात्मनदु, देवतॆगळदू अल्लवु, मनुष्यरदू अल्लवु; हीगिरुवाग आवरिगॆ यज्ञमूलक हविस्सन्नु समर्पिसदिरुवदु चौर्यवु हेगॆ ऎंदरॆ, ऒंदु निदर्शनदमूलक इदु व्यक्तवागबहुदु, हेगॆंदरॆ: यद्यपि क्षेत्रादिगळॆल्ला राजन स्वत्ते, आदरू कॆलवु जमीनन्नु नम्म उपयोगक्कागिये नम्म वशमाडिदरू, आरर ऒंदु हिप्पॆयाद कंदायवन्नु राजनिगागि सल्लिसदिद्दरॆ, अदु चोरकृत्यवु हेगागि अदक्कागि शिक्षॆगॆ हेगॆ अर्हतॆयो, हागॆये इल्लियू कूड देवतॆगळु कॊट्ट स्नेहि मॊदलादवुगळु मनुष्यन भोगक्कागियादरू, अदर स्वल्प भागवन्नु यज्ञ मूलक हविस्सिन रूपदल्लि अवरिगेने कॊडदे होदरॆ, अदु चौर्यवे ऎंबुदु तात्पर्यवु. यावाग चोरत्ववु स्थापितवो, आग दंड्यरॆंदु अतः ऎंदारंभिसि व्यक्तपडिसिरुत्तारॆ. मूलदल्लि चोर एव सः ऎंदु इष्टे इरुत्तदॆ. आतनु शिक्षार्हनॆंब व्याख्यानवु हेगॆ ऎंदरॆ चोरशब्द दिंद अर्थवागि तोरिबरुत्तदॆंदु हागॆ व्याख्यानवु. ई श्लोकवु वाक्यजन्य ज्ञान उंटादवरिगॆ यज्ञादिगळ रूपदल्लिरुव नित्य नैमित्तिकगळ आवश्यकतॆयिल्ल वॆंब वादक्कॆ प्रबल विरुद्धवु. हागॆये नियत कुरुकर्मत्व' ऎंदु हिंदॆ हेळिद श्लोकवू विरुद्धवु. “कुर्वन्ने वैह कर्माणि जिजीविषेत् ऎंब ईशावास्य मंत्रवू विरुद्धवु. आदुदरिंद गीता चरमश्लोकद “सर्व र्धा परित्यज्य” ऎंबल्लि सर्वकर्म परित्यागार्थवन्नु हेळुवदु हेगॆ समंज सवो तिळियदु. ॥१२॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+merely unfitness for the supreme object of human pursuit, but also the attainment of hell
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who does not use those gifts without adequately using them in their worship and enjoys them himself is verily a thief, who is described as one who nourishes himself with those gifts belonging to others thinking that they are his.
+</details>
 </details>
 
 अतो ऽस्य न परम-पुरुषार्थानर्हता-मात्रम्,  
@@ -226,6 +250,19 @@ Sri Krsna expands the same:
 भाषावतारिकॆय अर्थवु :- हिंदॆ परमात्म शरीरगळाद देवतॆगळिगॆ यज्ञ हविस्सन्नु समर्पिसि, यज्ञशेषान्नवन्नु भुंजिसदवनु कळ्ळनु शिक्षार्हनु
 
 ऎंदु हेळिद अभिप्रायवे ई मुंदिन श्लोकदल्लि विस्तरिसि हेळुवदरिंद तदेव निवृणोति ऎंब अवतारिकॆयन्नु कॊट्टिरुत्तारॆ. हागॆये हिंदॆ यज्ञशिष्टा शिनरु परं श्रेयः मोक्षवन्नु हॊंदुवरॆंबुदु हेगॆ ? हागॆ माडदवरिगॆ अधोगतियु हेगॆ ऎंदु हिंदिन अभिप्रायवन्ने कुरितु हेळुवदरिंद तदेव ऎंब प्रयोगवु ; आदुदरिंद पुनरावृत्ति दोषविल्लवॆंबुदू सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) elaborates the same
+
+**Notes:**  
+122 The sins here referred to are all those obstructive of the successful pursuit of jñana yoga which is the means The end is the attainment of God, and this can be brought about only by the eradication of sins opposed, to the attainment of the end through the practice of bhakts yoga Sri Sankara under. stands by all sins' those involving injury to life such as those committed at the pacha-sunah or through negligence or in other ways
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such an one not only becomes unfit for the Supreme (and parama purushaartha) but also pointing himself towards purgatory (Naraka) (12).
 </details>
 </details>
 </details>

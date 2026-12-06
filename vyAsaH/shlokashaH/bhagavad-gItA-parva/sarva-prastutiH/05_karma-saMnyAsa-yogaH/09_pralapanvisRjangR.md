@@ -56,6 +56,18 @@ title = "09 प्रलपन्विसृजन्गृह्णन्न�
 
 [[८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The (sankhyayogi), the knower of truth who is devoted to Yoga, should think, 'I do not at all do anything even though he is seeing, hearing, touching, smelling, eating, moving, sleeping, breathing:
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

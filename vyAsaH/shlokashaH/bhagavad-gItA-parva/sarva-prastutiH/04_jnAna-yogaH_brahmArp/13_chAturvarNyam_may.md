@@ -112,6 +112,28 @@ A doubt arises here. The fact of अनन्तपापसञ्चयक्�
 
 वता अथवा परमात्म भजनॆगळिगॆ अवरुगळे कारणवॆंदु उपदेशिसुत्तारॆ. चातु र्वण्य्र॰ प्रमुखं - ब्राह्मण क्षत्रिय वैश्यशूद्रराद नाल्कु जातियवरे मॊद लादवु ऎंदरॆ ब्रह्मादि स्तंब परंतं कृत्संजगत् - चतुर्मुख ब्रह्ममॊदलु गॊंडु क्रिमिकीट अथवा इरुवॆ परंतवाद समस्त जगत्तू, इदु चातुर्वण्य्र॰ ऎंबुदरर्थवु, सादि गुणविभागेन - सत्व रजस्तमोगुणगळ विभागदिंद ऎंदरॆ ई गुणगळाधिक्यदिंद, ब्राह्मणनल्लि सत्वगुणहॆच्चागियू क्षत्रियनल्लि रजो गुण हॆच्चागियू, वैश्यनल्लि रजोगुण तमोगुणगळु हॆच्चागियू, शूद्रनल्लि तमोगुण हॆच्चागियू इंतह व्यत्यासदिंद ऎंब भाववु. “तम शूद्रॆ रज कब्राह्मणे सत्वयुत्तमं । इवं त्रिदु वर्णॆषु विवरंते गुणा स्मय” ऎ॰दु भारत अश्वमेधकदल्लि ई विभागवे उपपादिसल्पट्टिरुत्तदॆ. तदनु गुण शमादिक विभागेन च - आ सत्वाधिक्य मॊदलाद गुणगळ व्यत्यासक्कॆ अनु गुणवाद शमवे मॊदलाद कर्मव्यत्यासदिंदलू सह ऎंदरॆ ब्राह्मणनल्लि शम दन तपस्से मॊदलादवुगळू,क्षत्रियनल्लि शौर्यतॆजस्से मॊदलादवुगळू, वैश्य नल्लि कृषि गोरक्ष मॊदलादवुगळू, शूद्रनल्लि परिचर्य रूपवादरू, हीगॆ व्यत्यस्तवाद कर्मविभागदिंदलू कूड, विभक्तं विविध वैचित्रतॆयिंद बेरॆ बेरॆयागि, मयासृष्टं - नन्निंद सृष्टिसल्पट्टितु. सृष्टिगॆ मॊदलु चेत नरू प्रकृतियू सह ऒट्टिगॆ सूक्ष्मदॆशॆयल्लि इद्दु बिट्टरु. हीगॆ चेतनरु तम्म बंध दॆशॆयन्नु नीगिकॊळ्ळलु एनॊंदू यत्न माडदॆ इद्दु बिट्टरल्ला ऎंदु करुणॆ यिंद प्रेरितनाद सत्येश्वरनाद नानु, अवरिगॆ प्रळय समयदल्लिद्द कर्मगळिगनु सारवागि करणकळेबर योगवन्नुंटुमाडि ब्राह्मण क्षत्रिय वैश्य शूद्र जन्मग ळन्नुंटुमाडिदॆनु ऎंब तात्पर्यवु. चातुर्वण्य्रं ऎंदु इष्टु मात्र मूल दल्लिरुवाग चातुर्वण्य्र प्रमुखं कृं जग ऎंदु व्याख्यानवन्नु माडलु कारणवेनॆंदरॆ चेतनरु भोग्यगळु, अवरुगळ करानुसारवागि सुखदुःखानु भवगळिगॆ भोग्यवस्तुवू भोगस्थानवू बेकादुदरिंद हागॆ व्याख्यानवु. व्याख्यानवु, चातु र्वण्य्रवन्नु सृष्टिसिदॆनु ऎंदु हेळिरुवदरिंद अवरिगॆ बेकाद ई जगत्तन्नु विविध विचित्रभोग्य वस्तुगळॊंदिगॆ सृष्टिसिदॆनॆंब तात्पर्यवु. चातुर्वण्य्रद गुण कर्मगळ विभागवु गीतॆय १८ नॆय अध्यायदल्लि हेळल्पडुत्तदॆ. हागॆये यावाग मयासृष्टं ऎंदु सृष्टियु हेळल्पट्टितो, आग स्थितिलयादिगळू कूड हेळल्प ट्टवॆंदे भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 The system of four castes was created by Me according to the divisions of gunas and activities (in consonance therewith) Know Me to be its maker and also to be one who is not its maker and is immutable
+
+The whole universe beginning with Brahma (the four-faced creator) and ending with a clump of grass, with the system of four castes as a principal feature, was created by Me, divided according to the division of sattva and other gunas and according to activities like self-control in accordance therewith The mention of 'creation' is for purposes of illustration (It is intended also to indicate that the un- verse) 18 protected by Me alone and is destroyed by Me alone Know Me to be the agent of the manifold activity of creation and other similar activities (e, protection and destruction) and at the same time one who is not the maker thereof 188
+
+is so
+
+He (Si Krsna then) proceeds to point out here how this
+
+**Notes:**  
+183. The four castes are conceived of as being differentiated by differences in the proportions of the gunas of the prakrts. These in turn lead to different kinds of work for the different castes, as enumerated later in Chapter XVIII. The division into castes 18 illustrative of inequalities in creation, and to answer the charge of partiality and cruelty against God, the basis of unequal creation 18 here set out (TC)  
+184. The reference is to the discriminatory judgment of God as seen in the apportionment in creation of happiness and misery as following from virtue and sin But as God has no partiality, He is not the real oause of the differences (T. C.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The system of four stations (of human society) was created by Me based on distinction of Gunas and Karma. Though I am the creator of this system, know Me as non-agent and immutable.
+
+Starting with Chaturmukha Brahma and ending with a blade of grass with braahmana, kshathriya, vysya and shoodra varnas or system of four stations categorised according to the basis of Satthva-and other Gunas besides actions of self-control consistent with the Gunas, was created by Me.
+</details>
 </details>
 
 सृष्टि-ग्रहणं प्रदर्शनार्थम्।  
@@ -160,6 +182,11 @@ Incidentally, Brahmanandagiri comments here: निर्विशेषब्�
 
 ओ चतुर्मुख ब्रह्मने, निन्न मूलकवागि निनगॆ अंतरात्मावागिद्दु कॊंडु सृष्टि सृष्टियन्नॆल्ला माडुत्तेनॆंदु हेळिरुत्तारॆ. “संज्ञामूर्तिक्स् पिस्तु त्रिवृत्कुत उपदेशात्” ऎंब सूत्रदल्लि व्यास महर्षियु ई अभिप्राय वन्ने सूचिसिरुत्तारॆ. देवादिनामरूप व्यष्टि सृष्टियु चतुर्मुख शरीरकनाद परमात्मनिंदले, एकॆंदरॆ हागॆ श्रुतियल्लि उपदेशिसिरुवदरिंद ऎंबुदु ई सूत्र तात्पर्यवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Just for illustration only the term 'creation' is used.
+</details>
 </details>
 
 **तस्य** विचित्र-सृष्ट्यादेः **कर्तारम् अप्य् अकर्तारं मां विद्धि।**
@@ -176,6 +203,11 @@ Know Me to be the creator of his manifold actions of creation etc., but at the s
 आदुदरिंद ई चार्तुवन्नू अवरिगॆ बेकाद विचित्र भोग्य वस्तुवुळ्ळ ई जगत्तन्नू सह नाने नन्न सङ्कल्पदिंद सृष्टिसि अदर स्थितिलयादि कारगळन्नॆल्ला नडॆसुत्तेनॆ ; ई कारणदिंद नानु करावेनो हौदु. आदरॆ गुण करविभागदिंद तोरुव व्यत्यासक्कू वैचित्रतॆगू नानु कारणनल्लवु; अवरवरु गळ कर्मगळे कारणवादुदरिंद आविषयदल्लि नानु आकरा, कावल्लवु. हीगॆ पर मात्मनु ई संदर्भदल्लि कावु हौदु, अकावू हौदु ऎंबुदु हेगॆ ऎंबु दन्नु ऒंदु लोकदृष्टांतद मूलक ग्रहिसबहुदु. सुकृतमाडि लोकोप
 
 कारक्कागि धनादियन्नु व्ययमाडि श्रमपडुववरिगॆ राज सभॆयल्लि सन्मानवन्नू, लोककंटकरिगॆ शिक्षॆयन्नू एर्पडिसिरुवदरिंद कॆलवरु सन्मानवन्नू कॆलवरु शिक्षॆय न्नू हॊंदुवदक्कू राजनु कारणनागि कद्दावॆंदु हेळिसिकॊळ्ळुवनु आदरॆ ऒब्बनु हॊंदुव सन्मानक्कू इन्नॊब्बनु हॊंदुव शिक्षॆगू अवरवरुगळे कारणवादुद रिंद राजनु अकावू हौदु. हागॆये परमात्मनू का का ऎरडू हौदु. कॆलवरु अकरा ऎंदरॆ न विद्यते करा यस्य सः ऎंब व्युत्पत्ति मूलक ननगॆ बेरॆ कराविल्लवॆंदु तिळि ऎंदु अर्थमाडिरुत्तारॆ. ई अभिप्रायवु अप्र स्तुतवु, प्रकरणक्कॆ याव स्वारस्यवन्नू उंटुमाडतक्कद्दल्लवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Although the Universe is protected and withdrawn by Me alone - know Me 'to be the creator' of various actions of creation and as non- agent as well (13).
 </details>
 </details>
 

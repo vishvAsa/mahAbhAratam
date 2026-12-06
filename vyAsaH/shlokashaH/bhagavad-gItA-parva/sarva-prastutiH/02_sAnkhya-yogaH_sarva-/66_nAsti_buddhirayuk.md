@@ -53,6 +53,18 @@ Not having a mind which is established in ME and trying to win over the senses b
 
 यिल्लदिरुव मनश्यांतियू इल्लवॆंदु हेळि, यावाग इवुगळु यावुवू इल्ल वादरॆ मोक्षसुखवु इल्लवेयिल्लवॆंदु हेळुवदु आवश्यकवे इल्लवॆंब भाववु. हागॆ परमात्मनन्नु एतक्कॆ स्मरिसबेकॆंदरॆ, सर्वपापगळ परिहार रूपदल्लि सरो इष्ट प्रायश्चित्तवु; ई संदर्भदल्लि प्रायश्चितान्य शेषाणि तपःकरात्मका निन्नॆ यानितेषामशेषाणां कृष्णानुस्मरणं परम् । कृते पापेनुता पोवै यस्य पुंसः प्रजायते । प्रायश्चि तंतु तस्यकं हरि संस्मरणं प रम् । प्रातक्षिकॆ तथा संध्या मध्याह्नादिषु संस्मर । नारायण मनापोति सद्यः पापक्षयान्नरः ॥ विष्णु संस्मरणात् क्षीण समस्त क्षेश संचयः । (वि. पु. २. ६. ३९. ४०. ४१.) हीगॆ हरि संस्मरणवु सर्वपापगळिगू प्रायश्चित वागि मनस्सु विषयोप भोगगळल्लि प्रवर्तिसुवदिल्लवु. हागॆये “क्षेत्रज्ञ श्वर ज्ञानाद्वि शुद्धि : परमा मता” ऎंबल्लि ईश्वर ज्ञानदिंद मनस्सु इंद्रि यगळ पवित्रतॆयिंद क्षेत्रज्ञनिगॆ विशुद्धि युंटॆंदु हेळल्पट्टिरुत्तदॆ. हागॆये इन्नॊंदु कडॆयल्ल “यथाग्नि संगानक महदोषं प्रजायते । संस्थॆ हैं वासुदेवेन मनुष्याणां तथामनः ॥ अग्नि संबंधदिंद भंगारवु हेगॆ तन्न दोषवन्नु कळॆदु कॊळ्ळुत्तदो, हागॆये मनस्सु परमात्म संबंधदिंद परिशुद्धवागुत्तदॆ. मत्तु “यथाग्निरुद्ध त शिखः कक्षं दहतिसानिलः । तथा चित्तस्थितो विष्णु : प्राणिनां सत्व किषम् ॥ अग्नियु ऒणगिद तरगन्नु वायु विनिंद सेरि हेगॆ सुट्ट बिडुत्तानो, हागॆये प्राणिगळ मनस्सिनल्लिरुव विष्णुवु प्राणिगळ सर्व पापगळन्नू दहिसि बिडुत्तानॆ,” हीगॆल्ला हेळिरुवदरिंदले “नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना” ऎंदु इल्लि व्यतिरेक रूपदल्लि हेळल्प ट्टिरुत्तदॆ. इदरिंद मनस्सु परमात्मनल्लि युक्ततॆयन्नु हॊंदिरुवदक्कॆ प्राधा न्यवु अयुक्तस्य ऎंदु ऎरडुसल व्यतिरेक रूपदल्लि हेळिरुवदरिंद व्यक्तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+self) in the case of
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There is no Buddhi for one who has not controlled his mind, nor for him is there contemplation of self without which there is no peace for him; and for one lacking peace, can there be happiness?
+
+[[६७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 
@@ -85,6 +97,15 @@ One who is not following what was told in ‘युक्त आसीत मत
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु :-मयिसन्न स्त मनोरहितस्य-नन्नल्लि इडल्पट्ट मनस्सिल्लद, स्वयत्ननेंद्रिय नियमने प्रवृतस्य - ताने स्वतंत्रिसि इंद्रिय नियमन दल्लि प्रवृत्तिसिदवनिगॆ, कदाचिदपि ऎंदिगू ऎंदरॆ आतनु नन्नल्लि मनस्सन्निडुवतनक ऎंब भाववु, विविक्तात्म विषयाबुद्धि ः- प्रकृतिगिंत विलक्षणनु आत्मनु ऎंब विवेक वुळ्ळ बुद्धियु, न सेति - सिद्धिसुवदिल्लवु, इल्लि अयुक्तस्य ऎंबुदक्कॆ मयि सन्न स्त मनोरहितस्य - ऎंब व्याख्यान हेगॆ ऎंदाक्षेपिसिदरॆ हिंदॆ ६१नॆय श्लोकदल्लिरुव युक्त आसीतमत्परः ऎंदु अन्वय रीतियल्लि हेळिदुदन्ननुसरिसि हागॆ व्याख्यानवु. इल्लि व्यतिरेक रूपदल्ले आ अभिप्रायवे उपपादितवु, स्व यत्ननेय नियमने प्रवृत्तस्य ऎंदु हेळिरुवदु हिंदॆ ६०नॆय श्लोक वाद “यततोह्यपि” ऎंब श्लोकद उपपादनवॆंदु भाविसतक्कद्दु. आत एव
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And to him who
+
+66 There is no right disposition to him who is not unsted (with Me in meditation), nor is there any conception (of the him who is not united (with the right disposition) does not reflect (on the self), there is no tranquillity be happiness for him who is not tranquil?
+
+Whence will there
 </details>
 </details>
 
@@ -152,6 +173,11 @@ How can eternal and unsurpassed bliss be generated in him who is not serene but 
 
 अशान्तस्यैव स्वर्गादि-सुख-लाभाद् अमृतत्व-प्रकरण-सिद्धं सुखस्य विशेषम् आह -- **नित्य-निरतिशयेति**।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the case of him whose mind is not dedicated to Me and who is engaged in controlling the senses through his own exertion, the right disposition about the pure self is never established And it is n consequence of this that there does not arise in him (who lacks the right disposition) the conception of this (self) And to him who does not reflect on the pure self, there is the desire for scnse-objects (and) tranquillity does not come Whence will come the attainment of eternal and unsurpassed happiness to him who is not tranquil and is addicted to the desire for sense-objects?
+</details>
 </details>
 
 
@@ -162,6 +188,11 @@ How can eternal and unsurpassed bliss be generated in him who is not serene but 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna speaks again of the calamity that befalls one who does not practise the control of the senses in the way prescribed above:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (S11 Krsna) again refers to the tragic fate of one who does not practise the restraint of the senses in the manner described above
 </details>
 </details>
 </details>

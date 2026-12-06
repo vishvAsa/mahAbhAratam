@@ -88,6 +88,11 @@ Actions of the kind described above were performed even by the aspirants of old 
 
 भाष्यार्थवु:-इंतह ज्ञानदिंद कूडिद कर्मयोगवु हिंदॆ शिष्ट रू अनुष्ठिसिरुवदरिंद अर्जुननन्नु कुरितु नीनू कूड विवर्स्वा मनु मुंताद महनीयरू उपदेशमूलक अनुषि सिद कर्मयोगवन्ने नीनू अनुषि सतक्क दॆ॰दु उपदेशिसुत्तारॆ, एवं मां - हीगॆ ऎंदरॆ नानु सामान्य का मात्र वॆंदू विविध वैचित्रतॆगॆ कारणरु अनादि कर्मवासनायुक्तराद क्षेत्रज्ञ रॆंदू, ज्ञात्वा - तिळिदु, विमुक्त पापैः - पापगळिंद बिडल्पट्ट, पूरैरपि मुमुक्षुभिः - हिंदिनकालद मोक्षार्थिगळिंदलू कूड, उक्त लक्षणं कर- इदरिंद ज्ञानवु कल्मानुष्ठानक्कॆ हेतुवॆंदु हेळल्पट्टितु. मेलॆ हेळ ल्पट्ट लक्षणवुळ्ळ कर्मयोगवु, कृतं - अनुष्ठिसल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 Knowing (Me), in this manner, even ancient aspirants after deliverance did work Therefore, do you perform work alone, which was done by the ane tents of old
+</details>
 </details>
 
 **तस्मात् त्वम्** उक्त-प्रकार-मद्-विषय-ज्ञान-विधूत-पापः **पूर्वैर्** विवस्वन्-मन्वादिभिः **कृतं पूर्वतरं** पुरातनं तदानीम् एव मयोक्तं वक्ष्यमाणाकारं **कर्मैव कुरु।**
@@ -132,6 +137,26 @@ At the same time it is not easy to understand…
 तस्मात् - आ कारणदिंद, ऎंदरॆ अनेक महानुभावराद प्रसन्नरिंद ग्राह्यवादुदरिंद त्वं - नीनू कूड, ई नीनु ऎंतवनॆंदरॆ, उक्त प्रकार मद्विषयज्ञान विधूत पापति - मेलॆ हेळिद रीतियल्लि नन्न विषयवाद ज्ञानदिंद कॊडवल्पट्ट ऎंदरॆ होगल्पट्ट पापवुळ्ळवनागि, करता कत्वज्ञानवू अदरॊंदिगॆ हिंदॆ उपदेशिसिद अवतार रहस्यज्ञान, इवॆरडरिंदलू कर्मयोग प्रतिबंधकवाद पापगळिंद बिडल्पट्ट वनागिरुवदरिंद ऎंब भावव, पूरै ऎंदरॆ विवस्वन्म स्वादिभिः - सूराभिमानिदेवतॆ मनु मॊदलादवरुगळिंद, पूर्वतरं - पुरातनवाद ऎंदरॆ, तदानीमेप मयोक्त - आकालदल्ले नन्निंद उपदेशि सल्पट्ट, वक्ष माणाकारं - मुंदॆ नन्निंद निनगॆ उपदेशिसल्पडुवंतह, करॆव - कर्मयोगवन्नॆ, कुरु - माडु, नीनु कर्मयोगविरोधि पापग इन्नु कळॆदुकॊंडु कर्मयोगानुष्ठानक्कॆ योग्यनागु. इदन्ने हिंदिन महनीयराद मोक्षार्थिगळ अनुष्ठिसिरुत्तारॆ. आदुदरिंद नानु हिंदॆ विव स्वंतनिगॆ उपदेशिसिद. आतनु मनुविगॆ हीगॆ परंपरॆयिंद अनुष्ठिसल्पट्ट, कर्म योगप्रकारवन्ने ईगलू निनगॆ उपदेशिसुत्तेवॆ ; अदन्ने नीनू अनुष्टिसतक्कदु. इदरिंद कर्मयोगानुष्ठानक्रमवु बहु कालदिंद प्रवाहदहागॆ शिष्टाचार रूपदल्लि अनुसरिसि बंदिरुत्तदॆंब भाववु. ॥१५॥
 
 भाषावतारिकॆय अर्थवु :- वक्षमाण - मुंदॆ उपदेशिसुव करण - कर्मयोगद, दुर्ज्ञानतां-दुरवराहत्ववन्नु, तिळियलु कष्टसाध्य वागिरुवदन्नु, अह, ई मुंदिन श्लोकमूलक तिळिसुत्तारॆ. श्लोकदल्लि किं कर किं आकर ऎंदु बेरॆबेरॆयाद विषयगळॆंब भ्रम बंदीतॆंदु तिळिदु ऎल्ला कर्मयोगद विषयवे आगि, अकर्मवू कर्मयोगांतर्गतवादुवॆंदु चन्नागि तिळिसुवदक्कागि, इल्लि न माणस्य करण ऎंब प्रयोगवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Work of the kind described above was done even by ancient aspirants after deliverance who had become free from sins after know- ing Me in this manner Therefore, do you, after having your sins removed by knowledge about Me in the manner stated above, perform the work, which was done by the ancients, that is, by Vivasvat, Manu and others, which is very old, that is, which belongs to former times 187 and was taught by Me even then, and whose form is to be hereafter described (by Me)
+
+He (Sri Krsna now) speaks of the difficulty of knowing the karma which is to be taught hereafter
+
+**Notes:**  
+187 Purvalaram is interpreted not as an adverb, but as an adjective of karma and hence Śri Krena indicates that His teaching belongs to an immemorial tradition (T C)  
+188. Bewildered, that 18, through studying different views in the distras Bewilderment includes lack of knowledge as well as mistaken views. (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Knowing thus, even ancient seekers for liberation, performed. Thesefore, do your work only as the ancients performed in olden times.
+
+Even the old aspirants seeking liberation performed actions as above and were freed from evil after 'knowing Me in this way'.
+
+You also perform actions in the same way as Vivasvaan, Manu etc did in yore, along the lines of practice taught by Me; even then, I shall repeat it now: (15).
 </details>
 </details>
 

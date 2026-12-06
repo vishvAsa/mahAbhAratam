@@ -106,6 +106,24 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 The शान्ति that is told in this and previous sloka is of the nature of abandoning or getting rid of the experience of the sense objects such as शब्द etc.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+71 The man, who, having given up all objects of desire, laves without attachment, the sense of possession and the sense of egotistic self- importance he attains to peace
+
+Objects of desire (kāmāh) are what are desired, that is, sound and other sense-objects The man, who, having given up all sense-objects such as sound etc, and being without attachment therefor, without the sense of mineness therem and without the love, s for the self, in regard to the body which is not the self, leads his life -he, after seeing the self, attains to peace
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who is not disturbed by the incessant flow of desires like the undisturbed sea into which rivers enter, attains peace, and not he who longs after objects of desire.
+
+'kaamah' means objects of desire like sound etc. and the person who wants peace must renounce all such sense objects.
+
+He should not have longing for them 'and be without the 'mineness' sense towards them' - such sense results from mistaking the body, which is non- self, to be self.
+
+Living this way he 'attains to peace after seeing the self' (71).
+</details>
 </details>
 </details>
 

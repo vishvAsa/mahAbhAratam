@@ -63,6 +63,18 @@ Sanjaya said: “King DhuryoDhana, having seen the amazing battle formation of t
 
 हॊंदिदनॆंब भाववु व्यक्तपडुत्तदॆ. आदुदरिंदले, आचार मुनसंग्रम्य - आचारराद द्रोणाचाररन्नु मंत्रालोचनॆगागि हॊंदि, वचनमब्रवीत्- अव रन्नु कुरितु हेळिदनेनॆंदरॆ:-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sanjaya said: After seeing the army of Pandavas drawn up for battle king Duryodhana went to his teacher Dronachaarya and spoke the following words : my teacher, behold this mighty army of the Paandavas, so expertly arranged by your intelligent disciple the son of Drupada.
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

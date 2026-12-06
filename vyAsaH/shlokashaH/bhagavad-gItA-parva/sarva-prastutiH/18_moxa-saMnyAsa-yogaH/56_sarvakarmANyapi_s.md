@@ -88,6 +88,20 @@ title = "56 सर्वकर्माण्यपि सदा"
 
 भाष्यार्थवु-नकेवलं नित्य नैमित्तिक कराणि - हिंदॆ हेळिद नैमित्तिक करगळु मात्रवे अल्लवु, अपितु - मत्तेनॆंदरॆ, सराणिकाम्यान्य पि कराणि उपासकनु माडुव शास्त्रगळल्लि विहितगळाद धयुक्तगळाद इतर समस्त काम- करगळन्नू कूड इदरिंद अदर करगळु व्यावरिसल्पट्टवु. मद्रपाश्रयः ऎंदरॆ मयिसन्यसकरादिक - नन्नल्लि इडल्पट्ट कत्ववे मॊदलादवु गळन्नुळ्ळवनागि, आदिपददिंद फलसंगगळु हेळल्पट्टवु, कुराण - माडुववनागि मत् सादात् . नन्न परमानुग्रहदिंदले शाश्वतंपदं अव्ययं-अनि कलं- इदु अव्ययं ऎंबुदर अर्थवु, च्युतियिल्लदहागॆ प्राति - हॊंदुत्तानॆ; पद्यते इतिपद - हॊंदल्पडुवॆनादुदरिंद पदवॆंदु हेळिकॊळ्ळुवन्नु आदुदरिंद मां प्रात्यर्थ - नन्नन्नु हॊंदुवनु ऎंदरॆ नन्न सायुज्य वन्नु हॊंदुवनु. हिंदिन श्लोकदल्लि हेळिद विशते ऎंब पदवन्ने विस्तरिसि ई श्लोकदल्लि “अवास्कोति शाश्वतं पदमव्ययं” ऎंदु हेळल्पट्टितु. ऎरडू समानार्थगळे. नित्य नैमित्तिकगळे आगलि अथवा इतर शास्त्रीय करगळे आगलि, हीगॆ समस्त करगळू परमात्मनल्लि समर्पिसल्पट्टु, फलकरत्यादिगळ त्यागदिंद माडल्पट्टरॆ बंधकवल्लदॆ मोक्षदायकवागुवदरल्लि संदेहविल्लवॆंब भाववु. यद्यपि शास्त्रीय करगळे आदरू मद्यपाश्रयत्व निल्लदॆ, नन्नल्लि समर्पिसदे फलसंगादि कत्वगळ त्यागविल्लदॆ अनुष्ठिसिदरॆ, बंधकगळे, हीगॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+56 One to whom I am the refuge and who performs at all times works even of all kinds, attains through My grace the eternal immutable goal
+
+One to whom I am the refuge, that is one who has made over to Me agency and such other things, and who performs not merely obligatory and occasional works but all works, even those enjoined for the satisfaction of desires, (he) attains through My grace the eternal goal which is immutable, that 18, which 18 perfect 'Pada' means that which is attained the meaning is that he attains Me (as taught in the previous verse)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Through that supreme devotion, he comes to understand Me fully - who and how great I am in reality, who I am and what I am. Knowing Me thus in truth, he forthwith enters into My being.
+
+Having stated the acme of development starting with performance of various rites in keeping with one's 'varna' and 'aashrama' in life, which is meant to 'propitiate the Supreme Person, the Lord explains that even for Kaamya-karmas (desired objects) the acme is the same as for the afore - mentioned, if only it is not meant for fulfilling one's
+</details>
 </details>
 
 पद्यते गम्यत इति **पदं** मां प्राप्नोतीत्य् अर्थः।
@@ -107,6 +121,18 @@ title = "56 सर्वकर्माण्यपि सदा"
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भगवदुपासकनु काव्य करगळन्ननुष्ठिसि भगवंतनल्लि समर्पिसिदरॆ आ नकलि प्यते नरे मोक्षार्थिगॆ कल्मगळु लेपिसुवदिल्लवॆंब श्रुति वाक्यानुसारवागि बंधकवागुव दिल्लवु; मोक्षवन्ने कॊडुवॆनु ऎंदु हेळिरुवदरिंद ज्ञानी यादवनु ज्ञानी ताव मे मतम (गी. ७-१८) ऎंबल्लि हेळिरुव हागॆ अत्यर्थ प्रियनॆंबु दन्नु इल्लि ज्ञापकक्कॆ कॊट्टु, तावु कृपासागरनॆंबुदन्नु ई श्लोकदल्लि प्रकट सिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because this 18 80 (1e, the means for the attamment of the highest end of man), therefore (it is now enjoined)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+desire but as offering to propitiate the Supreme Person.
+
+Not just the daily and obligatory karmas (acts) but also all kaamya- karmas-'madhvyapaashrayah'-, if done by surrendering the agency and the desired objects to Him as worship, he attains Me (56).
 </details>
 </details>
 

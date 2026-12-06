@@ -101,6 +101,22 @@ The meaning of विभूति according to context is ईशितव्य 
 
 तंदॆय चित्रहिंसॆगळॆल्ला विफलवादुदॆंदू, हीगॆ इवे मॊदलादवुगळ माहात्म ऎल्लवू साकादनिदर नगळु. आदुदरिंद स्वामिय तेजस्सिनंशवॆंदु ऒप्पिकॊळ्ळलु अभ्यंतरवेनू इल्लवु. श्रीमच्छंकराचाररू ममतेजो॰श संभवं ऎंबु दक्कॆ मम ईश्वरस्य तेजोंश संभवं “तेजसः अंशः एकदेशः संभवः यस्क तक्” ऎंदु व्याख्यानमाडिरुवाग, नियमन वर्गवाद विभूतियॆल्ला मिथ्यावागि तुच्छवादुदादरॆ, ईश्वरशब्दवु ताने परतत्वक्कॆ हेगॆ सल्लुत्तदॆ? आदुद रिंद श्रीमच्छंकराचारर मिथ्या शब्दद तात्पर्यवु सरियागि ग्रहिसल्पडलिल्ल वॆंदु ऊहिसबेकागिदॆ. एकॆंदरॆ ईगिनवरु मिथ्या शब्दक्कॆ हेळुव अर्थवु ई श्लोकद शंकरभाष्यक्कॆ सरिहोगुवदिल्लवु. मिथ्यावाद शब्दार्थद विषयदल्लि अदैत सिद्धानॆ शिखामणिगळाद कल्कत्ता यूनिवर्सिटिय कोकिलेश्वर शास्त्रिगळु हागॆये अभिप्राय पट्टिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41. Whatever being is possessed of lordly power, or of splendour, or is energetic in noble endeavours, understand that to be sprung from a fraction of My irresistible power
+
+Whatever host of beings is possessed of lordly power, that is, has persons and thirgs to rule over, is possessed of splendour, that is,
+
+has radiant beauty or 18 rich in gold and grains, 18 energetic, that is, 18 engaged in auspicious undertakings-understand every such being to be sprung from a fraction of My irresistible power. Irresistible power (tejas) is the ability to overcome enemies The meaning 18 that it has for its source a part of the power of subduing and ruling, which belongs to Me who have inconceivable power
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Everything that is there, brilliant powerful, splendorous all are a part of My glorious manifestation.
+
+'Vibhoothimath' meaning that whatever things have the 'capacity and power' to rule, such as splendour, prosperity, grains etc. representing energy directed towards auspicious undertakings, they all come from a fraction of My inconceivable power (tejas) which can subdue others / opposition (41).
+</details>
 </details>
 
 
@@ -139,6 +155,12 @@ Power (Tejas) is the capacity to overcome opposition. The meaning is, know them 
 इति श्री भगवद्गीतासपनिषत्तु ब्रह्मविद्यायां योगशास्त्र श्री कृष्णार्जुन संवादे विभूति विस्तरयोगो नाम दशमोध्यायः. श्री कृष्णाय परब्रह्मणे नमः
 
 गळिगॆ अनुसारवागि भाष्य बरॆयुवदरल्लि अग्रगण्यरु विष्टभ्य ऎंदु मुंदिन श्लोकदल्लिरुव पदक्कॆ विशेषतः स्तंभनं कृत्वा ऎंदु व्याख्यान माडुत्तारॆ. इदरिंद स्थिरवाद स्थापनरूप अर्थवु हॊरपडुत्तदॆ. मिथैयादरॆ जगत्तन्नु विष्टभ्य ऎंदु हेळुवदु अर्थवे आगुवुदिल्लवु. आदुदरिंद ई विभूति विस्तरा ध्यायवु मिथ्यावादक्कॆ सुतरां अनुकूलिसुवदिल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+528. Sri Sankara reads jäälena' (by that which is known) for 'jñdnena'.
 </details>
 </details>
 </details>

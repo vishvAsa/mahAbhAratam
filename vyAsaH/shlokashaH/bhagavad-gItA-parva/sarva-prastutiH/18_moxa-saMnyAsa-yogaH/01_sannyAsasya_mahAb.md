@@ -85,6 +85,18 @@ I would like to know separately.
 
 भाष्यवु. अर्जुननु प्रश्निसुत्तानॆ. त्यागसन्ना सौत्याग मत्तु सन्यास शब्दगळु, मोक्षसाधनतया-मोक्ष साधन भाववुळ्ळवॆंदु, विहि तौहि-शास्त्रदल्लि हेळल्पट्टिवॆयष्टे ऎल्ल ऎंदरॆ तैत्तरीय प्रमाणवन्नु उदा हरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID:
+
+1 I wish to know the truth about sannyasa, O mighty-armed Krona (Hrgiketa), and also about tyaga separately, O destroyer of Kebn
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: O Krishna, I wish to understand the severally, the truth about sannyaasa (renunciation)and thyaaga (abnegation).
+</details>
 </details>
 
 ॥18.1॥ **अर्जुन उवाच** --  
@@ -140,6 +152,22 @@ We can recall the भाष्यावतारिका of sloka 25 of 9th cha
 (१) यत् अमृतत्व-याव मोक्षावस्थॆयन्नु, यतयः आनशुः-यतिगळु हॊंदुत्तारो, यज्ञ अमृतत्वं मत्तु याव मोक्षा वस्थॆयादरो, परेण नाकं-स्वर्गलोकक्कू मेलॆ इरुव दिव्य वैकुंठ लोकवु, गुहायां इल्लिनवरॆगॆ वेद्यवागद स्थळदल्लि, निहितं इरुवदागि, विभ्राजते-स्वयंप्रकाशवागि शद्ध सत्वमयवागि, कालक्कॆ वशवागदे प्रकाशि सुत्तदो, तत् ऎंदु इट्टु कॊळ्ळबेकु, आ अमृतत्ववु, न करणा नॆ प्रज या न धनेन-केवल करयोगानुष्ठानदिंदागलि, पितृ ऋणमोचनॆगागि माडुव प्रजावृद्धियिंदलागलि, केवल धनवन्नु दानमाडुवदरिंदलागलि, इष्टु हेळिदुदु न तपसा ऎंबुदक्कू उपलक्षणव; केवल तपस्सिनिंदागलि हॊंदलु साध्यविल्लवु. केवल करयोग मात्रदिंदले लभ्यवल्लवॆंदु हेळ ल्पट्टितु. हागादरॆ इन्नु यावुदरिंद लभ्यवॆंदरॆ त्यागेनैके-कॆलवु महानु भावरु त्यागदिंदले लभ्यवु ऎंदु हेळुवरु; शास्त्रार्थवन्नु तिळिद प्राज्ञरु हेळुवरु. त्यागशब्दार्थवेनॆंदरॆ “ सन्यासस्याग इत्युक्तशरणागतिरित्यसि ” ऎंबल्लि हेळिरुव हागॆ भगवच्चरणारविंददल्लि शरणवरण लक्षणवुळ्ळद्दागि सर वन्नू स्वामियल्लि समर्पिसुवदु. इल्लि सन्यास, त्याग मत्तु शरणागति शब्द गळु पराय पदगळागि भावनॆयु, हीगॆ कॆलवरु अमृतत्ववन्नु हॊंदिद ई अभिप्रायवु हिंदॆये ११नॆय अध्यायदल्लि “ नाहं वेद्रॆ र्नतपसा नदानेन नचेजया । शक्य एवं विधो द्रष्टु दृष्टवान सि मां यथा” ऎंदु हेळि, इन्नु एतरिंद ऎंदरॆ “भक्तात नन्ययाशक्यः ऎंदु भक्तियोगदिंद ऎंदु हेळल्पट्टिदॆ. अल्लि उपासनारूपवाद उपा यवु हेळल्पट्टितु. इल्लि तैत्तरीयदल्लि ऎरडु विध उपायगळिगू बेकाद भरन्यासवु हेळल्पट्टितु. इष्टे व्यत्यासवु. इदर अभिप्रायवेनॆंदरॆ ई यतिगळिगॆ मोक्षवु परमपुरुषन चरणारविंददल्लि माडुव शरणागतियिल्लदॆ उंटागुवदिल्लवॆंदु हेळल्पट्टितु. शरणागतियु गुरु लघु ऎरडु उपाय गळिगू आवश्यकवु. भक्तियोगक्कॆ अंगवागियू भरन्यासक्कॆ साक्षात्तागियू रॆंबर्थवु.
 
 आवश्यकवु. आदुदरिंदले श्री यतिवय्यरु श्रीभाष्यदल्लि वशीकरणोपायद संदर्भदल्लि तस्यच वशीकरणं तच्छरणागतिरेव ” ऎंदु हेळिदरु. ई अभि प्रायदिंदले श्री कृष्ण भगर्वारवरिंद “ सत्वर्धा ” ऎंब चरम श्लोकवु प्रयुक्तवु. यतयः-सा सिगळु, यवादिगळिंद युक्तरादवरु, सन्मा योगात्हिंदॆ उदाहरिसिद प्रमाणानुसारवागि शरणागतियन्न नुष्ठिसुवद रिंद, सन्मासवॆंदरॆ सम्यक्‌ न्यास भरन्यासवॆंदु ई तैत्तरीयदल्ले मुंदॆ सक्‌न्यास ई तस्मान्नास मेषां तपसा मतिरिक्तमाहुः' ऎंदु (तै. नारा, ४-५०) हेळि, आ न्यासवॆंबुदु यावुदु ऎंदरॆ मुंदिन अनुवाकदल्लि 'वसुर र विरसि” ऎंदारंभिसि “ओ मित्यात्मानं युइंत, एत महोपनिष दं देवानां गुह्यम्, य एवं वेद ब्रह्म महिमान मापोति” ॐ ऎंदु त्रिमात्रॆयिंद उच्चरिसि आत्मावन्नु परम पुरुषन पादारविंददल्लि सम र्पिसुवदे सन्मासवॆंदु विवरिसि, अदरिंद अमृतत्व प्राप्ति ऎंदु हेळल्पट्टिरु तदॆ; ई यतिगळु वेदान विज्ञान सुनिश्चितार्थाः-उपनिषत्तुगळ यथार्थ वाद ज्ञानदिंद सिद्दानिसल्पट्ट अभिप्रायवुळ्ळवरागि, ऎंदरॆ अल्लि हेळिरुव तत्वहित पुरुषार्थगळ सरियाद अभिप्रायवुळ्ळवरागि, शुद्ध सत्वा-भक्तियो गक्कॆ विरोधवाद कळॆदुकॊंडु निर्मलांतःकरणरागि उपा यानुष्ठानवन्नु माडि आ कारणदिंद शुद्ध सत्ववाद दिव्य वैकुंठवन्नु होगि सेरलु अर्हरागि ऎंब भाववु सूचितवु; पराकाले-शरीर वियोगवाद कालदल्लि, ब्रह्मलोके-भगवंतन लोकवाद दिव्य वैकुंठदल्लि, परामृतात् संसारावस्थॆयन्नु कळॆदुकॊंडु, उत्कृष्ट परमात्म सायुज्यवन्नु हॊंदि, सत्व परिमुच्य-समस्तरु बंधदिंद मुक्तरागुवरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Both tyaga and sannyasa have indeed been enjoined as the means for final release in such passages as "Not by rituals, not through (begetting) children, not by wealth, but solely through tyaga do some attain immortality Having well ascertained views (on the Highest Reality, the highest objective of human effort and the means therefor), through a detailed knowledge of the Vedanta, and becoming purified in mind through the discipline of sannyasa, these persons who have self-control, at the time of dissolution from their last bodies, (attain the Lord) who 18 higher than the freed soul and become emancipated from all bonds" (M När X. 5-6).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Both Sannyaasa and Thyaaga are described in Shruthis thus: 'Not by rituals, not by progeny, not by wealth but by Thyaaga alone do some attain 'amruthatthva' (meaning Immortality) (Maha.
+
+Nar. Up. 5.14).
+
+Becoming purified by Sannyaasa Yoga, knowing the truth about the Supreme Reality through Vedanta, the yathis attain The Lord.............
+
+(Mun. Up. 3.2.6).
 </details>
 </details>
 
@@ -223,6 +251,11 @@ Sloka
 
 ? हीगॆ वेदितुमिच्छामि तिळियलपेक्षिसुत्तेनॆ. पृथक् ऎंब शब्ददिंद अर्जुननिगॆ बेरॆ बेरॆ अर्थवुळ्ळवॆंदे निश्चयिसि प्रश्निसिदनॆंदु अर्थ माडुवदु सरियल्लवु. आदुदरिंद श्री यतिवय्यरु अर्जुनप्रश्नॆय अभिप्राय वेनॆंबुदन्नु अयमभिप्रायः-इदीग अभिप्रायवॆंदारंभिसि हेळुत्तारॆ. किमेत सन्यासत्यागरब् ई सन्मास मत्तु त्यागशब्द गळेनु, पृथगर्थ्- बेरॆ बेरॆ अर्थगळुळवे ? उत-इल्लवे, एकार्थावेव ऒंदे अर्थवन्नुळ्ळवे ? यदा पृथगर्थ-यावाग बेरॆ अर्थगळुळ्ळ वादरॆ, तदा-आग, पृथन स्वरूपं वेदितु मिच्छामि-बेरॆ बेरॆयागि आ शब्दगळ अर्थगळन्नु तिळियलु अपेक्षिसुत्तेनॆ. इदीग अर्जुनप्रश्नॆयल्लि पृथक् शब्दार्थवु. इदरिंद आर्थ वागि सूचितवाद अर्थवन्नू तिळिसुत्तारॆ. एकतैसि ऒंदुवेळॆ ऒंदेयागि द्दरू, तस्य स्वरूपं-अदर यथार्थार्थवन्नू, वक्तव्यं-दय माडि हेळ तक्कद्दु ; इति-ऎंबदागि अभिप्रायव. पृथक् शब्ददिंद पृथक्कागिदॆ ऎंदु अर्जुनने निर्धरिसिकॊंडु, हेगॆ पृथक्कॆंदु तिळियलु इच्छिसुत्तेनॆंदु अर्थ माडुवदु सरियल्लव हागादरॆ पृथक् शब्दवन्नु एकॆ प्रयोगिसल्पट्टितु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I wish to know severally the truth, that is, the real nature of this tyāga and sannyasa The intention here is this Do the two words, 'sannyasa' and 'tyaga', have different meanings, or are they of the same meaning? In case they have different meanings, then I wish to know their true nature as being separate (from each other) If, indeed they are of the same meaning, its true nature should be explained
+</details>
 </details>
 
 अथानयोर् एकम् एव स्वरूपं, तच् चेदृशम् इति निर्णेतुं वादि-विप्रतिपत्तिं दर्शयन् श्रीभगवान् उवाच --
@@ -237,6 +270,19 @@ Then, in order to prove that the nature of both is identical and that it is such
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदु केळिदरॆ, पृथवेनादरू इद्द पक्षदल्लि अदन्नु तिळियलपेक्षिसुत्तेनॆ ऎंदु अर्जुननु प्रश्निसिदनु ऎंबदागि अर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then, in order to show conclusively that the nature of these two Is one only and that it is such and such, the Lord spoke, pointing out the disagreements among some reasoners
+
+**Notes:**  
+843. The conclusion arrived at here is from reasoning, which is needed only where there is some ambiguity, and the ambiguity in the present context arises from the disagreements among those who reason about the matter (T C).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Let me know separately whether Thyaaga and Sannyaasa mean one and the same or not - whether they have different meanings; if so their different natures; if synonymous - explain the identical nature. prove them as being identical, the Lord, however, explains the discordant views 'among some disputants' (1).
 </details>
 </details>
 </details>

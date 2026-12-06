@@ -73,6 +73,16 @@ Sloka 18.27 18.27
 
 भाष्यार्थवु-रागी ऎंदरॆ शोर्थि - यशस्सन्नु अपेक्षिसुववनु, ऎंतह महत्ताद कल्मानुष्ठान माडिदवनु ऎंदु इतररु हॊगळबेक, अंतह यशस्सन्नु अपेक्षिसुववनु, कल्मफलपु ऎंदरॆ कल्मफला र्थि - करद फलवन्नु अपेक्षिसुववनु, रागी ऎंब शब्ददिंदले फलार्थी ऎंबर्थवू तोरि बरुवाग कर फलपुः ऎंब बेरॆ प्रयोगवेतक्कॆ ऎंदरॆ, रागी ऎंबुद रिंद दृष्ट फलार्थि ऎंदू करफलप्रेपु ऎंबुदरिंद अदृष्टवाद स्वर्गादि फलार्थि ऎंदू अर्थमाडुवदरिंद आक्षेपक्केनू कारणविरुवदिल्लवु ; ऎंदरॆ करापेक्षित द्रव्य व्यय स्वभाव रहितः - करक्कॆ बेकादष्टु सत्पात्र दल्लि द्रव्यवन्नु खर्चुमाडुव स्वभावविल्लदवनु ; हि॰सात्मकः ऎंदरॆ पर्रा पीडलि: तातैः करकण - तानु माडुव करक्कॆ बेकाद सलॆकरणॆगळिगागि भारापुत्र मत्तु इतररन्नु हिंसिसि, अवरिंद कल्मवन्नु माडुववनु अथवा माडिसुवनु, आपस्तंभ धरशास्त्रदल्लि “काममात्मानं भाल्यां पुत्र वोपरुद्धा न्नन दास करकरव” ऎंबल्लि हेळिरुव तन्नन्नागलि हॆंडति यन्नागलि पुत्रनन्नागलि दासकर माडिसि हिंसिसतक्कद्दल्लवु ऎंदु हेळल्पट्टरु तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+87 That agent is declared to be characterised by the ragas, who s swayed by desire, who yearns for the results of his works, who is covelous, who causes harm (to others), who is impure and who is subject to joy and
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That doer who is full of attachment, passionate, seeks the fruits of actions and is greedy and who is oppressive by nature, of impure conduct, affected by joy and sorrow is called Raajasika.
+</details>
 </details>
 
 **लुब्धः** कर्मापेक्षित-द्रव्य-व्यय-स्वभाव-रहितः;
@@ -99,6 +109,7 @@ the 'greedy' is he who does not spend the wealth reired for the act;
 
 यावन मनॆयल्लि स्त्रीयादवळु केशवन्नु हॊंदि कण्णीरन्नु सुरिसु वळो आ मनॆगॆ लक्ष्मिय अनुग्रहविल्लवॆंदु हेळल्पट्टिरुत्तदॆ. परपीडॆयिंद संपादिसिद द्रव्यदिंद कल्मवन्नु अनुष्ठिसुववनु ऎंदागलि इल्लि बोधिसल्पट्टि तॆंदू भाविसबहुदु. आशुर्चि ऎंदरॆ रापेक्षित शुद्धिरहितः - करसादु ण्यक्कॆ बेकाद शुद्दि इल्लदवनु ऎंदरॆ धरार्जित द्रव्य, सात्विकाहार सेवनॆ, स्नानादि गळे इवे मॊदलादवुगळिल्लदवनु, हर्ष शोका न्वितः ऎंदरॆ युद्धा कण्मणि जयादि सिद्धसि दॊ8 वर्षशकान्वितः - युद्धवे मॊदलाद करदल्लि जयवे मॊदलाद सिद्धि मत्तु असिद्धियल्लि हर्ष शोकगळिंद कूडिदवनु ;
 </details>
+
 </details>
 
 **हिंसात्मकः** परान् पीडयित्वा तैः कर्म कुर्वाणः;
@@ -156,6 +167,11 @@ the 'impure', is one who lacks the purity reired for the act;
 
 साधारणवागि ऋषिगळू सन्यासि गळू, ब्राह्मणरू, इवरुगळल्लि सात्विकाधिकारिगळु हॆच्चागि उंटु. हागॆये क्षत्रियरल्लि राजसाधिकारिगळू, शूद्ररल्लि तामसाधिकारिगळू हॆच्चु. धृतराष्ट्रनु यद्यपि स्वल्प मट्टिगॆ उत्तम क्षत्रियनु. आदरू आतनल्लि राजस लक्षणवे हॆच्चागित्तु ऎंबुदु संजयोक्तियिंद व्यक्तवु. धृतराष्ट्रनु संजय रन्नु केळुत्तानेनॆंदरॆ- क थंत्वं माधवंनेत्म सत्वलोक महेश्वर वम् ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The agent who is swayed by desire, that is, is in quest of fame who longs for the fruits of work, that is, who seeks for the fruits of work. who is covetous, that is, is devoid of the tendency to spend the wealth requisite for the work who causes harm, that is, who afflicts others and causes work to be done by them who is impure, that is, is devoid of the purity needed for the work 884 and who is subject to Joy and sorrow,
+</details>
 </details>
 
 **हर्षशोकान्वितः** युद्धादौ कर्मणि जयादि-सिद्ध्यसिद्ध्योर् हर्ष-शोकान्वितः **कर्ता राजसः परिकीर्तितः।**
@@ -184,6 +200,18 @@ who is moved by 'delight and grief' in war etc., is one who is elated or depress
 अवरिगॆ कॊडिसदॆ इरुवदरिंद लोभभाववू उंटु ऎंदु हेळिदंतायितु. हीगॆ करयोगवन्नु अनुष्ठिसि, उपायानुष्ठानक्कॆ प्रतिबंधक पापगळन्नु कळॆदुकॊंडु, शुद्ध भावंगतः हीगॆ परिशुद्धनागि भक्त परभक्तादिगळ मूलक, जनार्दननन्नु उपासिसि साक्षात्करिसिरुवॆनु. नीनु हीगॆल्ला माडिल्ल वादुदरिंद नीनु राजसाधिकारि ऎंदु परम भागवतराद संजयरु हेळिदरु. (भार, उद्यो, ६८नॆय अध्याय). आदुदरिंद संजयरु सात्विक काविगू, धृतराष्ट्रनु राजस काविगू निदर्शनगळु. विश्वामित्ररु राजसकावागि राजर्षि यागिरुव तनक ब्रह्मर्षि ऎनिसुवदक्कॆ अनर्हरागिद्दरु. वसिष्ठरु सात्विक करा वागि ब्रह्मर्षियु, सात्विक करावाद नंतर विश्वामित्ररु ब्रह्मर्षि
 
 यादरु. ॥२७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+that is,
+
+who in war and such other works. becomes filled with joy and sorrow on account of success and failure in respect of victory and such other results-such as agent is declared to be characterised by the rajas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One who aspires for fame (passionate), desires the fruits of his acts, does not spend his wealth for the act, causes hurt to others, lacks purity while acting, is affected by 'joy and grief', due to victory defeat in war etc, such an one is declared as Raajasika (27).
 </details>
 </details>
 </details>

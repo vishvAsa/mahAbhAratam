@@ -75,6 +75,7 @@ Sloka 14.2 loka 14.2
 
 श्रीमद्भगवद्धि तळियां “विद्याविनयसंपन्ने ब्राह्मणे गविहस्तिनि । शुनिचैव श्व पाकेच पंडिता समदर्शिनः” ऎंब श्लोकदल्लि जीवात्मरुगळ स्वरूपवु ज्ञानैकाकारतॆयिंद समवॆंदु हेळलु इष्टविल्लदॆ, आ श्लोकदल्लि परमात्मात्मकत्ववु हेळल्पट्टि तॆंदु हेळि, अदरि॰द समत्ववन्नु उपपादिसिरुत्तारॆ, आदरॆ इदु प्रकरणक्कॆ विरोधवु. हिंदिन श्लोकदल्लि ज्ञान निर्धूत कल्मषरादरॆ ज्ञान प्रकाशवन्नु हॊंदुवरु ई जीवात्मरॆल्ला ऎंदु सैनरूपाणा भिनिद्यते ऎंब श्रुत्यर्थवन्नू उपपा दिसि, भिन्नवाद वज्रगळिगॆल्ला हत्तिरुव मलवु होगि अवुगळॆल्ला हेगॆ स्वरूपतः ऒंदागि बॆळगुवुवो हागॆ ऎंदु “येषां साम्य स्थितं मनः” ऎंबल्लि उप पादिसल्पट्टिरुत्तदॆ. परमात्मात्म कत्व मात्रदिंदले समत्ववल्लवु. (गी, ६-२९ ३२) आदुदरिंद जीवात्मरॆल्ला भिन्न भिन्नरादरू स्वरूपतः ऎंदरॆ अणुगळागि नैकाकारतॆयिंद समरु. रागिकाळुगळु भिन्न गळादरू स्वरूपतः समवु हेगो हागॆ ऎ॰दु भाविसतक्कद्दु, ॥ २ ॥
 </details>
+
 </details>
 
 **इदं** वक्ष्यमाणं **ज्ञानम् उपाश्रित्य मम साधर्म्यम् आगताः** मत्-साम्यं प्राप्ताः;
@@ -95,6 +96,15 @@ They, 'resorting to this knowledge' which will be expounded later, come to parta
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु :- इदं - ई, ऎंदरॆ, नक्षमाणं ज्ञानं - मुंदॆ हेळु तेनॆंदु प्रतिज्ञा वाक्यदल्लि हेळिद ज्ञानवन्नु, उपाश्रित्य - आश्रयिसि, ऎंदरॆ संपादिसि, ज्ञानवन्नु संपादिसुवुदु, अल्लि हेळुव मेरॆगॆ अनुष्ठानक्कू उप लक्षणवु, उप ऎंब उपसर्गद बलदिंद साधनद अनुष्ठानवन्नु माडि ऎंब र्थवु सूचितवु, मनसाधर मागताः - ननगॆ समानवाद धरवन्नु ऎंदरॆ, ननगॆ समानवाद गुणाष्टकगळ प्राप्तियन्नू मत्तु ननगॆ समानवाद भोगा नंदवन्नू, हॊंदुवरु ; इदीग अभिप्रायवादुदरिंद मत्साम्यं प्राप्रा- नन्नॊ॰दिगॆ साम्यवन्नु हॊंदुववरु ऎंदु व्याख्यानमाडिदरु. हागॆ श्री व्यास *वरिगॆ स्वरूपैक्यवन्नु हेळबेकॆंबभिप्रायविद्दुदादरॆ, “ममस्वरूपवाग ता” ऎंदागलि” मयि एकीभवंतिते ऎंदागलि हेळबहुदित्तु ; हागॆ हेळदॆ मम साधर मागताः ऎंदु हेळिरुवदरिंद, स्वरू क्याभिप्रायवल्लवॆंबुदु व्यक्तवु. इल्लि गतिशब्दक्कॆ आ ऎंब उपसर्ग सेरिरुवदरिंद, गमनार्थवु समंजस वागुवदिल्लवादुदरिंद, आगता8 ऎंबुदक्कॆ प्राप्ता ऎंदु व्याख्यानमाडिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 I shall teach again another kind of knowledge, it is the best of all kinds of knowledge, and knowing it all the sages have attained a state of perfection transcending this world.
+
+I shall teach again another kind of knowledge which 18 different from what has been taught earlier, in which are nevertheless
+
+included the prakrts and the self, and which is about the sativa and other gunas. And this knowledge is the best of all kinds of knowledge relating to the prakrts and the self, knowing which knowledge, all the sages, that is, those excelling in meditation thereon, have attained a state of perfection transcending this world, the world of samedra, and which is of the form of attainment of the essential nature of the self in its state of purity.
 </details>
 </details>
 
@@ -140,6 +150,26 @@ Similarly the word अगताः is explained as प्राप्ताः �
 
 गुवदरिंद लीला विभूतिय संबंधवु तप्पि होगुत्तदॆयादुदरिंद, आतन ई लीला विभूतिय सृष्टि स्थिति लयगळिगॆ वशनागुवुदिल्लवॆंब भाववु ; नित्य विभू तियु सदा नित्यवादुदरिंद अदु सृष्टि लयगळिगॆ सेरिदुदल्लवॆंब भाववु आदुद रि॰दले सदापश्यनि सूरयः ऎंब प्रयोगवु. सदापश्यनि सूरयः ऎंब प्रयोगविरुवाग स्वरूपैक्यद वादवु हेगो तिळियदु; इल्लि सूरयः ऎंबल्लिन बहुवचनवु जीवात्म बहुत्ववन्नु स्थापिसि एकात्मवादवन्नू, निराकरिसुत्तदॆ. ॥२॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) further describes this knowledge with reference to its fruts
+
+2 Those who, resorting to this knowledge, attain to the possession of qualities that characterise Me, are not born even at the time of creation nor hurt at the time of dissolution
+
+Those who, resorting to this knowledge which will be described hereafter, attain to the possession of qualities that characterise Me, that 18, attain similarity with Me," are not born even at the time of orea-
+
+That is, they do not become the object of the act of creation And they are not hurt at the time of dissolution, that is, do not become subject to the act of destruction of the universe
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who, by practising this knowledge have entered into My being are not born at the time of creation, nor do they suffer at the time of dissolution.
+
+He goes on to laud this knowledge and different fruits therefrom- 'idam' meaning the knowledge to follow, resorting to which they partake equally of My nature and attain My status.
+
+'sargepi nopajaayanthe' means that they will not be subject to creation; neither will they be subject to dissolution.
+</details>
 </details>
 
 अथ प्राकृतानां गुणानां बन्ध-हेतुता-प्रकारं वक्तुं सर्वस्य भूत-जातस्य प्रकृति-पुरुष-संसर्ग-जत्वं  
@@ -166,6 +196,23 @@ In order to show how the Gunas of Prakrti constitute the cause of bondage, Sri K
 यत्, र्त
 
 गळाद प्रकृति पुरुषरल्लि, योनियु प्रकृतियॆंदू, अदरल्लि गर्भ उंटागु वदु आत्मरूप रेतस्सिन मूलकवू ऎंदु हेळल्पट्टिरुत्तदॆ. हीगॆ रूपक माडि उपदेशिसल्पट्टिरुत्तदॆ. ऒब्ब आत्मनिगॆ मनुष्य शरीरवू इन्नॊब्बनिगॆ पशु शरीरवू इन्नॊब्बनिगॆ कीट शरीरवू, मत्तॊब्बनिगॆ सस्य शरीरवू इदॆल्ला हेगॆ ? तनगॆ मन बंदहागॆ माडुत्तानो ऎंदरॆ, हागॆ स्वतंत्रिसि माडुव दिल्लवु हागॆ माडिदरॆ वैषम्य नैर्तृणादि दोषगळिगॆ परम पुरुषनु गुरि यागुवनु ; आदुदरिंद अवरवर पूरै कानुसार संयोगवन्नुंटुमाडुवॆ नॆंदु मुंदॆ ऐदनॆय श्लोकदिंदार॰भिसि, हागॆ बंधनवन्नु॰टुमाडलु तानु कारणवल्लवु, माडिद्दु हो महाराय ऎ॰ब नाण्णुडिगनुसार वागियू “साधुकारी साधुर्भवति पापकारी पापो भवति” (बृ. ६-४.६) ऎंब उपनिषद्वाक्यक्कनुगुणवागियू, अवरवरुगळ सुकृत दुष्कृतगळ मूलक उंटागुत्तवॆ. अदक्कॆल्ला तन्न सङ्कल्पवे कारणवॆंदु उपदेशिसिरुत्तारॆ. इदू सूक्ष्मवागि हिंदॆये उपदिष्टवु सदृशं चेते स्वस्याः” ऎ॰ब (गी ३.३३) श्लोकवन्नु अवलोकिसतक्कॆद्दु, ॥ ३ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+tion
+
+Now He (Sri Krona), in order to teach the way in which the gunas of the prakrts form the cause of bondage, states that the entire totality of embodied creatures being born from the association of the prakrti and the solf, as set out in the statement, "Whenever any (creature) is born" (XIII 26), 18 brought about by the Lord Himself
+
+**Notes:**  
+696 Vide G8 18 Two further points are mentioned there-the agency of the gunes and Lord being the ultimate cause for the attainment of the three goals of supramundane glory, self-abidance and God-attainment. Of those the first has already been taught earlier, and the second comes in only for incidental treatment in the chapter That is why, T C suggests, they are not included in the very brief outline of the chapter here given by 8d Ramanuja.  
+697 Sri Sankara interpreta' param' as dealing with the Supreme Being. T. C. points out that what is taught is an expansion of earlier teaching. 80 in one sense it is different, while in another it is a repetition of what has already been taught  
+608. Sadharmya' is rendered by Sri Sankara as identity and not as com- munity of characteristics He says that the Gits does not anywhere countenance any difference between the kpetraga and Ivars.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord emphasizes as in text 13.26, that whatever aggregation of beings are born through union of Purusha and Prakriti are brought out by Lord Himself and He elucidates how the gunas of Prakriti give rise to bondage (2).
 </details>
 </details>
 </details>

@@ -133,6 +133,32 @@ Having spoken thus, Hari, who is the maternal uncle of Arjuna and is the who is 
 
 इदु तम्म रूपवे ऎंबुदरल्लि ई पंदेहविल्लवु. एकॆंदरॆ “ मम देहे गुडाकेश ” (११.७ ऎंदु इरुवदरिंद बेरे देहवन्नु प्रदर्शिसिदरु ऎंब वादवु दूरीकृतवायितु आ रूपवन्नु कुरित संबोधनॆगळल्लि “धृति॰ न विं दामि शमंच वि” (गी ११-२४) ऎंदू, “भासस्तवोग्रा प्रतपंति विष्ण” (गी ११३०) ऎंदू इरुवदरिंद विष्णु रूपवॆंबुदु सुव्यक्तवु हृषि केश, हरि इत्यादि प्रयोगगळू इरुवदरिंद उमापतिय रूपवॆंबुदु पूरापर विरोधगळन्नु परिगणिसदॆ मनस्सु बंदहागॆ हेळुव मातागुत्तदॆ. तन्न रूपवन्नॆ तोरिसु ऎंदु प्रार्थिसिदरॆ, इतर रूपवन्नु तोरिसिदरु ऎंदु हेळिदरॆ, भक्तनु केळुवदॊंदु, स्वामियु तोरुवुदे ऒ॰दु, हीगॆ अनन्वय प्राप्तवागुवदरि॰द, सश्वेश्वरनिगॆ भक्त पराधीननु ऎंब बिरुदु सल्लदेहोगुत्तदॆ. अश्वमेधिक पत्वदल्लि वासुदेवोद संवाददल्लि, “ अभिजानामि जगतः कारं त्वां जनार्दन द्रष्टु मिच्छामि ते रूपं वैष्णवं तन्नि दर्शय” वैशंपा यनः - ई ततः स तस्यॆप्रीतात्मा दर्शयामास तद्वपुः । शाश्वतं वैष्णवं धीर्मा ददृशे यद्धनंजयः” तोरिसिद रूपवु अर्जुननिगॆ तोरिसिद तन्न वैष्णवरूपवे ऎंदु स्पुटवागि हेळल्पट्टिरुवदरिंद, शैवरूपवॆंबुदु ईश्वर शब्ददिंदुंटाद श॰कॆयु, परमात्मनाद श्रीमन्नारायणनिगॆ परमेश्वर शब्दवु आतनल्ले मख्य वृत्तियुळ्ळदुदु, एकॆंदरॆ ईश्वरत्वक्कॆ बेकाद व्यापन, भरण, नियमन, अधिकारादि समस्त धरगळू श्रीमन्नारायणनल्लि मुख्यार्थवुळ्ळवु गळागि नारायण शब्दार्थदल्लि तोरिबरुत्तवॆ. ई ईश्वरो विक्रमाध” ऎंदु सहस्रनामदल्लि ईश्वरनामवु मुख्यार्थवुळ्ळद्दागि हेळल्पट्टिरुत्तदॆ. रुद्रनल्लि ईश्वरशब्दवु लाक्षणिकार्थवुळ्ळद्दु. * पति॰ विश्व स्यात्मश्वर शिवम च्युतम् ” ऎंबल्लू ईश्वरशब्दवु नारायणनल्ले मुख्यवृत्तियुळ्ळद्दागिरुत्तदॆ. हागॆये मुंदॆ ई ग्रंथदल्ले “ योलोकत्रयमाविश्य बिभरव्यय ईश्वरः । यस्मात् कर मतोहं अक्षरादपिचोत्तमः । अतोस्मि लोके वेदेच प्रथि : पुरुषोत्तमः ” गी. १५-१७) ईश्वर शब्ददिंद श्री कृष्णनाद ताने हेळल्पट्ट नॆंदु हेळिकॊंडिरुत्तारॆ अनेक इतिहासादिगळल्लि शिवनु विष्णुविन विभूतियॆंदे हेळल्पट्टिरुत्तदॆ. “रुद्रः कालांतकाद्याक्ष समस्ता शैव जंतवः । चतुर्धा प्रळयाय्कॆते जनार्दन विभूतयु ” ऎंदु विष्णु पुराणदल्लि श्री पराशररिंद हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+SANJAYA SAID
+
+9 Having spoken thus, O King, Sri Krsna (Har), the master of great qualities, then showed to Arjuna (Pärtha) the supreme sovereign form:
+
+Having spoken thus, the Lord (Hari) who is the master of great qualities, that is, the master of highly wonderful qualities with which He 19 associated, who is Narayana, the Supreme Brahman, who was the son of Arjuna's maternal urcle and who was engaged in working as a charioteer, showed that supreme sovereign form.540 which 18
+
+exclusively His own, on which is dependent the varied and manifold universe in all its entirety and which is as the ruler of the universe, to Arjuna (Partha), the son of Prtha, His paternal aunt 541
+
+And this form was like this
+
+**Notes:**  
+541 Arjuna's mother, Prtha, was the sister of Sri Krepa's father, Vasudeva See M B (1.68 129)  
+542. The form is full of wonders because the categories of the universe are all wonders and are dependent on Him (T C).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sanjaya said: But surely you cannot see Me with your present eyes. Therefore I grant you divine cyes. Behold My divine power of Yoga.
+
+also many divine garlands and clothes and many divine scents like sandal paste smeared over His body; all wondrous, infinite, brilliant and on all sides.
+
+Having thus spoken, Hari, the great Lord of Yoga, Arjuna's maternal uncle's son, the Lord of supremely wonderful attributes, the Supreme Brahman showed the Lordly form to Partha, the son of his father's sister, prithadevi ; the form so unique and forming the base of the entire Universe at once beautiful and overlording everything (9).
+</details>
 </details>
 
 तच् चेदृशम् --

@@ -95,6 +95,16 @@ www.sadgopan.org
 
 देव- ऎंबुदक्कॆ राजा ऎंदु पाठांतरविरुत्तदॆ; ऎल्लर मनस्सिगू रंजकना गिरुवनु, अथवा राजनहागॆ दुष्टरन्नु शिक्षिसुवनु ऎंबर्थवु. इवे मॊदलाद प्रमा णगळुंटु. अतः- हीगॆ प्रमाण वाक्यगळिरुवदरिंद, मत्त एव - नन्न दशॆयि॰ दले, एवकारदिंद नानल्लदॆ इन्यारू कारणभूतरागुवदिल्लवु, ससांस्कृति र्जॆयते - समस्तरिगू पूरानुभवद स्मरणॆयु उंटागुत्तदॆ, स्मृति ऎंदरॆ पूरानुभूत विषयं अनुभवसंस्कार मात्र जं ज्ञानम् - मॊदलु अनुभविसिदर विषयवागियू मत्तु आ अनुभव संस्कार मात्रदिंदले उत्पन्न वाद ज्ञानवु, इदू हिंदॆ बाहेंद्रियगळ मूलक प्रत्यक्षीकरिसिदुदन्ने मन स्सिनमूलक ज्ञापिसिकॊळ्ळोण ; ईग बा॰द्रियगळ मूलक प्रत्यक्षीकरिसुव ज्ञानवन्नु व्यावरिसि हेळुवदक्कागि “मात्र” पदवु, कन्याकुमारिगॆ होदाग (2) D.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 And I am well established in the hearts of all From Me (come) memory, knowledge and their loss also I alone am to be known from all the Vedas. I bring into being the results of (the rituals of) the Vedas, and I alone am the knower of the Vedas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It is I who am seated in the hearts of all ; it is I who am the source of memory, knowledge and forgetfulness. Instead I alone am to be known from all the Vedas. I am the compiler of Vedanta and I am the knower of Vedas.
+</details>
 </details>
 
 तयोः सोम-वैश्वानरयोः **सर्वस्य** भूत-जातस्य **च** सकल-प्रवृत्ति-निवृत्ति-मूल-ज्ञानोदय-देशे हृदि  
@@ -129,6 +139,18 @@ www.sadgopan.org
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु- तयो सोम वैश्वानरॆयो . आ ऎरडु चंद्राग्निगळ मत्तु सस्य चभूतजातस्य-हागॆये ऎल्ला प्राणि समूहदसकलप्रवृत्तिगळिगू, प्रवृत्तिगळिंद निवृत्तिगू, मूल - कारणभूतवाद, ज्ञानोदयदेशे - ज्ञानोत्पत्तियुंटागुव प्रदेशवाद, हृदि हृदयदल्लि, सत्वं - आ ऎल्ला प्राणिसमूहवन्नू, मत्सन - नन्न, सल्प मात्रदिंदले, नियर्च्छ - नियमिसुववनागि, आज्ञापिसुववनागि अहं - नानु, आत्मतया - आत्मावागि सन्निविष्टः - इरुत्तेनॆ. सोमवैश्वानररु ई श्लोकदल्लि हेळल्पडदिद्दरू, तयो सोमवैश्वानरयोः ऎंब व्याख्यानद सामंजस्यवु हेगॆ ? ऎ॰दरॆ, सरस्यच ऎंबल्लिरुव च कारवु हिंदॆ हेळिदवुगळ सापेक्षवन्नु समुच्चयार्थ दिंद प्रदर्शिसुवदरिंद हागॆ भाष्यवु. सत्व सच ऎंबुदक्कॆ सत्व स भूतजातस्य ऎंब व्याख्यानवु हेगॆ? ऎंदरॆ, स्मृतिर्ज्ञानन पोहनंच ऎंदु हेळिरुवद रिंदलू हृदि ऎंब प्रयोगदिंद, आसमस्तक्कॆल्ला हृदयविरबेकॆंदु एर्पडु वदरिंदलू, सत्वभूतजातस्यच ऎंब व्याख्यानवु. संप्रति पन्नवु. सकल प्रवृत्ति निवृत्तिगू मूलवादुदु ज्ञानवॆंदु हेळिदुदरिंद, सकलप्रवृत्ति निवृत्तिगळू कूड मत्तॆ ऎंदे हेळल्पट्टितॆंदु भाविसबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Exercising control over everything by My will, I am well established as the Self in the hearts-that is, in the region where arises the knowledge which is at the root of all activity and cessation from activity of the entire host of embodied beings, as of these two, the moon and the fire of digestion.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+My will controls everything and I am the self in the hearts where the knowledge springs.
+
+I am also the root of all activity and inactivity in all entities, the juicy Soma and fire of digestion.
 </details>
 </details>
 
@@ -173,6 +195,22 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 
 मूरु कडॆय समुद्रवू इद्दु दन्नू ज्ञापिसिकॊंडु अदु ऎदुरिगॆ इद्द हागॆ भावनॆयु स्मृतियु, हागॆये लक्षणजोलादल्ल, हरिद्वारदल्ल, काशियल्ल नोडिद गंगानदिय रम्यतॆयन्नु अनुभविसोणवु स्मृतियु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Accordingly, the scriptures declare in the following and other similar passages "He who has entered within, 18 the ruler of all things that are born, and is the Self of all" (Tartt Ar III. 21), 'He who, dwelling in the earth....He who, dwelling in the self, 18 within the self... who controls (the self from within)" (Madh Brk. Up III. 7. 3, 22); "The end pointing downwards, the heart 18 in the form of the calyx of a lotus" (M. När. XI. 7); and "Now (there is) that
+
+BAMANUJA-BHASHTA
+
+small lotus-like home (i.e., the heart) which is in this city of the Brahmon (i.e., the body)" (Chhand Up VIII. 1. 1).79
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The shruthis say "The Ruler and self of all (Tait.
+
+Ar : 3.11); He dwelling in the earth......... in the self controls the earth (Br. Up. Madh. 3.7.3.22): Vishnu Purana says (1.7.20) 'Vishnu is the ruler of and permeates the whole Universe'.
+</details>
 </details>
 
 स्मृतयश् च --
@@ -195,6 +233,18 @@ The Smrtis also declare thus: 'Visnu is the ruler of the whole universe, who per
 आदुदरिंद संमत्सन नियर्च्छ ऎंब प्रयोगवु हीगॆ मप्पन नियर्च्छ ऎंदरॆ ई जीवात्मन प्रयत्न वेनू बेकिल्लवो ऎंब शाविनल्लि परात्तु तच्चु तेति, कृतप्रयत्ना पेक्षस्तु विहित प्रतिषिद्ध वैयर्थ्या दिभ्यः (शा, २, ३ ४१) ऎंब ऎरडु सूत्रगळिंद समाधानवु दॊरॆ युत्तदॆ. इदु हिंदॆये उपपादितवु. सकल भूतजातक्कू आतनु अंतरात्मा
 
 उंटॆंदु तोरिसुवदक्कागि मु॰दॆ उदाहरिसु तारॆ. तथा हु श्रुतयः- हागॆये ई मुंदिन श्रुतिगळु हेळुत्तवॆ. १) अन्न प्रविष्ट शास्ता जनानां साता” इदक्कॆ व्याख्यानवन्नु हिंदॆ १३नॆय अध्या यद ऎरडनॆय श्लोकदल्लि काणबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+There are also the following and other Smrts passages: "Vispu is the ruler of the entire universe, He who is the universe" (V.P I. 17. 20): "Him who is the ruler of all, who is infinitely small among those who are infinitely small" (Manu XII. 122) 700 and
+
+"The controller, the punishing judge, the king, He who is within your heart" (Ibad, VII. 92) 761
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Manu Smrithi says 'He is the controller.............seated in your heart.
 </details>
 </details>
 
@@ -234,6 +284,16 @@ seen in other darshanas are all included in these only.
 
 स्मृतिय ज्ञानवे आयितु; पुनः ज्ञानशब्दविरुवदरिंद गोबलिवर्दन्यायद प्रकार स्मृतिरूपज्ञान मात्र बिट्टु मिक्क ऎल्ला विध ज्ञानवू हेळल्पट्टितॆंदु तिळिसु तारॆ.-ज्ञानवॆंदरॆ, इंद्रिय लिण्णागमगजोवस्तु निश्चयः - ज्ञानें द्रियगळ मूलकवागियू ऎंदरॆ प्रत्यक्षदिंदलू, लिङ्गवॆंदरॆ हेळुवु, आदुद रिंद अनुमानदिंदलू, आगम ऎंदरॆ शास्त्र, शास्त्रदिंदलू मत्तु योग दिंदलू हीगॆ नाल्कु विधवागि, वस्तु निश्चयः-वस्तुवन्नु निश्चयिसोणवु, ज्ञान वॆंदॆनिसुत्तदॆ ; सोपि-अदू कूड, मत्तः - नन्न मूलकवागिये उंटागु इदॆ; अपोहनं च, अपोहनवॆंदरॆ हिंदॆ हेळिद ज्ञाननिवृत्तिः - अ॰तह ज्ञान उंटागदिरोणवु, अथवा अपोहनवॆंदरॆ ऊहनवु, ऊहॆयु ; ऊहोनाम - ऊहवॆंदरॆ, प्रमाणमित्थं प्रवर्तितु मर्हतीति - प्रमा णवु हीगीगॆ प्रवृत्तिसलु औचित्यवन्नुंटु माड इदॆयादुदरिंद प्रमाण प्रव त्यर्हता विषयम् - प्रमाणदिंद प्रवृत्तिगॆ अर्हतॆयन्नुंटु माडोणवे ऊहॆयॆनिसुत्तदॆ, अदादरो साव: ग्रादि निरूपणं – सामग्रिये
 - मॊदलादवुगळिंद निरूपिसल्पडुवदर मूलक उंटाद, प्रमाणानुग्राहक ज्ञानम् - प्रमाणवु सरिये ऎंदु ऒप्पिकॊळ्ळुव ज्ञानवु, पुत्रकामेष्टि यज्ञ वन्नु माडिदरॆ मक्कळुंटागुत्तदॆ ऎंदु फलवु विहितवागिदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+On account of this (se, because of the Lord being the Self in the heart), the memory of all springs from Me alone Memory 18 knowledge which arises from experience and the impressions thereof, and which has for its contents what has been experienced formerly Knowledge is the positive conclusion about a thing with the help of the senses, inference, the scriptures and the practice of concentrated meditation This also is from Me So too is apohana 'Apohana' means the removal of knowledge 'Apohana' may also mean 'uhana' 'Ohana' 18 'üha' (or 'reason- ing'). Oha is indeed that knowledge which helps the means of know- ledge, which arises from the definition of the collection of causes and other such things, and which relates to the conditions suitable for
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The 'smritihi' and 'Jnaanam' emanate from Me, that is, 'Memory' is the knowledge flowing past and its subtle experiences; and ('jnaana") "knowledge is knowing a thing through senses, inference, shruthis and Yoga (meditation).
 </details>
 </details>
 
@@ -312,6 +372,11 @@ l the Vedas.
 सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – The reason why हृदि सन्निविष्टः is told is explained thus. That is the place where knowledge which is the source of all functions originates. www.sadgopan.org
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Equally cessation of knowledge (Apohana) and conjecture (Ooha) are also from Me - 'Ooha' is an aid to 'Pramaana', which is actual means of knowledge w.r.t a particular subject in from
+</details>
 </details>
 
 **वेदैश् च सर्वैर् अहम् एव वेद्यः।**  
@@ -375,6 +440,20 @@ www.sadgopan.org
 ईगिन कोशगळल्लि “शास्ताविष्णु रशेषस्य जगतो यो हृदि स्थितः” ऎंदु इरुत्तदॆ.
 
 “नारायणं महाज्ञॆयम्” “वचसां वाच्य मुत्त मम ई प्रमाणगळु इल्लि अनुसंधेयगळु. सर्व शरीर तत्व सर्वात्म क गळिंद वेददल्लि हेळल्पट्ट ऎल्ला देवतॆगळू सामानाधिकरण्यदिंद परम पुरुषनाद नारायणनन्ने बोधिसुवदरिंद आतनेमहाज्ञॆयवु. आदुदरिंद सर्वशब्द वाच्यत्ववू उंटॆंबुदु “वचसां वाच्य मुत्तम” ऎंबुदु बोधिसुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I alone am to be known from all the Vedas. Because of this namely, that by reason of My being the Internal Ruler of Agni, the moon, Vayu, the sun, Indra and other gods they have Me for their Self, hence even when they (the Vedas) are devoted to teaching about them (se., the gods), I alone am to be known from all the Vedas- just as the individual self alone is to be known from words like 'gods', 'men' etc
+
+The
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+hand.
+
+'Vedaisccha sarvairahameva vedyaha' means all those Gods viz Agni, Surya, Vaayu, Sun, Indra and others propitiated in sacrifices have Me as the Inner Ruler and I alone am the grantor of the fruition (of sacrifices) stated in the Vedas.
 </details>
 </details>
 
@@ -465,6 +544,34 @@ www.sadgopan.org
 
 भक्तनु, यावयाव नन्न शरीरवाद इंद्र वरुणादि देवतॆगळन्नू श्रद्धॆयिंद पूजिसलु अपेक्षिसुवनो, अंतवरिगू कूड कृपॆयन्ने माडबेकॆंब निष्कर्षॆ युळ्ळ नानु, आ अन्यदेवता भक्तनिगू कूड स्थिरवागि श्रद्धॆयुंटागुवहागॆ नाने माडुवॆनु” इत्यारभ्य - ऎंदारंभिसि, लभतेच इत्यादि - अंतह अन्य देवतॆयन्नु निश्चलभक्तियिंद आराधिसुव हागॆ माडु ववनू नाने, आतनु याव इष्टार्थगळन्नु कोरुवनो अंतवुगळन्नु आतनु नन्निंदले हॊंदुवन” ऎंदू, मत्तु अहंच सत्वयज्ञानां इत्यादि इंद्रादिगळन्नुद्देशिसि माडुव सर्वयज्ञगळल्लि हविस्सन्नु भुजिसुवनागि आराध्यनु नाने, अवुगळु साज्यवागि नडॆदु वीर्यवत्तागि फलप्रदवागुवहागॆ माडि फलवन्नु कॊडुववनू सह नाने यष्टे” ऎंदू सह हेळल्पट्टिरुत्तदॆ. वेदान कृत् ऎंबल्लि वेदानवॆंदरॆ उपनिषत्तु ऎंदु अर्थमाडिदरॆ अर्थवे आगुवदिल्लवादुदरिंद, इतररु माडि रुव अर्थगळु सरिहोगुवदिल्लवु ; आगलि अ॰त शब्दक्कॆ फलवॆंबर्थ वुंटो ? ऎंदरॆ अंतोजघन्यं चरमं ऎंदु निघंटु इरुवदरिंद मॊदलु कर्मवू कॊनॆगॆ फलवू हेळुवदरि॰द फलवॆंदु अर्थ माडबहुदु. उपनिषत्तुगळल्लि मॊदलु उपायवू कॊनॆयल्लि फलवू हेळल्पडुवदरिंदले वेदांतवॆनिसुत्तदॆ. अथवा उत्तरममांसॆयल्लि मुख्यवागि फलवू हेळल्पट्टु, वेदांतवागि ब्रह्म सूत्रदल्लि चरमाध्यायवे फलभागवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I bring into being the results of the Vedas 74 Vedanta' means the and, that is, the results, of Vedic texts (ie, of the rituals prescribed in them), like "Offer sacrifices to Indra " und "Offer sacrifices to Varupa "745 For all Vedas culminate in the (prescribed) results He who brings into being the end is the maker of the results meaning 18 "I alone am the giver of the results spoken about in the Vedas. This has been already taught in the passage commencing from, "Whichever devotee desires to worship with faith whatever manifestation (of Mine)", and (stating), "And thence obtains the objects of his desire, they are in fact bestowed by Me alone' (VII 22) and also "Indeed, I am the enjoyer and (am) also the lord, in fact, of all sacrifices" (IX 34)
+
+""
+
+I alone am the knower of the Vedas That 18, the knower of the Vedas 18 also none other than Myself I alone know the Vedas as speaking about Me in this manner What is sought to be conveyed is that he who expresses the meaning of the Vedas in a different manner from this is not a knower of the Vedas
+
+Hence, hear from Me alone the truth that constitutes the essence of all the Vedas
+
+**Notes:**  
+759 The purport of the quoted texts is to describe the Lord as having entered into all things and being their Self in order to exercise control over them (T C). The M Nar, passage goes on to declare that the Supreme Self is seated in a flame of fire in the cavity of the heart and thereby sustains and controls all the soti- vities of life In the Chand Up, we read immediately afterwards that inside the lotus-like house there is the daharakă ia or the 'little ether This is then described as the Self who is devoid of sin, free from old age, death, sorrow, hunger, and thirst, whose desires become true and whose will is unfailingly realised  
+760. The second line of the verse runs thus "whose lustre is golden, who is to be known by the mind in a state of sleeplike trance (without the aid of the five senses), let Him be known to you as the Supreme Person".  
+761. The stanza continues "if you have no quarrel with Him, you need not go to Kurukestra or the Ganga (to get rid of your sins)". Varvasvata has been taken to refer to the Lord in His aspect as the punishing judge Bri Ramanuja reads råjå (rendered as king '), but the text of Monu generally reads' devo'.  
+762. According to Sri Sankara, the virtuous, on account of their good deeds, are blessed with knowledge and memory The wicked, through their sins, suffer from the loss of these.  
+763. The word, pramana', appears to be used in two senses in this sentence au correct knowledge and as the instrument of knowledge' TC explains tha' as reasoning helpful to accurate knowledge (pramana jana), which 1 meant by the word, nana' This is thus illustrated it is about the fitness of accurate knowledge of form as in this way, that accurate visual knowledge in fit to arise in respect of the possessor of form, form, their fitness to be found together in the same place and other such matters connected with the eye (as an instrument of knowledge)  
+764. Vedantakrt, according to Sri Sankara, means the maker of the tradition in regard to the teaching of Vedants, while Sri Madhva suggests that the reference is to Vyasa  
+765. These texts might have been quoted from Sat Br (V 1 6, II 3. 37) T. C. explains that they refer to all texts prescribing sacrifices to Indra and Varuna, such as Tastt. Sam (II. 5 4 1, II 3. 12).  
+766 Sri Sankara understands two kinds of entities by the two purupas. One consists of all beings and is hence destructible The other is the maya-saksi of the Lord which is eternal. This is described as the blastha purupa, because it is unchangeable, or because it is full of deceptive powers of illusion. Sri Madhva understands by the kpara purupe all embodied souls and by the akpara purupe matter or prakrti, that is, Laksmi. THE BEAGAVAD GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Fruition also signifies Vedanta, the end of Vedas.
+
+Previous texts 7.21- 22 and 9.24 also have declared this: 'Whatever celestial form a devotee seeks to worship with faith........ from that faith he obtains without doubt his enjoyments as ordained by Me; and I am the enjoyer and also the Lord of all sacrifices'.
+</details>
 </details>
 
 **वेदविद् एव चाहं** वेदविच् चाहम् एव;  
@@ -499,6 +606,11 @@ How can वेदविच्च अहमेव be justified as it is said य�
 आतनिगॆ अनुकूलवागिये नडॆयुवदरिंद पापभयविरुवदिल्लवु. आग पाप परिहारक्कागि गंगा कुरुक्षेत्र इवुगळ यात्रॆयन्नु माडबेकादुदिल्लवॆंब भाववु.
 
 वेद विदेवचाहं ऎंदरॆवेदविचा हमेव-वेदद सारभूत अर्थगळन्नु ग्रहिसिदवनू नाने, ऎंदरॆ एवं मदभिदायिनं वेद मह मेव वेद - हीगॆ ऎल्ला वेदवू नन्नन्ने बोधिसुत्तवॆ ऎंब अंशवन्नु नाने तिळिदिरुवॆनु, इतोन्यथा - इदक्कॆ व्यत्यस्तवागि, यो वेदार्थं ते - यावनु वेदा र्थवन्नु हेळुत्तानो, न स वेदविदत्यभिप्रायः - अवनु वेदवन्नु तिळिदव नल्लवु ऎंबभिप्रायवु. हीगॆ वेद विदेव चाहम् ऎंदु हेळिरुवदरिंद, ईग तानु उपदेशिसुत्तिरुव चित्तिगू अचित्तिगू इरुव परस्पर वैलक्षण्यवू ई चिदचित्तुगळिगू ईश्वरनिगू मुंदॆ हेळुव वैलक्षण्यवू, इदॆल्ला वेदगळल्लिरुव सारभूतवाद अर्थगळ उपदेशवु. इंतह उपदेशक्कॆ ननगिंत अर्हरादवरु निनगॆ सिक्कलाररॆंबुदू सूचितवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Vedavideva chaaham' means that I know the quintessence of Vedas which speak about Me and whoever does not realise this, knows not the Vedas (15).
 </details>
 </details>
 

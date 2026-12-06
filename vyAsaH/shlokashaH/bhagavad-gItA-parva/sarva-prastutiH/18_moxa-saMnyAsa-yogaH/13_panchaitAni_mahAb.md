@@ -205,6 +205,24 @@ Paramapurusha, one has to always contemplate on the idea that everything till th
 
 सखाया समानवृक्षं परिषस्वजाते, तयोरन्यः पिप्पलं स्वाति, अन श्नन्न न्यूअभिचाकसीति ” (5000. 2.0.0) * ऋतं पिबन् सुकृतस्य लोके गुहां प्रविष्टो परमॆ परार्थ् । छायातप् ब्रह्मविदो वदन्ति पञाग्निये येच त्रिणाचिकेताः ” (कठ. ३, १) इत्यादि श्रुति गळु हेळल्पट्टवु. बृहदारण्यवाक्यद अर्थवु स्पष्टवु ; कठश्रुतिवाक्यद तात्सर वेनॆंदरॆ-कर फल लीलारसगळन्नु अनुभविसुत्तिरुव सुकृतसाध्यवाद ई लोक दल्लि शरीरद हृदय कुहरदल्लि इरुववरागिरुव, छायातपवॆंदरॆ कत्तलॆ बिसिलिन रूपदल्लिरुव ऎंदरॆ प्रकृतियिंद ज्ञानरोहितॆयन्नु हॊंदि, ज्ञाज्ञ ऎंदु हेळल्पट्टिरुव हागॆ, अज्ञनाद मत्तु सज्ञनाद जीवात्म परमात्मरू इब्बरू इद्दारॆंबुदु मुख्याभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Learn from Me, O mighty-armed (Arjuna), these five causen which are held in the reasoned conclusions (of the Vedas) to be responsible for producing all works
+
+Sankhya' is the reasoning faculty In the demonstrated con- clusions arising from the functioning of reasoning (sankhye kytänte, jou
+
+that is, in the conclusions arrived at after deliberation by an intelligence working, in harmony with the Vedas, on the nature of things as they are, these five causes are held to be responsible for the siddhi, that 18, the production of all works Learn them from Me That 18, ascertain them from Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Learn from Me, O Arjuna, according to saankhya - krithaantha the science of exact understanding of things for the accomplishment of all actions there are five causes for accomplishing actions.
+
+Saankhya and Saankhya-Krithaanthe respectively mean Buddhi and the resultant after deliberations by the Buddhi as per Vedhas on things as they are.
+
+'Nibhodamay'-Learn the five causes for actions from Me.
+</details>
 </details>
 
 वैदिकी हि बुद्धिः  
@@ -259,6 +277,25 @@ They do not accept kartrutva to Jivatman etc. So sankhya darshana is opposed to 
 ई श्लोकद सांख्यकृतानॆ ऎंबुदक्कॆ सांख्यर सिद्धानदल्लि ऎंब अर्थवागुवदिल्लवु, एकॆंदरॆ अवरु परमेश्वरनु उंटॆंदु अकरिसुवदिल्लवु; अदू अल्लदॆ अवरु करणगळिगिंत बेरॆयागि ऒब्ब काविन व्यापारवॆंदू हेळुवदिल्लवु ; हीगॆ अवर अभिप्रायवु. इन्नू इतर अनन्वयगळिगॆ कारणवागुवदरिंद सांख्यिकृताने ऎंदरॆ रूढियल्लि सांख्यर सिद्दांतवॆंदर्थवादरू, असामंजस्यदिंद आ अर्थवन्नु त्यागमाडि, योगरीत्या सांख्यवॆंदरॆ बुद्धि ऎंदर्थमाडि, सांकृताने ऎंबुदक्कॆ यथावस्थितवाद वेदज्ञानदिंदुंटाद निर्णयदल्लि ऎंदु भाष्यवन्नु बरॆदिरु त्तारॆ. हीगॆ अर्थ माडलु, हिंदॆ सांख्य शब्दक्कॆ हागॆ अर्थमाडिरुव प्रयो गवन्नु ज्ञानयोगेन सांख्यानां ऎंबल्लि काणबहुदु. श्रीमच्छंकरा चारैरवरु सांख्यॆ ऎंबुदक्कॆ व्युत्पत्ति मूलक नावु अर्थमाडिरुव हागॆ वेदांतवॆंदे अर्थमाडिदरु; आदरॆ कृतान्न शब्दक्कॆ नावु हेळुव हागॆ सिद्धानवॆंदु अर्थमाडदॆ, कृतमिति कर उच्चते, तस्य अन्तः-परिसमाप्ति यत्र सः कृतास्त्र, कांतः ” ऎंदरॆ यावाग ज्ञानप्राप्तियायितो आग करगळिगॆ अंतः, करमाडुव आवश्यकविल्लवॆंब भाववन्नू तोरडिसिरुत्तारॆ. ई अभिप्रायवु सरियल्लवागि तोरुत्तदॆ. एकॆंदरॆ (१) ई ग्रंथदल्ले हिंदॆये * यज्ञदानतपःकर नत्याज्यं का‌मेवतत् '; - अवुगळ त्यागवॆंदरॆ स्वरूपत्यागवल्लवु, अवुगळल्लि करॆ, ममता, फलत्यागगळॆंदु निश्चय श्रुणुमे ऎंदु स्पष्टवागि हेळिरुवाग करवन्नु बिडबहुदॆंब अभिप्रायक्कॆ अवकाशवे इल्लवु. (२) उपनिषत्तुगळू सूत्रवू सह करगळन्नु माडिये तीरबेकॆंदु आ कुत्वन्ने वेहकाणि ” इत्यादि प्रमाणगळल्लि सुस्पष्टवागि हेळल्पट्टिरुत्तदॆ. इन्नु कॆलवरु ई सांख्यिकृताने ऎंबुदक्कॆ कपिलावतारि यागि तन्न तायिगॆ उपदेशिसिद सिद्दानवॆरिदु अर्थमाडिरुत्तारॆ. इदु भाग वत तृतीयाध्यायदल्लि हेळल्पट्टिरुत्तदॆ. इदू वेदांतार्थवे आदुदरिंद ई अर्थवू नमगू इष्टवे. यौगिकवागि वेदानदल्लि निर्णयिसल्पट्ट सिद्दान दल्लि ऎंदर्थमाडुवुदे सरियागि तोरुत्तदॆ. इल्लि सत्व करणां सिद्धये ऎंबुदक्कॆ समस्त करगळ उत्पत्तियल्लि ऎंदु अर्थमाडिरुवदु, यावाग उत्पत्ति यायितो अदु समाप्तियागि फलदायिकावस्थॆयवरॆगू उत्पत्ति शब्ददिंद विवक्षितवॆंदु भाविसतक्कद्दु. आदरॆ उत्पत्ति शब्द प्रयोगवु एतक्कॆ ऎंदरॆ मुंदॆ १५नॆय श्लोकदल्लि इरुव प्रारभते नरः ऎंब प्रयोगवन्ननुसरिसि हागॆ
 
 अधिष्टानं तथा करा करणंच पृथा धम् । विविधाच पृथक्षेष्टा दैवंच् नात्र पमव‌ शरीर वाल्मनोभि र्य तर प्रारभते नरः । न्यांवा विपरीतंवा हतैते तस्य हेतवः प्रयोगवु. (श्री आनंदतीर्थियरू श्री जयतीर्थमुनिगळू सह ज्ञा ज्ञान सिद्धानवॆंदर्थमाडि उपनिषत्तिन निर्णयवॆंदे अर्थमाडिरुत्तारॆ. आदुद रिंद जीवात्मन मूलक नडॆयुव सत्व करगळू ऐदु कारणगळुळ्ळवॆंदु हेळ ल्पट्टितु. अवु यावुवॆंबुदन्नु मुंदिन श्लोकदल्लि उपपादिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+An intelligence working in harmony with the Vedas, concludes indeed that the Supreme Self, who has for His instruments the body, the senses, the life-sustaining forces and the individual self, is alone the agent of all actions, as declared in the following and other Srut texts "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, who rules the self from within, He is your Self, the Inner Ruler immortal (Madh Brh Up III 7 22), and "He who has entered within, is the ruler of all things that are born and is the Self of all" (Tasti Ar III 21)
+
+He (Sri Krapa) now mentions here that (conclusion of the Sruts texts)
+
+**Notes:**  
+865. According to Sri Sankara, adhasthanam is the body, karanam standa for the ten senses with manas and buddhs, the agent is the individual self, the activities of the vital airs are the cheath, and the sun god and other divinities who help the senses like that of vixion are meant by daran Sri Madhva says that the agent is Visnu or the soul dependent on Him 'Cheatah' standa for the activities of hands, etc Dasar is destiny if Visnu in the agent and Visnu if the individual self is the agent
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The vaidhika - buddhi decides that the Supreme self alone is the 'agent' working though the body/senses/praana / individual self.
+
+Brih.
+
+Up (Madh. 3.7.22) 'He dwelling in the self / rules the self from within the Inner Ruler, immortal' and Taitt. Aaranyaka (3.11.3) 'He is the Ruler of all creatures and the self of all' (13).
 </details>
 </details>
 </details>

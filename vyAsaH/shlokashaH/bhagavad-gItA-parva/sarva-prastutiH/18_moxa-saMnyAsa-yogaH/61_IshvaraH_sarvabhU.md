@@ -94,6 +94,22 @@ Lord Vasudeva, who is the ruler over all, lives in 'the heart of all beings,' i.
 
 ईश्वरः ऎंदरॆ सस्विनियमन शीलः वासुदेवः - समस्त चराचरवनु नियमिसुव स्वभाववुळ्ळ वसुदेव पुत्रनाद श्री कृष्णनु, वासुदेव शब्द स्वारस्यदिंद मुक्तरिगॆ दिव्य वैकुंठदल्लि यावागलू सेवॆयन्नीयुत्तिरुव पर वासुदेवनॆंदू अर्थवागबहुदु; अथवा व्युत्पत्तियमूलक वासुदेव शब्ददल्लि सत्वव्याप्तियु तोरिबरुवदरिंद, ईश्वरनु ऎंदु सूचिसुवदक्कागि हागॆ भाष्यवु. सत्व त्रास् समस्तंच वसत्य त्रेति वैयतः ऎंब पुराणोक्तियु अनुसंधे यवु, सत्वभूतानांईश्वरः - सत्व प्राणिगळिगू अंतरात्मावागिरुवदरिंद अव रॆल्लरिगू प्रेरकनागि नियामकनागिरुव सत्येश्वरनु, हृद्देश ऎंदरॆ सकल प्रवृत्ति निवृत्ति मूलज्ञानोदय प्रदेश समस्त क्षेत्रज्ञर सकल प्रवृत्ति निवृत्तिगळिगू कारणभूत इद ज्ञानवुंटागुव प्रदेशदल्लि, तिष्ठति - इरुत्तानॆ. एनु, उदासीननागि, स्तब्दनागि एनन्नू माडदॆ सुम्मनॆ इरुत्तानॆयो?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+61 The Lord dwells, O Arjuna, in the region of heart of all embodied creatures, revolving all embodied oreatures, mounted on the machine (of the body) by means of the prakyts
+
+The Lord, Vasudeva, who is engaged in ruling over all, dwells in the region of the heart, in the region where arises knowledge on which depend all action and cessation from action Doing what
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, the Supreme Lord abides in the heart of all creatures causing them to revolve mounted on a wheel as it were, by His illusive power.
+
+All creatures are ordained by Me to go along with their Prakriti acquired through past Karmas.
+
+Listen about it - 'Ishvarah' meaning Vaasudeva, the ruler of all, abiding in the heart, from where arises knowledge being the root of all secular / spiritual activities.
+</details>
 </details>
 
 कथं किं कुर्वंस् तिष्ठति?
@@ -167,6 +183,28 @@ He exists enabling, by His Maya (power), 'all beings who are mounted, as it were
 
 मूलदल्लि हृदेश तिष्ठति भ्रामर्य सत्वभूतानि ऎंदिरुवदरिंद ऎंदिगू सत्येश्वरनु उदासीननागि इरुवदिल्लवु. हिंदॆ “वर एवच करणि” गी, ३-२२) ऎंबल्लि हेळिरुवहागॆ, प्रतियॊब्ब क्षेत्रज्ञन करानुसार प्रेरणॆ यन्नु माडुव सत्वप्रेरिता ऎंदु हेळिकॊंडिरुत्तारॆ. इदल्लदॆ इतरगळाद लोक व्यापारगळुंटु. आदुदरिंदले चेतनन हृदेशवॆंताद्दॆंदरॆ सकल प्रवृत्ति निवृत्ति मूलज्ञानोदय प्रदेश ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. हेगॆ प्रेरणॆयु ? याव सलकरणॆय मूलकवागि ? ऎंदु प्रश्निसिकॊंडु, अदक्कॆ उत्तरवन्नु मायया ऎंदु हेळि आ माया शब्दवादरो मा यांतु प्रकृतिं विद्धि मायिनंतु महेश्वरम् ऎंब श्रुत्यन सार प्रकृतियाद क्षेत्रज्ञ शरीरवन्नु बोधिसुवदरिंद, आ शरीरवे ऒंदु रथरूप यवॆंदे यारूढानि मायया ऎंब प्रयोगवु- भ्रामर्य ऎंदु मूलदल्लिरुव शब्दवु “साजीवे सत्व संस्थॆ बृहन् र्त हंसो भ्राम्य ते ब्रह्मचक्र,” “पृथगात्मानं प्रेरितारंचमा जुष्यस्तत सेना मृतत्व मेति” (२, १-६) ऎंबुदन्नु ज्ञापिसुत्तदॆ. ई श्रुत्यर्थद उपपाद नॆये ई श्लोकवू मत्तु मुंदिन श्लोकवू, सत्वं आजीवे - जीवनक्कॆ हेतु भूतवाद, सत्व संस्थॆ-सत्व लयक्कू आधारभूतनाद, इल्लि लयवन्नु हेळिदुदु सलोक सृष्टि स्थितिगळिगू, सत्वचेतन सत्ता स्थिति नियमनादिगळिगू कारणभूतनाद ऎंबर्थवु; बृह बृहत्ताद, तर्स्मि ब्रह्मच - आ पर ब्रह्मवॆंब चक्रदल्लि सेरिकॊंडु, हंसः - हन्रि गच्छति ऎंब व्युत्पत्यनु सार संसारवॆंब काय्तारदल्लि गमन शीलनाद जीवनु, भ्रमति - सुत्तुवनु, करानु सारवागि ऎंब भाववु; हीगिरुवाग यावुदो ऒंदु सुकृतद मूलक पृथ गात्मानं प्रेरितारंच मत्या - जीवात्म परमात्म स्वरूपगळु बेरॆ बेरॆ ऎ॰दु तिळिदवनागि, तानु नियाम्यनु, तनगॆ प्रेरकनु सत्येश्वरनु, तानु दासनु श्रेष्ठनु सरेश्वरनु, स्वामियु शेषियु तानु शेषनु, तानु रक्षनु आतनु रक्षकनु हीगॆ बेरॆ बेरॆ ऎंदु तिळिदवनागि आतनन्नु उपासिसिदरॆ अथवा शरणु हॊ॰दिदरॆ ऎंब भाववु, ततः – आ कारणदिंद, तेनजुष्टः - आ परमात्मनिंद सेरिदवनागि ऎंदरॆ आतन सायुज्यवन्नु हॊंदिदवनागि, आमृतत्व मेति - शाश्वतपदवन्नु हॊंदुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The meaning is mounted on the
+
+by what means, does He stand? He is revolving all embodied creatur mounted on the machine, by means of the maya that He dwells, causing all embodied creatures, machine which has been made by Himself and none other, which s in the (evolved) condition of the body and the senses, and which is called the prakrt-to act according to the gunas by means of the māyā which is made up of the sattva and the other, and which is His own
+
+gunas
+
+Previously, indeed, this has been taught in And I am well established in the hearts of all From Me (come) memory, knowledge and their loss also " (XV 15), and also in "Everything proceeds from Me" (X 8) And there are also passages of the scriptures such as "He who dwelling in the self (Madh-Brh Up III 7 22)
+
+He (Sri Krsna) speaks about the means of escape from this māyā
+
+**Notes:**  
+920 Vide commentary under VII 14 for the meaning of mayi point that is made here in that the actions of embodied souls, associated with bodies made of the prakri are in the first instance determined by the guna of prakrts dominant for the time being in accordance with the visand and rues accruing from past karma The law of karma is regulated by God, and our power to act also comes ultimately from Him For the comparison of the body soul relationship to that between a machine and its motive force, see hath p (111 3) and Sret Up (16) they are free agent arana, the protector  
+930 Though men are prompted to act by the magi still, as they can overcome the magi by soeking the Lord as or the means (for overcoming the manya) through His protection So' saranagan' here means following what has been taught '
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"How and doing what does He exist ?" He exists by mounting as it were on the machine of Prakriti created by Him in the form of body, by His Maaya (power), all beings according to their Gunas, Satthva etc. Text 15.15 declared '.......
+</details>
 </details>
 
 पूर्वम् अप्य् एतद् उक्तम् --  
@@ -208,6 +246,15 @@ It was already expressed in 'And I am seated in the hearts of all. From Me are m
 ई यावु विचित्रवादुदु ; पूरैकरगळिगनुसार वागि अनुभववन्नु रक्षॆ शिक्षॆगळन्नुंटुमाडुवंताद्दु, सुखदुःखानुभवगळिगागि
 
 ई देहरूप यावु. तन्मूलकवागि शास्त्रबोधवन्नु ग्रहिसि आचारैर मूलक ज्ञानवन्नु संपादिसि उपायानुष्ठानवन्नु आचरिसि, बंधदिंद बिडिसिकॊळ्ळुव हागॆ रचिसल्पट्ट धक्षेत्रवु. इंतह देहसंपत्तिः विचित्रा-ऎंदु महर्षियिंद “विचित्रादेह स॰पत्तिः ईश्वराय निवेदितुम् ईश्वरनिंद कॊडल्पट्ट देहवु ; अदरॊंदिगॆ अदरल्लिरुव तानू ईश्वरनिगॆ समर्पिसिकॊळ्ळतक्कद्दु ; ऎंदरॆ आत्मनिक्षेप रूप शरणागतियन्नु अनुष्ठिसतक्कद्दु;, इल्लि निवेदितुं ऎंब शब्दवु “निवेदयत मां क्षिपं निभीषण मुपस्थितं” (रा, युद्ध. १७-१५) ऎंबल्लि हेळिरुव हागॆ शरणागति परवु. ई मानुष देहवु दुर्लभवु; बहु सुकृत विशेषदिंद प्राप्त वादुदु; ईगले तनगॆ परम हितवु यावुदॆंदु तिळिदु स्वामियन्नु आश्रयिसतक्कद्दागिरुत्तदॆ. अदक्कागि ई देहदॊंदिगिरुव आत्मावन्नु स्वामिय पाद दल्लि समर्पिसि बिट्टरॆ, ई चेतननिगॆ अनिष्ट निवृत्ति इष्ट प्राप्ति यु ऎरडू लभिसुत्त दॆंदु मुंदिन श्लोकदल्लि हेळुत्तारॆ. प्रारब्धकरदल्लि सुकृत फलानुभववू दुष्कृत फलानुभवगळॆरडू इरुत्तवॆ. सुकृतफलानुभववु सुखरूपवागिरुवद रिंद कुचेलरिगॆ प्राप्तवाद हागॆ उंटादरॆ इष्टवे. आदरॆ मोक्षार्थियु लिप नागिरकूडदु. दुष्कृतफलानुभववु दुःखरूपवागि अहितवादुदु. इदू कळॆयुत्तॆये इल्लवे, अनुभविसले बेके? ऎंब चर्चॆयल्लि, प्रारब्दांशवू कूड तॊलगुत्तदॆ; यावाग ? ऎंदरॆ ईतनु सत्व प्रवृत्तियल्लू आतनन्नु आश्रयिसि दुःख गळु बेडवॆंदु प्रार्थिसिदरॆ अवू कूड तॊलगुत्तवॆ ऎंदु मुंदॆ हेळुत्तारॆ ईतनु मोक्षक्कागि माडुव भरन्यास कालदल्ले प्रारब्धकरनाशवागतक्कद्दॆंदु प्रार्थिसि शरणागतियन्ननुष्ठिसबहुदु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am seated in the hearts of all ...... and 10.8 'From Me proceeds everything'.
+
+Brih.
+
+Up proclaims 'He who dwelling in the self (Madh. 3.7.22) (61).
 </details>
 </details>
 

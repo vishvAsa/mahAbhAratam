@@ -70,6 +70,24 @@ One who has excess of tamo guna cannot avoid births filled with ignorance and he
 
 भाष्यार्थवु-एवं " ऎंदरॆ, सत्ववृ मरण मुरगम्म आत्मविदां कुले जातेन - सत्ववृद्धियुंटागि मरण हॊंदि आत्मयाथात्मादि ज्ञान वुळ्ळवर कुलदल्लि हुट्टुवनागुवदरिंद, एवं ऎंब शब्दवु १४नॆय अध्याय दल्लि उपपादिसिद रीतियल्लि ऎंब भावदिंद हागॆ व्याख्यानवु, मुंदॆ सुक्क तस्य करणः ऎंबुदक्कॆ व्याख्यानवन्नु दयपालिसुत्तारॆ. अंतह अधिकारि यि॰द, अनुष्ठितस्य - अनुष्ठि सल्पट्ट, सुकृतस्य ऎंदरॆ फलाभि संधिरहित स्य माराधन भूतस्य - फलापेक्षॆयिल्लदॆ नन्न आराधनॆयॆंदु भाविसल्पट्ट, करणः - करद, फलं - फलवु, पुनरपि - पुनः पुनः, ततोधिक सत्यजनितं हि॰दॆ इद्दुदक्किंतलू हॆच्चाद सत्वगुणाभिवृद्धियिंदुंटाद, इदु सात्विकं ऎंबु दर व्याख्यानवु, निरलं ऎंदरॆ, दुःखगंधवे इल्लदुदु, भवतीति - आगु तदॆंदु, सत्वगुणपरिणाम विदः - सत्वगुणद विपाकवन्नु तिळिदवरु, आहुः - हेळुत्तारॆ. साधुकारी साधुर्भवति ऎंब श्रुत्यनुसार सुकृतियु माडुव करगळिंद इन्नू हॆच्चु सुकृतियागुवनॆंब भाववु. सुकृतवॆंदरेनॆंदरॆ फलाभिसंधियिल्लदॆ ऎल्ला करगळन्नू, यत्करोषि यदासि ऎंब श्लोकदल्लि हिंदॆ हेळिरुव हागॆ, भगवंतन आराधना रूपवॆंब अभिसंधियिंद माडो णवु ; ऎल्लवन्नू भगवदर्पण बुद्धियिंद माडोणवु. मनस्सिगॆ दुःख उंटा गोणवे मलरूपवादुदरिंद निलवॆंदरॆ दुःखगंधरहितं ऎंदु व्याख्यान माडिदरु. अंतह फलाभिसंधियिल्लदॆ भगवदाराधनॆ ऎंब अभिसंधियिंद कानुष्ठानवन्नु माडुववनिगॆ दुःखगळुंटागुवदिल्लवु. ई ई संदर्भदल्लि तावदारि स्तथा वांछा तावद्रोह थासुखं । यावन्न याति शरणं ता मशेषाघनाशनं” ऎंब श्लोकवु ( वि, पु. ) अनुसंधेयवु. हिंदॆ सात्विक जन्मवन्ने हॊंदि जनिसिदवनिगॆ सात्वि कफलव उंटागुत्तदॆ, ऎंदरॆ साधुकारी साधु र्भवति ऎंबल्लि हेळिरुव हागॆ हिंदॆ इरुवदक्किंत हॆच्चाद सत्व वृद्धियन्नु हॊंदिदव नागुवनु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36:
+
+16 The frust, they say, of action which is excellent, is pure and of But the fruit of the rajas 18 misery, and the frunt
+
+the nature of the sattva of the lamas is ignorance
+
+Thus, the fruit of work which is excellent, that is, free from attach- ment to results and is of the form of My worship, and which is perform- ed by one who, after having met with death during the dominance of the sattva, is born again in the family of those who know the self, is that which is produced by oven more sattva than this, and it becomes pure, that is, free from even the slightest trace of misery So say those who know the evolution of the sattra-quna
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Rewards of a good deed, they say, is Saathvika and faultless; but action under Rajas is pain; and the fruit of Tamas is ignorance.
+
+When one dies with ascending Sattva involving 'worship to Me' without expecting fruits', he will be reborn in families 'knowing self and the self accumulates more Sattva than earlier and has no iota of suffering.
+</details>
 </details>
 
 अन्त्य-काल-प्रवृद्धस्य **रजसस् तु फलं** फल-साधन-कर्म-सङ्गि-कुले+++(5)+++ जन्म;  
@@ -100,6 +118,22 @@ But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Sams
 
 तियू दुःखप्रायमेव्र फलसाधन करसब कुलजन्म तन्न प्रसाधनॆगॆ अनुगुणवाद करसंगवन्नु हॊंदिदवन कुलदल्लि जन्मवेनु, फलाभिसंधि पूरकवाद करारंभ वेनु, तप्पलानुभववेनु, पुनःजन्मवेनु पुनः रजोवृद्धियनु, पुनः फलाभि संधिपूरकवाद कर परंपरॆगळेनु, इवुगळिगॆ अनुरूपवाद सांसारिक दुःखप्रायवादुदे, इति ऎंदु तद्दु णयाथात्म विद-अ रजोगुण परिसाक वेनॆंबुदर याथात्मवन्नु तिळिदवरु, आहुः - हेळुत्तारॆ. ई क्षेत्रज्ञ निगॆ रजोगुणाधिक्य उंटादरॆ, फलाभि संधियल्ले मनस्सु सक्तवागि अदन्नु साधिसिकॊडुव जन्मगळे प्राप्तवागुत्ता, अद क्कागि केळपडुत्ता, रजोगुण ई गळु, अभिवृद्धियागुत्ता होगि, सांसारिक दुःख परंपरॆगळन्ने अनुभविसु तले इरुवनॆंदु हेळल्पट्टितु. असत्ताद फलगळल्लि कामनॆयु इरुवदरिंद विषयोपभोगगळ सण्ण उंटागि अंतह सण्ण मूलकवागि पुनः पुनः संस्कृ विषयोपभोगगळू, 5 संसार : दुःखपरंपरॆगळू उंटागुत्तवॆंब तात्सरवु. इदरिंद रजोगुणदिंद प्राप्तवागुव दुःखगळिंद तप्पिसिकॊळ्ळ बेकॆंब अपेक्षॆ इरुववनु विषयोर्प भोगगळल्लि ईसण्णवन्नु तॊरॆयबेकु, हागॆ वैराग्य उंटागदवनिगॆ पुनर्जन्मगळु तप्पदॆंबुदु इदरिंद सूचितवु. रजोगुणाविष्टनागि अपराधगळिगॆ गुरियागद पक्षदल्लि विषयोपभोगगळल्लि सण्ण मात्रविद्दु मरण हॊंदिद्दरॆ पुनः मानुष जन्मप्राप्तिय संभव उंटु यज्ञयागादि करगळन्नु अनुष्ठिसि स्वर्ग प्राप्ति मूलक देवतॆय जन्मवन्नू हॊ॰दबहुदु ; पापियादरॆ इंतह जन्मगळु लभिसलारवु ऎंबुदू सूचितवु. तमोगुण वृद्धियिंद मरण उंटादवनिगॆ एनु फलवॆंबुदन्नु मुंदिन वाक्य दिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the fruit of the rajas which has increased at the time of death is for the most part the misery pertaining to the state of samsara (such musory) consisting of the series made up of birth in a family, attached to works which are the means for (desired) results, the under- taking of works aiming at the results (thereof), birth again, increase of the rajas, and the undertaking of works aiming at the rosult>(thereof) So say those who know the truth about this
+
+guna
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With Rajas dominating if one dies in the web
+
+of samsaara he is subject to multiple births engaged in actions 'for the sake of fruits'.
+
+Those who understand this guna, say so.
+</details>
 </details>
 
 **अज्ञानं तमसः फलम्**  
@@ -125,6 +159,20 @@ In this sloka, the experience of those who die while their qualities of satva or
 अज्ञानं तमसः फलम् ऎंदरॆ एनन काल प्र दस्य तमसःफलं मेलिन प्रकारवे देहावसान कालदल्लि प्रवृद्धवाद तम गुणक्कॆ फलवादरो, अज्ञान परंपरारूपं अज्ञानविरुव जन परंपरॆ गळ रूपवादुदु, तथा प्रलीन स्वमसि मूढयोनिसु जायते हागॆ तमोगुणदल्लिद्दु मरण हॊंदुववनु ऎंदु हिंदॆ हेळिरुवहागॆ नायि, हंदि, पशु, - पक्षि मॊदलाद तिरगॊनिगळल्लि 1 पुर्स्त पुनः जन्मगळन्न तणवु इति ऎंदु तन्मूलक ई चेतननिगॆ अज्ञान परंपरा ई रूपवादुदु, फलवॆंदु, तमोगुणद । विपाकवन्नु शास्त्रमूलक तिळिद महानुभावरु, आदु हेळुत्तारॆ ऎंदु इट्टु कॊळ्ळतक्कद्दु. तमोगुणाधिक्य दिंदले ई चेतनन्नु अपराधगळन्नॆसगुवनु, इंतवनिगॆ मनुष्य जन्मवु पुनः .... to Remed to abbab
 
 र्यवु. आदुदरि॰द पाप्तवागुवदु अति दुर्लभवॆंबुदु ई शोक तात्पर्यवु, श्रेय स्वामियाद मनुष्यनु तामस गुणक्कॆ अवकाश कॊडदे इरबेकु. आतनिगॆ पाप भीरुत्वविरबेकु, बुद्धि पूर्वकवागि याव पापगळन्नू माडकूडदु. माडिदरॆ शास्त्रा वाद सर्वॆश्वरन्नु शिक्षिसिबिडुवनु. अबुद्धि पूर्वकवागि एना दरू अपराधगळुंटादरॆ परमात्मनन्नाश्रयिसि क्षापणॆयन्नु बेडतक्कद्दु ई अभिपायगळन्नु ग्रहिसुवदक्कागिये राजस तामसगळिंदुंटागुव फल गळु इल्लि हेळल्पट्टवु ऎंदु भाविसतक्कदु. 1977 रागुव CSC
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Ignorance is the fruit of the tamas That is, the fruit of the tamas, which has thus increased at the time of death, is a series of states of
+
+ignorance
+
+Ho (Sri Kriṣpna) proceeds to answer the question, "What are the fruits like purity etc, produced from the sattva and other gunas increased from that (ie, their initial state)?"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Ajnaanam tamasaḥ phalam'- the fruits of Tamas dominating when one dies, are multiple births steeped in ignorance (16).
 </details>
 </details>
 </details>

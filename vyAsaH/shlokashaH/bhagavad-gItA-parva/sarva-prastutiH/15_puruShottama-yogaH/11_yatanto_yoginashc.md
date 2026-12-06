@@ -87,6 +87,18 @@ The 'striving Yogins' i.e., those striving in the path of Karma Yoga etc., after
 शरीरात् विविक्तं स्वेन रूपेण अवस्थितम् एनं पश्यन्ति – being very different from the body and this Atman who is present in his own true nature, they perceive.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11. Those who strive as yogins see it abiding in themselves But, strive as they may, those with undisciplined minds, and destrule of in- telligenos, do not see st
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The striving Yogins see It enshrined in their heart. But those with undeveloped minds, that is, devoid of intelligence, perceive It not.
+
+Through effect of 'sharanagathi' (self-surrender) prior to which they have been practising Karmayoga, the pure - minded yogins, in the embodied self.
+</details>
 </details>
 
 **यतमाना अप्य्** अकृतात्मानो **मत्-प्रपत्ति-विरहिणस्  
@@ -120,6 +132,11 @@ But those of 'unrefined minds,' namely those who do not practise Prapatti to Me,
 The meanings taught earlier are established with proper reasons here. Who are those having the eyes of knowledge? Through what practices do they know? Who are अकृतात्मs? Why do they not realize? All these are addressed here.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The yogins who strive in regard to karma-yoga and such other ways of realisation, after surrendering themselves to Me, have their internal organ of perception cleared of all stains thereby, they see with the eye called yoga this (self) as abiding in its own form as separate from the body, even though abiding in themselves, that 18, in the body,758 But those of undisciplined minds,754 that 18, those by whom there has been no self-surrender to Me, whose minds are therefore uncultivated, and who are destitute of intelligence, devoid of an intelligence capable of seeing the self-they see it not, strive as they
+</details>
 </details>
 
 एवं रवि-चन्द्राग्नीनाम् इन्द्रिय-सन्निकर्ष-विरोधि-सन्तमस-निरसन-मुखेनेन्द्रियानुग्राहकतया प्रकाशकानां ज्योतिष्मताम् अपि प्रकाशकं ज्ञान-ज्योतिर् आत्मा  
@@ -146,6 +163,20 @@ They take refuge in Bhagavan and then put effort towards realization. www.sadgop
 
 आत्मनि – This word denotes body here. Other meanings would not be proper in this context. असंस्कृतमनसः - Those who have not done sharanagati in Bhagavan are addressed thus. Though they have a mind, it is as if they do not have it as it is of no use for them.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+may
+
+Thus, it has been taught that the self, both in the emancipated condition and in the condition of bondage, is owned and ruled over by the Lord-the self who is the light of knowledge and the illuminator of even luminous bodies like the sun, the moon and fire that illumine by helping the senses through destroying the universal darkness 755 which hinders contact of the senses with their objects So it has been stated: "That is the supreme light belonging to (and ruled over by) Me Even while being an eternal part of Myself, it becomes the bound individual self in the world of (cyclic) life" (XV 6 7) He (Sri Krapa) now teaches that even the light of the sun and other luminous bodies, which constitues a particular modification of the prakrts, 18 owned and ruled over by the Lord
+
+753a. Atmans' has been explained by Sri Ramanuja as sarire' (in the body). Sri Sankara glosses sayam buddhas' (in their intellects).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who have been practising Karma having the 'eye of Yoga', perceive the true form of self despite being Yoga, since they have not done sharanagathi to Me, are not competent to perceive the self as they have 'unrefined minds' (11).
 </details>
 </details>
 </details>

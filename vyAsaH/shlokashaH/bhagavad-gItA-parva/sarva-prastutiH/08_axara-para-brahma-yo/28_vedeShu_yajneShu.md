@@ -142,6 +142,24 @@ Chapter 8.8.8.0 concluded
 
 वेदाध्ययन, यज्ञ, दान, तपस्सुगळ फलवु श्रेयो रूपवादरू अल्पास्थिरगॆ ळादवु. परमात्रोपासनरूपवाद भक्तियोगवु अनंत स्थिर फलदायकवादु दॆंब ज्ञानवन्नू हॊंदिदवनागि ऎंब प्रथम सूत्रदल्लि हेळिरुव अर्थवु सूचि तवु. अनंतर योगी ऎंदरॆ ज्ञानीच भूत्वा - ज्ञानियागि ऎंदरॆ नन्नन्ने उपासिसुवनागि, ज्ञानिनः प्राप्यं - ज्ञानिगॆ हेळिरुव प्राप्यवन्नु, अदु यावु दॆंदरॆ परमाद्यं स्थानं - सृष्टिस्थितिलयादिगळिगॆ सिक्कद सत्कृष्टवाद आ अनादियागिरुव स्मानवाद वैकुंठवन्नु उपैति - हॊंदुवनु. इल्लि स्थान मुपैति ऎंबुदक्कॆ परब्रह्मवे स्थानवु, अदन्नु हॊंदुत्तानॆंदु अनैतार्थ वन्नु उपपादिसबेकॆंब आशॆयिंद हागॆ अर्थ माडुवदु उचितवागि तोरुव दिल्लवु. ऒंदु स्थानविशेषवे ऎंबर्थवु स्पष्टवागि तोरुवाग बेरॆविधवागि अर्थमाडुवदु न्यायवल्लवु. इल्लि सगुणोपासनॆयु हेळल्पट्टु, इदक्कॆ व्यति विक्तवाद ऒंदु निर्गुणोपासनॆयु मुंदॆ हेळल्पडुत्तदॆ ऎंब व्याख्यानक्कू अवकाशवेनू इल्लि तोरलिल्लवु. १२ नॆय अध्यायादियल्लि हेळिरुवदु निर्गुण ब्रहोपासनवु ऎंदु हेळलु अल्लि साधनवेनू तोरिबरुवदिल्लवु. एकॆंदरॆ अल्लिरुव अक्षर अ व्यक्तशब्दगळु परिशुद्ध जीवात्मनन्नु बोधिसुत्तवे विना, पर मात्मनल्लवॆंदु हिंदॆये उपादिसि हेळिदॆवु; मुंदॆयू उपादिसि हेळुवॆवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28 (That) frust which is taught (to arise) in relation to meritorious deeds-(such as) the (study of the) Vedas, (the performance of) sacrifices and (the practice of) austerities and (the giving of) gifts, the yogin, on know- ing this (teaching), transcends all that And he goes to the supreme, primordial abode
+
+Whatever fruit has been indicated in relation to all meritonous deeds like the repeated recitation of the Rg. Yayur, Sama and Atharva Vedas, sacrifices, austerities and making of gifts, one transcends all that by knowing this, that is, the greatness of the Lord as taught in the two chapters (this and the preceding) By the exceeding joy derived from the knowledge of this, he considers all that (fruit)(worth- less) as straw, Being a yogin, that is, becoming a man of wisdom, he attams the supremo, primordial, that is, unoriginated able by such a man of wisdom
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The yogin transcends /surpasses whatever fruits the Vedas prescribe, the rewards of sacrifices /austerities/ charities. Knowing this the Yogin attains the Supreme eternal abode.
+
+Now the Lord summarises the entire message of seventh and eighth chapters
+
+in the next sloka thus:
+
+The one who knows whatever fruits/results are gained through the study of the four fedas, Rig, Yajur, Saama and Atharvan, or performing sacrifices, austerities and charities, all these which are covered in the seventh and eight chapters, he surpasses/transcends. The happiness he is subject to when he realizes, the negligibility of the fruits/results of the above, is immense. The Yogi, who is a Jnaani, attains the supreme eternal beginningless - abode which is achievable by a Jnaani (28).
+</details>
 </details>
 
 **योगी** ज्ञानी **च** भूत्वा ज्ञानिनः प्राप्यं **परम् आद्यं स्थानम् उपैति।**
@@ -187,6 +205,19 @@ Be being a Yogin, viz., a Jnanin, he reaches the supreme, primal abode which is 
 तिरुनारायणपुरं सि. य॰. विजयराघव शरन आचार्यहृदयान्वेषिणी
 
 ऎ॰ब अर्थ तात्सरगळू संपूर्णव
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+abode attamn-
+
+**Notes:**  
+411 Cf Sri Sankara on adyam (or primordial") "the Brahman which 18 the cause existing from the beginning.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+sri bhagavaan uvaacha idam tu te guhyatamam pravakshyaami anasooyave jnaanam vijnaana - sahitam yaj jnaathvaa mokshyase
 </details>
 </details>
 </details>

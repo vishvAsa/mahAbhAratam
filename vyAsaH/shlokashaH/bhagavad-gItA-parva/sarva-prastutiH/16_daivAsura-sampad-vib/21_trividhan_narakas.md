@@ -99,6 +99,18 @@ Those three which constitute the 'gateway of this hell' in the shape of demoniac
 
 (१०-१२नॆय श्लोकगळन्नु नोडि.) इल्लि द्वार शब्दक्कॆ अर्थवेनॆंदरॆ मार्ग - नरक प्रवेशक्कॆ मार्गवु, हेतुरित्यर्थ- तात्परार्थवेनॆंदरॆ नरक प्राप्तिगॆ इवु मूरू कारणवु ऎंबर्थवु ; मूरू बेकॆंब तात्परवल्लवु ; नरकक्कॆ मूरु बागिलुगळु, काम ऒंदु, क्रोध ऒंदु, लोभ ऒंदु ; इवु मूररल्लि याव बागिलिनिंद प्रवेशिसिदरू नरकक्कॆ तॆगॆदुकॊंडु होगुत्तदॆ. दिव्य वैकुंठक्कादरो ऒंदेबागलु, अदादरो वैराग्यवु, तन्मूलकवागि उपायानुष्ठानवु. अण्ण रूपवागियो अथवा अप्रूपवागिरुव शरणागतियु ऎंदरॆ उपासन अथवा भरन्यासवु तस्मात् एतत्रयंग्यचेत् ऎंबुदक्कॆ अर्थ बरॆयुत्तारॆ ; तस्मात् ऎंदरॆ घोर नरक हेळुत्वाक् – अत्यंत घोररूपवाद नरकक्कॆ कारणवागुवदरिंद एततं - इवु मूरन्नू, दरत – अवुगळु हत्तिर बारदहागॆ दूर वागिर हागॆ, परित्यजेत् - बिडतक्कद्दु, हत्तिर बंदवु ऎंदरॆ अवुगळु स्थिर वागि निंतु अनर्थगळन्नु माडदे बिडवु, आदुदरिंद अवुगळ स्पक्के इर कूडदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 Desire, anger and greed constitute the triple gateway to the hell which is ruinous to the self Therefore, one should give up these three
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Desire , anger and greed this triple gateway to Naraka brings degradation of the self. Hence one give up all these three.
+
+Explaining the basic cause of ruin to the self of such men, Lord Krishna says:
+</details>
 </details>
 
 त्रयाणां स्वरूपं पूर्वम् एव व्याख्यातम्।
@@ -185,6 +197,20 @@ what is saara what is asaara one should know. And one should accept shastra as p
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मूरु बागिलुगळुंटु. अवु काम, क्रोध, लोभगळॆंदु हेळल्पट्टवु. हीगॆ लोभवु कामद प्रभेदवादुदरिंद, हिंदॆ काम एष क्रोध एषः ई आत्मनिगॆ महा प्रबलराद शत्रुगळॆंदु हेळिदुदन्ने,ज्ञापिसुववरागि, ऎंदु मूराद द्वारं नाशनमात्मनः ऎंदु इल्लि हेळल्पट्टितु. “ आसन्नेव स भवति” ऎंब कैत्तरीय वाक्यवु. (६-१) इल्लि स्मारितवु. आत्मनु नित्यनु, परिशुद्धनु, स्वयंप्रकाशनु ; इंतवनिगॆ ई त्रिगुणात्मकवाद देहसंबंध बंदिरुवदे दुर्दॆशॆयु; राजस तामसगुणगळिंद बाधितनागि अधोगतियन्नु हॊंदुत्ता होगुवदे आत्म नाशवु. हागॆ होगदॆ इंद्रियगळन्नु जयिसि, आत्मयाथात्मवन्नु हॊंदि, पर मातोपासनॆयन्नु माडिदरॆ, आजीवनवन्नु माडिकॊळ्ळुवनु. आग आंतवनन्नु संतमेनं ततोविदुः ऎंदु श्रुतियल्लि हेळल्पट्टिरुत्तदॆ. आसुर स्वभावनिगॆ वस्तुत्ववे इल्लवु ऎंब भाववु. वस्तुत्व यावाग ऎंदरॆ ई काम क्रोध लोभगळन्नु परित्यागमाडि हिंदॆ उपपादिसिरुवहागॆ उपायानुष्ठान वन्नु माडिदुदरिंद भगवंतनु प्रसन्ननादरेने अदु लभिसुत्तदॆ. ई प्रकृति संबंधवु तॊलगि सैन रूपेणाभिनिष्पद्यते - ऎंदु हेळिरुवहागॆ तन्न नैज स्वरूपाविर्भाव उंटादाग ई चेतननू ऒंदु वस्तुवॆंदु, अदुवरॆविगू ईतनिगॆ आत्मनाशवे ऎंब भावदिंद औपचारिक प्रयोगवु. ई श्लोकदल्लि मुख्यवागि हेळिल्पट्टिदुदु एनॆंदरॆ आसुरस्वभाववु तॊलगि दैवस्वभाववन्नु हॊंदबेकादरॆ परिहरणीयगळल्लि मुख्यवागि विधिसिरुवदु काम क्रोध लोभ गळु ; इवु इन्नू इतर अरिषड्वर्गगळिगू उपलक्षणवॆंदु भाविसतक्कद्दु, ई अरिषड्वर्गगळल्लि इपु मूरु अति प्रबलगळॆंब भाववु. ॥ २१ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This is the threefold gateway of this hell, which is in the form of a demoniacal nature, and it is ruinous to the self It is constituted of desire, anger and greed The nature of these has, indeed, been explain- ed earlier Gateway' here means the path, the cause Therefore, one must give up these three Hence, that is, because they are the cause for (falling into) an extremely terrible hell, one must completely give up this group of three, consisting of desire, anger and greed
+
+gdfargen: steder anterfearface: 1
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Desire, anger and greed are the three 'gateways (dvaaras) to this Naraka in the form 'demoniac nature' and are ruinous to the self.
+
+Hence one should wholly abjure these three as they are the basic cause of the terrible Naraka (21).
 </details>
 </details>
 </details>

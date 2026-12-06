@@ -104,6 +104,11 @@ wherein through meditation I am made the exclusive and sole object of love -
 **भक्तियोगाङ्कुर-रूपम्** इत्य् उक्तम्।  
 **मद्योगम्** इत्यनेन जीवात्म-योग-व्यवच्छेदः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 If you are unable to do even this, depending on the discipline (of devotion) leading to Me, then, with a controlled self, give up the frunts of all actions
+</details>
 </details>
 
 **ततः** अक्षर-**योगम्** आत्म-स्वभावानुसन्धान-रूपं पर-भक्ति-जननं पूर्व-+++(अध्याय-)+++षट्कोदितम् **आश्रित्य**  
@@ -161,6 +166,18 @@ This is told clearly in 18th chapter as मद्भक्ति लभते �
 माश्रितः ऎंदु मूलदल्लिरुव प्रयोगवु, (१) अर्जुन प्रश्नॆयल्लि पूार्धदल्लि हेळिद तन्न विषयवाद योगवु युक्ततमवॆंब भाववन्नु इन्नॊंदु सल अनु वाद मूलक समर्थिसुत्तदॆ ; मत्तु (२) करयोगद आज्ञाकैंकय्यगळु भक्ति योगानुष्ठानदल्लि अनुवर्तिसतक्कद्दॆंबुदन्नू (३) इदरिंद अक्षर योगवु व्यवच्छेदिसल्पट्टितॆंबुदन्नू, सूचिसुत्तदॆ. भक्तियोगांकुररू पं ऎंदु हेळिरुवदरिंद, करयोगवु परमात्मनल्लि भक्तियु अंकुरिसुवहागॆ माडुत्त * दॆंदू, अदु बॆळॆदु आत्मावलोकन उंटाद कालदल्लि श्रेष्ठवादुदागि परभक्ति ऎनिसुत्तदॆंदू, अनंतर परम पुरुष साक्षात्कार उंटादाग परज्ञानवॆंदॆनिसि, अनंतर परब्रह्म प्राप्तियुंटागबेकॆंब उत्कटेच्छारूपवाद परम भक्तियागि ससियु दॊड्ड व्यक्षवादहागॆ, अत्यंत वृद्धियन्नु हॊंदुत्तवॆंबुदू ई अंकुर शब्ददिंद सूचितवु. इल्लि पूर षट्टोदितं ऎंदु हेळिदुदर अभिप्रायवे नॆंदरॆ-द्वितीय षट्रोदित वल्लवॆंदू, द्वितीयषट्टदल्लि हेळिद अक्षरयोग वाद जिज्ञासुविन योगवल्लवॆंदू, हेळुवदु प्रासंगिकवु. मॊदलिन आरु अध्यायगळिंद हेळिदुदु करयोगवू आत्मध्यानवू, परब्रह्मपासन मत्तु पंचाग्नि विद्या मॊदलाद योगवल्लवु. इदरिंद एनन्नु हेळिदंतायितु ऎंदरॆ, मत्नियन - हीगॆ फलसंगवन्नु त्यागमाडुवदरिंद, ई कर्मानुष्ठानवॆल्ला ननगॆ प्रियवागिरुवदरिंद, मदेक प्राप्यता बुद्दि र्हि प्रणाशेषपाप सेव जायते - नन्नन्ने हेगादरू हॊंदिये तीरबेकॆंब बुद्धियु, आ कर योगदिंद नशिसि होद पापवुळ्ळ अधिकारिगॆ उंटागुत्तदॆंबुदु निश्चयवष्टे. हीगॆ परभक्तियिंद फलाभि संधिरहितनागि कर्मयोग निष्ठनागिरुववनिगॆ भक्ति योगारंभक्कॆ बेकाद विघोपशमन पूर्वकवागि परज्ञान उदिसुवदु निस्संदेहवु ; तदनंतर उपासनवे सुलभवागि कैगूडुत्तदॆ ऎंब भाववु. हीगॆ फलसंगवन्नु तॊरॆयुवदरल्लि नीनु यतात्मर्वा आगिरबेकॆंदु हेळल्प ट्टितु, यतात्मर्वा ऎंदरॆ यतमनस्कः - निग्रहिसिद मनस्सुळ्ळवनागि त्याग वन्नु माडु ऎंदु उपदेशिसिदरु; आ कर्मगळु इतर अल्पास्थिर स्वरादि फलगळन्नु कॊडबहुदु ; अवुगळिगॆ आशॆ पडदॆ, मनस्सन्नु निग्रहिसि फलत्यागवन्नु माडतक्क द्दॆंदु इल्लि हेळल्पट्टितु. मुंदॆ श्लोकतात्सरवन्नु सङ्गहवागि तोरिसुत्तारॆ. ततः - आ कारणदिंद, मत्तर्म परम नागलु असमर्थतॆयिद्द पक्षदल्लि, आ कारणदिंद, अनभिसंहितफलेन - फलदल्लि संबंधवन्नु त्यागमाडुवदरिंद, मदाराधन रूपदिंद अनुष्ठिसल्पट्ट, करणा – आ कर्मयोगद कर्म दिंदले, सिद्धनात्मध्यानेन - लभिसुव प्रत्यगात्मस्वरूपद स्मृतियिंद, निवृ ताविद्यादि सत्व तिरोधाने - अज्ञान, आदिशब्ददिंद प्रारब्ध कर्म वासना मॊद
 
 धानवुळ्ळ ऎंदरॆ अज्ञानवॆल्ला कळॆदु होगि सुज्ञान उंटागिरुव, अथवा अविद्या ऎंदरॆ संसारक्कॆ कारणभूतवाद प्रारब्ध कर्मवु, आदिशब्ददिंद अज्ञान, करवासना मॊदलादवु हेळल्पट्टितॆंदु भाविसबहुदु. श्री पराशररु, (वि. पु. ६-७-६१) “ अविद्या क संज्ञान्या तृतीयाशक्ति रिष्यते । यया क्षेत्रज्ञ शक्ति स्या वेष्टिता नृप सत्वगा । संसारताषा नखिलानवाप्पोत्य तिसंतर्ता” ऎंबल्लि कल्मवॆंदे अर्थमाडि, इदरिंद बंधिसल्पट्ट क्षेत्रज्ञनु अनेक संसार तापगळन्नॆल्ला अनुभविसुवनॆंदु हेळिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If you are unable to do even this, depending on the discipline leading to Me, if you are, that is, unable to do even works for My sake which constitute the sprout of the discipline of devotion after taking up the discipline of devotion in which I am made the sole object of love by meditation on My qualities-then, taking up the discipline for the attainment of the indestructible self which is taught in the group of the first six chapters (of the Gsta), which consists of meditation on the essential nature of the self and which gives rise to devotion to the Lord and as the means therefor, give up the fruits of all works 599
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Their minds being fixed on Me speedily become their saviour and deliver them from the ocean of births and deaths Therefore, just focus your mind on Me alone and establish your intellect in Me. Thus you will live in Me solely ; there is doubt about it
+
+In case you are not able to do deeds for My sake, which is the ankura (sprout) for Bhakti Yoga involving meditation on Me 'as the sole object of love', then you should fall back on contemplation of prathyagaatma (individual self) also known as Akshara Yoga, covered in the first fix chapters, calling for renunciation of the fruits of all your actions.
 </details>
 </details>
 
@@ -336,6 +353,16 @@ Expecting such doubt, Bhagavan teaches karmayoga here which is the काष्�
 
 समस्सल्वेसु भूतेषु मद्दक्किं लभते परां” इति ॥ ११ ॥ पुनः १८ ने अध्यायदल्लि तोरिसिदवरागि, अदु हेगॆ पराभक्तियन्नुंटुमाडि संसिद्धिदायकवॆंदु अदे अध्यायद मुंदिन श्लोकगळिंद प्रदर्शिसुत्तारॆ. हिंदॆ हेळिदुदर अनुवादवॆंदु ई प्रमाणगळन्नु भाविसतक्कद्दु. आदरॆ हिंदॆ हेळिदुदन्नु बिट्टु मुंदॆ हेळिरुवदन्नु उदाहरिसिदुदु एकॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For the state of mind which holds Me, on account of My being exceedingly dear, as the only object of attainment arises only in one all of whose sins have been destroyed without exception One with a controlled self is one whose mind is well subdued When the individual self 18 directly seen as of the nature of being solely dependent on Me, after all that veil it, like ignorance for the delusion of mis- taking the body for the self) have been removed by meditation on the self, brought to success with the help of works performed without attachment to fruits and as worship of Myself then supreme devotion to Me will arise by itself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one whose sins are destroyed as a result of holding Me with love will realise that I am the ultimate goal to be attained. The one who with a controlled mind with no attachment to fruits of actions, contemplates on the individual self and visualises it to be sesha (subservient)to Me, he will achieve 'parabhakti' to Me automatically. The point to note is that in the process, the nescience (avidya) of 'identifying the self with the body' will vanish. [The nescience talked about standing between the individual self (jiva) and the Lord will be erased - through practice of offering all actions to the Lord without expecting any fruits - and the truth that the jiva is sesha of the Lord 'dawns'; 'Karma Yoga therefore gives rise to self-realisation, and Bhakthi (exclusive devotion) together with Prapatthi (self- sursender). Should the jiva get 'immersed in Its own bliss', it will lead to Kaivalya].
+</details>
 </details>
 
 तथा च वक्ष्यते -- 
@@ -441,6 +468,19 @@ and ending with
 अभिप्रायवन्नू अनुवाद माडि, “मच्चि, सृत्वदुर्गाणि मत्प सादात् तरि सि” ऎंब (गी, १८. ५८) नॆय श्लोकदल्लि हेळल्पट्टिरुत्तदॆ. आगलि ई अभि प्रायगळु, हिंदॆयू ऎल्लि हेळल्पट्टिवॆ ऎंदरॆ “लभन्ने ब्रह्म निल्दाण॰ ऋषयः क्षीणकल्मषाः । छिन्न दैधायतात्मानः” (गी, ५. २५) ऎंबल्लियू, असक्को ह्याचर्र कर परमाति पूरुषः (गी. ३. १९) रल्लू सह कर्म योगदिंद आत्मानुभववू, “करव हि संसिद्धि मास्थिता जनकादयः,” कर्म योगवु आत्मावलोकन परभक्ति निष्पत्ति मॊदलाद मोकोपायक्कॆ साधनवॆंदू हेळिरुत्तदॆ.
 
 आदुदरिंद निष्पन्नयोगिगेने मोक्षवु आ भक्तियोग निष्पत्ति तन्न शक्तनु सार, ई मूरुविध साधनॆगळल्लि यावुदरल्लि तनगॆ योग्यतॆयुंटो अदन्नु अव लंबिसि, भक्तियोगवन्नु सुलभवागियू शीघ्रवागियू साधिसबहुदु. आ कारण दिंद तन्न उपाससॆयल्ले युक्त तमत्ववु ऎंदरॆ सर्व श्रेष्ठतॆयुंटु ऎंबुदु श्री गीताचार्यर उपदेशवु. ॥ १ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Accordingly, He (Sri Krsna) will teach in the passage commenting from "Man attains perfection by worshipping Him by his own duty" and ending with "Having given up (egotism, etc) and being free from the sense of possess on and tranquil one becomes fitted for the state of the brahman (or the self in its pure state) Having realised the state of the brahman, and being tranquil in spit, he neither grieves nor desires The same to all beings he attams supreme devotion for Me" (XVIII 46-54)
+
+**Notes:**  
+600 Sri Sankara says that here we have a compliment paid to the re nun ration of the fruits of all actions with a view to stimulate people to adopt it Through this compliment, karma yoga 18 really recommended Sri Madhya also takes the view that the praise of sarva-karma-phala tyaga is merely complimentary What is really sought to be conveyed is that meditation, united with renunciation, is better than mere meditation
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the same way one will see later in the Chapter 18 (46, 53, 54) how a man reaches perfection, becoming 'worthy of the state of Brahman' and realising this state he is neither sad nor desires anything. The Lord says 'He attains Supreme devotion to Me treating all beings alike'. (11)
 </details>
 </details>
 </details>

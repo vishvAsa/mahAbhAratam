@@ -102,6 +102,22 @@ Here अव्य य अव्य य is a क्रियाविशेषण
 
 इवे मुंदॆ श्री कृष्ण भगर्वारवरिंद हेळल्पडुत्तदॆ ? आदुदरिंद योगेश्वर ऎंदरॆ स्वव्यतिरिक्तस्य कस्याप्य संभावितानां ज्ञानबलॆश्वर वीर शक्ति तेज सां निधे नीनल्लदॆ इन्नु यारिगू इल्लदे, निनगॆ मात्रवे असाधारणवागिरुव ज्ञानादि षाडुण्य परिपूर्णतॆय योगक्कू स्वामिये, अथवा योगे श्वर-समस्त योगगळाद लक्ष्मी, कल्याणगुण, उभयविभूति, इवुगळिगॆ नाय कने ! आत्मानं-अंतह दिव्य मच्चळविग्रहवुळ्ळवनागि, त्वां- निन्नन्नु, अव्ययं यथातथा - स्वल्पवू न्यूनतॆ इल्लदहागॆ परिपूर्णवागि, मे दर्शय ननगॆ तोरिसु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4 If You think, O Lord, that it can be seen by me, then, O Lord of (auspicious) endowments, (please) show Yourself completely
+
+to me
+
+If You think that this form of Yours, which is the creator of all, the ruler of all and the support of all, can be seen by me, then, O Lord of auspicious endowments- Yoga' 18 association with knowledge and such other auspicious qualities 535 for it is said later on "See My sovereign yoga" (8)-0 treasurehouse of knowledge, strength, sovereignty, valour, power and glory which are inconceivable in respect of anyone other than Yourself, show Yourself to me fully. 'Avyayam' ('completely ') is an adverb 588 The meaning is, "Show everything about Yourself to me"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** If You think can behold Your cosmic form, then O Lord of Yoga, reveal Yourself to me completely
+
+If you think I can behold Your cosmic form comprising creation, sustentation, then O Lord of Yoga (Yoga connoting possession of knowledge and attributes - 11.8 will describe His knowledge, strength, glory etc. that are not expected in any one else) - reveal Yourself to me completely (4).
+</details>
 </details>
 
 **अव्ययम्** इति क्रिया-विशेषणम्। त्वां सकलं मे दर्शयेत्य् अर्थः।
@@ -133,6 +149,11 @@ Here अव्य य अव्य य is a क्रियाविशेषण
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefore choked with fervour, the Lord said as follows to him:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, entreated by Arjuna (Partha), who was full of eagerness to know and whose voice was faltering with you, the Lord said
 </details>
 </details>
 </details>

@@ -103,6 +103,16 @@ In order to tell that tapas is also of three types based on the Gunas, Bhagavan 
 
 भाष्यार्थवु-शारीरतपस्सु ऎंताद्दॆंदरॆ हेळुत्तारॆ. देवद्वी जगुरु प्राज्ञानां पूजनं- परमात्मनू मत्तु देवतॆगळू देवशब्ददिंद हेळल्व ट्टरु, द्विज शब्ददिंद ब्राह्मणरे मुख्यवागि ब्रह्मवित्तुगळागिरुवदरिंद पूजा र्हरागि हेळल्पट्टरु. द्विजशब्दवु ब्रह्मक्षत्र वैश्यराद त्रिवर्णदवरन्नू बोधि सुत्तदॆ. आग अवरवरिगॆ योग्यवागि शास्त्रविहितवागिरुव मर्यादॆयॆंदु इट्टुकॊळ्ळबहुदु ; आदरॆ प्राज्ञशब्दवु सारत्रिकवागि अन्वयिसुवदरिंद इल्लि द्विजशब्ददिंद ब्राह्मणरे हॆळल्पट्टरु. आदरॆ ईगिनकालद सामान्य ब्राह्मण नागि पूजार्हनल्लदवनु इल्लि हेळल्प डलिल्लव, प्राज्ञानां-आत्मज्ञान पर मात्मज्ञानगळन्नु हॊंदिद प्राज्ञरु, हॊंदिद प्राज्ञरु, ऎल्लावर्णद प्राज्ञरू मान्यरे, इवरुगळ पूजनवु ; देवपूजन विषयदल्लि श्री कृष्ण भगर्वारवरु श्री नारद रिगॆ माडि तोरिसिकॊट्ट पूजनवु इल्लि अनुसंधेयवु “ तं सं निरीक्षॆ भग र्वा सहसोत श्री परत सैकल धर्मधृतां वरिष्ठ ः । अनम्म पाद युगळे शिरसा कीरीटजुष्यन सांजलि रवीविशदा सने ॥ तस्या वनिज्य चरण् तदपस्ट् मूरा बिभ्रज्जगद्गुरुतरोपि सतां पतिर्हि । ब्रह्मण 2 निव देव इति यद्गुण नामयुक्तं तस्यॆव यच्चरण शौच मशेष तीर्थम्'
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 Honouring the gods, the twice-born, the elders and persons of great wisdom, (ensuring) purity, rectitude, continence, abstention from inflicting injury (on others) these are sand to constitute the austerity of the body.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That sacrifice performed without regard to shaastric injunctions, wherein offering not as per shaastras is used, and which witnesses no chanting of hymns, without gifts and faith that, they say, is marked by tamas.
+</details>
 </details>
 
 **शौचं** तीर्थ-स्नानादिकम्,  
@@ -150,6 +160,13 @@ uprightness, viz., bodily action in accordance with the mind;
 
 (भाग, १०. ६९, १४-१६.) भगवंतनु परमदेवश्रेष्ठराद नारदरन्नु कंडु ताने सकल धर्मगळन्नु तिळिदवरल्लि परमश्रेष्ठनागिद्दरू बेग ऎद्दु अवर पाद युगक्कॆ किरीटयुक्तवाद तन्न शिरस्सन्निट्टु नमस्करिसि अंबलि बद्धनागि तन्न आसनदल्ले अवरन्नु कुळ्ळिरिसिदनु. अनंतर ताने जगत्तिन साधु जनगळिगॆल्ला परमगुरुवागिद्दरू, तानु सत्पुरुषरिगॆल्ला स्वामि ऎंदु तोर्पडिसुवदक्कागि शुद्धोदकदिंद अवर पादवन्नु तॊळॆदु, तन्न शिरस्सिनल्लि आ पवित्र जलवन्नु धरिसिकॊंडनु. इदु आ महानुभावनिगॆ युक्तवु. एकॆं दरॆ ब्राह्मणरागि ब्रह्मवित्तुगळ कुलदल्लि हुट्टिदवरिगू तानु देवनु ऎंब अन्वर्थनामवु युक्तवादुदु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Coolness of mind, benevolence, gravity (mental), self control and purity of mind - these form the austerity of the mind.
+
+In order to illustrate the three-fold division of austerities as per Guna, the Lord explains differences, w.r.t. body, speech and mind.
+</details>
 </details>
 
 **ब्रह्मचर्यं** योषित्सु भोग्यता-बुद्धि-युक्तेक्षणादि-रहितत्वम्,  
@@ -195,6 +212,16 @@ The behavior in front of Gods, Gurus, Brahmins and jnaanis which is told in shas
 
 हागल्लदिद्दरॆ तन्न पादकमलवन्नु तॊळॆदु बंद गंगातीर्थवु विशेष परिशुद्धवाद पुण्यतीर्थवॆंदु हेगॆ हेळिसिकॊं डीतु ? ऎंदु इल्लि हेळल्पट्टितु. हागॆये द्विजपूजन विषयदल्लू ताने माडिद पूजनवू अनुसंधेयवु. परमभागवतराद कुचेलरु तन्नन्नु काणलु बंदाग माडिद पूजनवु वर्णिसल्पट्टिरुत्तदॆ. हेगॆंदरॆ तं विलोक्याच्युतो दूरा या पर आस्थितः । सहसोत्थाय चा भेत्य दोरां पर गृहीन्मुदा । सख्युः प्रियस्य विप्रर्ष रसाति निरतः । प्रीतो भ्य मुन्नेत्राभ्यां पुष्करेक्षणः ॥ अघोप वेश्य पर सख्यु "मर्हणम् । उपहृत्यावनिज्यास पादौपादावने जनीः । अग्रहीच्छिरसारार्ज भगर्वा लोकपावनः ॥ बहुशः अर्थवागबहुदु. शौच-शारीरतपोरूपशौचवु हेळल्पट्टिरुवदरिंद तीर्थस्नानादिकम् - पुण्यतीर्थगळल्लि अवगाहनॆये मॊदलादवु, मॊदलादवु ऎंदु हेळिरुवद रिंद, मन्मपूतवाद पुण्याहादि जलस्नानवु हेळल्पट्टितॆंदु भाविसबहुदु, अर्जववॆंदरॆ यथामन शारीरवृत्तं मनस्सिगनुगुणवाद कौटिल्यविल्लद शरीरव्यापारवु ; मनस्सिनल्ले ऒंदु, व्यापारदल्लि अदक्कॆ भिन्नवागिरोणवु सरियल्लवॆंब भाववु ; ब्रह्मचय्यं ऎंदरॆ योषित्तु. स्त्रीयरल्लि, भोग्यता बुद्दियुक्तक्षणादिरहितम्- कामनॆयिंद अवरन्नु कण्णॆत्ति नोडोणवे मॊदलादवुगळिल्लदिरोणवु, संभाषणॆ नगोण मुंतादवु हेळल्पट्टवु ; स्मरणं कीर्तनं केळि प्रेक्षणं गुह्यभाषणम् इवॆल्ला स्त्रीसङ्ग क्कॆ संबंधिसिदवॆंदु हेळल्पट्टिरुत्तदॆ ; इवॆल्ला शारीरतपस्सिगॆ इरकूडदॆंब भाव वु. इल्लि प्रेक्षणवॆंदरॆ कण्णॆत्ति नोडोणवु, गुह्य भाषण-गोप्य वागि माताडोणवू, अहिंसा ऎंदरॆ अप्राणि पीडा-प्राणपीडॆयन्नुंटु माडदिरोणवु, एतच्छारीरं तप उच्यते-इदु ऎंदु एकवचनविरुवद रिंद इवुगळ समुच्चयवु, शरीरसंबंधवाद तपस्सॆंदु हेळिसिकॊळ्ळुत्तदॆंब भाववु. मूलदल्लि समुच्चयार्थवु हेळदिरुवाग हेगॆ हागॆ व्याख्यान माडिदरॆंदु आक्षेपिसिदरॆ, मानिसतपस्सन्नु बोधिसुव १६नॆय श्लोकदल्लि, एतत्तपो मानस उच्यते-ऎंदिरुवदरिंद ई श्लोकगळल्लू हागॆये इट्टुकॊळ्ळबेकॆंबुदु व्यक्तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The honouring of the gods, the twice-born, the elders and per sons of great wisdom purity, that is, such acts as bathing in sacred waters 8 rectitude, that is, bodily action in conformity with (the impulse of) the mind continence, that is, being free from such activi- ties as looking at women regarding them as objects of enjoyment abstention from inflicting injury, that is, not afflicting living beings- (all) this is said to constitute the austerity of the body
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Worshipping Braahmanas, gurus, and enlightened ones; purity through bath in holy waters; bodily activity consistent with the mind; not looking at women as objects of pleasure; nonviolence - not hurting any being.
+</details>
 </details>
 
 **अहिंसा** अप्राणि-पीडा, एतत् **शारीरं तप उच्यते।**
@@ -214,6 +241,18 @@ Sloka
 
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+838. Purity' here, being included in austerities, can mean only acts tending to bring about purity (T. C.).  
+829. By vidyagübhyasans' is meant ' jopa-yojia' (T. O.).  
+830. Sri Madhva readers' mounath' as the practice of meditation'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These form the austerity of the body (14).
+</details>
 </details>
 </details>
 

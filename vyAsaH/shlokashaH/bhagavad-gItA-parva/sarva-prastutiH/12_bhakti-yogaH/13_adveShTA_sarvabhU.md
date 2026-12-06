@@ -102,6 +102,18 @@ In these and succeeding verses the Lord mentions the nature of the Karma Yogi wh
 
 भाष्यार्थवु :- हिंदॆ फलाभिसंधिरहित कर्मयोग विशिष्ट भक्तियोग वन्नु अनुष्ठिसुवदे सुकरवु ऎंदु हेळिदरु. मुंदॆ ई ऎरडु श्लोकगळल्लि अंतह भक्तियोगारंभकनु याव याव गुणगळिंद युक्तनादरॆ इंतह फलाभि संधिरहितवाद करनिष्ठॆयिंद कूडिद उपासनॆयिंद तानु प्रीतनागुवॆनॆंदु हेळुत्तारॆ. हागॆये इवॆरडल्लदॆ मुंदिन ऐदु श्लोकगळल्लू ऎंतह स्वभाव गळुळ्ळ ई फलत्याग माडिद कल्मनिष्ठॆयिंद कूडि उपासिसुवनु प्रियनागुवॆनॆंदु हेळि, अतीव प्रियनु यारॆंबुदन्नु तिळिसुवदक्कागि, ई अध्यायदल्लि ऎरडनॆय श्लोकदल्लि हेळल्पट्ट युक्त तमरु यारो अवरे, ननगॆ अतीव प्रियरादव रॆंदु हेळि निगमन माडि, प्रतिज्ञा निगमन वाक्यगळिगॆ ऐककंठवन्नु पपादिसि अध्यायवन्नू हागॆय द्वितीय षट्टवन्नू मुगिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 He who has no hatred in relation to all beings, who is friendly and merciful (towards them) who is free from the sense of possession and egotism, to whom pain and pleasure are alike who is patient
+
+14 Who is contented, who is always guen over to meditation, who has a controlled self, who has firm conmctions, whose attention and intelligence are dedicated to Me that devotee of Mine who is like this, 18 dear to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (12.13):** He who is free from hatred towards anyone, friendly and compassionate, rid of feelings of 'I' anol 'mine', balanced in pleasure and distress'-
+</details>
 </details>
 
 ॥12.13॥ **अद्वेष्टा सर्व-भूतानां** विद्विषताम् अपकुर्वताम् अपि सर्वेषां भूतानाम् अद्वेष्टा,  
@@ -133,6 +145,20 @@ He never hates any being even though they hate him and do him wrong. For he thin
 अद्वेष्टा सत्व भूतां - सत्व भूतगळन्नू द्वेषिसदे इरुववनागि, नम्मल्लि निष्कारणवागि द्वेषिसिदवनन्नू द्वेषिसदे इरबेके ?' ऎंदरॆ, सुम्मनॆ विद्विषतां - द्वेषिसुवरन्नु मात्रवे अल्लदॆ, अवकुश्वतामपि - साक्षात्तागि अपकारवन्नू माडुववरन्नू कूड, अद्वेष्टा - द्वेषिसदे इरुवनागि, नम्मन्नु द्वेषिसदे इद्दरॆ सुम्मनॆ इरबहुदु, प्रत्युत अपकारवन्ने माडुत्तिद्दरॆ, अंतवरन्नु नावु द्वेषिसदे इरलु साध्यवॆ? ऎंदरॆ, मुंदॆ हेळुव अनुसंधान वुळ्ळवनादरॆ साध्यवॆंदु हेळुत्तारॆ ; मदपराधानुगुणं ईश्वरप्रेरितानि भूतानि द्विषन्ति अपकुश्वनिच इति अनुसंदधानः - नानु स्वामिगॆ अपराध वन्नु हिंदॆ माडिरुत्तेनॆ, अदक्कनुगुणवागि ईश्वरनिंद प्रेरितरागि नन्नन्नु ई प्राणिगळु द्वेषिसुत्तारॆ, अल्लदॆ अपकारवन्नू माडुत्तारॆ ऎंब अनुसंधानवुळ्ळ वनागि अवरुगळन्नु द्वेषिसदे इरुववनागि ऎंब तात्पर्यवु. अवरुगळु द्वेषिसि
 
 ऎष्टु अज्ञानदिंद मोहितरु, कर्म परिपाकवु अवरिगॆ ऎष्टु बलिष्ठवादुदॆंब परितापविरबेकॆंदु हेळल्पट्टिरुत्तदॆ. हागॆ अज्ञानवु अवरल्लिरुवदरिंद “सुतरां अनुकत” अंतवरल्लि अज्ञानविदॆये ऎंदु दयॆयन्नु तोरिसतक्कद्दॆंदु उपदेशिसल्पट्टिरुत्तदॆ. अथवा नन्नल्लि निश्चयवा गियू एनादरू दोषगळिवॆयो एनो ? अदक्कागिये हीगॆ द्वेषिसुत्तारॆंब अनुसंधानविरबेकु; अंतवरु दोष प्रकटनॆ माडिदरल्ला ऎंब कृतज्ञताभाव वन्नू तोरिसतक्कद्दॆंदू उपदेशिसल्पट्टिरुत्तदॆ. हीगॆ भावनॆगिंत श्री यति वर्यर भावनॆयु इन्नू श्लाघतरवादुदु, नन्न दुष्कर्मवेनो इत्तु, अदु सर्वॆश्वरनु परम कृपया हीगॆ सुलभवागि कळॆदुहोगलॆंदु सज्जल्पिसि, अवरु नन्नन्नु द्वेषिसुवहागॆयू, अल्पा पकारवन्नु माडुवहागॆयू, माडिरुत्ता नॆंब अनुसंधानविरबेकॆंदु उपदेशिसिरुत्तारॆ. आदरॆ, श्री कृष्णने “द्विषदन्न न भोक्तव्यं” ऎंदु हेळि दुर्योधननन्नु द्वेषिसलिल्लवे ऎंब आक्षेपतंदरॆ, दुद्योधननु प्रत्यक्षवागि तन्नन्नु द्वेषिसलिल्लवु, “पांडर्वा द्विष सेरार्जि मम प्राणाहि पांडवा” ऎंदु हेळिरुवदरिंद, तन्नन्नु द्वेषिसिदवरन्नु तानु द्वेषिसुवदिल्लवु, तन्न प्रिय भक्तनन्नु द्वेषिसिदवरन्नु मन्निसिबिडुव शक्तियु तनगिल्लवॆंदू आ भक्तरिगॆ उंटॆंदु उपदेशिसिरुत्तानॆ. रावणनु तन्नन्नु द्वेषिसिदवनु, “यदिवा रावणस्वयं” ऎंदु हेळि बिट्टु बिडबहुदु, अदू अल्लदॆ सत्येश्वरनु न्यायाधिपति, माजिस्ट्रेट् पदवियल्लिरुववनु, अपराधानु गुणवागि शिक्षिसुव कॆलसवु अवनदु - नावु अंतवन पदवियल्लिल्लवु. आतनु हेगू शिक्षिसुवनु, आतन पदवियन्नु नावु आरोपिसिकॊळ्ळुवदु हास्यास्पदवॆंब भाववू तोरिबरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That devotee of Mine who is like this, who worships Me in this way through karma-yoga, he is dear to Me He has no hatred in relation to all beings, that 18, 18 free from hatred even in relation to those who hate him and those who hurt him He thinks, "These beings hate me and hurt me, prompted by the Lord in accordance with my own transgressions He is friendly, showing a friendly disposition to all beings, even to those who hate him and hurt him He 18 merciful showing mercy to them when they are suffering He 18 free from the sense of possession that is, he is free from the sense of possession with reference to his body, his senses and all things connected with them He is free from egotism, devoid of the wrong notion that the body is the self 604 Hence pain and pleasure are alike to him he is free from the exaltation and depression arising from the pain and pleasure which come from his volitional activities 806 He is patient not being affected even by these two (1 e, pleasure and pain) produced by the contacts (of sense-objects), which are unavoidable
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord goes on to talk about the Karma Yogi in the following two texts as also those to follow.
+
+He stresses the Bhakti aspect in Karma Yoga.
+
+'Adhveshtaa sarva bhoothaanaam'- meaning that he never hates anyone despite himself being hated and wrong being done to him.
 </details>
 </details>
 
@@ -269,6 +295,13 @@ He is 'content', namely, satisfied with whatever chance may bring him for the su
 
 ई संदर्भ दल्लि “नाहारं चिन्न येत्राज्ञ धरमेवा नुचिनयेत् ) आहारोहि मनुष्याणां जन्मनासह जायते” ऎंदु पराशर गीतावाक्यवु अनुसंदे यवु ; येनकेनापि देहधारण प्रत्येण ऎंब प्रयोगवु मुंदॆ १९ नॆय श्लोकदल्लि माडुव “सन्नु येन केनचित् ऎंब अनुवादवन्नु मनस्सिनल्लिट्टु माडल्पट्ट हागॆ तोरुत्तदॆ; मोक्षपर्वदल्लि (२५१-१२) येन केना चिदाच्छन्नो येनकेना चिदाशि तः । यत्रचन शायि स्यां देवा ब्राह्मण॰ विदुः” ब्रह्मवित्तादवनन्नु हेगॆ तिळियुत्तारॆंब विषयदल्लि, अंतवनु हरकुबट्टॆयो यावुदरिंदलो मानवन्नु कापाडिकॊळ्ळुवनु, याव आहारवु विहितवादुदु सिक्कितो अदरिंदले तृप्तनागुवनु, यावुदो ऒंदु स्थळ नॆलवादरू सरिये अल्लि मलगुवनु, इंतवने ब्रह्मवित्तु; हागॆये भारत अजगरोपाख्यानदल्लि “नसन्नि पतितं धम्म, मुपभोगं यद्भ च्छया । प्रत्याचक्षे नचान मनुरुंधे सुदुर्लभम्” नन्न इच्छॆयिल्लदॆ भगवत्सङ्कल्प मूलक उंटागि धर्मदिंद युक्तवाद आहाराद्यु पभोगवन्नु त्यागमाडुवदिल्लवु ऎंदरॆ परिग्रहिसुवनु, हॊंदलसाध्यवादुदन्नु ऎंदिगू अपेक्षिसुवदिल्लवु, अवुगळल्लि आशॆयन्निट्टु अदक्कागि प्रयासपट्टु धनार्जनादिग ळन्नु माडुवदिल्लवॆंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He is content that is, content with whatever thing needed for the maintenance of the body is received by him by chance 606 He Is always given over to meditation, always intent on reflecting about the self as distinct from and freed of contact with the prakrts 07 He has a controlled self, the working of his mind is regulated 08 He has firm convictions that is, he has firm convictions about the teaching given in the science dealing with the self His attention
+
+003 The bhakts included in karma yoga is what it mentioned here and in succeeding verses (TC)
+</details>
 </details>
 
 **सततं** योगी सततं प्रकृति-वियुक्तात्मानुसन्धान-परः;
@@ -291,6 +324,11 @@ He 'ever meditates,' i.e., is constantly intent on contemplating on the self as 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “यदृच्छालाभतुष्टस्य तेजोविप्रस्य वर्धते” ऎंबुदु भागवत वाक्यवु. सततं योगी ऎंदरॆ सततं प्रकृति
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Other qualities are belief that hatred from others is an action of God for his own misdeeds; has friendly disposition towards all; is compassionate; has no regard for his body, senses etc, and has no 'I' ness; no misgiving of body being the self; pain and pleasure or 'distress and joy' mean the same to him; is content; meditates on dedicated to Me',believes that through activities disregarding fruits from them, Vaasudeva alone is worshipped and He will get for me the 'vision of the self'.
 </details>
 </details>
 
@@ -368,6 +406,20 @@ His 'mind and reason are dedicated to Me' i.e., his mind and reason are dedicate
 
 उपासनॆयु कैगूडुवहागॆ माडुवनु ; इंतह अनुसंधान माडुवदे मय्यत मनोबुद्धि ऎंदु हेळल्पट्टितु. हीगॆ आराध्यनागि, प्रीतनागि, अनिष्ट निवृत्ति मूलक इष्ट प्राप्तियन्नुंटुमाडुवदक्कॆ उपयुक्त गुणगळु स्वामियल्लुंटॆंदु तिळिसुव उभय लिङ्गत्ववन्नु बोधिसुव भगवच्छब्दवु, पर मात्मनु कल्याणगुणाकरनू हेयप्रत्यनीकनू ऎंदु तिळिसुत्तदॆ. निरुणनिगॆ भगवच्छवु ऎंदिगू सल्लदु. आदरॆ करगळल्लि अन्यदेवतात्मकनागियल्लवे आरा धनु ऎंदरॆ “अहंहि सत्वयज्ञानां भोक्ताच प्रभुरेवच” ऎंदु (गी. ९. २४) हेळिरुवहागॆ अवरुगळिगॆल्ला अ॰तरामियागि ताने इद्दु कॊंडु, आ यज्ञगळिगॆ भोक्तावागि, आवुगळिंद आराधितनागि, ताने फलप्रदनागिरुवॆ नॆंबुदन्नु बोधिसुवदक्कागि भगर्वा वासुदेवः ऎंब प्रयोगगळु अथवा वसुदेव पुत्रनागि श्री कृष्णनागि अवतरिसिरुव ताने उपदेशिकनादुदरिंद भगर्वा वासुदेव ऎंब प्रयोगवॆंदागलि भाविसबहुदु. ईग हीगॆ हेळि दुदरल्लि, मनस्सिनिंद आर्पणवु, आराधिसल्पडुवनॆंब मनोभाववे ; अनिष्ट निवृत्ति इष्ट प्राप्ति रूप फलप्रदनु वासुदेवनॆंब दृढ निश्चयवे, बुद्धर्पणवु ऎंदु भाविसतक्कद्दु. अनभिसंहित करानुष्ठान दिंदले तानु सुप्रीतनागि अनिष्ठ निवृत्ति मूलक इष्ट प्राप्तिफलवु दॊरॆयुवदु ; हागिल्लदिद्दरॆ कर्मगळिगॆ यावफलवो, अ॰तह अ॰तवाद फलप्राप्तियु दॊरॆयुत्तदॆंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. मनस्सु प्रधानेंद्रियवु, बुद्धियु आत्मगुणवु. बुद्धि यु हेळिदहागॆ मनस्सिन प्रवृत्तियू, इंद्रियगळ व्यापारगळू नडॆयुत्तवॆ. ई बुद्दिये आत्मावाद रथिगॆ सारथियु, ई सारथियु ऒळ्ळॆयवनागिद्दरॆ मनस्सु लगामागि दुष्ट मार्गदल्लि ओडुव इंद्रियगळाद दुष्टाश्वगळन्नु ओडिहोगद हागॆ तडॆयुत्तदॆ. “द्रवतोनार्गासाद्य हयानिव सुसारथि” ऎंदु महर्षियु बुद्धियन्नु सारथियागिये रूपक माडि हेळिरुत्तारॆ. कॆट्ट मार्ग दल्लि ओडिहोगुव इंद्रियगळॆंब दुष्टाश्वगळन्नु मनस्सॆंब लगामिनिंद तडॆदु ऒळ्ळॆमार्गदल्लि होगुवहागॆ माडुवंताद्दु यावुदॆंदरॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+and intelligence are dedicated to Me 09 that is, his attention and intelligence are dedicated to Me in the faith, "The Lord, Vasudeva Himself, is worshipped through works carried out without desire for fruit. And (80) worshipped, He will bring about for me direct vision (of the self)"
+
+**Notes:**  
+604. Sri Sankara renders nirahankura "free from the notion of 1'" This is in accordance with his philosophical position that the individuality of the individual self is due to the limitation imposed by the principle of ahankara on the one and only principle of undifferentiated consciousness Sri Ramanuja vow is that the notion of individuality in the individual self persists even in the state of final release, and that alankara merely leads to the confounding of the body with the self Both the positions are set out in 8 B (111) 005 The pain and pleasure mentioned here arise from egoism and the sense of possession (TC)  
+606 The phrases used here recall IV 12 and look forward to XIII 19  
+607 The meditation here mentioned is not formal yoga, but the reflections leading to it (TC)  
+608. Freedom from thinking over things which are not the self is implied here (T C)  
+609 The faculty of attention is dedicated to the Lord when attention 18 directed to Him as the object of worship that of intelligence, when there is the conviction that He is the giver of all fruits (TC)  
+610 What is enjoined on the karma yogin is that he must behave in such a way the whole world is convinced that he means no harm to it (TC)  
+611 One who fits the description given in verse 15 18 dear to the Lord, even though he lacks the qualifications set out in verses 13 and 14 (TC) Verse 19]
+</details>
 </details>
 
 एवम्भूतो **मद्-भक्तः** एवम्भूतेन कर्म-योगेन मां भजमानो **यः स मे प्रियः।**
@@ -399,6 +451,13 @@ Such a devotee of mine, i.e., who works in this manner as a Karma Yogin, is dear
 च यः ।
 
 । अद्वेषादिगुणगळिरुवदक्कॆ ऒळ्ळॆ निदर्शनवु अजात शत्रुवाद युधिष्ठिरनु. फला भिसंधिरहित करयोगानुष्ठानदिंद, मनसू बुद्धियू सह तन्नल्ले हेगॆ स्थिर वागि निल्लुत्तदॆंबुदन्नु तिळिसुवदक्कागि ई ऎरडु श्लोकगळू प्रयुक्तवॆंदु बोधिसुवदक्कागिये कॊनॆयल्लि मय्यंत मनोबुद्धिः ऎंब प्रयोगवु. करयोगवन्नु फलादि संग रहितनागि माडुत्ता बंदु, उपासनारंभवन्नू नडॆसिदरॆ, ई गुणगळु उत्पन्नवागि नन्न प्रियभक्तनागुवनॆंदु हेळिदरु. मुंदिन श्लोकगळल्लि हागॆये इन्नू उत्कृष्टगुणगळु जनिसि हॆच्चु भक्तियुंटागि ननगॆ इन्नू हितनाद भक्तनागुवनॆंदु हेळुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such a Karma Yogin is dear to Me.
+
+(13, 14)
 </details>
 </details>
 </details>

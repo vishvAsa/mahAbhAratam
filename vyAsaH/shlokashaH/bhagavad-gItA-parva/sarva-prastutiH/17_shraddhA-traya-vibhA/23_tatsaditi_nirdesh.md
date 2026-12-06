@@ -163,6 +163,20 @@ Sloka
 
 आदरॆ ई मूरु पदगळू श्रुतिगळल्लि परब्रह्मवाचकगळल्लवे ? आदुदरिंद ब्रह्मणः निर्दॆशः-परब्रह्मवन्नु बोधिसोणवॆंदु अर्थमाडलु अड्डि एनु ? ॐ ऎंब शब्दवु “ ओ मितिब्रह्म” (शिक्षावल्लि) ऎंबल्लि परब्रह्मनन्ने बोधि सुत्तदॆ, हागॆये तत् ऎंब पदवू * तत्त्वमसि " " तदुचन्नमाः' तदेवं वेदानुवचनेन ” इत्यादि श्रुतिगळल्लू परब्रह्मवाचिकवु ; हागॆये सत् ऎंब शब्दवू “ सदेव सोम्मेदमग्र असीत्‌ सन्मूला ” “सदाय तना '' इत्यादिगळल्लि परब्रह्मवन्नु बोधिसुत्तदॆ ; आदुदरिंद परमात्म साद्दु ह्यार्थक्कागि ओ तत्सत् ऎंब प्रयोगवु न्यायवल्लवो ? आदुदरिंद ल्लवे अध्यायांतदल्लि ॐ तत् सत् ऎंब प्रयोगविरुवदु ? करवु निगुण नादरू ई मूरु परब्रह्मवाचकगळिंद सगुणवागुत्तदॆंदु हेळुवदु सरि यल्लवॊ ? ऎंब आक्षेप तंदरॆ, ॐ तत् सत् ऎंब पदगळु श्रुतिगळल्लि पर ब्रह्मनन्नु बोधिसुत्तदॆंबुवदन्ने नो ऒप्पतक्कद्दॆ ; आदरू आ अभिप्रायवु इल्लि बेकादुदल्लवु ; ई अध्यायदल्लि अंतह अभिप्रायक्कॆ आवश्यकतॆयेनू इल्लवु ; उत्तरार्धदल्लिरुव ब्राह्मणा स्तेन ऎंबल्लि ई अर्थवु सरिहोगु वदिल्लवु ; आदुदरिंद ब्रह्मणः ऎंब पदक्कॆ वेदवॆंदु अर्थहेळि, आर्थवागि वेदविधिगळाद करानुष्ठानगळु हेळल्पट्टवॆंदु भाविसुवदु सर् समसवु. आदुदरिंद ब्रह्मशब्दक्कॆ वैदिकं-यज्ञादिकं ऎंबदागि व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 The threefold expression, 'Om tat sat, is regarded as (the characterisation) of the brahman As associated with st, the Brahmanas, the Vedas, and the sacrifices were made
+
+This threefold expression, that is, the phrase, 'Om tat sal "33 Is regarded as of the brahman, that 18, it becomes connected with the brahman Here the brahman is the Veda By the word (brahman denoting secondarily the) Veda', the ritual prescribed in the Veda 18 spoken of What is prescribed in the Vedas consists of sacrifices and similar rituals Rituals like sacrifices etc become connected with the expression, 'Om tat sat' The connection of the word, 'Om', is on account of its being used at the commencement of the recitation of the sacred hymns as an essential part of the ritual pre- scribed in the Vedas The connection of the words, 'tot' and 'sat', is due to their indicating the character (of the rituals) as worthy of honour The Brahmanas who are associated with this threefold
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Om, tath, sath so has Brahman, been declared, a three-fold appellation of the Absolute. Associated with these symbols Braahmanas, the Vedas and sacrifices were ordained in the past.
+
+Covered so far were the differences of Gunas, w.r.t. sacrifices, austerities and gifts as prescribed in the Vedas. The Lord now turns to Vedic sacrifices punctuated by pranava (Om)and as per connotations of Tath and Sath :
+</details>
 </details>
 
 ओम् इति शब्दस्यान्वयो वैदिक-कर्माङ्गत्वेन प्रयोगादौ प्रयुज्यमानतया;  
@@ -193,6 +207,11 @@ The connection of Om is that it should be invariably used at the commencement of
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई मूरु शब्दगळन्नु ई यज्ञादि कर्मगळिगॆ अन्वयिसुव प्रक्रियॆयु हेगॆ ऎंबुदन्नु व्यक्तपडिसुत्तारॆओ मिति शब्द स्यान्वयः-ॐ शब्दक्कॆ, अन्वयः-संबंधवु, वैदिककरान-वैदिक कर्मगळिगॆ अङ्गवागिरुवहागॆ प्रयोगादॆ-प्रयोगवे मॊदलादवुगळल्लि, प्रयुज्यमानतया-प्रयोगि सिरुवदरिंद ; वैदिककरारंभगळल्लि ॐ ऎंब पदवन्नु सेरिसि हेळबेकॆंब विधि युंटु ऎंब भाववु. तत् सत् इति शब्द योरन्वयः-तत्‌ सत् ऎंब ऎरडु शब्दगळ संबंधवु, पूज्य त्वाय वाचकतया-पूज्यभाववन्नु बोधिसुवद रिंद ; ऎंदरॆ ई तत् सत् ऎंबॆरडु पदगळू आयाया करगळ माहात्म यन्नु हेळुवदक्कागि हेळल्पडुवुवु ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Om Tath Sath', the three-fold experssion refers to Vedas - 'Brahmanah smrithah' Brahman means Veda and refers to ritualistic portion of Veda i. e. sacrifices and other rituals as per Vedas. 'Om Tath Sath' is used in Vedic rituals. 'Om' is such a syllable that without fail it is the first expression used before starting recitation of Vedic hymns. "Tath Sath' conveys that the
 </details>
 </details>
 
@@ -225,6 +244,16 @@ The Brahmanas are those who are to preserve Vedic study as also the Vedas and th
 
 तात्परवेनॆंदरॆ ब्राह्म णा-ब्रह्म संबंधिगळागि वेदाध्ययनक्कॆ अर्हरागि वर्णिकराद ब्राह्मण क्षत्रिय वैश्यरन्नू प्रथमतः एर्पडिसिदवनू नाने ; इदु हिंदॆये चातु र्वण्यं मया स्पष्टं गुणकर्म विभागशः (४. १३) ऎंबल्लि व्यक्तवु. इवरुगळॆल्ला यज्ञारंभ यज्ञपूर्तिगळल्लि ई मूरु पदगळन्नू उच्चरिसबेकॆं बुदु नन्न एर्पाडॆंब भाववु ; हागॆये वेदगळन्नु हेळुव प्रारंभदल्ल मुगिसुवागलू हरिः ॐ ऎंदु हेळबेकॆंदु एर्पडिसिदवनु नाने ऎंब भाववु. इल्लि ब्राह्मण शब्दवु ब्राह्मण वर्णदवरन्नु मात्रवे इल्लि बोधिसुवदिल्लवु; ब्रह्मवॆंदरॆ वेदवागि, अंह वेदद संबंधविरुववरॆल्लरू ब्राह्मणरादुदरिंद त्रैवर्णिकरु हेळल्पट्टरु. यावाग इवरुगळु वेदान्वयिगळादरो, आग वेदाध्ययनादिगळल्लि हरिः ॐ ऎंदु प्रणवादिगळन्नु हेळतक्कद्दॆंबुदु सूचि तवु. विहिताः ऎंबुदक्कॆ निरिताः ऎंब व्याख्यानवु हेगॆ ऎंदरॆ चातुर, र्णादिगळन्नु यावाग उंटुमाडिदनो आग इवू एर्पडिसल्पट्टवु ऎंबुदु व्यक्तवागुवदरिंद आगले निम्मिसल्पट्टवु ऎंदु व्याख्यानवु, वेदगळू निश्मिता ऎंदरॆ कल्पकल्पदल्लि सृष्टिसल्पट्टवु ऎंदु भाविसतक्कद्दल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+expression, that is, the three castes who are connected with the Vedas (or the brahman), as also the Vedas and the sacrifices (gifts and austerities) were made of old The meaning is that they were created by Me in the past
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+rituals are deserving of honour. the Braahmanas are expected to preserve the Vedas and their studies. All these 'were created by Me'. (23)
+</details>
 </details>
 
 त्रयाणाम् ओं तत् सद् इति शब्दानाम् अन्वय-प्रकारो वर्ण्यते।  
@@ -242,6 +271,14 @@ Sri Krsna elaborates in the next verses the nature of the connection of these sy
 वेदगळु अनादि यु ; आदुदरिंद अवुगळ निरिताः ऎंदु हेळुवदर अभिप्रायवेनु ? ऎंदरॆ यो वेदांश्च प्रहिति तक्कॆ” (. ६. १७) चतुरु खनिगॆ तन्न नाभी कमलदल्लि करण कळेबरयोगवन्नुंटुमाडि, आतनिगॆ वेदगळन्नु कळुहिसिकॊट्टनु ऎंदरॆ उच्चारणानुच्चारण रूपदल्लि उ पदॆ शि सि द नु ऎंदु तात्परवु. हागॆये भारत शापद " अनादिनिधना हैषा वागुतृष्णा स्वयं भुवा । आदौ वेद मयि दिव्या यत साः प्रसूतयः' (अ. २३४, ९३) वेदवु अनादियागि नित्यवु, अदक्कॆ नाशवू इल्लवॆंदु हेळल्पट्टितु. आदुदरिंद वेदगळ निरि तत्ववॆंदरॆ यथापूर प्रवरि तत्वम्-प्रळयक्कॆ मॊदलु इद्द हागॆ सृष्टनंतरवू प्रवृत्तियन्नु॰टुमाडोणवु ; अदु हेगॆ ऎंदरॆ परमा तनु चतुर्मुखनिगू, चतुर्मुखनु आतन मानसपुत्ररिगू, अवरु इतररिगू
 
 हीगॆ परंपरॆयागि उच्चारणानुच्चारणॆ रीतियल्लि बंदुदु ऎंब भावव. आदुदरिंद वेदगळन्नु माडिदवरु यारु ऎंदु हेळल्पडलिल्ल. कॆलवरु वेदगळिगॆ परमात्मनू कारणवल्लवु, आदुदरिंद अपौरुषवेयवॆन्नु त्तारॆ. अपौरुषेय वेनो सरि, आदरॆ परम पुरुषनिंद निरितवॆंदु हेळिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The way in which the words, 'Om tal sat', are connected (with Vedic rituals) is described He (Sri Krapa) first speaks about the manner of association with the word, 'Om'
+
+**Notes:**  
+835. Because of the relation established between the Vedas and the sacrifices, sacrifices, etc., by the Creator (T 0.). 886 TC quotes Mans (II 74) as indicating the usage in this matter.
 </details>
 </details>
 </details>

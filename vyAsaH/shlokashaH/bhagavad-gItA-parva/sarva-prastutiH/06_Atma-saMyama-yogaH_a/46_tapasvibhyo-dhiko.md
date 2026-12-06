@@ -113,6 +113,27 @@ This kind of greatness told so far which is present in Yoga is not there in anyt
 
 तपोनुष्ठानवे मॊदलादवुगळिंद, आत्मव्यतिरिक्तज्ञानै- कर्मयोगक्कॆ बेकाद आत्मस्वरूपज्ञानवल्लदॆ अदक्किंतलू बेरॆयाद अन्यदेवतॆगळन्नु कुरितु फलापेक्षॆ यिंद माडुव तपस्से मॊदलादवुगळाद बेरे ज्ञानगळि॰द ऎंब भाववु; य- याव पुरुषार्थवु, साध्यतॆ-साधिसल्पडुत्तदो, केव रश्वमेधादिभिः करभिः- करयोगक्कॆ बेकाद यज्ञरूपगळाद कगळल्लदॆ बरी फलोद्दॆश्यदिंद माडिद अश्वमेधादि कर्मगळिंदलू यश्च पुरुषार्थः साध्यतॆयाव पुरुषार्थवु साधि सल्पडुत्तदो, तेभ सृस्वभ8-3 ऎल्ला अनुष्ठानगळिगिंतलू, योगस्य अधिक पुरुषार्थ साधनत्वात् - आत्मचिन्नरूप योगवु हीगॆ हॆच्चाद पुरुषार्थवाद भक्तियोगक्कॆ बेकाद आत्मावलोकनवन्नु साधिसिकॊडुवदरिंद, ई मेलॆ हेळिद तपस्विगळिगिंतलू ज्ञानिगळिगिंतलू करिगळिगिंतलू, योगी अधिक - फलाभि संधि रहितयोगियु अधिकनु ऎंदरॆ श्रेष्ठनु. योगियू कूड कर्मियल्ल वो ? कम्मिभ्यश्चाधिकोयोगि ऎंदरॆ अर्थवेनु ? ऎंदरॆ अदक्कॆ समाधान वागि केवलै रश्वमेधाभिर्कभिः ऎंब व्याख्यानवु, केवल फलक्कागि अश्व मेधादिगळन्नु अनुष्ठिसुववनु कर्मियु ; अंतह कर्मिगिंत कर्मयोग निष्ठनु फलाभिसंधिरहितनागि अंतह कर्मवन्ननुषिसुवदरिंद श्रेष्ठनॆंब भाववु. तस्मात् - आ कारणदिंद, हे अरुन - ओ अर्जुनने, योगीभव-कर्मयोग नन्ननुष्ठिसि, आत्मचिन्मनॆयन्नु माडुवनागु. इल्लि तपस्सु, ज्ञान, कर्मनिष्ठॆ यवरु निंदिसल्पडलिल्लवु. अवुगळु नश्वरवाद स्वरादि फलापेक्षॆयुळ्ळवरादुद रिंद निकृष्टरु ; अवरुगळे नश्वरवाद ई फलगळल्लि अपेक्षॆयिल्लदॆ इवु मुमुक्षुगळागि नडॆसिदरॆ, निरतिशय फलवन्नु हॊंदुवदरिंद अधिकरु भाववू सूचितवु. हीगॆ अर्थ हेळि • सामंजसवन्नुंटुमाडिद रेने, ई श्लोकक्कू द्रव्ययज्ञासपोयज्ञा ऎंब श्लोकक्कू परस्पर विरोधविरुवदिल्लवु. इल्लि योगी ऎंब शब्दक्कॆ प्रकरणक्कॆ गमनकॊडदॆ परमा तोपासनॆयॆंदु इतररु अर्थमाडिरुत्तारॆ. मुंदिन श्लोकदल्लि हेळिरुवुदु, ई ई योगक्किंतलू इन्नॊंदु उत्कृष्टवाद योगवुंटु ऎंबुदु. भक्तियोग दल्लि उपपादितवादुदु परमापासनॆयु ऎंदु मुंदॆ द्वितीयषट्टदल्लि हेळु वदन्नु सूचिसिरुवदरिंद इदु परमापासनॆयागुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+46 The yogin 18 superior to the performers of austere penances, and 18 considered to be superior even to those who possess (much) know- ledge The yogin 18 superior to the performers of religious rites also Therefore, O Arjuna, do you become a yogin
+
+Whatever object of human pursuit 14 accomplished by mere austere penances, whatever by kinds of knowledge different from the knowledge of the self, and whatever by mere religious rites like the horse-sacrifice-by yoga being the means for a human objective higher than these, the yoqin is superior to those who (merely) perform austere penances, to the men who possess (mere) knowledge and to the performers of (mere) religious rites 313 Therefore, O Arjuna, do you become a yogin
+
+Thus has been described the vision of the self which has been taught in the teaching of Prajapati,314 and which constitutes a part of the supreme science (of the Brahman) Then He (Sri Krona) praises that supreme scierce 315
+
+**Notes:**  
+813 The yogin has also to go through austerities, possess knowledge and So he is differentiated from those who are content carry out religious rites with more austerities, with mere knowledge or with mere rituals (TC)  
+314. See Note 96  
+315. The Lord is here conceived as having, out of His abounding grace, pointed out, on His own initiative, to Arjuna that there is a yoga superior to the yoga of self-realisation A parallel often cited is the similar favour shown to Narada by Sanatkumara in Chand Up (VII 1) Vide the Sribhasya (I. 111. 7) and the Srutapraka ka thereon
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Greater than the austere , greater than those possessing knowledge and greater than ritualists is the Yogin. Therefore Arjuna, do become Yogin
+
+experience of the self') rituals like horse - sacrifice etc, the end achieved through Yoga is greater the Yogin is greater than those practising austerity/possessing learning/performing rituals.
+</details>
 </details>
 
 तद् एवं पर-विद्याङ्ग-भूतं प्रजापति-वाक्योदितं प्रत्यग्-आत्म-दर्शनम् उक्तम्।  
@@ -132,6 +153,11 @@ Thus, so far the vision of the self, which has been expounded in the teaching of
 ऎंब
 
 योगवू, आत्मचिस्तनवू, ऎंदु भाविसि, उपदेशिसिदनॆंदु तात्परवु. केवल तपोभिः ऎंदु भाष्यवन्नु आरंभिसिरुवदु एकॆंदरॆ कर्मयोगदल्लि यज्ञ, दान, तपस्सुगळुंटु; इवुगळन्नु इवुगळन्नु फलाभि संधियिंद : माडिदरॆ नश्वरफलवु ; फलाभिसंधिरहितवागि अनुष्ठसिदरॆ आग अतिशयितवाद आत्माव लोकनसिद्दि युंटागुवदरिंद, केवल फलाभिसंधियिंद माडिद ऎंब अर्थ वन्नु बोधिसुवदक्कागि केवल शब्द वु. कल्मयोगिगळल्लि तपस्सु, ज्ञान, कर अनुष्ठातृगळुंटु. अंतवरन्नु व्यवच्छेदिसि हेळुवदक्कागि इल्लि केवल वॆंब शब्दवॆंदु तिळियतक्कद्दु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arjuna, therefore become a Yogin (46).
 </details>
 </details>
 </details>

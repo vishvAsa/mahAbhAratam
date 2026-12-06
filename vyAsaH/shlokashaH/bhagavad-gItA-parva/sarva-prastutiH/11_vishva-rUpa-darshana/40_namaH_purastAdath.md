@@ -162,6 +162,26 @@ Bhashyakarar in Vedartha sangraha.
 
 इदॆंदू, ईगलू हेळल्पट्टितॆंदू, प्रमाणगळन्नु प्रदर्शिसुत्तारॆ. (२) “त्वया ततं विश्वमनंतरू प” (३८) ऎंदु हेळिरुवदे ईगलू अनुवाद माडि सत्वं समास्कोषि ततोऽसिसर्व' ऎंदु हेळिरुत्तारॆ. सत्वशब्द वाच्यत्व उंटागुव दक्कॆ कारणवन्नु बहु स्पुटवागि उपपादिसि हेळुत्तारॆ कारणवु शरीरात्म भाववे विना इन्नु यावुदू अल्लवु. विश्ववॆल्ला भगवंतनिगॆ शरीरवु, भग वंतनु अवुगळिगॆल्ला आत्मा आदुदरिंद मनुष्यनॆंब शब्दवु देहवन्नु कुरितु हेळिदुदादरू, आ मनुष्यनल्लिरुव आत्मावन्नु हेगॆ हेळुत्तदो हागॆये विश्वद ऎल्ला वस्तुगळन्नू बोधिसुव शब्दगळू, अवुगळिगॆ आत्मावागिरुव भगवंत नन्ने तत्तच्छ रीरक परमात्मनॆंदे बोधिसुत्तवॆ. इदरिंद भगवंतनिगॆ सर्व सामानाधिकरण्यवू, सत्वशब्द वाच्यत्ववू कॊडुत्तदॆंदु उपपादिसुत्तारॆ. ई अर्थवे हिंदॆ ३८नॆय श्लोकदल्लि हेळल्पट्टितु. अदे ई श्लोकदल्लू सर्व॰ समापोषि ततोसिसर्वः ऎंदु अनुवाद माडल्पट्टु सर्वशब्द वाच्यत्ववु भग वंतनिगॆ उंटागुवदक्कॆ “ अहमात्मा गुडाकेश” ऎंदु हेळिरुवहागॆ विश्व क्कॆल्ला आत्मावागिरुवदरिंद ऎंदु सुव्यक्तवागि हेळिरुत्तानॆ. शरीरात्मभाव दिंद हीगॆ सामानाधिकरण्यवन्नु हेळिरुवुदु शृतिगळल्लि अनेकस्थळगळल्लि कंडु बरुत्तदॆ. पुरुषसूक्तदल्लि “सभूमिं विश्वतोवृता” ऎंदु हेळि “पुरुष एवेदं सर्वं” “आत्मावेदं सर्वं” (छा॰, ७-२५-२) “नारायण एवेदं सर्वं” (नारायणोपनिषत्तु) पुरुषने ई समस्त विश्ववू ऎंदू सामानाधिकरण्यवु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Salutations salutations to You a thousand times, and yet again and again salutation salutation to You
+
+40 Salutations to You in front and from behind Salutations to You from all sides, 0 You who are all things
+
+Arjuna seeing the Lord in an extremely wonderful form, and with his eyes widely open (like a blossomed flower) from joy and bowing down in great awe," prostrated on all sides
+
+O Being of infinite power, You are of unmeasured herosem You pervade all, and therefore You are all
+
+O being of infinite power, being whose power cannot be measured, You are of measureless heroism.571 You pervade everything by being the Self hence, You are all. The meaning is that You alone are denoted by every word For You have everything for Your mode, on account of all the host of intelligent and non-intelligent things being Your modes by reason of their constituting Your body. In the passag H, O being of infinite forms, by You the universe 18 pervaded" (XI 38) and "You pervade all things therefore You are all" (XI 40) it has been stated very clearly that pervasion by being the Self is the only reason for the statement of identity with all things by way of grammatical equations, as in the passages, "You are the indestructible (individual self), (matter which is both) the existent and the non-existent " (XI 37) and "You are Vayu, Yama, Agui" (XI 39)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** My salutations to You from front and behind and from all sides, All (40 a) ... O Lord of infinite prowess and bravery! You are all -prevading and
+
+You, infinitely powerful and brave, pervade all as their self and hence You are all of them, therefore the sentient and non-sentient entities forming Your body are Your prakaaras (modes): previous texts (11.38 and 11.40) substantiate this.
+</details>
 </details>
 
 "त्वम् अक्षरं सदसत्" (गीता 11।37), "वायुर् यमो ऽग्निः" (गीता 11।39) इत्यादि-सर्व-सामानाधिकरण्य-निर्देशस्यात्मतया व्याप्तिर् एव हेतुर् इति सुव्यक्तम् उक्तम् --  
@@ -184,6 +204,20 @@ In the texts, 'O by You of infinite form, is the cosmos pervaded' (11.38) and 'Y
 हागॆये मुंदॆ “यच्च कि॰चिज्जगर्त्य दृश्यते शूयतेपिना, अंतर्बहिश्च तत्सर्व॰ व्याप्य नारायणस्थितः” ऎंदु सर्व व्याप्तियन्नु १०नॆय अनुवाकदल्लि हेळि, ११रल्लि सब्रह्मा सशिव सेंद्रकरः परमस्वराज् ऎंदु सामानाधिकरण्यवन्नु बोधिसितु. इदु बहु सुस्पष्टवु, ऎल्लि ऎंदरॆ छांदोग्यदल्लि, “ऐतदात्मविदं सत्वं तत्सत्यं स आत्मा तत्वमसि श्वेतकेतो इति” (छा॰, ६-८-७) चिदचित्तुगळिगू परमात्म निगू यावागलू शरीरात्मभाववु इद्दे इरुत्तदॆ. आदुदरि॰द हि॰दॆ सन्मूला इत्यादिवाक्यगळिंद शरीरात्मभाववन्नु हेळि, अनंतर ऐतदात्मं - इवॆल्लवू परमात्मनन्ने आत्मावागि हॊंदिरुवदरिंद सर्वविश्व सामानाधिकरण्य उंटा गुवदरिंद, निनगू आतने आत्मावागिरुवदरिंद, नीनू आतने ऎंदु सामाना धिकरण्यवु बोधिसल्पट्टितॆंदु बहुसुलभवागियू स्पुटवागियू अर्थवु हॊरडु इदॆ. स्वरूपैक्यवन्नु कृतियु इल्लि बोधिसितु, ऎंदु हेगॆ अर्थमाडुत्तारो तिळियदु. इदं सर्व॰ ऎंबल्लि चित्ताद जीवतत्ववू अंतर्गतवु. ऐतदात्म ऎंदु हेळिरुवदरिंद ई जीवात्मनिगू परमात्मनु आत्मा ऎंदु हेळिदंता यितु. इदरिंद जीवात्म परमात्म भेदवे हेळल्पट्टिते विना स्वरूपै क्यवु हेळल्पडलिल्लवु. आदरॆ कारणावस्थॆयल्लि सूक्ष्म चिदचिद्वि शिष्टतॆयु, काल्यावस्थॆ यल्लि बहुस्कां ऎंदु हेळिरुव रीत्या स्कूल चिदचिद्विशिष्टतॆयु, हीगॆ शृतिसूत्र गळु कारणक्कू कारक्कू अनन्यत्ववन्नु उपदेशिसुवदरिंद सामानाधिकरण्यवु
 
 कूडुत्तदल्ला, हागल्लवे “तत्वमसि” ऎंबल्लि हेळिद सामानाधिकरण्यवु ? हीगिरुवाग सामानाधिकरण्य निर्दॆशस्य आत्मतया व्याप्तिदेव हेतुः ऎंदु हेगॆ हेळल्पट्टितु ? ऎंदरॆ ई ऎरडु अवस्थॆयल्लू शरीरात्मभाववे इरु वदरिंद हागॆ प्रयोगवु. “सर्वं खल्विदं ब्रह्म तब्बलानिति शांत उपा सीत ” इत्यादि प्रमाणगळल्लि तोरिबरुव सामानाधिकरण्यवू ई विधवादुदे कारणकाररूपवागि ऐक्यवु तोरिबंदरू आ कारण काव्यगळल्लि ई शरीरात्म भाववे सामानाधिकरण्यक्कू, सर्वशब्द वाच्यत्वक्कू, हेतुवु ऎंदु अव धारणदॊंदिगॆ इल्लि हेळल्पट्टितु. नारायणानुवाकदल्लू हीगॆये “नारा यणाद्रह्माजायते, नारायणाद्रु जायते” हीगॆ कारण कार रूपसंबंधवन्नु हेळि “ब्रह्मानारायणः शिवनारायणः” इत्यादि वाक्य गळिंद सामानाधिकरण्यवु हेळल्पट्टिरुत्तदॆ. कारणावस्थॆयल्लू काव्यावस्थॆ यल्लू ई शरीरात्मभाववु सदा इरुवदरिंदले, ततोसिसर्वः ई आत्मावागि रुव व्याप्तिये ई सामानाधिकरण सर्वशब्द वाच्यत्वगळिगॆ कारणवॆंदु एव ऎंब अवधारणदॊंदिगॆ सुस्पष्टवागि उपदेशिसल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+571 Sri Sankara takes anantavirydmutavikrama' as one word He renders • virya' an admarthya', (capacity), distinguishing it from estroma, which is glossed as parikrama (valour)  
+572. There are two readings, Lavedah and tavemah. Both are referred to by Sri Sankara, Sri Ramanuja reads toreman, and Sri Sankara tovada
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Pervading of the self is the reason for terming them 'as one with You'.
+
+The co-ordinate predication is seen in the images 'You are imperishable, being as also non-being', You are Agni, Yama etc. (40a and 40b).
 </details>
 </details>
 </details>

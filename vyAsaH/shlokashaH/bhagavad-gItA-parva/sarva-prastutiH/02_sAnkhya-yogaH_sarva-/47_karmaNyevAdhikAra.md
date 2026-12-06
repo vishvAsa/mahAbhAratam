@@ -113,6 +113,16 @@ As for obligatory, occasional and desiderative acts taught in the Vedas and asso
 
 फलगळल्लू ममतॆयिरकूडदॆंब भाववु. इल्लि करत्वविल्लवॆंबनुसंधानविर बेकॆंदु हेळल्पट्टिते विना कत्वविल्लवॆंबर्थवल्लवु. कल्ला शास्त्रार्थवात् ऎंब शारीरक सूत्र प्रकार शास्त्रदल्लि ई जीवात्मनिगॆ कत्व उंटॆंदु हेळल्प ट्टिरुत्तदॆ. आदरॆ आ कत्ववु स्वतंत्रवादुदल्लवॆंदू, अदु परमात्मनिगधीन इदरॆंदू, परात्तु तप्पुते ऎंब सूत्रदल्लि उपपादिसल्पट्टिरुत्तदॆ. आदु रिंदले आक मष्य नुसंधेयं ऎंदु हेळल्पट्टितु. हीगॆ परमात्म निगॆ अधीनवादरॆ ई चेतननु एकॆ प्रयत्निसबेकु ऎंबाक्षेपणॆयुंटागुत्तदॆ. आदुदरिंद कृतप्रयत्ना पेक्षस्तु ऎंब मुंदिन सूत्रदल्लि *ई* जीवात्मन स्वबुद्धि यिंद सर्व प्रयत्नवन्नु सर्वॆश्वरनु अपेक्षिसि अनुमतियन्नु कॊट्टु जीवात्म निंद कॆलस माडिसुत्तानॆ. प्रथम सङ्कल्पदल्लि आतनिगॆ स्वातंत्रवन्नु कॊट्टु, अदन्नु नडॆसिकॊडुवनू अवने ऎंदु तिळियतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+47 To work alone 18 your right and never to the fruits (thereof). Do not become (ie, do not regard yourself as) the cause of work and (sts) fruit, nor have attachment to inaction
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Your is to work only, but never to the fruit thereof Do not be impelled by the fruits of work. Nor have attachment inaction.
+</details>
 </details>
 
 तत्-सम्बन्धितयावगतेषु **फलेषु** न कदाचिद् अप्य् अधिकारः --
@@ -178,6 +188,16 @@ What is told in mula sloka as मा फलेषु, the word मा is not न
 
 यावाग कत्वक्कॆ तानु हेतुवल्लवो, फलक्कू हेतु ऎल्लवॆंदु हेळुव आवश्यकतॆये इल्लवॆंदु मुंदॆ हेळुत्तारॆ, फलस्यापि - फलक्कू (ई, नत्वं देतुरित्यनुसंधेयं - नीनु कारणवॆंदु अनुसंधानविरकूडदु. अदु हेगॆ ऎंदु तिळियुवदक्कागि कुन्नि वृत्ता दे ऎंदरॆ हसिवु निवृत्तियागु वदे मॊदलाद फलगळहागॆ ऎंब भाववु. ऊटवेनो ईतनु माडुत्तानॆ. अद ऎंद हसिवु निवारणॆयु हेगॆ इवन अधीनवल्लवो, हागॆये यावविध फलक्कू ईतने कारणनागुवदिल्लवु, ऊटमाडुवदरिंद कुवृत्ति ऎंब फलवे उंटागु वदिल्लवॆंदु इल्लि निषेधिसलिल्लवु, ईतने कारणवल्लवॆंब अनुसंधानविरबेकॆंब भाववु. ऊटमाडिदर फलवु तन्न अधीनवल्लवादुदरिंद ऊटमाडुव क्षेशवु तानॆ एकॆ ऎंदु उदासीनदिंद हेगॆ त्यागमाडलु साध्य विल्लवो हागॆये विहित कानुष्ठानद फलत्यागवु उपदेशिसल्पट्टिरुवदरिंद निहित करानुष्ठानद केश ताने एकॆ ऎंदु औदासीन्यवु कूडदॆंबुदु बोधितवु. जगत्तु प्रत्यक्षमूलक सत्यवादरू मिथ्या ऎंब भ्रमॆयुक्तवाद अपलापमाडि हेळुव अनुसंधान द हागल्लवु. सत्यवागियू ईतने कारणवल्लवु, आदुदरिंदले अ॰तह अनुसंधा * आ इ कवु. चार्वाकनु हेळुवहागॆ यावुदो ऒंदु संघटनॆयिंद * वू फलवू उंटागुत्तदॆ ऎंदु ऊहिसतक्कद्दे ? ऎंदरॆ हागू अल्लवु, एकॆंदरॆ आतनु कंडिरुव फलसाधनॆगॆ बेकाद सत्व परिकरगळु इद्दरू फल सिद्धिसदे इरुव संदर्भगळुंटु; हागॆ इरुवदु चााकन अनुभवक्कू गोचरवागिर बहुदु, आदुदरिंद फलक्कॆ तानु मात्रवे ऎंदिगू हेतुवागुवदिल्लवु. हागा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to obligatory, occasional and desire-winning rites which are (all) taught in the Vedas as associated with some specific fruit or other, to the (performance of such) rite alone there is the right for you who are established in sattva and are desirous of salvation But never is there any right to the fruits which are known to be associated with such (te) Because that which is associated with fruits is of the form of bondage, and because that (rite) which is done merely for its own sake and is of the form of My worship becomes the means for salvation, do not become the cause of (both) work and (its) fruit Even in respect of the rite performed by you, it is necessary to meditate on you, who are established in pure sattva and are desirous of salvation, not being the agent. Similarly, it is necessary to meditate upon your not being the cause even of the appeasing of hunger and such other results (of worldly works helpful for the performance of enjoined reli- gious rites) Later on, it will be taught that both these (te, the agency of action and the bringing about of fruits) ought to be con- sidered as belonging either to the gunas or to Mo who am the Lord of all Do work, thinking thus 73
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having got settled in Satthva, despite some results emanating from obligatory/ day-to-day / occasional acts, you have the right only to perform them, and not in their fruits. While desire for fruits results in bondage, renouncing them results in My worship and a way release. You also do not look upon yourself as an agent for acts with the idea of reaping their fruits - established as you are in pure satthva and desirous of release. Also think that you are not the for
+</details>
 </details>
 
 **मा** च कर्म-फलयोर् **हेतुर् भूः** -- त्वयानुष्ठीयमाने ऽपि कर्मणि नित्य-सत्त्व-स्थस्य मुमुक्षोस् तवाकर्तृत्वम् अप्य् अनुसन्धेयम्।
@@ -213,6 +233,13 @@ I am the cause.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 दरॆ ई करॆ फलगळिगॆ हेतुवु यारु ऎंब प्रश्नॆयुंटागुत्तदॆ. अदक्कुत्तरवन्नु मुंदिन वाक्यदिंद बोधिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+cause of appeasing hunger etc.
+
+Arjuna, perform your duties re- nouncing attachment and established in Yoga; perform works equipoised in regard to success and failure. Such equanimity is said to be Yoga.
 </details>
 </details>
 
@@ -301,6 +328,15 @@ I am only the cause is not correct; when it is being done due to the
 
 तदुभयं - आ कर्मक्कॆ हेतुवू फलक्कॆ हेतुवू सह आ ऎरडू, गणेषुवा - त्रिगुणात्मकवाद प्रकृतियल्लियागलि सर्वॆश्वरे मयिना - सर्वक्कू नियावाद नन्नल्लियागलि, अनुसंधेय मिति-अनुसंधान माडतक्कद्दॆंदु, उत्तर - मुंदॆ ऎंदरॆ मूरनॆय अध्याय दल्ल (३, २७, २८) पुनः १८नॆय अध्यायदल्लि (१८, २५. ६) नक्षते- हेळल्पडुत्तदॆ. जीवात्मनु अणुवु. आतनिगॆ प्रकृति संबंधरूप शरीर मनस्सु इंद्रियगळिल्लदॆ कर्मवन्नु माडलारनु, आदुदरिंद फलवू इल्लवादुदरिंद गुणेषुवा ऎंदु हेळिदरु. इदक्कू नियामकनागि सर्वनियावाद सर्वॆश्वर नाद ताने प्रधानकारणवादुदरिंद सर्वेश्वरे मयिवा ऎंदु हेळिदरु ई अभिप्रायवे “अधिष्टानं तथाका” ऎंदारंभिसि “दैवंचॆ वात्र पंचमं” ऎंदु मुगिसि (१८. २६ रल्लि) हेळिरुत्तदॆ. अल्लि हेळल्पट्ट ऐदु हेतुगळल्लि करक्कॆ प्रधानकारणनु ईतन कानुगुणवाद दैवसङ्कल्पवु. आदुदरिंद कर्मक्कू फलक्कू अनेक हेतुगळिरुवाग, ताने करक्कू फलक्कू हेतुवॆंब बुद्धियु सरिय इवु आदुदरिंदले माकफलहेतुर्भू8 - ऎंदु उपदेशिसल्पट्टितु. तानु का तानु फलवन्नु साधिसिदॆ ऎंबभिप्रायवु रजस्तमोगुणगळ विजृंभणॆयागि अदु मुंदॆ निंदिसल्पडुत्तदॆ. आदुदरिंद एवमनुसन्धाय करकुरु - हीगॆ अनुसंधानमाडि कर्मवन्नु माडतक्कद्दु, कर्मक्कू फलक्कू ननगॆ संबंधविल्ल वादरॆ नानु एकॆ कर्ममाडतक्कद्दॆंब उदासीनभावक्कॆ मार्गविल्लवु. हागॆ अपार्थवन्नु पुरस्करिसिदरॆ, उपायानुष्ठानक्कू कारणविल्लवागुत्तदॆ; आग गीतो पदेशक्कॆ अवकाशविल्लवागुत्तदॆ. आदुदरिंद ई संदर्भदल्लि विहितकर्म परित्यागवु हेळल्पडलिल्लवु, तानु कर्मवन्नू फलवन्नू साधिसिदॆ ऎंब अनुसंधान कूड दॆंदू, कर्मफलगळिगॆ तानु हेतुवल्लवॆंब अभिसंधियिंद, फलापेक्षॆयिल्लदॆ विहित कर्मवन्नु माडिये तीरबेकॆंदु हेळिदंतायितु. कॆलवरु विहितकर्मगळू सह प्रपन्ननिगॆ आवश्यकविल्लवॆंदु अभिप्रायपडुवरु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Dhananjaya, action with motives is far inferior to action done with evenness of mind. Do seek refuge in equipoise of mind. Poor and wretched are they who act with a motive for results.
+
+A man with evenness in mind, sheds here and now both good and evil. Therefore strive 'for the practice of Yoga. Skill in action lies in Yoga.
+
+Agency of action and the fruits, it will be stated later, should be deemed to be related to Gunas, alternatively to Me, 'who am the Lord of all'. Do your duty thinking that way and have no attachment to inaction as stated: 'I will not fight'. Have interest only in discharging the duty like this war (47).
+</details>
 </details>
 
 एवम् अनुसन्धाय कर्म कुरु।
@@ -356,6 +392,11 @@ With regard to inaction, i.e., abstaining from performance of duties, as when yo
 
 भ, अव, एतदेव स्पुटीकरोति
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To maction, that is, to refiamng from performing (obligatory duty), as when the declaration was made by you, "I will not fight," let there be no attachment in you The purport is let there be attachment in you only to war and such other duties in the manner pointed out above
+</details>
 </details>
 
 उक्तेन प्रकारेण युद्धादि-कर्मण्य् एव सङ्गो ऽस्त्व् इत्य् अर्थः।
@@ -385,6 +426,14 @@ told as ‘न योत्स्यामि इति’. So the निषे�
 आदरॆ करवाधिकारस्ते ऎंदु कर्मदल्लि अधिकार हेळि, नीनु कर्मक्कॆ हेतुवल्ला ऎंदु तिळि ऎंदू बोधिसिदरॆ परस्पर विरुद्धवागलिल्लवे ? उपायानु स्नानवन्नू सह माडुवदुतानॆ हेगॆ ? ऎंदरॆ अदक्कॆ समाधानवन्नु हेळुत्तारॆ. विहित करवेनो माडलेबेकु, करॆ माडुवाग अनुसंधानवु हेगिरबेकॆं दरॆ तिळिसुत्तारॆ.
 
 अकरणॆ ऎंदे अर्थमाडिरुत्तारॆ. इदन्नु प्रकरणानुगुणवागि अर्जुननिगॆ ज्ञाप कक्कॆ तरुवदक्कागि निदर्शिसुत्तारॆ :-“नयोत्सा मि” इति - “नानु युद्ध माडुव दिल्लवॆंदु, यत्न याहितं - यावुदु निन्निंद हेळल्पट्टि तो, तत्र अंतह संदर्भदल्लि, ते - शास्त्र दृष्टियुळ्ळ निनगॆ, नसस्तु - संबंध बेडवु, हाग दरॆ इन्नु यावुदरल्लि सण्ण विरतक्कद्दु ऎंदरॆ शास्त्रविहित कर्म माडुवदरल्ले सण्ण विरतक्कद्दॆंबुदन्नु प्रकरणानुगुणवागि बोधिसुत्तारॆ. उक्तन प्रकारेण मेलॆ हेळिद प्रकारदिंद, युद्धादि करव - क्षत्रियधर्मवाद युद्धादि कर्मदल्ले, सत्यर्थः - संबंधविरलि ऎंबुव तात्पर्यवु, हीगॆ हेळि दुदरिंद इतर मूरु वर्णदवराद ब्राह्मण वैश्य शूद्ररिगू अवरवर वर्णा श्रम कर्मगळल्लि सण्णविरबेकॆंदु उपदेशिसिदंतॆ आयितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Tlus alone He (Sri Krsna) makes clear
+
+**Notes:**  
+73 The reference is to the teaching later given in III 27, 28, 30
 </details>
 </details>
 </details>

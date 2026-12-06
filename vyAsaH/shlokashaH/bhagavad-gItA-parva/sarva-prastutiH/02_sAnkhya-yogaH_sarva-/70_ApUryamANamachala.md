@@ -46,6 +46,11 @@ title = "70 आपूर्यमाणमचलप्रतिष्ठं"
 
 मूलक्कॆ अर्थवु :- हिंदिन श्लोकदल्लि जितेंद्रियनिगॆ आत्मावलोकनसिद्धि युंटॆंदु हेळल्पट्टितु. अंतवनु शब्दादिगळ मध्यदल्लिद्दरू आतन मनस्सु विकारवन्नु हॊंददे इरुत्तदॆंदु हेळुत्तारॆ. ई अवस्थॆयु मेलिन आत्माव लोकन सिद्धियुंटागिरुव अवस्थॆगिंत स्वल्प कम्मियादवस्थॆयॆंदु भाविसतक्कद्दु; हिंदिन अवस्थॆयल्लि विषय गोचरतॆये यिल्लदिरुव रात्रियहागॆ अप्रकाशवागि रुव अवस्थॆयु. यद्वत् - हेगॆ, आपूरमाणं - स्वतः तुंबिरुव, अचल प्रतिष्ठं - चलिसदहागॆ इरुव ऎंदरॆ यावागलू ऒंदे रीतियल्लिरुव, समुद्रं समुद्रवन्नु, इतर नीरु बंदु नीलि अथवा सेरदे इरलि हॆच्चु कम्मियागदे यावागलू ऒंदे रीतियल्लिरुत्तदॆंदु हेळल्पट्टितु. इंतह समुद्रवन्नु, आपः - नदिगळ नीरुगळु, प्रविशस्ति - प्रवेशिसुत्तवो, ऎंदरॆ समुद्रवु हेगॆ ई नदी प्रवाहगळु बंदु सेरिदरू विकारवन्नु हॊंददॆ तन्न ऎल्लॆयन्नु हेगॆ अतिक्रमिसुवदिल्लवो, तद्वत् - हागॆये, सत्व कामाः - समस्त विषयगळू, यं - याव इंद्रिय निग्रहमाडि आत्मावलोकनदल्लिरुववनन्नु, प्रविशस्ति-प्रवे शिसुत्तवॆयो ऎंदरॆ समुद्रवु हेगॆ वृद्धि हासरूप विकारवन्नु हॊंदुवदिल्लवो हागॆये विकारवन्नु हॊंदुवदिल्लवु. अदन्ने मुंदॆ व्यक्तपडिसुत्तारॆ. सशानि माति सः - अंतवनु, शां - मनस्सिन शांततॆयन्नू, ऎंदरॆ नित्य निरवद्य निरतिशय स्वात्मानुभवरूपवाद आनंदवन्नु, आप्पोति - हॊंदुवनॆंब भाववु. कामकामा-ऐहिकादि कामगळन्न पेक्षिसुवनादरो, न ऎंदरॆ न शास्ति माड्कॊति - स्वात्मानुभवरूप आनंदवन्नु हॊंदलारनु ऎंब तात्परवु. ॥७०॥
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.70):** sarve
+</details>
 </details>
 
 यथा आत्मनैवा**पूर्यमाणम्** एक-रूपं **समुद्रं** नादेया **आपः प्रविशन्ति**, आसाम् अपां प्रवेशे ऽप्य् अप्रवेशे वा समुद्रो न कञ्चन विशेषम् आपद्यते;
@@ -83,6 +88,22 @@ Just as the river waters enter into a sea which is by itself full and still and 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु :- यथा - इदु यद्वत्तॆंबुदर व्याख्यानवु, सैनैवापूर माणं - तन्निंदले पूर्णवागिरुव एकरूपं - इदु, अचल प्रतिष्ट्य - ऎंबुदर व्याख्यानवु, यावागलू ऒंदे विधवागिरुव ऎंदरॆ वृद्धि प्रासगळिल्ल
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+70. He attains to peace into whom all desires enter, as the waters enter into the ocean, which is (ever) being, filled and (yet) remains unaltered and within its bounds but not he who craves after objects of desire
+
+The ocean shows Even so that self-
+
+The waters of rivers enter into the ocean which is becoming full by itself and is of the same (unchanging) form no difference whether the waters enter or not controlled sage whom all objects of desire, that is, objects of sense like Bound, enter-within the range of whose sensos they pass--he attams to peace
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord speaks now on the state attained by one whose senses are restrained and has a serene mind.
+
+This is the Braahmi-state, O Arjuna, having reached it, delusion is overcome. And established in this state even at the hour of death, one wins the self.
 </details>
 </details>
 
@@ -122,6 +143,20 @@ When one is immersed completely in the abundance of the defect-free eternal unpa
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 दिरुव समुद्रवन्नु, नादेय्य 8 - नदिय संबंधवाद, आपः - उदकगळु, प्रनि तन्नि - प्रवेशिसुत्तवो, ई वाक्य तात्पर्यवन्नु विशदीकरिसुत्तारॆ-आसां - ई नदिय संबंधवाद, अपां - उदकगळ, प्रवेशेष्य प्रवेशेच - प्रवेशदल्लिया गलि, अप्रवेशदल्लियागलि, समुद्रवु, नकंचन विशेषमापद्यते - स्वल्पवागलि वृद्धि प्रासरूप विशेषवन्नु हॊंदुवदिल्लवो, एवं - हागॆये इदु तद्वत् ऎंबुदरर्थवु, सकामा ऎंदरॆ शब्दादयो विषयाः - समस्त शब्दादि विषयगळू, यं ऎंदरॆ प्रकरणानुगुणवागि, संयमिनं - ऎंदु अर्थ माडि दरु, याव इंद्रियनिग्रहविरुवनन्नु, प्रशस्ति ऎंदरॆ इंद्रिय गोच “कां या - इंद्रियगळिगॆ गोचरवागिरुव भाववन्नु हॊंदुत्तवॆयो, ऎंदरॆ स्वल्पवू विकारविल्लदहागॆ हॊंदुत्तवॆयो ऎंबर्थवु. अन्न पानगळु हॊट्टॆयन्नु प्रवेशिसुवहागॆ विषयगळु इंद्रियगळन्नु प्रवेशिसबेकागिरुव दिल्लवादुदरिंद, इंद्रिय गोचरतां यांति ऎंदु व्याख्यान माडिरु तारॆ, सः- अंतह इंद्रियवन्नु निग्रहिसिदवनु, शांति मापोति ऎंदरॆ शब्दादि इंद्रिय गोचरतां आदन्नॆष्टो नागन्नेनु इत्यादि, शब्दादिगळु इंद्रिय गोचरत्ववन्नु हॊंदिदरे आगलि हॊंददे इद्दरेयागलि, स्वात्मावलोकनतृप्ति यिंद विकारवन्नु हॊंदुवदिल्लवो, स एव अंतवने, शांतिमातीत्यर्थ- मनश्यांतियन्नु हॊंदुवनॆंबर्थवु नकाम कामि ऎंदरॆ, यश्यब्दादिभि र्निक्रियते - यावनु शब्दादि विषयगळिंद विकारवन्नु हॊंदुवनो, स:-अंत वनु, कदाचिदपि - ऎंदिगू कूड ऎंदरॆ शब्दादि विषयगळिंद विकारवु अड गुव तनकवू, नशांतिमाड्तिति-मनश्यांतियन्नु हॊंदुवदिल्लवु ऎंदरॆ अदरिंद आत्मावलोकनवु उंटागुवदिल्लवॆंब भाववु. शब्दादि विषयगळु इंद्रिय गोचरतॆयन्नु हॊंदिदरू, ई जितेंद्रियनु समुद्रनंतॆ विकारवन्नु हॊं दुवदिल्लवु, आत्म दर्शनदल्ले मग्ननागिरुवनॆंदु हेळल्पट्टितु. यावनु शब्दा दिगळिंद एकारहॊंदुवनो आतनिगॆ आत्मदर्शनरूप आनंदविल्लवॆंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The meaning is that he alone attains to peace, who, solely on account of the contentment arising from seeing nus own self, feels no agitation both when objects of sense like sound come within the range of his senses and when they do not But not he who craves after objects of desire whoever is agitated by sound and other sense-objects, he never, indeed, (even in the absence of such sense-objects) attains to peace
+
+**Notes:**  
+92 This state, slightly below that described in the previous stanza, 18 OTH where the mind takes note of the objects of the senses without being disturbedl by them  
+93 The reference here is to one who has not yet secured the vision of the self, but is striving for it
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'yaa' means for those beings the Buddhi (understanding) having self for its object is night, meaning as obscure as night to them, but he, who has restrained the senses being serene is awake w.r.t. the self. i.e. has the vision of self. In respect of senses like sound all are awake but a sage has such objects covered by night - he is awake only to the self (70).
 </details>
 </details>
 

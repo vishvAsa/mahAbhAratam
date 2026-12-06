@@ -104,6 +104,26 @@ It was told that फलान्तरवासना and देवतान्�
 
 गुणगळे मॊदलादवुगळ माहात्मयुळ्ळवनु, परमकारुण्यदिंदलू आश्रित रल्लिरुव वात्सल्यदिंदलू सह, सत्व समाश्रयणीयत्वाय-समस्तरू नन्नन्नु आश्रयिसि उत्तीर्णरागलि ऎंब भावदिंद ऎंदरॆ नन्नल्लि शरणागति मॊदलाद उपायानुष्ठानद्वारा नन्नन्नु आश्रयिसलि ऎंब भावदिंद, अजहभाव एव ई मेलॆ हेळिद परत्व सूचक कल्याण गुणगळन्नु बिडदेने, अवतार कालदल्लि तन्न स्वभावगळन्नु मरॆसिकॊळ्ळदॆ अवतरिसुवनॆंदु हिंदॆ अवतार रहस्यवन्नु बोधिसुव श्लोकगळिंद व्यक्तवु. (गी, ४, ६) वसुदेवन पुत्रनागि अवतीर्ण इति अवतरिसिरुत्तानॆंब, परं भावं - परत्व सूचक भाववन्नु, अदु ऎंथाद्दॆंदरॆ, अव्ययं-नाशरहितवादुदु, मत्तु अनुत्तमं-सवो ष्टवादुदु, इदक्किंतलू उत्कृष्टवादुदु इल्लद इंतह परत्ववन्नु, अजानन- तिळियदे इरुववरागि, प्राकृत राजसूनु समानं इहलोकद राज कुमारनिगॆ समाननागि इतः पूत्वं - इदक्कॆ मॊदलु, अनभिव्यक्तं - इदु अव्यक्तं ऎंबुदर व्याख्यानवु, जन्मवॆत्तदे इद्दवनु, इदानीं-ईग करवशा जन्मविशेषं प्राप्य व्यक्तिं - कर्मवशनागिरुवदरिंद जन्मवन्नु ऎत्ति सर्वरिगू ऒब्ब मनुष्य रूपवन्नु, आदन्नु ऎंदरॆ प्राप्तं - हॊंदिरुवनन्नागि, मां- नन्नन्नु, अबुद्धयः - ज्ञानशून्यरु, मन्य॰ते - तिळियुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 Not knowing My transcendent state, which is imperishable and unsurpassed, those who are wanting in intelligence think of Me as an unmanifest thing (ie, individual self) which has obtained a mamfest form (in a human embodiment)
+
+Persons wanting un intelligence do not know My transcendent state which is imperishable and unsurpassed that 18, they do not know that I who am worshipped by all nites, who am the lord of all, and whose e sential nature and attributes are not capable of definition by speech and mund, have incarnated as the son of Vasudeva without giving up My true character, by reason of the lughest mercy and maternal solicitude for those that resort to Me and so that I may be the refuge of all They regard Me as being like a prince of this world,
+
+who was, prior to the present time, unmanifest and who, having now attained a particular birth by the force of karma, has obtained, that is, come to have a manifest form. Hence they do not resort to Me, nor do they worship Me by suitable rites
+
+He (Sri Krapa) states why He is not made known thus.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ) their planets but My eventually
+
+Ignorant are those not knowing My unsurpassable and imperishable nature.
+
+They do not know that I am the Lord of all, propitiated in all rites, beyond speech and mind and to provide refuge incarnated, without giving up My Supreme nature, as the son of Vasudea.
+</details>
 </details>
 
 प्राकृत-राज-सूनु-समानम् इतः पूर्वम् अनभिव्यक्तम् इदानीं कर्म-वशाज् जन्म-विशेषं प्राप्य **व्यक्तिम् आपन्नं** प्राप्तं **माम् अबुद्धयो मन्यन्ते।**
@@ -146,6 +166,18 @@ HE must be different from everyone else. How can a boy lift a huge mountain and 
 
 इदरिंद ज्ञानिगळु हागॆ भाविसुवदिल्लवॆंबुदु व्यक्तवु. नन्नल्लि परंभाववन्ने तिळियु वरु ऎंदु हेळिदंतायितु. अतः मां नाश्रयने - आदुदरिंद अज्ञरु नन्नन्नु आश्रयिसुवदिल्लवु, नन्नन्नु शरणहॊंदुवदिल्लवु, नकरभि राराधय निच-आदुदरिंद स्ववर्णोचित कर्मगळिंदलू, नन्नन्नु आराधन रूपवाद स्तुति नमस्कार अर्चनॆगळिंदलू, पूजिसुवदिल्लवु. भजनवॆंदरॆ उपायानुष्ठानवु ; इल्लि उपासनॆयु, अदु सिद्धिसुवदक्कागि तद रूप कर्मयोगवन्ने अनुष्ठि सुवदिल्लवु ; हीगिरुवाग नन्नन्नु अवरु उपासिसुवदॆंबुदु ऎंदिगू इल्लवु. यावाग उपासनॆयु इल्लवो अदक्कॆ उपकारकगळागि स्तुति नमस्कारादिगळन्नू कूड माडुवदिल्लवॆंब भाववू तोरिबरुत्तदॆ. भजनवु ऎंदरॆ आश्रयणवु प्रपदनवागलि आगबहुदु. इल्लि मन भाव मजानंत ऎंबुदक्कॆ प्रमाण सिद्धवाद नन्न यथार्थवाद स्थितियन्नु तिळिदवरागि ऎंदु कॆलवरु अर्थ माडिरुत्तारॆ. हीगॆ हेळिदरॆ श्लोक स्वारस्यक्कॆ कुंदकवु. ई लोकदल्लि अनेकरु अबुद्धयः - अज्ञरे सरि एकॆंदरॆ पर॰ भाव मजानंतः - कण्णिगॆ काणुवहागॆये नन्न परत्ववन्नु नाना विधवागि व्यक्त पडिसिरुत्तेनॆ ; यशोदॆगॆ बायल्लिये समस्त विश्ववन्नू तोरिसिदुदू अनेक तन्न दिव्य चेष्टितगळाद गोवर नोद्धरणादि अतिमानुष दिव्य चेष्टितगळन्नू तोरिसिदुदू अनेक असुररन्नु अति सुलभवागि कॊंदुदू हीगॆ तन्न परं भाव मजान॰तः तन्न
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+864. Resorting to the Lord here means worshipping Him after taking refuge in Him as described earlier (T C.).  
+366. 'Yoga-maya' is taken to be descriptive of the prakris It is pointed out by T. C. that the word,' yoga', being generally used in the sense of relation or association, here stands for that which is associated (in various configurations with the solves). Mayd' means that which is capable of bringing about wonder. ful effects, namely, the prairis. Thus, we get the sense of the prakrts as aSSO- ciated with the selves in various configurations This association with the prakrti hides the Lord from the selves. In consequence of this, when the Lord incarnates to provide an opportunity for all to resort to Him, most people mistake Him to be a more human being and no more. Verse 271
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Considering Me as a worldly prince, they think that because of Karma I have assumed a finite form through birth.
+</details>
 </details>
 
 अतो मां न श्रयन्ते, न कर्मभिर् आराधयन्ति च।
@@ -169,6 +201,11 @@ Therefore, they do not resort to Me, nor do they worship Me.
 
 वर्णाश्रमधर्मs, do not do स्तुति, नमस्कार etc and this is told as न कर्मभिः आराधयन्ति च.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+So they do not worship Me (24).
 </details>
 </details>
 

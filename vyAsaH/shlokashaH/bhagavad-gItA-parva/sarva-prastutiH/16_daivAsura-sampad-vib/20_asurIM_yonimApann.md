@@ -68,6 +68,11 @@ Sloka 16.20 16.20
 
 भाष्यार्थवु मेलॆ हेळिद रीतियल्लि आसुरस्वभाववुळ्ळवरु जन्म जन्म दल्लू उत्तरोत्तर निकृष्ट भाववन्नुळ्ळवरागुत्तारॆंदु हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 Fallen into demoniacal wombs, deluded in birth after birth and without attaining (knowledge about) Me at all, O Arjuna (Kaunleya) ' they go from there to the lowest state
+</details>
 </details>
 
 मद्-आनुकूल्य-प्रत्यनीक-जन्मापन्नाः  
@@ -96,6 +101,11 @@ Sloka 16.20 16.20
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎ॰ब स्वदोषगळे कारणवॆंब भावदिंद हेळुत्तारॆ. मदानुकूल्य प्रत्यनीक जन्म मापना - इदु आसुरीं योनिमापन्नाळि ऎंबुदर व्याख्यानवु, नन्न आज्ञा रूप शास्त्रगळ आनुकूल्यवन्नु प्रतिभटिसुव जन्मवन्नु हॊंदिदवरु ऎंदरॆ नन्न आज्ञॆगळन्नु मारि नडॆयुवरु, पुनरसि जन्म नि जन्मनि - पुनः पुनः प्रति जन्म दल्लू, मूढाः – ऎंदरॆ मद्विपरीतज्ञानाः - नन्न विषयदल्लि व्यत्यस्तज्ञान वुळ्ळवरु, मां-नन्नन्नु, अप्राव हॊंददेने, अस्तिभगर्ना सरेश्वरो वासुदेवः - हेय प्रत्यनीकनागि, कल्याणगुणाकरनागि, दिव्य वैकुंठदल्लि नित्य मुक्तरुगळिगॆ सेवॆयन्नु ईयुव मत्तु ई लोकादिगळन्नॆल्ला नियमिसुव स्वामियागियू वासुदेवनॊब्बनुंटु, इति ज्ञान म् प्राप्य ज्ञानवन्नु हॊंददॆ, इदु मूढा ऎंबुदरिंद तोरिबरुव अर्थवु ततः ततः - मुंदॆ मुंदक्कॆ, जन्मनः – जन्मद मूलक आधमांगति-तिर गादि निकृष्णावस्थॆयन्नु या-हॊंदुवरु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Failing to attain Me, Arjuna, these stupid souls are born again and yet again in demoniac wombs and verily sink to the abyss.
 </details>
 </details>
 
@@ -129,6 +139,16 @@ Never 'attaining Me,' viz., never arriving at the knowledge that Vasudeva, the L
 
 इल्लि मूढ शब्दक्कॆ मद्वि परीतज्ञानरु नन्न विषयदल्लि व्यत्यस्तवाद अभिप्रायवुळ्ळवरु ऎंदु हेळिरुवदरिंद, अवरु मौड्यवु ऎष्टरमट्टिगॆ ऎंदरॆ हेयप्रत्यनीकनागि कल्याणगुणाकरनागि, ई समस्त विभूतिगू आत्मावगि नियामकनागि वासुदेवनॊब्बनिद्दानॆंबदागि ज्ञान कूड इल्लदिरुव मूढरु ऎंदु विवरिसिद्दारॆ. इल्लि विपरीतज्ञानवे भ्रमवु, प्रकर णानुगुणवागि तन्न विषयज्ञानदल्लि भ्रमवु ; इदन्नु जीवेशैक्यभ्रांतियॆंदु तत्वत्रयाधिकारदल्लि हेळिरुत्तारॆ. ई भ्रमवु मूरु तत्वगळुंटॆंब ज्ञानदिंद तॊलगुत्तदॆंदु उपदेशिसिरुत्तारॆ. शास्त्र जन्यज्ञानवु सत्ववृद्धिगॆ आवश्यकवॆंदु हिंदॆ हेळल्पट्टितु. शास्त्र जन्य ज्ञानराहित्यवु रजस्तमोगुणगळ अभिवृद्धिगॆ हेतुवु. आदुदरिंद इंतवरिगॆ जन्म जन्मक्कू निकृष्ट भाववे ऎंबुदु तात्परवु. सश्वेश्वरनागि ननगॆ परम हितवन्नु माडबेकॆंदु कंकणबद्धनागिरुव परमा तनु ऒब्बनुंटु ऎंब इष्टु मात्रवादरू ज्ञानविद्दरॆ, क्रमेण स्वल्प उत्कृष्ट स्थितियन्नु हॊंदुत्ता बरबहुदु. अदे इल्लवादुदरिंद उत्तरोत्तर जन्मजन्मक्कू अधम गतियन्नु हॊंदुत्ता होगुवरु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+They attain births which are agaust friendliness towards Me. And they get deluded repeatedly in birth after birth that is, they get perverse knowledge about Me Without attaining Me at all, that 1s, without attaming the knowledge that Vasudeva, the Lord, remains as the ruler of all 80s they go from there, from that birth, only to the lowest state
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Deluded as they are these men having 'perverse knowledge' concerning Me are born repeatedly becoming antagonistic towards Me and not knowing yet that Vaasudeva, the Supreme Lord, really exists, they fall into the abyss (20).
+</details>
 </details>
 
 **ततः** ततो जन्मनो **ऽधमाम्** एव **गतिं** यान्ति।
@@ -161,6 +181,11 @@ The sequence of lower births attained by those of aasura svabhaava is told here.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि ततः ऎंब शब्दक्कॆ ततस्ततः ऎंब व्याख्यानवु पापं प्रज्ञां नाशयति क्रिय माणं पुनः पुनः । नष्ट प्रज्ञः पापव नित्य मारभते नरः ऎंब श्रुत्यर्थ वन्नु मनस्सिनल्लिट्टु, यावाग प्रज्ञॆयु नष्टवागुत्ता बंतो, आग बरुत्ता बरुत्ता जन्मजन्मक्कू ऒंदक्किंत ऒंदु कीळागि हीनावस्थॆयन्नु हॊंदुवनॆंदु हेळल्पट्टितु. हीगॆ अधोगतियन्नु हॊंदुत्ताहोदरॆ कडॆगॆ नरकप्राप्तियू कूड उंटागबहुदॆंब भाववु. ॥ २० ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krspa) proceeds to describe the root-cause of the per dition of the soul803 which is meant by the demoniacal nature
 </details>
 </details>
 </details>

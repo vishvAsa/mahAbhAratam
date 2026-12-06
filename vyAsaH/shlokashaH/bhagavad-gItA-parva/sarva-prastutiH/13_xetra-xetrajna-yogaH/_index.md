@@ -148,6 +148,35 @@ In the first षट्क, the देहात्मविवेक was taught s
 
 मत्तु सण्णतियू कूड व्यक्तवु. सङ्गति एनॆंदरॆ - हिंदॆ ऎरडनॆय अध्यायदल्लि हेळिद जीवात्मस्वरूपद अनुवाद पूरैकवागि देह, आत्म, इवुगळ स्वरूपगळल्लि वैलक्षण्यवू, निस्संशयवाद यथार्थज्ञानवे मॊद लादवू, “देहात्मनो -रूपं”' ऎंदारंभिसि आरु विषयगळु हेळ ल्पडुत्तवॆंदु श्री यतिवरर अवतारिकॆयु, श्री यामुन मुनिगळ श्लोकवन्नू श्री भाष्यकाररु हेळिरुवदन्नू, परिशीलिसिदरॆ ऎरडक्कू ऐक कंठवु व्यक्तवादरू, श्री यतिवरर अवतारिकॆयु अदर विवरणॆयागिरुत्तदॆ. “देहस्वरूप मात्माप्ति हेतु राष्ट्र विशोधनम् । बंधहेतुर्विवेक त्रयोदश उदीर ते” ऎंबुदु अवर सह श्लोकवु. अदरल्लि देह स्वरू पवु हेळल्पडुत्तदॆ ऎंबल्लि आत्मस्वरूपवु हेळल्पडुत्तदॆंदु व्याख्यान माडिदरु, स्वरूपवॆंदु हेळिदुदु स्वभावक्कू उपलक्षणवु. इवुगळ विवेकानु संधान प्रकारगळू हेळल्पडुत्तवॆंबुदु तात्परवु ; तानु अदरिंद विवेकिसि तिळिदु कॊळ्ळुव विवेकॊत्थज्ञानवाद “समं सद्वेषु भूतेषु” (गी, १३, २७) ऎंबल्लि तोरिबरुवुदु विवक्षितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the first group of six chapters has been taught the realisation of the real nature of the individual self by the seekor as forming an essential ingredient in the worship of Vasudeva, the Lord who 18 the Supreme Brahman and is the supreme object of attainment, and as capable of being accomplished by the two deciplines known as jhana-yoga and karma-yoga 616 And in the middle (group of six chapters) the discipline of the yoga of one-pointed and uninterrupted devotion, attained as a result of the knowledge of the true nature of the Lord, who constitutes the lughest goal, ard of His glory, has been taught It has also been pointed out secondarily that for those who long for pre-eminent sovereign power end for those who long merely for the state of self-sufficient rolation (Lauralya) of the self, the discipline of devotion (bhakti-yoga) is the means of attaining their several objectives
+
+Now, in the next group of six chapters the real nature of the prakrts, of the self, of the universe which consists of these in combi- nation, and of the Lord, the essential character of (the disciplines of) karma, jñāna, and bhakts and the methods of adopting them all of which have been taught in the (first) two groups of six chaptere are thoroughly examined 617 In regard to this (third group of six chapters), u the thirteenth (chaptor), the attributes of the body and self, a thorough examination of the real nature of the body, the means for attaining the self freed of the body, the investigation of the real nature of the self in a state of separation, the cause for the association of such a self with animate matter, and the method of reflecting over the distinction (between the body and the self) are all dealt with 618
+
+**Notes:**  
+616 Vide G82  
+617 The thorough ex sintration or bodhana consists in clearing all doubts about earlier teachings, by making clear what has been implied, enunciating what has not been stated and supplying what is needful for completion of the Bettse (T. C)  
+618 Sri Ramanuja s introductory remarks are based on G 8 2-4,27 and 17
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the first set of six chapters (hexad) it was stated by the Lord that the means for attainment of Vaasudeva comprised realisation of the individual self forming 'an anga' or ancillary of to the upaasana of Bhakti Yoga type; further that it could be achieved through Jnaana Yoga or Karma Yoga. The second hexad (the next six chapters) covers Bhaktiyoga nishte' or
+
+single-minded devotion to Bhakthi Yoga preceded by teaching on knowledge about the Lord and His glory. Also taught I was that Bhaktiyoga forms the means for both i) those desiring supreme aishvarya and ii) those aspiring aathma
+
+kaivalya only (self-realization).
+
+In the final hexad from 13th to 18th chapters, the subjects of i) Prakriti (material body) and Purusha (the self) covered already in the previous two hexads as also their combination which is the Universe, ii) the Ruler - His Nature and iii) the nature of Karma, Jnaana and Bhakti and methods of their practice, are dealt with.
+
+looking
+
+In the present, i.e. the 13th chapter (the first chapter of third hexad) which includes the longest commentary by Ramanuja for one single text (viz the text 2)deals with a host of topics: 1) swaroopa (nature) of the body and self (aatma),2) body's 'yaathaatmashodana' - closely at the real nature of the body, 3) means of attaining the self as separated from the body and 4) looking closely at its nature in disembodied state, 5) the reason for such a pure self to be bonded with matter
+
+(Prakriti) and 6) investigating the mode of body-self discrimination.
+</details>
 </details>
 </details>
 

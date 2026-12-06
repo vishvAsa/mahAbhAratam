@@ -99,6 +99,43 @@ If in delusion, you do not wage this war, which has started and which is the dut
 
 अकीरिगिंतलू मरणवे श्रेयस्करवॆंदु अर्थ माडिदरु, इदरिंद फलितांश वेनु ऎंदरॆ, वीरक्षत्रियनादवनु ऒंदुवेळॆ मरणवन्नादरू बयिसबहुदे विना अकीरिगॆ ऎंदिगू ऒळगागकूडदु ; प्रारंभिसिद युद्ध त्यागवु सात्मना सरियल्लवॆंबुदु भाववु. “जीर्व भद्राणि पश्यति” ऎंबुदु युद्धा रंभमाडिद वीरक्षत्रियनिगॆ हेळिदुदल्लवु. मरणवु अकीरिगिंत हेगॆ श्रेयस्करवु ऎंदरॆ धर्मयुद्धदल्लि क्षत्रियनिगॆ मरणवु स्वर्ग अथवा मोक्षप्राप्तियन्नुंटु माडुवंतादु; इदु मुंदॆ ३७ नेय श्लोकदल्लि हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+33 If then you will not fight this war which is (your) duty, you will be giving up your duty and honour and then will acquire sin
+
+This
+
+58 The injury done to the sacrificial victim does not cause sin analogy is given in order to convince Arjuna of the righteous duty of war even though it involves killing Several theories about sacrificial killing are dis
+
+ussed in S B (III 1 25) Sri Ramanuja's view is that sacrificial killing is no injury at all, as it leads the soul of the victim to blissful worlds Similarly, if Arjuna kills anyone in the war, the soul of the killed person will go to Srarga hence Arjuna's killing anyone in war is no sin
+
+59 The doors of Heaven being kopt open indicates that the page to Heaven is unobstructed Sukhinah (lit the happy ones) are taken to be the fortunate ones,
+
+and their luck consists in the opportunity that comes to them such luck is due to the accumulated store of the effects of good actions
+
+If, out of delusion, you will not fight this war, which has started and which forms the legitimate duty of a Ksatriya (like you), then owing to your not performing the duty that has been begun, you will forfeit the unsurpassed bliss which is the fruit (of the performance) of your duty and the unsurpassed glory arising from victory, and will acquire unsurpassed sin 60
+
+**Notes:**  
+60. (1) Dharmya' is taken as dharma' or duty (11) The kirts (or honour') which is given up is taken to be that to be won by victory in this war Sri Sankara finds there a reference to the glory won in the past by such deeds as the fight with Siva 61 The vorse has both cha' and ap', two words meaning and' or 'also' Sri Ramanuja therefore takos api' in the sense of even' and applie it to beings' thus we get the reference to the competent and the incompetent Again, death is preferable to dishonour according to the Ksatrya code More over, while death in war makes for heaven, disgrace leads to hell (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In case due to delusion you keep off from fighting this war which has commenced, (which is your duty as kshathriya), as a result of flinching from your duty, you will lose extradinary happiness
+
+1125
+
+If, however, you do not perform your duty of fighting this righteous war, then you will be shirking your duty and losing your reputation, you will incur sin.
+
+Nay, people will always speak of your infamy and for one enjoying popular esteem, dishonour is death. worse than
+
+And the warrior - chiefs who have thought highly of you will despise you thinking that you have fled the battle-field due to fear.
+
+Your enemies, disparaging your might, will describe you in unbecoming words. What could be more distressing than that?
+
+flowing from discharging the duty and victory; in addition you will be subject to great sin (33).
+</details>
 </details>
 </details>
 

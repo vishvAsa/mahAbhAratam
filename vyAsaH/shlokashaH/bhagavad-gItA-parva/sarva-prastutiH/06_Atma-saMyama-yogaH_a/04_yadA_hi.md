@@ -112,6 +112,29 @@ That is why bhashya is तत्सम्बन्धिषु च कर्म�
 
 गळन्नु सत्येश्वरनल्ले अर्पिसुवदरिंद अंतह कर्मानुष्ठानमाडुववनिगॆ याव विध सङ्गवू इल्लवु. आदुदरिंद निषिद्द काव्य कर्मगळॆगू अल्लद कर्म गळु करसु ऎंब पददिंद विवक्षितवु, नानुषजते ऎंबुदक्कॆ कर्मयोग माहात्मयिंद प्राकृतगळाद अस्सिरगळाद कर्मगळल्लि मनस्से प्रवर्तिसला रदु ऎंबुदन्नु सूचिसुवदक्कागि न सण्ण मर्हति ऎंब व्याख्यानवु. सण्णवु आत्मानुसंधान स्वभावदिंदलॆ हुट्टलेलारदु ऎंब तात्पर्यवु, मूलदल्लि यदाहि ऎंब प्रयोगविरुवदरिंद, उत्तरार्धदल्लि तदा हि ऎंदु इट्टु कॊळ्ळ बेकॆंदु सूचिसिरुत्तारॆ. आगीग सर्वसल्प सन्यासरूप शमवु उंटागि योगा रूढनागुवनॆंदु हेळिरुत्तारॆ. इदरिंद अंतह सण्णविरुवतनक इवरु योगा रूढनागुवदिल्लवॆंबुदू अभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4. For when one has no lingering attachment for the objects of the senses, nor for activities (connected with them), then, indeed, has he re- nounced all desires and is described as one who has ascended to yoga
+
+When this yogin, on account of his disposition being such as to have only the experience of the self, has no lingering attachment, that 18, 18 not capable of attachment to sense-objects, that is, material things other than the self, and activities connected with them, then, indeed,
+
+he has renounced all desires and is described as having ascended to yoga. Therefore, to one who wishes to ascend to yoga, he being (then) susceptible to the experience of the objects of the senses, karma-yoga which consists in the practice of non-attachment to these objects, becomes the sole cause for success in yoga Hence one who desires to ascend to yoga should perform karma-yoga which consists in the practice of non-attachment to sense-objects.
+
+He (Sri Krana further) explains the same
+
+**Notes:**  
+273. Sarva-sankalpa-sannyasi" in glo@ed by Sri Ketikete pe one who has renounced all things which impel desires for objectives id this World and, the next  
+274. T. C explains that the figure is of the holf struggling in the sea of sashara. The mind can eather lift up the self and save it, or ntake it ink down into ruin an Ր  
+275. The útman which is conquered is, according to Sri Sankara, the karya karana-sanghäta, the aggregate of the bodRandate,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When a man ceases to have attachment for the things of the senses or to actions and has renounced all desires of the world, then he is said to have climbed to the heights of Yoga
+
+Indriyaartheshu - when a Yogin loses attachment to all objects like senses, excepting the self, he is said to have climbed 'the heights of Yoga'.
+</details>
 </details>
 
 तस्माद् आरुरुक्षोर् विषयानुभवार्हतया तद्-अननुषङ्गाभ्यास-रूपः कर्म-योग एव निष्पत्ति-कारणम्।  
@@ -133,6 +156,13 @@ Therefore, for one wishing to climb to Yoga, but is still disposed to the experi
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई श्लोक मत्तु हिंदिन श्लोक इवुग इंदुंटागुव तात्पर्यार्थवन्नु मुंदिन वाक्यदिंद दयपालिसुत्तारॆ. तस्मात्- आ कारणदिंद, आरुरुक्ष - कर्म योगारंभ माडुववनु, विषयानुभ नार्हतया - इन्नू विषयानुभववन्नु माडलु योग्यनागिरुवदरिंद, तद ननुषाभ्यास रूपः - अंतह विषयानुभवरूप कर्मगळ संबंधविल्लदिरुव हागॆ अभ्यासरूपवाद कर्मयोगवॆ', योग निष्पत्ति कारणम् - आत्मावलो कन रूपवाद योगद विपाकदॆशॆगॆ कारणवु. हीगॆ श्री कृष्ण भगर्वारवर उप देशाभिप्रायवन्नु तिळिसि, प्रकृत अर्जुननु ग्रहिसतक्क विषयवेनॆंबुदन्नु मुंदिन वाक्यदिंद व्यक्तगॊळिसुत्तारॆ. अतः - आ कारणदिंद, विषयाननुषबा ब्यासरूपं करयोगमेव - विषयगळल्लि संबंधविल्लदे इरुव अभ्यासरूप वागिरुव कर्मयोगवन्ने, आरुरुक्षवु, कुल्यात् - माडतक्कद्दु. हीगॆ विषय गळ अननुषजाभासवन्नु माडुवदरिंद कॊनॆगॆ विषयगळल्लि संपूर्णाननु षण्णवे प्राप्तवागुत्तदॆ. इदे हिंदिन श्लोकदल्लि शमश्य बीदिंद हेळल्प टितु. सर्वसल्प संन्यास दॆशॆयु प्राप्तवागबेकु, रूढनॆनिसुवनु ; ऒंदु ऎरॆडनॆय श्लोकगळल्लिन “सन्यास” शब्दक्कू सर्वसल्प सन्यासत्वदल्लिये तात्पर्यवु ऎंबुदन्नू इदरिंद ग्रहिसतक्कद्दु. हीगॆ आत्माव लोकनदल्ले मनस्सन्निडुवदरिंद बाह्य विषयगळल्लि अवुगळ अनुभवक्कागि प्रवृत्ति गळल्लि मनस्सु होगदॆ इरुवदे, शमवॆंदु हेळिदुदर अभिप्रायवे नॆंदरॆ अंतवनिगॆ देहात्म भ्रमॆयु संपूर्णवागि तॊलगितु ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore one intending to ascend but is still disposed (inclined) to experience sense-objects, Karma Yoga comprising detachment to them contributes to the success in Yoga.
+
+Hence for such success in Yoga, one must practise Karma Yoga getting detached from sense - objects (4).
 </details>
 </details>
 

@@ -66,6 +66,18 @@ Because the word ऊष्म is used while telling about the various classes of
 
 भाष्यार्थवु :- ई श्लोकदल्लि ऊष्मपाः ऎंदरॆ पितरः- पितृगळु, एकॆं दरॆ “ऊष्मभागाहि पितरः” ऎंदु श्रुतेः श्रुति प्रमाणविरुवदरिंद, एते सरे इवरॆल्लरू, पूर्वार्धदल्लिरुव येच ऎंब प्रयोगविरुवदरिंद, एते सत्व ऎंदु इट्टु कॊळ्ळबेकॆंब तात्पर्यवु, विस्मय मापन्ना - इदु विस्मिताः चैव ऎंबुदर व्याख्यानवु, विस्मयवन्नु हॊंदिदवरागि, त्वां- ईग विश्वरूप दर्शनवन्नु दयपालिसिरुव निन्नन्नु, वीकने नोडुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The host of eleven Rudras, Twelve Adityas eight Vasus, the Saadhyas, the Vishvedevas, two Ashwin Kumaras, the fortynine Maruths the manes, the , Yakshas, Asuras, and Siddhas, all are beholding You in wonder.
+
+Ooshmapaah' meaning manes (or pithrus) since it has shruthi- pramaana; indeed the manes get the hot portions of the offerings (Taittriya Braahmana : 1.3.10).
+</details>
 </details>
 
 
@@ -81,6 +93,11 @@ All these, struck with amazement, behold You.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ ई निन्न महत्ताद रूपवन्नु अवलोकिसिदवरॆल्ला आश्चर्यभरितरादवरॆंदु हेळल्प ट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The host of all these gaze upon You in amazement (22).
 </details>
 </details>
 </details>

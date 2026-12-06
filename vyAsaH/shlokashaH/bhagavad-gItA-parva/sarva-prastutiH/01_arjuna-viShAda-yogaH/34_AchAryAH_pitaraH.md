@@ -74,6 +74,18 @@ Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** (O slayer of Madhu Krishna, these I would not kill, they might slay me , even for the throne of three worlds -
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

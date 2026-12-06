@@ -69,6 +69,18 @@ Hence 'tis not meet for us to despatch the party of Dhṛitarāshtra along with 
 
 हे जनार्दन - ओ आश्रित विपक्षरन्नु मर्दिसुव श्री कृष्णने, लोभोप हत चेतसः - दुराशॆयिंद हॊडॆयल्पट्ट मनस्सुळ्ळ, एते - ई कौरवरु, कुल
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore, Krishna, it is not befitting that we kill our relations , the sons of Dhritharaashtra. For how can we happy after killing our own kinsmen
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

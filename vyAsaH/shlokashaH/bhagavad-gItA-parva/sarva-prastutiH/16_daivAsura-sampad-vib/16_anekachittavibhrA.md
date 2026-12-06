@@ -79,6 +79,22 @@ Sloka
 
 भाष्यार्थवु-ई आसुर प्रकृतिगळु इन्नू ऎंतवरॆंदु उपपादिसि, अंतव रिगॆ प्राप्तवागुव अनर्थवु नरक प्राप्तियॆंदु हेळुत्तारॆ. आदश्वरादि सहकारं ऋते - हिंदॆ माडिद पापपुण्यरूप अदृष्टवेनु, भगवत्स इल्लवेनु, आदिपददिंद तन्न इंद्रियगळ सुस्थिति, प्रयत्नगळु, मुंदॆ १८नॆय अध्यायद १४नॆय श्लोकदल्लि हेळिदवु सूचितवु, इंतवुगळ सहायवु यावुदू इल्लदॆ, स्व नैव-तन्निंदले,सत्वं करुं शक्यमिति कृता-समस्तवू माडल्पडलु साध्यवॆंदु कृता-समस्तवूमाडल्पडलु भांतियिंद भाविसि, एवं कुरां तच्छ कुय्यां अत्म कुरां इति - हीगॆ माडुवॆनु, अदन्ने माडुवॆनु बेरे इन्नॊंदु विधवागि माडुवॆनु ऎंदु, इदु अनेक चित्र विभ्रांतरु हेगॆ ऎंबुदर उपपादनॆयु, अनेकचित्त विभांता नाना विधगळाद चिंतॆगळिंद कूडिद मनस्सिन विकारगळन्नुळ्ळवरु, इल्लि विभाना ऎंबुदक्कॆ श्री देशिकरवरु विक्षिप्ताः मनश्चांचल्यवुळ्ळवरॆंदागलि अथवा विप रीत ज्ञानवुळ्ळवरॆंदागलि अर्थमाडबहुदॆंदु तिळिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16. Bewildered by numerous thoughts, surrounded by a network of delusion, addicted to sensual enjoyments, they fall down into impure
+
+hell.
+
+Supposing that it is possible to do, by themselves, all things with- out the aid of destiny, the Lord and such other necessary factors needed for producing results, they are bewildered by numerous thoughts to the effect, "Thus may I do, and this I may do, and another thing I may do" In this manner, they are surrounded by a network of delusion Greatly addicted to sensual enjoyments, they die in the middle (of their attempts to satisfy their desires) and fall into impure hell
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Perplexed by many anxieties, bound by a mesh of delusions, addicted to sensual enjoyments they fall into the foulest Naraka.
+
+Believing that they themselves, without any help from the Lord or destiny, have achieved success and shall achieve yet another, they are confused by diverse thoughts and one caught up in the mesh of delusion.
+</details>
 </details>
 
 एवं-रूपेण मोह-जालेन **समावृताः**,  
@@ -163,6 +179,20 @@ Those who have surrendered their burden of protection to Bhagavan would be havin
 
 They say अदृष्टेश्वरादिसहकारम् ऋते – adrushta is karma.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+796. Nāma-yazñash', according to Sri Sankara, means through sacrifices which are so only in name'. T. C. refers either to this, in its own words, or quotes some similar explanation to the effect: Yajna-amakhya-matrah, na tu vastuto'san yazñah (This is not a sacrifice really it has merely the name of a sacrifice).  
+797. This may be taken to mean that they perform sacrifices neither in the manner of those seeking salvation nor in that of those desiring worldly prosperity.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Used to sensual enjoyments, they fall into deep Naraka
+
+in the middle of such enjoyments (16).
 </details>
 </details>
 </details>

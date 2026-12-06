@@ -106,6 +106,18 @@ The mula sloka यान्ति ब्रह्म सनातनम् – a
 
 २. ई कर्मयोगदल्लि ई ऐच्छिक भागवु ऒंदेयल्लदॆ, अदरॊंदिगॆ नित्य नैमित्तिक गळू पंचमहा यज्ञगळू इरतक्कद्दु. ३. इंतह कर्मयोगक्कॆ फलवु, तन्न आत्माविन यथावस्थित स्वरूपद ज्ञानवू, मत्तु भक्तियोगक्कॆ प्रतिबंधकग ळाद पापगळ नाशवू, हीगॆ सर्वविध कर्मयोगिगळिगू फलदल्लेनू व्यत्यासविल्ल वॆंदु “या ब्रह्मसनातनं” ऎंदु हेळल्पट्टितु. सते ऎंदु हेळिरु वदरिंद यारिगॆ याव कर्मयोगदल्लि इष्टवो अदन्नु अनुष्टि सबहुदॆंब भाववु तोरिबरुवदरिंद अदु ऐच्छिकवॆंदु तोरिसुवदक्कागि करयोगभे देषु स्वसमिहीतेनु ऎंदु प्रयोगिसिरुत्तारॆ. कर्मयोग प्रभेदगळु ऐच्छिकवादरू नित्य नैमित्तिकगळु हागॆ ऐच्छिकवल्लवु, अनुषिसलेबेकॆंब निर्बंध वुंटॆंदु यज्ञविदः ऎंबुदरिंद तोरिबरुवदरिंद “महा यज्ञपूर नित्य नैमित्तिक कण्मरूप यज्ञविदः” ऎंदु व्याख्यान माडिरुत्तारॆ. हिंदॆ यज्ञ शिष्टशनस्संतो मुच्यंते सत्व किल्पि पै” (३-१३) ऎंदु हेळल्पट्टु, हीगॆ संस्कार हॊंदिद अन्नवु, सत्तोद्रेक सात्विक संभाषणॆ गुरूपसदन पूर्वक उपायानुष्ठानक्कॆ अत्यंत उपकारकवॆंदु भाविसि, ई निगमन प्रकरणदल्लि ज्ञापक कॊडुवदक्कागि यज्ञशिष्यामृतभुज, यज्ञ कृपितकल्मषाः ऎंब प्रयोगगळु. इंतह शास्त्रविहितवाद संस्कार हॊंदिद अन्नदिंद शरीरधारणॆ यन्नु माडदॆ होटलुगळल्लि तिंडियू, मनॆगळल्लियू देवतार्चनॆये इल्लदॆ देवर मुंदॆ इडदॆ संस्कारविल्लद अ - द सेवनॆयू, “तेघं भुंजते पापा” ऎंबल्लि हेळिरुवहागॆ मनुष्यन घोरव्यापारगळिगॆ हेतुवागुत्तवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All these are knowers of sacrifices Their sins are destroyed by sacrifices
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** All these performers who know the meaning of sacrifices and through sacrifices are cleansed of sinful reactions. Those who subsist on the nectar, the remmants from sacrifices, advance to the eternal Brahman,
+
+Thus these persons perform different types of Karma Yoga depending on their capacity starting with sacrifice of material objects to the control of breath. Devoted to sacrifices comprising obligatory and occasional and initially Pancha- Maha - Yajna (text 3.10), they have their sins cleansed. Those who sustain themselves on the residue from sacrifices 'realise the self which has Brahman for its soul' (30).
+</details>
 </details>
 
 </div>

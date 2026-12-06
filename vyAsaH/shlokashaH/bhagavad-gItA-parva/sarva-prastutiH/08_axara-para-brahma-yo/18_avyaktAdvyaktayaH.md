@@ -78,6 +78,11 @@ title = "18 अव्यक्ताद्व्यक्तयः"
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 तत्र ब्रह्मणो **ऽहरागम**-समये त्रैलोक्यान्तर्वर्तिन्यो देहेन्द्रिय-भोग्य-भोग-स्थान-रूपा व्यक्तयश् चतुर्मुख-देहावस्थाद् **अव्यक्तात् प्रभवन्ति।**  
@@ -104,6 +109,13 @@ title = "18 अव्यक्ताद्व्यक्तयः"
 > सूक्ष्मं तु तद्-अर्हत्वात् \[ब्र.सू.1।4।2\]
 
 इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** At the onset of Brahma's day all living entities come from the unmanifest (Brahma's subtle body) and at Brahma's nightfall they merge into the same subtle body.
+
+At Brahma's daybreak those entities manifest in the three worlds with their bodies/senses/objects and places of enjoyment come from the Brahma's unmanifest body (avyaktha) and at his nightfall they are dissolved back into the unevolved (avyaktha) Brahma's body (18).
 </details>
 </details>
 </details>

@@ -79,6 +79,11 @@ title = "03 न रूपमस्येह"
 
 भाष्यार्थवु-संसारद स्वरूपवु प्रत्यक्षवादुदु. आदुदरिंद ऎल्लरिगू तिळिदिरतक्क विषयवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3. Its form is not here comprehended in this manner, nor its end, nor yet its beginning, nor again its support
+</details>
 </details>
 
 **अस्य** वृक्षस्य चतुर्मुखादित्वेनोर्ध्व-मूलत्वं  
@@ -143,6 +148,24 @@ Sloka 3 and first half of Sloka 4
 
 वदॆंदू, नोपलभ्यतॆ - तोरिबरुवदिल्लवु. इदक्कॆ नाशवुंटु, ऎंदरॆ इदर संबंधवु अशाश्वतवु, ऎंब ज्ञान उंटागबेकादरॆ विषयोपभोगगळल्लि ममतॆ यन्निडदे इरुवदरिंद ऎंदू अवरिगॆ तोरिबरुवदिल्लवॆंब तात्पवु. इल्लि नान ऎंदरॆ अंतविल्लवु ऎंबर्थवल्लवु, अस्य अन्नः नोपलभ्यते ऎंबर्थवॆंदू, ई ऎल्ला वाक्यगळॊंदिगॆ उपलभ्यते ऎंदु इट्टुकॊळ्ळबेकॆंदू, तम्म भाष्यदिंद व्यक्त पडिसिरुत्तारॆ. आदुदरिंदले न चादि; ऎंदरॆ तथास्य गुणसण्ण एवादि रि नोपलभ्यते ऎंब व्याख्यानवु. हागॆये ई वृक्षक्कॆ गुणसङ्ग ऎंदरॆ त्रिगु णात्मकवाद प्रकृति संबंधवे आदियु ऎंदू अवरिगॆ तोरिबरुवदिल्लवु ; संसारक्कॆ आदियावुदु ऎंदरॆ त्रिगुणात्मक प्रकृति संबंधवे. अज्ञानदल्लि मुळुगिरुववरिगॆ हीगॆ तनगॆ प्रकृतिसंबंध मूलक ई संसारवु प्राप्तवादुदु, ई हेय संबंधदिंद हेगादरू माडि तप्पिसिकॊळ्ळबेकॆंब ज्ञानवु, अवरिगॆ इरुवदिल्ल वॆंबुदु मुख्य भाववु. मुंदॆ न च संप्रतिष्ठा ऎंबुदक्कॆ भाष्यवन्नु दयपालिसुत्तारॆ ; ६ था - हागॆ, तस्य प्रतिष्ठाच - आ वृक्षदल्लि चन्नागि प्रतिष्ठॆयू सह, अनात्मनि आत्माभिमान रूप मज्ञानमिति- आत्मावल्लद देह दल्लि आत्मावॆंब अभिमान रूपवाद अज्ञानरूपवादुदु ऎंदू, नोपलभ्य ते - तोरिबरुवदिल्लवु ; संप्रतिष्ठॆयु अज्ञानरूपवॆंदु हेगॆ अर्थ माडि दिरि ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This form of this tree in the way in which it has been described- as having its roots above because of the four-faced Brahma being its
+
+source, as having its branches below because of men being its crest through uninterrupted descent therefrom and as also having its bran- ches extend upward and downward by means of the actions performed in the human condition and constituting roots-(this form of this tree) 18 not comprehended to be so by those in samsara 729 Only this much is comprehended "I am a man, the son of Devadatta, the father of Yajadatta and possessing property in accordance therewith." Similarly, the end of the tree, that is, its destruction, is not comprehen- ded as being caused by non-attachment to the enjoyable things (lit. enjoyments) consisting of the gunas It is not comprehended that Similarly attachment to the gunas is alone the origin of this (tree) It is also not comprehended that the support740 of this tree is the ignorance which is of the form of esteeming as the self what is not the self. Ignorance alone is the support of this tree, because in it alone it (s.e, the tree) rests
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** na roopam asyeha tathopalabhyate The real form of this tree cannot be perceived in this world nor its support (foundation). Having cut off this strongly rooted tree with the weapon of detachment,
+
+The structure of the tree, talked above is not understood by one caught in Samsaara which is explained as follows:
+
+'Oordhramoolatthava' is Chaturmukha Brahma, that is, He is the 'aadhi' or origin.
+
+In his lineage, men form the crest; and depending on the 'moolabhootha' karmas, their branches (i) extend upwards, as well as (ii) downwards - secondary roots.
+</details>
 </details>
 
 मनुष्यो ऽहं देव-दत्तस्य पुत्रो, यज्ञ-दत्तस्य पिता, तद्-अनुरूप-परिग्रहश् चेत्य् एतावन्-मात्रम् उपलभ्यते।
@@ -164,6 +187,11 @@ Only this much is perceived: 'I am a man, the son of Devadatta, the father of Ya
 
 'मनुष्यः अहं देवदत्तस्य पुत्रो यज्ञदत्तस्य पिता तदनुरूप परिग्रहः च' इति एतावन्मात्रम् उपलभ्यते – They are only able to know ‘I am man, son of Devadatta, father of yajnadatta and possess things accordingly’ – this much alone.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All that they perceive is: 'I, a man, is the son of Deva Datta, and father of Yajna Datta, and I have property'.
 </details>
 </details>
 
@@ -289,6 +317,21 @@ www.sadgopan.org
 भाष्यार्थवु-हिंदॆ मूढरु ई वृक्षस्वरूपवन्नू, आदर आदि ऎंताद्दु, अ॰त्य ऎंताद्दु, अदु ई मनुष्य लोकदल्लि हेगॆ हेगॆ दृढवागि प्रतिष्ठितवागिदॆ. इंतह विषयगळु यावुदन्नू अज्ञनाद मनुष्यनु तिळियला॰नॆंदु हेळि, नादवनु ई वृक्षविषयदल्लि माडतक्कद्देनॆंब हितोपदेशवन्नु माडु तारॆ.-एनं ऎंदरॆ उक्त प्रकारं - हिंदॆ उपदेशिसिद हागॆ स्वरूपवुळ्ळ, अदु ऎल्लिंद हॊरटितु, ऎल्लिंद परंपरया वृद्धियायितु, ई मनुष्य लोकदल्लि पुनः बेरुबिट्टु स्थिरवागि हेगॆ प्रतिष्ठितवागि निंतितु, इंतह प्रकारगळन्नुळ्ळवॆंब र्थव, सुवि रूढ मूलं - रूढमूल शब्दक्कॆ ऎरडु सु, बि ऎंब उपसर्ग गळिवॆ, अवुगळॊंदिगॆ भाष्य बरॆयुत्तारॆ. -सुष्टु विविधं रूढमूल॰ - चन्नागि ऎंदरॆ बहु भद्रवागि, ईतनल्लिरुव गुणातिशयगळिगॆ अनुगुणवागि नाना विधवागि, बेरु बिट्टुकॊंडिरुत्तवॆ, अश्वत्थं - ई संसार रूप वृक्षवन्नु, दृढीन ऎंदरॆ समगान मूलेन .. ऒळ्ळे शास्त्र जन्य विवेकज्ञान मूलक वाद अथवा सद्दु रुविन उपदेश प्राप्तज्ञान मूलकवाद, गुणमय भोगासन शस्त्रण-सत्वरजस्तमस्सुगळ प्राचुवुळ्ळ विषय भोगगळल्लि वैराग्यवॆंब शस्त्रदिंद, त्वा - कत्तरिसि, ततः - आ कारणदिंद, याव कारण दिंद वॆंदरॆ विषया सज्जा तो8 - विषयगळल्लि वैराग्यविरुव कारणदिंद दिंद, तत्पदं परिमार्गितव्यं ऎंदरॆ अन्वेषणीयं अंतह स्थानवन्नु हुडुक तक्कद्दु, अथवा “सोष्टव्य सृविजिज्ञासितव्य” (छां. ८.७.१) ऎ॰ब प्रजापति वाक्यदल्लि हेळिरुवहागॆ दिव्यवाद तन्न आत्मस्वरूपवन्नु कंडु हिडियतक्कद्दु. अदु यावुदॆंदरॆ दिव्य वैकुंठ मार्गवु ऎंदु हेळुत्तारॆ. र्यगता8 - याव मार्गवन्नु हॊंदिदवरु ऎंदरॆ याव दिव्यवै कुंठ प्राप्ति युंटादवरु,भूय
 
 पुनः, ननिवर स्त्री - “न च पुनरावर्तते” ऎंदु श्रुतियल्लि हेळिरुव हागॆ पुनः ई करभूमिगॆ ऎंदरॆ ई संसार वृक्षक्कॆ बंदु सेरुवदिल्लवो, अंतह स्थानवु, अथवा स्वरूपवु परिमार्गितव्यं - हुडुकतक्कद्दु ऎंदु अन्वयवु. इल्लि ई मेलॆ हेळिद संसार वृक्षवु सुविरूढमूलं ऎंदु हेळिरुवदरिंद अदर बेरु इल्लद हागॆ पुनः चिगुरुवदक्कॆ अवकाशविल्लद हागॆ कत्तरिसुवदु तुंबा दुस्तरवॆंदु हेळिदंतायितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+730 The idea is that such mon are devoid of the knowledge needed for salvation (T C).  
+740. Sri Sankara takos sampratistha' to mean the intermediate state between origin and destruction TC criticises an interpretation of the word as standing for the Paramatman bore The followers of Sri Madhva read 'sampravah'  
+741. The support of the tree is the place where the roots rest The roots have been identified with karma, which arises from ignorance, which in turn is due to egoism (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They do not understand that the attachment to the Gunas constitutes the beginning of this tree, which can be destroyed only by detaching oneself from enjoyments originating from the Gunas.
+
+Also not perceived here is that the tree begins due to attachment to the Gunas and that "The ignorance of mistaking the self as non- self" serves as the basis for this tree; in ignorance alone 'the tree is fixed' (3).
 </details>
 </details>
 

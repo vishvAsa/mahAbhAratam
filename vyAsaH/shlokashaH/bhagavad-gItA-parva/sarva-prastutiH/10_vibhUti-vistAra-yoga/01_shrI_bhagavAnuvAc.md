@@ -116,6 +116,30 @@ Shishupala and others are present Arjuna is genuinely pleased with Krishna and t
 
 कूड परम हितवन्नुंटुमाडुवदे नन्न कर्तव्यवादुदरिंद, अंतह हितवन्नुंटुमाडुवदक्कागि, ते वक्ष्यामि – निनगॆ हेळुवॆनु ; निन्नन्नु व्याजीकरिसि एनन्नु हेळुत्तेनो, अदन्नू कूड सावधानदिंद केळु ऎंब भाववू तोरिबरुत्तदॆ. इदरिंद अर्जुननु तनगागिये ई महत्ताद उप देशवन्नॆल्ला माडिदनु ऎंब गर्ववन्नु तॊरॆदु, हीगॆल्ला सत्येश्वरनु तन्नन्नु व्याजीकरिसि नडॆदिरुवदू कूड लोकहितार्थवागि ऎंदु तिळियलि ऎंब भाववू ज्योतितवु. हितकामनॆया ऎंदु हेळिदरॆ अर्जुननु परम ज्ञानियाद पक्ष दल्लि, लोकहितकामनया ऎंदे तिळिदु, ते वक्ष्यामि ऎंबुदक्कॆ तन्नन्नु व्याजी करिसिये ऎल्लरिगू उपदेशिसिरुवनु, ऎंदु तिळिदुकॊंडु तानू हागॆये अनु ष्ठिसुवनु ऎंब भाववू तोरिबरुत्तदॆ, इदन्ने सत्येश्वरनु मुंदॆयू निमित्त मात्रं भव सव्यसार्चि ऎंदे हेळुत्तारॆ. राजसूय सभॆयल्लि शिशुपालनु असूयॆयिंद निंदिसिदरू, नन्नल्लि विशेष प्रीत्यादरगळन्नु तोरि अग्रपूजॆयन्नु माडिद निनगू निन्न सहोदररिगू हितमाडतक्कद्दु ननगॆ इतिकर व्यवे ऎंब भाव वन्नू हितकामनया ऎंब प्रयोगवु सूचिसुत्तदॆ. अदू अल्लदॆ नन्न महा कैयन्नु चॆन्नागि अरितु, सैन्यद सहायवू इल्लदॆ, युद्धदल्लि आयुधगळन्नू नानु उपयोगिसतक्कवनल्लवु ऎंदु हेळिदरू रणांगणक्कॆ नानु सुम्मनॆ बंदरॆ साकु ऎंदु प्रार्थिसिद शिष्यनिगॆ हितमाडदिद्दरॆ तम्म स्वरूपक्कॆ कुंदकवॆंदु भाविसि हित कामनया तावे भूय एव उपदेशिसुत्तारॆंब भाववू तोरि बरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 Yet again,
+
+THE LORD SAID
+
+O mighty-armed (Arjuna), listen (attentively) to My exceedingly valuable words, which, out of a desire for your welfare, I shall speak to you who love Me
+
+Lasten with an attentive mind to these words which I shall speak (words) which are exceedingly valuable and which are agam concerned with an amplified description of My greatness
+
+**Notes:**  
+470 Vide GS 14  
+471 Sn Sankara gives the alternative meaning of origin' also Śri Madhva gives as an alternative interpretation," the creation of the world by Me".
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Bhagaavan said: Listen again O Arjuna My Supreme word. For your benefit, since you are dear to Me, I shall speak to you further.
+
+As you are pleased listening to My greatness which has produced bhakti in you, with a view to progress it and enable you to have deeper understanding, I shall now tell you these supreme words.
+
+Listen intently to Me (1):
+</details>
 </details>
 </details>
 

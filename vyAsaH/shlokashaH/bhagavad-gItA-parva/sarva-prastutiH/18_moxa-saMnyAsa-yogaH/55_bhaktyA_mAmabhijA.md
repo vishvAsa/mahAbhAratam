@@ -99,6 +99,11 @@ Through such devotion, he knows 'who I am,' i.e., knows My own essence and My na
 
 तत्वतः स्वरूप स्वभावगुण विभूति दर्शनोत्तर कालभाविन्या - हीगॆ यथार्थवाद नन्न स्वरूप स्वभाव गुण विभूतिगळ साक्षात्कार उंटाद नंतर प्राप्तवागुव, अनवधिकातिशॆय भा - अवधियिल्लद निरतिशयवाद परमभक्ति ऎंदु हेळिसिकॊळ्ळुव भक्तियिंद मां प्राती त्यर्थ:-दिव्य वैकुंठदल्लि परवासुदेवरूपदल्लि यावागलू “किरीटिनं गदिनं चक्रहस्तं” ऎंदु हिंदॆ (११-४६) श्लोकदल्लि वर्णिसिरुवहागॆ, बिजमाडि सिरुव नन्नन्नु हॊंदुवनु ऎंबर्थवु. परिपूर्ण ब्रह्मानुभववन्नू माडुत्ता नित्यकैररतनागिरुवनु ऎंब तात्सरवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** no longer grieves nor craves. Regarding all beings alike, he attains supreme devotion to Me.
+</details>
 </details>
 
 **मां तत्त्वतो ज्ञात्वा तदनन्तरं** तत्त्व-ज्ञानानन्तरं **ततो** भक्तितो **मां विशते** प्रविशति।
@@ -127,6 +132,20 @@ Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowl
 
 साक्षात्कार उंटाद नंतर इदु लभिसुत्तदॆ ऎंदु मूलदल्लि ततः ऎंब शब्दविरुत्तदॆ, अदर तात्परवेनॆंबु दन्नु उपदेशिसुत्तारॆ, अत्र ई श्लोकदल्लि तत इति - ततः ऎंदु प्राप्ति हेतु तया निर्दिष्टा भक्तिरेव-परमात्म प्राप्तिगॆ कारणवागि हेळल्पट्ट ई उत्कृष्ट भक्तिये, अभिधीयते हेळल्पट्टिरुत्तदॆ. ई अभिप्रायक्कॆ हेतुवेनु ऎंदरॆ हेळुत्तारॆ. “भक्ता त्वनन्यया शः” ऎंब गाता १०-५४ नॆय श्लोकदल्लि तसा एव- अंतह पराकाष्ठादॆशॆयन्नु हॊंदिद भक्तिगेने, तत्त्वतः प्रवेश हेतुत्वा दानात्-यथार्थवागि परमात्म प्राप्तिगॆ कारणत्ववन्नु हेळिरुवदरिंद. आदुदरिंद ततः ऎंबुदक्कॆ आ॰तह उत्कृष्ट भक्तियिंदले ऎंदु अर्थवन्नु हेळबेकागिदॆ ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+55 By (this) devotion he understands Me, who I am and how great Knowing Me truly, he through it (se devotion) enters into Me thereafter
+
+18,
+
+Through devotion of the land described, he perceives well and truly My self who have been already described-who I am in essential nature and having regard to My attributes, and how great I am in My qualities and sovereign glory Knowing Me truly thereafter. that is, after getting knowledge of the truth, through it, that is, t
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Who I am' and 'what I am', he knows through such devotion and My own essence/nature; knowing thus truly, he ascends to a higher level than the Bhakthi, and through knowledge of truth' into My being- through unexcelled Bhakthi leading with time into the vision of nature'.
+</details>
 </details>
 
 तत्त्वतः स्वरूप-स्वभाव-गुण-विभूति-दर्शनोत्तर-काल-भाविन्या ऽनवधिकातिशय-भक्त्या मां प्राप्नोतीत्य् अर्थः।
@@ -149,6 +168,11 @@ The meaning is that he attains Me by means of infinite and unsurpassed Bhakti wh
 भाष्यार्थवु-हिंदॆ हेळिद रीतियल्लि कयोगवन्ननुष्ठिसि, आत्माव लोकनवुंटागि परभक्ति ऎंदु हेळिसिकॊळ्ळुव ऐकाव्य भक्तियिंद माडुव उपासन शक्तियु दॊरॆयुवदरिंद मॊदलुंटागुव फलवन्नू अनंतर उंटा गुव फलवन्नू तिळिसुत्तारॆ. इवु यज्ञ ऎंब प्रसिद्धार्थ सूचकदिंद व्यक्तवु. यावान्य शास्त्रि ऎंब प्रयोगगळु सश्वेश्वरन कल्याणगुणाकरत्ववन्नु व्यक्तवागि बोधि सुवाग आतनु निर्गुणनु, एनॊंदु गुणवू इल्लदवनॆंब वादवु अशास्त्रीयवु; शास्त्रगळु आतनन्नु निर्गुणनॆंदेनो हेळुत्तवॆ.
 
 “सत्यं ज्ञानमनंतं ब्रह्म” इत्यादिगळु, इवुगळिंद आतन स्वरूपवन्नु तिळिसुव धरगळावुवु. इंतह स्वरूप धरगळिंद आतन स्वभाव गळु ऎ॰तवु ऎंबुदन्नू तिळियतक्कद्दु. हेगॆंदरॆ सत्वज्ञनादुदरिंद तन्नन्नु ध्यानिसुवनॆंदु तिळियुवनु, आदुदरिंद आतनु कृतज्ञनु. आनंदस्वरूपनादुद रिंद नम्मन्नु आनंदयाति नम्मन्नु आनंदगॊळिसुव स्वभाववुळ्ळवन्नु इत्यादि. यावांज्ञॆ ऎंबुदरि॰द आतनु दया, वात्सल्य, सौलभ्य, सौशील्य, औदारादि कल्याण गुणजात विशिष्ट नॆंदू विभूतिद्वय विशिष्ट नॆंदू हेळिदंतायितु. दहरविद्यॆयल्लि तिळियोणवू प्रतियॊंदु ब्रह्मविद्यॆगू आवश्यकवादुदरिंद पर मात्मनन्नु उपासिसुवाग हीगॆ स्वरूप, गुण, रूप, रूपगुण, विभूतिगळिंद परिपूर्णनॆंदू उपासिसिदरॆ अंतह परिपूर्ण परब्रह्मवन्नु अनुभविसुव स्थितियु तम्म तुन्यायद प्रकार लभिसुत्तदॆंबुदु तात्सरव.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+, through devotion," he enters into Me that is, completely enters into Me (80 as to redound to My glory) 20 The meaning is that he attains Me through the devotion the excellence of which is without linuts and which arises in time subsequent to the direct vision of the essential nature, attributes, auspicious qualities and sovereign glory (of My self), as they are in reality
 </details>
 </details>
 
@@ -187,6 +211,16 @@ Here the term 'Tatah' (through) denotes that devotion is the cause of attainment
 
 ब्रह्म प्राप्तियू ऎंबुदू ई श्लोकद सारांशवु. ई श्लोकदल्लि सत्व करगळ परित्यागमूलक ज्ञान निष्ठॆये हेळल्पट्टितॆंबुदे सारांशवॆंदु कॆलवरु हेळुत्तारॆ; इल्लि सत्व कर परित्याग विषयवे इल्लवु; अदू अल्लदॆ हिंदॆये यज्ञ दान तपःकरनत्याज्यं कार मेवतत्‌ (१८, ५) ऎंदु हेळि, अल्लिंद नियत स्यतु सन्मासः कनोपपद्यते ऎंदू हेळि, मोहास्य परित्याग तामसः परिकीरितः ऎंदु परित्यागवन्नु निंदिसि हागादरॆ करसन्यास अथव त्यागवॆंदरॆ, कल्मफलत्यागवॆंदु ११नॆय श्लोकदल्लू हेळि, स्वस्व करण्य भिरतस्संसिद्धिं लभते नरः ऎंदु कॊनॆगॆ स्थापिसिरुवाग, समस्त करगळन्नॆल्ला बिट्टु बिडबहुदॆंब अभिप्रायवु हेगॆ ग्राह्यवो तिळियदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Only that devotion which has been pointed out as the cause of attainment is here denoted by through it for it alone has been stated to be the actual cause of entrance in the passage, "But through exclusive devotion, it is possible (really to know, to see and to enter into Me) (XI 54)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"Tatho', meaning through, connotes 'devotion being the cause of attainment', as in text 11.54' by single-minded devotion it is possible..'" (55).
+</details>
 </details>
 
 एवं वर्णाश्रमोचित-नित्य-नैमित्तिक-कर्मणां परित्यक्त-फलादिकानां परम-पुरुषाराधन-रूपेणानुष्ठितानां विपाक उक्तः।  
@@ -208,6 +242,21 @@ In this way, the crowning development has been told starting from the disinteres
 भक्ति तोज्ञात्वा भक्ति तोमां विकते प्रविशति ऎंदु अन्वयिसिरुत्तारॆ. हिंदॆ ११-५४नॆय श्लोकदल्लि हेळिदुदन्नु इल्लिये उपपादिसि हेळुत्तारॆ; “ भक्ता तनन्यया शक्य अहमेनं विधोSर्जुन । ज्ञातुं द्रष्टु॰च तत्वन प्रवेष्टुंच परप” ऎंबल्लिरुव ज्ञातुं द्रष्टुंच ऎंबुदक्कॆ बदलागि इल्लि अभिजानाति, ज्ञात्वा ऎंब शब्दगळू प्रवेष्टुंच ऎंबुदक्कॆ बदलागि विशते ऎंब प्रयोगवू इवॆ. ई श्लोकदिंद तोरिबरुव तात्परवन्नु मुंदिन वाक्यदिंद व्यक्तपडिसुत्तारॆ.
 
 नित्य नैमित्तिक करगळु उपासनक्क मुख्य अण्णगळॆंदु व्यास सूत्रदल्लि “सापेक्षाच यज्ञादि श्रुतेरत्ववत् (३, ४, २६) ऎंबल्लि हेळल्पट्टिरुत्तदॆ. “तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन् यज्ञन दानेन तपसा” मत्तु “ कुत्वन्नेवेह कराणि जिजीविषेश् शतग् समाः । एवंत्वयि न्यान्य थेतो नकलिप्यते नरे? (ईशा २) ऎंब श्रुतिगळू ब्रह्मविद्यॆगॆ करॆगळु अण्णगळॆंदु हेळुत्तवॆ; हागॆये “अविद्यया मृत्युंतीरा, विद्यया मृतमश्नुते” ऎंब श्रुतियू भोधिसुत्तदॆ. इवुगळिगॆल्ला गमनवन्नु कॊडदॆ याव करगळू ज्ञानिगॆ आवश्यक विल्लवॆंब अभिप्रायवु शास्त्र सम्मतवादुदल्लवु. इन्नु कॆलवरु तत्वतः अभि जानाति ऎंबुदक्कॆ यथार्थवागि तन्न योग्यतानुसार तिळियुवनो ऎंद अर्थमाडिरुत्तारॆ. तन्न योग्यतानुसार तिळियवदु हेगॆ यथार्थवागि तिळि योणवादीतु ? मुंदॆ उत्तरार्धदल्लू तत्वतोज्ञात्वा ऎंदु इरुत्तदॆ. तनगॆ पूरायोग्यतॆयु तत्त्वतः तिळियलु इल्लदिद्दरॆ, उपदेश ते ज्ञानं ज्ञानि नस्तत्वदर्शिनः (गी४-३४) ऎ॰दु हेळिरुव हागॆ ज्ञानिगळन्नाश्रयिसिदरॆ अवरुगळ महिमॆ: अनुग्रहादिगळिंद सरियद यथार्थवाद ज्ञानवु लभिसुत्तदॆ; इंतह यथार्थ ज्ञानवन्ने अभिजानाति ऎंब शब्दवु बोधिसुत्तदॆ. ॥ ५५ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In this manner, the culminating stage has been described in the development of the performance of obligatory and occasional works which are suitable to one's caste and stage of life, the results
+
+of which have been given up and which are of the form of worship of the Supreme Person He (Sri Krana) now says that the culminat- ing stage is the same even for works enjoined for the satisfaction of desires, provided they are carried out in the very same manner as already taught
+
+**Notes:**  
+918 Svaru pa' denotes the dharmin and avabkáva the distinctive attributes Another view is that the former stands for the distinctive attributes, whil the latter refers to the quality of easy accessibility (T C)  
+919 The devotion which leads to the knowledge mentioned and that which Is responsible for entrance into the Lord represent carlier and later stagen in the development of bhakts (T (')  
+920 Visate is glossed as pra at Thin, an T ( points out, hints that the regular form of the verb is parama pada and at the same time reminds us of XI 54 According to Sri Sankara there is no essential difference between knowing the Brahman and entering into Him He argues that the performance of works can never lead to this consummation  
+921 In other works, Sri Ramanuja speaks of para-bhakts (ominent devotion), para-j, ana (eminent knowledge) and parama-bhakts (supreme devotion) as three successive stages in the development of devotion to God The first stage leads to know ledge of the Lord by way of direct vision, which in turn makes it impossible for the devotee to endure further separation from the Lord This is the highest stage of devotion, after roaching which salvation is imminent  
+922 The development extends up to the para-bhakt, para jana and parama-bhakti' mentioned in verses 54-55 (T. C) THE BEAGAVAD-GITA  
+923 Even prohibited actions, according to Sri Sankara. He explains that, in order to extol bhakts yoga, it is, stated here that the performance of even prohibited actions is no bar to its bringing about fitness for the discipline of knowledge
 </details>
 </details>
 </details>

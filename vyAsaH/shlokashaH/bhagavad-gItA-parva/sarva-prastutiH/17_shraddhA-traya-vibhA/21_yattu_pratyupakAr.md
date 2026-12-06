@@ -78,6 +78,20 @@ Sloka
 
 भाष्यार्थवु- प्रत्युपकारकटाक्षगर्भ प्रत्युपकारद नोट वु ऎंदरॆ हिंदॆ उपकारवन्नु हॊंदिदुदक्कॆ प्रतियागि माडिद, अथवा मुंदक्कॆ उपकारवन्नु माडुवनु ऎंब भरवशॆयिंद माडिद, मत्तु फलमुद्दिश्यच ऐहिकफल मत्तु स्वर फलगळन्नु उद्देशिसि माडिद, परिक्लिष्ट ऎंदरॆ अकल्याण ० द्रव्य कं..शुभविल्लद द्रव्यवुळ्ळंत, यद्दानं-याव दानवुंटो, तत्-अदु, राजस मुदाहृतम् -राजसवॆंदु हेळल्पट्टितु. इल्लि परिक्षिष्टं ऎंब शब्दवु गूढार्थवुळ्ळद्दागि प्रयोगिसल्पट्टिरुत्तदॆ. ऒळ्ळे पदार्थगळ दानदल्लि मनस्सिल्लदॆ मनॆयल्लि बेडदिरुव द्रव्यगळन्नू कॆट्टु होगिरुववुगळन्नू इतररिगॆ दानवादोणवु. अकल्याणक द्रव्यकं ऎंदु व्याख्यान माडिरुवदरिंद अधर्मदिंद घळिसिद द्रव्यवू सह हेळल्पट्ट हागॆ भाविसबहुदु, हीगिरुव यद्धानंयाव दानव माडल्पडुत्तदॆ, तत्-अंतह दानवु, राजस मुदाहृतव-राजसवॆंदु हेळल्पट्टिरुत्तदॆ. स्वामि श्री कृष्णनिगॆ दुरॊधनन आतिथ्यवु इष्टवागलिल्लवु. श्री भारद्वाजर आतिथ्यवु श्रीरामप्रभुविगॆ परम हितवायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 But that which is given in return for help received or in expecta- tion of a future gain, for the sake of fruits thereof and unwillingly, se said to be characterised by the quality of rajas
+
+That gift which is given unwillingly, that is, so as to be made up of what is not auspicious, which has a covert glance at help received and to be received, and which is for the sake of fruits, that Is said to be characterised by the quality of rajas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But the gift which is made in grudging , as a consideration for received or in expectation of a future reward is called a Raajasika gift.
+
+A gift considered useless and given grudgingly with an eye on getting something in return is Raajasic (21).
+</details>
 </details>
 </details>
 

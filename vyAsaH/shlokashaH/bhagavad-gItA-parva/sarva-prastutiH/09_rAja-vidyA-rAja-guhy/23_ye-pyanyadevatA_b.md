@@ -60,6 +60,11 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 
 इ॰द्रार्दी यजने, तेपि पून न्यायेन सत्वस्य मच्छरीर गळु अङ्गवागि अनुष्ठिसुव यज्ञगळल्लि नीने आराधिसल्पडुत्तीये. हीगिद्दरू आ ऐश्वर्यार्थिगळ विषयदल्लि नीनु एकॆ योगक्षेमवन्नु वहिसकूडदु ? ऎंब आक्षेपक्कॆ समाधानवन्नु हेळुत्तारॆ. येतु - याव ऐश्वर्यकामिगळादरो अन्य देवता भक्ताः - अन्यदेवतॆगळाद इंद्रादिगळन्नु प्रीतियिंद भजिसुवव रागि, श्रद्धायान्वितरागि, इवरल्लू श्रद्दॆ इल्लवॆंब भाववल्लवु, इवरू कूड तम्म वृत्तिगळल्लि श्रद्धान्वितरागिये, यजने - अवर अभिलाषॆगॆ अनुगुणवागि वेद गळल्लि विधिसिरुव यज्ञानुष्ठानगळन्नु माडुत्तारो, तेपि - अवरू कूड, हे कौनेय - ओ अर्जुनने, मामेव यजनि - नन्नन्ने आराधिसुत्तारॆ; अदु हेगॆंदरॆ इंद्रादिगळल्लि विश्वासविट्टु अवरन्नॆ आराधिसिदरू, आ आराधनॆयु तच्छ रीरकनाद ननगॆ सेरुवदरिंद नाने आराधिसल्पडुवॆनु ऎंब भाववु. हीगॆ इब्बरू नन्नन्ने आराधिसिदरू, ई ऐश्वर्यकामिगळ आराधनॆयल्लि ऒंदु अवगुण वुंटु ; आ कारणदिंद अवरुगळिगॆ योगक्षेमरूपफलविल्लवॆंदु हेळुत्तारॆ. एकॆंदरॆ ते - अवरु अपितु अविधिपूरैकंयजन्म - आदरॆ वेदगळल्लि विधिसिरुव हागॆ आराधिसुवदिल्लवु, अदक्कॆ विरोधवागि आराधिसुत्तारॆ. विधिसिरुवदेनॆंदरॆ इंद्रादि देवतॆगळॆल्ला ननगॆ शरीरवु, अवर आराधनॆयल्लि नाने आराधिसल्पडुव नॆंब ज्ञानविरतक्कद्दॆंबदागि, अंतह ज्ञानविल्लदॆ इंद्रादिदेवतॆगळन्ने आराधि सुवदरिंद अविधिपूर्वकवाद यजनवायितु. आदुदरिंवले अवरिगॆ पुनारा वृत्तियु, ज्ञानिगादरो, इंतह विलक्षण ज्ञानयुक्तनागि यज्ञानुष्ठानमाडु वदरिंद, पुनरावृत्ति इल्लवु. अवर योगक्षेमवन्नु नाने वहिसिरुवॆनु. ई श्लोकदल्लि अधिदैवत अधियज्ञ शब्दगळिगिरुव वैलक्षण्यवु तिळिसल्पट्टि तॆंदु तिळिय तक्कद्दु. यज्ञादिगळु देवतॆगळन्नुद्देशिसि माडल्पट्टरू अदरिंद आराध्यनु श्री महाविष्णुवे ऎंब अधियज्ञार्थवु ग्रहिसतक्कद्दॆंबुदु मुख्यवागि उपदेशि सल्पट्टितु. इंतह ज्ञानदिंदले सर्वकर्मानुष्ठानगळू नडॆयतक्कद्दु ऎंब भाववु. हिंदॆ ब्रह्मारणं ब्रह्महविः (१, ४, २४) ऎंबल्लि हेळिदुदु प्रकर णानुगुणवागि अनुवाद माडि हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 Those, however, who, being devoted to other gods and being (also) possessed of faith, worship them, they, too without following the ordered rule worship Me alone, O Arjuna (Kaunteya)
+</details>
 </details>
 
 **ये अप्य् अन्य-देवता-भक्ताः** ये त्व् इन्द्रादि-देवता-भक्ताः केवल-त्रयी-निष्ठाः **श्रद्धयान्विता** इन्द्रादीन् **यजन्ते;**
@@ -81,6 +86,7 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 
 वेदान् वाक्यजातंहि - वेदांतवाक्य समुदायवॆल्ला परम पुरुषन शरीरवागिरुव इंद्रादि देवतॆगळिगॆ आराध्यत्ववन्नु हेळुवद रॊंदिगॆ, आत्मभूतस्य परम पुरुषन - आ इंद्रादि देवतॆगळिगॆ आत्मावागि रुव परम पुरुषनिगेनॆ, साक्षा दाराध्यत्वं - निरुपाधिकवाद मुख्य आराध्यतॆ यन्नु, विदधाति - बोधिसुत्तवॆ. आ यज्ञगळिगॆ ई इंद्रादि देवतॆगळु उपा धियिंद उद्देशरादरू, अवरुगळिगॆ निरुपाधिक आत्मावागिरुव परम पुरु षने आराधिसल्पडुवनॆंदु अनेक वेदांत वाक्यगळुपदेशिसुत्तवॆ ऎंदु हेळि
 </details>
+
 </details>
 
 **ते ऽपि** पूर्वोक्तेन न्यायेन सर्वस्य मच्-छरीरतया मद्-आत्मत्वेन, इन्द्रादि-शब्दानां च मद्-वाचित्वाद् वस्तुतो **माम् एव यजन्ते** अपि त्व् **अविधि-पूर्वकं** यजन्ते।
@@ -130,6 +136,13 @@ ut such knowledge.
 सस्य मच्छरीर तया - समस्तवू ननगॆ शरीरवागिरुवदरिंद, मदात्मकन - समस्तक्कू नाने आत्मावागिरुवदरिंदलू, इंद्रादि शब्दानांच मद्वाचित्वात् - इंद्रादि शब्दगळॆल्लवू इत्तच्छ रीरक परमात्म भावदिंद नन्नन्न बोधिसुवदरिंद वस्तुतः - वास्तवागियू, मा मेव यजने - नन्नन्ने आराधिसुत्तारॆ. इल्लि वरॆगू शज्ञाविन अनुवादवु. मुंदॆ अपित्व विधिपूरकं यजने” ऎंब वाक्यवु शजाविगॆ समाधानवन्नु हेळुत्तदॆ. राजन कॊरळिगॆ हूविनहारवन्नु हाकि दरॆ, अदरिंद आतन देहवु भूषिसल्पल्टरू, आतन आत्मवे हेगॆ तृप्ति हॊंदु इदो हागे इंद्रादि शरीरगळ आराधनदिंद, अवरुगळिगॆ आत्मावाद परम पुरुषने आराधिसल्पडुवनु ऎंब भाववु. इंतह ज्ञानविल्लदॆ अन्यदेवताभक्तरु आराधिसुवरॆंब तात्पर्यवु. हीगॆ शरीरात्मभाव संबंधवु इंद्रादिगळिगू परमात्मनिगू इरुवदरिंदले इंद्रादिशब्दगळु परमात्मवाचकगळे आगि परमा त्मनिगॆ अवुगळॊंदिगॆ सामानाधिकरण्यवु कूडुत्तदॆ.
 
 दरु. मुंदॆ मेलिन प्रमाणवाक्यद अर्थवु क्लिष्टवादुदरिंद ऎल्लरू अर्थ माडिकॊळ्ळलाररागि अदन्नु तावे व्यक्तपडिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who worship demigods go to them; those who worship manes reach the manes (ancestors); those who worship ghost and spirits reach them; those who worship Me come to Me (25)
+
+Whoever offers Me with love and devotion a leaf, a flower, a fruit or water, I will accept it.
 </details>
 </details>
 
@@ -220,6 +233,16 @@ Indra means Paramatman through the root इदि परमैश्वर्य
 
 ई अभिप्रायगळॆल्ला प्रतर्दनादि विद्यॆगळल्लि सुव्यक्तवु. प्रतर्दनरु इंद्रनन्नु कुरितु हेळुत्तारेनॆंदरॆ, यावुदु हिततमवॆंबुदु निनगॆ चॆन्नागि तिळियुवदु, परम पुरुषार्थक्कागि यारन्नु उपासिसलि ऎंबुदागि प्रश्नॆयु ; इदक्कॆ इंद्रनु “मामुपास्व” नन्नन्ने उपासिसु ऎंदु उत्तर कॊट्टनु. इदु हेगॆ समंजसवु ? ऎंबुदु, शास्त्रदृष्टातु उपदेशः वामदेववत्” ऎंब ब्रह्म सूत्रदल्लि (१. १. ०१) उपपादितवु. इद्रनन्नु उपासिसिदरॆ प्रतीका लंबनवागुवदरिंद अधिकारिगॆ मोक्षविल्लवु. प्रतर्दन विद्यॆयु मोक्ष प्राप कवु. हागादरॆ उपदेश हेगॆ ऎंदरॆ “शास्त्र दृष्टातु उपदेशः” - (शा. सू.१ १.३१) वेदांत शास्त्रद प्रकार समंजसवे; अदु बोधिसुत्तदेनॆंदरॆ “ऐददात्ममिदं सत्वं”“ अन्तः प्रविष्ट शास्ता जनानां साता“आत्मनि आर्ष” “एष सत्व भूतांतरात्मा” इत्याद्यनेक प्रमाणगळ रीत्या शास्त्र दृष्टि यिंदले मां उपास्य ऎंदु इंद्रनु हेळिदुदु; आदुदरिंद इंद्रनिगॆ आत्मा वाद परम पुरुषने उपासनॆंदु इंद्रन उपदेशवु, वामदेवरु हागॆये उपदेशिसिरुत्तारॆंदु वामदेववत् ऎंदु हेळल्पट्टितु. प्रतर्दन विद्यॆयल्लि हेळिरुवदु उपासनवु. इल्लि हेळिरुवदादरो यज्ञदिंद आराध्यनागुव विष यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those, however, who are devoted to Indra and other gods, who follow the mere teachings of the three l'edas, who are possessed of faith and who worship Indra and other gods- they, too, worship Me in truth in accordance with the principle enunciated that everything, on account of being My body, has Me for its soul, and because words like India et denote Me But they worship Me without following the ordered rule 446 They do not worship in accordance with the relation- ship of Indra and other gods as objects of worship in rites, as laid down by Vedantic texts like "Wherem ( in the Supreme Self) the catur- hotr sacrifices att in their fulfilment through the gods" (Tantt Ar III 11 1) For all the Vedantic texts enjoin only that the Supreme Person is to be really worshipped, when they lay down that Indra and other gods are to be worshipped as constituting the body of the Supreme Person (In the l'edantu text quoted above) the meaning is that the cntur-hor sacrifice that 18, the agnihotra, the full moon and the new moon sacrifices and other rituals, therem, in the Supreme Self, while He remains as the Self through Indra and other gods who con - titute His body, attam then fulfilment that 18, attam this stat. of fulfilment, that these rites are the worship of Indra and other gods 447
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+On the other hand, those who relying on Vedas alone, worship Indra and others do not know that they are worshipping Me in reality. Since all existing things form My body, the worshippers Indra and other deities in fact worship Me only. They are not following the teachings of Vedanta texts which declare that 'the Supreme Person alone is to be worshipped directly' as He abides as the Self in Indra etc. Therefore they are subject to limited results and slide back to Samsaara (23).
+</details>
 </details>
 
 चतुर्होतारो ऽग्निहोत्र-दर्श-पौर्णमासादीनि कर्माणि कुर्वाणा यत्र परमात्मन्य् आत्मतयावस्थिते सत्य् एव तच्-छरीर-भूतैर् इन्द्रादि-देवैः सम्पदं गच्छन्ति;  
@@ -273,6 +296,14 @@ Therefore, the votaries of the three Vedas do not understand that these rituals 
 वेदांतगळु इवे मॊदलाद प्रमाणगळल्लि बोधिसुव ज्ञानदिंद अवरु अनुष्ठ सुवदिल्लवु ऎंब तात्पर्यवु. मुंदॆ वेदांत वाक्यगळॆल्ला ई विषयदल्लि एनन्नु बोधिसुत्तवॆंबुदन्नू मेलिन चतुर्होतारं ऎंब प्रमाणद अर्थवन्नू विशदीकरिसुत्तारॆ.
 
 नाने सत्ववु ऎंदरॆ नन्नल्लिरुव परमात्मने सत्ववु, नन्नल्ले सर्ववु ऎंदरॆ ननगॆ आत्मावाद परम पुरुषनल्ले सर्ववू अडगिवॆ ऎंब भाववन्नु आ परमभागवत राद बालरु उपदेशिसिदरु. इंतह भावनॆयु शास्त्र दृष्टा ऎंदरॆ विधिपूर्वक वादुदु. शास्त्र पूर्वकवादुदु इंतह भावनॆयिल्लद, कामकामर अन्यदेवता यजनवु अशास्त्र दृष्टियिंदयुंटादुदु, आदुदरिंदले अविधि पूरैकम् ऎंद हेळल्पट्टितु. ई ब्रह्मसूत्रदल्लि तोरुव अभिप्रायवन्नॆ मनस्सिनल्लिट्टु ई श्लोकद ल्लि अनिधि पूर्वकं ऎंब प्रयोगवु. ई ऎरडू ऒब्ब महर्षिय उक्तिगळे कामकामिगळ अन्यदेवतॆय भजनवु विधिपूर्वकवागि इल्लदॆ, ऎंदरॆ ई अंतर्या मित्व भावनॆयिल्लदॆ, नडॆयुवदरिंद अविधिपूर्वकवादुदरिंद पुनरावृत्तियु इदु. अदे विधिपूर्वकवादरॆ मोक्षदायकवे ऎंब तात्सरवु. ई अभिप्राय वे मुंदिन श्लोकदल्लि व्यक्तपडिसल्पडुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hence the followers of the three Vedas do not know that these rites constitute the worship of the Supreme Person and that He alone is to be worshipped And they become the enjoy ers of limited fruits and are liable to slip down He (Sri Krsna) declares this
+
+**Notes:**  
+448 According to Sri Sankara, bhitas comprise the host of mothers' associated with Vinayaka, the four sisters', etc
 </details>
 </details>
 </details>

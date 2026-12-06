@@ -70,6 +70,18 @@ Thus, having shown the superiority of the votary of Bhakti-yoga, (=God-seeker) o
 
 [[१८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** and is full of devotion to Me, he is dear to Me.
+
+[[१८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

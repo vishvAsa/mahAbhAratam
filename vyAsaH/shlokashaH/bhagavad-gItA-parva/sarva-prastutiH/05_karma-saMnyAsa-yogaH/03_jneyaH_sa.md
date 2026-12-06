@@ -117,6 +117,24 @@ The सौकर्य or ease of practice of Karmayoga was told and now karmayo
 
 तदॆ. आदुदरिंद इदु करयोगियु प्रशंसयद वरि॰द यः ऎंदरॆ याव कर योगियु ऎंदु नाख्यानमाडिरुत्तारॆ, सः ०तह कर्मयोगियु, सुकरकर र्स-अ॰तह योगनिष्ठ तया सुलभवाद कर्मयोगानुष्ठानविरुवदरिंद, सुखं सुलभवागि, बंधात्पमुच्यतॆ - बंधदिंद बिडल्पडुवनु. इल्लि सुख कब्बवु सौकर्यवन्नु सूचिसुवदरि॰द, सुकरकर्मयोग निरतया ऎंब प्रयोगवु. कॆलवरु ई श्लोकवु काम्य कर्मदल्लि सक्कनल्लदवनन्नु हेळुत्तदॆंदु अभिप्रायपडुवरु. इदु प्रकरणक्कॆ दूरवाद अभिप्रायवु. ईग काव्यकर्मद सुकर दुष्कर वन्नु हेळुव प्रकरणवल्लवु, श्री कृष्णनु अर्जुनन कैयल्लि करि वचनंतव ऎंदु कडॆगॆ ऒडंबडिसुवदन्न सुसरिसिद धर्मोपदेशवु. अदक्कनुगुणवाद उप देशवे एना, कर्म स्वरूप त्यागद विषयवागि गीतॆयल्लि ऎल्ल उपदेशविल्लवु. सर्वधर्मा्र परित्यज्य ऎंदु हेळुव संदर्भदल्लि इल्लवु. प्रारंभद अ॰त्य दल्लि निगमनदल्लि उपदेशगळु ऒंदे विधवागिये इरबेके विना, परस्पर विरुद्ध वागि अन्वयिसुवदु न्यायवल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3 He who neither hates nor desires and is free from (the influence of) the 1 pairs of opposites 18 to be understood as ever given to renunciation (of works) Hence, O mighty-armed (Arjuna)' he is easily liberated from bondage
+
+That Larma-yogin20 who is satisfied with the experience of the self which is included in it (karma-yoga), who desires nothing different therefrom, who therefore hates nothing at all, and who, solely on account of this, 18 capable of enduring patiently the pairs of oppositos, he sbould
+
+reyas' is glossed as 'resthash' in order to show that it is not an adverb and that it does not mean prosperity or beatitude
+
+be regarded as ever given to renunciation, that is, ever devoted to the discipline of knowledge He is therefore easily liberated from bondage on account of his being devoted to karma-yoga which is easy to do
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who neither hates nor desires and is free from the pair of opposites should ever be considered renouncer. He is freed from bondage, O Arjuna.
+
+Since the Karma Yogin is happy with the 'experience of self' 'implied' in Karma Yoga and neither desires from nor hates anything in it, and as a result puts up with the pairs of opposites like love/hate, he should be considered to be ever 'devoted' to Jnaana Yoga.
+</details>
 </details>
 
 स हि सुकर-कर्म-योग-निष्ठतया **सुखं बन्धात् प्रमुच्यते।**
@@ -156,6 +174,20 @@ The independence of Jnana Yoga and Karma Yoga from each other as means for attai
 हेळस्य कंठि” ऎंदू, अप्पणॆ कॊडिसिरुत्तारॆ. ई गीतॆयल्लियू हागॆ ये हेळल्पट्टिरुत्तदॆ. “यज्योदानं तपः करनत्याज्यं कार मेवतत् । प्रदान॰ तपव पावनानि मनीषिकां' ऎंदु हेळल्पट्टिरुत्तदॆ. इल्लियू ५-१नॆय श्लोक भाष्यदल्लि, कल्मयोगेन दिता॰तःकरण कष न यस्य ऎंब प्रयोगदिंद मनस्सिन कल्मषगळॆल्ला कळॆदु अदु निर्मलवागुत्त दॆंदु हेळिरुत्तारॆ. कर्मयोगदिंदले आत्मदर्शनवू उंटागुत्तदॆंदु अदे भाष्यदल्ले सैन आत्म प्रास् साधन”ऎंदु हेळिरुत्तारॆ. हागॆये मूरनॆय अध्यायद अपारिकॆयल्लि परमपुरुष प्रापु पायभूत वादुदु, उपासन वॆंदू अदक्कॆ साधनवु कर्मयोगदिंद निष्पाद्यवाद “प्राप्त प्रत्यगात्मन दर्शनं” ऎंदु हेळिरुवदरिंदलू कर्मयोगवु सद्वारकवागि भक्तियोग मूलकवागिये बंधात्पमुच्यते ऎंदु इल्लि हेळल्पट्टितु. मुंदिन श्लोकद अवतारिकॆयल्ल, “नयोगकरयोगयोरा प्राप्ति साधनभावे” ऎंब प्रयोगवन्नु काणबहुदु.
 
 क्रमेण बरुव फलदल्लि कर्मयोगदल्लि विशेष
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The independence of jñāna-yoga and karma-yoga from each other in the matter of serving as means for the realisation of the self, He (Sri Krsna now) sets out
+
+**Notes:**  
+221 As in III 3, the Sankhyas and the Yogins are understood to be those following jina-yoga and karma-yoga respectively Sri Sankara glosses Sankhya' as sannyasa with jñana and Yoga' as karma-yoga with equanimity of mind and other means to jñana.  
+222 TC notes a reading for the first half of the first line of Yadavaprakāka Sankhyah paiyants'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such an ardent Karma Yogin is freed from bodage (3).
 </details>
 </details>
 </details>

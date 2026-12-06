@@ -31,6 +31,16 @@ Bhagavan taught the division of devas and asuras and through that he taught that
 
 भाष्यावतारिकॆय अर्थवु- हिंदिन अध्यायदल्लि एनु हेळल्पट्टितॆंदु अनुवादमाडि, मुंदॆ एनु हेळल्पडुत्तदॆंबुदन्नु तिळिसुवदक्कागि ऎरडक्कू सति हेगॆ ऎंबुदन्नु तिळिसुत्तारॆ-देवासुर विभागोक्तिमुखेन-देवा सुरविभागवन्नु हेळुवदर मूलकवागि, प्राशतत्वज्ञानं - प्राप्यवाद पर तत्वद ज्ञानवू, (१५नॆय अध्याय) तपुपायज्ञसंच - आ परतत्व आ प्राप्तिगॆ उपायवाद भक्तियोगरूप ज्ञानवू सह (१५नॆय अध्याय) वेदैक मूलमितुवर् - वेद मत्तु अदर उप ब्रह्मणरूपवाद स्मृति हास पुराण शास्त्रमूलकवागिये ऎंदु हेळल्पट्टितु. प्राप्य तत्वज्ञानवु तत्वा प्रपाय ज्ञानवू सह १६नॆय अध्यायदल्लि हेळलिल्लवु; १६नॆय अध्यायदल्लि दैवासुर प्रकरणदल्लि हेळल्पट्टिदुदु इवुगळन्नु शास्त्रमूलकवागिये ग्रहिस बेकॆंबुदु; हागादरॆ प्राप्य तत्वज्ञानवु ऎल्लि हेळल्पट्टितु? ऎंदरॆ जीवात्मतत्व भिन्नवागि अदक्कू विलक्षणनागि पुरुषोत्तमनॆंदु १५नॆय अध्यायदल्लू, ता पपायज्ञानवु सह आ अध्यायदल्ले मत्तु ९नॆय आध्यायदल्लि हेळल्पट्टवु. आदुदरिंद ई मेलिन वाक्यदिंद श्री यतिवर्यरु ५, १६, ई ऎरडु अध्यायगळ अर्थवन्नु सहिसि हेळिदरु. ई १७नॆय अध्यायदल्लि एनु हेळल्पडुत्तदॆंबु दक्कॆ सण्णतियन्नु सूचिसुत्तारॆ. कार्यगळ हेयोपादेयगळ व्यवस्थॆयल्लि शास्त्र गळाद वेदतदुपबृंहणगळे उपयुक्तवॆंदीग १६नॆय अध्यायदल्लि हेळल्पट्टितु. - इल्लि १७नॆय अध्यायदल्लि हेळल्पडुवदेनॆंदरॆ, इदानीं- ईग, ई १७नॆय अध्या यदल्लि (१) शास्त्र विहितस्य, शास्त्रगळल्लि तदुपबृंहणदल्लू हेळल्पडदिरुव अशास्त्रीय करक्कॆ, आसुरन फलत्व-आसुर स्वभावानुगुणवागि फलवुंटॆंदू (२) शास्त्रविहितस्य - शास्त्रानुमतियिरुव कर्मक्कॆ, गुण:-सत्वरजस्तमोगुणगळ मूलक, श्रीविध्यं मूरुविधवागिरोणवू, (३) शास्त्र) सिद्धस्य लक्षणंच- शास्त्र मूलक सिद्धवाद कर्मद लक्षणवू सह, उच्च शे – ई मूरु विषयवू हेळल्पडुत्तदॆ. श्री यामुनमुनिगळ सण्ण ह श्लोकवाद "अशास्त्र मासुरं कृष्ण शास्त्रीयं गुणतः पृथक् । लक्षणं शास्त्र सिद्धक्कॆ धा सप्त दकोडितव” ऎंबुदन्नु अनुसरिसि १७ने अध्यायदल्लि हेळल्पडुवदन्नु तिळिसि
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been taught through the description of the division (of creation) ir to (that of) the gods and (of) the demons that the knowledge of the Reality to be attained and the knowledge of the means of attain- ing it have their roots only in the Vedas Now (in this chapter) it 18 taught how whatever is not ordained by the bästras is fruitless because of its being demoniacal, how what is ordained in the bästras is of three kinds according to the gunas, and how that which is established in the sdstras is to be defined. 807
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It was expressed in the last chapter dealing with the two classes, devas and asuras, that the knowledge of Reality (paratatthva)as also the necessary knowledge of the means for attaining it can be had only through Vedas.
+</details>
 </details>
 
 इदानीम् अशास्त्र-विहितस्यासुरत्वेनाफलत्वं,  
@@ -83,6 +93,18 @@ etc. this is what is the thinking in the mind of Arjuna. Yaaga told includes द
 
 Arjuna wants to know if one has श्रद्धा should not there be some benefit for it, though karmas are not performed as told in shastra?
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In this matter, Arjuna does not understand the fruitlessness of what is not enjoined in the sastras 808 So he questions with a wish to know the different kinds of fruits arising from the sattva and other gunas in respect of sacrifices and other religious rites, which are not prescribed in the satras, but are (performed) with faith
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It will be shown now i) that whatever does not conform to Shaastras, being demoniac, is fruitless and ii) that works (Karmas) conforming to Shaastras are three-fold as per Gunas.
+
+Not knowing that works not conforming to Shaastras arc fruitless, Arjuna, queries in order to know the fruits in terms of Satthva and other Gunas, resulting from sacrifices 'not enjoined in the Shaastras but done with faith'.
 </details>
 </details>
 </details>

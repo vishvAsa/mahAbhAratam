@@ -90,6 +90,11 @@ coming under the sway of Mrutyu. That is why Krishna says here मनुष्�
 
 भाष्यार्थवु:-इल्लि मनुष्या ऎंदरॆ शास्त्राधिकारयोग्या-शास्त्राधि कारदिंद उपासनक्कॆ अर्हरु हेळल्पट्टरु. स्त्रीशूद्रादिगळन्नु व्यावरिसि हेळु वदक्कागियू, अधिकारवुळ्ळ देवतॆगळन्नु बोधिसुवदक्कागियू हागॆ व्याख्या नवु तेषां अंतह शास्त्राधिकारविरुववर, सहस्रेषु साविरारु मंदिगळल्लि, कश्चिदेव - यावनो ऒब्बनु सिद्धि परंतवागि, यतते प्रयत्निसुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3 Among thousands of men, some one (only) endeavours till the attainment of success (in yoga) And even among those who strive till the attainment of success (in yoga), some one (only) knows Me (and among those who know Me some one only knows Me) in reality
+</details>
 </details>
 
 सिद्धि-पर्यन्तं यतमानानां सहस्रेषु **कश्चिद्** एव **मां** विदित्वा मत्तस् सिद्धये यतते।
@@ -121,6 +126,20 @@ So here we have to carefully follow the bhashya – how this sloka is interprete
 
 सिद्धि पर्य॰तवागियू, यतनानानां सहस्रेषु- प्रयत्निसुवर साविरारु मंदि गळल्लि, कश्चि देव- ऎल्लो ऒब्बॊब्बनु, मां विदित्वा नन्नन्नु उपासनॆ माडिदव नागि, मत्तॆ-नन्न मूलकवागिये सिद्धिगोस्कर, यतते-प्रयत्न माडुवनु, मद्विदां सहस्रेषु नन्नन्नु पासिसुव साविरारु मंदियल्लि, कश्चि देव-ऎल्लि यो ऒब्बनु, तत्त्वतः- प्राप्यने प्रापकनु ऎंदु यथार्थवागि तिळिदु, मां वे-नन्नन्नु उपासिसिसुवनु ऎंदरॆ न कश्चिदित्यभिप्रायः-यावनॊब्ब नू इल्लवॆंब भाववु. हीगॆ हेळिबिट्टरॆ गीताशास्त्रवे निरर्थकवॆंबभिप्राय बर बहुदु. ई भक्तियोगवु गुरूपायवु, बहु कष्टदिंद साधिसतक्कद्दॆंब भाव दिंद हागॆ अप्पणॆ कॊडिसिरुत्तारॆ. श्रीनाथमुनि मॊदलादवर कालदल्लि उपास नवु विशेषवागि रूढियल्लिद्दुदु, श्री भाष्यकारर कालक्केनॆ कम्मियागुत्ता बंदितु. इन्नॊंदु साधनानुष्ठानवाद भरन्यासवु उपादेयवागि बंदुद रिंद श्री यामुनॆयरू, श्री भाष्यकाररू, अवर शिष्यरुगळू सह ई लघु वाद उपायवन्ने अनुष्ठिसिदराद प्रयुक्त न कश्चिदित्यभिप्रायः ऎंदु प्रयो गवु ; अथवा सर्वॆश्वरनु कृष्णावतारवन्नु माडि ई साधनानुष्ठानवन्नु विशद वागि उपदेशिसुवदक्कॆ मॊदलु हिंदॆ “योगो नष्टः परंतप” (गीत.४.२.) ऎंबल्लि हेळिरुवहागॆ बहळ अपरूपवागि इल्लवे इल्लवॆंदु हेळबहुदॆंब अभि प्रायदिंद नकश्चित यावनू इल्लवॆंब प्रयोगवु. भरन्यास रूपानुष्ठानद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(
+
+'Men' (in this context) means those who are qualified for observ- ing the injunctions of the sastras' Among thousands of them only some one endeavours till the attainment of success (in yoga) Among thousands who endeavour till the attainment of success (in yoga),381 some one only, knowing Me, endeavours with a view to gain success from Me Among thousands of those who know Me, only some one knows Me in reality, as I am The purport is that none whatever (knows Me thus) 332 For He (Sri Krsna) will later on say, This high-souled man is very rarely to be found" (VII 19) and "But Me none knows" (VII 26)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Out of many thousands of men one may endeavour for perfection and of those who have achieved it, one might know Me and among such, one only knows Me in reality
+
+The Lord affirms that the knowledge which He is going to unwrap presently is difficult to gain - Those who are eligible for observing shaastras / upaasana, one amongst thousands of such persons works to achieve perfection.
+</details>
 </details>
 
 मद्-विदां सहस्रेषु **तत्त्वतो** यथावत्-स्थितं **मां वेत्ति** न कश्चिद् इत्य् अभिप्रायः।
@@ -145,6 +164,13 @@ Among thousands of those who might know Me, some one only knows Me in reality, a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनुसंधानवे अवरु बरॆदिरुव अमोघवाद शरणागतिगद्यदल्लि अनुसंधेयवु ; आदरॆ उपासनद्वारासिद्दि ऎंबुवदेनो दुर्लभवॆंदे अंगीकरिसिदवरागि, आ दौर्लभ्यवे मुंदॆयू कूड उपपादितवागिदॆ ऎंदु तिळिसुवदक्कागि अ॰तह वाक्यगळन्नु उदाहरिसुत्तारॆ. (१) स महात्मा सुदुल्ल भः”-बहूनां जन्म नामने ज्ञानर्वा मां प्रपद्यते । वासुदेव समिति स महात्मासु दुरभः” ऎंबुदु पूरा श्लोकवु. इदरर्थवु मुंदॆ बरॆयल्पडुत्तदॆ. अनेक जन्मगळु कळॆदनंतर सुकृत परिपाकदिंद परमात्मस्वरूपादिगळन्नु तिळिदवनागि उपासनॆयन्नारंभिसि अंगप्र पदवन्नु माडुवनु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Amongst those, one among thousands, knowing Me, endeavours for success through Me.
+
+Amongst such achievers, a mere one might know Me in reality; in other words hardly anyone knows Me in reality (3).
 </details>
 </details>
 

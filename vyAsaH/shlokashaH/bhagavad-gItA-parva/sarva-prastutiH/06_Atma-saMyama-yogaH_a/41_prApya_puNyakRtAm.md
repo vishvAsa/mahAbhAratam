@@ -55,6 +55,11 @@ title = "41 प्राप्य पुण्यकृताम्"
 
 भाष्यार्थवु: -उभय भ्रष्टतॆयन्नु परिहरिसुवदक्कागि हिंदॆ हेळिद अभि प्रायवन्नु उपपादिसि हेळुत्तारॆ. “ प्राप्य” ऎ॰दु ई श्लोकदिंदारंभिसि ४५नॆय श्लोकदल्लि “परांगति” ऎंदिरुववरॆगू उपपादनॆयु ऎंब भाववु. योगभंशक्कॆ कारणवु ई योगिगॆ ऐहिकादि पुरुषार्थगळल्लि अभिलाषॆयु; आदुद रिंद तदनुभवक्कागि योग्यवादवर मनॆयल्लि जन्मवु ; अदन्नु अनुभविसिदनंतर
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.41):** men.
+</details>
 </details>
 
 यज्-जातीय-भोगाभिकाङ्क्षया योगात् प्रच्युतो ऽयम्, अति**पुण्यकृतां** प्राप्यान् **लोकान् प्राप्य**  
@@ -114,6 +119,26 @@ Yoga. This is about one who gets disturbed while starting itself.
 
 अवुगळल्लि जहासॆयन्नु हुट्टिसि, पुनः ई लोकदल्लि योगवन्नु अनुष्ठिसुवुदक्कॆ योग्यवागुवहागॆ, सरियाद अधिकारिगळ कुलदल्लि जनिसुवनॆंबुदु ई श्लोक गळिंद तोरिबरुव मुख्य तात्पर्यवु. इवनु तन्न अभिलषितगळाद भोग गळन्ननुभविसुवदू, अनंतर योग पूर्तिगॆ साधनवन्नु माडिकॊळ्ळुवदू, ऎल्लवू हिंदिन योगमाहात्म ऎंदे भाविसतक्कद्दॆंबुदु अभिप्रायवु. प्रकृत ई श्लोकदल्लि हेळल्पट्टिरुव विषयगळु यावुवॆंदरॆ-योगाभ्यासद आरंभदशॆ यल्लि विच्युतियुंटादुदु तन्न प्राकृत भोगाभिलाषॆयादुदरिंद तद्योगानु भवक्कागि (१) पुण्य माडिदवरिगॆ याव लोकगळु प्राप्तवागुत्तवो, तन्न अभिलषित भोगानुभवक्कॆ अनुगुणवाद लोकप्राप्तियू (२) हीगॆ प्राप्तवागुवदक्कॆ फलाभि कांक्षियागि याव कर्मगळन्नू नडॆसदे इरुवदरिंद कर्मयोगवन्नु प्रारंभिसि बंद योगाभ्यासद माहात्रॆयिंदले लभिसुत्तदॆंबुदू (३) अनंतर तन्न अभि लषित मनोरथदल्लि जिहासॆयू (इदु ऎल्लिवरॆगॆ ऎंदरॆ शाश्वतीस्समाः उषिता तर्स्मिभोगे वितृष्ण' ऎंदरॆ, वैराग्यवुंटागुवतनकवॆंबुदु फलितार्थवु.) (४) तदनंतर तानु बिट्ट योगाभ्यासवन्नु पूर्तिमाडुवदक्कॆ शुचीनां श्रीम तां यवर गृहदल्लि जन्मवू सह प्राप्तवागुत्तवॆंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41 He that has fallen off from yoga is born again in a house of the pure and prosperous, after attaining the worlds of those who do me, torious deeds and living there for long-continued years
+
+Through the desire for whatever kinds of enjoyments this man had fallen off from yoga, he enjoys, by the greateness of his yoga alone, those kinds of highly auspicious enjoyments after attaining the worlds of those who do meritorious deeds, and dwelling there for long-con- tinued years, that is, till his thirst for such enjoyments ends Then, free of thirst for this enjoyment, the man who has fallen off at the initial st ge of yoga is born, through the greateness of yoga, in the family of those who are pure and prosperous, that is, of those who are fit to undertake yoga 309
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+There is no fall for him either here or hereafter for one who started Yoga in right earnest.
+
+It means there is no failure in fulfilling desires or 'attainment of what is undesirable' (known as Prathyavaaya) for reasons of defects in performing Yoga.
+
+None who practises the remarkable Yoga ever meets with evil destiny in the present, or future.
+
+The Lord explains as to how this is possible - In the succeeding five texts, the Lord talks about the person who slipped from Yoga due to lure of enjoyments, he will get those very enjoyments through Yoga alone.
+
+He will attain to worlds of those who did meritorious acts and dwell there for a long time.
+</details>
 </details>
 
 तस्मिन् भोगे वितृष्णः **शुचीनां श्रीमतां योगोप**क्रम-योग्यानां कुले योगोपक्रमे **भ्रष्टो** योग-माहात्म्याज् **जायते।**
@@ -143,6 +168,11 @@ Atman itself is a पुण्यकार्य and one who does it is very ver
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि शुचित्व श्रीमत्वविरुववर मनॆयॆंदु हेळिरुवदरिंद, अवुगळु योगोपकारकगळु ऎंबभि प्रायदिंद योगोपक्रम योग्यानां ऎंदु व्याख्यानमाडल्पट्टितु. योगभ्रष्टनु योगवन्नु बिट्टिदुदरिंद मुंदिन जन्मदल्लि योगाभ्यासक्कॆ उप कारकरागुववर मनॆयल्लि हुट्टुत्तानॆंब तात्पर्यवु. इदु योगोपकम दशॆयल्लि योगभ्रष्टनादवनन्नु कुरित अधिकारिय विषयवॆंदु हेळलु साध्यवेनु? ऎंदु प्रश्निसबहुदु; इदक्कॆ समाधानवु-मुंदिन श्लोकदल्लि “ अथवा योगि ना मेव कुले महति धीमतां” इदक्किंत अतिशयित जन्मवागि, अदु दुर्लभतरं जन्मवॆंदु इन्नॊंदुविध योगभनिगॆ हेळिरुवदरिंद, इवॆरडुविध अधिकारिगळि गू वैलक्षण्यवन्नु कल्पिसबेकागिरुत्तदॆयादुदरिंद, ई श्लोकदल्लि हेळिरुव दशॆयु योगोपक्रम दशॆयल्लुंटाद योगभ्रष्टतॆयॆंदू, मुंदिन श्लोकदल्लि उक्त वाद दशॆयु योगविपाकदरॆयॆंदू अर्थमाडुवदु उचितवॆंदू, व्याख्यान माडिरुत्तारॆ. कॆलवरु इदु योगभष्टनाद सन्यासिय विषयवॆंदु हेळुवरु. इदु करयोगाधिकारियन्नु कुरितु हेळिद उपदेशवॆंदु अनेकसल हेळिरुत्तेवॆ. सन्यासियन्नु मात्र कुरितु हेळिदुदु ऎंदरॆ गीतॆय उपदेशक्कॆ तुंबा न्यूनतॆ युळ्ळ अन्वयवन्नु हेळि, अदक्कॆ तुंबा सचवन्नुंटुमाडिदहागागुत्तदॆ॥४॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He is then reborn bereft of desire for such enjoyments into a family of those 'competent to practise Yoga' (41).
 </details>
 </details>
 </details>

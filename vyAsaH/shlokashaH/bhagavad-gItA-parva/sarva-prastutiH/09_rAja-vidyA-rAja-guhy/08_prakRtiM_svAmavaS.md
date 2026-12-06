@@ -70,6 +70,11 @@ known by Paramatman through his knowledge of the form of willing, अध्य�
 
 भाष्यार्थवु :- श्लोकवु मांत्रिकोपनिषत्तिनल्लि हेळिरुवदर उप पादनॆयॆंदु भाविसिदवरागि तदनुगुणवागि सृष्टि प्रकारवु प्रदर्शिसल्पडुवदॆंब अभिप्रायदिंद व्याख्यानमाडिरुत्तारॆ. अल्लि हेळिरुवदेनॆंदरॆ “विकार जननी मज्ञा मष्ट रूपा मजां ध्रुवां । ध्यायतेऽध्यासिता तेन तन्यते प्रेर ते पुनः ! सूयते पुरुषार्थंच तेनैना धि ता जगत् । गौरनादन वती सा जनि भूतभाविनी” इदरिंद प्रकृतिय परिणामादि स्वभावगळु हेळल्पट्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8. Unhong the prakrts which se My own, I again and again create this entire body of beings which a helpless on account of subjection to the prakrts.
+</details>
 </details>
 
 स्वकीयां विचित्र-परिणामिनीं **प्रकृतिम् अवष्टभ्य** अष्टधा परिणमय्य  
@@ -120,6 +125,26 @@ Operating My Prakrti, with its wonderfully variegated potency, I develop it eigh
 भगवंतं बद्धात्य ताह :-
 
 हागॆ विचित्रवागि परिणामवन्नु हॊंदुव प्रकृतियन्नु, अवष्टभ्य ऎंदरॆ हिंदॆ (७. ७) हेळिरुवहागॆ ऎंटु विधवागि परिणामवन्नु हॊंदुवहागॆ अदन्नु नियमिसि, इमं - ई ऎंदरॆ देव, मनुष्य, जंतु, वृक्षरूपवाद, भूत ग्रामं - प्राणिवर्गवन्नु, मदीयायाः - नन्न शरीरवागिरुवदरिंद ननगॆ संबंधिसिरुव, मोहिन्या४ - “ प्रकृतिं मोहिनीं श्रिताः” ऎंदु हेळिरुव हागॆ, चेतनवन्नु देहदॊंदिगॆ एकीभविसुवहागॆ माडुव, हीगॆ मोहवुंटा गलु कारणवेनॆंदरॆ गुणमय्या - सत्वरजस्तमोगुणगळ प्राचुर्यवुळ्ळ, प्रकृतेः - इंतह प्रकृतिगॆ, वशात् .. अधीनवागिरुवदरिंद, अवशं - अस्वतंत्र वागि पुनः पुनः ऎंदरॆ कालेकाले - कल्पादि मॊदलगॊंडु कल्पांतदवरिगू आयाकालगळल्लि, विसृजामि-विविधवागि विचित्रवागि सृष्टिसुत्तेनॆ ऎंदरॆ विचित्रवागि व्यत्यस्तवागि नामरूपगळन्नु देशकालानुगुणवागि हॊंदुवहागॆ माडुत्तेनॆ; इल्लि सोहिन्या - ऎंदु हेळिरुवदर अभिप्रायवू, गुणमय्या?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Utilising, that is, causing an eightfold evolution of My prakrts, which is capable of varied evolution, again and again, at appropriate times, I create this entire body of beings, which consists of gods, animals, man and inanimate beings and is thus of four kinds, and which is helpless on account of subjection to the prakrsts that is made of the gunas, that belongs to Me and that is deluding,
+
+If it be so, it may be said that such things as inequalities in crea- tion (in preservation, in destruction and in showing favour and dis- favour) affect the Lord by caning the attribution to Him of pitiless- ness and similar qualities, this is here answered
+
+**Notes:**  
+422 Sri Sankara thinks that this verse answers the possible objection that the Lord may be associated with the dharma and the adharma which cause unequal creation.  
+423. The operations over the prakris constitute auma-arh, the creation of the totality of the material things in the universe. The bhilagroma, which is helpless, can only be the aggregate of the selves. Making them embodied is
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Wielding My prakriti I release again and yet again all this multitude of beings subject to the influence of their own nature
+
+I develop my prakriti eight-fold by virtue of 'variegated potency' and send forth the group of four viz., gods, animals, men and inanimate things.
+
+They are all, being under the influence of My prakriti, helpless and exhibit the three Gunas which can cause delusion (8).
 </details>
 </details>
 

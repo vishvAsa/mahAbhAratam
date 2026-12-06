@@ -81,6 +81,20 @@ Sloka
 
 भाष्यार्थवु-अदेशकाले-प्रशस्त देशकालगळल्लदे इरुव, प्रशस्तवल्लद देशक्कॆ श्री देशिकरवरु कलिंग कीकटवॆंदु बरॆदिरुत्तारॆ ; कटक्किगॆ उत्तरदल्लिरुव देशवु कलिंगदेशवॆंदु हेळिसिकॊळ्ळुत्तित्तु ; अदु हेगॆ निकृष्टतॆयन्नु हॊंदि तो तिळियदु. अब्राह्मण्य प्रदेशवॆंदु बहुशः निषेधिसल्पट्टिरबहुदु. कीकट वॆंदरॆ पंचमर प्रदेशवु, निषिद्ध कालक्कॆ रात्रि, पक्वकालवल्लदिरोणवु उदा हरणॆगळु. अपात्रेभ्यश्च-वेदवित्तुगळागि बाह्मणरल्लदिरुववरिगॆ, सभोज नक्कॆ अनर्हरॆल्ला अपात्ररॆंदु हेळल्पट्टिरुत्तदॆ. यद्धानं दीयते-याव दानवु कॊडल्पडुत्तदो, अदु हेगॆ कॊडल्पडुत्तदॆ ऎंब संदर्भदल्लि हेळु तारॆ, असत्यतं ऎंदरॆ पादप्रक्षालनादि गौरवरहितम्-कालिगॆ नीरन्नु कॊडुवदे मॊदलाद गौरवगळिल्लदॆयू, मत्तु अवज्ञातं ऎंदरॆ सावज्ञ- अविज्ञतॆ ऎंदरॆ अलक्ष्य दॊंदिगॆ, इदन्ने व्यक्तपडिसुत्तारॆ, अनुपचार युक्तं शास्त्रविहितगळाद उपचारगळिल्लदॆ, इदरिंद शास्त्र प्रमाणगळ निश्चय विल्लदॆ मत्तु दान माहात्म, अदर फलगळल्लि नंकविल्लदॆ, आ दान तॆगॆदु कॊळ्ळुवरिगिंतलू तानु तुंबा उत्कृष्टनॆंब हॆम्मॆयिंद दानकॊडुव अधि कारिगॆ असत्कार अवज्ञतॆगळु ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+22 That gift which is given at improper place and time to un- deserving persons, without honour and deriewely, is declared to be characterised by the quality of lamas
+
+That gift which is given to undeserving persons at improper place and time, without honour, that is, without showing such marks of honour as washing the feet, and derisively, that is, with a feeling of scorn and without a show of civility-that is declared to be characterised by the quality of tamas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The gift made at an unpurified place and improper time to undeserving person without due respect and attention is called the gift of Taamasic nature.
+
+The gift that is made to undeserving persons at a wrong place and improper time without extending due respect like cleansing the feet (asathkritham), and with contempt / disdain and without courtesy, is said to be of Tamasic nature (22).
+</details>
 </details>
 
 एवं वैदिकानां यज्ञ-तपो-दानानां सत्त्वादि-गुण-भेदेन भेद उक्तः।  
@@ -96,6 +110,17 @@ So far, the divisions due to differences of Gunas in respect of sacrifices, aust
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऒंदुवेळॆ देशकाल पात्रादि प्राशस्त्रविद्दरू ई असत्कारावज्ञतॆगळु इद्दुदादरॆ, आगलू तामसदानवे ऎंब भाववु सूचितवु. यद्दीयते-याव दानवु कॊडल्पडुत्तदो तत्- अदु, तामसमुदाहृतम्-तामसवॆंदॆनिसुत्तदॆ. अदेशकाल अपात्रगळाद संदर्भदल्लि दानवु तामसवे, असत्कार अविज्ञातवागि दान कॊडल्पट्टरू तामसवे ऎंदु व्यक्तपडिसुवदकागि व्याख्यानदल्लि अदेश काले अपात्रेभ्यश्च यद्धानंदीयतॆ ऎंदू, असम्मतं अवज्ञातं ययते ऎंदू ऎरडु वाक्यगळागि विभजनॆ माडिरुत्तारॆ. मूलदल्लि हीगॆ ऎरडु वाक्यवागि विभजनदल्लि तात्पर्यवन्नु प्रदर्शिसुवदक्कागि दीयते ऎंब क्रियापदवु ऎरडु कडॆगू अन्वयिसुव हागॆ मध्यदल्लिरुवदरिंद काकाक्षि न्यायद प्रकार अन्वयिसतक्कद्दॆंबुदु सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, the classification, based on the distinctions of gunas, of sacrifices, austerities and gifts prescribed in the Vedas, has been taught Now the definition of the same Vedic sacrifices and such other things Is taught through their association with the pranava (or the syllable, 'Om') and as capable of being indicated by the words, 'tat 'and' sat
+
+art creerfafar ferðan gorfenfam eger |
+
+**Notes:**  
+833 This ancient formula probably means literally, "Yes, It exists" (L. G 111) The commentators point out that all the three words in it severally denote the Brahman For example, see Kath. Up. (II 15) Oh. Up (VI 8 6), and Maha. N. (XV 2) Sri Sankara says that this threefold designation of the Brahman, when uttered, purifies sacrifices, austerities, gifts, etc Sri Madhva says that the three names of the Brahman herein constitute an arthavada, which 18 mentioned to show that sacrifices, austerities and the giving of gifts have necessarily to be performed.  
+834 Sri Madhva explains tens as "by the Brahman " Sri Sankara attributes the creation of the Brihmapas, etc, to the threefold designation itself and explains that this is said by way of praise of the designation
 </details>
 </details>
 </details>

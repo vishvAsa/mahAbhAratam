@@ -121,6 +121,18 @@ They are of three types because of the differences in inhalation, exhalation and
 
 भाष्यार्थवु :- अवरे करयोगिनः - इतरराद करयोगिगळु प्राणा यामेषु निष्ठां कुंति - प्राणायामगळल्लि निष्ठॆयन्नु माडुत्तारॆ, इद मुंदॆ हेळुव मूरु विध निष्ठॆयन्नू सण्ण हिसि हेळुव वाक्यवागिरुत्तदॆ, ते च आ प्राणायामगळादरो पूरक रेचक कुंभक भेददिंद मूरु प्रकारवा गिरुवदु, अपाने जुह्वति प्राणमिति पूरकः - अपाने जुह्वति प्राणं ऎंबुद रि॰द पूरक प्राणायामवू प्राणे पानमिति रेचकः-प्राणेपानं ऎंबुदरिंद रेचक प्राणायामवू, “प्राणापानगतिरुद्राप्राण९प्राणेषु जुहूति” ऎंबुदरिंद कुंभक प्राणायामवू हेळल्पट्टिरुव ऊर प्रवृत्ति इरुव प्राण वायुविगॆ अधःप्रवेशवागुवहागॆ सॆळॆदुकॊळ्ळुवदु पूरकवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29-30 Others of regulated diet are devoted to the control of breath They (ie, some of them) sacrifice the ingoing breath in (the fire of) the outgoing breath Similarly, others sacrifice the outgoing breath in the ngoing breath Some others, obstructing the course of both inhalation and exhalation, sacrifice the ingoing breaths in the ingoing breathe
+
+Other harma-yogins are devoted to the practices of restraming the breath And these (practices) are of three kinds on account of the distinctions based on inhalation, exhalation and stopping the breath Inhalation is referred to by the statement that some sacrifice the going breath in the outgoing breath Exhalation is referred to by the statement that (some sacnfice) the outgoing breath in the ngoing heath Stoppege of breath is referred to by the statement that some, obstructing the course of both inhalation and exhalation, sacrifice the ingoing breaths in the ingong breaths 204 The clause of regulated diet, apples to. Il the three kinds of persons devoted to the control of breath
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Others, with restricted diet are devoted to breath control; some sacrifice the inward breath in the outward breath; others vice versa. Some others, stopping both the inward and outward breath, sacrifice the inward breaths and outward breaths.
+</details>
 </details>
 
 प्राणायाम-परेषु त्रिष्व् अप्य् अनुषज्यते **नियताहारा** इति।
@@ -192,6 +204,17 @@ This is not certainly enough for us. Then he brought an horse – ashwa - then a
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदन्ने अपाने जुह्यति प्राण, ऎंबुदरिंद तिळिसिरुत्तारॆ. हागॆये अध प्रदेशदल्लिद्दुदन्नु ऊ र्फक्कॆ सॆद हॊरगॆ बिडुवदु रेचकवु; इदु प्राणेशानं ऎंबुदरिंद हेळ ल्पट्टितु. ऎड, नायुगळन्नु तडॆ युवद, कुंभक पु, इदु प्राणापानगतिरु ऎ॰बदरि॰द कॆळल्पट्टित, पणयनवरेषु त्रिवु मूरु विध प्राणा याव निष्यरल्ल मिताहारवु आवश्यकवादुदरि॰द, नियताहार98 तिद्वष्य नुडि जतॆ - एताकारवुळ्ळवरॆंबुदु मूरु निभ निष्करिगू संबंधिसुत्तदॆ. ॥२९।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+204 Pūraka (inhalation) is a yogie exercise in which the lungs are filled with as much air as possible by a prolonged act of inspiration Heraka (exhala- tion) is another exercise in which the lungs are emptied of as much air as possible by a prolonged act of expiration Kumbhaka (stoppage of breath) is the retention of breath as long as possible after performing successively a recaka and a puraka it may be noted that Sri Madhva is of opinion that only kumbhaka is taught here, recaka and paraka being accessories thereto Sri Sankara thinks that by the sacrifice of the pranas in the pranas the control of each of the five vital airs is meant Sri Madhva interprets this as the mortification of the prunas and through them of the senses, by fasting and regulated dict
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Other Karma Yogins, restricting the diet, are given to the practice of breath control comprising three types: i) Pooraka: inhalation wherein the inward breath is sacrificed in the outward breath ii) Rechaka: the outward in the inward and iii) Kumbhaka: stopping of breath by holding both the inward and outward breaths (29).
 </details>
 </details>
 </details>

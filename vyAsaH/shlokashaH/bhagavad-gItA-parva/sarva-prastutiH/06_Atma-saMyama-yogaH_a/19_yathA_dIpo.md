@@ -149,6 +149,20 @@ The meditation on the Self told as Yoga is being praised as being of immense joy
 
 भाष्यार्थवु:- ईग योगदॆकॆयु हेळल्पडुत्तदॆ. निवातस्कॊ दीपः - गाळि बीसदिरुव स्थळदल्लिरुव दीपवु, यथा नेङ्गते ऎंदरॆ न चलतिकदलुवदि ल्लवो, अचल सृ प्रभ स्तिष्ठति - चलिसदॆ प्रकाशदिंद कूडिदुदागिरुत्तदो, यत चित्रस्य ऎंदरॆ निवृत्त सकलेतर मनोवृत्ते - आत्मावल्लदॆ इतर समस्तग इल्लि आकॆयु तॊरॆदु होद मनो व्यापारवुळ्ळ, इल्लि यतचित्रस्य ऎंदरॆ प्रय त्निसिद चित्रवुळ्ळ ऎंबर्थवल्लवु, संयत चित्रस्य ऎंबुदु अर्थवादुदरि॰द, निवृत्त सकलेतर मनोवृत्ति ऎंब भाष्यवु ; अथवा आत्मचिंतन प्रयत्नदल्लि मात्रवे चित्तवृत्तियुळ्ळ, ऎंबर्थवागलि आगबहुदु. यो गिनः - कर्मयोगियाद, आत्मनि योगं युंजतः - आत्मध्यानवन्ने अनुष्ठिसुत्तिरुववनिगॆ, आत्मस्वरू सस्य-इदु मूलद आत्मनः ऎंबुदर व्याख्यानवु, धरभूत ज्ञानदिंद कूडि ज्ञान स्वरूपनागिरुव आत्मस्वरूपक्कॆ, सोपमा अदु ऒळ्ळॆ दृष्टांतवु. दृष्टांत दार्ष्ट॰तिकगळन्नु चॆन्नागि उपपादिसि अभिप्रायवन्नु व्यक्तपडिसुत्तारॆ:-निवात स्थतया - गाळि बीसदे इरुव स्थळदल्लिरुवदरिंद, निश्चल सप्रभ दीपवत् - कद लदिरुवदरिंद प्रकाशदिंद कूडिरुव दीपदहागॆ, निवृत्त सकलॆतर मनो वृत्ति तया - आत्मावल्लदॆ समस्त इतर वस्तुगळिंदलू निवर्तिसि होद मनो व्यापारवन्नु हॊंदिरुवदरिंद, आत्मा, निश्चल नागियू, ज्ञानप्रभ - ज्ञानप काशवन्नु ळ्ळवनागियू, तिष्ठतीत्यर्थ8 - इरुत्तानॆंब तात्पर्यवु ; व्याससूत्रदल्लि आत्मन ज्ञानद निश्चलत्वक्कॆ दीपदृष्टांतवन्नु कॊट्टिरुवदु दीपवु हेगॆ तेजो रूपवागि तेजोरूपगुणवन्नू हॊंदिरुत्तदो, हागॆये आत्मनू स्वयं प्रकाशवाद ज्ञानस्वरूपनागि स्वयंप्रकाशवाद ज्ञानगुणवन्नु हॊंदिरुवनॆंदु भाविसतक्कद्दु, आ कारणदिंदले हिंदॆ (५, १६) नॆय श्लोकदल्लि आत्माविगॆ आदित्य दृष्टांतवु कॊडल्पट्टिरुत्तदॆ. सूर्यन स्वरूपवू तेजक्कू; विशेषणवाद किरण गळू तेजस्य; हीगॆ आदित्य दृष्टांतवू कूड आताविगॆ समंजसवादुदु, हागल्लदॆ निश्चलत्वक्कॆ मात्रवे दृष्टांत बेकागिद्दरॆ सर्वतवु उत्तम दृष्टांत वागुत्तित्तु. यतचित्रस्य ऎंबल्लि तोरिबरुव चि॰तनरस प्रवृत्तिय आता विनल्लि मात्रवे इरबेकॆंब मत्तु आतर वस्तुगळल्लि यावुदरल्लि इरक, तंबभिप्रा यदिंद, निवृत्त सकतर मनोवृत्ति तया ऎं व्याख्यानमाडल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 The way in which a lamp in a windless place does not shake- that has been considered (by accomplished yogins) to be similar to (the way of functioning of) the self of the yogin who has his mind under control and who is engaged in yoga for the vision of the self).
+
+As the lamp in a windless place does not shake, does not move, but remains steady with its shining light-this is the similitude for the essential nature of the self of the yogin who has his mind under control, who has stopped all other kinds of mental activities and who 18 engaged in the vision (yoga) relating to the self The meaning is that the self remains with its steadily shining light of knowledge, on account of the mind being free from all other kinds of activities, like a lamp, which, being kept in a place sheltered from winds, has an unshaking flame.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The simile, just as 'a lamp does not flicker in a windless place is used for the disciplined mind of a Yogin who practises Yoga.
+
+Just as a lamp (deepa) does not flicker in a windless place i.e. it remains steady with its flame' - this is the fitting illustration for 'the nature of the self of the Yogin' who has disciplined his mind 'by getting rid of all mental activity and practising' Yoga concerning self'.
+</details>
 </details>
 
 निवातस्थतया निश्चल-सप्रभ-दीपवन् निवृत्त-सकलेतर-मनो-वृत्तितया निश्चलो ज्ञान-प्रभ आत्मा तिष्ठतीत्य् अर्थः।
@@ -196,6 +210,11 @@ The meaning is that the self remains with its steadily illumining light of knowl
 तम् ।
 
 हेळल्पट्टितॆंदु नावु चन्नागि एसि नोडिदरॆ . स्सिन मूल - बुद्दिय निष्क॰पत्ववु. गाळिय स्थानदल्लिरुव न ब ब स कंपक्कॆ हेतुवु आत्माविन कंपनत्ववल्लवु. अदु याव स्थिरवागि, , अदक्कॆ क॰प, ऎल्लवु. आदुदरिंद आत्माविन स्वरूपक्कॆ सेरिद धर्मभूत'द संकोच विकास मलक कंपनवु. इदु इल्लदिरुव आत्मस्वरूपवे उशवादुदरिंद, आत्मनः सोसवा ऎंबुदक्कॆ आत्मस्वरूपस्य ऎंदु व्याख्यानगाडिर.तारॆ. उसमा ऎंबुदक्कॆ दृष्टांतवन्नु हॊंदिद साधर वॆंथवु. ई अभिप्रायवन्ने व्यक्तपडिसुवदक्कागि भाष्यद कॊनॆयवाक्यदिंद दृष्टांत दार्ष्ट॰तिक निर्धारणॆ यॆंदु भाविसतकद्दु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In other words the self stays illumining the light of knowledge steadily since all mental activities have stopped just as a lamp with its steady flame kept in a windless place does not flicker (19).
 </details>
 </details>
 </details>

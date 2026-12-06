@@ -106,6 +106,24 @@ Shankara says संशयात्मा तु पापिष्ठः सर
 
 भाषार्थवु :- आज्ञश्च- ऎंदरॆ, एवमुपदेश लब्द ज्ञानरहितः - मेलॆ हेळिद रीतियल्लि सद्गुरुविन उपदेशदिंद प्राप्तवागुव ज्ञानविल्लदवनागियू मुंदॆ अश्रद्द धानश्च ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ, उपदिज्ञानवृद्दु, पाये च उपदेशिसल्पट्ट ज्ञानवन्नु वृद्धि माडुव उपायदल्लि, अश्रद्धधान:- ऎंदरॆ, अत्तरमाण - त्वरॆ इल्लदवनागियू, उपदिच ज्ञाने - उपदे शिसल्पट्ट ज्ञानदल्लि संशयात्मा ऎंदरॆ संशयमनाः - संशय मनस्सुळ्ळव नागियू इरुववनु, विनश्यति ऎंदरॆ नम्मॊभवति - नष्टनादवनागुवनु, उत्त रार्धवु हेगॆ नष्टनागुवनॆंबुदन्नु विवरिसुत्तदॆ. अंतवनिगॆ सर्व पुरुषार्थ गळू इल्लवॆंदु हेळुत्तारॆ. पुरुषार्थगळिल्लदिरोणवे नष्टनागुवनॆंबुदरभि प्रायव, अर्स्म उपदि - ज्ञानिगळिंद ई उपदेशिसल्पट्ट आत्म याथात्म विषयवाद ज्ञानदल्लि, संशयात्मन - संशय मनस्कनिगॆ, अयमसि प्राकृत लोकोनास्ति - ई प्राकृत लोकवू इल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+40 He who is of a doubting self (t.e., mind), being ignorant and lack- ing ardour, perishes.
+
+For him who has a doubting self, there is neither this world, nor the next, nor happiness
+
+He who is ignorant, that is, devoid of the knowledge thus received through instruction who has no ardour for the means for developing the knowledge taught, that is, who does not make efforts to progress quickly (in such knowledge) and who, in regard to the knowledge imparted to him, has a doubting self, that is, a doubting mind-such a man perishes, that is, is lost To him who has doubting mind about this knowledge concerning the real nature of the self which has been taught, even this material world does not exist, nor the next world The meaning is that the ends of human life consisting of virtue, wealth and desire, are not attained How then can moksa (be attained)?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who lacks discrimination is faith- less and possessed of doubt , he , for the doubting there is neither this
+
+is not keen to develop and progress fast, and has doubts in Ajnah' meaning one bereft of knowledge from instruction, one who instruction received (samshayaathmaa), such a person perishes
+
+Arjuna, actions do not bind him who has renounced them through Karma Yoga and whose doubts have been torn to shreds by knowledge, and who therefore possesses steady mind.
+</details>
 </details>
 
 अस्मिन्न् उपदिष्टे आत्म-याथात्म्य-विषये ज्ञाने **संशयात्मनो ऽयम्** अपि प्राकृत-**लोको नास्ति**, न च परः --  
@@ -145,6 +163,13 @@ When this knowledge taught to him about the real nature of the self is doubted, 
 आत्मवंतं न काणि निबद्धंति धनंजय ॥
 
 वॆंदु व्याख्यानमाडिरुत्तारॆ. याव पुरुषार्थवू इल्लवॆंदु हेळिदुदन्नु नंबुवदु हेगॆ ऎंदरॆ अदक्कॆ हेतुवन्नु हेळुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore Arjuna, slash to pieces with the sword of knowledge, this doubt present in your heart, emanating from ignorance about the self. Practise this Yoga and stand up for the fight.
+
+(vinashyathi) and is lost. Such an one not only loses this material world but also the next world when he cannot achieve Dharma / Artha/Moksha fulfillments here how can he reach the Supreme (i.e get release). The purpose of human life, as enunciated by Shaastras through action prescribed, calls for firm conviction that 'self is distinct from the body'. One who has doubting mental disposition towards the self, cannot achieve even a little happiness (40).
 </details>
 </details>
 
@@ -190,6 +215,11 @@ Whom they ask ‘where is HE?’, that paramatman who is dreadful to His enemies
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एकॆंदरॆ शास्त्रीय कर्म सिद्दि रूपताषां पुरुषार्थानां, समस्त पुरुषार्थगळू शास्त्रीय कर्मानुषानदिंदुंटागुवुदरि॰दलू, मत्तु शास्त्रीय कजन सिद्ध आ देहातिरिक्त आत्मनिश्चय पूकत्वात् - शास्त्रीय कर्मान स्नानदिंदुंटा गुव सिद्धियादरो देहक्किंत बेरॆयादुदु आत्मवु ऎंब निश्चयज्ञानपूर्वक वादुदरिंद ; ऎंदरॆ यावाग अज्ञनागि देहातिरिक्तवाद आत्मवुंटु ऎंब निश्चय ज्ञानविल्लवो आग शास्त्रीय कर्मानुष्ठानवू अदरिंदुंटागुव फलसिद्धि रूप पुरुषार्थवू इल्लवॆंब भाववु. देहक्किंतलू बेरॆयागि फलानुभवमाडुव ऒब्ब आत्मनुंटु ऎंब ज्ञानविद्दरॆ ताने पुरुषार्थगळु बेकॆंदु कर्मानुष्ठानवन्नु माडुवनु. अंतह ज्ञानविल्लदॆये इद्दरू अथवा आ विषयदल्लि निश्चयज्ञान विल्लदॆ संशयविरुवनादरू पुरुषार्थगळिगागि कर्मानुष्ठानवन्नू माडनु, याव पुरुषार्थवू अंतवनिगिल्लवॆंब भाववु. मुंदॆ निगमनमाडिहेळुत्तारॆ. आतः - आ कारणदिंद, सुखलन भागित्वं - ईषदपि सुखानुभववू, आत्मनि संश यात्मनः देहातिरिक्त आत्मावुंटु ऎंबुदरल्लि संशयपडुववनिगॆ, न संभवति - उंटागुवदिल्लवु. अंतवनिगॆ ऐहिकामुक अंतवनिगॆ ऐहिकामुक सर्वविध सुखवू इल्लवॆंदु हेळल्पट्टितु. देहातिरिक्तवाद ऒब्ब आत्मनिद्दानॆंदु ऒप्पिदरल्लवे स्वर्ग वैकुंठ लोकगळल्लि सुखवन्नु पडॆयबेकॆंदु यत्निसुवनु ; अदरल्ले संशयविद्दरॆ अदक्कागि प्रयत्नवॆल्लियदु ? आदुदरिंद गुरूपदेशदल्लि संपूर्णविश्वासविट्टु अवरुपदे शिसुव आत्म याथात्मज्ञानदल्लि संशयविल्लदॆ दृढनंबिकॆयुळ्ळवनागि, आ ज्ञाना भिवृद्धियल्लि त्वरॆयुळ्ळवनॆ' ऐहिकामुक सर्व विध सुखवन्नू हॊंदुवनु ऎंब भाववु॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For in respect of all the ends of human life, their nature is such that they can be successfully attamed only by the rites prescribed in the sastras and the success arising from the rites prescribed in the sustras follows from the certain conviction that the self is distinct from the body Hence sharing in (even) a bit of happiness does not fall to the lot of the man who has a doubting mind about the self
 </details>
 </details>
 </details>

@@ -110,6 +110,22 @@ In the previous sloka the प्राकृत and नैमित्तिक�
 
 काररूपदल्लि काणुव जगत्तू, अल्लिरुव प्राणिगळू, तन्न सल्प मूलकवागिये ऎंदू, जीवात्मरुगळॆल्ला नाना विधवाद देहगळॊंदिगॆ जन्मगळन्नु ऎत्तुवदे मॊदलादवुगळिगॆल्ला ताने कारणनॆंदु हेळिकॊळ्ळुत्तारॆ. सासु - समस्यॆगळाद, देवतॆगळू, गंध, यक्षरू, राक्षसरू, मनु हैरू, पशुगळू, मृगगळू, पक्षिगळू, हावुगळू, आदिष्टु - इवे मॊदलादवु गळल्लि आदि शब्ददिंद स्थावरगळाद वृक्ष सस्य लतादिगळु हेळल्पट्टवु; इ॰तवुगळ योनिसु - योनिगळल्लि, इदु सत्वयोनिदु ऎंबुदर व्याख्यानवु; हीगॆ ऎल्ला प्राणिगळ जन्मसंतति मॊदलादवुगळल्लि हिरण्य गर्भ मॊदलादवरुगळ मूलकवागि नडॆदरू, तानु उदासीननागिरुवदिल्लवॆंदू, इवुगळ जन्म संततिगॆ तानू कारण नॆंब भाववु ई व्याख्यानदिंद प्रदर्शिसल्पट्टितु. तत्तनूरयः - आयाया शरीरगळु, याः - यावुगळु, संभव, ऎंदरॆ जायनॆ - जनिसुत्तवो, ई प्रयोगदिंद सृष्टिय वैविध्य वैचित्रगळु बोधितवु ; जायनॆ ऎंब व्याख्यानदिंद हॊसदागि यावुदर उत्पत्तियू इल्लवॆंबुदू तिळिसल्पट्टितु. तासा॰ - अवुगळिगॆल्ला, ब्रह्मपहत् योनिः - महदादि रूपदल्लि परिणाम हॊंदिद प्रकृतियु कारणवु ; इदर सरियाद तात्पवन्नु मुंदिन वाक्यदिंद व्यक्तपडिसुत्तारॆ ;- मया संयोजित - नन्निंद सेरिसल्पट्ट चेतन वर्गव न्नुळ्ळ महदादि विशेषास्तावस्था - महत्व, आदिशब्ददिंद अहंकारतत्व अवुगळ विकारगळू हेळल्पट्टवु; आया प्राणिगळल्लि तोरिबरुव इंद्रियगळू अवयव गळू मुख्यवागि इल्लि विशेष शब्ददिंद सूचिसल्पट्टवु ; इंतह परिणामावस्थॆ गळन्नुळ्ळ प्रकृतिः - प्रकृतियु कारणमित्यथ९४ - कारणवॆंब आ भिप्रायवु ; इल्लि ब्रह्ममहद्योनिः महदादि विशेषानावा प्रकृतिः ऎंबुदीग सरि याद व्याख्यानवु ; अदक्कॆ विशेषणवागि मयास॰योजित चेतनवर्ग ऎंदु प्रयोगिसिरुवदु हेगॆ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4. In all speores (of creatures), O Arjuna (Kaunieya), whatever living forms spring up, the prakrts ss their great womb and I am the seed- giving father
+
+In all species of creatures, such as those of the gods, the Gandhar- vas, the Yaksas, the Rākṣasas, men, domestic animals, wild beasts, birds, reptiles and others, whatever living forms of the respective creatures are produced, that is, are born, the brahman is the great womb (from which they have issued forth), that is, the cause The meaning is that the prakrts, whose first stage (in evolution) is the mahat and whose last stage is the five elements, and with which the multitude of intelligent selves has been united by Me, is the cause. I am the sood-giving father. The meaning is that I am the agent for uniting the multitude of intelligent selves in accordance with their respective karmas, with each of these (types of bodies)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Whatever embodied form is produced from womb, O son of kunthi, Prakriti is their conceiving mother and I am the seed-giving father,
+
+The Lord affirms that He Himself brings about the union of the two Prakritis.
+
+Prakriti or the brahman is the great womb for all the womb-sources of gandharvas, yakshas, rakshasas, men, animals, birds, serpents etc. Starting with Mahat and finishing with the five elements, Prakriti having sentient beings inserted by Me in it, is the cause, and I the seed-giving father-in other words I am the imbedder of the host of sentient selves based on each one's Karma (4).
+</details>
 </details>
 
 **अहं बीज-प्रदः पिता** -- तत्र तत्र च तत्तत्-कर्मानुगुण्येन चेतन-वर्गस्य संयोजकश् चाहम् इत्य् अर्थः।
@@ -170,6 +186,11 @@ Now, He teaches the cause of continuing births as divinities etc., of those born
 अथवा ऒंदु निय मवन्ननुसरिसिये ? ऎंबुदु न्यायवाद प्रश्नॆयु. ऒब्बनन्नु राजनन्नागियू इन्नॊब्बनन्नु भिक्षुकनन्नागियू, इन्नॊब्बनन्नु नायियन्नागियू, इन्नॊब्बनन्नु कीटवन्नागियू जन्मवॆत्तुव हागॆ माडिदरॆ, सश्वरनिगॆ वैषम्य नैर्त्यन्यादि दोषगळन्नु आरोपिसिदंतागुवदु. ई अंशवु ई अंशवु “ वैषम्य नैल्ल, न सापेक्ष त्या थाहिदर्शयति” (शारी, २. १. ३४) ऎंब सूत्रदल्लि श्री व्यासरिंद उपपादितवु ; परम कारुणिकनागिरुव ई सश्वेश्वरनिगॆ ऒब्बनन्नु देवेंद्रना गियू, इन्नॊब्बनन्नु बहु दुःखभाक्कागियू, ऒब्बनन्नु नायागियू,हीगॆल्ला विषम सृष्टियु न्यायवे? ऎंदरॆ सत्व समंजसवॆंदु सूत्रवु हेळुत्तदॆ. इल्लि आतनिगॆ वैषम्य नैर्ट्स्णादिगळु उंटागुवदिल्लवु. एकॆंदरॆ पूरै करगळिगनु
 
 विषनगळागि देहगळन्नु सत्येश्वरनु उंटुमाडुवनु. आतनल्लि याव दोषवू इल्लवु. हागॆये श्रुतियू हेळुत्तदेनॆंदरॆ, “साधुकारी साधुर्भवति पापकारी पापो भवति” पुण्य माडिदवनु पुण्यवंतनागि ऒळ्ळॆय शरीरवन्नॆत्तु वनु. पापियु दुःखभाक्कागुव नीच शरीरवन्नु हॊंदु वनु.” (बृह, ६, ४, ५) ई विषयवे मुंदॆये हेळल्पडुवदरिंद, सश्वेश्वरनु चेतननिगॆ करण कणेबरगळ योगवन्नुंटुमाडुवदु, पूर करानुगुणवागि ऎंदु व्याख्यान माडिरुत्तारॆ. हीगॆ नियमवन्नु अनुसरिसि, अदु यावुदॆंदरॆ पूरैकवन्ननुसरिसि अवरुगळ सुकृत दुष्कृतगळिगनुसारवागि शरीर प्राप्तिय न्नु॰टुमाडुवदरिंद, सत्येश्वरनिगॆ पक्षपातादि दोषगळुंटागुवदिल्लवु. हीगॆ कर बंधवु जीवात्मनिगॆ उंटॆंदू, आ कल्मानुसारवागिये ईतनिगॆ शरीर प्राप्तियु ऎंब विषयवु मुंदिन श्लोकदल्ले हेळल्पडुवदु ॥ ४ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) now teaches the cause of the birth again and again, as gods and others, of those, who in this manner were born at the beginning of creation in the species of gods and others by reason of association with the prakrts on account of ancient karmas
 </details>
 </details>
 </details>

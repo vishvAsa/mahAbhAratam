@@ -116,6 +116,24 @@ told later about entering HIS mouth. Here another point Swamy Deshika points out
 
 करिसि हेळुवदक्कागि ऎंदु भाविसतक्कद्दु, प्रलयवल्लवॆंदु तिळिसुवदक्कागि कृष्ट मनसः-ऎंब व्याख्यानवु, मुंदॆ २७ नॆय श्लोकदल्लि वाणि विशस्ति- ऎंबल्लिरुव विशक्ति ऎंबर्थवल्लवु. केचिद्दीता-ऎंदु मूलदल्लिरुवदरिंद विशन्ति हेळल्पट्टिरुववरु, भीतरल्लवॆंदु एर्पडुवदरिंद, विश्वरूपवन्नु नोडि, कृष्ट मनसः-संतोषचित्तरॆंदु व्याख्यान माडल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 For this interspace between heaven and earth, and all the quarters are pervaded by You alone Seeing this wonderful and terrible form of Yours, the three worlds have become greatly agitated (and alarmed), O High-souled One
+
+The word, 'heaven', and the word, 'earth', are intended to point out all the upper and nether worlds The antara between heaven and earth is the space (between them) in which space stand
+
+551." With the blasing fire as the mouth", according to Sri Sankars Verse 21]
+
+all the worlds All this space and all the quarters are pervaded by You alone
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The whole lot of demigods are surrendering before You and entering You. Some with fear extol You with folded hands, chanting 'Hail' - all peace, the host of great sages and siddhas ( perfect ones ) are praising You with meaningful hymns
+
+The band of superior devatas are moving with joy towards You, the base of the Universe.
+</details>
 </details>
 
 
@@ -150,6 +168,24 @@ hands.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिंद विश ऎंबुदक्कॆ विनाशवन्नु हॊंदुवरॆंब अर्थवु समंजसवल्लवॆंदु तोर्पडि सिदरु. ई सुरसंघवू आ विश्वरूपद बायन्नु प्रवेशिसिदरॆंब अर्थवु सुत रां सरियल्लवॆंदु हेळिदंतायितु. आदुदरिंद निन्न शरण हॊंदुवुदक्कागि निन्न साम्राज्यवन्नु हॊंदुत्तारॆंबर्थवु अनुकूलिसुत्तदॆ. तेव अवरु गळल्ले केचित्-कॆलवरु अत्युग्रमद्भुतंच तवाकार मालोक्य-अति क्रूर वागियू अत्यद्भुतवागियू इरुव ई निन्न रूपवन्नु नोडि, भीताः-भय पट्ट वरागि, प्रांजलयः अंजलि बद्धरागि, स्वज्ञानानुगुणं अवर ज्ञानगळिगॆ अनुगुणवागि स्तुतिरूपगळाद वाक्यगळन्नु, गृण-ऎंदरॆ उच्चारय- उच्चरिसुत्तारॆ. अपराधिगळ अंजलियु स्वामिय निग्रह सल्पवन्नु निवारिसु वंताद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Seeing this wonderful and terrible form of Yours, the form which 18 infinite in length and extent, extremely wonderful and extremely terrible, the three worlds are in a state of great agitation That is among those who have come with a desire to see the battle, such as the gods, the manes, the Siddhas, the Gandharvas, the Yaksas and the Raksasas, all the three worlds' (e, groups), consisting of those that are unfavourable, those that are favourable and those that are neutral, are extremely agitated, that is, extremely frightened "O High-souled One means "O Being the working of whose mind cannot be defined" 552
+
+To these also, as to Arjuna, the divine eye, which forms the means for directly seeing the form that is the support of the universe, was given by the Lord If it be asked for what purpose, this was done, (the answer 18 that) it was for the sake of showing all His sove- reignty to Arjuna 558 Hence it 18 said here Seeing this wonderful and terrible form of Yours, the three worlds are extremely agitated, O High-souled One"
+
+ant fe ear gengur faufa àfagtar memaì qufa 1 carnicycar #gfafucugar egafar car egfafa geft. 11
+
+21 These hosts of gods indeed enter You Some in fear praise You with folded hands And the hosts of great sages and Siddhas, saying "Hail to you", extol You with perfect eulogies
+
+These bosts of gods, who are exalted, seeing You as the support of the universe, become pleased in mind and enter Your vicinity Among them alone, some in fear at seeing Your extremely terrible and extremely wonderful form, speak, that is, pronounce sentences which are in the form of praise in proportion to their knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Some however are scared looking at Your wonderful, terrrible all the same, form.
 </details>
 </details>
 
@@ -187,6 +223,23 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 * अ॰जलिः परमामुद्रा क्षिप्रंदेव प्रसादिनी ” ऎंदु कॊंडाडल्पट्टिरुवदरिंद अंजलियू, नमस्कारवू शरणागतभाववन्नु सूचि सुत्तदॆ. श्री देशिकरवर “अंजलि वैभववन्नु परांबरिसि अपरे महर्षि संघः सिद्ध संघश्च-बेरॆयाद भग्यादि महर्षिगळ समूहवू सनकरे मॊद लाद सिद्धर समूहवू सह, परावरत याथात्मविदु- परतत्ववॆंदरॆ ईश्वर तत्व मत्तु अमरतत्व ऎंदरॆ जीवतत्व इवुगळ यथार्थवाद स्वरूप स्वभाव गळन्नु तिळिदवरागि, महर्षिगळू सिद्धरू ऎंदु हेळिदुदरिंद अवरु तुंबा ज्ञानिगळॆंब भाववु व्यक्तवॆंदु परावर याथात्मविदु ऎंब व्याख्यानवु ; स्वत्युक्ता “स्वस्ति प्रजाभ्यः” ऎंदु आरंभिसि “लोकास्समस्तास्सु खिनो भवन्नु” ऎंदु, देशक्कॆल्ला क्षेमवागलॆंदु, ईग एनो महोत्पातादिगळु टागि कोभॆयु प्राप्तवागुव हागॆ तोरुत्तदॆयादुदरिंद, देशक्कॆल्ला मंगळ वागलॆंदु प्रार्थिसिदवरागि, अथवा सर्वॆश्वरनन्नु कंडाग आतनिगेने “जितं ते पु॰डरीकाक्ष” ऎंदु मंगळाशासनवन्नु माडुव संप्रदायवुळ्ळवरॆंदा गलि अर्थमाडबहुदु. पॆरियाळ्वारवरू सह पल्लांडु पल्लांडु ऎंदल्लवे मंगळाशासनवन्नु माडिदरु. इवरुगळॆल्ला जितंत इति वादिनः ऎंब भाववु. राजाधिराजरन्नु कंडरॆ नृत्यनु मंगळाशासन सूचक पराकुगळन्नु हेळु वदु आतन स्वरूपक्कॆ योग्यवाद प्रवृत्ति ऎंबुदु तोरिबरुत्तदॆ. पुष्कलाभिः यथेच्छगळाद, भगवदनुरूपाभि-भगवंतनिगॆ योग्यगळाद, स्तुतिभिः-स्तोत्र गळिंद, स्तुवन्ति-स्तुतिसुत्तारॆ ॥ २१ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Others-hosts of great sages and hosts of Biddhas who know the truth about what is high and what 18 low-saying, "Hail to You"," extol (You) with eulogies which are perfect, that 18, fit and proper for the Lord.
+
+**Notes:**  
+552. The unfathomed mind of the Lord is as much a cause of fear as His terrible form (T C)  
+553. The desire to see the universal form of the Lord can come to the gods as to Arjuna the auspicious karmas of many may ripen for fruition simulta- neously to bring about a glimpse of the universal form on the part of all of them, even as such fruition happens in the case of those contemporaneous with an incarnation of the Lord. the display of fear by the high as well as the low is helpful in the present context in demonstrating the ummpeded sovereignty of the Lord All these explain the gift of the divine eye to so many (T. C.).  
+554. Svasts' is taken by Sri Sankara to mean," May it be well (with the world)".
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They are extolling You with praise on the strength of their knowledge.
+
+Those having both higher and lower knowledge like seers, siddhas (perfect ones) hailing You with praises appropriate to Your greatness (21).
 </details>
 </details>
 </details>

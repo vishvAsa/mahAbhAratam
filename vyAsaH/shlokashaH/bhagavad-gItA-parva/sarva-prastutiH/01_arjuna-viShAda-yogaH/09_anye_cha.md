@@ -65,6 +65,18 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And there are many other heroes who are prepared to lay down their lives for my sake. All of them are skilled in the use of different weapons and are skilled in warfare.
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

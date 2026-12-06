@@ -83,6 +83,11 @@ He who 'understands', namely, knows truly with discrimination, the self to be th
 
 पुनः प्रकृतियॊंदिगॆ संबंधवन्नु हॊंदलु अर्हनागुवदिल्लवु;ऎंदरॆ पुनर्जन्म वनू, तन्मूलक पुनः देवादि शरीरगळन्नू, हॊंदुवदिल्लवॆंबर्थवु ; आदन्नॆ व्यक्तपडिसुत्तारॆ. हेगॆंदरॆ अनिष्ट निवृत्ति रूपवाद प्रकृतियिंद निवृत्तियावाग उंटायितो, आग इष्ट प्राप्तियू उंटॆंदु हेळुत्तारॆ. प्रकृति संबंध यावाग तॊलगितो आग करवू तॊलगितु ; अज्ञानवू तॊलगितु ; आदुदरिंद सत्वज्ञादिगुणगळुंटागुत्तवॆ ऎंदु उपदेशिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 He who knows the self to be thus and the prakrts along with the gunas (to be as described) is never born again, howsoever he may be placed
+</details>
 </details>
 
 **स सर्वथा** देव-मनुष्यादि-देहेष्व् अतिमात्र-क्लिष्ट-प्रकारेण **वर्तमानो ऽपि न भूयो ऽभिजायते** -- न भूयः प्रकृत्या संसर्गम् अर्हति;
@@ -103,6 +108,11 @@ is never born again, i.e., is never rorn conjointly with Prakrti again in 'whate
 "न जायते म्रियते" \[कठो.1।2।18\] इत्य् अनेनैव आत्म-स्वरूपस्य **जन्म** उक्तः, अतो ऽत्र तत्-प्रसङ्गाभावात् तत्र भूयश्-शब्दानन्वयाच् च "सदसद्योनिजन्मसु" \[13।22\] इति प्रसक्त-देह-संसर्ग-लक्षण-जनिर् एव निषिध्यत इत्य् अभिप्रायेणाह -- **न भूयः प्रकृत्या संसर्गम् अर्हतीति**।  
 प्रलयाद्य्-अवस्थासु विनष्ट-देहस्य देहान्तरम् एव देह-सम्बन्ध-लक्षण-जन्य्-अभावे ऽपि पुनर्-देह-सम्बन्ध-योग्यताऽस्ति;  
 अस्य तु ज्ञानाग्नि-दग्ध-कर्मत्वात् साऽपि नास्तीत्य् अभिप्रायेण **अर्हति**-शब्दः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who knows, that is, knows truly and with discrimination, the self to be thus,682 as having the character described above, and likewise the prakṛt to be of the character described above, together with the gunas like sattva whose character will be later dealt with, is never born again, does not become fit for association with the prakrts again, howsoever he may be placed, that is, in whatever extremely painful manner he lives in the bodies of gods, men, etc The meaning is that at the time of dissolution of that body (in which he is now living), he attains the self having unlimited knowledge as its distin- guishing characteristic and devoid of sins
 </details>
 </details>
 
@@ -127,6 +137,11 @@ The meaning is that at the time when the body ceases to exist, the self will att
 अपरिच्छिन्नज्ञानलक्षणं- इदुवरॆगू देहसंबंधवु इद्दुदरिंद ज्ञानवु तिरोहितवागि परिच्छिन्न दॆशॆयन्नु हॊंदित्तु; ईग देह संबंधवु तॊलगुवुदरिंद, “सैनरूपेणा भिनिद्यते” ऎंदु श्रुतियल्लि हेळिरुव हागॆ विभुवाद धरभूतज्ञानवन्नु हॊंदिरुव लक्षण वुळ्ळ, मत्तु अपहत सात्मानं - श्रुतियल्लि “आहात्मा विजरो विमृत्यु द्वि शोको विजिघतोऽपिपास कृत काम सत्यस” (छा. ८. ७. १) ऎंदु हेळरुव हागॆ हेयगुण रहितनागि, हीगॆ गुणाष्टकगळिंद युक्तनागिरुव, आत्मानं - इंतह परिशुद्धात्म स्वरूपवन्नु, तदॆ.हावसानसमये - देहत्यागवन्नु माडुव समयदल्लि, ऎंदरॆ देहत्याग माडिद नंतर अथवा, मरणवादनंतरवू सूक्ष्मशरीरवु अर्चिरादिगतियल्लि इरुवदरि॰द निशेषवागि देहवियोग उंटागुव समयवु विरजॆयल्लि अवगाहनॆयाद नंतर वादुदरिंद देहावसान समये ऎंदरॆ विरजातरणवाद नंतर वॆंदू अर्थ माडबहुदु, प्रातीत्यर्थ8 - हॊंदुवनॆंब तात्पर्यवु. अ॰तवनु हिंदॆ होगुत्तायिद्द धूमादि मार्गवन्नु बिट्टु, स द्वेश्वरन कृपया अरादि मार्गदल्लि होगुवनादुदरि॰द, सूक्ष्म देहवन्नू परित्याग माडुवनादुदरिंद पुनर्जन्मविल्लवॆंब भाववु, नच पुनरावते ऎंदु श्रुतियल्लू सूत्रदल्लू हेळल्पट्ट अर्थवु इल्लि उपदेशिसल्पट्टितु. गुह ऎंबुदर व्याख्यानदल्लि १४नॆय अध्यायदल्लि मुंदॆ नक्ष माण स्वभावयुः ऎंदु हेळिरुवदु, हिंदॆ स्वल्पवू हेळल्पडलिल्लवॆंबर्थदिंद हेळिदुदल्लवु; हिंदॆ सहवागि हेळि दुदु मुंदिन अध्यायदल्लि विस्तरिसल्पडुत्तदॆ ऎंबभिप्रायदिंद हागॆ व्याख्या नवु. ऎरडनॆय अध्यायदल्ल, ई अध्यायदल्लि स्वभावगळु सहवागि हेळ ल्पट्टिवॆ. प्रकृतियॊंदिगॆ एकीभविसुवदरिंद प्रकृतिय गुणगळु तन्नल्लि कानु गुणवागि आरोपितवागुत्तवॆंदु तिळिसुवदक्कागि, गुणैस्सह ऎंबुदक्कॆ सत्यादि गुणै सृह ऎंदु व्याख्यान माडिरुत्तारॆ. प्रकृति संबंधविद्दु प्रारब्धवु प्रबलवागिरुववनिगॆ, प्रकृति पुरुष विवेक ज्ञानवु हुट्टलारदु ऎंदु भाविसि, गुरूपसदन गुरूप सदन सात्विक संभाषणॆ मॊदलादवुगळिंद शास्त्रजिन ज्ञान विवेक जन्य ज्ञानगळ मूलक यथार्थ ज्ञान संपादनवु आवश्यकवॆंदु तिळिसुवदक्कागि वृत्ति ऎंबुदक्कॆ यथावद्विवेकेन जानाति ऎंब भाष्यवु. गुहै स्नेह ऎंबु
 
 दक्कॆ हीगॆ व्याख्यान माडिरुवदरिंद पुरुषनु प्रधाननॆंदू, अप्रधानवाद गुण गळु ईतनॊंदिगॆ सेरि, कडॆगॆ तॆलगि होगुववागि अप्रधानवॆंदू तिळिसुवद कागि, प्रधान तृतीयॆयन्नु प्रयोगिसि गुह ऎंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who understands the self with discrimination as also the true nature of Prakriti as mentioned before besides Sattva and other gunas will not be born again in union with Prakriti regardless of the present state he finds himself in the bodies of devas, men etc. That is, when the body ceases to exist, 'the self will attain the purified state' of boundless knowledge bereft of evil (23).
 </details>
 </details>
 </details>

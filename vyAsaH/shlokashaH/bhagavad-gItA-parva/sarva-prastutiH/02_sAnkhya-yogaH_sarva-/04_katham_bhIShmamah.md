@@ -84,6 +84,22 @@ Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousnes
 
 भाष्यार्थवु :- पुनरपि - पुनः कूड, श्रीकृष्णनु हेळिद नंतर युक्तवॆंदु भाविसि बदलुत्तरवन्नु हेळदॆ आतनु आज्ञापिसिद हागॆ नडॆयबेकागित्तु, हागिल्लदॆ पुनः कूड, ऎंब प्रयोगवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+4 O Krsna (Madhusūdana), how on I, on battle, fight with arrows against Bhisma and Drona, who deserve to be honoured, O des- troyer of enemes?
+
+5 Fort were good to live through begging in this world without slaying (these) highly esteemed elders But, after killing these teachers who love enjoyments, I shall have to enjoy here alone (their very) enjoyments starned with (their) blood
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: O killer of enemies , slayer of Madhu how can I aim arrows in battle against men like Bhishma and Drona who are worthy of reverence ?
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 भीष्म-द्रोणादिकान् बहु-मन्तव्यान् **गुरून्** कथम् अहं हनिष्यामि?
@@ -168,6 +184,11 @@ Here by the term मधुसूदन, one who had conquered रजस्, त�
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पार्थनु स्नेह मत्तु कारुण्य इवुगळिंद धर्म वन्नॆ अधर्मवॆंब भयदिंद व्याप्तवाद मनस्सुळ्ळवनागि, भगवदु - श्रीकृष्ण निंद हेळल्पट्ट, हितत मं - ऐहिकक्कू पारलौकिकक्कू अत्यंत श्रेयस्करवादु दॆंदु, अजार्न - तिळियदवनागि, इदनुवाच - मुंदॆ विवरिसिरुवहागॆ हेळुत्ता नेनॆंदरॆ :- भीष्मद्रोणादिर्का-भीष्मद्रोणरे मॊदलागि उळ्ळ, मूलद चका रक्कॆ आदिर्का ऎंदर्थमाडिरुत्तारॆ, गुर्रू - गुरुगळन्नु, इल्लि बहुवचनविरुवद रिंद भीष्मद्रोणरु मात्रवे अल्लदॆ अक्षुननिंद इतर पूज्यरू हेळल्पट्टरॆंबुदु व्यक्तवु, बहुमंतर्न्या - विशेषवागि मय्या दॆमाडलु योग्यरागिरुववरन्नु अहं - सत्कुलप्रसूतनागि गुरुकुलवासादिगळन्नु माडि निलवाद यशस्सुळ्ळ नानु, कथं हनिष्यामि - हेगॆ कॊल्ललि ? भोगेषु - ऐहिक भोगगळल्लि, अति मात्र प्रसर्का - हॆच्चागि आसक्तरागिरुववर, र्ता - अंतह पूज्यरन्नु, हत्वा - कॊंदु, तैर्भुज्य मार्ना - अवरुगळिंद अनुभविसल्पडुत्ता इरुवागले, तानेव भोर्गा - अंतह भोगगळन्ने, अवरुगळ रक्तदिंदले, तोयिसि, तेष्टासनेषु अवरुगळु कूतुकॊळ्ळुव आसनगळल्ले कुळितु, कथरां भुंजीय?-हेगॆ ताने अनुभविसलु साध्यवु ? ऊटक्कॆ कूतिरुववरन्नु ओडिसि, आ ऊटवन्नु ऊट माडलु मनस्सादीते ? ऎंब तात्सरवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+How shall I kill Bhisma, Drona and such other elders who deserve to be greatly respected by me? Even more so, how, after killing these who are very much attached to enjoyments, shall I enjoy the very same enjoyments now being enjoyed by them, sprinkling them with their blood (as with sauce) and seated in their very seats 222
 </details>
 </details>
 </details>

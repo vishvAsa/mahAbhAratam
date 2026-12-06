@@ -124,6 +124,13 @@ For the body (asatah), firmness, sthiratva, ekaroopatva (bhaavah) is not present
 
 तदेव - आ कारणदिंदले, सत्यासत्य इत्यादि - चित्रक्कॆ सत्व, अचित्रक्कॆ असत्ववॆंबदागि हेळिकॆगॆ कारणवॆंदु, गम्य ते - तोरिबरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** studying their nature
+
+The meaning is elaborated by the Lord.
+</details>
 </details>
 
 
@@ -153,6 +160,22 @@ The finale about these, the body and the self, which can be experienced, has bee
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 देहात्मति – देहवेनु आत्मावेनु इवुगळ स्वभावगळ अज्ञानदिंद मोहितनाद अर्जुननिगॆ, तन्नहशास्त्रियेहि आ मोहवु शमनवागुवदक्कागि यल्लवे, उभयोः - आ ऎरडाद देहात्मगळिगॆ, नाशित्यानाशित्व रूप स्वभाव विवेक - देहक्कॆ नाशवागुवदरिंद असि रत्नवु, आत्मवु नाशवागदे इरुवदरिंद नित्यत्ववु, हीगॆ इवुगळिगॆ विवेकवन्नु हेळतक्कदीग प्रकरणवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16 To that which is not, there is no existence to that which is, there 18 no non-existence The (true) conclusum about both these a discerned by the seers of the truth
+
+To that which is not' (t e., is not enduringly existent), namely, the body, there is no existence To that which 18' (1 e., 18 enduringly existent), namely, the self, there 18 no non-existence The (true) conclusion about both these, the body and the self, which are perceived (by us), 18 discerned in accordance with experience by the seers of the truth 42 As the investigation has here reached a definitive conclusion, the final determination (of the investigation) is here pointed out by the word, 'conclusion' (anta') The meaning is that the definitive conclusion has been reached that non-existence alone is the real nature of the body, which is non-intelligent matter, and that existence alone is the real nature of the intelligent soul 43
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+......
+
+The 'asath' (body) has no existence and the 'sath' (jeevaathma) does not cease to be.
+
+The seers have correctly realised the Truth by experiencing the 'finale' concerning body and self- the term 'finale' is used here as an analysis ends in conclusion.
 </details>
 </details>
 
@@ -295,6 +318,26 @@ This the same told in Gita also is shown by:
 
 मध्यद श्लोकवू आ अभिप्रायवन्ने ऒळगॊंडिरबेकॆंब तात्पर्यवु. अतः - आ कारणदिंद, यथोक्त एवार 8 - ईग हेगॆ हेळल्पट्टितो अदे समंजसवाद अर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Non-existence is indeed the character of destructibility, and existence is the character of indestructibility As the Venerable Parasara has said "Therefore, O Brahmin, there does not exist, other than intelligence, any group of things anywhere and at any time Thus it has been taught to you by me what is real existence and how intelligence is real and al else is unreal' (VP II, 12 43, 45). "The highest reality is regarded as indestructible by the wise There is no doubt that what is obtained through destructible substances is also destructible" (Ibid II 1424), and "That thing which even by a change in time does not come to possess a different designation brought about by modification and such other changes in form is it, O king, anything (obtainable in the visible verse)?" (Ibad 11, 13, 100) 44
+
+To the same effect here also it is said These bodies (ar sad to) have an end "(II 18), and "Know however that to be imperishable" (II 17) It is seen (from the foregoing) that this alone (ie, the des- tructibilty of the body and the indestructibility of the soul) is the Cause for the designations of 'existence' and non-existence In this context, as there 18 no relevance for the doctrine
+
+holding that effects are present (in the cause), this stanza has no reference to it
+
+What is to be taught to one who (like Arjuna) 18 perplexed about knowledge of the true nature of the body and of the soul, in order to destroy this perplexity, is discrimination in the natures of the two as characterised by destructibility and indestructibility This (teaching) 18 introduced by the words, "For the inanimate (bodies) or for those from whom the principle of life cannot depart (1 e, the souls)" (II 11) It is again this (teaching about the destructibility of bodies and the indestructibility of the self) which is made clear immediately by the words, "Know however that to be imperishable" (II 17) and "These bodies are said to have an end" (II 18) The meaning is therefore as explained above
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+For the insentient body there is no existence, being perishable, while imperishable self has existence as its real nature.
+
+Bhagawaan Paraashara has said. apart from conscious entity, there does not exist any group of things anywhere, anytime'...........
+
+Supreme Reality is..... imperishable.....
+</details>
 </details>
 
 
@@ -321,6 +364,16 @@ It is said here also: 'These bodies … are said to have an end' (2.18) and 'Kno
 वैशेषिकनु कारणवे बेरॆ, कार्यवे बेरॆ ऎंदु हत्तु कारणगळिंद उपपादिसुत्तानॆ.
 
 पूरापर विरोधगळेनू इल्लदॆ, प्रकरण संगतिगळ आनुगुण्यवू इरुवदरिंद तावु मेलॆ हेळिदर्थवे समंजसवागि अनयिसुत्तदॆंब अभिप्राय दिंद निगमन माडि हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(Śri Kisņa) now teaches how the indestructibility of the self 18 to be understood
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the texts to follow (2.17 and 2.18) it will be seen 'that perishableness of the body and imperishableness of the self' has led to naming the 'Aathman' as existence (satthva) and body as non- existence (asatthva).
 </details>
 </details>
 
@@ -367,6 +420,15 @@ This verse has no reference to the doctrine of Satkaryavada (i.e., the theory th
 
 अदन्नॆल्ला श्रीमच्छंकराचाररवरु खंडिसिरुत्तारॆ. कारणवे कार्य रूपवन्नु हॊंदुत्तदॆंबुदु शांकरर मत्तु रामानुजीयरभिप्रायवु. हिंदिन ऎरडु श्लोकगळू देहद अनित्यत्ववन्नू आत्मनित्यत्ववन्नू स्थापिसुत्तवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+42 Cf Sri Sankara All is the Brahman, Tat is His name, the quality of being Tat is fatta, (it is) the truth about the Brahman those who can see this (truth) are the seers of truth'  
+43 Sri Ramanuja presently quotes IP to sustain his interpretation of sal' and' asat'  
+44 Pillustrates the description of the self and insentient matter by such terms as rastu and arastu, satya' and asatya', ote In the last verse quoted, the question asked 18 rhetorical, the sense being that there is no such thing among the visible entities.  
+45 This doctrine, common to the Sankhiya and some schools of the Vedanta and known as the sat karya tada, holds that something cannot come out of nothing Sankhya-karika (IN) of Isvarakryna, as translated by Dr Jha, thus states it "The effect is an entity (1) because a non-entity can never be brought into exis tence, (11) because of a (determined) relation of the cause (with the effect), (111) because everything cannot be possible (by any and every means), (iv) be cause a competent (cause) can do (only) that for which it is competent, and (v) lastly, because the effect is non different from the cause" Vachaspati Misra quotes this verse of the Gita in support in his commentary thereon Though Sri Ramanuja accepts the Rat Larya rada, he holds that there is no reference to it here For, as T ( points out, it will be absurd to try to establish the im- mortality of the souls from the unproven assumption of the immortality of all things
+</details>
 </details>
 
 
@@ -391,6 +453,11 @@ Arjuna is deluded about the true nature of the body and the self; so what ought 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (३) वि. पु. २. १४, २४, (४) वि. पु. २. १३. १००,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As Arjuna is under 'moha' (delusion) about the true nature of body and self or perishable and imperishable, the texts 2.172.18 state 'know that to be destructible......
 </details>
 </details>
 
@@ -429,6 +496,11 @@ Bhashyakarar refers to the 18th sloka first and 17th sloka next only because the
 दुंटो, स्वरूप परिणामियागिरुवदरिंद नास्ति शब्द वाच्यवाद अचिद्यर्ग याव दुंटो सर्व वू श्री महाविष्णुवे ऎंदु उपदेशिसिरुत्तारॆ. (वि. पु. २.१२.३८) आ तापि - इदे संदर्भदल्लेनॆ ऎंदरॆ मुंदिन ऎरडु श्लोकगळल्ले “अन्नवन्न इमेदेहाः” “अविनाशितु तद्विद्धि” ऎंब १८नॆय, १७नॆय श्लोकगळल्ले हागॆये ई अभिप्रायवे हेळल्पट्टिरुत्तदॆ.
 
 ई श्लोकद मुंदिन ऎरडु श्लोकगळू इवुगळन्ने उपपादिसुत्तवॆ. हीगिरुवाग मध्यॆ इरुव श्लोक ऒंदु मात्र सत्कार्य वादवन्नु पपादिसलु कारणवे इल्लवॆंब भाववु. वैशेषिकनु हेळुवदु कारणवे बेरॆ, कारवे बेरॆ ऎंब वादवन्नु
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These bodies.......... have an end'.
 </details>
 </details>
 
@@ -531,6 +603,7 @@ How the imperishableness of the self is to be understood, Sri Krsna now teaches:
 
 मूलदल्लि व्यत्यस्तक्रमवु आत्म प्राधान्यन ऎंदु तिळियतक्कद्दु.
 </details>
+
 </details>
 </details>
 

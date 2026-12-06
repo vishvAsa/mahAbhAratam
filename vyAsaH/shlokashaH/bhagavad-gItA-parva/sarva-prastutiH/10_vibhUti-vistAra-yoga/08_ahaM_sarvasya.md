@@ -89,6 +89,16 @@ I am the 'origin', namely, the cause of originating everything in this universe 
 
 “तज्जलानिति शास्त्र उपासीत”( छा॰.३-१४!१) ऎंब श्रुत्यर्थवू अनुसंधेयवु. श्री पराशररू हागॆये “विष्टोत्सकाशादुदतंजगत्त वच स्थिति॰ स्थिति संयमकरास्‌ जगतो जगच्छ सः” (वि. पु.१.१.३१) ई जगत्तु श्री महा विष्णुविन, सकाशात्-सङ्कल्प ज्ञानदिंद उत्पत्तियन्नु हॊंदिरुत्तदॆंदू, अदक्कॆ अ॰तरात्मनागि अदरल्ले इद्दु नियमन माडुवनॆंदू, इल्लि हेळल्पट्टिरुत्तदॆ. हीगिद्दरू, यतिवररु प्रभवः-उत्पत्ति कारणम् ऎंदु इष्टु मात्र हेळि लयद वरॆगू एकॆ हेळलिल्लवॆंदरॆ, अदु अप्रकृतवु; ईग अरुननिगॆ तन्न विभूति योग गळ माहात्रॆयन्नु हेळि भक्तियोगद उत्पत्ति वृद्धिगळन्नु॰टुमाडुव प्रकरण वादुदरिंद अष्टु मात्रवे मूलदल्लि हेळल्पट्टितु ; अदक्कनुसारवागि भाष्यवु. उत्पत्ति कारणम् ऎंब व्याख्यानदिंद, चतुर्मुखादि ईगिन प्राणिवर्गदिंदलू उंटाद उत्पत्तिगू कूड आतने कारणनॆंबभाववू, सत्वस्य ऎंब पदद मूलक अर्थवागि तोरिबरुत्तदॆंदु हेळुवदक्कागि हागॆ प्रयोगवु इदन्ने मुंदिन वाक्यवू समर्थिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 I am the source of everything everything proceeds from Me- thinking thus, the men of wisdom worship Me, with the (appropriate) mental state (of devotion)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I am the source of all creation and from Me proceed all things; knowing the wise Me constantly with devotion With their minds fixed on Me, with their
+</details>
 </details>
 
 **सर्वं मत्त** एव **प्रवर्तते**;
@@ -156,6 +166,29 @@ Increase in Bhakti of the form of perfection of the knowledge of Bhagavan’s so
 हीगॆ ऎल्ला प्रवृत्तियू नन्निंदले, इति-ऎंबदागि, मम स्वाभाविकं निरन्नु शैश्वर म्- ननगॆ सहजवाद २ प्रतिहतवाद तुंबा महत्ताद विश्वनियमनशक्ति यन्नू, इल्लि स्वाभाविकं ऎंदु हेळिदुदरभिप्रायवु, अविद्यादि उपाधिगळ मू लकवागि हागॆ नानु प्रवरिसुवदिल्लवॆंदु तिळिसुवदक्कागि ऎंदु भाविसबहुदु, हागादरॆ हीगॆ सृष्टिसलु कारणवेनु? “प्रयोजनमनुद्दिश्य न मंदोपि प्रवरते” ऎंदिदॆयल्ला, प्रयोजनविल्लदॆ यारू पृवृत्तिसुवदिल्लवल्ला ऎंदरॆ, नन्न महत्ताद कल्याणगुणगळ योगवु नन्नन्नु हागॆ निर्बंदिसि, सलिसुवहागॆ माडुत्तदॆंब भाववू कूड मतस्सर्व॰ प्रवर्तते ऎंबल्लि अडगिदॆ ऎंदू, अंतह प्रवत्रनॆगॆ अदे बीजवॆंदु तोरडिसुत्तारॆ सौशील्य सौन्दय्य वात्सल्यादि कल्याणगुणगणयोगंच-सौशील्य इदु संसार बंधक्कॆ सिक्कि प्लेशिसुत्ता नैच्यभाववन्नु हॊंदिरुत्तारल्ला ऎंब परितापदिंद अवरॊंदिगॆ सेरि अवरिगॆ बंधमुक्तु पायवन्नु तोर्पडिसि कॊडुव गुणवु ; इदु कुचेल विदुरादि गळॊंदिगू, शबरि सुग्रीवांजनेय गुहादिगळॊंदिगू एकीभविसुवंतह प्रीति विशेषवु, सौंदय्य - ईग कृष्णावतारियागि साक्षान्मन्मथ मन्मथनागि, भागव तोत्तमरे गोपिकास्त्रीयरागि अवतरिसिरुववर मनस्सन्नू, अतीव प्रियदर्शन नागि, वानरादि अनेक भक्तर मनस्सन्नू, आकर्षिसुवदक्कागि एर्पट्ट दिव्य मक्कळ विग्रहद सॊबगु, वात्सल्य-ई लोकदल्लि बद्द चेतनवागि यावाग हुट्टिदनो आतनु पापियागि दोषि ऎंबुदु हणॆयल्ले प्रकाशवागि बरॆद विषयवु, अ॰त वर विषयदल्लू “दोषो यपि तस्य स्यात्‌ सता मेतदगश्चितं (रा. यु.
 
 १८-३.) दोषवॆष्टिद्दरेनु? ऎंदु अवॆल्लवन्नू आश्रयिसिद ऒडनॆये मरॆतुबिडुव कल्याणगुणवु, हागॆये इन्नॊंदु कडॆयल्लू “कथ॰चिदुपकारेण कृतेनॆ के न तुष्यति। न स्मर सकाराणां शतमस्यात्मवत्तया” ऎंदु (रा.अयोध्या.) महर्षियु उपपादिसिरुत्तारॆ; आतनन्नु आश्रयिसोणवन्नू कूड “उदारास्सर एवैते” (गी, ७-१८) ऎंदु हेळिरुव हागॆ करुणामहोदधियु ; . परम् दारदिंद ऒंदु कथंचिदुपकारवॆंदे भाविसुवनु. यावाग तन्नन्नु आश्रयिसिबिट्टनो आग आतनु तन्नवनादनु ; इदु आत्मवत्तॆया ऎंबुदर अभि प्रायवु. आग न स्मरत्य पकाराणां शतं शतापराधियागिद्दरू, आ दोष गळन्नु स्मरिसदॆ, कापाडुवनु, इंतह गुणवु वात्सल्यवॆनिसुत्तदॆ; आदि पददिंद इन्नू इतर सौलभ्य, सत्वज्ञतॆ, कारुण्यवे मॊदलाद कल्याणगुणगळु सहिस ल्पट्टवु; इंतह कल्याणगुणगणयोगंच कल्याणगुणगळसमूहदिंद सेरिरु विकॆयन्नू सह, हीगॆ इंतह अद्भुतगळाद निरंकुशैश्वर रूपविभूतियन्नू इंतह कल्याणगुणयोगवन्नू सह, मत्वा, चॆन्नागि तिळिदु, बुधाः-ऎंदरॆ ज्ञानिनः - इंतह शास्त्र जन्य ज्ञानवुळ्ळवरागि, भावसमन्वितरागि, मां - हीगॆ सत्व कल्याणगुणान्वितनागिरुव नन्नन्नु हीगॆ हेळिदुदरिंद अवतार कालद सौल भवू हेळिदंतायितु. अदू अल्लदॆ हिंदॆ अहं सस्य प्रभवः ऎंबल्लि अस्म च्छविरुवदरिंद सुम्मने भजन्ने ऎंदु इष्टु हेळिदरेनॆ अर्थवागुवाग, मां-ऎंदु पुनः हेळिदुदु निररकवल्लवो ? ऎंदरॆ, “कारणं तु धैयः” ऎंदु हेळिरुवदरिंद ताने जगत्कारणनु ऎंदु हेळुवदक्कागि अहं ऎंब शब्द वॆंदु भाविसबहुदु; मत्तु भजनक्कॆ दिव्यमच्चळविग्रहवू आवश्यकवु; निर्गुणब्रह्म वल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am the source, that is, the cause of the production of everything, that 18, of the universe of various kinds of animate and inanimate things Thinking of this natural unimpeded sovereignty of Mine as arising from the fact that everything proceeds from Me alone and of (My) being endowed with a multitude of auspicious qualities like condescension, beauty, parental affection and the like, the men of wisdom, that is, those who have (right) knowledge, with the (appro- priate) mental state (of devotion) worship Me, who am endowed with all auspicious qualities 487 Bhāva is a particular state of mind The meaning is that they worship Me, becoming full of
+
+eager desire for Me
+
+How?
+
+**Notes:**  
+487. The Lord's auspicious qualities are implied in this verse-those helpful to the creation of the world and those helpful in fostering and rewarding devotion senses  
+488. Sri Sankara suggests an alternative explanation for pranah as the  
+489 Bodhayaniah' refers to instruction in what is unknown and kathavanlah' to describing what has happened (T. C.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now turning to the growth of devotion in terms of development
+
+of knowledge, the Lord says: 'Aham sarvasya' that I am the source of all sentiment and non-sentiment beings and 'prabhavaha' everything emanates from Me.
+
+Thinking thus, that is, he has sovereignty and having all the auspicious attributes sausheelya, saundarya, motherly affection etc. the wise men of knowledge worship Me with deepest feeling from the heart (8).
 </details>
 </details>
 

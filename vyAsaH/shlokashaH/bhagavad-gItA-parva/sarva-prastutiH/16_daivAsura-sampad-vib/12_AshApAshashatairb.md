@@ -102,6 +102,20 @@ Earlier चिन्ता was told – and that is about what is to be done –
 
 हिंदॆ अवरिगॆ निरंतर चिंतॆयुंटॆंदु हेळल्पट्टितु ; ईग अवरुगळु आशापाश श र्बद्धा ऎंब प्रयोगदिंद अनेकआशॆगळिंद बद्दरॆंदु हेळल्पडुत्तदॆ, चिंतॆगू आशॆगू एनु व्यत्यासवॆंदरॆ ? चिंतॆयु काव्यविषयवादुदु, आशॆयु फलवाद विष योपभोगद विषयवॆंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 Bound by hundreds of tres of hope, wholly given over to desire and anger, they strive for heaps of wealth through unjust means for the gratification of sensual desires
+
+They are bound by hundreds of ties of hope, that is, bound by hundreds of ties called 'hope' They are wholly given over to desire and anger that is, they are devoted solely to desire and anger In order to gratify sensual desires they strive for heaps of wealth through unjust means
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Held in bondage by a network of multiple desires and absorbed in lust and anger, they strive to amass wealth by unfair means for enjoyment of sensual pleasures.
+
+They are held in captivity of hopes and subject to 'desire and
+</details>
 </details>
 
 **काम-भोगार्थम् अन्यायेनार्थ-सञ्चयान्** प्रति **ईहन्ते**।  
@@ -138,6 +152,11 @@ Subhashita says – how much can one enjoy even if one earns lot of money – �
 आशापाशशतैः ऎंदरॆ आशाख्य पाठ आशारूपगळाद हग्गगळ आनंत्यदिंद, बद्धा-कट्टल्पट्टवरागि, कामक्रोध परायर्णा ऎंदरॆ कामध्यॆ कनिष्ठा४ - कामक्रोधगळन्ने मुख्यवागि आश्रयिसिदवरागि, अवुगळिगॆ वशरागि ऎंब तात्सरवु, कामोपभोगार्थं - कामोपभोगगळिगागि, अन्यायेन - अधरदिंद, अर्थसंचर्या प्रती
 
 हन्ने ॥ १२ ॥ ह - द्रव्य समूहवन्नु हॊंदलु अपेक्षिसुवरु, यत्निसुवरु ऎंबर्थवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+anger'they strive to acquire wealth through unfair means for enjoyment of sensual pleasures (12).
 </details>
 </details>
 </details>

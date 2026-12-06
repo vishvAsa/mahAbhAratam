@@ -72,6 +72,16 @@ condary sense.
 
 भाष्यार्थवु-रजोगुणवु यावुवुगळिगॆ यावुवुगळिगॆ हेतु भूतवागि हेगॆ ई क्षेत्रज्ञनिगॆ बंधकवागि परिणमिसुत्तदॆंबुदु ई श्लोकदल्लि उपदेशिसल्पडु इदॆ; रजः - रजोगुणवु, रागात्मकं ऎंदरॆ राग हेतु भूतव - विषय प्रहॆयन्नुंटुमाडलु कारणवु ; इदक्कॆ कामवॆंदु हॆसरु : रागवॆंताद्दॆं बुदक्कॆ ऒंदु निदर्शन रूपदल्लि ऎल्ला विषय -हॆगळिगू उपलक्षणवागि बोधिसुत्तारॆ, हेगॆंदरॆ राग ऎंदरॆ योषित्पुरुषयोः - स्त्री पुरुषरल्लि, अन्यून्यसहा - परस्पर आशॆयु ; इतर समस्त विषयोप भोगगळिगू ई दांपत्य भाववु कारणवागबहुदादुदरिंद इदन्नु मुख्यवागि इतर विषव स्पहॆगळिगॆ उपलक्षणवागि हेळिरुत्तारॆ; आदरॆ रजो रागात्मकं ऎंबुदक्कॆ रागकेतुभूतं ऎंब व्याख्यानवु हेगॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 Know, O Arjuna (Kaunteya), the rajas to be of the nature of sexual desire and the source of sensuality and attachment It binds the embodied self by attachment to work
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O Arjuna, know that Rajas, is of the nature of passion born of cupidity and attachment. It binds the embodied self with attachment to action and their fruits.
+</details>
 </details>
 
 **तृष्णा-सङ्ग-समुद्भवं** तृष्णा-सङ्गयोर् उद्भव-स्थानं तृष्णा-सङ्ग-हेतु-भूतम् इत्य् अर्थः।  
@@ -122,6 +132,18 @@ When one gets attached to knowledge and happiness (ज्ञान, सुख), 
 रागात्मक, ऎंदरॆ रागवे आगिरुवुदु ऎंदु अर्थवल्लवो ? ऎ॰दरॆ रजोगुणवु रागवे आगुवदिल्लवु ; अह॰कार ममतॆ मॊदलादवुगळिगॆ इदु हेगॆ कारणवो, हागॆये कामक्कू हेतुवादु दॆंदु अर्थ माडुवदे समंजसवागुवदरिंद हागॆ व्याख्यानवु, हागॆये हिंदिन श्लोकदल्लि प्रकाशकं अनामयं ऎंब पदगळिगू अवुगळिगॆ हेतुभूतवॆंदू, हागॆये मुंदिन श्लोकदल्लू मोहनं ऎंबुदक्कॆ तमो गुणवु मोहक्कॆ हेतुवॆंदू अर्थमाडल्पट्टिरुत्तदॆ. राग शब्दवे रज्य ते
 
 अनेन ऎंब व्यत्पत्तिय मूलक रजसा रज्यते ऎंब अर्थवु तोरिबरु वदरिंद, रागक्कॆ रजोगुणवु हेतुवु. रजोगुणवु इन्नू यावुगळिगॆ हेतुभूतवॆंदरॆ तिळिसुत्तारॆ तृष्णा सण्ण समुद्भवं ऎंदरॆ तृष्णा सण्ण रुद्धवस्थानं - तृष्णा सण्ण गळॆरडक्कू उत्पत्ति स्थानवु; हीगॆ अर्थमाडिदुद रिंद तात्पर्यवेनॆंदरॆ-तृष्णा सण्ण हेतु भूत मित्यर्थः तृष्णा *संग* गळॆरडक्कू कारणभूतवादुदु ई रजोगुणवॆंबुदु तात्पर्यवु ; इदरि॰द तृष्णा संगगळल्लि आसक्तियुंटागुवुदु आत्मनिगॆ धरभूतज्ञानद्वारा उ॰टागु इदॆंदु तिळियतक्कद्दु. तृष्णा सण्ण शब्दगळ अभिप्रायवेनॆंदरॆ तिळिसुत्तारॆ तृष्णा ऎंदरॆ शब्दादि सत्वविषयस्सहा शब्दादि समस्त विषयगळल्ल तुंबा आशॆयु, सङ्गः ऎंदरॆ पुत्र मित्रादिषु संबंधिष्टु संश्लेष स्पहा पुत्रमित्ररे मॊदलाद संबंधिगळल्लि यावागलू यावागलू सेरिये इरबेकॆ॰ब आशॆयु. इल्लि तृष्णा ऎंदरॆ पिपासा ऎंब अर्थ मात्रवल्लवु. समस्त विषया नुभवगळल्लि "हा ऎंब भाववादुदरि॰द शब्दादि स विषयस्पृहा ऎंब व्याख्यानवु. हागादरॆ इदक्कू संगक्कू एनु व्यत्यासवु ? ऎंदरॆ सांस्पर्शिकवाद समस्त विषयगळ स्पषॆयन्नु तृ तृष्ण' ऎंदू, मिक्कवॆल्ला संगदल्लि सेरिदवॆंदू भाविसबहुदु, संगवु अभिमानिक विषयवु. श्री मच्छंकराचाररू हीगॆये विषयगळॊंदिगॆ संश्लेषिसि इरबेकॆंब आसॆ यॆंदे अर्थमाडिरुत्तारॆ. आदरॆ तृष्णा संग ऎंबल्लि पदच्छेद माडुवाग असण्ण ऎंदु पदमाडि संश्लेषॆयल्लि स्पहा ऎंदु अर्थमाडिरुत्तारॆ. इदू नमगॆ ग्राह्यवे. अदू अल्लदॆ तृष्णा सण्ण समुद्भववु यस्मात् यावुद रि॰दलो, अ॰तह रजोगुणवॆंदु अर्थमाडिरुवदू सह सरसवादुदे हागॆये श्रीमन्मध्वाचारर अभिप्रायवू, आदरॆ कॆलवरु तृष्णा सण्ण समु दैववु रजोगुणवु ऎंबुदरिंद कृष्णा सण्ण गळु रजोगुणक्कॆ हेतुवॆंदु अर्थमाडुवदु, प्रकरणवन्नु बिट्ट विषयवागुत्तदॆ ; प्रकृतिय गुणगळु सत्वरजस्तमो गुणगळु, इवु प्रकृतियल्ले इरुत्तवॆ ; इवु हेगॆ आत्मनिगॆ बंधकगळॆंबुदु प्रकरणवु. ई आत्मन तृष्णासगळिंद प्रकृतियल्लि रजो गुणद आविर्भाववॆंदु हेळुवदु हेगॆ समंजसवागबहुदु ? रजोगुणदि॰द कृष्ण युंटागुत्तदॆ ऎंदरॆ विषयानुभववु इन्नू बेकॆंब आशॆयांटागु इदॆ. सण्णवु अंतह विषयानुभवदल्लि हॆच्चाद अभिमानवन्नु तोरिसुत्तदॆ. तथा - हागॆये, ऎंदरॆ विषयगळल्लि राग तृष्ण गळिगॆ अनुगुणवाद अनुभव उंटागुव हागॆ, देहि नं - ई क्षेत्रज्ञनन्नु, करसु ऎंदरॆ क्रियासु - प्रवृत्ति गळल्लि स्पहा जननद्वारेण - आसॆयन्नुंटुमाडुवदर मूलकवागि, निबद्धाति
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The rajasis of the nature of sexual desire, that is, it forms the cause of sexual desire. Sexual desire (räga) is the eager longing between a man and a woman for each other. It (ie, the rajas) is the source of sensuality and attachment, that is, is the place of origin of sensuality and attachment. The meaning is that it forms the cause of sensuality and attachment Sensuality (trand) is the longing for all objects of senses such as sound Attachment (sanga) is the longing for constant association with those connected with one, like sons and friends 709
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Rajas being of the nature of passion causes sexual desire and longing between a man and woman - it is the cause of sensuality and attachment.
+
+The cause of Trishna (thirst /sensuality) and sanga (attachment with sons, friends etc) is Rajas.
 </details>
 </details>
 
@@ -195,6 +217,23 @@ Th They are of the form of punya ey are of the form of punya and papa and they b
 इल्लि कॆलवरु ऒंदु पूरैपक्षवन्नु तरबहुदु, एनॆंदरॆ, हिंदिन श्लोक दल्लि सुखसण्ण ज्ञान सण्ण गळ मूलक : सत्यवु बंधकवॆंदु हेळल्पट्टितु, ई श्लोकदल्लि कर्मसङ्ग दमूलक रजोगुणवू बंधकवॆंदु हेळिदरु, हागॆ
 
 हेळुवदरल्लि, राग, कृष्ण, संगगळ मूलक कर्म संगउंटागिदॆ ऎंदु हेळल्पट्टित्तु. सत्त्वगुणवु ऎल्लवन्नू यथार्थवागि तिळिसुवदर मूलक धर्म प्रवर्तनॆगू तन्मूलकवागि, बंधकवॆंदु हेळल्पट्टितु, ई रजोगुणवू सह करसण्ण मूलक बंधकवॆंदु हेळिदरॆ ऎरडक्कू व्यत्यासवेनु ?ऎंदु प्रश्निस बहुदु. सत्वदल्लि ज्ञानक्कागि रागवू, तृषॆय, संगवू उंटु; अदक्कागि प्रवृत्तियू उंटल्ला ऎंदरॆ उंटॆंबुदेनो ऒप्पतक्कद्दॆ; आदरॆ व्यत्यासवॆल्लि? ऎंदरॆ प्रयोजनांशदल्लि, स्पहा इल्लदॆ ज्ञान प्राप्तियागलि सुख प्राप्तिया गलि उंटागुवदिल्लवु. सत्वदिंदुंटागुव स्पहा ऎल्लवू श्रेयस्करवु, उत्तरो तर सुखजनकवागि क्रमेण मोक्ष सुखक्कॆ कूड हेतुवागबहुदु. गुणवादरो हागल्लवु ; विषयोपभोग हॆयुंटागि, तत्साधनभूत प्रवृति सृ गेने हेतुभूतवागिरुवदरिंद महानुभावराद महर्षियु इल्लि निबद्धाति नितरां बद्धाति ऎंदु इल्लि हेळि, अल्लि मात्र बद्धाति ऎंदु प्रयोगिसिरु तारॆ. हागॆये मुंदिन श्लोकदल्लि तामसगुणवू यावुगळिगॆ हेळुवु हेगॆ बंधकवु ? ऎंदु हेळुव संदर्भदल्लू, निबद्धाति ऎंब प्रयोगविरुत्तदॆ. आदुदरिंद राजस तामस वृद्धिगळल्लि जन्म संततिगळिंद तप्पिसिकॊळ्ळुवदु तुंबा कष्टवॆंबुदन्नु नि ऎंब उपसर्गवु बोधिसुत्तदॆ. सत्वगुणाधिक्यदल्लि अष्टु कष्टवल्लवॆंदु बद्धाति ऎंदु इष्टु मात्र प्रयोगवु. श्री व्यासमहर्षि प्रयोगगळॆल्ला तुंबा गूढवु, सारभूतवादवु, सार्थवत्तादुवु. आदुद रिंद सत्वगुणाधिक्यविरुव क्षेत्रज्ञ मात्रने मोक्षार्हनॆ विना, राजस तामस गुणाधिक्यविरुववरल्लवॆंबुदु इदरिंद सिद्धवु. आदुदरिंदले प्रतियॊब्बनू साधु सज्जनरॊंदिगॆ स्नेह सल्लापगळन्नू, अवरुगळ विषयदल्लि आभिमुख्यवन्नू, सद्गुरुविन मूलक उपदेशवन्नू हॊंदुवदरिंदलू, नित्य नैमित्तिक कर्मानु ज्ञानदिंदलू, सात्विकाहार सेवनॆयिंदलू, इवे मॊदलादवुगळिंद सत्ववृद्धि यन्नुंटुमाडिकॊळ्ळबेकॆंदु मुंदॆ उपदेशिसल्पडुत्तदॆ.सातिक संगकू राजस तामस सण्णक्कू इरुव विवेकांशवन्नु ई मुंदिन भागवत श्लोकद मूलक ग्रहिसबहुदु,-“सहि संस्कृतॆ र्हॆतु रसतु विहितोऽधिया स एव साधुषु कृतोनिस्सत्वाय कल्पते” सण्णवु पुनः पुनः जन्मरूप वाद संसारक्कॆ हेतुवागुत्तदॆ. यावाग ऎंदरॆ, असत्तु - असादवरुगळ ल्लियू असत्ताद विषयगळल्लियू, अधिया-अज्ञानदिंद विहितवादरॆ बंधकवु. सण्णवे मोक्षक्कू हेतुवागुत्तदॆंदु हेळुत्तारॆ. स एवआ सण्ण वे, साधुषु कृतः-साधु जनगळल्लि साधु विषयगळल्लि माडिदुवादरॆ, निस्सङ्गाय कल्पते - क्रमेण पुनर्जन्मवु तप्पि मोक्षप्राप्तिगॆ हेतुवागुत्तदॆ, ऎंब र्थवु. ई अभिप्रायवु मेलिन ऎरडु श्लोकगळ तात्सरवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Accordingly, it (.e, the rajas) binds the embodied self by means of the production of an eager longing for karmas, that is, for activity For whatever activities are undertaken by the embodied self out of eager longing for those activities, they become the cause- as they are of the nature of spiritual merit and sin (s e, punya and papa)--for birth in bodies that form the means for experiencing their results Hence the rajas binds the embodied self by means of attachment to work 710 What is said amounts to this that, because of this (te, because of sexual desire and such other things leading ultimately to bondage), the rajas is, in this way (ie., so as to distinguish it from the sattva and the tamas), the cause of sexual desire, sensuality and attachment (to friends and relatives), and the cause of attachment to work (and thereby of bondage for the self) "11
+
+**Notes:**  
+709 Sri Sankara splits up trendsang' into trend, desire for what one does not have, and daanga, loving contact with what one has.  
+710. Jávarakrepa describes the rajas as stimulating and active. Vide the note under previous verse  
+711. The rajas, explains T. C, concentrates attention on the activity which is the means for the attainment of happiness rather than on the objective of happiness itself. Thus it induces a great deal of activity for attaining a little bappiness
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Actions arising of these grounds, becomes the cause for binding the self and further births.
+
+In short, Rajas is responsible for sensuality, sexuality, attachment and actions on account of these (7).
 </details>
 </details>
 </details>

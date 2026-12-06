@@ -63,6 +63,11 @@ Sloka 9.12 9.12
 
 संबंधवाद, इदरिंद इतररिगॆ अनर्थवन्नुंटुमाडुव स्वभाववु हेळल्पट्टितु, अर्सू रांति ऎंब व्युत्पत्तियिंद इतरर प्राणगळन्नु तॆगॆयुवरॆंबर्थ बरु इदॆ. इदु राजस तामस ऎरडु गुणगळ विजृंभणॆयिंदुंटागि, आ कारणदिंद मोहिनीं - मोहवन्नुंटुमाडुव, प्रकृतिंश्रि ता8 - स्वभाववन्नु आश्रयिसि रुवरादुदरिंदले, मोहपडुवदु राक्षस तामस स्वभावदिंदुंटादुदॆंदु भाविसबहुदु; राक्षसी मत्तु आसुरी स्वभावगळिगॆ तुंबा व्यत्यासविल्लवु राक्षसी प्रकृतियल्लि इतरर सुखदुःखगळॊंदन्नू नोडदॆ स्वार्थपरतॆयू, आसुरी स्वभावदल्लि इतर दुःखमूलक स्वार्थपरतॆयू हेळल्पट्टवॆंदु भाविस बहुदु. चैव ऎंबल्लि एव कारदिंद केवल राजस तामस गुणगळ विजृंभ णॆये विना सात्विकवु अत्यल्पवॆंदु तोरिबरुत्तदॆ. हीगॆ ई मूढरु राजस तामस स्वभावाधिक्यविरुवदरिंदले अवरु, मोघाशाः - निरर्थकगळाद काम नॆयुळ्ळ वरु, मोघकाति - निष्पलगळाद कर्मारंभवुळ्ळवरु, मोघज्ञाना निरर्थकगळाद ज्ञानगळन्नुळ्ळवरु, मत्तु विचेतस: - विगतवॆंदरॆ नाशहॊंदिद चित्त वृत्तियुळ्ळवरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 Those who are dependent on the prakrt which 18 deluding and of the nature of Raksavas and Asuras are persons whose hopes are vam, whose actions are rain, whose knowledge is vain and who are ignorant (of truth)
+</details>
 </details>
 
 मम मनुष्यत्वे परम-कारुण्यादि-परत्व-तिरोधानकरीं **राक्षसीम् आसुरीं च मोहिनीं प्रकृतिम् आश्रिताः,**
@@ -149,6 +154,22 @@ When Jnaana is vipareeta, phala also will be vipareeta…
 
 णॆयु, हीगॆल्ला निष्पल ज्ञानवुळ्ळवरु आगुत्तारॆ. इदर तात्पर्यवेनॆंबुदन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are dependent on the deluding prahit, which is of the nature of the Raksasas and the Asura,428 and which hides the supreme compassion and similar qualities of My supreme state in My human form --they are persons whose hopes tre vain, that is, whose hopes are frustrated, who have no fruits for their hopes whose actions are vain, whose endeavours are futile Their knowledge is vain their knowledge is barren of result because of their knowledge being
+
+426 7 points that the meaning of Bhuta mahesvara is brought out by the omniscience and other qualities of the Lord subsequently mentioned Sri Madhva explains "Him who is existent, great and sovereign'
+
+427 7 (likens the difference between the Lord's incarnate form and the human body to that between two pots, one of gold and the other of burnt clay The Lord assumes the form without giving up Ilis transcendence, of which indeed the incarnation is a feature
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those men are attracted by demonic views, akin to those of raakshasas and asuras (monsters). They have vain hopes, their actions futile and their knowledge in vain.
+
+Arising out of erroneous understanding of My assuming human form and unaware of My higher nature of compassion, some men yielding to delusion common to asuras and raakshasas, are possessed of useless hopes and fruitless activities.
+</details>
 </details>
 
 **विचेतसस्** तथा सर्वत्र विगत-याथात्म्य-ज्ञानाः,
@@ -209,6 +230,21 @@ Here राक्षसीम् means associated with demons which is told as �
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मां सरेश्वरं - सत्येश्वरनाद नन्नन्नु, ऎंतह नन्नन्नु ऎंदरॆ मनुष्यनागि अवतरिसिदरू नन्न परत्व सौलभ्य कारुण्या दिगळन्नु बिडदे हॊंदि अदन्नु अनेकसल प्रदर्शिसिरुव नन्नन्नु, इतर समं मत्वा - अवुगळन्नु कण्णॆत्ति नोडदॆ, तिळियलु ज्ञानवू इल्लदॆ आ कारणदिंद इतर मनुष्यरिगॆ समनॆंदु भाविसि, ऎल्ला मनुष्यर हागॆ ईतनू ऒब्बनॆंदु भाविसि, मयि - नन्न विषयदल्लि, यत्क र्तु मिच्छंति - यावुदन्नु माडबे कॆंदपेक्षिसुवरो, यदुद्दिश्यारंर्भा कुश्वते - यावुदन्नुद्देशिसि कर्मा रंभवन्नु माडुत्तारो, तत्सत्वं - अवॆल्लवू, मोघ॰भवतीत्यर्धः - निरर्थ कगळागुवुवु ऎंब भाववु. ई श्लोकदल्लि पूर्वार्धदिंद अ॰तह नन्न परत्व सौलभ्यातिशयगळन्नु तिळियद मूढरिगॆ प्राप्तवागुव फलवन्नु हेळि, हागॆ निष्पलवागलु कारणवेनॆंबुदन्नु उत्तरार्धदल्लि हेळिरुत्तारॆ. दुर्योधन, दुश्यासन, पौंड्रक वासुदेव मॊदलादवरॆल्ला श्री कृष्णन परत्व सौलभ्यातिशय गळन्नु तिळियदॆ कॆट्टु होदवरिगॆ निदर्शनगळन्नागि भाविसबहुदु. इल्लि मोस ज्ञानाः विचेतसः आगिरुवदरिंदले ऎंदरॆ यथार्थ ज्ञानविल्लदॆ विपरीतज्ञान वुळ्ळवरागिरुवदरिंदले अवरु मोघवांभितरागियू, मोघ कर्मारंभवुळ्ळ वरागियू आगुवरु ऎंबुदीग क्रमवु. “यजनेसात्विका देर्वा यक्षर क्षां राजसाः । ” इदरिंद राक्षसीरि ऎंबुदु राजस स्वभाववन्नु प्रदर्शिसु इदॆ, मुंदॆ “भूर्ता प्रेतगणां स्टान्य तामसा जनाः” ऎंदिरुवदरिंद आसुरीं ऎंबुदु तामस स्वभाव प्रदर्शकवॆंदु भाविसबहुदु. (गी. १७. ४) हागॆये “मस्यॆ त्वां राक्षसंकूरं अथवा तामसात्मकम् । यस्मात् *पसि गोविन्दं पाणवंच धनंजय” इदरिंदलू राक्षसं ऎंबुदु रजोगुण विशिष्टतॆयन्नु प्रदर्शिसुत्तदॆ, हीगॆ लोकद जनरॆल्ला मूढरागिरुव संदर्भदल्लि निम्म अवतारगळिंद आगतक्क प्रयोजनवेनु ? ऎंबाक्षेपवु तलॆ ऎत्तुत्तदॆ. हागल्लवु, अनेक महात्मरु नन्नन्नु ऎदुरु नोडुत्तिरुवरु, अव रिगागियल्लवे नन्न अवतारवु ऎंदु हेळुव नॆपदिंद भक्तियोग प्रशंसॆयन्नु मुंदिन श्लोकदल्लि माडुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+428 7 (appears to say that the nature of the Raksasas is charterised by tamas and that of the Asuras by rajas A contrary view is also known Sri Sankara observes that those who are of the nature of the Raksasas and Asuras adopt as their rule of conduct the maxims Cut, break, drink, eat and rob the properties of others "
+
+perverse in realtion to all things, moving and unmoving, belonging to Me They are ignorant (lit mindless), because in this way everywhere they are destitute of knowledge of the truth The meaning is that whatever they desire to do in respect of Me, looking upon Me who am the Lord of all, as similar to (ie, of the same nature as) others, and for whatever purposes they make their endea yours, all this be- comes futile
+
+**Notes:**  
+429 Both the transcendent greatness and easy accessibility of the Lord are known to these devotees who have no selfish purposes to achieve from their worship (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They consider Me as an ordinary mortal, not knowing that I am the Lord of all, moving and non-moving entities (12).
 </details>
 </details>
 </details>

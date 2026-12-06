@@ -142,6 +142,28 @@ illumine घट and others to us. Hence तेजः is explained as प्र�
 
 वेनॆंबुदन्नु व्यक्तपडिसुत्तारॆ,-तै 8 - आया जीवात्मरुगळिंद, आराधि तेन मया - हिंदॆ आराधिसल्पट्ट नन्नि॰द, तेभ्यः - आ सूर्य चंद्राग्नि देह दल्लिरुव जीवात्मरिगागि, द मिति- कॊडल्पट्ट तेजस्सॆंदु, विद्धि-तिळि, इल्लि भासकं केवल प्रकाशकवाद तेजस्सु ऎंदु भाविसतक्कद्दल्लवु. तिमिरवन्नु होगलाडिसि इंद्रिय प्रवरनॆगळिगॆ सहकारियागिरुवदु मात्रवे अल्लदॆ, सरेश्वरन मूलक लोकक्कॆल्ला'सत्तॆ यन्नित्तु प्राणिगळ सर्वविधव्यापारगळू नडॆयुवहागॆ प्रवर्त नवू ई भासकं ऎंबुदरिंद हेळल्पट्टितॆंदु भाविसतक्कद्दु. मामकं ऎंदरॆ नन्न संबंधवादुदॆंब अर्थवु, अदू नन्नदे स्वत्ते, नन्न विभूतिये, अवरुगळ वश माडिद्देनॆ. लोकदल्लिरुव सर्ववू तन्न स्वत्ते अवरवरुगळ कर्मानुगुणवागि अवरवरुगळ सुखदुःखानुभवक्कागि अवरवरुगळ वशमाडिरुत्तेनॆंब भाववु ई संदभ दल्लादरो ई देवतॆगळु तन्नन्नु चन्नागि आराधिसिदुदरि॰द प्रीत ई नागि अवरुगळिगॆ महत्ताद लोक व्यापाराधिकारवन्नु कॊट्टिरुत्तेनॆंब भाव वन्नु मदीयं ऎंब शब्ददिंद तोरिसिरित्तारॆ. इदक्कॆ कारणवेनॆंदरॆ, मदीयं ऎंदरू, सूर्य तेजक्कू सह नन्न तेजस्सिनहागॆये ऎंब भावनॆ यिंद ऐक्यार्थवन्नु हेळुवदु सरियल्लवॆंदु तिळिसुवदक्कागि हागॆ व्याख्यानवु. विभूत्यध्यायदल्लि लोकदल्लिन सर्वचिद चित्तुगळू तन्न विभूतियॆंदु श्रीकृष्ण भगर्वारवरु हेळिकॊंडरु. आदुदरिंद सर्व चि दचि वस्तु रूप जगत्तॆल्ला अव नदेयागि, ऎल्लवू आतनिगॆ शरीरवागि आतनिंदले नियाम्यवु. सूर्य चंद्राग्नि गळ अभिमान देवतॆगळू सह नम्म हागॆये बद्ध जीवरु, इवरुगळू शरीरवन्न धरिसिरुत्तारॆ. आ शरीरगळु ई तेजॆ रूपवागिरुवुवु. इवुगळे जगत्तिगॆ भासक गळु इवरुगळ इवरुगळ आत्मा सह तानु परमं मम ऎंदु हेळिरुव हागॆ इवर शरीरवाद ज्योतिस्सुगळिगिंत निरतिशय प्रकाशवुळ्ळवु. आदरॆ बद्ददॆशॆयादुद रिंद आ प्रकाशवु व्यक्तवल्लवु. स्वामिदत्तवाद शरीर मूलक उंटाद तेज हीगॆ व्यक्तवु, इदे इल्लि हेळल्पट्टिदुदु ऎंदु भाविसतक्कद्दु. आदुदरि॰द तैराधितेन मया दत्त वर् ऎंदु व्याख्यान माडिदरु. श्रुति कूड हागॆये तस्यभासा सत्वविदं विभाति ऎंदु हेळिरुत्तदॆ. इदरिंद स्वरूपैक्य वादवु निरस्त्रवु. सूर चंद्राग्निगळल्लिरुव आत्म बद्धरॆंदु हेळल्पट्ट तल्ला, हागॆ हेळलु प्रमाणवेनु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 That light, which, being in the sun, illuminates the whole world, that in the moon and that in life, understand that light to belong to Me
+
+That light of these, the sun and other luminous bodies, which illuminates the whole world, that light 18 Mine own Understand that it has been granted to them by Me who have been worshipped by every one of them
+
+He (Sri Krana) also declares "The power to support, which the earth that supports embodied beings has, belongs to Me"
+
+**Notes:**  
+756 Sri Sankara suggests that this is the light of consciousness and that it is present in the sun and other luminous bodies in a noteworthy form, on account of the presence therein of a large measure of sativa.  
+757 The term literally means that which is common to all men. It usually refers to Agni and is particularly used of the fire of digestion, as in " the vaidnara fire is that by which the food eaten is digested" (Br. Up. V. 9 1). T. C. quotes a stanza from a medical treatise which says that the digestave fire digests food in association with the prana, apana and samana.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Whatever brilliance emanating from the sun illumines the whole universe, and that in the moon and that in fire, know that brilliance is Mine.
+
+Whatever illumination is there in the Universe by the brilliance of the sun and other luminaries that brilliance belongs to Me.
+
+Know that it is I who grant to them the power to illumine and I am worshipped 'severally' by them.
+</details>
 </details>
 
 **पृथिव्याश् च भूत-धारिण्या धारकत्व-शक्तिर् मदीयेत्याह --**
@@ -159,6 +181,7 @@ Sri Krsna states that the power in the earth to support all those that reside on
 
 वन्नु जपिसुववरु हिंतिरुगि बरुवदिल्लवॆंदु हेळिरुत्तारॆ. अदक्कागिये हागॆ व्याख्यानवु, मिणुकु हुळ (खद्योत हुळ)द निदर्शनदिंद ई अभिप्रायगळु व्यक्तपडुत्तवॆ. मिणुकु हुळक्कॆ स्वामिदत्त तेजस्सु हेगॆ उ॰टो, हागॆये इवरु गळु सह तुंबा अतिशयित तेजसुळ्ळ खद्योतगळु, सूर्यनू खद्योत शब्द दिंद व्यवहरिसल्पडुवन, इल्लि तेज शब्दक्कॆ चैतन्य वॆंबर्थवागुवदिल्लवु. एकॆंदरॆ “जगदासयतेखिलम्” ऎंदिरुवदरिंद, आदित्यनन्नु हॊंदिद चैत न्यवु घटादिगळिगॆ भासकवागलारदु. आदुदरिंद तानु सूतृनिगॆ कॊट्ट प्रकाशक शक्तिये तेजश्यब्ददिंद इल्लि हेळल्पट्टु घटादिगळन्नु प्रकाशपडिसुवंताद्दु.
 </details>
+
 </details>
 </details>
 

@@ -58,6 +58,18 @@ title = "10 बीजम् माम्"
 
 [[८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** manliness in men
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

@@ -173,6 +173,22 @@ Bhishma, Drona and Karna who is सूतपुत्र (son of charioteer)
 
 यादव प्रकाशीयरु कॆलवरु कॆलवु ऐदु श्लोकगळन्नु तम्मग्रंथगळ हिंदॆ (गी.३-३७) दल्लि “विनमिह वैरिणम् ” ऎंदादनंतर बरॆदिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 All these sons of Dhrtarastra uth all the bands of kings, Bhisma, Drona as also the son of the charioteer (Karna) along with many even of our important warriorS
+
+27 Enter speedily into Your mouths, fierce with fangs and fearful Some, with the heads ground to powder are seen sticking in the interspaces between the teeth
+
+All these sons of Dhitarastra headed by Duryodhuna Bhisma, Drona, ard Kaina the son of the charioteer together with all the bands of kings belonging to their side and so with even some of the important warriers on our side, are hastening on, and to their des- truction, they enter Your mouth fierce with i. ngs nd fourful There some are seen sticking in the interspaces between the teeth with their heads ground to powder
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (11.26):** All those sons of Dhritharaashtra with hosts of monarchs are entering You Bhishma Drona and Karna along with the principal warriors of our side They make haste to enter your fearful mouths with awful teeth; some are seen with their heads getting caught between
+
+Arjuna Continues: Dhirtharashtra's sons like Duryodhana and Acharyas like Bhima and Drona, Suta's Son Karna and groups of monarchs 'on their side' and the leading warriors on our side are making haste to get destroyed.
+</details>
 </details>
 
 
@@ -248,6 +264,13 @@ The bhashya कैि त् for Pandava’s paksha indicates their side was not
 अवु यावुदॆंदरॆ, अर्जुन उवाच ऎंदु अर्जुननु “भवषकथं कृष्ण कथंष विवर्धते । किमात्मक किमाचारस्तन्मामालक पृच्छतः” ॥१॥ ऎंदु केळिदहागू, अदक्कॆ उत्तरवागि, “श्री भगवानुवाच,- एष सूक्ष परश्यतु र्देहिना मिंद्रियॆ सृह । सुखंतत्र इवासीनो मोहर्य पार्थतिष्ठति ॥२॥ कामक्रोधमयो घोरस्तंभ हर्षसमुद्भवः । अहं कारोशभिमानात्मादुस्तरः पापकरभिः १३ हर्षमस्यनिवष शोक मस्य ददातिच । भयं चास्य करोषमोहयंश्च मुहुरुहुः ॥४॥ स एष कलुषः कुद्रद्रा से धनंजय । रजः प्रवतो मोहा
 
 न्मानुषाणा मुपद्रवः ॥५॥ ऎंदु हीगॆ ऐदु श्लोकगळु तोरिबरुत्तवॆ. इवुगळ शैलियन्नु नोडिदरॆ खंडितवागियू श्री व्यासोक्तियल्लवॆंबुदु व्यक्त पडुत्तदॆ. देहवे ऒंदु धर्मक्षेत्रद हागिरुव युद्धरंगवु, अदरल्लि काम क्रोधादि धार्तराष्ट्ररहागॆ दुष्टंद्रिय मनस्सुगळिंद उंटाद अरिषड्वर्ग गळिगू ज्ञानत्व, अमलत्व, सात्विकभाववुळ्ळ विवेकादिगळिगू प्रबलयुद्धवागि श्री कृष्णनु पांडवरिगॆ सहाय माडिदहागॆ सर्वॆश्वरन अनुग्रहवन्नु आतनन्नु आश्रयिसि संपादिसिकॊंडवरिगॆ सकल विधदल्लू जय उंटागलु संदेहविल्लवॆंब सारभूतार्थवु इल्लि तोरिबरुत्तदॆंदु इष्टु मात्र हेळिद्दरॆ प्रामाणिक विषय वागुत्तित्तु. ई अभिप्रायवु हिंदॆ मंगळ, श्लोकदल्ले उपपादितवु. श्लोकगळु विश्वासक्कॆ अनर्हवॆंदु भाविसियो हेगो श्री यतिवर्यरु अनु ग्रहिसिरुव व्याख्यानदिंद ई श्लोकगळु गीतॆगॆ सेरिदवल्लवॆंदु ऊहिसतक्कद्दागि रुत्तदॆ. श्री व्यासरु गीतॆय १८ अध्यायगळिंदलू श्लोकगळिष्टु ऎंदु ऎल्लियू हेळिल्लवु. इदू अल्लदॆ इन्नू कॆलवु कोशगळल्लि, “नानारू र्पुरु र्वध्य माना विशन्तिते वक्र मचिन रूपम् । धिष्ठिरा धार्तराष्ट्राश्चयोधाशर्कृत्ता विविध्यॆस्सत्वएव । दिव्यानि काणि तवाद्भुतानि पूराणिपूरैप्पुषय सुवन्ति । नानोस्तिका जगत मेको धाता विधाताच विभुर्भवश्च । तवाद्भुतं किन्नु भवेदसह्यं कि॰वाशक्यं परतः कीरॆयिष्य । कासि लोकस्य यतस्सयं विभो इत्तस्सत्वं त्वयि सत्वंत्वमेव । अत्यद्भुतं कल्मन दुष्करंते करोन्मानं नचविव्यतेते । नते गुणांना परिमाण मस्सिन तेजसोनापि बलस्य नर्द्दॆ ” ई श्लोकगळू उंटु. इवुगळिगू श्री व्यास शैलिगू बहु दूरवु तम्म तम्म अभिप्रायगळ समर्थनॆ उंटागलॆंदु अनेकरु भागवत भारतगळल्लि बहु श्लोकगळन्नु सेरिसि बिट्टिरुत्तारॆ. इदु प्राज्ञरागियू इद्दु कॊंडु माडुव दुष्कृतवु. “दिव्यानि ” इत्यादि श्लोकगळु श्री नारायणीयर व्याख्यानदल्लू कंडुबरुत्तदॆ. इवुगळु श्री व्यास शैलिये अल्लवादुदरिंद श्री यतिवर्यरिगॆ उपादेयवागदे होगिरबहुदु हागॆये श्री शंकरभाष्य दल्लू मेलॆ हेळिद याव श्लोकगळू इरुवहागॆ तोरिबरुवदिल्लवु. हागॆये श्री मध्वाचार्यरू ई श्लोकगळ यावुदन्नू अंगीकरिसलिल्लवु. हीगॆ सर्व ज्ञर परिशुद्ध ग्रंथगळिगॆ तम्म स्वंत कवित्वदिंद कालुष्यवन्नुंटुमाडुवद रष्टु दॊड्ड अपराधवु इन्नु बेरॆ इरलारदु. ज्ञानविद्दवरु माडुव अपरा धवादुदरिंद तुंबा हीनवादुदु. श्री मच्छंकराचार्यरु तम्म भाष्याव तारिकॆयल्लि ७०० श्लोकगळु श्री भगवद्गीतॆयल्लिवॆ ऎंदु हेळिरुत्तारॆ. श्री यतिवर्यरू ७०० श्लोकगळन्ने अण्ण करिसिरुत्तारॆ. अदरल्लि धृतराष्ट्रनु हेळुवदु १. श्लोक, संजयरु हेळुवदु ४१ श्लोकगळु. अर्जुननु ८४, भगव॰तनदु ५७४,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Entering Your dreadful mouths with awful teeth, they are seen to get caught between the teeth and their heads seen to get pulverised.
+
+(26 and 27).
 </details>
 </details>
 </details>

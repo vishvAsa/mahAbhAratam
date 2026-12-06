@@ -99,6 +99,15 @@ WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 
 सुवनो, ऎंदरॆ पर ब्रह्मसाक्षात्कारवन्नु ध्यानमूलक हॊंदुवनो, सब्रह्मव भवति ह-अवनु आविर्भविसिद परब्रह्म साम्यवन्नु हॊंदिदवनागुवनु; इदु अत्याश्चर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+12-13 You are He who is the Supreme Brahman, the Supreme Light, and the Supreme Purifier All the sages speak of You as the eternal, divine Purusa, the Primal Creator, the Unborn and the All- pervading So also (declare) the divine sage Narada, Asita, Devala and Vyasa You Yourself also tell me (80)
+
+You are indeed He whom the Vedas proclaim to be the Supreme Brahman, the Supreme Laght, the Supreme Purifier Thus (the Śrutis declare) " From whom all these beings are born, by whom, when born, they are all preserved and into which they go when they perish desire to know That well That is the Brahman" (Tartt Up III 1 1), "He who knows the Brahman attains the Highest (Ibid II 1 1), and "He who knows that Supreme Brahman becomes Indeed (like unto) the Brahman" (Mund Up III 2 9)
+</details>
 </details>
 
 तथा **परं धाम** -- धाम-शब्दो ज्योतिर्-वचनः, परं ज्योतिः --  
@@ -164,6 +173,20 @@ Both these aspects are clearly known from the shruti vakya – स योह व
 निरंजनः परमं साम्य मुपैति ऎंब श्रुतिगॆ विरोधविल्लदॆ अर्थमाडबेकागिरुवदरिंद परमात्मनॊंदिगॆ ऐक्यवन्नु हॊंदुत्तानॆंबर्थवु कॊडुवदिल्लवु. आदुदरिंद श्रीरण्ण रामानुजरु आविर्भविसिद स्वस्वरूप उळ्ळव नागुवदर मूलक परमात्मनॊंदिगॆ साम्यवन्नु हॊंदुत्तानॆंदु भाष्य बरॆदि रुत्तारॆ, साम्यवन्नु ऎरडु वस्तुगळिगॆ हेळिदरॆ, कॆलवु धर्मगळल्लि मात्रवे समत्व वॆंब मत्तु मिक्क विषयगळल्लि ऎरडू बेरॆ बेरॆ ऎंब, भाववू सिद्धवादुदरिंद, यावुदरल्लि समत्ववॆंबदन्नु श्रीव्यासमहरियु“ भोगमात्र साम्यलिंगाच ऎंब सूत्रदल्लि भोगदल्लि मात्रवॆंदु हेळि, यावुदरल्लि साम्यविल्लवॆंबुदन्नु जगद्वापारवर्ज॰ ऎंब सूत्रदल्लि जगत्तिन सृष्टि स्थितिलयादि व्यापारगळल्लि साम्यविल्लवॆंदु तिळिसिरुत्तारॆ. ब्रह्मशब्दवु परमपुरुषनन्ने हेगॆ बोधिसु इदॆ ऎंदरॆ शब्द शक्तियिंदलू अर्थशक्तियिंदलू बोधिसुत्तदॆ ऎंदु श्री परा शररु हेळिरुवदु हिंदॆये उदाहृतवु. तथा परंधाम हागॆये श्रुतिगळु परंधामवॆंदु हेळल्पडुववनू नीने, इल्लि धामशब्दक्कॆ स्थळवॆंदु अड्डविद्दरू आ अर्थवु सरियल्लवॆंदु, “धामशब् ज्योतिरचनं” ऎंदु धाम शब्दवु ज्योतिस्सन्नु ऎंदरॆ प्रकाशवन्नु सूचिसुत्तदॆ ऎंदु व्याख्यान माडिरुत्तारॆ. आदुदरिंद पर॰ज्योतिः ऎंबर्थवु. परंज्योतिस्सॆंदु ऎल्लि श्रुतियल्लि हेळिरु इदॆ ऎंदरॆ उदाहरिसुत्तारॆ. (४) ई परंज्योतिस्सु गायत्रियहागॆ चतुष्पाद युक्तवादुदु ऎंदु श्रुतियु हेळुत्तदॆ. ई अभिप्रायवे “पादोस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि” ऎंबल्लि चतुष्पादयुक्ततॆयिंदलू आदित्यवरं तमसः परस्तात्” ऎंबल्लि निरतिशय दीप्तियुक्तभावदिंदलू हेळल्पट्टिरुत्तदॆ. “ अथ यदतः परो दिवो ज्योतिर्दिप्यतॆ, विश्वतः सृष्टेषु सत्वतः पृहेषु अनुत्तमेषु लोकेदं वाव तरदिदनन्नन्न पुरुष ज्योतिः” ऎंबुदु पूर्ण वाक्यवु. इदरर्थवेनॆंदरॆ- इदु ज्योतिश्चरणाभिधा नात्” ऎंब सूत्रक्कॆ विषयवाक्यवु. अप्राकृत स्थानविशेषद हॊरगॆ, समष्टि व्यष्टि सृष्टिगू हॊरगॆ, सर्वोत्तम स्थान विशेषगळल्लू, लोकगळल्लू, तन्न ज्योतिसि निंद ऎल्ला ज्योतिस्सुगळन्नू बॆळगुवहागॆ माडुव ज्योतिस्साद परमात्मनु प्रकाशिसुत्तानो, अंतह नित्य विभूतिय मेलू प्रकाशिसुव त्रिपाध्य इवे ई शरीरवन्नु हॊंदिद पुरुषनॊळगू कौक्षेय ज्योतिश्य रीरकनागि वैश्वानर शब्ददिंद हेळिसिकॊळ्ळुववनु. अंतवनन्नु उपासीत ऎंदु मुंदिन वाक्यदल्लिदॆ. इल्लि न तत्र सू भाति न चंद्रतारके, तस्य भासा सत्वविदं
 
 विभाति ऎंदु कंठ श्रुति वचनवू, “नारायण परोज्योतिः”ऎंब पुरुषसूक्त सूक्तियू इदन्ने समर्थिसुत्तवॆ.” (५) सर॰ज्योतिस्सॆंदरॆ परमात्मावॆंबु दक्कॆ इन्नू ऎरडु श्रुतिगळन्नु उदाहरिसुत्तारॆ. परंज्योतिः, निरतिशय निरव धिक ज्योतिस्साद परम पुरुषनन्नु, उपसंपद्य-हॊंदि, यारु हॊंदि ऎंदरॆ हिंदॆ “एष संप्रसादोZस्माच्छरीरामुत्थाय परंज्योति रुपसंपद ऎंदु इरुवदरिंद संप्रसाद ऎंदरॆ जीवनॆंदु अर्थमाडिरुत्तारॆ. आदुदरिंद जीवात्मनु परमात्मनॊंदिगॆ संपत्तियन्नु हॊंदि सैनरूपेण . तन्न नैज स्वरूपवाद गुणाष्टकगळॊंदिगॆ, अभिनिष्टद्यते आविद्भविसुवनु, इदरिंद जीवनिगॆ प्राकृत शरीरनाशवू अदक्कॆ कारणगळाद करगळ नाशवू, तन्न नैजस्वरूप प्राप्ति यू, भगवंतनु मुक्तनिगॆ प्राप्यनॆंबुदू, उपदेशिसल्पट्टवु.”(६) “तं देवाः इत्यादि देवाः - देवतॆगळु, ज्योतिषां ज्योतिः - सर्वलोकगळ ज्योतिस्सु गळिगॆल्ला ज्योतिर्दायकनागिरुव निरतिशय ज्योतिस्साद, तं-आ महा प्रसिद्ध नाद परम पुरुषनन्नु, उपासिसुत्तारॆंबी श्रुतियिंद परंज्योतिश्यब्द वाच्यनु परम पुरुषनॆंदु हेळल्पट्टिरुत्तदॆ. इंतह परम पुरुषनु नमगॆ हेगो हागॆये देवतॆगळिगू आतने उपास्यनॆंदू, “ज्योतिषि भावाच्च”ऎंब शारीरक सूत्रदल्लि (१. ३. ३१) उपपादिसिरुवहागॆ, देवतॆगळिगू उपासनॆयल्लि अधिकार उंटॆंदू स्थापिसल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+So also (He 18) the Supreme Light (as declared in the Upanisads) The word, dhaman', bere denotes 'light' He 18 the Supreme Light, as declared in "Now that Light which shines beyond this Highest Heaven
+
+"(Ch Up. III 13 7), "Having attained the Supreme Light, he (the released soul) appears in his own form'
+
+(Ibad VIII 12. 3), and "The gods (worship) Him (indeed) who is the Light of lights.. (Brh. Up IV 4 16).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: You are the Supreme Personality of Godhead, the Supreme light and the Supreme Purifier, the Absolute Truth, the Eternal, Divine Person.
 </details>
 </details>
 
@@ -245,6 +268,11 @@ Thus what is established clearly by shrutis is also established by the sayings o
 इतिहि श्रुतयोवद । ऋषयज्ञ सत्व परावरतयाथात्म विदामेव शाश्वतंदिव्यं
 
 ल्लवो, हागॆ सर्व पापगळू अंटदहागॆ इरुव ब्रह्मविद्यॆगॆ विषयभूतनाद पर ब्रह्मनन्नु कुरितु नीनु केळुवदादरॆ उपदेशिसुवॆनु, इल्लि पापशब्दवु पुण्यक्कू उपलक्षणवु. इल्लिरुव पापशब्दवु प्रामादिक पापवे विना बुद्धि पूरैक पाप विषय वल्लवॆंदु श्री भाष्यकाररु निर्णयिसिरुत्तारॆ. मूलदल्लि परंब्रह्म परंधामेत्यादि ई नामगळे उपयोगिसल्पट्टिरुवदरिंद अर्जुननु ई तैत्त रीयश्रुतियन्ने मनस्सिनल्लिट्टु हेळिरुत्तानॆंदु तोरिसिरुत्तारॆ; इति हि श्रुत यो वदन्ति-हीगॆ ताने इल्लि उदाहृतश्रुतिगळु निन्नन्नु कुरितु हेळुत्तवॆ. इल्लि नारायण परं ब्रह्म ऎंबल्ल नारायण परोज्योति ऎंबल्लि प्रथ मांतवु लोपवागिरुत्तदॆ. नारायणः परंब्रह्म, नारायणः परो ज्योतिः ऎंदू इर बेकु. महोपनिषत्तिनल्लि नारायण परंब्रह्म” वॆंदे इरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly, He 18 also the Supreme Purifier, He who 18 supreme in freeing from sins, One who prevents all sins from tainting the meditator and 18 also their destroyer (as shown by the following Śruts texts) "Just as water does not cling to the lotus leaf, so also, in the case of a person who knows thus, sinful deeds do not cling to him' (Ch Up IV 14 3), "Therefore, just as the fibre of the wika reed, when thrown into the fire, 18 burnt up, so also all his sins are indeed burnt up" (Ibid V 24 3),494 and "Narayana 18 the Supreme Brahman, Narayana 18 the Supreme Entity, Narayana is the Supreme Light, Narayana 18 the Supreme Self" (M Nür XI 3)
 </details>
 </details>
 
@@ -348,6 +376,20 @@ Chaturmukha Brahma and others who are called Devas are instruments of HIS sport 
 
 विभूतिगू कारणभूतनागियू, “क्रीड तो बालकव चेष्टानस्य निशा मय” (वि. पु. १. २. १८) “क्रीडा हरेरिदं सत्वं” “बालः क्रीडनक्कॆरिव” (भार, सभा. १०. ३१) मत्तु “लोकवत्तु लीला कैवल्यं” (ब्र, सू. २.१.३३) ऎंब प्रमाणगळु ई अभिप्रायवन्नु समर्थिसुत्तवॆ. लोकदल्लि परिपूर्ण कामनाद राजनिगॆ लीलॆयल्लि हेगॆ अभिरुचियो, हागॆये परम पुरुषनिगू ई जगतृष्टि स्थितिलयादिगळल्लि लीलॆये प्रयोजनवु ऎंबुदु सूत्र तात्पर्यवु. इदरिंद “नारायणाद्रह्माजायते, नारायणाद्रुदॊ जायते ” ऎंदु नारायणोपनिषत्तिनल्लि, मत्तु महोपनिषत्तिनल्लि “एको हळ्ळि नारा यण आसीत् न ब्रह्मा नेशानः” ऎंदु उपपादितवादहागॆ अखिल जगत्कारण त्ववु आदिदेव शब्ददिंद बोधिसल्पट्टितु. अजं - कर्मकृत जन्म रहितनन्ना
 - गियू, अथवा निर्विकारस्वरूपवुळ्ळवनन्नागियू, विभुं “आकाशवत्सरॆगतश्च नित्य” ऎंदु हेळिरुवहागॆ सर्वव्यापियन्नागियू अथवा ऎल्लवन्नु व्यापिसुव दरमूलक सर्वनियमनशक्तियुळ्ळवनागियू, इदरिंद एष सत्वभूतान्तरात्मा पहतपात्मा दिवो देव एको नारायणः” (सुबाल, ७) ऎंदु हेळिरुव हागॆ, विभु शब्ददिंद सत्वांतर्यामित्ववू, सर्वशरीरकत्ववू, आमूलक सामा नाधिकरण्यदिंद सर्वशब्द वाच्यत्ववू बोधिसल्पट्टवु, हीगॆल्ला निन्नन्नु आहुः- हेळुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And all the sages who know the truth about what 18 the higher principle and what is the lower (in the universe), speak of You alone as the eternal divine Purusa, the Primal Creator,495 the Unborn and the All-pervading Similarly also the divine sage Narada, Asita, Devala and Vyasa (declare) "The sages who know the Vedas and those men who know about the Self declare the great-minded Krsna to be the eternal dharma 9 Of all purifiers, Govinda is indeed said to be the supreme purifier He 18 the most propitious among the propitious and the most auspicious among the auspicious The lotus-eyed God of gods, the Eternal One remains as the three worlds Hari, the Lord whose essential nature is beyond thought, remains thus Madhusudana (Sri Krana) is there (te, in Dwaraka) alone"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Taitthriya Upanishad asserts: From whom all these beings are born, (thus born) by whom they are sustained, unto whom they go when they die, worship him.
+
+That is Brahman!
+
+The same Upanishad also says he who knows Brahman attains the Highest (2.1.1).
 </details>
 </details>
 
@@ -560,6 +602,34 @@ Sloka
 तत्व-अल्लिये ऎंदरॆ मूरु लोकदल्लू, आ-आत्म वागि इरुत्तानॆ.” ऎंदू (१२) एषः - ई श्री कृष्णने, श्रीर्मा-लक्ष्मियुक्तनाद नारायणनु, इदरिंद “ते लक्ष्मीश्च पत्” ऎंब श्रुत्यर्थवु बोधि तवु, क्षीरार्णव निकेतनः समस्त व्यष्टि रूप सृष्टि गू कारणभूतनागिरुव श्रीराशायियु, ईग अवतारकालवु, “ यदा यदा हि धरस्य ग्ला हि ग्लानि र्भवति भारत” ऎंदु हेळिरुव हागॆ, ऒदगिदुदरिंद, नाग पर मुत्सज्य- शेषनॆंब मंचवन्नु बिट्टु ऎंदरॆ वटपत्रदल्लि आदिशेषन मेलॆ सुम्मनॆ शयनिसि रुवदन्नु बिट्टु, अवतरिसबेकॆंदु सल्पिसि, मधुरापुरियन्नु कुरितु आगतो हि-बंदिरुत्तानॆ, निश्चयवु ; पठ्यवन्नु, उत्सज्य बिट्टु, आगतः - बंदनु; ऎंदरॆ अल्लि इल्लवॆंबर्थवल्लवु, अल्लियू हागॆये इद्दुकॊंडु अवतरिसबेकॆंदु सल्पिसि मधुरापुरियल्लि देवकीगर्भमूलक जनिसि विविध विचित्र अत्यद्भु ता ति मानुष चेष्टॆगळ मूलक साधु परित्राण दुष्ट निग्रह धर्मसंस्थापनादिगळन्नु माडुवदक्कागि, आगतः- बंदवनल्लवे ऎंब तात्पर्यवु ; आ कारणदिंदले य त्रास्त्र मधुसूदन:-ई मधुसूदननाद श्री कृष्णनु ऎल्लि इरुत्तानो तत्र अंतह महत्ताद प्रदेशदल्लि, द्वार वति ऎंब पट्टणवु पुण्या-श्री कृष्णन पाद विन्यासदिंद महा पवित्रकरवाद पुण्यक्षेत्रवु, “ सुभगश्चित्र कूटो, यस्मिन्नसति काकुत्सः” ऎंबुदु (रा.अयो, ९९.१२) अनुसंधेयवु. असौ- श्री कृष्णनु अ॰तह साक्षाद्देवः साक्षात्ताद क्रीडापरनाद परमपुरुषनु, अ॰शा वतारियागलि, अंतर्यामियागियागलि इरुव परम पुरुषनल्लवु, साक्षात्ताद परमपुरुषने ऎंब भाववु. निर्गुण ब्रह्मवॆंबुव पारमार्थिक तत्त्व बेरॆ युंटॆंदु हेळल्पट्टवनल्लवु, साक्षात्ताद परतत्तवे इवनु ऎंबभाववु. पुराण “कविं पुराणं” (गी.८.९) ऎंबल्लि हेळिरुवहागॆ अनादियु; आदिमध्यांतरहि तनु; सहिधर्मस्सनातनः-निस्संशयवागि अवने शाश्वतश्रेयस्साधननु, साभी ष्ट सिद्धपायनु. इदु दौम्य ऋषि वचनवु. इदाद नंतर“ये च वेदविदो विप्रायेचाध्यात्मविदोजनाः। तेवदन्तिमहात्मानं कृष्णंधरंसनातनं” ऎंब कृष्णनु सिद्धोपायनॆंदु हेळुव अमोघोक्तियु इरुत्तदॆ. मुंदॆ श्री नारदोक्ति रूप प्रमाणवन्नु उदाहरिसुत्तारॆ. तथा हागॆये, (१२) देवः-लीला सक्तनाद, सनातनः नित्यनाद, परमात्मनाद नारायणनु यत्र याव प्रदेश दल्लि मूभविसि दिव्यमण्णळ विग्रहयुक्तनागिरुत्तानो, तत्र अल्लिये, हे सार्
 
 ओ अर्जुनने, कृतं जगत्-समस्त जगत्तू अल्लिये; तीर्थान्यायतनानिच पुण्यतीर्थगळू, पुण्यक्षेत्रगळू सह, तप्पुण्य-अदे महा पवित्रवागुवदरिंद पुण्यस्थळवु ; तत्परं ब्रह्म- आस्थळवे परब्रह्मवु ऎंदरॆ परब्रह्म समानवु, एतरिंदॆंदरॆ परब्रह्मवन्नॆ प्रापक प्राप्यवॆंदु आश्रयिसुवहागॆ माडुव माहा कैयुळ्ळदुदरिंद ऎंब भाववु, तर्थवु-अदे गंगा यमुना रूप पुण्य तीर्थवु; तपोवनम्- ध्यानोपासनादिगळिगॆ उपयुक्तवागिरुव बदरिका श्रमवे मॊदलाद तपोवनवु ; तत्र-अंतह भगवदधिष्ठित स्थळदल्ले समस्त देवर्षिगळू, सिद्दरू, तपोधनरू, इरुवरॆंदु भाविसु, यत्र-याव स्थळदल्लि, ई मधुसूदननागि, आदिदेवनाद, महायोगी-महत्ताद स्वरूप रूप गुण विभवैश्वर्यादिगळिंद युक्तनाद श्री कृष्णनु, आ इरुत्तानो, तत्-आ प्रदेशवु, पुण्यानामपि पुण्यं, इदक्कॆ अर्थवु हिंदॆये बरॆयल्पट्टि रुत्तदॆ, अत्र-ई विषयदल्लि, मा भूते संशयं वै-ओ पार्थने निनगॆ ईष दपि संदेहवु बेड, मनुष्य रूपदल्लिरुववनिगॆ इष्टॆल्ला माहात्रॆयु ऎल्लादरू उंटो ऎंदु शखिसबेडवॆंब भाववु ; (१३) * कृष्ण एव-श्री कृष्णने, लोकानां-समस्तलोकगळ, उत्पत्तिरद चायः-उत्पत्तिगू लयक्कू सह कारण भूतनु, हि ऎंबुदरिंद संशय बेडवॆंब भाववु. इदं विश्वं चराचरम्-ई चराचररूपवाद विश्ववॆल्लवू, कृष्ण स्य हि कृतेभूतं- कृष्णनिगोस्करवागिये उंटादुदु ऎंदरॆ आतनिगॆ शेषभूतवु, भोग्यवु ऎंब भाववु. इदु श्री भीष्मर उक्तियु. मुंदॆ मूलद स्वयंचैव ब्रवीषि मे ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(M B III. 86 26-28), 47 "This Narayana, the lord of Sri, whose mansion is the milky ocean, has indeed come to the city of Madhura, leaving His serpent bed 98 Where Madhusudana 18, there is the sacred Dvaravati He is the Lord Himself, the Primeval One and indeed the eternal dharma" (Ibid 24-25)
+
+So also (it is said) 'O son of Kunti, where Narayana, the Lord, the Supreme Self, the Eternal One, 18, there the entire universe 18 to be found There, too, are the sacred waters and the holy shrines That is sacred, that is the Supreme Brahman, that is the place of the sacred waters, that is the penance-grove There dwell the
+
+divine sages, the siddhas and all those who are rich in austerities where the Primal Creator, the Great Yogin, Madhusudana remains It is the most sacred among the sacred For you, let there be no doubt at all about this" (M B III 88 22-28, 30-31) 499
+
+"Krsna is Himself indeed (the cause of) the origin and dissolution of all beings (and worlds) For this universe, containing things animate and inanimate, was brought into existence ard exists for the sake of Krsna " (M B II 41 23) 500
+
+And You Yourself say (so) (in the course of Your teaching) commencing with, "Earth, water, fire, ether, manas, buddhi (or mahat) and also ahankära (or the principle of egoity)-this prakrt, thus divided into eight principles, 18 Mine" (VII 4), and ending with "I am the source of everything everything proceeds from Me" (X 8)
+
+**Notes:**  
+493. The complete sentence, part of which has been quoted here, runs thus The gods worship Him, indeed, below whom the year revolves with (its) days, who is the Light of lights, who is Life and who 18 beyond (temporal) mortality"  
+494 The reference first is to the sins arising through inadvertence of one who is a student of the science of the Brahman See Sribhagya IV 1 13 And by papam karma' 18 to be understood all effects of actions, good or bad, which stand in the way of salvation The sancita-karma, that is, the accumulated karma of the past which has not yet begun to function as prarabdha, is next referred to The performance of pränähuts, making sacrificial offerings to the five pranas, with a full knowledge that the Valivänara (the gastric fire) is a mani- festation of the Supreme Self is praised in the Upanisad as leading to this result Vide Sribharya, I.2 32  
+495. Adideva' is explained by T. C as' He who is the cause and to whom the process of the universe is mere play'  
+496 The context in the epic is where Dhaumya instructs the Pandava princes in exile about various places of pilgrimage.  
+497 Eternal dharma' is the means for attaining the eternal and unsurpassed fruit of salvation  
+498 This verse is attributed by Dhaumya to Narada (Ibid, verse 22).  
+499 This is how Dhaumya praises the shrine of Badarikkarama on the Himalayas to Yudhisthira.  
+500. See Note 167.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Other Upanishads assert: He is the Supreme Light, the Light of Lights; Naaraayana is the Supreme Brahman, the Supreme Light and Supreme Self (12).
 </details>
 </details>
 

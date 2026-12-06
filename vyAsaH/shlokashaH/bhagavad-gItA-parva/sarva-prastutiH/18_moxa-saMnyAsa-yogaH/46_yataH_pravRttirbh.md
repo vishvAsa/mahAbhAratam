@@ -86,6 +86,20 @@ He from whom arise all activities as origination of all beings and by whom all t
 
 भाष्यार्थवु तानु समस्तक्कू कारणभूतनु, सांतरामियाद पर मात्मनु ; तन्निंद सृष्टिसल्पट्ट समस्तवू तनगॆ शरीरवागि तानु आत्मावागिरु वदरिंद, नित्य नैमित्तिकादिगळल्लि हेळल्पडुव सूर, अग्नि, इंद्र मॊदलाद शब्द गळिंद तत्तच्छ रीरक परमात्मनाद ताने हेळल्पट्टु, अंतह कर्मानुष्ठा गळिंद ताने अन्निसल्पडुवदरिंद, वर्णाश्रमधर्मगळु क्रमेण मोक्ष साधनवॆंब अभिप्रायदिंद हेळुत्तारॆ, यतः - याव कारणदिंद ऎंदरॆ याव परमात्मनमूलकवागि, इल्लि प्रवृत्ति शब्दवु चेष्टा मात्र परवल्लवॆंदु तिळिसुवदक्कागि उत्पत्तादिका ऎंदु व्याख्यानमाडल्पट्टितु. भूतानां प्रवृत्ति ऎंबल्लि भूत शब्दवु अचित्तॊंदिगॆ सेरिद चित्तुगळ एनॊंदू विशेषविल्लदॆ सर्वविध व्यापारगळॆंब भाववु, भूतानां - जड मत्तु अजडवस्तुगळ मत्तु इवुगळ सम्मेळनवुळ्ळ प्राणिगळ उत्पत्तादिका प्रवृत्ति-उत्पत्तिये मॊदलाद प्रवृत्तियुंटायितो येन च सत्वविदंततं – याव परमात्मनिंद इवॆल्लवू, ई चिदचिदात्मकवाद जगत्तॆल्लवू व्याप्तवो, इदरिंद अवुगळ नियमनत्ववु सूचितवु. स्वकणा - तनगॆ शास्त्रदल्लि विहितवाद कर्मदिंद, तं - अंतह परमात्मनन्नु, अदु यारॆंदरॆ मामिाद्यन्त रात्मतया वस्थितं - इंद्रने मॊदलाद सर्व देवतॆगळिगू अंतरात्मवागिरुव श्रीकृष्ण भगर्वा आद नन्नन्नु, अभ्यर्च्य - आराधिसि, मत सादात् - नन्न अनुग्रहदिंद, माप्ति रूपं सिद्धिं - नन्नन्नु हॊंदुव रूप फलवन्नु, निन्दति मानवः-मनुष्यनु हॊंदुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+46 Man attains perfection by worshipping by his own duty Hom from whom is the activity of all things (nanimate and animate) and by whom all this 18 pervaded
+
+By worshipping Him from whom is all such activity as birth of all things (animate and inanimate) and by whom all this is pervaded, that 18, (by worshipping) Myself who remain in Indra and other gods as the Internal Ruler, man attains perfection which consists in the attainment of Myself through My grace
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Man attains the highest perfection by worshipping, through his own duties, the Lord from whom arise the activity of all beings and by whom all this Universe is pervaded.
+
+He from whom all beings originate and by whom all this is pervaded, who 'abides in Indra and other divinities as the Inner Ruler', by worshipping Him i.e. Myself, man achieves perfection through His grace.
+</details>
 </details>
 
 मत्त एव सर्वम् उत्पद्यते;  
@@ -122,6 +136,20 @@ It has been told before that everything originates from Me and all this is perva
 (n) ne. 2-2. (9) ne F-e. (2) ne E-no. () ne notes.
 
 समस्त कैंकय्यदिंदलू सर्वॆश्वरने आराधिसल्पडुवनु ऎंदु इल्लि हेळल्पट्टित्र. मुंदॆ कारणं तु धैयः” जगत्कारणने धैयवस्तु ऎंदु हेळिरुव हागॆ अंतवने उपासिसलु योग्यनॆंदु हेळि, अंतवनन्नु उपासिसिदरॆ “त मां तत्वतो ज्ञाता विशते तदनंतरं” (गी, ५५) परम पदवन्नु हॊंदु वनॆंदु मुंदॆ हेळल्पडुत्तदॆ. ई श्लोकदल्लि हेळिरुव अर्थवु हिंदॆ ३नॆय अध्यायद ३०नॆय श्लोकवाद मयि साणि काणि सन्य स्याध्यात्म चेतसा ऎंबुदर अनु ादवॆंदु तोरुत्तदॆ. हीगीग कर्म योगवन्नु नडॆसतक्क द्दॆंदु हिंदॆ हेळिदुदन्नु ज्ञापिसुत्तारॆ. ॥ ४६ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It has been stated earlier that everything springs from Me and that all thus is pervaded by Me, in passages like the following "I am the (place of) origin as well as the (place of) dissolution of the whole universe" (VII 6), " (Thus) other than Myself, there is nothing whatever which is higher, O Arjuna (Dhanafijaya)" (VII 7), "The whole of this universe is pervaded by Me whose nature (ht form) is not manifest" (IX 4), "With Me as the witnessing overlord, the prakrti gives birth to the universe with (all its) movable and immovable beings" (IX 10), and "I am the source of everything everything proceeds from Me" (X 8)
+
+**Notes:**  
+905 These passages teach such truths about the Lord as that He in the cause of all things, is superior to them, pervades them and controls them (T C)  
+906 Svadharma' here cannot refer to the duties of castes and stages of life, praise of these is redundant Nor is it relevant to take it to mean the duties prescribed in the Vedas, as contrasted with those of other religions Nor can it refer to Arjuna's duty of war, as contrasted with his desire to adopt the life of a mendicant ascetic This has been dealt with already Thus it can refer only to barma-yoga as contrasted with jdma yoga (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Earlier texts stated: "I am the origin and into Me all beings disappear; there is nothing else besides Me; the whole Universe is permeated by Me as unamanifest Divinity; with Me as supervisor, the Prakriti brings forth sentient and insentient beings'; and 'I am the source of all creation; from Me proceed everything' (46).
 </details>
 </details>
 </details>

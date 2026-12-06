@@ -144,6 +144,24 @@ Sloka
 
 भाष्यार्थवु:- देवं ऎंदरॆ द्योतमानं, - दिवु. कांत्यां ऎंब धात्व रद प्रकार तेजोराशियागि प्रकाशिसुत्तिरुव, इवॆल्ला हिंदिन श्लोकदल्लिरुव रूप मैश्वरं ऎंबुदक्कॆ विशेषणगळु, अनं ऎंदरॆ कालत्रयवरि निखिलजगदा श्रयतया भूत वत्रमान भविष्यत्कालगळल्लि इरुत्तिरुवदागि ऎंदरॆ नित्यवागि समस्त जगत्तिगू आश्रयवागिरुवदरिंद, देश काल परिच्छेदानरं-स्वरूपतः रूपतः देशकालगळ परिच्छेदक्कॆ योग्यवल्लद, ऎंदरॆ ई देश ई कालगळल्लि उंटु ई देश ई कालगळल्लिल्ल ऎंदिरदॆ सर्वदेश सर्वकालगळल्लू नित्यवागिरुव, विश्वतोमुख॰ ऎंदरॆ विश्वदिग्नरिमुखं.विश्वद दिक्कुगळल्लॆल्ला इरुव मुख वुळ्ळ, हिंदॆ उदाहरिसिरुव “विश्वतश्चक्षुरुत विश्वतोमुखः (श्री. ३. ३) ऎंब श्रुत्यर्थद हागॆ, समस्त जगत्तिगू आत्मावागि अवुगळन्नॆल्ला व्यापिसिरुव स्वरूपवू कूड शोधितवायितु. सॊचित तनगॆ मात्रवे योग्यवाद, अ॰बर
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 Having many mouths and eyes, many wonderful aspects, many divine ornaments, and many divine weapons held erect
+
+11 Wearing divine garlands and apparel, anointed with celestial perfumes, full of all wonders, 542 resplendent, infinite and with faces in all directions
+
+Devam' means 'resplendent'
+
+(The form 18) infinite in the sense that it is incapable of being limited by place and time on account of its forming the support of the entire universe and persisting throughout triple time (te, the past, the present and the future) Viśvatomukham' means 'with faces in all directions' (The form has) divine apparel, perfumes, garlands, ornaments and weapons suitable to it
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (11.10):** Sanjaya Said: O king, having thus spoken, Sri Krishna, the Supreme Lord of all Yoga, forthwith revealed His universal form to Arjuna.
+
+And the form beheld by Arjuna was like this: 'Divyam' meaning dazzling. ‘anantham' meaning that the form which is not bound by time or space, altogether forming the base of the Universe in all the three periods- past, present, and that to follow, are used to describe it.
+</details>
 </details>
 
 **विश्वतोमुखं** विश्व-दिग्-वर्ति-मुखं,
@@ -196,6 +214,11 @@ This form is adorned with divine raiments, perfumes, garlands, ornaments and wea
 
 वस्त्र, गंधमालिकॆगळु, आभरणगळु, आयुधगळु इवुगळिंद अन्वितम्-कूडि कॊंडिरुव, ई रूपदल्लि धरिसिरुव मालिकॆगळू, वस्त्रगळू, आभरणगळू, आयु धगळू सह ई नन्न लोकदवुगळ हागल्लदॆ शाश्वतवादवुगळॆंदु तिळिसुवुदक्कागि, चित शब्दवू, दिव्य शब्दवू ऎंदु भाविसतक्कद्दु. रूपमैश्वरं दर या मास ऎंदु अन्वयवु. साश्चरमयं ऎंदरॆ आश्चर भूत सताश्रयभूतं ऎंदु श्री देशिकरु अर्थमाडिरुत्तारॆ, आश्चर करगळाद सत्व तत्वगळिगू आश्रय रूपवादुदु आ विश्वरूपवॆंबर्थवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This form, seen as such from all sides, was adorned by divine garments, scents, garlands, ornaments and weapons all appropriate to it (10-11).
+</details>
 </details>
 
 ताम् एव देव-शब्द-निर्दिष्टां द्योतमानतां विशिनष्टि --
@@ -210,6 +233,11 @@ He explains the same resplendence expressed by the term 'Divyam':
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 विष्णु पुराणदल्लि “ जगदेतन्महाश्चरम् रूपं यस्य महात्मनः । तेनाश्चरवरेणा हं भवता कृष्ण संगतः ” (२५. १९, ७.) ई जगत्तॆल्लवू याव महात्मन आश्चर करवाद रूपवो, अंतह आश्चद्यश्रेष्ठनाद महात्मनॊंदिगॆ ननगॆ सुकृत परिपाकदिंद संबंधवु उंटा गिदॆ ऎंब यमुनानदियल्लि अवगाहनानंतर अक्रूरनु श्री कृष्णनन्नु कुरितु हेळुव वाक्यवु, इल्लि अनुसंधेयवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) further explains that same resplendence which has been indicated by the word, deva'
 </details>
 </details>
 </details>

@@ -144,6 +144,20 @@ Here the means which successively lead to the ultimate means are taught for the 
 
 अनिष्पन्न रूपात् - इन्नू निष्प नवागद, आत्मा परोक्ष ज्ञानादपि - प्रत्यगात्म साक्षात्कार रूपज्ञान क्किंतलू तदुपायभूत - अंतह ज्ञानक्कॆ साधनवाद, आत्मध्यानमेव - आत्मध्यानवे ऎंदरॆ आत्मस्वरूप चिन्ननवे, आत्महितष्टे विशिष्यते - आत्माविगॆ हित वन्नुंटुमाडुवदरल्लि उत्तमवादुदॆंदु विश्लेषिसि हेळल्पट्टिरुत्तदॆ ; ई आत्म ध्यानवु यावुदॆंदरॆ आत्मावलोकन सिद्धिगागि ६ नॆय अध्यायदल्लि हेळल्पट्टि दुदु. हिंदॆये निनगॆ ज्ञानयोगवु कष्टवु, आदुदरिंद करयोगदिंदले आत्मावलोकन सिद्धियुंटॆंदु हेळिदुदु ज्ञापिसल्पट्टितु. (३. ३५) अनिप्पन्न रूपात् - इन्नू उंटागदे इरुव, तज्ञानादपि - आ प्रत्यगात्मध्यान क्किंतलू, तदुपायभूतं – आ आत्मध्यानक्कॆ साधनवाद, फलत्यागे नानु तंकव - फलाभिसंधियन्नु त्यागमाडि अनुष्ठिसिद कल्मवे, ऎंदरॆ कर योगवे, विशिष्यते आत्महितवन्नुंटुमाडुवदरल्लि उत्तमवॆंदु सुलभवॆंदु विशेषिसि हेळल्पट्टिरुत्तदॆ, इल्लि हेळिरुव अभ्यास, ज्ञान ध्यानगळु केवल अभ्यास ज्ञान ध्यानगळॆंदु भाविसतक्कद्दल्लवु; इवुगळॊंदिगॆ क्लिप्तकालगळल्लि भगवदु पा सनॆयू विहितवॆंदु भाविसतक्कद्दु ; इदु पॆरिय आंडर्व ऎंब यति श्रेष्ठर अभिप्रायवु. मुंदॆ त्यागाच्छारनरं ऎंबुदक्कॆ भाष्यवन्नु बरॆयु त्तारॆ. अनुष्ठि तात् - अनुष्ठिसल्पट्ट, अनभिसंहितफलात् - त्याग माडल्पट्ट फलवुळ्ळ, करणः – कर्मद मूलकवागिये, अनन्तरमेव - ऒडनॆये ऎंदरॆ शीघ्रवागिये, निरस्त पापतया - अंतह कानुष्ठानदिंद प्रतिबंधक पाप वॆल्ला कळॆयुवदरिंद, मनसश्यानि र्भविष्यति - मनस्सिगॆ शायु दॊरॆयु इदॆ. इदरिंद फलितार्थवेनु ऎंबुदन्नु तिळिसुत्तारॆ. त्यागात् शास्त्रि र्निशि ष्यते ऎंदु मुंदिन क्रमवन्ननुसरिसि अर्थ बरॆयदॆ, त्यागाच्छाप्ति रनंतरं भविष्यति ऎंदु व्याख्यान हेगॆ ऎंदाक्षेपिसबहुदॆंदु भाविसि, मुंदॆ समाधानवन्नु बरॆ युत्तारॆ. अत्युत्तम साधनरूपवाद कत्व ममता फलाभिसंधि रहितवाद कर्मानुष्ठानवु यावाग माडल्पट्टितो, अदर फलवागि मनश्यानियु दॊरॆ युत्तदॆंदु हेळबेकागिरुवदरिंद त्यागात् शानिर्भविष्यति ऎंबुदु सरिये विना, विशिष्यते ऎंदु हेळलु मार्गविल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 For knowledge (of the self) is better than the repeated practice (of remembrance of the Lord) Meditation is esteemed higher than (this) knowledge and going up the frunts of all works than meditation From (that) ving up (of the fruits of works) peace soon (results)
+
+Knowledge of the self direct realisation, resulting from meditation on the essential nature of the indestructible (self), indeed, excels, in bringing about the welfare of the self, the practice of 10- membrance (of the Lord) which is difficult on account of its lack of exceeding love (for Him) Meditation on the self, indeed, in bringing about the welfare of the self, excels such knowledge of the self in direct realisation as is imperfect Works, indeed, forming the means therefor and performed with renunciation of the fruits 60 excl such meditation when it is imperfect
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** si -
+
+For the one without love for the Lord, trying to practise this rememberance is difficult and meditation on the Imperishable individual self (Akshara) is helpful to the 'well-being of the self'.
+</details>
 </details>
 
 आत्मापरोक्ष्य-**ज्ञानाद्** अप्य् अनिष्पन्न-रूपात्  
@@ -166,6 +180,11 @@ Better than the imperfect knowledge of the self, is perfect meditation on the se
 विशिष्यते ऎंदु अन्वयिसिदरॆ, मनशान्तियु कष्टवे ऎंदु शोकिसिदवनिगॆ मनश्यानियन्ने माडु, अदे अत्युत्तम साधनोपायवॆंदु हेळुवहागॆ आगि हास्यास्पदवागुत्तदॆ. मूल दल्लि त्यागाच्छांतिर्विशिष्यते ऎंदु हेळलु साध्यवित्तु. आदरू हागॆ हेळदॆ
 
 त्यागाच्छारनन्तरं ऎंदु हेळिरुवदरिंद अन्वयक्रमवु हागल्लवॆंदू, अभि प्रायवु बेरे ऎंदे, हेळिदंतायितु. इन्नु कॆलवरु शास्त्र ऎंदरॆ मनसः शानि ऎंदु अर्थ माडदॆ, जीवन्मुक्तियु प्राप्तवागुत्तदॆंदु अभिप्रायपट्टरु त्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Perfect meditation on the self is superior to incomplete knowledge about the self and again compared to imperfect meditation (fruits of which are not renounced) activity, disregarding the fruits of it is more helpful.
 </details>
 </details>
 
@@ -324,6 +343,21 @@ ahankara and mamakara and so explained as साङ्कल्पिकयो�
 
 आदुदरिंद नीनु ऐकांत्य भक्तियिंद उपासनॆयु हेगॆ ऎंदु नीनु योचि सुव कॆलसविल्लवु ; भक्तियोगदल्लिळियबेकॆंब संकल्पदिंद परमात्म ध्यानवन्नु माडुवदर जॊतॆगेने कर्मयोगवन्नु कत्व ममता फलत्यागगळ मूलक माडुत्ता बंदरॆ क्षिप्रदल्ले प्रतिबंधक पापपरिहार मूलक आत्मध्यानवू, आत्मा वलोकन प्राप्तियू, मनश्यानतॆयू, भक्तियोगाभ्यासवू, ऎल्लवू क्रम वागि दॊरॆयुत्तदॆंदु हेळिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The peace of mind from the destruction of sins will come only after the performance of works without desire for fruits When the mind is tranquil, meditation on the self is accomplished From meditation arises knowledge of that (self) in direct realisation From that knowledge in direct realisation arises supreme devotion In this manner only the discipline interded for the realisation of the self is good for one who is incapable of the practice of loving devotion (to the Lord) And to one who is practising the discipline for the attainment of the self end whose mind is not tranquil, devotion to works, without desire for fruits and mcluding in it knowledge of the self, 18 good for attaining (success in) the discipline (for the realisation of the self) 501 Such is the meaning
+
+Ho (Sri Krsna) describes the qualities to be acquired by one devoted to the discipline of performing works, without attachment to the fruits 602
+
+**Notes:**  
+601 The several steps enumerated are in order the performance of works without desire for fruits, tranquillity, meditation on the self, self realisation and devotion to the Lord 60% According to Sri Sankara, in the verse 13-20 we have a description of the multitude of duties which lead the meditators on the Nirguna-Brahman directly to immortality TC makes it clear that the repeated reference to that devotee of Mine who is like this' in verses 13-19 must be deemed to refer to the element of devotion in karma-yoga Sri Madhya thinks that verses 13-20 describe the follower of bhakts-yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Peace of mind results from total destruction of sins through actions done without regard for their fruits; and then only effective meditation on the self is feasible; from meditation on to 'direct realisation of self' and further on to complete devotion - ‘atmanishta'or devotion to the self is conducive for one not being able to practise 'loving devotion to the Lord'.
+</details>
 </details>
 
 आत्म-निष्ठस्याप्य् अशान्त-मनसो निष्ठा-प्राप्तये  
@@ -359,6 +393,13 @@ And for one practising the discipline for attaining the self (Jnana Yoga) withou
 मूरनॆय अध्यायदल्लि करयोगवे अर्जुन नाद निनगॆ सत्वश्रेष्ठवाद व्यवहितोपायवॆंदु हेळिद्दरु. अदन्ने इल्लियू समर्थिसि इदन्नु नीनु सरियागि अनुष्ठिसिदरॆ अव्यवहितोपायवाद भक्तियो गक्कॆ मूलभूतवाद अंकुरवागि परिणमिसुवदरल्लि संदेहविल्लवादुदरिंद नन्न उपासनवे सुलभवादुदु, शीघ्र फलदायकवु ऎंदु उपदेशिसिदरु, अर्जुनन
 
 कैयल्लि युद्धवन्नु माडिसुवदु मुख्यवादुदरिंद, दिव्य मङ्गळ विग्रहयुक्त परम पुरुषनु तनगॆ आत्मावागिद्दानॆ ऎंदु माडिद आपासनॆयु स्वल्प केश युक्तवादुदरिंद, अंताद्दन्नु बिट्टु, सुलभवाद करफलत्यागदिंद कूडिद काण्णकवागि नन्न उपासनॆयन्नु माडिदरॆ, शीघ्रदल्ले निनगॆ ऎल्लवू सिद्धि सुत्त दॆंब श्लोकाभिप्रायवु उपदेशिसल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In short, for one not able to achieve mental peace, Karma Yoga (disinterested activity) 'including meditation on the self is the better path for knowledge of the self'.
+
+(12)
 </details>
 </details>
 </details>

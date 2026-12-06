@@ -64,6 +64,16 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 
 ऎंब श्लोकवु इल्लियू अनुसंधेयवु. इंतह इंद्रियगळ चांचल्य विरुववनिगॆ प्रज्ञॆयु दूरीकृतवागुवदरि॰द, अंतवनिगॆ वस्तु याथात्म रूप ज्ञानविरुवदिल्लवॆंदु हिंदॆ (गीता २, ६७) इंद्रियाणां हि चरतां” ऎंब श्लोकदल्लू उपपादितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 Covetousness, (purposeless) activity, undertaking of work, lack of repose, longing these arise, O Arjuna (Bharatarşabha), when the rajas has increased abundantly
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, with preponderance of Rajas, undertaking of actions with an interested motive, unrest and a thirst for enjoyment develop.
+</details>
 </details>
 
 **प्रवृत्तिः** प्रयोजनम् अनुद्दिश्यापि चलन-स्वभावता।
@@ -107,6 +117,11 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु-लोभः ऎंदरॆ स्वकीयद्रव सात्यागशीलता - तन्न द्रव्यवन्नु त्याग माडदिरुव स्वभाववु प्रवृत्तिः ऎंदरॆ प्रयोजनमनुद्दिश्यापि चलनस्वभावता - प्रयोजनवु यावुदू उद्देशवल्लदिद्दरू कूड सुम निरदॆ एनादरू चेष्टॆयन्नु हॊंदिरुव स्वभाववु, आरंभः करणं ऎंदरॆ फलसाधन भूतानां करणा मारंभः - फलगळन्नु साधिसि कॊडुव करग ळन्नु आरंभिसोणवु, इल्लि फलगळॆंदरॆ दृष्टा दृष्ट फलगळन्नु कॊडुव कृषि यज्ञादिरूप करगळु, अशमः ऎंदरॆ इनियानुवलतिः - इंद्रियगळ शमनविल्लदिरुविकॆ, ऎंदरॆ इंद्रियगळ औल्बण्यविरुविकॆयु, "हा ऎंदरॆ विष येच्छा - विषयगळल्लि उत्कटेच्छॆयु, एतानि - इवुगळु, रजसिप्रवृद्ध रजोगुणवु तुंबा वृद्धियागलागि, जाय - उत्पन्न गळागुत्तवॆ ; मुंदॆ श्लोक तात्सरवनु तिळिसुत्तारॆ-यदा - यावाग, लोभादयः - मेलॆ हेळिद लोभ, प्रवृत्ति, करारंभ, अशम, स्पहा, इवुगळु, वत्रनॆ - इर इवो, ऎल्लि इरुत्तवो ऎंदरॆ क्षेत्रज्ञन क्षेत्र मूलक नडॆयुव व्यापारगळल्लि तोरिबरुत्तवो, तदा - आग, रजःप्रवृद्ध मिति - रजोगुणवु अभिवृद्धियन्नु हॊंदितॆंदु, विद्यादित्यर्थ8 - तिळियतक्कद्दॆंब तात्सरवु. इल्लि आरंभ शब्दवु करणां ऎंबुदरॊंदिगॆ अन्वय विरुवदरिंद आ कगळु यावुवु ऎंब अपे कैयल्लि “दृष्टा दृष्ट फलसाधन भूत कृषियज्ञादि विषयः” ऎंदु श्री देशिक रवरु व्याख्यान माडिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Covetousness is the disposition to refuse to part with one's own property Activity' (here) means 'the tendency to be active even without aiming at any purpose' Undertaking of works refers to the undertaking of works which constitute the means for bringing about (doured) results Lack of repose is the senses never ceasing to be active.
 </details>
 </details>
 
@@ -157,6 +172,16 @@ The purpose of this sloka is to teach how to know when the quality of rajas is p
 आरंभ शब्दक्कॆ फलसाधन भूतगळाद करगळ आरंभवॆंदु व्याख्यान माडिरुवदरिंद इवुगळन्नु व्यावरिसि प्रवृत्ति शब्दकॆ अर्थ हेळबेकादुदरिंद, प्रयोजन मनु श्यापि चलनस्वभावता ऎंदरॆ व्याख्यान माडि, फल नियमविल्लदॆ ऒण चेष्टॆ ऎंदु अर्थ माडिदरु. सामान ऎंदु श्रीमच्चंकराचार्यरु अर्थमाडिद आ कारणगळि॰दले इंद्रिय चपलत्ववन्नु सूचिसुवदक्कागिये मूलदल्लि अशमः ऎंब प्रयो गवू, इ॰द्रियानुवरति ऎंब भाष्यवू, ऎंदु भाविसतक्कद्दु. यावाग इंद्रियगळ चापल्यवू मनस्सिन चपलत्ववू उंटो आग सतत "हा अ॰क रिसि वृद्धियागुत्तले इरुत्तदॆ. विषयोप भोगगळन्नु अनुभविसबेकंब
 
 इदॆ ऎंदु हेळल्पट्टितु. इवुगळॆल्ला उंटादाग रजॆ गुणद अधिक्य उंटॆंदु ग्रहिसबहुदॆंब तात्पर्यवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Longing is desire for the objects of the senses These arise when the rajas has well increased The me ning 14 that whenever covetousness and such qualities are present, then one should know that the rajas has well increased
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+When Rajas predominates, one sees an increased activity (devoid of any purpose), 'greed' as reduced spending of one's own property, works undertaken expecting fruits, sense activities without rest, increased longing for sense objects (12).
 </details>
 </details>
 </details>

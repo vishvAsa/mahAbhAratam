@@ -96,6 +96,24 @@ Even if HE is सत्यसङ्कल्प what if he is उदासीन
 
 विषयोप भोगगळन्नु त्यजिसतक्कद्दागिरुत्तदॆंदु तिळिसिरुत्तारॆ ; अदू अल्लदॆ मुंदॆ आ गणगळन्नु दाटुवदु कष्टवॆंदु हेळुवदक्कागि दुरत्यर्या ऎ॰दू प्रयोगिसिरुत्तारॆ ; कवासना रूप प्रतिबंधवु अगाधवागिरुवाग बरी अनुसंधान मात्रदिंदले कार कारियागुवदिल्लवॆंब तात्पवु ; मा॰ - अ च्छदल्लि आर्थवागि तोरिबरुव अर्थवन्नु उपपादिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 And he who serves Me with the discipline of devotion which 18 unswerving, transcends these gunas and becomes fitted for the state of the brahman (or the self in its purity).
+
+Transcendence over the gunas is not effected by mere meditation on the distinction between the pralyts and the self as taught in such passages as
+
+When the man of true vision perceives no agent of action other than the gunas" (XIV 19) For it is liable to be obstructed by unconscious subtle impressions, which are hostile thereto and which have continued from time without beginning He who with the dis- cipline of devotion which is unswerving, that is, is directed to a single object, serves Me, whose will is unfailingly true, who am supremely compassionate, who am an ocean of parental love for those that seek refuge such a person transcends the sativa and other gunas which are difficult to transcend He becomes fit for brahmabhuya,787 the state of the brahman That is, he becomes qualified for (realising) the condition of the brahman The meaning is that he attains the immortal and immutable self as it is in itself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And he who constantly worships Me through Bhakti Yoga, serves Me, he transcending these Gunas, becomes fit for attaining Brahman.
+
+Now the Lord goes on to state the methodology for crossing beyond the Gunas:
+
+The statement in the earlier text (14.9) that 'when he perceives no agent of action other than the Gunas, then he transcends them on the strength of reflection on the difference between the Prakriti and the self, but it may be sublated (contradicted) by opposite subtle impressions viz vaasanas accumulated from beginningless time.
+</details>
 </details>
 
 **मां** सत्य-सङ्कल्पं परम-कारुणिकम् आश्रित-वात्सल्य-जलधिम्  
@@ -233,6 +251,19 @@ The meaning is that he attains the self as It really is, immortal and immutable.
 ॐतत्सदिति श्रीमतासूपनिषत्तु परब्रह्मविद्यायां योगतास्त्र श्रीकृष्णार्जुन संवादे गुणत्रय विभागोनाम चतुर्द शो ध्याय 8 श्रीकृष्णा य परब्रह्मणेनमः
 
 वर्यर अभिप्रायवादुदरिंद, निर्गुणवादवन्नु हेळि अंतह करुणामहो दधियन्नू, वात्सल्य जलनिधियन्नु यावगुणगळू इल्लदवनॆंदु कॆलवरु हेळु तारल्ला ऎंब परितापदिंद प्राप्त संदर्भदल्लॆल्ला आतन कल्याण गुणाकरत्ववन्नु कॊंडाडदॆ इरुवदिल्लवु. अण्ण सहितवाद भक्तियोगदिंद तानु सेविसल्पट्टरॆ मोक्षार्थिगॆ ताने मोक्षवन्नु कॊडुवॆनॆंबुदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+727 For Sri Sankara this is the state of moka when the individual self is realised to be identical with the Brahman Sri Madhva takes it to be a state where the individual self will be as dear to the Lord as the prakrts (or Lakem)  
+728 Pratistha in the verse may mean a support which also controls. Or it may stand for the ultimate cause where all enquiry about the means for realising the self in its essential nature finds its rest (TC)  
+729 Brahman', according to Sri Sankara, is the Absolute who is 'in' the individual self Or the identity between the Absolute and the Lord may be suggested here, as there exists between them only the distinction between energy and its possessor The unconditioned Brahman may be regarded as the support of the conditioned Brahman Sri Madhva renders' brahman' as' máy', that is, the prairt or Laksmi
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who worships Me, who am Sathyasankalpa (of true resolve), extremely compassionate and ocean of parental affection, with true Bhakti Yoga, such an one transcends the three Gunas otherwise 'he attains the self as It really is' - imperishable and immortal (26).
 </details>
 </details>
 </details>

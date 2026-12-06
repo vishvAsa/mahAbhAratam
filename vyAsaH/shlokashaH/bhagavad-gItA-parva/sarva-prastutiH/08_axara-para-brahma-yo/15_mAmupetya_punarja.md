@@ -138,6 +138,29 @@ Sloka
 
 चन्नागि परिशीलिसि तिळियबेकॆंब कुतूहलविरुव प्राज्ञरिगॆ इल्लि ऒंदु शा उंटागबहुदु. इल्लि संसिद्धि शब्दक्कॆ श्री देशिकवररु समिचीन सिद्धि ऎंदु अर्थ माडि परम पुरुषार्थ प्राप्ति ऎंदु अर्थमाडिरुत्तारॆ. श्री यति वररू “परम संसिद्धि रूपं मां प्रास्ता” ऎंदु हागॆये अर्थमाडिरु त्तारॆ. हीगिरुवाग हिंदॆ “कर वहिसंसिद्धि मास्थिता जनकादयः” (गी. ३. २०) ऎंबल्लि श्री यतिवररु “ संसिद्धि मास्थिताः” ऎंबुदक्कॆ आत्मानं प्राप्पुवंतः ऎंब भाष्यवु हेगॆ समंजसवु? भाष्याधिकारिगळिगॆ मुख्य क व्यवेनु ऎंदरॆ भ्रमज्ञानवन्नु तप्पिसुवदे संसिद्धि शब्दक्कॆ परब्रह्म प्राप्ति यल्ले मुख्य वृत्ति इद्दरू, ज्ञानयोगापेक्षॆ इल्लदेने करयोगवु भक्तियो गवन्न साधिसिकॊट्टु मोक्षदायकवागबहुदॆंब शास्त्रार्थवन्नु तिळिसुवद क्कागि हॊरटु, अल्लि मुख्याक्कॆ फलवागि अज्जिय फलवन्नु हेळुवदू शास्त्रवि हितवादरू, कॆलवरु आग करयोगवे साक्षात्तागि उपायवॆंदु भ्रमिसबहु दॆंदु भाविसि, परमप्राज्ञराद यतिवररु केवल करयोगवे उपायवल्ल वॆंदु स्पुटवागि तिळिसुवदक्कागियॆ, आत्मानं प्राप्पुवंतः ऎंब स्वारस्य वाद व्याख्यानवन्नु दयपालिसिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15. Having come to Me, great souls do not obtain (again) the life of rebirth which is unenduring and is the abode of misery They have garned the supreme object of attainment
+
+Having come to Me, they do not obtain again birth, which is the abode of misery and is unenduring Because, possessing knowledge of My nature as it really is, unable to obtain sustenance and support for themselves without Me on account of My being exceedingly dear to them; having their minds deeply attached to Me, and depending com- pletely on Me, these great souls, that is, men of noble inınds, worship Me and attain Me as the highest object of attainment
+
+He (Sri Krsna) next teaches the cause for the return to birth of those who have attained the objective of sovereign power and enjoyment and of the non-return to birth of those who have attained the Lord.
+
+**Notes:**  
+397. Sri Madhva says that there is no return to birth in the worlds beginning from the palace of Brahma on Mt. Meru. Sri Ramanuja here refers to the occasional as well as the universal dissolution In the former case, the world of Brahma is not affected: in the latter, it also suffers dissolution.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** After attaining Me, the great souls who have attained the highest perfection, never return to this transient world which is full of miseries.
+
+Having attained My abode, the great souls are freed from rebirth in this world which is full of miseries.
+
+They have attained Me as 'the supreme object of attainment' since they know about 'My essential nature as it really is'.
+
+Since I am extremely dear to them They cannot support themselves without Me and are totally dependent on Me.
+</details>
 </details>
 
 ऐश्वर्य-गतिं प्राप्तानां भगवन्तं प्राप्तानां च  
@@ -153,6 +176,11 @@ Sri Krsna next teaches the reason for the return to Samsara of those aspirants f
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई विषयदल्लि श्री देशिकवर न्याय सिद्धांजन वाक्यवाद “कापि न केवलं ज्ञान समुच्छितंवा मुक्ति हे तुः” ऎंबुदु असंधेयवु. केवल कयोगवे आगलि, ज्ञानयोगदिंद सेरिद्दरेयागलि, (भक्तियोगविल्लदॆ) मोक्ष हेतुवागलारदु ऎंब भाववु. श्री जयतीर्थ मुनिगळू सह “करव संसिद्दिं” ऎंब श्लोकावतारिकॆयागि “ करण एव मुक्ति साधनत्व मुच्यत इत्यन्यथाप्रतीति निरासाय “करणॆ वहि” इत्यस्य तात्परार्थवाह” ऎंदु बरॆदिरुत्तारॆ. आदुदरिंद याव प्राज्ञ नाद शास्त्रज्ञनू केवल करयोगवे भक्तियोग निरपेक्षवागि उपायवॆंदु भाविसलारनु. ई विषयदल्लि ३१४ मत्तु २३१-२नॆय पुटगळन्नु नोडि.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They have attained Me as their Supreme goal (15).
 </details>
 </details>
 </details>

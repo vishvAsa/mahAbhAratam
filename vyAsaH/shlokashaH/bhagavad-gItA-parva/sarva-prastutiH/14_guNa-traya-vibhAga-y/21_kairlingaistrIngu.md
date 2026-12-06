@@ -58,6 +58,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 
 नंतर हे प्रभो ऎंदु संबोधिसिरुत्तानॆ. कैर्लि कैर्लि - याव लक्षण गळि॰द एर्तात्रिगुर्णा - ई मूरु गुणगळन्नू, अतीतः - अतिक्रमिसिदवनु दाटिदवनु, भवति आगुवनु? ऎंदरॆ ई मूरुगळ पाशक्कॆ मुंदॆ सिक्कदिरुवव नॆंबुदन्नु हेगॆ गॊत्तु माडबहुदु ? ऎंबुदु प्रश्नॆय तात्परवु. (२) कि माचार- अंतह मूरु गुणगळन्नू दाटिरुववन आचारवु ऎंदरॆ प्रवृत्तियु ऎंताद्दु ? च-मत्तु (३) कथं हेगॆ, र्ती गुर्णा - ई मूरु गुणगळन्नू, अतिवरते - अतिक्रमिसिरुवनु ? हीगॆ मूरु प्रश्नॆगळु; भक्तियोग निष्ठॆयल्लि ई विषयवु प्रस्तुतवागिरुवदरिंद, भक्तियोग निनु सत्व वृद्धियन्नु माडि कॊंडु, त्रिगुण संबंधविरुव क्षेत्रद बंधक्कॆ ऒळगागदॆ, अदन्नु अतिक्रमिसिरुव नागि वैराग्यदिंदिरतक्कद्दॆंबुदु विवेकवु .
 </details>
+
 </details>
 
 अर्जुन उवाच --  
@@ -96,6 +97,20 @@ The sloka has कैर्लिङ्गैः and किमाचारः in 
 
 भाष्यार्थवु-(१) सार्दी र्ति गुर्णा एर्ता अतीतः - सत्यवे मॊदलाद ई मूरु गुणगळन्नु दाटिदवनु ऎ॰दरॆ अवुगळ बंधक्कॆ सिलुकदवनु, कैर्लि - ऎंदरॆ कैर्लक्षण् - याव लक्षणगळि॰द, उपलक्षितो भवति गुर्तिसलु योग्यनागुत्तानॆ ? अस्य - ई त्रि त्रि गुणातीतन, स्वरूपावगति अङ्ग भूताचारः कीदृश इत्यर्थ8 - स्वरूपद तिळुवळिकॆगॆ हेतुभूतवाद आचारव ऎंतादॆंब अभिप्रायवु. (३) कथं चेर्ता ऎंदरॆ केनोपायेन सत्यार्दीत्रि गुर्णा - याव उपाय दि॰द ई सत्यादिगळाद मूरु गुणगळन्नू, अतिवरते - दाटिरुत्तानॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 By what marks, O Lord does the man who has transcended these three gunas become (characterised)? Of what nature is his conduct! And how does he transcend these three gunas?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** three Gunas ?
+
+Arjuna queries the Lord as to the characteristics of one who has crossed beyond the three Gunas and what the means are for such transcendence.
+
+How is the man who has crossed beyond these Gunas characterised? sign ?
+</details>
 </details>
 
 **किमाचारः** केनाचारेण युक्तो ऽसौ;  
@@ -128,6 +143,11 @@ What is his behaviour; With what kind of behaviour is he associated and how does
 
 ईतनु त्रिगुणातीतनु ऎंबुदन्नु कंडु हिडियुव बगॆ यु हेगॆ ? ऎंब भाववु, (२) कि माचारः - ऎंदरॆ केनाचारेण यु कॊस् - याव आचार निष्ठॆ अथवा प्रवृत्तियिंद कूडिदवनु ईतनु ? तानु गुणातीतनॆंबुदु तनगेनो वेद्यवागबहुदु ; इतररिगॆ अदु तिळियुव उपा यवु यावुदु ऎंबर्थदल्लि इल्लि कथं ऎंब प्रश्नॆयु इल्लि त्रिगुणातीतनॆंबुद रिंद वैराग्यवुळ्ळवनु हेळल्पट्टनु, परमात्मनि योर विरऽपरमात्मनि ऎंदिरुवदरिंद, भक्तियोग निष्ठनिगॆ तन्न आत्म याथात्म, ज्ञानदिंद कूडिद पर मातोपासनॆगिंत इन्नु यावुदू बेकिल्लवादुदरिंद ई त्रिगुण बंधक्कॆ सिक्क दिरुवदरिंद त्रिगुणातीतनॆंदु हेळिसिकॊळ्ळुवनु ऎंबुदु तोरिबरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By what marks, that is, distinctive qualities, does the man who has transcended these three gunas, the sattva and others, become characterised?722 Of what nature is his conduct? That is, with what kind of conduct is he associated? The meaning is of what kind is the conduct which serves as an indicative mark for understanding his essential nature? How, by what expedient, does he transcend the three gunas, the sattva and others?
+</details>
 </details>
 
 **कथं चैतान्** केनोपायेन सत्त्वादीन् **त्रीन् गुणान् अतिवर्तते?**
@@ -159,6 +179,13 @@ The word कथम् here is about the way it becomes a means and not raised as
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि किमाचार ऎंबुदु ई अ आचारः ऎंबर्थ उळ्ळदु ऎंब भाववु. ईतनु ऎंतह आचारवुळ्ळवनु इदन्ने व्यक्तपडिसि हेळुत्तारॆ. अ॰तह वैराग्यवन्नु हॊंदिरुवनॆंदु हेगॆ तिळियबहुदु ? आतन प्रवृत्तिगळावुवु? याव उपायदिंद कारणदिंद हीगॆ वैराग्यवुळ्ळवनागिरुत्तानॆ? ऎंबिवु प्रश्नॆगळु,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Is he associated with a particular behaviour which serves as a By what methods or means did he cross beyond the three Gunas?
+
+(21).
 </details>
 </details>
 </details>

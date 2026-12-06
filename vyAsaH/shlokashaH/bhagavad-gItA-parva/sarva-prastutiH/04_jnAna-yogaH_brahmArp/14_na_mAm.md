@@ -112,6 +112,16 @@ Bhagavan not being interested which is told implies that others (the created sel
 
 सश्वरनाद नन्न, कराणि- प्रवृत्तिगळु ; आदुदरिंद ओ अर्जुनने निन्न कण्मगळु निनगॆ लॆपवन्नुंटुमाडुव हागॆ नन्न कण्मगळल्लवु. नन्न कर्मगळादरो नमां तिन्नु ऎंदु हेळिदरु. इदर अभिप्रायवन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. देवमनुष्यादि वैचित्राणि-देव मनुष्य तिरज् स्थावररूप विचि त्रगळाद, तानि - अवुगळॆल्ला, नमत्रयुक्तानि - नन्न मूलकवादवुगळॆल्लवु. इदरिंद तानु आका हेगॆ ऎंबुदन्नु व्यक्तपडिसिदरु. इन्नु याव मूलक वादुवु ऎंदरॆ, सृज्यानां - करण कळेबर योगदिंद सृष्टि सल्पडुव क्षेत्रज्ञर, पुण्य पापरूपकविशेष प्रयुक्ता नीत्यर्थः - पुण्यपापरूपगळाद कविशेष मूलकवादवु ऎंब तात्पर्यवु, अतळि – आ कारणदिंद, प्रास्ता प्राप्त निवे केन - तारतम्यवे मॊदलादवन्नुळ्ळ ऎंदरॆ पुण्यपापरूप तारतम्यगळिगनुगुण वागि सुखदुःख विषमसृष्टि ऎंदु तिळिदु निष्कर्षिसुवदर मूलक, विचित्र सृष्टा देळि - आ विचित्रवाद सृष्टादिगळिगॆ, नाहंका - नानु कावल्लवु. हेगॆंदरॆ विचित्र सस्यादिगळु बॆळॆयलु, गॊब्बर, नीरु इरुव क्षेत्रवु सामान्यवागि कारण वागबहुदु. बेरॆ बेरॆ बीजगळु बेरॆ बेरॆ विचित्र ससोत्पत्तिगॆ हागॆ कारणवो हागॆंब भाववु. इल्लि प्रास्ता प्राप्त विवेकेन ऎंदु एकॆ हेळल्पट्टितॆंदरॆ पुण्य रूप प्राचीनकरविद्दरॆ असाधुवाद जन्मवू इल्लदिद्दरॆ इल्लवु; हीगॆ अन्वय व्यतिरेक मूलक निष्कर्षिसबहुदॆंब भावनॆयिंद हागॆ प्रयोगवु. तानु विचित्र सृष्टिगॆ कावल्लवॆन्नुवदक्कॆ इन्नॊंदु कारणवन्नु नमे कल्मफले स्पहा ऎंबुदरिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 Works do not cling to Me in Me there is no desire for the fruits of works, whoever makes Me out to be such, he is not bound by karma
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Since I have no cravings for fruits of actions, actions do not contaminate Me, He who knows Me thus is not bound by actions.
+</details>
 </details>
 
 यतश् च सृष्टाः क्षेत्रज्ञाः सृष्टि-लब्ध-करण-कलेवराः सृष्टि-लब्धं भोग्य-जातं फल-सङ्गादि-हेतु-स्व-कर्मानुगुणं भुञ्जते, सृष्ट्यादि-**कर्म-फले** च तेषाम् एव स्पृहेति **न मे स्पृहा।**
@@ -152,6 +162,13 @@ The created or embodied selves, who are endowed with bodies and organs at the ti
 यतत्त्व-याव कारणदिंद, सृष्टाः - सृष्टिसल्पट्ट, क्षेत्रज्ञाः-चेत नरु, सृष्टिलब्द करण कळेबरा - आ सृष्टियिंद हॊंदिद इंद्रिय शरीरगळन्नुळ्ळ वरागि, सृष्टिलब्धं भोग्यजातं - आ सृष्टियिंदलॆ प्राप्तवाद भोग्यवस्तुविन समूहवन्नु, फलसदि हेतु स्वकानुगणं-फलसज्जादिगळिगॆ कारणभूतवागि वुळ्ळ कानुगुणवागि, भुंजते अनुभविसुत्तारो, सृष्टा दिफलदल्लू कल्मफलदल्लि सह, तेषामेव हेति अवरुगळिगेने अशॆयु इरुवदरिंद, नमे स्पहा ननगॆ याव आशॆयू इरुवदिल्लवु. हीगॆ ऎरडु कारणगळिंदतानु अकरा ऎंदु हेळि कॊंडरु. (१) चेतनरिगॆ देहप्राप्तिगॆ तानु कारणनल्लवु; अवरुगळ पूरैसंचित करगळे ऎंदु हेळिदरु.(२)अवरुगळिगॆ अवर करानुगुणवागि देहप्राप्तियॊंदिगॆ लोकवन्नु सृष्टिसुवदरिंद अवरिगेने भोक्तवु. अदुदरिंद ननगॆ आगतक्क देनू इल्लवु ऎंदु तिळिसिदरु. तनगेनू प्रयोजनविल्लवादरॆ आ स्पष्टादि कर्मगळल्लि एतक्कॆ प्रवरनॆयु ? “प्रयोजनवनुद्दिश्य नमन्नोपि प्रवर्तते” प्रयोजनविल्लदॆ याव मंदबुद्धियुळ्ळवनु प्रवर्तिसुवदिल्लवु ऎंदल्लवे नम्म
 
 स्वप्रयोजनवेनो इल्लवु, परप्रयोजनक्कागि प्रवृत्तियु आग बहुदल्ला ऎंब अभिप्रायवु मुंदॆ व्यक्तपडिसल्पडुत्तदॆ. आ परप्रयोजनक्कागि माडुव प्रवृत्तियल्लियू कूड प्राणिहिंसकनिगॆ शिक्षॆयन्नू,प्राणि हितकरनिगॆ श्रेय सृन्नू हीगॆ पुण्यपापानुगुणवागि फलवन्नु नानु अनुग्रहिसुवदू, ननगागि अल्लवु; अनुग्रह निग्रहगळन्नु नानु स्वतंत्रिसि नन्न इष्ट बंदंतॆयू माडुवदिल्लवु. लोकदल्लि पापिगळु हीगॆ दुःखिसुत्तिरुवदु ननगॆ अभिमतवादुदु ऎंदू तिळिय बेड, इत्यादि अभिप्रायगळन्नॆल्ला मनस्सिनल्लिट्टु, नमे कल्मले ओहा ऎंदु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+These acts of differentiated creation etc do not cling to Me: that is, are not connected with Me The meaning is that the varieties in the forms of gods, men etc are not due to Me, but to the particular karmas, in the form of merit and demerit, of those who are created. Because of this, I am not the author of differentiated creation etc through discrimination of what has been acquired from what has not been acquired And because the created souls (ie, the souls in the state of creation) are endowed with organs and bodies by creation, and experience, in conformity with their own karmas arising from attachment to fruits and such other causes, all enjoyments made
+
+available by creation, therefore for them alone there is desire for the fruits of creation and other acts, and for the fruits of their karmas For Me, there is no (such) desire
 </details>
 </details>
 
@@ -307,6 +324,18 @@ Bhashya.
 
 वस्तु तां ऎंबुदरर्थवु, नीयते-हॊंदिसल्पडुत्तदॆ, इत्यर्थः - ऎंबदागि ई श्लोकगळर्थवु. प्रळयवादनंतर सृष्टियागुवाग कर्मवॆल्लियदु ? ऎंब शहा उ॰टादीतॆंदु भाविसि, आगलू कूड प्राचीनकर्मवित्तॆंदु तिळिसुवदक्कागि हागॆ प्रयोगवु; हिंदिन कल्पदल्ल ई चेतनरिगॆ स्कूलशरीरविद्दुदरिंद प्रळय दल्लि प्राचीन कर्मवु “ना भुक्तक्षीयते ककल्पकोटि शतैरपि” ऎंदु हेळिरुवहागॆ अनुभविसदॆ, इद्दे इत्तु.ई अभिप्रायवु शारीरक सूत्रवाद न का विभागादिति चॆन्न, अनादित्वा दुपपद्यते चापु सलभ्यतेच” (२-१-४५) रल्लि उपपादितवागिरुत्तदॆ. अविभागात् - “सदेव सोमैद मग आसीत् एक मेव” ऎंब श्रुतियल्लि एकत्ववन्नु अवधारण पूर्वक हेळिरुवदरिंद, जीवा त्मरे सृष्टिगॆ मॊदलु इल्लवादुदरि॰द, न करॆ - कर्मवू सृष्टिगॆ मॊदलु इल्लवु, इति चेत्- हीगॆ पूर्वपक्षतंदरॆ, न-सरियल्लवु, एकॆंदरॆ अनादित्यात्-क्षेत्रज्ञरू मत्तु अवरिगॆ सेरिद कर्मगळू सहअनादियागिरुवदरिंद, उपपद्यतेच - क्षेत्र जरू अवर कर्मगळू अनादियागिद्दरू कूड, अविभाग श्रुतियू नामरूप विभागविल्लवॆंबुदरिंद उपपन्नवे ऎंदरॆ समंजसवादुदे, क्षेत्रज्ञर अनादित्ववु उपलभ्यतेच - नित्य नित्यानां ऎंबिवे मॊदलाद श्रुतिगळिंद तोरिबरु तदॆ” ऎंबुदु ई सूत्रार्थवु. वस्तु वस्तु तां नीयते ऎंदरॆ ऒंदवस्थॆयन्नु बिट्टु इन्नॊंदु अवस्थॆयन्नु हॊंदुत्तदॆ ऎंब तात्पर्यवु. वस्तुवॆंबुवदु सृष्टिगॆ मॊदलु इरुव अवस्थॆयन्नु हेळुत्तदॆ, वस्तु तां ऎंबुदरिंद स्पष्ट नं तरावस्थॆयु सूचिसल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To the same effect says the author of the (Vedanta) Sütras "There is no partiality or mercilessness (in the Brahman) because it (1.e., creation) is dependent (for its inequalities on the karmas of the souls)" (II 134) So also the venerable Parisara (says) "He (te. the Brahman) is only the instrumental (or unimportant) cause of those to be created in the act of creation, in respect of which the principal causes are the various powers (te, karmas) belonging to those to be created Leaving aside the merely unimportant cause, it (ie., the thing to be created) does not required the help of any thing else (to get into the state of creation) A (created) thing reaches its appropriate condition (in creation), O (Maitreya, the) best of ascetics, through its own potentiality" (VP I 451-52) This Supreme Person is merely a (nominal) cause in respect of the creation of those who are to be created, that is, the souls in the bodies of gods etc The principal cause for the differentiation into gods etc is the forces 185 in the form of the previous harmas of the souls of those to be created Hence, leaving aside what is merely the unimportant cause, that is, leaving aside the Supreme Person as the maker of creation, the thing which is the knower of the body (ie, the soul) does not need anything else for differentiation into the conditions of gods etc For it ( e, the soul) is led to take the forms of gods etc by the force of the long-continuing karma with which it is associated Such is the purport 188
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord explains here as to how it is possible: Varied actions like creation- 'maam na limpanthi' means they do not bind Me - the distinctions in creation like men, god etc are not my handiwork but by good and evil karmas of created beings -I am not the author of varied creations when the acquired and inherent aspects are discriminated. Created embodied selves having bodies/organs in line with their own karmas emanating from attachment to fruits etc., 'experience all enjoyments in creation; and for them there is desire for the results of creation/ karmas, but no desire in Me for it'. There is concurrence on this view by Sutrakaara of Brahma Sutras and Bhgavaan Parashara (Vishnu Puraana). 2. 1. 34 of Br. Sutras says 'no partiality or cruelty...........; dependence on the Karmas of souls for inequality'. V. Puraana says 'The Lord is only the operative cause (i.e. He operates on the material's potentiality
+
+allowing for previous karmas of selves to be created); leaving aside the material cause........ a thing is led into the condition in which it is, O best of asceties, only by its own potentiality (1.4.51-2)'.
+</details>
 </details>
 
 एवम् उक्तेन प्रकारेण सृष्ट्यादेः कर्तारम् अप्य् अकर्तारं सृष्ट्यादि-कर्म-फल-सङ्ग-रहितं च **यो माम् अभिजानाति**, स कर्म-योगारम्भ-विरोधिभिः फल-सङ्गादि-हेतुभिः प्राचीन-**कर्मभिर् न सम्बध्यते** -- मुच्यत इत्य् अर्थः।
@@ -344,6 +373,20 @@ He who knows Me thus to be the agent of creation etc., and still a non-agent, i.
 
 मूलद ई ऎरडु श्लोकगळ ऒट्टु तात्पर्यवन्नु सण्ण हिसि हेळुत्तारॆ. एवमुक्त प्रकारेण - हीगॆ मेलॆ हेळिदरीतियल्लि ऎंदरॆ “चातुर्वण्य्र” मत्तु ई श्लोकगळल्लि हेळल्पट्ट हागॆ, स्पष्टादेः कारमसि - सत्येश्वरनाद नानु सृष्ण दिगळिगॆ कावागिद्दरू, अकारं - कृष्णादि वैचित्रगळिगॆ कावल्ल
 - वॆंदू मत्तू सृष्णादिकर फलसण्णरहितंच - सृष्टि स्थिति लयादि कर्मगळ फल दल्लि संबंधविल्लदवनन्नागियू, यो मा मभिजानाति- यारु नन्नन्नु तिळियु तारो, सः - अवनु, करयोगारंभविरोधिभिः - कर्मयोगारंभक्कॆ विरो धिगळाद, फलसादिहेतुभिः - फलदल्लि आशॆये मॊदलादवुगळिगॆ कारणगळाद प्राचीनक रभिः - प्राचीनकर्मगळिंद न संबद्धते ऎंदरॆ, मुच्यते इत्य
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who knows Me thus to be the maker of creation etc, and at the same time one who is not their maker, that is, one who is free from the desire for the fruits of creation and similar activities, such a person 18 not bound by, that 18, 18 freed from the ancient karmas which hinder the practice of karma-yoga and give rise to attachment to fruts etc Such is the meaning
+
+**Notes:**  
+185 The word Sakts' has for one of its meanings karma in V P (VI 7 61) (T C)  
+186 Under S B (II. 1 34) these verses from the V P are quoted There the Srutaprakaka explains that the Brahman is the unimportant cause in the sense that He is the general cause The particular causes for the inequalities in creation are the karmas of individual souls The analogy is given of water helping different seeds to grow into different plants
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These selves are 'led to take the forms of god, men, etc by the potentiality of their own old karma in which they are bound'. The one who understands Me thus to be the agent of creation etc and at the same time a non-agent having no desire for the results, he will not be tied by past karmas but liberated from them which impede the practice of Karma Yoga 'causing attachment to results' (14).
 </details>
 </details>
 </details>

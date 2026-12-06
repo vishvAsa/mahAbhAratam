@@ -62,6 +62,18 @@ title = "13 ओमित्येकाक्षरम् ब्रह्म"
 
 [[१२-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Thus concentrating and uttering the sacred syllable 'Om' which stands for Brahman, thinking of Me constantly, if one quits the body he is sure to reach the highest state.
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

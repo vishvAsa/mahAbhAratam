@@ -99,6 +99,20 @@ title = "57 चेतसा सर्वकर्माणि"
 
 चेतसा - बुद्धियिंद ऎंदरॆ आत्मनोवदीयत्व मन्नि याम्यत्व बुद्धा “मेदरां” ऎंबल्लि बुद्धा“मे (गी ७, ५) हेळिरुव हागॆ ननगॆ शरीरवागि ननगॆ शेषभूतनॆंदू, “मयिस मिदं प्रोतं” (गी७. ७) ऎंबल्लियू हेळिरुव हागॆ नन्निंद नियमिसल्पडतक्क द्दॆंब बुद्धियिंद, हीगॆ इल्लि हेळल्पट्टितु. इदक्कॆ हिंदॆ ३-३० नॆय श्लोकवन्नु उदाहरिसुत्तारॆ. “ मयि - नन्नल्लि, साणिकराणि - नीनु माडुव समस्त कर गळन्नू ऎंदरॆ शास्रोक्तवाद नित्यमित्तिक काव्य कल्मगळॆल्लवन्नू, संन्यस - समर्पिसि, फल करत्व संगगळिल्लद हागॆ नानु प्रीतनागुवनॆंब भावदिंद सम र्पिसि, ऎंतह बुद्धियिंद समर्पिसतक्कद्दु ऎंदरॆ अध्यात्मचेतसा - नानु ऎल्ला आत्मविगू आत्मा, सत्व चेतनवर्गक्कू नियामकनु, सत्वरिगू नानु शेषियु, ऎंब बुद्धियिंद सत्वकरगळन्नू माडतक्कद्दॆंब भाववु. हीगॆ सत्व कराणि - समस करगळन्नू सकर काणि - परमात्मनन्ने करावागुळ्ळवे विना नानु कावल्लवु, मत्तु साराध्यानि - भगवंतनन्ने आराध्यवागि उळ्ळवु ऎंदु तिळिदवनागि ऎंब भाववु. मयि सन्नस्य - आदुदरिंद समस्त प्रवृत्तिगू हिंदॆ “दैवंच् नात्र पंचमं”ऎंबल्लि हेळिरुव हागॆ नाने कारणवादुदरिंद हिंदॆ ३-३०रल्लि हेळिरुव हागॆनन्नल्ले समर्पिसि, मत्सर ऎंदरॆ अहमेव फलतया प्राप्य इत्यनुसंध
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+57 Making over all works to Me with your mind (absorbed in the self regarded as subservient to Me), holding Me to be the Supreme Being (and the supreme goal), and seeking a state of mind conducive to union (with Me), concentrate your mind on Me always
+
+"With your mind' means 'with a mind which regards the self as belonging to Me and as ruled by Me' For it has been stated "Making over all actions to Me, with a mind devoted to the self (III 30) Making over (thus) to Me all works along with the agent
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Surrendering all acts to Me by your mind, thinking Me as the goal, and resorting to Buddhi-Yoga, focus Your thought ever on Me.
+
+It is so because of this reason -
+</details>
 </details>
 
 **सर्वकर्माणि** स-कर्तृकाणि साराध्यानि **मयि सन्न्यस्य, मत्परः** अहम् एव फलतया प्राप्य इत्य् अनुसन्दधानः, कर्माणि कुर्वन्न् इमम् एव **बुद्धियोगम् उपाश्रित्य सततं मच्चित्तो भव।**
@@ -123,6 +137,24 @@ Surrendering all acts to Me along with agentship and the object of worship and r
 अनुष्ठिसुत्ता अवुगळन्नॆल्ला समर्पिसुत्ता बा, निनगॆ नन्नल्लि अनन्य भक्तियु लभिसुत्त दॆंदु हेळिदुदन्ने पुनः ईग ज्ञापकक्कॆ कॊडुत्तारॆ. चेतसा सत्व करगळन्नू नन्नल्लि समर्पिसिबिट्टरॆ, नन्नल्ले विश्वासवु हुट्टि मत्सर नागुत्तीयॆ; आग बुद्दि योगवु लभिसि नन्नल्ले अनन्य भक्तियू लभिसुत्तदॆयादुदरिंद, मच्चित्त सृततंभव ऎंबदागि परम हितोपदेशवु, अनन्य भक्तियु नन्नल्लि उंटागुवदु असाध्यवॆंब शण्मावन्नु त्यजिसि, नन्नल्ले मनस्सन्निडलु प्रयत्निसु ऎंदरॆ नन्नन्ने उपासिसु ऎंब भाववु.
 
 इल्लि ऒंदु पूरै पक्षवु उदिसबहुदु; एनॆंदरॆ उपासनॆगॆ ब्रह्मसूत्रदल्लि मख्यवागि अंगवागि हेळिरुवदु नित्य नैमित्ति कानुष्ठानगळू मत्तु “दैवमेवा परे” ऎंबल्लि हेळिरुव कानुष्ठानगळू, हीगिरुवाग सत्व करगळ विषयवेतक्कॆ? अप्रस्तुतवल्लवे ? कल्मशब्दक्कॆ शास्रोक्त कल्मवॆंदेनो अर्थमाडलायितु. अदरू सत्व करगळ विषयवु ईग हेळुत्तिरुव ब्रह्मविद्यॆगॆ अप्रस्तुतवल्लवे ? ऎंदरॆ अप्रस्तुतवल्लवु. प्रपन्ननादरू तनगॆ विहितवाद ऎल्ला इतिकर व्यतॆगळन्नू नडॆसले बेकु. अवुगळन्नु त्यागमाडिदरॆ नष्टनागुवनु. आदुदरिंदले परम भागवत राद कुचीलरु सश्वेश्वरनाद श्री कृष्णनन्नु होगि नोडबेकॆंब आशॆयु भाधिसु तिद्दरू, हॆंडति मक्कळ पोषणॆयु कष्टतरवागिरुवाग, अंतह दुर्दॆशॆयल्लि अवरन्नु बिट्टु होगुवदु तन्न कत्रव्यतॆगॆ कुंदकवादुदरिंद होगदे इद्दु, हॆंडतियु पतियन्नु करॆदु तानु हेगादरू माडुवॆनु, नीनु श्री कृष्णनल्लि होगि धनवन्नु प्रार्थिसि बा ऎंदु अनुमतियन्नु कॊट्टनंतर अवरुगळन्नु बिट्टु होगिरुत्तारॆ. हीगॆ संसारदल्लि अनेक विध इतिकव्यतॆगळुंटु. वृद्ध माता पितृगळन्नु नोडिकॊळ्ळबेकाद इतिकाव्यगळू, सतिसुतरु तुंबा खायिलॆ यल्लिद्दरॆ अवरिगॆ माडबेकाद औषध पथ्यादि इतिकर व्यगळू उंटु. इवु इतिकरव्यगळू गळन्नू त्यागमाडलु मार्गविल्लवु, हागॆये क्षत्रियनाद अर्जुननिगॆ नित्य नैमित्तिकगळु हेगॆ अवश्यकवो हागॆये शिष्ट परिपालनॆयू दुष्ट निग्रहवू इति करव्यतॆगळल्लि सेरिद विहित करगळु, इवुगळन्नु त्यागमाडलु साध्यविल्लवु. त्यागमाडिदरॆ अनिष्ट प्राप्ति तप्पदु. इदन्ने मुंदिन ५८नॆय श्लोकदल्लि “अथचेत्रमहंकारान्न शोसि विनंक्षसि नीनु नानु हेळिद हागॆ केळि, निन्न विहितकरवन्नु माडदॆ होदरॆ नाश हॊंदुत्तीयॆ ऎंदु हेळबेकादुदु आवश्यकवादुदरिंद सत्व काणि ऎंब प्रयोगवु. इतर इतिकर व्यता रूपकरगळन्नु बिडलु निनगॆ अधिकारविल्लवु. हागॆ बिट्टरॆ निनगॆ नाशवु कादिरुत्तदॆंब भाववु. इदे मुंदिन श्लोकदल्लि भोधितवु. ॥ ५७ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+only this state of
+
+(thereof) and the objects of worship (therein), holding Me to be the Supreme Being, that 18, constantly thinking that I alone am to be attained as the goal, doing works and seeking mind which is conducive to union (with Me) mind on Me always
+
+concentrate your
+
+**Notes:**  
+924 Sri Sankara reads apartya ' in the place of Sri Ramanuja's upå ritya 925 The expression, 'buddha-yoga', here recalls the attitudes peculiar to the seeker of salvation, in regard to agency of works, their fruits, etc (TC)  
+926. See Note 88. As this is not meant to be a curse, it is pointed out that the stress is on the value of the Lord's teaching (TC).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+́chethasaa' meaning that considering that the self belongs to Me, and surrenders all acts to Me along with 'agentship'/object of worship, with Me as the goal; performing all acts and 'resorting to Buddhi Yoga' (mental - disposition of one seeking release w.r.t. agency / fruits etc), constantly fix your mind on Me (57).
 </details>
 </details>
 

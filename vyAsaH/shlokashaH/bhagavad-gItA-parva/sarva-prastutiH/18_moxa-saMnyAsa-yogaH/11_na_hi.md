@@ -69,6 +69,16 @@ Explaing further what was told as नियतस्य तु संन्य�
 
 भाष्यार्थवु-हिंदॆ नियतस्यतु सन्मासो कणो नोप पद्यते ” (गी, १८, ७) ऎंबल्लि प्रतिपादितवाद कल्मवन्न नुग्गिसि कर त्वममता फल त्यागदॊंदिगॆ माडुव सात्विकत्यागवे, त्यागशब्दक्कॆ समंजसवाद शास्त्रा र्थवॆंदु हेळिदुदे, सिद्दानिसि ई श्लोकदल्लि हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 For it is not possible for one who is embodied to give up works altogether But he who has renounced the fruits of works, is said to have renounced
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord explains further-
+</details>
 </details>
 
 **न हि देहभृता** ध्रियमाण-शरीरेण  
@@ -100,6 +110,11 @@ It is impossible for one who has a body and has to nourish it. 'to abandon actio
 
 देहभूता ऎंदरॆ द्रियमाण शरीरेण धरिसल्पट्ट शरीरवुळ्ळवनिंद, इल्लि देहभूता ऎंबुदरिंद सत्व प्राणिवर्गवु हेळल्पडलिल्लवु सामान्यवागि तिरगादिगळू बोधितवादरू प्रकरणवु श्रेयःप्राप्तिगागि यत्निसलु योग्यतॆ इरुव मनुष्यरू देवतादिगळू अधिकारिगळागि, अदरल्लू इल्लि मोक्षार्थियागिरुव
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+means renouncing 1. sense of agency 2. attaclument to
+</details>
 </details>
 
 देह-धारणार्थानाम् अशन-पानादीनां तद्-अनुबन्धिनां च कर्मणाम् अवर्जनीयत्वात्  
@@ -126,6 +141,11 @@ for eating, drinking etc., reired for nourshing the body and other acts connecte
 
 तदर्थं च महायज्ञाद्यनुष्ठानम् अवर्जनीयम् – And for that purpose performance of mahayajna and others also cannot be avoided.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For it is not possible for one who is embodied, that is, one who is maintaining a body,868 to give up works altogether, because of eating. drinking and such other acts required for sustaining the body and others connected therewith being unavoidable And for their sake the performance of the (five) great sacrifices and such other religious rites is also unavoidable He who has renounced the fruits in regard to the (five) great sacrifices and such other works, he alone is described to be one who has renounced in passages of the sastras like the follow ing "Solely through renunciation do some attain immortality" (M När X 5)
 </details>
 </details>
 
@@ -162,6 +182,11 @@ Sloka
 
 शक्यं ; देहधारणार्थानामशन पानादीनां तदनुबंधिनांच करणा मवर्जनीयात् ; तदर्थं च महा यज्ञाद्यनु स्नान मवर्जनीयव, यस्तु तेषु महायज्ञादिकरसु फलत्यागी स एव (१) * त्यागे नैके अमृतत्व मानशुः ” इत्यादि मनुष्यन विषयवागिरुवदरिंद, देहळ्ळता शब्ददिंद अंतह अधिकारिये हेळ ल्पट्टनॆंदु भाविसतक्कद्दु. हीगॆ शरीरवन्नु धरिसिरुववनिंद, कराणि, करगळन्नु, अशेषतः-स्वरूपतः संपूर्णवागि, त्यकुं-बिडलु, नहिशक्यं.साध्यविल्लवष्टे देहसंबंधवु यावाग उंटायितो आग ऒडनॆ देहसंबंध व्यापारगळू, अदक्कागि द्रव्यार्जनादिगळू, इवॆल्लवू तप्पिद्दल्लवॆंब भाववन्नु सूचिसुवद क्कागिये देहवृता ऎंब प्रयोगवु. इल्लि संसारियाद चेतननिगॆ आवश्यक वाद प्रवृत्ति धरगळु मोक्षक्कॆ हेतुवल्लवादुदरिंद हिंदिन श्लोकदल्लि अकुशलं करवॆंदु हेळि अंतह बंधकगळाद प्रवृत्ति धम्मगळन्नु अनुष्ठ सिदरू अवुगळल्लि लिप्तनागदॆ अवुगळन्नु द्वेषिसदॆ फल ममतॆ कर्त्वगळन्नु त्याग माडुवनु, आदुदरिंदले नद्वेषि ऎंदु हिंदिन श्लोकदल्लि हेळ ल्पट्टितु. इल्लि “ यत्करोषियदासि ” ऎंब श्लोकवु अन संधेयवु. अवुगळन्नु “ मदक्षणं ” वागि अनुष्टिसुवनु ऎंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But to those who have not renounced, three-fold is the fruit of work that accrues after death; undesirable, desirable and mixed, and to those who have renounced none whatsoever.
+</details>
 </details>
 
 फल-त्यागीति प्रदर्शनार्थः;  
@@ -194,6 +219,16 @@ Renunciation of fruits of actions is illustrative; it implies much more. It impl
 
 शास्त्रवु त्यागीत्यभिधीयते ; फलत्यागीति प्रदर्शनार्थः, फल कत्व कर सङ्खानां त्यागीति, (२) “ त्रिविध स्पंप्रकीर्तितः इति प्रक्रमात्
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The reference to one who renounces the fruits of works is illus trative It must be taken to refer to one who has renounced the fruits, agency and attachment to works, as the discussion of the topic has been begun with the statement, "(Tyaga) has been described to be of three kinds" (XVIII 4)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Dehabrathaa' means one who has a body and has to nourish it, cannot give up action entirely- eating, drinking being unavoidable. Likewise five great sacrifices are inevitable- the one who has given up the fruits of these is said to have 'renounced' as stated in Mahanaraayanopanishad (8.14) 'only through Thyaaga do some obtain Immortality'. 'Phalathyaagi being illustrative, implies giving up fruits/agency/attachment to works as in text 18.4: 'Thyaaga is declared to be of three kinds':
+</details>
 </details>
 
 ननु कर्माण्य् अग्निहोत्र-दर्श-पूर्णमास-ज्योतिष्टोमादीनि महायज्ञादीनि च  
@@ -214,6 +249,25 @@ This statement may be estioned in the following manner: 'Agnihotra, the full moo
 
 ऎंबिवे मॊदलाद श्रुतिवाक्यगळल्लि त्यागीत्यभिधीयते-सरियाद प्राज्ञनाद त्यागी ऎंबदागि हेळल्पट्टिरुत्तदॆ. त्यागेनैके अमृतत्वमानशु-ई पूरा ऋक् यावु दॆंदरॆ “ नकरणा नप्रजया धनेन त्यागेनैकेअमृतत्व मानशुः परेण नाकं निंतं गुहायां विभ्राजते यद्यतॆये विशंति" ऎंबुदु. यत् अमृतत्वं यतये विशंति-याव परमपदवन्नु यतिगळु प्रवेशिसुवरो, यत्-याव परम पदवु, परेण नाकं निहितं गुहा यां विभ्राजते-स्वर्गलोकक्कू मेलॆ इरुवदागि निरतिशयवागि विराजिसु इदो, तत् अमृतत्वं अंतह परमपदप्राप्तियन्नु नकरणा नप्रज या नधनेन आनशुःयज्ञ दानादि करगळिंद हॊंदुवदिल्लवु. पितृ ऋण मोचकवाद प्रजॆयिंदलागलि धनदिंदलागलि हॊंदुवदिल्लवु ; इन्नु एतरिंद ऎंदरॆ “ सन्मासस्वाग इत्युक्तशरणागतिरित्यपि' ऎंदु हेळिरुव हागॆ भगव चरणारविंदवन्ने उपायवन्नागि वरिसुव लक्षणवुळ्ळ सत्व विहित करगळ कत्व ममताफल त्यागदिंद कूडिद उपासनदिंदले कॆलवरु आ परमपद प्राप्तियन्नु हॊंदुत्तारॆ” ऎंदु मुंदॆ हेळल्पडुत्तदॆ - फलत्यागीति
 - प्रदर्शनाथः फलत्यागी ऎंब शब्द प्रयोगवु प्रदर्शनार्थउळ्ळदु ऎंदरॆ उप लक्षणार्थवुळ्ळदु ; हागादरॆ इन्नु यावुदन्नु बोधिसुत्तदॆंदरॆ ? हिंदॆ हेळिरुवदन्नु उदाहरिसि ज्ञापकवन्नु कॊडुत्तारॆ. फलकर करसजा नां-फलकरत्व मत्तु करदल्लि ममतॆ इवुगळ, त्यागीतु-त्याग माडिदव नॆंबर्थवु. हीगॆ अर्थवन्नु माडलु निमगॆ साधनवेनु ? ऎंदरॆ “ त्रिविध संप्रकीतः ''-कर त्यागवु ई मेलॆ हेळिद मूरन्नू ऒळगॊंडिरुवदॆंदु हिंदॆये चॆन्नागि उपदेशिसल्पट्टिरुत्तदॆ; इति प्रक्रमात्-ऎंदु आरंभदल्लि हेळल्पट्टिरुवदरिंद, फलत्यागी ऎंबुदु मूरन्नू त्यागमाडिदवनन्ने बोधि सुत्तदॆंब तात्परवु. ऎल्लि आरंभदल्लि हेळल्पट्टिदॆ ? ऎंदरॆ हिंदॆ आरंभदल्ले ४नॆय श्लोकदल्ले हेळल्पट्टिरुत्तदॆ. मत्तु इन्नू हिंदॆयू (गी, ३, ३०) * मयि सराणि कल्याणि सस्याध्यात्म चेतसा । निराशी र्निम्र भूत्वा युद्यस्व विगतज्वरः" ऎंबल्ल, ** मासंग फलहेतुर्भः'' इत्यादनेक स्थळगळल्लि हेळल्पट्टिवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It may, however, be argued that the agnihotra, the full moon and new moon sacrifices the jyotiatoma and such other works, as also the (five) great sacrifices and similar rites are enjoined by the sastras, only on account of their being connected with fruits like Sargo Indeed. even the mandate un regard to the daily and occasional rites is laid down on account of their being connected with fruits, as in the follow- ing and similar passages "The world of Prajapatis (like Bhrgu) is attained by householders" (VP I 6 37) 85% Therefore, in the per- formance of works which are made out only as having the nature of being the means for their fruits, connection with aggreable and dis- agreeable fruits is unavoidable even to one who does not desire the
+
+fruits, just as in the case of sowing the seed and such other (worklly) activities Therefore, (it is concluded that) works should not be per- formed by one aspiring for final release, on account of their having fruits opposed to final release
+
+He (Sri Krsna) replies to such arguments
+
+**Notes:**  
+858 Sri Sankara interpretadeha-bart' as one who confounds the body with the self and argues that the wise seer can give up all karmas without exception  
+859. This verse is quoted from a context where the various worlds attained by those who discharge well the duties suited to their castes and orders of life are detailed In 8 B, under III 4 19, some verses of this passage are quoted to show that "those who are devoid of devotion to the Brahman and merely perform their duties according to the stages of life attain auspicious worlds, while among these one who is devoted to the Brahman becomes the enjoyer of inmortality." Verse 12]  
+860. According to Sri Sankara, birth as a god, as an animal or in hell, and as a human being constitute respectively the desirable, undesirable and mixed fruits of works.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One could question here: Agnihotra, new moon/full moon sacrifices, Jyothishtoma, five great sacrifices are 'enjoined' by shaastras for attaining heaven etc., hence, they are not purposeless. Vishnu Puraana (1-6-39) declares householders attain Prajaapathis's world'. Since performance of such actions are to be seen as 'a means' for inevitable. It might, therefore, mean that an aspirant for release should respective results, the impending agreeable/disagreeable results are not perform actions as the results are incompatible for release'- The Lord answers objections such as these (11).
 </details>
 </details>
 </details>

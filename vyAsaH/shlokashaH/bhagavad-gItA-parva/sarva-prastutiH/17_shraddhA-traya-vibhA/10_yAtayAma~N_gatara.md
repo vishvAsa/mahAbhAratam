@@ -87,6 +87,18 @@ foods can be stored longer while cooked rice does not stay. याम means श�
 When that is lost, it loses all quality is the meaning.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 That food which 18 not fresh, which has lost its taste, 18 putrid and stale, which is of the leavings and unholy, 18 dear to one characterised by the tamoguna
+
+Yatayumam' (which has been rendered as 'not fresh and which literally means 'that which bas stood over for three hours') means that which has been kept for a long time 25 That which
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The food which is stale insipid putrid, decomposed , remnant from others unclean is dear to taamasic man.
+</details>
 </details>
 
 **गतरसं** त्यक्त-स्वाभाविक-रसम्;
@@ -110,6 +122,11 @@ Tasteless (Gatarasam) means that which has lost its natural taste.
 
 गतरसं – त्यक्त-स्वाभाविक-रसम्, - Here also the meaning is food items which have lost their essence, or natural taste. Even liquid or solid items, depending on the kind of cooking do not lose all kinds of taste and hence what is the essential taste of that particular item, that is meant and explained त्यक्त-स्वाभाविक-रसम्. पूति - दुर्गन्धोपेतम्, - A bad quality of food to be rejected and well known from shastra and in the world also is meant here.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+has lost its taste is that which has given up its natural taste
 </details>
 </details>
 
@@ -174,6 +191,11 @@ There is a very detailed explanation for उच्छिष्टं - गुर
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उच्छिष्टं गुर्वादिभो - नैषां भुक्त शिष्टम्, अमेध्य र्ह॰, अयज्ञशिष्टमित्यर्थ8; एवं विधं, तमोमयं भोजनं तामस प्रियं भवति, भुज्यत इत्याहार एव भोजनम् ; पुनश्चतमसोवर्ध नम्, अतो हितैषिभिस्सत्व निवृद्धिये सात्विकाहार एव सेव्यः ॥ १० ॥ कालगळन्नु अतिक्रमिसि दुष्टवागि परिणमिसुव कालवन्नु बोधिसुत्तदॆ, दिनगळु इट्टु कॆट्टु होगिरुव धान्यादिगळू हण्णु मॊदलादवू, इदक्कॆ निदर्शन वागि हेळबहुदु ; गतरसं-अदर स्वभाववाद रसवु होगिरुवुदु यावुदो अदु. इल्लियू क्लिप्त कालदल्लि उपयोगिसदॆ अदर स्वाभाविक रसहोगि ऒणगि होगियो अथवा बेरॆ रसवु उंटागिरुवदो आदुदरिंद त्यक्त स्वाभाविक रसं ऎंब व्याख्यानवु, बिट्टु होद तन्न स्वाभाविकरसवुळ्ळदु यावुदो अदु, पूति ऎंदरॆ दुर्ग॰धोपेतं ईरुळ्ळि, बॆळ्ळुळ्ळि, मूलंगि, कोसु, नवक्कोसु मॊदलाद दुर्गंधगळिंद कूडिदुदु यावुदो, परुषितम् ऎंदरॆ कालाति पत्ता रसान्तरापन्नं- कालवु अतिक्रमिसिदुदरिंद बेरॆ दुष्टवाद अथवा असह्यवाद, अथवा अनारोग्यवाद रसवन्नु हॊंदिरुवदु यावुदो, यात याम शब्ददिंद पुनरुक्तियुंटागलिल्लवे ऎंदरॆ यातयाव शब्ददिंद अपक पदार्थगळ कालातिक्रमदिंदुंटाद दोषवु हेळल्पट्टितॆंदू, इल्लि परुषित शब्ददिंद पक्षपदार्थगळु हळसिहोगिरुवदरिंदुंटाद दोषवु हेळल्पट्टि तॆंदू, गतरसं ऎंबुदरिंद अदर स्वाभाविक रसवु नाशवागुवदरिंदुंटाद दोषवु हेळल्पट्टि तॆंदू भाविसबहुदु; परुषितशब्ददिंद हळसिद अन्न सारु कायिपल्य मॊदलादवु हेळल्पट्टवॆंदु भाविसबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Putr
 </details>
 </details>
 
@@ -315,6 +337,11 @@ Sloka
 
 चत्वय्यनिवेदितं e. no दल्लि अन्न शेषः किं क्रियतां ऎंब प्रश्नॆगॆ, इष्टॆत्सहभुज्य तां ऎंदु निमंत्रिताधिकारिगळ उत्तरानुगुणवागि भांडशेषवॆंदु इट्टु कॊंडु, इवु गळल्लद मिक्क उच्छिष्टगळु दुष्टवादवॆंदु भाविसबहुदु. भांडशेषरूपद उच्छिष्टवू याव याव संदर्भगळल्लि दोषावहवॆंबुदक्कॆ स्मृतिरत्नाकरद अभोज्यान्मानि ऎंब प्रकरणदल्लि परांबरिसबहुदु. प्रमाददिंद इतरर उचि इवु प्राप्तवादरॆ विशेष प्रायश्चित्तवु हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(rendered as 'putrid') means having a bad smell What is stale Is that which has attamed a different taste through the passage of time What is of the leavings is that which has been left after eating by those who are other than preceptors and similar persons
+</details>
 </details>
 
 **अमेध्यम्** अयज्ञार्हम्; अयज्ञ-शिष्टम् इत्य् अर्थः।
@@ -354,6 +381,16 @@ That means that which is impure due to not being offered to Bhagavan.
 यात याव-यावुवु कळॆदुहोदुदागिरुवदु यावुदो, आदुदरिंद चिरकाला वस्थितं ऎंब व्याख्यानवु ; बहुदिनगळिट्टु बिट्टु कॆट्टु होगिरुव आहारव इदरिंद हेळल्पट्टितु.
 
 अमेध्यम् मेध्यवॆंदरॆ यज्ञहविस्सागलु योग्यवागि यज्ञशिष्टवादुदु ऎंदु तिळिसुवद क्कागि अयज्ञशिष्ट मित्यर्थ- यज्ञशिष्टवल्लदुदु. श्री शंकराचाररु आय ज्ञार्ह' ऎंदु व्याख्यान माडिरुत्तारॆ. यावाग यज्ञक्कॆ अर्हवल्लवो, आग यज्ञशिष्टवागलू आर्हतॆयिल्लवॆंदू हेळिदंतॆयायितु ; भगवन्निवेदित ऎल्लदुदु ऎंबल्लि अमेध्य शब्दक्कॆ तात्परवु. ई संदर्भदल्लि ई भागवत श्लोकवु अनुसंधेयवु. भगवन्नि वेदितवल्लदुदु विषवॆंदु हेळल्पट्टिरुत्तदॆ. गृहं स्मशानं तवबिंबवर्जितं कथा विहीनाश्वगिरवारुत । श्वपञ्च वो दास्यविनाकृतंववुः वदन्ति चत्व निवेदितं विषम ” निन्न आराध्य दिव्य मंगळ विग्रह विल्लदिरुव मनॆयु स्मशान समनवु, निन्न अत्याद्भुत दिव्य चेष्टितगळ कथॆगळिल्लदिरुव मातु नरिय कूगिगॆ समानवु, निनगॆ कैंकय्यगळन्नॆ स गद शरीरवु नायिय शवक्कॆ समानवु, निनगॆ निवेदनॆ माडद आहारवु विष समानवु ऎंबुदु ई श्लोक तात्परवु. आदुदरिंद आहारवु मेध्यवागि पावनत्ववन्नु हॊंदबेकादरॆ, भगवन्निवेदितवागिरबेकु ; आदुदरिंद सात्यत शास्त्रगळल्लि नानिवेद्य हरेः कित्समाशीयात्तु पावनवॆ ” ऎंदु विधिसल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+HS That which is unholy is that which is unfit for sacrifice The meaning is that it does not form the remams of a sacrifice
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Food characterised as stale (having been kept for a longtime), tasteless (lost its natural freshness), putrid (emiting foul smell), decayed (rancid), remnant (left as refuse after some, other than gurus, have partaken), unclean (unfit as offering for sacrifice or worship), gives rise to increases taamasic Guna.
 </details>
 </details>
 
@@ -434,6 +471,13 @@ Here Swamy Deshikan makes an observation – for saatvika and raajasa foods the 
 
 अदु पुनश्च-मॊदले तामसि यागिरुववनिगॆ पुनः, तमसोवर्धन-तमोगुणाभिवृद्धिगॆ कारणवागु इदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Food of this kind which is full of the quality of tamas, is dear to one characterised by the tamaguna That which is eaten, namely, food alone is "bhojanarh' And it promotes the (further) growth of tamas Therefore, only food characterised by the sattva, should be eaten by those who wish for their welfare in order that there may be increase of the sattva-guna (in them)
+
+farfadiant farforgot a souer I
+</details>
 </details>
 
 अतो हितैषिभिः सत्त्व-वृद्धये सात्त्विकाहार एव सेव्यः।
@@ -461,6 +505,17 @@ Hence, those persons who care for their own welfare by the growth of Sattva, sho
 प्राप्तिगागि सात्विकाहार एव सेव्यः-सात्विकाहारवे सेविसलु योग्यवा दुदु, राजस तामसाहारगळु निंद्यवु. हिंदॆये श्रुतियु उदाहरिसल्पट्टु आहार शुद्धियल्लि, सत्त सुद्दियू, सत्वशुद्दियिंद ध्रुवास्त्रुतियुंटागुत्तदॆंदू हेळल्पट्टितु. सात्विकाहार सेवनॆयिल्लदवनिगॆ मोक्ष प्राप्तिगॆ अवकाशविल्ल वॆंदू हेळिदंतायितु. ओ अर्जुनने निनगॆ मोक्षवन्नु हॊंदबेकु ऎंदु परम पुरुषार्थदल्लि अभिलाषॆयिद्दरॆ नीनु परमहितवन्नु अवलंबिसतक्कद्दु; अदु सिद्दिसुवदक्कागि सात्विकाहारवन्ने सेविसतक्कद्दे विना राजस तामसा हारगळन्नु कण्णॆत्ति कूड नोडतक्कद्दल्लवॆंबुदु मुख्य तात्सरवु.
 
 अन. हिंदॆ श्रद्धा, आहारगळू सह मूरु विधगळॆंदु हेळि, श्रद्धॆय आहारवू सह सात्विकवागिये इरतक्कद्दॆंदु उपदेशिसिदरु. मुंदॆ यज्ञवू हागॆये मूरु विधवॆंदु मुंदिन मूरु श्लोकगळिंद हेळि, मोक्षार्थिगॆ यज्ञवु सात्विकवागिये इरतक्कद्दॆंदु बोधिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+826. The others include the father, the elder brother, and the husband in the case of the wife. According to the southern school, devotees of God are also to be included This view is attacked in a long note by the TC
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who bother about their well-being should have saathvic bhojana (food) (10).
 </details>
 </details>
 </details>

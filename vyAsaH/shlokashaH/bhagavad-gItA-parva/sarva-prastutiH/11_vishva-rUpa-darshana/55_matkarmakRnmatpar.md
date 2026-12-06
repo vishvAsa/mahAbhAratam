@@ -72,6 +72,16 @@ ME.
 
 गुणवागि वर्तिसुवदु आवश्यकवॆंदु सूचिसुवदक्कागि आवर्तियु, इष्टु मात्रवे अल्लवु. आवर्तिगॆ इन्नॊंदु मुख्य कारणवू उंटु ; एनॆंदरॆ ई उपायानु ष्ठानदल्लि विशेष प्रीतियू, भक्ति विवृद्धियू उंटागबेकादरॆ, श्रीयःपतिय माहात्मियु निरतिशय कल्याण गुणगणयोगदिंदलू विविध विचित्र विभूति द्वयगळिंदलू अपारवादुदू अत्यद्भुतवादुदू ऎंब प्राज्ञतॆयिंद सेरिरबे कॆंदु हेळि, परमहितवाद उपायानुष्ठानवन्नु इन्नॊंदु सल अनुवादमाडि हेळिदरॆंदु भाविसतक्कद्दु. इदे गीतॆय सारभूतवाद हितोपदेशवादुद रिंद इन्नॊंदु सल १८ नॆय अध्यायद ६४, ६५ रल्लि ज्ञापिसि, ई हितोपदेशवु “सत्वगुह्यतम” ऎंदु कॊंडाडिरुत्तारॆ. इल्लि हेळल्पट्ट उपदेशवु लघ पायवाद भरन्यासक्कू अन्वयिसुत्तदॆ. आवाग भक्ति शब्दक्कॆ उपासनवॆंब अर्थवल्लवु, विशेष प्रीति ऎंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who does work for Me, who holds Me to be supreme who 28 devoted to Me who is free from attachment and who is devoid of hatred in relation to all beings he 0 Arjuna (Pandava) attame Me 581
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** whosoever performs all his duties for My sake makes Me the supreme goal, is devoted to Me free from attachment, and is free from malice towards all beings reaches Me, O Arjuna.
+</details>
 </details>
 
 वेदाध्ययनादीनि सर्वाणि कर्माणि मद्-आराधन-रूपाणीति यः करोति, स **मत्कर्मकृत्।**
@@ -154,6 +164,18 @@ He who is 'devoted to me,' i.e., is greatly devoted to me and hence unable to su
 
 अत्यर्थ मत्नियन - भक्तनादवनु इष्टॆंदु हेळलु साध्यवल्लदष्टु नन्नन्नु प्रीतिसुवनादुदरिंद, मर्तनस्तुति ध्यानार्चन प्रणामादिभिर्विना - नन्न दिव्य चेष्टितगळन्नु गानदॊंदिगॆ हाडुवदु, नन्न महात्मगळन्नु स्तोत्रगळ मूलक कॊंडाडुवुदु, ध्यान - परमैकांतिकनागि गुण विभवैश्वरादिगळिंद युक्तवाद नन्न दिव्यमण्णळ विग्रहवन्नु ध्यानिसुवदु, नन्न दिव्य मच्चळ विग्रहक्कॆ षोडशोपचारगळन्नॆसगुवदु, नमस्करिसुवदु, इवे मॊदलादवुगळिल्लदॆ, आत्मधारणं - शरीरधारणॆयन्नु, अलभमानः - हॊंदद वनागि मदेक प्रयोजनतया - नाने मुख्य प्रयोजनवॆंब भावनॆयिंद, यः - याव भक्तियोग निष्ठनु, सततं - यावागलू, ऐहिकगळल्लि आतनु प्रव रिसुवनल्लवादुदरिंद सततं ऎंदु हेळल्पट्टितु ; देहधारणॆगॆ अन्नपानादिगळु हेगॆ अत्यावश्यकवो, अवुगळिल्लदिद्दरॆ आत्मधारणॆयु हेगॆ असाध्यवो, हागॆ नन्न कीर्तन स्तोत्र ध्यानार्चनादिगळिल्लदिद्दरॆ आतनु जीविसलेलारनु, हागॆ पर मात्मनल्ले यावागलू सक्तवाद मनस्सुळ्ळवनॆंब तात्परवु ; सः - अंतवने मद्भक्त - नन्न प्रिय भक्तनु. सण्णवर्जितः - हीगॆ सदा परमात्मनल्ले सक्त वाद मनस्सुळ्ळवनादुदरिंद तद्व तिरिकवादवुगळल्लि सण्णवर्जितनु ऎंदु हेळुत्तारॆ. हीगॆ हेळिदुदरंद अंतह कीरनस्तोत्रार्चनादिगळु दॊरॆयुव भागवत गोष्टिगळ मत्तु ई विषयदल्लि उपदेशादिगळु दॊरॆयुव आचार देशि करुगळ सङ्गवु निराकरिसल्पडलिल्लवु ; इंतह सण्णवु परमोपादेयवॆंदु भाविसतक्कद्दु. मदेकप्रिय तेनेतरसण्ण मसहमानः - नानॊब्बने आतनिगॆ प्रिय वस्तुवादुदरिंद इतरवादवुगळ सण्णवन्नु सहिसलारदवनु ; इल्लि इतर सण्ण वॆंबुदरिंद ऐहिक सुखभोगादिगळिगॆ बेकाद शब्दादि विषयगळ सण्णवु दूषिसल्पट्टितु ; निर्वैरस्सर्वभूतेषु ऎंबुदर तात्परवेनॆंदरॆ, मत्स शेष वियोगैक सुखदुःख स्वभावत्वात् - नन्नॊंदिगॆ मत्तु नन्न संबंध वाद कीरनादिगळॊंदिगॆ सेरिरुविकॆये सुखवॆंबदागियू, नन्नॊ॰दिगू नन्न संबंधवादवुगळॊंदिगू अगलिरुविकॆय दुःखवॆंबदागियू भाविसुवदरिंद,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who carries out all works like the study of the Vedas as forms of worshipping Me- he is one who does work for Me He who holds Me to be suprenie is one to whom I alone am the supreme object of all undertakings He who by being extremely devoted to Me is unable to obtam sustenance for himself without reciting My names praising Me, meditating on Me, worshipping Me, prostrating (hmself) before Me and (doing) other similar actions and who does them cons- tantly holding Me as the sole objective (he) is My devotee He who is free from attachment is one who on account of Myself only being dear to him, is unable to endure attachment to any other object He who is devoid of hatred in relation to all beingstone who on account of there being no cause for hatred in all bengs is devoid of hatred in relation to them, because his nature is such as to have pleasure on pam solely by reason of umon with or separation from Me, because he thinks of his own sufferings as caused by his trans- gressions and because he looks on all beings as subject to the Supreme
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord characterises the devotees thus:
+
+The one who performs acts like study of Vedas as a form of araadhana (a mode of worship is "mathkarmakrith"; for one who has Me, for all his activities, as the highest end is 'mathparamaha ; the one who is deeply devoted to Me - chanting My names, singing My phraises, meditating on Me, does 'archana' to Me, saluting Me and without these he cannot sustain himself, and considers Me as
+</details>
 </details>
 
 **सङ्ग-वर्जितः** -- मद्-एक-प्रियत्वेनेतर-सङ्गम् असहमानः।
@@ -183,6 +205,11 @@ He is 'free from attachments,' as he is attached to me alone, and is therefore u
 नाहं वेदैः ऎंबुदरिंद अदु मोक्षप्राप्तिगॆ साक्षात्तागि उपायवल्लवॆंदु हेळिदरॆ, आदर आवश्यकतॆये इल्लवॆंदु हेळ ल्पट्टितॆंदु भाविसतक्कद्दल्लवॆंदु तिळिसुवदक्कागि, “वेदानुवचनेन ब्राह्मणा विविदिषंति यज्ञन दानेन तपसाऽनाशकेन” ऎंब श्रुत्यर्थद उपब्रह्मण वन्नु माडिरुत्तारॆंदु तिळियतक्कद्दु.
 
 भावनॆये इल्लि युक्तवादुदु. अज्ञानुज्ञा कर्मगळॆल्ला आतनिगॆ कैर्यगळॆंब भावनॆयिरतक्कद्देनो युक्तवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+any one
 </details>
 </details>
 
@@ -231,6 +258,20 @@ He who is without hatred towards any being, is one who fulfils all the following
 वधॆगागि अनुज्ञॆयन्नु दयपालिसु ऎंदु आंजनेयनु हेळलु ; अदक्कॆ सीतॆयु धरसंहितवाद मातन्नु हेळुत्ताळॆ. “राज संश्रय वश्यानां कुर॰ती नां पराज्ञया । विधेयानांच दासीनां कःकु द्वानरोत्तम । भाग्य वैषम्य योगेन पुरादुश्चरितेनच । मतत्राप्यते सत्वं स्वकृतं ह्यु पभुज्यते” “राजनन्नाश्रयिसिरुवदरिंद इवरु आतनिगॆ विधेयरु, हीगॆ पराज्ञया इतरर आज्ञॆगॆ ऒळगागि, इन्नॊंदर्थवु, सर्वॆश्वरन आज्ञॆगॆ ऒळपट्ट वरागि, तॊंदरॆ माडुववर विषयदल्लि, यावनागलि प्राज्ञनादवनु कोपिसु वनेनैय्या ? भाग्य वैषम्यदिंद हिंदॆ दुष्कृतवन्नु माडिदुदरिंद ननगॆ ई तॊंदरॆयल्ला उंटायितु ; हीगॆ तन्न अपराधद फलवन्नु माडिदुणो महराया ऎंदु हेळिरुव हागॆ अनुभविसले बेकष्टे” आदुदरिंद परम धर्मवन्नु सूचिसुत्तेनॆ, केळु ; नपरः पापवाद परेषां पापकरा णा” “परेषां पापकरणां-इतररन्नुद्देशिसि पापवन्नु माडुववरिगॆ, परः प्राज्ञनागि श्रेष्ठनाद पुरुषनु, नपापवाद - पापवन्नु हॊंदुव दिल्ल” ऎंदु बोधिसि, मुंदॆ अमोघवाद अभय प्रधानरूपवाद “पापा नां वा” ऎंब श्लोकवन्नु हेळिरुत्ताळॆ. इदु इल्लि अनुसंधेयवु. एवं भूतः यः - मेलॆ हेळल्पट्ट ऐदन्नू अनुष्ठिसुवनु यारो ऎंदरॆ याव भक्तनो, सः - अवनु, मामेति ऎंदरॆ मां यथावस्थितं प्राति - हिंदॆ प्रवेष्टु॰च ऎंदु हेळिदुदर व्याख्यानवु, आदुदरिंद सायुज्यवु हेळिते विना स्वरूपैक्यवु हेळल्पडलिल्लवु. इल्लि मां ऎंबुवने बेरॆ, एति - नन्नन्नु हॊंदुवभक्तने बेरॆ ऎंदु प्राप्य प्राप्तगळन्नु पृथक्करिसिये हेळल्पट्टिरुत्तदॆ. मां एति - नन्नन्नु हॊंदुवनु ऎंबर्थवुळ्ळ पदगळिगॆ स्वरूपैक्यवन्नु हेळलु हेगागुत्तदो तिळियदु. गीता शास्त्रवु स्वरूपैक्य हेळुव वादक्कॆ स्वल्पवू अनुकूलवन्नु कॊट्टिल्लवु. मामेति ऎंदरॆ नानु हेगॆ स्वकीय रूपवुळ्ळव नागि दिव्य वैकुंठदल्लि परवासुदेवनागि लक्ष्मियॊंदिगॆ सेरि नित्य मुक्तरुगळिगॆ सेवॆयन्नीयुत्ता, अवर कैर्यगळन्नु परिग्रहिसुत्ता, अवरिगॆ परिपूर्ण ब्रह्मानुभववन्नुंटुमाडुत्ता, हीगॆ यथावस्थितनागिद्देनॆयो, अंतह नन्नन्नु हॊंदुवनु. नन्नॊंदिगॆ सायुज्यवन्नु हॊंदि, समान धर्मवन्नु हॊंदि, सार्ष्टतॆयन्नू ऎंदरॆ समानानंदवन्नू सह हॊंदुवनु ऎंबदागि श्रुत्यर्थवु. इदन्ने सहवागि तिळिसुत्तारॆ. निरस्ताविद्यादि दोषगंधः, अविद्या ऎंदरॆ अज्ञान, आदि पददिंद अदक्कॆ कारणभूतवाद प्रकृति संबंध, पुण्य पापरूप कर्म इवे मॊदलाद दोषगंधगळिंद निवृत्तनागि, इदरिंद ज्ञान तिरोधान उंटागिद्दुदु तॊलगि, प्राकृत देह बंधदिंद निवारणॆयन्नु हॊंदि, स्वस्वरूपा विर्भाव, ऎंदरॆ गुणाष्टकगळ योग इवुगळिंद शोभिसुववनागि, ऎंब भाववु, अशेष दोषगंधः ऎंदु हेळिरुवदरिंद, कर्मयोगद मूलक भक्तियोगा रंभक्कॆ प्रतिबंधकगळादपापगळु हिंदॆये तॊलगुत्तवॆंदु हेळि, इतर बंधक पुण्य पापगळू कूड तॊलगुत्तवॆ ऎंब भावदिंद अशेष शब्दवु ग॰ध शब्ददिंद
 
 सवासनवागि ऎल्लवू लवमात्रवू इल्लदॆ तॊलगुत्तदॆंबभिप्रायवन्नु तोरिसिरु तारॆ. श्रुतियू, पुण्यपापे विधेय निरंजनः परमं साम्यमु ति” ऎंबल्लि हेळिरुवहागॆ अशेष पुण्य पापगळु तॊलगुत्तवॆ. अनंतर सायुज्य सार्षितॆगळ प्राप्तियु ऎंब भाववु. इदन्ने मुंदिन वाक्यदिंद सूक्ष्मवागि तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Person
+
+He who has become like this comes to Me that is, attams Me as I renam in reality The meamng is that free from the least trace of the fault of ignorance685 and of all other faults without exception, he becomes one whose experience is exclusively about Me 586
+
+"For
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+any ill - the ultimate goal, he is 'madhbhaktaha'. Since he is attached to Me alone he cannot tolerate any other attachments. He who is 'nirvaira sarva bhooteshu' meaning, has no malice towards any being (due to the fact that the 'bhakta' has no interest in things other than God and cares not for joy or sorrow - for such an one even if works against his joy or for his sorrow, he will not hold will towards him) and considers that 'to be with God' is joy and to be separated from Him is sorrow. Such an one satisfies all these conditions: Union with or separation from Me produces joy or sorrow respectively; considers that his sufferings were caused by his own sins; he is steadfast in his belief that all beings are dependent on the Supreme Lord. Therefore he has no hatred towards anyone (55).
 </details>
 </details>
 
@@ -299,6 +340,13 @@ Shri Brahmanandagiri bhashya says – मदर्थं कर्माणि �
 श्री निगमांतदेशिक विरचित तात्पर्य चंद्रिकॆय अभिप्रायगळॊंदिगॆ
 
 तिरुनारायणपुरं सि. यं. विजयराघवशरन आचार्य हृदयान्वेषिणी ऎंब कन्नड अर्थ तात्परादिगळू समाप्तवादुवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+783 in SBI, p. 18) Sri Ramanuja thus comments on this text it is indeed the dearest one that becomes worthy to be chosen To whomsoever He is unsurpassingly dear, be alone is the dearest to Him"
+
+584 7 poin's out that this stanza describes the state of devotion leading to entry into the Lord, as stated in verse 54 According to Sri Sankara, this verse gives what forms the essence of the fit and leads to supreme bliss
 </details>
 </details>
 </details>

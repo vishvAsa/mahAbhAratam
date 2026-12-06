@@ -66,6 +66,20 @@ Which are those fruits attained that are without any blemish and are due to incr
 
 भाष्यार्थवु-एवं परंपरया जातात् - हीगॆ जन्म परंपरॆयिं दुंटाद, अधिकसत्वात् - अभिवृद्धि हॊंदिद सत्वगुणदिंद, आत्म याथात्मा परोक्षरूपं ज्ञानं, इदु ज्ञानशब्दद उपपादनॆयु, आत्म याथात्मद साक्षात्कार रूपवाद ज्ञानवु, जायते - उंटागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 From the sattva, knowledge is born, and covetousness, indeed, from the rajas Heedlessness and delusion spring from the tamas, as also, indeed, ignorance
+
+From the extra sattva generated through the series (of experiences mentioned) in this manner, the knowledge which is in the form of the direct realisation of the self arises. From the rayas similarly increased,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Real knowledge develops from Sattva, from Rajas the greed and from Tamas arise delusion and ignorance.
+
+To the query 'regarding fruits of Sattva', the Lord responds - Ascending Sattva witnesses 'true and direct knowledge of the self.
+</details>
 </details>
 
 **तथा प्रवृद्धाद् रजसः** स्वर्गादि-फल-**लोभो** जायते।
@@ -116,6 +130,19 @@ In the previous sloka it was told that from the quality of satva the excess impu
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तथा - हागॆये, प्रवृद्दाच्च तमसः . वृद्धि हॊंदिद तमोगुणद दशॆ यिंद, प्रमादवु ऎंदरॆ अनवधान निमित्ता सत्कर्मणि प्रवृत्ति: - अजाग रूकतॆय मूलकवागि पापकर्मगळल्लि प्रवृत्तियु, ततश्च मोहे - आ कारण दिंद मोहदल्लि प्रवृत्तियु, मोहवॆंदरॆ विपरीत ज्ञानवु - भ्रमज्ञानवू, ततश्चाज्ञानं-आमूलकवागि अज्ञानवु ऎंदरॆ, आत्मयाथात्म ज्ञानाभाववू ज्ञानविल्लदॆ होगोणवु प्राप्तवागुत्तवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+there springs covetousness for Searga and such other fruits From the tamas similarly increased, there is heedlessness, that is, indulgence in evil deeds through heedlessness; and then from this, delusion, that 18, knowledge which is the opposite (of truth), and thence still more addı. tional tamas, and thence again ignorance, that is, absence of knowledge
+
+**Notes:**  
+719. In jaghanya-guna-vrits-athah, Sri Sankara reads' vrtie' for' vrth'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Increasing Rajas leads to accentuated desire for heaven etc. Negligence leading to evil deeds is the result of Tamas - as a consequence of this, delusion develops leading to Tamas furthermore and hence ignorance (17).
 </details>
 </details>
 </details>

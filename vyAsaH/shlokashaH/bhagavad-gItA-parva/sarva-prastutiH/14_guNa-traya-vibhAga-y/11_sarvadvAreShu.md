@@ -114,6 +114,26 @@ In all the sense organs such as eye and others which are like pathways to knowle
 When there is prakaasha – we say something flashed to us – then satva is high we can infer. All good jnanas – which reveal real true nature of objects is due to satva. When such knowledge arises, we can infer that satva is high.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 When in all the gateways (of perception), knowledge rises in regard to illumination (of the real nature of things), then one should know that in this body the sattva has increased abundantly
+
+When in all the gateways, that is, in the organs of perception like the eyes and others, knowledge arises in regard to illumination about the truth about things,714 then in that body one should know that the saltea has well increased.
+
+**Notes:**  
+716. Sri Ramanuja splits up' prabin upajayale' in the verse into prakăşe upajayate', while Sri Sankara has prakdak upajayate', taking' praktba' to be in the nominative case and in apposition with ' jaunam' in the second line  
+717. Aprakisa' is want of knowledge in general: a particular case of such lack when knowledge is badly needed is ' pramida'. This stanza refers back to stanza 8 (T C).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When with light as knowledge all the gateways of the body (viz. senses) are illuminated, then one should under- stand that Sattva predominates.
+
+The Lord says that a knowledge of the effects tells the predominance of the respective gunas.
+
+When the gates of knowledge like eyes etc are illumined by the truth of things, it should be understood that Sattva is predominating (11).
+</details>
 </details>
 </details>
 

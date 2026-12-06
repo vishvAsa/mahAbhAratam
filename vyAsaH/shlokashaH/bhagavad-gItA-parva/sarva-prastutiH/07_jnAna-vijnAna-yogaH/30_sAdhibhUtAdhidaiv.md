@@ -111,6 +111,16 @@ Even though the declaration - those seekers of fortune who know Me as being conn
 
 हीगॆ ई ऎरडु कॊनॆय श्लोकगळन्नु अन्वयिसुवदरल्लि अर्थस्वभाववन्नु मुंदिट्टु, पूर्वापर विरोधविल्लदॆ समंजसवागि याव याव अधिकारिगळिगॆ अन्वयिसिदरॆ सरिहोगुत्तदो हागॆ व्याख्यान माडतक्कद्दॆंबुदु श्री भाष्य कारर अभिप्रायवु. इतर व्याख्यातृगळु, हिंदिन श्लोकवन्नु ज्ञानिगॆ मात्र अन्वयिसि, तद्भह्म वॆंबर्थवन्नु ऎल्लि अर्जुनन्नु तिळियदॆ होगुत्तानो ऎंदु, “ साधिभूतादिदैवं” ऎंब श्लोकवन्नु अनुग्रहिसिरुत्तारॆंदु हेळु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 And those (others) who know Me as being associated with the superior material things and as associated with that which is superior to the gods, and (those who know Me) as associated with the essence of the saorifice, they, too, with their minds engaged in contemplation, know Me even at the time of death
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who know My integral part comprising Adhibhootha (higher material (highest among divinities) and Adhiyajna (the ultimate receiver of sacrificial offerings), they also can understand Me and know Me at the time of death.
+</details>
 </details>
 
 तथा **साधियज्ञम्** इत्य् अपि त्रयाणाम् अधिकारिणाम् अविशेषेण विधीयते,  
@@ -144,6 +154,18 @@ The statement of knowing Me as being connected with the sacrifice is also enjoin
 हागॆ यारु यारिगॆ यावु यावुवु ज्ञातवा॰श गळॆंबुदन्नु पर्यालोचिसिये साधिभूताधिदैव ज्ञानवु ऐश्वर्यार्थिगळिगू साधियज्ञ ज्ञानवु ऎल्लरिगू ऎंदु विवेचनॆयन्नु माडि उपदेशिसुत्तारॆ. साधि भूतं इत्यादि-साधिभूत साधिदैवनाद नन्नन्नु ऐश्वर्यार्थिगळु यारु तिळियुत्तारो, इत्येतत् - ऎंदु हीगॆ हेळिरुवदु, अनुवाद रूपमपि-अनु वाद रूपवॆंदु तोरिदरू, अप्रा प्तार्थात् - हिंदॆ हेळदॆ हॊसदागि हेळुव अभिप्रायवुळ्ळदादुदरिंद, विधायकमेव - विधिरूपवादुदे ऎंदु भाविसतक्कद्दु, विधुः ऎंदु वर्तमान रूपदल्लि हेळिद्दरू, विद्युति - तिळिय तक्कद्दु ऎंबर्थवु द्योतितवॆंब भाववु, तथा - हागॆये ऎंदरॆ आ प्रकार वागिये, मुंदॆ साधियज्ञं च ये विदुः ऎंबुदक्कॆ व्याख्यान माडुत्तारॆ- साधियज्ञ मित्यपि-साधियज्ञ ऎंबुदू कूड, त्रयाणा मधिकारिणां ई मेलॆ हेळिद कैवल्यार्थिगळु, ऐश्वर्यार्थिगळु, मुमुक्षुगळु, ई मूरु अधिकारिगळिगू अविशेषण - एनॊंदु व्यत्यासविल्लदॆ, अदरल्लि हेळिरुव ज्ञातवांशवु इवरॆल्लरिगू आवश्यकवादुदरिंद ऎंब भाववु, विधीयते- विधिसल्पट्टिरुत्तदॆ. अदु हेगॆ ऎल्लरिगू आवश्यकवॆंबुदक्कॆ कारणवन्नु हेळुत्तारॆ- मूलदल्लि कारणवेनू हेळल्पडलिल्लवल्ला? ऎंदरॆ, अर्थ स्वाभाव्यात् - अर्थ स्वभावदिंद हागॆ ऎल्ला भक्तरुगळिगू हेळल्पट्टितॆंदु भाविसतक्कद्दु, अदु हेगॆ अर्थ स्वभावदिंद तोरिबरुत्तदॆंबुदन्नु उपादिसुत्तारॆ. हि-याव कारण दिंदॆंदरॆ, त्रयाणां-ई कै वल्यार्थि, ऐश्वर्यार्थि, मोक्षार्थि (मूलदल्लिरुव नाल्कु जन भक्तरू) इवरुगळिगॆ, नित्य नैमित्तिकरूप महा यज्ञगळ अनुष्ठानवु, अवनीयं - तप्पिद्दल्लवु, आवश्यकवागि माडिये तीरबेकॆंब भाववु इल्लि अधियज्ञ शब्ददल्लि तोरिबरुव नित्य नैमित्तिकगळ अनुष्ठानवु ऎल्ला भक्तरु गळिगू आवश्यकवु.
 
 हीगॆ अर्थ माडिदरू, अर्जुननु “कि॰तह्म” वॆंदु एकॆ प्रश्निसिदनु ऎंदु केळबेकागुत्तदॆ, तन्नह्मवॆंब पदवे परब्रह्मनन्नु व्यावरिसि हेळु इदॆ. २९नॆय श्लोकदल्लिरुव कर्म शब्दक्कू परब्रह्मवन्नु हॊंदुव कर्म वॆंदर्थ माडिरुत्तारॆ. ई कर्म शब्दक्कॆ मुंदॆ ८-३नॆय श्लोकदल्लि भूत भावोद्भवकरो विसर्गः कर्म उच्चते-मनुष्यादि देहोत्पत्तियन्नुंटु माडुवदे कर्मवु ऎंदु हेळल्पडुत्तदॆ. अदन्ननुसरिसियल्लवॆ इल्लि कर्म शब्दक्कॆ अर्थ हेळतक्कद्दु? कर्मयोगवन्नु हेळुव संदर्भदल्लि कर्म शब्दक्कॆ एनु अर्थवॆंबुदु ४-१६नॆय श्लोकदल्लि “ किंकर्म किमकर्मति ” ऎंबिवे मॊदलाद श्लोकगळल्लि चन्नागि उपपादिसल्पट्टिरुत्तदॆ, “ तकर्म प्रव कामि ” ऎंदु प्रतिज्ञा वाक्यवन्नु हेळि, कर्मशब्दक्कॆ सरियागि अर्थवन्नु हेळिरुत्तारॆ. अर्जुननु अज्ञनल्लवु. इल्लि हेळिरुव कर्म शब्दक्कॆ आ अर्थवल्ल वॆंदु तिळिदे मुंदॆ ८नॆय अध्यायद प्रथम श्लोकदल्लि किं करपुरुषो तम ? ऎंदु प्रश्निसुत्तानॆ. अदक्कॆ उत्तरवन्नु श्रीकृष्ण भगर्वारवरु भूत भावोद्भव करोविसर्गः कर संस्कृतः ” ऎंदु हेळुत्तारॆ. हीगिरुवाग इल्लिन कर्मशब्दक्कॆ उपायक्कॆ साधनभूतवाद कर्मवॆंदू, यज्ञ यागादि कर्मवॆंदू अर्थ माडबहुदो ? हिंदॆ हेळदे इरुव अप्राप्त विषयवन्नल्लवे शास्त्रवु बोधिसतक्कद्दु ? देहोत्पत्तिगॆ कारणभूतवाद विसर्जनवे कर्मवॆनिसुवदु. इदु छांदोग्यदल्लि पंचाग्नि विद्या संदर्भ दल्लि, आत्मनु पुरुष रेतस्सन्नु हॊंदि अल्लिंद योषिद्योनियल्लि विसर्जिसल्पट्टु आ योषिदर्भदल्लि ९, १० तिंगळु वास माडुत्तानॆंदु हेळल्पट्टिरुत्तदॆ. आग शिशुवागि आकुंचन प्रसरणादिगळिगॆ स्मळविल्लदॆ, आ कालदल्लि तायिगॆ इष्टवाद हॆच्चु हुळि कारगळ सेवनॆयिंद तुंबा केशवन्नु हॊंदि तपिसुवनॆंदू, जनन कालदल्लू बहु विध केशगळॆंदू, कौमार यौवनावस्थॆयल्ल बेरे विध केशगळॆंदू, जरामरणावस्थॆगळल्लंतू ईतन व्यथॆगळन्नु हेळलु साध्यवे इल्लवॆंदू, इवॆल्ला बहु निपुणतरवागि, श्री विष्णु पुराणद संश पंचमाध्यायदल्लि उपपादिसल्पट्टिरुत्तदॆ. अल्लि गर्भ जन्मजराज्ञानमृत्यु नारजकं तथा । दुःखं सहस्रशो भेद्रॆ र्भिद्यते मुनिसम” ऎंदु प्रारंभिसि, गर्भदल्लू, जन्मदल्ल, मरणकालदल्लू प्राप्तवागुव कोशगळ न्नॆल्ला विस्तरिसि तम्म शिष्यरिगॆ श्री पराशररु बोधिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Here persons whose qualifications are different from those already mentioned are to be understood on account of the mention again of the word, "those" (ye) Even though the statement, "those- seekers after wealth-who know Me as being associated with the superior material things and with that which 18 superior to the gods (e, the self in its state of enjoyment of supreme lordship)", resembles a repetitive reference to something mentioned elsewhere, it 18 really of the nature of a decisive injunction because of its purport not being known otherwise Hence, and similarly the statement about knowing Me as being in association with the essence of the sacrifice 18 also laid down as an injunction for all the three kind of differently qualified devotees without any distinction, because of the nature of the subject-matter (s e, the sacrifice) For in the case of all these kinds (of devotees), the performance of the (five) great sacrifices and such other rites in the form of daily and occasional rituals cannot be dispensed with They also know Me even at the time of death in such manner as is in accord with their objectives.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Besides the above-mentioned category of aspirants (i.e. seeking for kaivalya) those, seeking a fortune, knowing Me as connected with 'the higher material entities (Adhibhootha), as being higher to demigods (Adhidaivatha), and as being connected with sacrifice (Adhiyajna), all these aspirants (including those for kaivalya) have to observe performance of daily, periodical and occasional rituals besides sacrifices.
+
+These aspirants (i.e. adhikaaris seeking kaivalya / wealth / liberation) know Me at the hour of death in keeping with their objectives.
 </details>
 </details>
 
@@ -193,6 +215,11 @@ Because of the term ca (too) in 'they too,' those who have been mentioned before
 
 ई जरामरण मोक्षाय प्रयत्नि सुव अधिकारियु जिज्ञासु स्थानीयनु, कैवल्यार्थियु ; प्रकृति वियुक्तवाद आत्मस्वरूपाकांक्षियागि जरामरणगळ मोक्षवन्नु अपेक्षिसुववनु ; इंतह जिज्ञासुविगॆ पुनरावृत्ति इल्लवॆंदू, अल्लिंद मुंदॆ परम पदक्कॆ होगि श्री वासुदेवसायुज्यवन्नु हॊंदुवनॆंदू, पंचाग्नि विद्यॆयल्लि हेळल्पट्टिरु इदॆ. ऎल्लि ऎंदरॆ “ तद्य इत्थं निदु रै चेमेश्वर श्रद्धा तप इत्यु पासते तेर्चिष मभि संभवनि” ऎंब (छां. ५. १०. १२) वाक्यदल्लि हेळिरु इदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Along with those striving for release from death and old age mentioned before, others like jnaani, knowing that I am connected with sacrifice also know Me at the time of death in keeping with their objective.
+</details>
 </details>
 
 अनेन ज्ञानिनो ऽप्य् अर्थ-स्वाभाव्यात् **साधियज्ञं मां विदुः, प्रयाण-काले ऽपि** स्व-प्राप्यानुगुणं मां विदुर् इत्य् उक्तं भवति।
@@ -229,6 +256,14 @@ Though साधियज्ञम् is here told for one specific अधिक
 मनद्रोही ” ऎंदु हेळिरुवदरिंद भगवतियन्नु संपादिसिकॊळ्ळबेकॆं दिरुव मोक्षार्थियु अनुग्रहक्कॆ बदलागि भगवन्निग्रहवन्नु संपादिसिकॊळ्ळु वनु, अङ्गवाद संध्यावंदनादि महायज्ञगळिल्लदिरुवदरिंद उपासनॆगॆ अर्हतॆये इल्लवॆंबुदु स्पष्टवॆंब भाववु. आदुदरिंद अधियज्ञ विषयवन्नु तिळियुव अधिकारिगळु ई नाल्कु जन सुकृतिगळू ऎंदु अर्थ माडलेबेका गिरुवदरिंद अर्थस्वाभाव्यात् ऎंब प्रयोगवु. हागॆये उत्तरार्धवू कूड अर्थस्वभावदिंद ई नाल्कु विध अधिकारिगळिगू अन्वयिसबेकागिरुत्तदॆंदु हेळुत्तारॆ.
 
 इदर अर्थवेनॆंदरॆ तत्-हिंदॆ पंचाग्नि विद्यॆयल्लि हेळल्पट्ट रीतियल्लि पुनः संसार हॊंदुव जीवात्मन स्वरूपवन्नु, इत्थं विदुः - ई प्रकारवागि ऎंदरॆ जीवनु आहार मूलकवागि पुरुषन रेतस्सन्नु सेरि, स्त्री योनि ऎंब ऐदनॆय अग्नियल्लि होम माडल्पट्टरॆ पुरुषवाच्यनागुत्तानॆंदु तिळिदु, अदरिंद तप्पिसिकॊळ्ळुवदक्कागि परिशुद्धात्म स्वरूपवन्नु हॊंदुवदक्कागि, अदु परमात्मनिगॆ शरीरवॆंदु भाविसि यावनु उपासिसुत्तानो अवनू, मत्तु ये चेमेशरण्य श्रद्धातप इत्युपासते-यावनु अरण्यदल्लिद्दुकॊंडु श्रद्धॆयन्नु पुरस्करिसि तपश्यब्ददिंद हेळल्पट्ट परब्रह्मवन्नु उपासिसुवनो, इवरिब्बरू अर्चिषं अभिसंभवनि - अर्चिरादि गतियन्नु हॊंदुवरु ऎंदरॆ अवरु दिव्य वैकुंठदल्लि परमात्म सायुज्यवन्नु हॊंदुव मार्गवन्नु अनुसरिसि होगुवरु, ऎंबर्थवु. आदुदरिंद ईतनिगॆ जरामरण मोक्षवुंटागि, कैवल्यदल्लि कॆलवु कालविद्दु, मुंदक्कॆ दिव्य वैकुंठक्कॆ होगुवनु. ज्ञानि यादरो नॆट्टगॆ वैकुंठक्कॆ होगुवनु. इवरिब्बरिगू इष्टे व्यत्यासवॆंदु तिळियतक्कद्दु. आदरॆ ई मेलॆ हेळिद ज्ञानवु ज्ञानिगॆ बेडवो जिज्ञासुविगॆ मात्रवे बेकादुदॊ, ऎंदाक्षेपिसिदरॆ, ज्ञानियू ऐहिकदल्लि वैराग्यवुळ्ळवने ; 'परमात्मनियोरक्तः विरऽ परमात्मनि” परमात्मनल्लि मनस्सु सक्तवागि मोक्षापेक्षॆयुळ्ळ दुदागबेकादरॆ, अपरमात्मनि- परमात्म व्यतिरिक्तवाद ऐहिक गळल्लि जिहासॆ इद्दे इरबेकु. आदुदरिंद जरामरणगळ मोक्षगळन्नु अपेक्षिसुव जिज्ञासुविगॆ मुख्यवागि इदु आवश्यकवॆंदु इष्टु मात्र इल्लि हेळल्पट्टितु. यावाग, क्रमेण मोक्षक्कॆ होगुव जिज्ञासुविगेने बेकादरॆ, नॆट्टगॆ मोक्षक्कॆ होगुवनिगू आवश्यकवागि बेकॆंबुदु कैमुतिक न्यायसिद्दवु. वैराग्यवु इब्बरिगू बेकु. आदुदरिंद इतररु माडिरुव इल्लिन, कर्मशब्दक्कॆ व्याख्यानवु सर्वात्मना प्रकरणक्कॆ कूडुवदे इल्लवु ; अप्राप्त विषयवागुवदिल्लवु ; अर्जुननन्नु एनू तिळियद अज्ञनॆंदु हेळिदंतागुत्तदॆ. आग श्री कृष्णन उत्तर दल्लि विसर्ग ऎंदरॆ विसर्जनवॆंबर्थवन्नु अन्वयिसुवदु कष्टवागुत्तदॆ ॥ ३० ॥ इंतु श्री भगवद्गीतॆय एळनॆय अध्यायक्कू मत्तु श्री यतिवर भाष्यक्कू तिरुनारायणपुरं सि.यं. विजयराघवशरन, आचार्यहृदयान्वेषिणी ऎंब अर्थ तात्पर्यगळ संपूर्णवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Since there is the word, "too" (cha), in "they too", those who have been mentioned before as endeavouring for liberation from old age and death are also to be understood, along with others (mentioned now) as knowing (Me) at the time of death. By this it may be taken to be stated that even the men of wisdom know Me as being in asso- ciation with the essence of the sacrifice because of the nature of the subject-matter (s.e, the sarifice) they (also) know Me even at the time of death in such manner as is in accord with their objective 371
+
+**Notes:**  
+371. Stanza 30 is taken to refer to others than those mentioned in stanza 39. The seekers after wealth are first mentioned, and then what is required of all the three classes of devotees is laid down. Adhibhita and adhiyaja are explained under VIII. 4. Meditation at the time of death is discussed in VIII 6-6 and later passages also.
 </details>
 </details>
 </details>

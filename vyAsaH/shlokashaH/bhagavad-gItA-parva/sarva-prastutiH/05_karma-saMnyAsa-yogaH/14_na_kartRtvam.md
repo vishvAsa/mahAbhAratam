@@ -105,6 +105,24 @@ The word सृजति is not taken to mean सृज विसर्गे be
 
 प्राणचेष्टॆगळन्नू, तन्नर जन्य देवादि फलसंयोगं च अवरवरुगळ हिंदॆ माडिद कर्मगळिंदुंटाद देवादिर पदल्लि उंटागुव फलानुभवगळन्नू कूड, अयं प्रभुः - ई समर्थनाद ऎंदरॆ, आ कवश्यः - नैजस्वरूपदल्लि कर्म वश्यनल्लद आत्मनु, इदरिंद मुक्तदॆशॆयल्लि प्रकृतिसंबंधविल्लदिरुव दॆशॆयल्लि ई जीवात्मनु कर्मवश्यतॆ इल्लदवनॆंदु श्रुतियल्लि “सराष्ट्रवति” (छां. ७-२५.२) ऎंदु हेळिरुवदन्नु मनस्सिनल्लिट्ट, प्रभुः ऎंबुदक्कॆ अकरवश्यऎंदु अर्थमाडि रुत्तारॆ; एकॆंदरॆ, अंतह अकर्मवश्यदॆशॆयल्लि जीवात्मन ज्ञानवु विशेष विकास दिंद कंगॊळिसुत्तदॆ ऎंबुदन्नु तिळिसुवदक्कागि हागॆ व्याख्यानवु, स्वाभाविक स्वरूपेणावस्थितः - तनगॆ नैजवाद ज्ञानादि स्वरूपदिंद इरुव इंतह, आत्मा, न सृजति ऎंदरॆ, नोत्पादयति - उंटुमाडिकॊळ्ळुवदिल्लवु. ई कत्यादिगळु एकरूपदल्लि ज्ञान्य काकारतॆयि॰द इरुव आत्मर स्वरूपक्कॆ संबंधिसिदवुगळादरॆ, कत्यादिगळॆल्ला एकरूपवागिये इरबेकागुत्तदॆ. हागल्लदॆ विविध विचित्रतॆ इदुवदागि प्रति जीवनिगू भिन्न भिन्नवागि इदॆ ऎंदु तिळिसुवदक्कागि देवाद्य साधारण कर त्वं ऎंब प्रयोगवु, आयाया जाति रूप शरीर हॊंदिरुव दरि॰द, बेरॆ बेरॆ विधवाद कत्ववॆंब भाववु. इल्लि प्रभु शब्दवु जीवात्मनन्ने बोधिसुत्तदॆंदु तिळिसुवदक्कागि भाष्यदल्लि अयं प्रभुः आत्मा ऎंब प्रयोगवु. जीवनु हेगॆ प्रभुवु ऎंदु प्रश्निसिदरॆ, स्वारस्य तोरुवदक्कागि हीगॆ करत्व वन्नू, कर्मवन्नू, कर्मफलानुभववन्नू, उंटुमाडिकॊळ्ळलु असमर्थना दरू, ई जीवात्मनु स्वस्वरूपविर्भावदल्लि ज्ञानस्वरूपनागि, गुणात्मकगळिंद कंगॊळिसुवनागि “ कामचारोभवति” ऎंदु श्रुतियल्लि हेळिरुवहागॆ बहु समर्थनॆंबुदु ई प्रभु शब्ददिंद व्यक्तगॊळिसल्पट्टितॆंदु तोरिसुवदक्कागि, अकरवश्य ऎंदु व्याख्यानमाडिरुत्तारॆ. आदुदरिंद प्रकरणानुगुणवागि ई प्रभाशब्दवु जीवात्मनन्ने बोधिसुत्तदे विना परमात्मनन्नु बोधिसुवदिल्लवु. इल्लियू कूड प्रारब्ध कर्मदिंद तुंबा ज्ञानतिरोधानविल्लदवरु ज्ञानविकास दिंद कंगॊळिसुववरागि ई लोकदल्लि अनेकगळाद अत्यद्भुत कर्मगळन्नु ऎसगि रुवदन्नु कंडिरुवॆवु. कावेरिनदिय नीरु पट्टण हळ्ळिगळिगॆ बॆळकन्नु कॊडुव हागू दूरदल्लिरुव चिन्नद गणियल्लि कॆलस नडॆदु कल्लुगळ मध्यॆ अल्पवागिरुव चिन्न नन्नॆल्ला ऒट्टु सेरिसि तॆगॆयुवदक्कॆ सहायवागुवहागॆ माडुवदू, हागॆये नम्म महर्षिगळु अध्यात्मविद्यॆय सारभूतांशगळन्नॆल्ला आरिसि व्यक्तगॊळिसिरुवद, ऎल्लवू ज्ञानदीप्तिय प्रभुत्वद विजृंभणॆये इल्लि न सृजति ऎंबुदक्कॆ नोत्पाद यति ऎंदु वाख्यानवु हेगॆ ? सृजविस ऎंब धातुविन प्रकार अर्थमाडि दरॆ कर त्यादिगळन्नु बिडुवदिल्लवॆंब विरुद्धार्थवुंटागुवदरिंद नोत्पादयति
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+14 The master (soul), in relation to the world (of embodied beings), does not give rise to agency, nor to actions, nor to union with the fruits of action But only the innate tendency operates
+
+,אן
+
+In respect of this world (of embodied beings) which exists m association with the prakrt in the forms of gods, animals, men and immovable things, the master self who is not subject to harma and is established in his own essential nature, does not give rise to, that is, does not produces the agency individual to gods and such other beings, their varied and peculiar activities and their union with fruits in the form of (being born as) gods etc., as a result of these different activities Who then (gives rise to them)? "But only the innate tendency operates." The innate tendency is the subtle impressions arising from (association with) the prakrti The meaning is that all this agency and such other things do not arise from the intrinsic nature of the self but are produced by the subtle impressions created by mistaking as the self those (forms of the prakrti like the gods etc.), on account of contact with the prakṛti in the forms of gods and other beings contact which has arisen from the flow of previous karmas, continuing from time without beginning.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The jeeva (self, the Lord of the body) does not create activities, nor agency nor creates union with the fruits of actions in relation to the world of selves. It is only the inherent tendencies (modes of material nature) that function.
+
+The Lord now expounds the natural aspect of 'self as it is'.
+
+Although the embodied selves, are in shapes of gods (devas), animals (thiryak), men, immobile things (sthaavara) when conjoined with Prakriti, the jiva (Lord of the body), who is not subject to Karma does not produce agency or doership of gods, men etc / their actions/ fruits from actions thereof.
+</details>
 </details>
 
 कस् तर्हि? **स्वभावस् तु प्रवर्तते।** स्वभावः प्रकृति-वासना।
@@ -174,6 +192,22 @@ like getting the idea of fire in a molten iron which actually is due to the cont
 स्वरूप प्रयुक्त मित्कर ः ॥१४॥
 
 ऎंदु अर्थमाडिरुत्तारॆ. हीगॆ ई आत्मनिगॆ कत्यादिगळु स्वरूपतः इल्लवादरॆ, इन्नु यावुदक्कॆ कत्रत्ववॆंब शा उंटागुवदरिंद कस्त ऎंदु आकांक्षि अदक्कॆ उत्तरवागि, स्वभावस्तु प्रवरतॆ ऎंदु व्याख्यानमाडल्पट्टितु. इल्लि प्रकरणानुगुणवागि स्वभावः ऎंदरॆ, प्रकृतिवासना – देहसंबंधदिंद प्राप्तवाद वासनॆयु; इदर तात्पर्यवन्नु विवरिसुत्तारॆ- अनादिकालप्रवृत्त अनादिकालदिंदलू माडल्पट्ट, पूपूरै करजनित - मॊदलु मॊदलिन कर्म गळिंदुंटाद, देवाद्या कार प्रकृतिसंस कृत . देवादि रूपददल्लि प्रकृति संबंधदिंदुंटाद, तत्तदात्माभिमान जनित वासनाकृतं - आयाया शरीर गळल्लि उंटाद अभिमानदिंद हुट्टिद वासनॆयिंद माडल्पट्टिदुदु, ईदशं कत्र त्यादिकं सत्वं - ई मेलॆ हेळिद करवे मॊदलादवॆल्लवू ; न स्वरूप प्रयुक्त मित्यः - तन्न स्वरूपमूलक बंदवल्लवु ऎंब तात्परवु. वयिंद तप्तवाद अयःपिंडदल्लि हेगॆ वर् ऎंब बुद्धियुंटागुत्तदो हागॆ वासना जनित कत्ववन्नु तन्नल्ले आरोपिसिकॊळ्ळुवनॆंब भाववु सूचितवु. अनादिकालदिंदलू प्रकृतिसंबंध उंटागि, देवादि शरीरगळुंटागि, आ शरीराभि मानगळिंद कर्मगळन्नु माडुत्ता ईग ऒदगिद शरीरदॊंदिगॆ बंद कर्मवासनाप्रयुक्तवाद ई कतादिगळे विना तन्न नैजवाद स्वरूप मूलकवल्लवॆंब भाववु. इदरिंद मुक्तदॆशॆयल्लि ज्ञानदीप्तिय प्रकाशत्ववू कत्यादिगळू इल्लवॆंदु भाविसतक्कद्दल्लवु. “परंज्योति रुप संपद्य सैनरू पेणाभिनिष्पद्यते” ऎंब छांदोग्य श्रुतियल्लि (८. १२. २) आ संदर्भदल्लि ज्ञानविकासवु अत्यद्भुतवागुवदॆंदू, ईगिन स्थितिगिंतलू हॆच्चु विकासवुळ्ळद्दागु वदॆंदू हेळि “कामचारो भवति” ऎंदु मुगिसि हेळिरुत्तदॆ. इंतह प्रकृष स्वरूपदल्लिरुववनादुदरिंदले, प्रभुः ऎंब प्रयोगवु. ॥१४॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+233 This is intended to rebut the interpretation that arjali' here means 'gives up' (T C.)  
+234. Vibhu', which generally means' all-pervading', is thus explained here 235 Adatte' has been rendered as takes away' and not seizes'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Who then produces them?
+
+Subtle impressions (vaasanas) or svabhaava arising from Prakriti-that is, the result when the self is conjoined with Prakriti (in the shape of gods,
+
+men etc) related to the past Karmas accumulated from beginningless time (14).
 </details>
 </details>
 </details>

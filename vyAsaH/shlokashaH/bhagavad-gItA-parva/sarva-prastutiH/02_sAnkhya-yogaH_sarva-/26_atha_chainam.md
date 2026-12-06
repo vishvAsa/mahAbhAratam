@@ -118,6 +118,18 @@ That is the meaning as per Bhashya and it does not mean eternal because that whi
 
 मृतं' शब्दगळन्नु हेळिरुवदु, “नित्यजातं” ऎंबल्ल “नित्यं जातं” ऎंदु अर्थ माडतक्कद्दॆंदु सूचिसुवदक्कागि ऎंदु भाविसतक्कद्दु; आदुदरिंद ई “नित्य जातं” ऎंबुदु आत्मनित्यत्ववन्नु बोधिसुवदिल्लव. हीगॆ अन्वयिसुवदे युक्तवॆंदु तोरिसुवदक्कागिये, “नित्य जातं” ऎंबुदर हागॆये “नित्य मृतं” ऎंब व्याख्यानवु. हीगॆ जनन मरणगळुळ्ळ देहमेव - देहवॆंदे, मूलद “च” शब्दवु अवधारणार्थवुळ्ळदु ऎंदु भाविसि “देहव” ऎंदु भाष्यवन्नु बरॆदिरु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 Or if you consider this (self) as being, indeed, ever born and as ever undergoing death, even then, O mighty-armed (Arjuna), it does not become you to feel sorry in this way
+
+Or, if you consider thus self to be, indeed, the body, which is ever being born and ever undergoing death-for nothing other than the body possesses the characteristics mentioned above-even then it does not become you to feel very sorry For birth and death are unavoidable by the body, whose nature is mutability
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And Arjuna, if you should suppose the self to be subject to constant birth and death, even then you still have no reason to lament.
+</details>
 </details>
 
 
@@ -162,6 +174,12 @@ This is the anvaaruhya vaada – or naastika vaada done here and now how is it t
 
 हागॆ अवधारणार्थदिंद उंटागुव भाववेनॆंबुदन्नु “नदेातिरिक्तं ऎंबुदरिंद तोरिसिरुत्तारॆ. एनं आत्मानं मनुषे - ई आत्मनु देहवे ऎंदु एनादरू तिळियुवॆयो, मूलदल्लि देह शब्द विल्लदिरु वाग आत्मनन्नु देहवॆंदेनादरू देहवॆंदेनादरू तिळिदिरुवॆयो ऎंदु हेगॆ अर्थ माडि ऎंबाक्षेप बंदीतॆंदु भाविसि हेळुत्तारॆ :- न देहाति रिक्त मुक्त लक्षणं - ईग नियतवागि हुट्टुवदु सायुवदु हुट्टुवदु सायुवदु ऎंदु हेळल्पट्ट लक्षण वुळ्ळदुदु देहवल्लदॆ मत्तावुदू इरुवरिल्लवु. तासि - हागॆ नीनु भाविसि दरू कूड, एवं - ई परियागि ऎंदरॆ ईग नीनु शोचिसुत्तिरुव हागॆ, अति मात्रं - हॆच्चागि, नशोचितु मरसि - नीनु दुःखिसलु योग्यनल्लवु ; एकॆंदरॆ परिणामवन्नु हॊंदुव स्वभाववुळ्ळ, देहस्य - देहक्कॆ, उत्पत्ति विनाशगळु तप्पि दल्लवादुदरिंद ऎंब भाववु. ई अर्थवु श्लोकदल्लिल्लवल्ला अदु हेगॆ व्याख्यान माडिदरॆंदरॆ, यावाग नित्यजातवादुदु नित्यमृतवादुदो, आग परिणाम उंटॆंबुदु देहक्कॆ सिद्दवु. अंतह उत्पत्ति विनाशगळु अंतह परिणामि वस्तुविगॆ तप्पिदल्लवॆंब भाववु. अथवा परिणामगळु देहक्कॆ उंटॆंदु मुंदिन श्लोक गळल्लि हेळुवदन्नु इल्लि अवतारिकॆय रूपदल्लि स्वल्प मट्टिगॆ सूचिसिदरॆंदागलि भाविसबहुदु. हिंदॆ आत्मनिगॆ नाशविल्लवादुदरिंद शोकक्कॆ कारणविल्लवॆंदु हेळिदरु. ई श्लोकदल्लादरो आता देहवे आगि विनाश उळ्ळद्दादरॆ आग नाश तप्पिदल्लवादुदरिंदलू शोकक्कॆ कारणविल्लवॆंदु हेळिदरु. अथवा इन्नॊंदु विधवागियू भाविसबहुदु. देहक्किंत आता बेरॆ ऎंदरॆ देहवियोगदिंद स्वर्गादि प्राप्तियुंटागुत्तदॆंदु हेळल्पट्टितु. नास्तिकनागि परलोकादिगळल्लि नंबिकॆयिल्लदिद्दरॆ दुःखरूपवाद देह होदुदरिंद शोकक्कॆ कारणविल्लवॆंदागलि भाविसबहुदु. चाराकनिगॆ प्रत्यक्षवे प्रमाणवादुदरिंद कण्णिगॆ काणदिरुव आत्म, परमात्मा, दिव्य वैकुंठ, मुंतादवु यावुदन्नू आतनु अकरिसुव दिल्लवु. देहातिरिक्त ऒब्ब आत्मनुंटॆंदु ऒप्पुवदिल्लवु. हागादरॆ देहदल्लि ऒंदु कालदल्लि चैतन्यवु इरुवदक्कू इन्नॊंदु कालदल्लि इल्लदिरुवुदक्कू कारण
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+54 The reference 18 to the Nay ivika doctrine of asatkirya vida, which holds that the effect is altogether new and something different from the cause TC points out that the holder of this doctrine is here described as feeling a contradiction between what he per oives and what he has to argue as his doctrine Two questions are posed against him Is there anything which can be perceived as made up of several parts, apart from those parts? (That 18, 18 there a whole apart from the parts of which it is composed?) Or is the whole to be a construct of the mind? Sri Ram nuja replies to both these by considering the case of the threads and the cloth which they make up The cloth is not seen apart from the threads, indeed, a sufficiently long single thread, as TC states, can make a piece of cloth It is not proper to patulate a separate substance, apart from the threads, as cloth, when the threads are seen to form the cloth after udergoing some operations New states can arise for a substance, but not a new substance as a result of causal operations
+</details>
 </details>
 
 
@@ -182,6 +200,11 @@ because, birth and death are inevitable for the body, whose nature is modificati
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वेनॆंदरॆ मद्यदल्लि मदशक्तियुंटागुवहागॆ, प्रकृतिगळल्लि भूतगळ सम्मेळन दिंदले उत्पन्नवागि ऒंदुवेळॆयल्लि नशिसिहोगुत्तदॆंदु हेळुवरु, आदुदरिंद देहमात्रवे इद्दु परिणाम हॊंदि मरण उंटागुत्तदॆंदु हेळिदरू, आगलू शोकक्कॆ कारणविल्लवॆंबर्थवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even if the self were same as the body, that is, given to births and deaths which characterise the body as in the foregoing, it is not becoming of you to lament; since for the body, the cycle of births and deaths is inevitable and its nature is one of modification (26).
 </details>
 </details>
 </details>

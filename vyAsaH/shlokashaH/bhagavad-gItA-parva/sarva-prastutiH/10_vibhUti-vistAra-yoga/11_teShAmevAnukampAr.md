@@ -144,6 +144,27 @@ Sloka
 
 रूपवादुदु, इदरिंद भगवंतनन्नु स्मरिसुव सुकृत निल्लदुदु ई तमस्सु; इदु नाशवादरॆ विषय प्रावण्यवु तॊलगि परमात्मनाद नन्नल्ले मनस्सु सक्त वादुदागुत्तदॆ ऎंब भाववु इंतह बुद्धि योगवन्नुंटुमाडुवॆ नॆंदु हिंदिन श्लोकदल्लि हेळल्पट्टितु. ज्ञानवन्नु दीपवॆंदु रूपकमाडि अदु भासमान वादुदॆंदु भास्वता ऎंब विशेषणवन्नु कॊट्टिरुवदरिंद धर धरिगळॆरडू ज्ञान रूपवादुवॆंदु एर्पट्टितु. परमात्म विषयवागि प्रवृत्तियू, मत्तु विषय प्रावण्य निवृत्ति रूपविषयित्ववू, धरभूतज्ञानक्केने सेरिदुदु ऎंबुदु व्यक्त वु. ई अभिप्रायवु आत्मभावस्थः ऎंब प्रयोगदिंदलू व्यक्तपडुत्तदॆ हेगॆंदरॆ अवरुगळ मनोवृत्तियिंद अवर धर्मभूतज्ञानक्कॆ विषयभूतनागिरुवनागि ऎंब स्वारस्यार्थवु तोरिबरुत्तदॆ. इल्लि धरभूत ज्ञानद विषयित्ववु बहु चन्नागि बोधिसल्पट्टितु. इदन्ने बहु निपुणतरवागि प्रदर्शिसुवदक्कागि ज्ञान दीपेन भाग्यता ऎंबुदक्कॆ मद्विषयान भाग्यता दीपेन ऎंब सरसवाद व्याख्यानवु, व्याख्यानदल्लि मदीर्या कल्याणगुणगणांश्चा विष्णुन् ऎंदु मूलदल्लि तोरदिरुवदन्नु हेगॆ बरॆदरु ऎंदु कॆलवरु आक्षेपिसबहुदु. इदु आर्थवागि तोरिबरुवदरिंदले हागॆ व्याख्यानवु, आत्माविगॆ धर्मभूतज्ञान न उ॰टॆ॰दू, अदक्कॆ विषयित्ववू उंटॆंदु यावाग स्थापितवो, आग मनस्सिन मूलकवागिये आ विषयित्ववादुदरिंद, आत्मभावस्थ: - ऎंबल्लि आत्मशब्दक्कॆ मनस्सॆंदे अर्थमाडुवदु समंजसवॆंदु, मनोभावदल्लिरुववनागि ऎंदे अर्थमाडिरुत्तारॆ. मनोभावदल्लि हेगॆ इरुवदु ऎंदरॆ आतन दिव्य स्वरूपरूप गुण विभूतिगळन्नु चिंतिसुत्तिरुवदे. ईग प्रकृत संदर्भदल्लि ज्ञानिगळ उत्तार णॆगॆ परमात्मन कल्याणगुणगणगळ आविष्कारवे मुख्यवादुदरिंद हागॆ व्याख्या नवु ऎंदु तिळियतक्कद्दु. इदरिंद आत्मा बरी ज्ञानस्वरूपनॆंब वादवु ई श्लोकदिंद पलायन सूक्तवन्नु जपिसितु. आत्मा, ज्ञानस्वरूपमात्रवे ऎंबु ववरिगॆ परमात्म साक्षात्कारद सिद्धिये इल्लवागुत्तदॆ. दिव्य मक्कळ विग्रहद उपासनाक्रमवु हेगॆ ऎंदु केळबेकागुत्तदॆ. “आत्मानं रथिनं विद्वि शरीरं रथमेव तु । बुद्दिं तु सारथिं विद्धि मनः प्रग्रह एवच । इंद्रियाणि हयानाहुः” ऎंब श्रुतियु बहुनिपुणतरवागि विषयज्ञानवु आत्माविगॆ हेगॆ उंटागुत्तदॆंबुदन्नू बोधिसुत्तदॆ. विषयगळल्लि संचरिसुव कुदुरॆगळिगॆ मनस्सॆंबुदे लगामु, इदन्नु हिडिदिरुवदु बुद्धि ऎंब सारथियु ई बुद्दि यिंद नडॆसल्पट्ट रथदल्लि आत्मनु कूतिद्दानॆंदु श्रुतियु बहुस्वारस्यवागि उप देशिसिरुत्तदॆ. ई बुद्धि स्थानदल्लिरुव सारथियु आत्मनिगॆ संबंधिसिरुव धरभूत ज्ञानवल्लवे ? अज्ञानजं तमः ऎंदु मूलदल्लि अज्ञानवन्नु हेतुवागियू तमस्सन्नु अदर कारवागियू हेळल्पट्टिरुवदरिंद, प्राचीन कर्मरूप अविद्यॆ ऎंदु हेळिसिकॊळ्ळुव अज्ञानदिंदुंटादुदु तमस्सॆंदु हेळिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 Out of mercy to those very persons, I who am seated in their mental structure (as the object of thought) destroy the darkness born of ignorance by means of the shining light of knowledge
+
+In order to show favour to them alone, I, who am seated in their mental structure, that is, established in their mental state as the object of thought, and making manifest the host of My auspicious qualities, by means of the shining light called knowledge relating to Me, destroy the darkness, which is opposed to knowledge, which 18 born of ignorance in the form of old karma ard which consists of addiction to objects other than Myself and previously experienced 491
+
+Having thus heard of the Lord's association with a host of auspicions qualities, and the extensiveness of His sovereign power (an association and an extensiveness) which are different from all
+
+others, which are unique to the Lord, and which produce unsurpassed joy in those who hear about them-Arjuna wished to hear the amplified details about them and said
+
+**Notes:**  
+492. The sentence, part of which has been quoted above from the Chandogya Upanspad, runs thus in full "Now that Light which shines beyond the Supreme Heaven, beyond all things in the universe, beyond the universe, in the highest world transcending which there are no other worlds-it is indeed that same Light which is inside this Person" The meaning of this passage is discussed in Sri bhagya, I. 1 25, where it is established that the Laght referred to therein is the Supreme Brahman
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** order to shower special grace, I dwelling in their hearts, dispel the naashayaami aatma-bhaava-stho ignorance with the lamp of jnaana-deepena bhaasvathaa (11) knowledge.
+
+To show My grace on them alone, I, having established Myself in their mind with My manifold auspicious attributes, dispel the darkness of past karmas which is incompatible with the shining lamp of knowledge relating to Me (11).
+</details>
 </details>
 
 **एवं सकलेतर-विसजातीयं भगवद्-असाधारणं शृण्वतां निरतिशयानन्द-जनकं कल्याण-गुण-गण-योगं तद्-ऐश्वर्य-विततिं च श्रुत्वा तद्-विस्तारं श्रोतुकामो ऽर्जुन उवाच --**

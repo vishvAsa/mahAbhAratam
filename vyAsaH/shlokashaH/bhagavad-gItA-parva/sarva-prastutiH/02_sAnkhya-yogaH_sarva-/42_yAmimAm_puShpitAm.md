@@ -194,6 +194,18 @@ This is the meaning of ‘असङ्गकर्मेहा’.
 
 [[४३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, men of small knowledge, who are devoted to the letter of the Vedas, say 'there is nothing else they are full of only worldly desires and they hanker for heaven'. They speak flowery words......
+
+[[४३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

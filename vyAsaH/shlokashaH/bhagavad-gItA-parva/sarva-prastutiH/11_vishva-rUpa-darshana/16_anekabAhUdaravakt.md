@@ -73,6 +73,20 @@ We have to note again the anvaya of सर्वतः here – If it is सर�
 
 भाष्यार्थवु :- अनेक बाहूदर वक्रनेत्रं-अनेकगळाद बाहुगळु उदरगळु, मुखगळु, नेत्रगळु, इवुगळन्नुळ्ळवनागियू, अनंतरपं-देश कालगळिंद परिच्छितियिल्लद रूपवुळ्ळवनागियू, तां-निन्नन्नु, आ कारणदिं दले, सत्वतः ऎल्ला कडॆयल्लू, पश्चामि-नोडुत्तेनॆ, सत्वतः पश्यामि ऎंबुद रिंद देशतः परिच्छित्ति इल्लवॆंदु हेळिदरु, कालतः- परिस्थिति इल्लवॆंदु हेळ बेकादरॆ सदा पश्यामि ऎंदु हेळबेकागित्तु ; सत्येश्वरनु दिव्य चक्षुस्सन्नु ऎल्लिवरॆगू कॊट्टिरुवनो अल्लितनक नोडबहुदु, तदनंतर नोडुवदु विराम वन्नु हॊंदुत्तदॆयादुदरिंद सदा ऎंदु प्रयोगिसदॆ सल्वतः ऎंबुदॊंदन्नु मात्रवे उपयोगिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+16. Everywhere I see You of boundless form, with many arms, stomachs, mouths, and eyes O Lord of the universe, with the universe for Your form, I do not see Your end, nor Your middle, nor yet Your beginning
+
+I see You everywhere-45 (You) who are of boundless form and who have many arms, stomachs, mouths and eyes. O Lord of the universe, with the universe for Your form, that 18, O Ruler of the universe, having as Your body the universe, because You are infinite, therefore I do not see Your end, nor your middle, nor yet your beginning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna Said: Lord , I behold assembled in Your body all gods and hosts of different beings - Brahma in his lotus - throne Siva who is in Brahma, the seers and the lustrous snakes.
+
+I am seeing Your infinite Form having numerous arms, stomachs, mouths and eyes, on all sides-Vishweshwara - the contoller of the Universe, Vishwaroopa - having the entire Univerese as Your body; whichever reason makes You infinite, for that reason the
+</details>
 </details>
 
 **विश्वेश्वर** विश्वस्य नियन्तः, **विश्वरूप** विश्व-शरीर!
@@ -126,6 +140,21 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 विश्वरूप ऎंदरॆ विश्वशरीर-विश्ववन्नॆल्ला शरीरवागि उळ्ळवने ! यत अन-याव कारणदिंद देश काल वस्तु परिच्छत्रियिल्लद शरीर वुळ्ळवनो, अतः-आ कारणदिंद, तव-निनगॆ ऎंदरॆ निन्न रूपक्कॆ, नां पश्या मि- अन्नवन्नू काणॆनु, नमध्यं - मध्यवन्नू काणॆनु, नपुनस्तवादिंच पश्यामि- मत्तु निन्न रूपक्कॆ आदियन्नू कूड काणॆनु, यतं अनन्तः आत एव ऎंदु अर्थमाडलु कारणवेनॆंदरॆ, अनन्यरूपं ऎंबल्लिरुव अनंतत्ववे नान्नं नमध्यं इत्यादियिंद उत्तरार्धदल्लि उपपादिसल्पट्टिरुवदक्कॆ कारण वॆंदु तोरिसुवुदक्कागिये, यतः अतः ऎंबदागि व्याख्यानगळु. आदुदरिंद अनंतरूपं ऎंबुदु हेतुगर्भ विशेषणवु ऎंब भाववु. ॥१६॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+545 Sarvalah' is connected by Sri Sankara with anantarupam  
+546. The crown, the mace and the discus help Arjuna to identify the Lord even in this strange form unseen before (T C)  
+547. The passage quoted runs thus "He (the preceptor) said to him (e, Saunaka)" (It is) That (Brahman for attaining) which those who know the Vedas say that there are, in fact, two solences to be known, namely, the undeniably higher one and similarly, the lower (one) Of these the lower comprises the Big- veda, the Yajurveda, the Samaveda, the Atharvaveda, phonetios, the code of liturgy, grammar, etymology, prosody and astronomy And that is the higher (knowledge) by which that Indestructible Being is known (directly)" (Mund Up. I. 1. 4-5)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+light flaming all round with diadems, clubs and discuses; the effulgence blazing like fire and sun, is immeasurable.
+
+end, middle or the beginning can be seen (16).
 </details>
 </details>
 </details>

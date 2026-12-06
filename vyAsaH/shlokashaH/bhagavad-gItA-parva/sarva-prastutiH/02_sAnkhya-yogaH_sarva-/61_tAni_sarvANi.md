@@ -104,6 +104,24 @@ senses under control, his ज्ञान will be steady and firm’ (वशे 
 
 उळ्ळवनु, आसीत- इरतक्कद्दु; ईग मत्सरः ऎंदु हेळुव श्रीकृष्णनु दिव्यमण्णळ विग्रह युक्तनादुदरिंद हागॆ अर्थमाडिरुत्तारॆ. दिव्य मच्चळविग्रहवु शुभाश यवॆंदु हेळिदुदरिंद शुभ शब्ददिंद ब्रह्मादिगळ विग्रहद चिन्नवू मत्तु आश्रय शब्ददिंद आत्मस्वरूपद चिन्ननवू व्यावर्तिसल्पट्टवु. मत्सर ऎंबु दक्कॆ मयि मनो”वस्थाप्य ऎंदु श्री यतिवय्यरु अर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+61 After subduing them all, he should be in meditation, holding Me as supremu
+
+His knowledge is well established, whose senses are in
+
+subjection
+
+With a view to avoiding all this (difficulty of reciprocal dependence between the conquest of the senses and the vision of the self), he has to subdue the seneses, which are difficult to conquer on account of (their) attachment to sense-objects Then, having fixed the mind in Me, who am holy and auspicious and the only object fit for medi tation,80 he should remain calm and collected. When the nund has Me for its subject, then such a mund, purified by the burning away of all impurities and free of all attachment to the objects of the senses, brings the senses under 118 own control Then the mind, keeping the senses under its control, will be able to see the self What has been taught in (the passage), "In the manner in which fire united with the wind burns with 11sung flames a forest of dry trees, the All- Pervading Lord (Vishnu), enshrined in the hearts of the yegins, (burns away) all sins" (IP VI 774), the same He (S11 Krsna) teaches here (by declaring) His knowledge is well established whose senses are under subjection "87
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The man dwelling on sense objects develops attachment for them; from such attachment arises desire, and from desire
+
+The mutual dependence talked above between subduing the senses and the vision of self is difficult to overcome as the senses cannot be easily conquered.
+</details>
 </details>
 
 
@@ -128,6 +146,11 @@ When the mind is focussed on Me as its object, then such a mind, purified by the
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नन्नन्नु चिंतिसुववनागि ऎंबुदु सहजवाद अर्थवु. कॆलवरु अहं सर्व प्रत्यगात्मा परो यस्य सः ऎंदु माडिरुव अर्थवू, अहमेव सस्मादुत्त यस्य सः ऎंब अर्थवू प्रकरणक्कॆ बेकाद परमात्मनल्लि मनस्सन्नु इडबेकॆंब अर्थक्कॆ साधकवागुवदिल्लवु, इंतह प्रकरणवॆंदु बोधिसुवदक्कागिये मनसि मद्वि वये सति ऎंदु मत्सरशब्दार्थवन्नु पपादिसि इदरिंदले इंद्रियगळ वश्यता रूप फलवॆंदुपदेशिसिरुत्तारॆ. आ इंद्रियगळ संयमनदिंद प्रज्ञा प्रतिष्ठा प्राप्तियॆंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence only by fixing the mind on Me, the only auspicious object, let him remain resolute - such a mind alone, bereft of impurities and without attachment to senses, can control the senses; such a mind will be able to experience the self.
 </details>
 </details>
 
@@ -160,6 +183,20 @@ As said in Visnu Purana, 'As the leaping fire fanned by the wind burns away a fo
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदरिंदुंटागुवदु आत्मदर्शनवु ऎंब भाववु. मनसि मद्विषये सति - हीगॆ मनस्सु नन्न विषयवादुदे आगलागि, निर्दग्ला शेष कल्मषतया - समस्त पापगळू भस्मवागि होगुवदरिंद, निर्मलीकृतं - रजस्तमोगुणगळिल्लदॆ निर्मलवागि माडल्पट्ट, विषयानुराग रहितं - आदुद रिंदले विषयगळल्लि आसक्तियिल्लद, मनः - मनस्सु, इंद्रियाणि - इंद्रियग इन्नु, स्ववशानि करोति - तनगॆ वशवादवुगळन्नागि माडिकॊळ्ळुत्तदॆ. ततः - आ कारणदिंद अथवा अनंतर, वशेंद्रियं मनः - वशमाडिकॊंड इंद्रियगळ न्नुळ्ळ मनस्सु, आत्मदर्शनाय प्रभवति - तन्न आत्मदर्शन माडलु समर्थवा गुत्तदॆ, यथोक्तं - हागॆये हेळिरुत्तदॆ. हेगॆंदरॆ :-“उद्धत शिखः - दीप्त ज्वालॆयुळ्ळ, अग्नि - अग्नियु, सानिलः - वायुविनिंद सेरिदवनागि, यथा - हेगॆ, कक्षं - ऒणगिद काव्यवन्नु, दहति - दहिसुत्तदॆयो, तथा - हागॆये, चित्तस्थितोविष्णु : - मनस्सिनल्लिरुव विष्णुवु, योगिनां - ध्यानिसुववर, सर्व किषं - समस्त पापवन्नू, दहति - दहिसुत्तानॆ.” इति ऎंदु हेळल्पट्टिरुत्तदॆ, तदाह - ई अभिप्रायवन्ने ई श्लोकद उत्तरार्धवाद “वशेहि यंद्रि याणि” ऎंबुदरिंद श्री कृष्णनु हेळिरुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna now) says "One who strives to conquer the senses, relying on the weight of his own exertions and without fixing his mind on Me in this manner, becomes lost 33
+
+**Notes:**  
+62 To the man who keeps on meditating on sense-objects there arises abundantly attachment to them From attachment desire is born, and from desire springs anger all around  
+63 From anger comes great confusum (about right and wrong) and from (this) great confusion loss of memory From loss of memory (there arises) the destruction of (the right disposition of) the mind and from the destruction of (the right disposition of) the mind, he is lost In the case of one, indeed, whose attachment to sense-objects 15 rooted out and whose mind is not fixed in Me, even though he remains in (some sort of) control over the senses, meditation on sense-objects is unavoidable by reason of the unconscious subtle impressions of sins (from times) without beginning Attachment again develops fully in "the man who keeps on me litating over sense-objects "From attachment desire is born What is known as desire (kāma) 18, indeed, nothing other than a developed state of attachment (sanga) That state, after reaching which it is not pos ible for a man to remai without enjoying sense-objects, is known as desire "From desire springs anger all around " When a desire exists but its object is not near, a feeling agair st persons near-by to the effect, "By these our desire is hindered," is anger "From anger comes great confusion " The great confusion is want of discrimination as regards what ought to be done and what ought not to be done. Under its influence, one does everything Thence there arises loss of memory, when an attempt is begun to subjugate the senses and do similar things. "From loss of memory (there arises) the destruction of (the right disposition of) the mind " That is, there will be destruction of whatever effort has been made to win the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vishnu Puraana declares: As fire aided by wind burns away a forest of dry trees, so also, Vishnu, abiding in Yogins' 'hearts destroys all the sins'.
 </details>
 </details>
 
@@ -202,6 +239,11 @@ Sri Krsna says: 'One who endeavours to subdue the senses, depending on one's own
 यारु परमात्मन दिव्य मुच्चळ विग्रहदल्लि मनस्सन्निट्टु ध्यानिसुवरो अवर पापगळॆल्ला तॊलगुववु. इंद्रि
 
 यगळु विषयगळल्लि प्रवर्तिसदे इरुवदरिंद मनस्सु परिशुद्धवागि, इंद्रियग ळन्नु वशदल्लिट्टु कॊळ्ळुत्तदॆ. अंतवनिगॆ आत्मदर्शनवू लभिसुत्तदॆ ऎंब तात्प र्यवु, दुष्टापवादरू परमात्मनल्लि सक्तवाद मनस्सिनिंद साध्यवॆंदु उपपादिसल्पट्टितु. ॥६१॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The present text also propounds the same (61).
 </details>
 </details>
 </details>

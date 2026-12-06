@@ -59,6 +59,22 @@ One who has attained 'perfection', viz., one who has attained perfection in medi
 
 ऎंबुवगळिंद उपा तक्कद्दॆंब संदर्भदल्लि आप्रयाणात्, निल्याण प्राप्ति उंटागुववरॆगू अनु सतक्कद्दॆंदु हेळल्पट्टितु; नित्य नैमित्ति कादिगळु अंगवु; अंगि निष्पत्तिगॆ अंगांग गळ समुच्चयवु आवश्यकवॆंबुदु इल्लि उपदिष्टवु. होद जन्मदल्लि अंगानु स्थानविद्दरॆ ईग आ अंगद आवश्यकतॆ इल्लदॆ अंगिमात्रद अनुष्ठानवु साकु ऎंब अशास्त्रीयवादवादवु इदरिंद निरस्तवु. आगलि, हिंदिन जन्मद अंगद अनु ज्ञानवु निरर्थवो ? ऎंदरॆ हागल्लवु, अदरिंद प्राप्तवाद वासना बलदिंद ई जन्मदल्लि अंग निष्पत्तियु शीघ्रवागि बलवत्तरवागियू लभिसुत्तदॆंदु तिळिय तक्कद्दु. ई अभिप्रायवु ब्रह्मसूत्रगळाद सापेक्षाच यज्ञादि श्रुते रश्व वत” (३. ४, २६) मत्तु “ आवृत्तिरसकृदुपदेशात् सनवू तदंगवाद नित्य नैमित्तिकादिगळू, आप्रयाणात् अनुष्ठिसतक्कवु गळॆंबुदु सूचितवु. अल्लि श्री यतिवय्यरु “एवं रूपं ध्यानमहरहरनु स्त्रीय मानैत्य नैमित्तिक करभिः परमपुरुषाराधन रूप: परमपुरुष प्रसाद द्वारेण जायते” ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+50 How one who has attained success (in meditation) atlains the brahman (or the self), who is the supreme goal of knowledge (realised in madstation)-hsten to that in brief from Me, O Arguna (Kaunieya)
+
+One who has attained success is one who has attained succesK in meditation brought about by the karma-yoga practised day after day till death How, that is, living in what manner, he attains the brahman, listen to that in brief from Me It is that same brahman who is described as one who is the supreme goal of knowledge The meaning is that he (the self) is the supreme culmination of knowledge which consists of meditation, (its) supreme goal
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** nishtaa jnaanasya yaa paraa (50) who is the highest consummation of
+
+Learn from Me briefly
+
+as to how 'one has attained perfection' in
+</details>
 </details>
 
 तद् एव ब्रह्म विशिष्यते -- **निष्ठा ज्ञानस्य या परा** इति।
@@ -98,6 +114,17 @@ The meaning is that the self is the supreme consummation, the supreme end, of kn
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हिंदॆ इदन्नॆल्ला विस्तरिसि हेळिदुदर अनुवादवादुदरिंद समासेन संस्कृहवागि मुंदिन ऐदु श्लोकगळिंद तिळिसुवॆवॆंब भाववु. इल्लि ज्ञान शब्ददिंद उपासनवु हेळल्पट्टितु. आदुदरिंदले ध्यानात्मकस्य ऎंब भाष्यवु. “ कषाये कभिः पक्व ततो ज्ञानं प्रवर” ऎंबल्लू मत्तु “कषाय पक्तिः कल्याणि ज्ञानंतु परमागतिः” ऎंबल्ल ज्ञान शब्दवु वेदन ध्यान उपासना शब्दगळॊंदिगॆ पठ्यायपदवु. हीगॆ उपासनद माहात्मियिंदलू प्रकृतिवियुक्तदिव्यात्म स्वरूपवू लभिसुत्तदॆंब भाववु. ॥ ५० ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+909 The meaning of brahman' here is made clear in the commentary under versos 53 and 54, it te taken to stand for the self as it is in its essential nature Sri Sankara understands it to refer to the Supreme Brahman. He enters into some discussion to show how the Brakman is the culmination of know. ledge Sri Madhva's view, as given by Subba Rao, is that the brahman here 18 Art, who presides over the prakt Veres 54]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+meditation through daily observance of Karma Yoga till death i.e. has attained Brahman described as the highest 'consummation of knowledge which is self, the nature of meditation'(50).
 </details>
 </details>
 </details>

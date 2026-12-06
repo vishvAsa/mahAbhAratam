@@ -126,6 +126,20 @@ Keeping away the external senses – meaning withdrawing all activities of exter
 
 भाष्यार्थवु:- बार्ह्या विषयस्पर्शान् बहिः कृता ऎंदरॆ बाह्यं स्त्रीय व्यापारं समुपसंहृत्य - खायगळ समस्त व्यापार वन्नू अडगिसि, योगयोग्यासने - आत्म चिंतनॆगॆ योग्यवाद आसनदल्लि, इदु मूलदल्लिल्लदिद्दरू मुंदॆ ६नॆय अध्यायद ११नॆय श्लोकदल्लि हेळल्पडुवद रिंद इल्लिये सूचिसिरुत्तारॆ, ऋजुकाय उपाविश्य - मुंदॆ ६नॆय अध्यायद १३नॆय श्लोकदल्लि “समं कायशिरोग्रीवं धारर्य अचलं स्थिरम्” ऎंदु हेळिरुवहागॆ शरीरवन्नु नॆट्टगिट्टु कूतुकॊंडवनागि, चक्षुषी - कण्णुगळन्नु, भ्रुवोररे - हुब्बुगळ मद्यॆ ऎंदरॆ नासाग्रेविन्यस्य - मूगिन मूलदल्लिट्टु, इदरिंद दिक्कुगळन्नू बाह्य विषयगळन्नू नोडबारदॆंतायितु ; मुंदॆ गि. ६. १२रल्लि “संप्रेक्ष नासिकाग्रं” ऎंदु ई अभिप्रायवे हेळल्पट्टिरुत्तदॆ. नासाभ्यरचा रिण् - मूगिन सॊळ्ळॆगळल्ले संचरिसुव,बायियॊळगिंद वायु संचारवु कूडदॆंब भाववु, प्राणापान् समकृत्वा ऎंदरॆ उच्छास निश्वा सौ समगति कृत्वा - निश्वासवॆनिसुव प्राणवायुवन्नु उच्छासवॆनिसुव अपान वायुवन्नू समवाद व्यापारवुळ्ळवुगळन्नागि माडि, इदरिंद दीर्घगळाद उ चास निश्यासगळु कूडदॆंतायितु, आत्मावलोकनादन्यत्र प्रवृत्तनर्ह निय मनोबुद्धि - आत्मावलोकनक्किंत बेरॆविषयगळल्लि प्रवर्तिसलु अनर्ह नाद इंद्रिय मनोबुद्धिगळन्नुळ्ळवनागि, तत एव - आ कारणदिंदले, निगते
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27. Keeping out all external contacts, directing the eyes to the middle point between the eyebrows, equalising (the duration of) the incoming breath and the outgoing breath passing through the nostrils
+
+28. Whichever meditating sage has his senses, faculty of attention and intellect under control, 18 devoted to moksa as his highest object of attainment and has got rid of desire, fear and anger-he certainly 18 a liberated person at all times 259
+
+Keeping out all contacts with external objects, that is, prevent- ing the outward activities of the senses, seated with an erect body in a seat fit for the practice of meditation and mental concentration (yoga), fixing the eyes on the midpoint between the eyebrows, that is, at the root of the nose, equalising the incoming breath and the out- going breath, that is, making the exhalations and the inhalations move equally;200 making the senses, the faculty of attention and the intellect not susceptible to engage in any pursuit other than the vision of the self; in consequence, being rid of desire, fear and anger; devoted to moksa as his highest object of attainment, that 18, having moksa as his sole objective,-the sage, that is, one who is intent on the vision of his self (and who is of this description), he, indeed, is a liberated person at all times The meaning is that he is, indeed, a liberated person even in the stage of practising the means, as he would be in the stage of attainment 262
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Shutting off all thoughts of external enjoyments, fixing the gaze between the eyebrows, regulating inward and outward breath flowing within the nostrils ;
+</details>
 </details>
 
 **नासाभ्यन्तर-चारिणौ प्राणापानौ समौ कृत्वा** उच्छ्वास-निश्श्वासौ सम-गती कृत्वा,
@@ -178,6 +192,13 @@ All these are भौतिक or physical. Next one should control the mind is t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 च्छाभयक्रोधः - कामक्रोध भयगळिंद बिडल्पट्टवनागि, मोक्ष सा यणः ऎंदरॆ मोक्षक प्रयोजनः - मोक्षवे मुख्य प्रयोजनवुळ्ळव नागि, मुनिः ऎंदरॆ आत्मावलोकन शीलः - आत्मावलोकन स्वभाववुळ्ळव नागि ऎंदरॆ अत्मावलोकन निरतनागि, इरुववनु यः - यारो ऎंदरॆ याव कर्मयोगियो, सदा मुक्त एव सः ऎंदरॆ साध्य दशायामिन फलप्राप्ति ऎंदरॆ मोक्षदॆशॆयल्लि हेगो हागॆ साधन दायामपि - उपायानुष्ठान माडुव दॆशॆयल्लियू, ई कर्मयोगभ्यासदॆशॆयल्लियू सह, मुक्तने सरि ऎंदरॆ मुक्तनिगॆ समाननु ऎंब तात्पर्यवु. इल्लि भुवोः अनरे ऎंबु दक्कॆ सासाग्रवॆंदु व्याख्यान माडिरुवदरिंद ई प्रकरणक्कॆ आवश्यकविल्लद ऒंदंश वन्नू कूड ग्रहिसबहुदु. नामवन्नु हणॆयल्लि धरिसुवदक्कॆ शास्त्रवु नासिका मूल दिंद केशपर॰तवॆंदु हेळुवदरिंद श्रीभाष्यकाररिगॆ अभिमतवाद नासाग्रवु भुवोर्मधवागि नासिकामूलवदुदरिंद पीठवन्नु अवरु धरिसिरलाररॆंदु तोरिबरुत्तदॆ. एकॆंदरॆ “नासिका मूलमारभ्य ललाटॆ प्रथमं सेत् मत्तु “भुवोरद स्तादारभ्य केशास्त्रं धारयेद्दु ध” ऎरडु प्रमाणगळ ऐककंठदिंद भूमध्यक्कॆ स्वल्प कॆळगिन प्रदेशवे नासिकामूलवु. इदन्ने नासाग्रवॆंदु श्री यतिवररु हेळिरुवरु. मूगिन तुदियल्लवु. मूलद र्सा ऎंब पदक्कॆ विषयस्पर्द्या ऎंदु वाख्यानमाडिरुवदु स्पर्श शब्दवु अनुभववन्नू बोधिसुवदरिंद आ अनुभवक्कॆ विषयेंद्रियगळ संबंधवु आवश्यकवॆंबुदन्नु सूचिसुवदक्कागि ऎंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord brings to a close Karma Yoga already begun, as attaining the acme in the practice of Yoga with the object of the vision of the self:
+
+Shutting off external contacts and stopping sense-functions, sitting in an upright position (yogic stance), fixing the gaze between the eye - brows (at the root of the nose) regulating the outgoing (Praana) and incoming (Apaara) breaths (27).
 </details>
 </details>
 
@@ -233,6 +254,17 @@ Sri Krsna now says that Karma Yoga, described above, which is facilitated by the
 हीगॆ ई ऎरडु श्लोकगळिंद जीवात्मनन्नु चिन्नन माडुव प्रकारवन्नु सण्ण हवागि हेळि हीगॆ इंद्रिय मनोबुद्धिगळन्नु निग्र
 
 साक्षात्करिसुव अभ्यासमाडुववनु मुक्तनिगॆ समाननु ऎंदु हेळल्पट्टितु. हीगॆ ई आत्मचिवनदल्लि विलक्षणवाद आनंदविरुवदरिंदले श्री यामुनॆयरु कर्मयोगवु साक्षात्तागियागलि अथवा ज्ञानयोग मूलक हागलि अत्मानुभूति यन्नु साधिसिकॊडुत्तदॆंदु हेळिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krepa) (now) teaches how the karma-yoga described 18 easy to practise-(the karma-yoga) which has the concentrated meditation (yoga) as its crown and of which the obligatory and occasional rites are essential elements
+
+**Notes:**  
+259 There seems to be little difference between the yoga of meditation and mental concentration taught in these two stanzas and elsewhere in the Gità and the yoga of eight stages taught by Patanjali Professor Rangacharya states. "Indeed, dhyana-yoga in the Bhagavadgită means the same thing as the astanga- yoga." (L. G, I., p 584)  
+260. Neither inhaling deeply, nor exhaling so (T. C). Sri Madhva thinks that the practice of retention of breath or kumbhaka 18 referred to  
+261. Keeping out contacts with objects of the senses loads to the control of the senses, the manas and the intelloot, so that they do not stray away from the quest for self-realisation (T. C).  
+202. He is almost an emancipated soul, because his attempts will not prove futile. Verse 29]
 </details>
 </details>
 </details>

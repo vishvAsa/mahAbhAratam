@@ -91,6 +91,11 @@ Now the way in which the three words Om, Tat and Sat get associated with Veda No
 
 भाष्यार्थवु-तस्मात् आ कारणदि॰द ऎंदरॆ वर्णिकरिगू, वेद गळिगू, वेदप्रतिपादिगळाद यज्ञगळिगू ॐ तत् सत् ऎंब मूरु पदगळ संबंधवुंटॆंबुदु नन्निंद स्थापितवादुदरिंद, ब्रह्मवादिनां ऎंदरॆ वेद सप्त दशोऽध्यायः
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 Therefore, acts of worship, charity and penance enjoined in (scriptural) injunctions are always begun, after uttering, 'Om', by those who discuss the brahman.
+</details>
 </details>
 
 **तस्माद् ब्रह्मवादिनां** वेद-वादिनां त्रैवर्णिकानां  
@@ -148,6 +153,16 @@ a capsule having Brahman inside. All the ritviks start their mantras with pranav
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वादिनां, इल्लियू ब्रह्मशब्दवु वेदवन्नु बोधिसुत्तदॆंदु हागॆ व्याख्या नवु, वेदाध्ययनयोग्यतॆ इरुवंतवर, इवरु यारु ऎंदरॆ, वर्णि कानां-बाह्मण क्षत्रिय वैश्यरुगळु अनुष्ठिसुव, यज्ञदासतपस्सिनरूपद क्रियॆ गळु, विधानोक्ता ऎंदरॆ वेदविधानोक्ताः वेदगळल्लि क्रियाकलापगळॊं दिगॆ हेळिरुवुवुगळागि, आदौ करानुष्ठान प्रारंभदल्लि, ऎंदरॆ यज्ञ दान तपः करगळन्नु आरंभिसुव प्रकरणदल्ले, सल्पदल्लि वेदमगळन्नु आरंभिसु वागलू ऎंबर्थवु, ओ मित्यु दाहृत्य-ॐ ऎंदु हेळि, हरिः ॐ ऎंदु हेळि ऎंब भाववु, सततं ऎंदरॆ सत्व दा-करारंभसंदर्भदल्लॆल्ला, प्रवत्रने प्रवृत्तियन्नु हॊंदुवुवु ऎंदरॆ अनुष्ठिसल्पडुवुवु ; इदर तात्परवन्नु तिळि सुत्तारॆ वेदाश्च वेदगळादरो, ॐ इत्युदाहृत्य-ॐ ऎंबदागि हेळि, आरभ्य -आरंभिसल्पडुत्तवॆ. हीगॆ हेळिदुदु वेदगळन्नु मुगिसुवागलू ॐ ऎंदे मुगिसतक्कद्दु ऎंबुदक्कॆ उपलक्षणवु ; उपक्रमोपसंहारगळल्लि ॐ ऎंदु पठिसिये हेळतक्कद्दॆंब भाववु. एवंहीगॆ, वेदानां-वेदगळ, मत्तु वैदिकानां च यज्ञादीनां कणां वेदगळल्लि विधिसल्पट्ट यज्ञवे मॊदलाद करगळिगॆ, ओ मिति शब्दा स्वयः-ॐ ऎंब मितिशब्दान्वयः-ॐ शब्दद संबंधवु, वर्णितः-हेळल्पट्टितु ; ओ मिति ॐ ऎंब, शब्दान्वित वेदधारणात्-शब्ददिंद सेरि वेदाध्ययनवु ज्ञापकदल्लि डुवदरिंद, तदन्वित यज्ञादि कर करणाच्च - आ ॐ ऎंब प्रणवदिंद सेरिसि ऎंदरॆ ॐ ऎंदुच्चरिसि यज्ञदान तपस्सिन रूप दल्लिन करगळु अनुष्ठिसल्पडुवदरिंदलू ब्राह्मणशब्द निर्दिष्टानां वर्णि कानामपि हिंदिन श्लोकदल्लि ब्राह्मणशब्ददिंद हेळल्पट्ट ब्राह्मण क्षत्रिय वैश्यरिगू कूड, ओ मितिशब्दा स्वयो वर्णितः-ॐ ऎंब शब्दान्वय उंटॆंदु हेळल्पट्टितु. ई मूरु वाक्यगळिंदलू वेद, वैदिककर, वर्णिकरु, इवु मूरक्कू प्रणवसंबंधवु हेळल्पट्टितॆंबुदु ऒट्टिनल्लि अर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, the acts of worship, charity and penance of those who discuss the brahman, that is, those who expound the Veda, namely, those belonging to the first three castes rituals which are given in injunctions, given, that is, in the commandments of the Vedas, are always, at all times, begun, after uttering 'Om' at the beginning The Vedas are begun after uttering (the word 'Om' 36
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore acts of sacrifice charity and austerity as enjoined by the Vedas are begun by expounders of the Veda the first three varnas) at all times after uttering the divine 'Om'.
 </details>
 </details>
 
@@ -219,6 +234,20 @@ as was explained.
 
 अंतह स्मरणॆयु ॐ ऎंदु प्रणवोच्चारणॆयिंद लभिसुत्तदॆंब भाववु. अपप्रन्नरिगू कूड ई प्रणवोच्छारणॆयिंद करारंभ कर समाप्तियन्नु माडिदरॆ तम्म इष्टानुसार मळवू सिद्धिसुत्तदॆंबुदू सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+out
+
+Thus the connection of the word, 'Om', with the Vedas and the rites prescribed in the Vedas, such as the sacrifices has been set The connection of the word, Om', with the three castes, denoted by the word, Brahmana', on account of the Vedas which are con- nected with the word, 'Om', being memorised (by them) and the rites like sacrifices etc which are connected therewith, being per- formed (by them), has also been described
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord now talks about the connection of the three syllables with Vedic rituals commencing with Om to start with:
+
+Om is the prefix before starting recitation of Vedas for any ritual, or sacrifice.
+</details>
 </details>
 
 ओम्-इति-शब्दान्वित-वेद-धारणात् तदन्वित-यज्ञादि-कर्म-करणाच् च  
@@ -242,6 +271,11 @@ As the Vedas are connected with the word Om, all belonging to the three stations
 
 कॆलवु कानुष्ठानगळिगॆ कालनियम उंटु, धनुर्मासाराधनॆयन्नु ऎल्ला काल गळल्लि नडॆसुवदिल्लवु. वसनऋतुविनल्ले नडॆसुव अथवा शरदुतुविनल्ले नडॆसुव कॆलवु यागादिगळुंटु. आदरॆ ई प्रणवोच्चारणॆयिंद यज्ञ यागादिगळ आरंभक्कॆ अंतह कालनियमवु यावुदू इल्लवॆंदु सततं प्रव रने ऎंब प्रयोगवॆंदु तिळिसुवदक्कागि सत्वदा ऎंब व्याख्यानवु, ऎंदु श्री देशीकरवरु अभिप्रायपट्टिरुत्तारॆ. सत्वदा शब्दक्कॆ इन्नॊंदुविधवागियू अर्थमाडिरुत्तारॆ. हेगॆंदरॆ-(1) “ यद्वेदाद् स्वरवॊ वेदानेच प्रतिष्ठितः । तस्य प्रकृतिलीनस्य यः पर स्पमहेश्वरः " ऎंब मध्यदल्लि मत्तु (2) * ब्रह्मणः प्रणवंकुरा दादावन्ने च सदा ” ऎंब मनुस्मृतिवाक्य “ दल्लि हेळिरुव हागॆ वेदवाक्यगळ आदि मत्तु अंत्यदल्लि हीगॆ सदा हेळ तक्कद्दॆंदू अर्थमाडबहुदु. हीगॆ सर्वदा प्रणवान्वयवु, ऎल्लरू अनुष्ठ सुव यज्ञ दानतपस्सुगळिगॆ उंटु ऎंदु बोधितवादुदरिंद मोक्ष प्राप्ति यन्न पेक्षिसुवनिगागलि, तदितरनिगागलि, अंतह प्रणवोच्चारणॆय उभयाधि कारिगळिगू सामान्यवॆंदु हेळिदंतायितु. प्रणवक्कॆ हीगॆ वेदाध्ययन वेदोदितयज्ञानुष्ठानगळल्लि त न ल क वागि वर्गिकरिगू संबंध ल क उंटॆंदु हेळल्पट्टितु. प्रणवद माहात्मयु हिंदॆ प्रणवद माहात्मियु हिंदॆ (1) “ “ ओ मितेका क्षरं ब्रह्म” ऎंबल्लि बेरॆ प्रकरणदल्लि कॊंडाडल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vedas are connected with 'Om', and 'the expounders of the Vedas' comprise the first three varnas - they memorise the Vedas and perform rituals (24).
+</details>
 </details>
 
 अथैतेषां तद् इति शब्दान्वय-प्रकारम् आह --
@@ -256,6 +290,11 @@ Now, He describes the manner by which the word Tat is connected with them:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆये कठ श्रुतियल्ल ' सवेदा यत्पदमामन तपा‌सि साणि च यद्वद । यदिच्छन्नो ब्रह्मचरं चरन्ति तत्पदं सङ्गहेण ब्रवीमि ; ओ मित्ये ऎंदु उपपादितवु. हागॆये तैत्तरीयदल्लि ई प्रणववु ओ मिति ब्रह्म इत्यादि वाक्यगळ मूलक कॊंडाडल्पट्टिरुत्तदॆ. तत् ??
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna) then speaks about the manner in which these (se, the Vedas, the rituals and the performers) are connected with the word, 'tat'
 </details>
 </details>
 </details>

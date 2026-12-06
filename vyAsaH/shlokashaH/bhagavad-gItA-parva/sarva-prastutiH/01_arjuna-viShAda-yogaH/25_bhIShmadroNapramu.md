@@ -58,6 +58,46 @@ Thus, directed by him, Sri Krsna did immediately as He had been directed, while 
 
 भाष्यार्थवु स च - आ श्री कृष्णनादरो, तेन चोदितः आ अरुननिंद प्रेरिसल्पट्टवनागि, तत् क्षणादेव - ऒडनॆये, भीष्म द्रोणादिगळू, सद्वेषा मेव महीक्षितां पश्यतां - ऎल्ला शत्रुराजरू सह नोडुत्तिरुवागले, यथा चोदित मकरोत् - हेगॆ प्रेरिसल्पट्ट नो हागॆये माडिदनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 Then he (Arjuna) of the monkey-flag, 15 seeing the sons of Dhr- tarastra drawn up for battle, and taking up his bow, as the (preliminary) clashing of weapons began
+
+21 Sand these words, O King, to Sri Krsna (Hrsikeśa)
+
+ARJUNA SAID
+
+Stition my chariot, O Krsna (Achyuta) between the two armies
+
+22 As long as I need to observe accurately these men, arranged for battle and eager to fight, and (find out) by whose side I must fight in this enterprise of war
+
+23 I shall observe those who are offering battle those have come here to please in battle the wiched son of Dhṛtarastra
+
+SANJAYA SAID
+
+24 O Dhṛtarastra (descendant of Bharata), thus addressed by Arjuna (Gudahesa), Sri Krsna (Hrṣikesa) stationed the excellent chariot
+
+between the two armies
+
+25 While Bhisma, Drona and others and all the kings (gathered there) were looking on, and sard O Arjuna (Partha) see these Kurus assembled here'
+
+He (Sañjaya) went on to say (to Dhrtarastra) "Then, seeing the sons of Dhṛtarastra, ready and eager for battle, Arjuna (the son of Pandu), who had as his flag (Hanumat) the monkey who had
+
+15 Hanumat, famous in Ram, granting a boon to Bhima, agrees to take the place of a flag on Arjuna's chariot (M B III 153) His appearance in the role frightens the opposite side (Ibid VI 19)
+
+burnt Lanka, urged (Śrī Krsna who is) the Treasure-house of know- ledge, power, strength, sovereignty, valour and glory, 10 whose sport It is to create, sustam and dissolve the universe at His own will, who 18 the Lord of the senses, who is engaged in controlling in all ways the internal and external organs of all men, high and low, who, overpowered by His love for His dependants, in engaged in driving his (Arjuna's) chariot---(Hım Arjuna unged) sayug, Station my chariot in a place affording a view of them, in order that I may see those who wish to fight (me) as they actually are Thus, urged by him (Arjuna), He been urged to do, while Bhisms,
+
+(Srī Krsna) did at once as He had
+
+Drona and others and all the kings were looking on Such is the victorious position of our party "17
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (1.25):** As Arjuna looked, he could see standing there his fathers, grandfathers, teachers , maternal uncles, sons , grandsons and friends,
+
+"Thus, as directed by Arjuna, Sri Krishna drew the chariot that very moment, while Bhishma, Drona and all the kings were watching.
+</details>
 </details>
 
 ईदृशी भवदीयानां विजय-स्थितिर् इति चावोचत्।
@@ -84,6 +124,17 @@ Such is the prospect of victory for your men.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ओ धृतरा ष्टने, भवदीयानां - निन्न कडॆयवर, विजयस्थितिः-जयविषयवाद स्थितियु ऎंदरॆ जयविषयदल्लि अस्वारस्य स्थितियु ऎंब भाववु, इतिचावोचत् - ऎंब दागियू संजयरु हेळिदरु. ॥ २४ ॥ २५ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+16 Achyuta in 1 21, meaning one from whose essential nature (as perfection) there can be no falling away ' is thus explained (TC) 17. Sanjaya is ironical
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Such is the state of victory of your people'" Sanjaya said (24-25).
 </details>
 </details>
 </details>

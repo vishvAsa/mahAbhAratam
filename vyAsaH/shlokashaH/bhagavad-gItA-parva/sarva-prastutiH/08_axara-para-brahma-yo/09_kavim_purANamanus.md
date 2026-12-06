@@ -78,6 +78,18 @@ Sloka 8.9 8.9 8.9, 8.10, 8.10
 भाष्यार्थवु:-उपास्य देवतॆय स्वरूप रूपगळन्नु श्रुति प्रतिपाद्य रीतियल्लि उपादिसुत्तारॆ. कविं ऎंदरॆ सत्वज्ञं - सत्वज्ञनन्नु, श्रुतियु यस्स र्वज स्पर्ववित्, उपासकन विषयवन्नू आतनिगॆ अभिलषितवादुदन्नू तिळियलु सर्वज्ञतॆयु आवश्यकवु, पुराणं ऎंदरॆ पुरातनम् - अनादियागिरुववनु, सनातननादवनन्नु, अनुशासितारं - सर्वनियामकनन्नु, “ अन्तः प्रविष्ट
 - तास्ता जनानां” ऎंब श्रुतियु इदन्नु बोधिसुत्तदॆ, अणोरणीयां सं ऎंदरॆ जीवादपि सूक्ष्मतरं- मेलॆ हेळिरुवहागॆ जीवनु अणुवॆंदु, “एषोणुरात्मा” (मुं, ३. १. ९) ऎंदू “वालाग्र शतभागस्य शतधा कल्पि तस्य च । जीवो भागस्स विश्लेयः” (शे. ५. ९.) ऎंदु श्रुतियु अणुत्ववन्नु उपपादिसिरुवदरिंद जीवने अणुवागि अति सूक्ष्मनु, आदुदरिंद जीवाद सूक्ष्मतरं ऎंदु व्याख्यानमाडिदरु, एकॆंदरॆ ई जीवनन्नू अनुप्रवेश माडि स्वामियु नियमिसुत्तानादुदरिंद, अहोरणीर्या महतोम हीर्या ऎंब श्रुत्यर्थवु इल्लि बोधितवु. सत्वस्यधातारं ऎंदरॆ सर्वस्य भ्रष्टारं - समस्तक्कू सृष्टि कावादवनन्नु, “धातायथा पूरैम कल्प यत् ऎंदु श्रुतियिरुवदरिंद हागॆ व्याख्यानवु. ई धातारं ऎंदू अनु शासि तारं ऎंदू, हेळिद ऎरडु अभिप्रायगळू, “एतस्यवा अक्षरस्य प्रशा सने गार्गि द्यावापृथिव्य विकृत् तिष्ठतः” ऎंब बृहदारण्यक वाक्यदल्लि (५. ८. ९.) उपपादितगळु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9-10 He who meditates on the Great Seer, the Ancient, the Ruler, the Creator of all, who is smaller than an atom, whose nature in inconcei vable, who has the lustre of the sun and who is beyond the tamas-(he who meditates) at the time of death being possessed of devotion (to God) and
+
+by virtue of the strength derived from yoga, with an unshaking mind, having well fixed the vital principle of life between the eyebrows, attains that same Divine Supreme Person,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (8.9):** One who contemplates on the all-wise omniscient , the Primeval the Controller, smaller than the smallest the Universal sustainer, like sun and beyond darkness.
+</details>
 </details>
 
 **अचिन्त्य-रूपं** सकलेतर-विसजातीय-स्वरूपम्,  
@@ -191,6 +203,25 @@ Sloka
 गुव कालदल्लि, भ्रुवोरध्यॆ प्राणमावेश ऎंदरॆ संस्थाप्य-स्थापिसि ऎंदु हेळिदुदरभिप्रायवेनॆंदरॆ आ भूमध्यदल्ले प्राणशब्द वाच्यनाद, दिव्य पुरु ष॰ - तेजोमयनाद परम पुरुषनन्ने स्थापिसि, हागॆ आतनन्ने उपासि सुत्ता चिंतिसुत्ता, योनुस्मरेत् - यावनु हीगॆ अभ्यास योगगळ मूलक स्मरिसुत्ता बरुत्तानो, सतमेवो पैति, सः - अंतह उपासकनु, तमेन ऎंदरॆ परंपुरुषंदिव्यं - आ तेजोमयनाद परम पुरुषनाद श्रीमन्ना रायणनन्ने हॊंदुवनु, ऎंदरॆ तद्भावं याति - आतनु हेगॆ भाविसिदनो अंतह भाववन्ने हॊंदुवनु, तत्समानैश्वरो भवतीत्यर्थ8 - अ॰तह भाव नॆगॆ अनुगुणवाद ऐश्वर्यवुळ्ळवनागुवनु ऎंबर्थवु. इल्लि श्री भाष्यकाररिगॆ प्राणशब्ददिंद मेलॆ उदाहरिसिरुव छांदोग्यश्रुति मत्तु “अतएव प्राणः” ऎंब सूत्रगळल्लि उपपादिसिरुव परमात्मनॆंदे अभिप्रायवु, आदुदरिंदले भूमध्यॆ प्राणमावेश - ऎंबुदक्कॆ व्याख्यानवागि, संस्थाप्य तत्र भूमध्यॆ दिव्यं पुरुषं ऎंदु बरॆदिरुत्तारॆ. प्राण कै पंचवृत्ति प्राण वॆंदर्थमाडिदरॆ सरसवागुवदिल्लवु, अदु साध्यविल्लद विषयवु, भूमध्यवु प्राणवायुवन्नु तॆगॆदुकॊंडु होगि सिक्किसलु साध्यविल्लद स्थळवु; आदुद रिंद प्राणशब्द वाच्यनाद परमात्मनन्नु भूमध्यदल्लि चिंतिसतक्कदॆंदु हेळु वदु समंजसवाद अर्थवु. श्री भाष्यकारर व्याख्यानवे हागॆ; आदुदरिं दले भूमध्यॆ ऎंबुदु व्याख्यानवु, भुवोर्मध्यॆ ऎंबुदु व्याख्यॆ यवु; ई भूमध्यवे हिंदॆ नासाग्रवॆंदू हेळल्पट्टितु. (गी. ६, १३), प्राण ऎंबुदक्कॆ ई श्लोकदल्ले हेळिरुव दिव्य पुरुषने ऎंदु व्याख्यान माडिरु त्तारॆ. अदन्ने पुनः हेळिरुवदेनॆंदु सः - अंतह उपासकनु, तमेव उपैति ऎंदु प्रतीकवन्नु हिडिदु तद्भावंयाति - अवनिंद भावितवादुदन्नु हॊंदुवनु ऎंदु अदक्कॆ व्याख्यानमाडिरुत्तारॆ. हिंदॆ मद्भावंयाति नन्निंद भावितवादुदन्नु हॊंदुवनु ऎंदु हेळिदुदे इल्लियू हेळल्पट्टि तॆंब भावनॆयिंद, तद्भावं याति - आ परम पुरुषनिंद भावितवादुदन्नु हॊंदुवनु ऎंदु व्याख्यानवन्नु इल्लियू माडिरुत्तारॆ. आदरॆ कॆलवरु प्राणशब्दक्कॆ पंचवृत्ति प्राणवॆंदे अर्थ माडि प्राणवन्नु क्रमक्रमवागि कॆलवु स्थानगळल्लि उपासन कालदल्लि निल्लिसतक्कदॆंदू भूमध्यवू अ॰तह चक्र वॊंदॆंदू भागवतदल्लि हेळिदॆ ऎंबुदागि अभिप्राय पडुवरु. अभ्यास उपा सनगळ रीत्या अ प्रत्ययवू तदनुगुणवागि अभिलषितानुसार प्राप्तियॆं हेळल्पट्टवु. ऎल्ला भक्तरिगू हीगॆये ऎंदु तिळियतक्कद्दु. ई संदर्भदल्लि मनुस्मृतिय श्लोकवु (१२. १२. २) अनुसंधेयवु. “प्रशासितारं सषा मणीयांस मणीयसां । रुकाभं स्वप्न धीगत्य विद्यात्तु पुरुषं
 
 परम् ” ऎंबुदु ९ नॆय श्लोकक्कॆ सरिहोगुत्तदॆ. इल्लिन अनुशासितारं ऎंबुदक्कॆ प्रशासितारं सद्वेषां ऎंदु इदॆ, अणीयांस मणेयसां ऎंबुदक्कॆ बदलागि अणोरणीयांसं ऎंदु इदॆ, रुक्काभं ऎंबुदक्कॆ बद लागि, आदित्यवल्ल ऎंदु इदॆ, इल्लि स्वप्नधीगम्यं स्वप्नदल्लि बाहेंद्रियगळ उपरति इद्दु मनस्सिनिंद मात्रवे हेगॆ विषयग्रहण उंटो, हागॆये इल्ल * मनसातुविशुद्धन गृह्यते सूक्ष्मदर्शिभिः” ऎंदु व्यास स्मृतियल्लि हेळि रुवहागॆ मनस्सिनिंदले ग्राह्यनादुदरिंद, बा॰दिगळिंद अचिंत्यरूप नॆंदु मूलदल्लि हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who fixes his vital principle of life (in the space) between the eyebrows at the time of death with a mind unshaking on account of its having ascended to fulness of development through the force of yoga which is associated with devotion practised day by day--(and who meditates) on the Great Sage, that is, the omniscient the Ancient, who exists from the distant past the Ruler, who controls and governs the universe who 18 smaller than the atom, that is, subtler than the individual soul who is the dhaty387 of all, that is, who is the Creator of all: whose nature is inconceivable, that is, whose nature is radically different from that of all others: who has the lustre of the sun and who 18 beyond the tamas (or matter in its subtlest state),388 that is, whose form 18 supernatural, peculiar to Himself and divine-he who medi- tates on Him, the Divine Person conceived in this manner, there between the eyebrows, he reaches Him alone. The meaning is that he reaches His condition, becomes equal to Him in power and enjoyment 390
+
+Then He (Sri Krsna) speaks of the manner of meditation of the seekers after kawalya (the final state of self-sufficient self-realisation without God-realisation)
+
+**Notes:**  
+386 This form is based on many Śruts texte.  
+387 The distributor of karma-phala, according to Sri Sankara the sustainer and the nourisher, according to Sri Madhva.  
+388. Tamas is here taken to mean the primordial state of undifferentiated matter from which the evolution, of the universe starts Hence to be beyond tamas is to be transcendent. Sri Madhva, who glosses tamas as aryakta, interprets similarly. But Sri Sankara renders tamas as the darkness of delusion charac- terised by nescience and Aditya-varna as shining like the sun with the light of eternal intelligence.  
+389. This has to be compared with the näsikägra mentioned in VI. 13.  
+390. The omniscience and other qualities of the Lord here are to be meditated upon as helpful in securing for the meditator power and enjoyment, and not as characterising the Lord as the goal to be attained. Moreover, this form described for meditation during the last minutes is also the form to be meditated on earlier (T. C).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who fixes the life-breath, with the power of Yoga, between the eyebrows at the time of his death with devotion practiced day in and day out; he who contemplates on the omniscient, the Primeval, the Controller of the Universe who is smaller than the smallest (individual self), the Shrushti Kartha (creator), who is inconceivable, suncoloured and beyond darkness, having His own Divine form, he attains His form and achieves power and glory similar to His (9, 10).
 </details>
 </details>
 

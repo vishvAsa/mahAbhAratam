@@ -112,6 +112,22 @@ As the sins are not destroyed by the practice of कर्मयोग, one who 
 
 चारनॆंदु हेळल्पडुत्तानॆ. मिथ्या शब्दक्कॆ ऎल्ला कडॆयल्लियू अन्यथावागि रुव भावदल्लि प्रयोगवे विना शून्यवॆंबर्थदल्लि इल्लवु. भावरूपवाद जगत्तिगॆ शून्यरूप मिथ्यात्ववन्नु आरोपिसुवदु हेगो तिळियदु ; ऒंदु विधवागि इरु वदे इन्नॊंदु विधवागि तोरोणवे मिथ्यात्ववु. आत्मज्ञा नायोदुक्त - सरियाद आत्मज्ञानवन्नु हॊंदबेकॆंदु उद्यक्तनादवनु, विपरीतः - उप यवैषम्यदिंद फलवैषम्यवन्नु हॊंदिदवनू, विनष्ट - नष्टवाद आत्मवन्नु इवनु ऎंदरॆ पुनः संसारदल्लि मुळुगिदवन, भवतीत्यर्थ - आगुत्तानॆंब भिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 He who, having restrained the organs of action, remains thinking in his mind over the objects of the senses, 18 befooled in mind and is spoken of as a hypocrite (lat one of false conduct)
+
+He whose internal and external organs of sense are unconquered, on account of his sins not having been destroyed, who has undertaken to gain knowledge of the self, whore mind is turned away from the self on account of (its) being addicted to the objects of the senses, and who remains thinking only about the objects of the senses-(he) is spoken of as a hypocrite because he acts differently, having willed differently The meaning is that, (while) busily engaged in gaining knowledge of the self, he becomes perverted and lost 109
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who outwardly restraining the organs of action, lets his mind dwell on the objects of the senses, is a deluded person and a hypocrite (pretender). On the otherhand, he who, controlling...
+
+If not, the one who follows Jnaana Yoga becomes a pretender.
+
+The practice of Karma Yoga has not destroyed his sins since he has not conquered external organs and mind but struggling for winning the knowledge of the self - his mind is directed to sense objects and it dwells on them; such an one is a hypocrite, actions do not correspond with what he professes.
+</details>
 </details>
 
 विषयान् एव **स्मरन् य आस्ते**  
@@ -195,6 +211,11 @@ The meaning is that by practising the knowledge of the self in this way, he beco
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनंतर “ध्यायतो विषर्या पुंसः” (गी. २. ६२.) ऎंदु आरंभिसि, हेळिरुव हागॆ “बुद्धिनाशातृणति” ऎंदु हेळि रुव हागॆ नष्टवागुवनॆंब भाववु. हीगॆ कर्मयोगवन्नु त्यजिसि केवल ज्ञान योगवन्ने अवलंबिसुवॆनॆंदु यत्निसिद अधिकारियु मिथ्याचारि मात्रवे अल्लदॆ तुंबा दुर्दॆशॆयन्नू हॊंदुवनु. आदुदरिंदले आतनु निमूढात्मा ऎंदु हेळल्पट्टिरुवनु. तनगॆ यावुदु प्रयोजनकारि ऎंब विमर्शिसुव ज्ञानशून्यतॆ युळ्ळवनु विमूढात्मनु. ईग तनगॆ मुख्यवागि बेकादुदु आत्म याथात्म दर्शनवु, करयोगवन्नु त्यजिसिदुदरिंद अदक्कॆ बदलागि विषयगळ स्मरणॆये प्राप्तवायितु. निःश्रेयस्सिन हादि दूरवायितु. संसार बंधवु ऒदगितु. अदुदरिंदले निमूढात्मनु. ॥ ६ ॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Practising the knowledge of self thus, 'one becomes perverted and lost' (6).
 </details>
 </details>
 </details>

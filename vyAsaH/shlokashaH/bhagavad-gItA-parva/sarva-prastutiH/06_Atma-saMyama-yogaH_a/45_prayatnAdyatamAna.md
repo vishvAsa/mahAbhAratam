@@ -93,6 +93,20 @@ Yoga which is self realization.
 
 भाष्यार्थवु :-मॊदलिन शस्त्रानुसारवागि श्री भाष्यकाररु व्याख्यानमाडि रुत्तारॆ. शब्बा एनॆंदरॆ योगभ्रष्ट निगेनो कडॆगॆ ऒळ्ळे मानुष जन्मवु योग पूर्तिगनुकूलवागि उंटागबहुदु. आदरॆ ई उत्तर जन्मदल्लू, एकॆ योग भ्रष्टतॆयु उंटागकूडदु ? ऎंदरॆ अनेक जन्मार्जित सुकृतद बलदिंद निम्म गळॆल्ला तॊलगि सरियाद प्रयत्नवु उंटागुवदरिंद योगसिद्धि युंटु ऎंदु हेळुत्तारॆ. मॊदलु तत शब्दक्कॆ अर्थ बरॆयुत्तारॆ. ततः ऎंब शब्दवु यतः ऎंबुदर अर्थ सापेक्षॆयन्नु निरीक्षिसुत्तदादुदरिंद, यतः ऎंदारं भवु, यतः एवं योगमाहात्म - याव कारणदिंद योगाभ्यासद माहात्मियु इंताद्रू, ततः - आ कारणदिंद, अनेक जन्मार्जित पुण्य संचय्य - इदु अनेक जन्मसंसिद्धः ऎंबुदर व्याख्यानवु, अनेक जन्मग ळल्लि संपादिसल्पट्ट पुण्यगळ समूहदिंद (इदु हेतुगर्भविशेषणवॆंबभिप्राय दिंद तृतीयाविभक्तियिंद व्याख्यानवु) अनेक जन्मगळल्लि संपादिसल्पट्ट पुण्य समूहदिंद संसिद्ध किल्पिषः - योगसिद्धिगॆ विरोधिगळाद समस्त पापगळिं दलू बिडल्पट्टु ऎंदरॆ विघ्नगळ हति एनॊंदू इल्लदॆ, संसिद्धः ऎंदरॆ संजातः जन्मवॆत्तिदवनागि, प्रयत्नादतवानस्तु - प्रयत्न पट्टु इंद्रियनिग्रहमाडि योगाभ्यासदल्लि यत्न माडुवनिगादरो अथवा अत्यधिकवागि प्रयत्न माडुववनि गादरो, योगी चलि तोपि - योगियु योगदिंद चलनॆयन्नु हॊंदि दरू ऎंदरॆ योगियु योगभ्रष्टनादरू, पुनः परांगतिं याव योगिगॆ उत्तमवाद गतियाद आत्म साक्षात्कारवन्नु हॊंदिये हॊंदुवनु. ॥४५॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+45 But, because of this, the yogin who puts forth effort with deliberate endeavour (to restrain the senses), becomes fully free from sine, and getting well accomplished (for yoga) in the course of many births, goes to the supreme goal
+
+As the greatness of yoga is such, therefore the yogin w 10 puts forth effort with deliberate endeavour (to restrain the senses) becomes fully free from sins through the accum lations of religious merit gathered in many births, and having become one who is well accomplished (for yoga) reaches certainly in the end the supreme goal (of the vision of the self), even though he has wavered
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** about Yoga, he transcends the shabhda
+
+aspect of Despite having gone astray once, owing to the remarkable a Yoga, with merit gathered over many births, the Yogin striving diligently, cleansed of stains, 'becomes perfected' and reaches the Supreme state (45).
+</details>
 </details>
 
 **अतिशयित-पुरुषार्थ-निष्ठतया योगिनः सर्वस्माद् आधिक्यम् आह --**
@@ -107,6 +121,11 @@ Sri Krsna now speaks of the superiority of the Yogin above all others because of
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 । हीगॆ योगमाडुव रीतियन्नू अदरिंदुंटागुव सिद्दियन्नू सिदरु. हीगॆ मुगिसुव संदर्भदल्लि योगवु ऎल्ला धर्मगळिगिंतलू माहात्म यल्लि अधिकवादुद्दॆंदु हेळुवदु अत्यावश्यकवु ऎंदु तोरि, अदन्नु अत्यंत श्लाघिसुत्तारॆ. तपस्विगळू ज्ञाननिष्ठरू इतर कर्मनिष्ठरु इवरॆल्लरिगिंतलू आत्मन अमोघवाद स्वरूप चिन्नन माडुव कर्मयोगियु श्रेष्ठनादुदरिंद नीनु कर्मयोगवन्नारंभिसि योगियागु, ऎंदु मुंदिन श्लोकदल्लि हितोपदेश वन्नु माडुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (e, Sri Krana) speaks of the superiority of the yogin in regard to all (others), on account of his being devoted to that object of human pursuit which excels (all others)
 </details>
 </details>
 </details>

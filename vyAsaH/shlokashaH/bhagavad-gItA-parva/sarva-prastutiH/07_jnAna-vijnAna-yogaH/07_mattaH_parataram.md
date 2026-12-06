@@ -93,6 +93,18 @@ Sloka)
 
 महोदधि ऎंदु परतरत्ववन्नु उपपादिसुत्तारॆ, तथा-हागॆये ऎंदरॆ कारण तेन शेषितैन परतरनु हेगो हागॆये ऎंबर्थवु, ज्ञान-सर्वज्ञतॆ, शक्ति- अघटित घटनाशक्ति, बल-श्रमविल्लदॆ ऎल्लवन्नू धरिसुव सामर्थ्यवु, आदि-इवे गुणयोगेन च - कल्याणगुणगळ संबंधविरुवदरिंदलू, अहमेव परतरः-नानॊब्बने सर्वश्रेष्टनु. इल्लि मूलदल्लिल्लद अवधारणवु हेगॆ कूडुत्तदॆ ऎंदरॆ तनगॆ समरागलि अधिकरागलि इल्लवॆंब अर्थदल्लि हेळिद वाक्यवादुदरिंद कूडुत्तदॆ. नानॊब्बने सर्वश्रेष्ठनॆंदरॆ, तनगॆ समरू इल्ल वॆंदु हेळिदंतेनो आयितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 (Thus), other than Myself, there is nothing whatever which 18 higher, O Arjuna (Dhananjaya)
+
+In the manner in which I am the highest on account of being the cause and the proprietor, as the cause of both the prakrts which are the causes of everything and as the proprietor of even the intelligent soul which is the proprietor of all in entient things-in the same way I am the supreme through the possession of knowledge, power, strength and such other qualities There is, indeed, none other than Me, none different from Me and possessed of knowledge, strength and other qualities who is superior
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There is nothing superior to Me, Arjuna. Everthing rests upon Me as beads are strung on thread.
+</details>
 </details>
 
 **मत्तो ऽन्यत्** मद्-व्यतिरिक्तं **किञ्चिद्** ज्ञान-बलादि-गुणान्तर-योगि **परतरं नास्ति।**
@@ -187,6 +199,26 @@ I know that sutra and also the antaryamin you are talking about. Uddalaka then s
 
 शरीरगत दोषगळु आत्मावागिरुव जीवनिगॆ हेगॆ अंटुवदिल्लवो हागॆये तनगू अंटुवदिल्लवॆंदु हेळुत्तारॆ. तानु ऎल्लक्कू धारकनु, अवॆल्ला धारवु, हीगॆ इरुवदरिंद अवयवगत दोषगळु तनगॆ संबंधिसुवदिल्लवॆंब अभिप्रा यवु तोरिबरुवहागॆ हेळुत्तारॆ. सर्वमिदं-ई समस्तवॆल्लवू ऎंदरॆ, चिदचिद्दस्तु जातं कार्यावस्थं कारणावस्थं चकारणावस्थॆयल्लि इद्दु कार्यावस्थॆयल्लि तोरिबरुव ई समस्त चिदचिद्द स्तु समूहवू, मच्छरीर भूतं-ननगॆ शरीरवादवु, मच्छरभूतं ऎंदु मूलदल्लि ऎल्लि हेळिदॆ ऎंदरॆ, मुंदॆ सूत्र मणिगण इव ऎंब दृष्टांतदिंद तोरिबरुत्तदॆंब अभिप्रायदिंद हागॆ प्रयोगिसिरुत्तारॆ; ई दृष्टांतदिंद तत्त्वष्टा तदे नानु प्राविशत् ऎंब श्रुतिय प्रकार अनुप्रवेशवू, अ॰तरात्मत्ववू आश्रयाश्र याभाववू हेळल्पट्टवु. आदुदरिंदले प्रोतं ऎंदरॆ आश्रितं ऎंदु मुंदॆ व्याख्यानवु, इदक्कॆ आधाराधेय भाववॆंदू हॆसरुंटु. सू-ऒंदु धार दल्लिरुव, मणिगणवत् -रत्नादि मणिगळ समूहद हागॆ, आत्मतया-आत्मावागि रुव भावदिंद, अवस्मिते-इरुव, मयि-नन्नल्लि, प्रोतं ऎंदरॆ आश्रितं-आश्र यिसल्पट्टिवॆ. सूत्र दृष्टांतदिंद मणिगळॆल्ला हेगॆ ऒंदु सूत्रक्कॆ अधीनवो, हागॆ समस्त जगत्तू अनेक अंडगळू परमात्मनिगॆ अधीनवॆंबुदू, सूत्रवु हेगॆ अप्रत्यक्षवागि सूत्रवागि मणिगळल्लि अडकवागिदॆयो हागॆ परमात्मनु अदृश्यवागि अ॰तरात्मावागिद्दानॆंबुदू, तोरिबरुत्तदॆ. इदरिंद परमात्मनिगॆ अंतर्व्याप्ति मात्रवे ऎंदु भाविसतक्कद्दल्लवु ; बहिर्व्याप्तियू सह उंटॆंदु तिळिसुवदक्कागिये, प्रोतं ऎंदरॆ आश्रितं ऎंब व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7. Like collections of gems on a string, the whole of this (universe) 18 strung on Me.
+
+The aggregate of all the intelligent and non-intelligent things which form My body both in their causal state and in their state as effect, are like collections of gems on a string, strung on Me who remain as their Self. that is, they find their rest and support (in Me) 338
+
+18,
+
+And it is established that the universe and the Brahman exist in the relationship of the body and the soul in the Antaryamı-brāhmana
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O Partha, I am the original seed of all beings, I am the intelligence of the intelligent and the glory of the glorious.
+
+Of the mighty I am the might, devoid of passion and desire; in all beings I am the sexual desire that is not forbidden by scriptural injunctions.
+
+I am superior to i) all the things in this Universe comprising 'paraapara', (the higher and lower) Prakritis and I am their seshin (meaning controller) and ii) as the Possessor, in limitless proportion, of knowledge, power, etc. No other entity equal or superior to Me exists. The entire group of (chetana) animate and (achetana) inanimate objects whether in karanaavasthe (causal) or kaaryavasthe (effect) is strung on Me like beads with a thread. They all depend on Me (7).
+</details>
 </details>
 
 > यस्य पृथिवी शरीरम् (बृ॰ उ॰ 3।7।3)  
@@ -215,6 +247,13 @@ And it is proved that the universe of inanimate and animate beings exists as the
 
 अप्तरात्मनु, अपहत पाष्मा-हीगॆ ऎल्लादरल्लू अरात्मावागिद्दरू लीला विभूतिय पृथिव्यादिगळ संबंधदिंद तद्धतदोषलेशवू इल्लदवनु, दिव्य- पर मन शब्द वाच्यवाद दिवियल्लिरुववनु, अथवा परम पद निलयनु निया मकनु, देवः-लीलासक्तरु इदरिंद लीलाविभूतिनायकत्ववु हेळल्पट्टितु. अथवा ताने ज्योतिर्मयनागि सर्वप्रकाशकनु, एकः- अद्वितीयः, समाभ्यधि करहितनु, इंतवनु यारॆंदरॆ ई ऎल्ला अर्थवू बोधितवागुव पुरुषसूक्त नारायणानुवाक मूलमंत्रद्वयादिगळॆल्ला प्रतिपादनाद नारायण- लक्ष्मीपतियाद नारायणने ऎंदु हेळिरुत्तदॆ. बृहदारण्यक श्रुतियु समस्त जगत्तू परमात्मनिगॆ शरीरवॆंदु हेळितु. छांदोग्यवु “ऐतदात्म मिदं जगत्” (६.८.७.) ऎंदु जगत्तिगॆ अंतरात्मावागिरुव उपदेशवन्नु बोधिसितु. हीगॆ सर्वभूतगळिगू अ॰तरात्मानादननु यारु ऎंब चर्चॆयल्लि सुबालोप निषत्तु निस्संदेहवागि अखिलहेय प्रत्यनीकनागि नारायण शब्ददिंद तोरि बरुव कल्याण गुणाकरनु ऎंदु हेळितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(ie, , Brk Up III 7) and similar áruts texts, like "He whose body 18 the earth" (Brk Up III 7 3), "He whose body is the self" (Mädh
+
+Brh Up III 7 22), and "He is the inner soul of all beings, He is devoid of evil, He is the Lord in the Highest Heaven, He is the one Nārāyaṇa" (Sub Up VII) 339
+</details>
 </details>
 
 अतः सर्वस्य परम-पुरुष-शरीरत्वेनात्म-भूत-परम-पुरुष-प्रकारत्वात् सर्व-प्रकारः परम-पुरुष एवावस्थित इति सर्वैः शब्दैस् तस्यैवाभिधानम् इति तत्-तत्-सामानाधिकरण्येनाह -- **रसो ऽहम्** इति चतुर्भिः।
@@ -235,6 +274,14 @@ Thus, as everything constitutes the body of the Supreme Person forming only a mo
 (2) सुबाल ६
 
 हीगॆ शरीरात्मभाववन्नु चन्नागि ग्रहिसिदरॆ जगन्मथ्या ऎंदु हेळुव आवश्य कतॆयू इरुवदिल्लवु. ई श्लोकवु मिथ्यावादक्कू प्रत्युतविरुद्धवु. मणिगण विद्दरल्लवे सूत्रदल्लि प्रोतवागबहुदु मणिगणवे मिथ्यावादरॆ प्रोतवागु वदु हेगॆ ? स्वामि श्रीकृष्ण भगर्लारवरु तम्म विभूतिय वैविध्य, वैचित्र आनंत्य मॊदलादुवुगळन्नु तिळिसुवुदक्कागिये मणिगणवॆंदु हेळिकॊंडिरुवाग अवॆल्ला मिथ्य ऎंदु हेळुत्तारल्ला ऎंदु परितापपडबेकागिरुत्तदॆ. राजरुगळि गेने विचित्रानंत विभूतियुंटु. हागिरुवल्लि राजाधिराजनिगिल्लवे ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, as everything forms the body of the Supreme Person and is only a mode of the Supreme Person who is its Self, therefore the Supreme Person alone exists as having all things as modes Hence, by all words His denotation alone is effected He (Sri Krona) here teaches this by equating Him with such and such (things)
+
+**Notes:**  
+339 The Sub Up. text refers to Narayana and also indicates the Lord's freedom from imperfection in spite of being the inner soul of all. Svet Up III. 9 may be among the other texts indicated.
 </details>
 </details>
 </details>

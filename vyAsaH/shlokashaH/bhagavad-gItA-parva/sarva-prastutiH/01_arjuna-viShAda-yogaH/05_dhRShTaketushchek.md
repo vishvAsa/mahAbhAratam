@@ -63,6 +63,18 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** And mighty Yudhaamanyu, the strong Utthamaujas; and also the son of Subhadra and the sons of Draupadhi, all of them warrior chiefs.
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

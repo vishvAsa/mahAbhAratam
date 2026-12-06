@@ -61,6 +61,16 @@ title = "17 यो न"
 
 - उपायगळन्नु स्वीकरिसुवदन्नु कंडिरुवॆवु. आदरॆ निवृत्ति हॊंदिद जड्डियु लायरागि कॆलस माडुवदू, निवृत्तनाद इंजनियरु कंट्राक्ट्रुदारनागुवदू इवॆल्ला सरियल्लवु. आदुदरिंद शुभाशुभपरित्यागि ऎंदु हेळल्पट्टितु. इदक्कॆ ऒळ्ळॆ निदर्शनवागि रैक्टरन्नु हेळबवुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 He who full of devotion (for Me), feels neither joy nor aversion, neither grieves nor desires, and who ques up both what is meritorious and what is nful he is dear to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who neither rejoices nor hates, nor grieves, nor desires and renounces both auspicious and inauspicious things and is filled with devotion to Me, - he is dear to Me.
+</details>
 </details>
 
 **यो न हृष्यति** -- यन् मनुष्याणां हर्ष-निमित्तं प्रिय-जातं, तत् प्राप्य यः कर्म-योगी न हृष्यति;
@@ -156,6 +166,11 @@ who 'does not desire' anything like wife, son, fortune etc.; not already acired 
 
 शुभाशुभ परित्यागी ऎंदरॆ पापवत् - पाप हेगो हागॆ, पुण्य स्यापि - पुण्यक्कू कूड, बंधक हेतुत्वा विशेष त्वात् - बंधकक्कॆ कारणवागिरुवदर लेनू विशेषविल्लदुदरिंद, उभय परित्यागी - यावनु ई पुण्य पापगळॆर डन्नू परित्याग माडिरुवनो, इल्लि शुभ शब्दक्कॆ पुण्यवॆंदू अशुभ शब्दक्कॆ पाप वॆंब अर्थ हेगॆ ऎंदरॆ हागॆ महर्षिय प्रयोगवुंटु. श्री मद्रामायण दल्लि रावण वधानंतर मंडोदरी प्रलापदल्लि “शुभकृचुभ माड्कॊति पापकृत्पापमश्नुते । विभीषण स्सुखं प्राप्तं प्राप्तः पापमदृशं (रा. युद्ध. ११४-२६) पुण्य माडिदवनु पुण्यफलवन्नु हॊंदुवनु, पापमाडि दवनु पाप फलवन्नु हॊंदुवनु, ऎंबल्लि पापशब्दक्कॆ प्रतिद्वंदियागि उपयो गिसल्पट्टिरुवदरिंद शुभवॆंदरॆ पुण्यवु, अशुभवु अदक्कॆ विरुद्धवादुदागि पापवु हागॆये बृहदारण्यक श्रुतियल्लू ६. ४. ५. रल्लि “साधुकारी साधुर्भवति पापकारी पापोभवति” “पुण्यः पुण्यन करणाभवति पापः पापेन करणा” ऎंदु हेळल्पट्टिरुत्तदॆ. हागॆये आंजनेयनन्नु कुरितु हेळुव सीतावाक्यदल्ल, “पापानां वा शुभानां ना वार्हाणां प्लवंगम । कारंकरुण माडोण नकश्चिन्नापराधृति” (रा. युद्ध. ११७-४४) शुभ शब्दवु पापक्कॆ प्रतिद्वंदियागिये प्रयोगिसल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who does not feel joy, that is, that karma-yon, who getting all those things which are the cause of joy in men does not feel joy who feels no aver 1on that is, does not hate, after getting anything which is not liked who,. fter experiencing that which is the cause of grief in men like the los of wife, son, wealth etc, does not grieve who does not desire for anything of that kind, not already obtained by him (the loss of which will cause grief) and who gives up both what is meritorious and what is smful, that is who because even with reference to punya there no difference in being the cause of bondage like sin gives up both (punya and sm) 612 he who is like this and full of devotion (for Me), he is dear 10 Me
+</details>
 </details>
 
 **शुभाशुभ-परित्यागी** -- पापवत् पुण्यस्यापि बन्ध-हेतुत्वाविशेषाद् उभय-परित्यागी;
@@ -184,6 +199,11 @@ who 'renounces good and evil,' i.e., who renounces both merit and demerit becaus
 सुकृत माडि स्वर्गादि फल गळन्नु हॊंदिदरू, मोक्षविल्लदुदरिंद बंधकगळे ऎंदु तिळिसुवदक्कागिये, बंधक हेतुत्वा विशेषात' ऎंब प्रयोगवु. पुण्यवू कूड पापक्कॆ समा नवु ; ऎरडू बंधकगळादुदरिंद मोक्षवन्नु हॊंदुववनु ऎरडन्नू कळॆदु कॊळ्ळुवुदु आवश्यकवॆंदु श्रतियु “पुण्यपापेविधूय निरंजनः परमं साम्यमुति” ऎंदु हेळिरुवदरिंद, ई कनिष्ठॆयुळ्ळ उपासकनू कूड शुभाशुभ परित्यागी यागिरबेकॆंदु हेळल्पट्टितु. हागॆये पुनः श्रुतियु “सुकृत दुष्कृतेधूनुते” ऎंदु हेळिरुत्तदॆ. (कौ १) सुकृत फलद नाशवू मुक्तनागुवनिगॆ हेळल्पट्टिरुत्तदॆ ; आदुदरिंद पुण्यवन्नू पापदॊडनॆये “सेरिसि सरे पात्मानोंतोनिवने” (छा॰, ८, ४, १) श्रुतियु समस्त पापगळु ऎंदु हेळिरुत्तदॆ ; ई अभिप्रायवन्ने “इतरस्या म असंश्लेष पातेतु” ऎंब ब्रह्मसूत्रवु (४. १. १४) उपपादिसुत्तदॆ. पुण्यक्कू कूड मोक्षविरोधित्वविरुवदरिंद मुक्तनागुवनिगॆ अवुगळ अश्लेष विनाशगळन्नू श्रुति गळु बोधिसुत्तवॆ. सुकृत फलगळाद अन्न आयुरारोग्य स्वर्गप्राप्ति मुंताद फलगळू देहावसनानंतर बिट्टु होगुत्तवॆंब भाववु. हीगॆ देहावसान कालदल्लि पुण्य पापगळ अश्लेष विनाशविद्दु द्दादरॆ, अवु तानागिये तॊलगुवद
 
 रिंद शुभाशुभ परित्यागियागि एकॆ इरबेकॆंदु पूर्व पक्षतंदरॆ “ प्रक्षाळनाधि पंकस्य दूरादस्पर्शनंवरम् ” ऎंदु हेळिरुवहागॆ कॆसरु तुळिदु कालु तॊळॆयुवदक्किंत, कॆसरन्नु तुळियदे इरुवदु उचितवल्लवे ? कॆसरु तुळिद हागॆ पुण्यपापगळन्नु माडुवदु मुमुक्षुविगॆ स्वरूपहानियु. पुण्य पापग ळॆरडू बेडिगळागि बंधकगळे, पापगळु कब्बिण बेडिगळादरॆ, पुण्यगळू चिन्नद बेडिगळे ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'yo na hrishyathi' meaning' that which gives joy' to one will not affect the Karma Yogin, who also does not hate on receiving something unpalatable; the one who is not grieved, at losing near relatives like wife, son or a fortune; one who despises 'merit' and 'demerit' equally as they both cause 'bandha' (bondage); such a devotee is dear to Me (17).
 </details>
 </details>
 

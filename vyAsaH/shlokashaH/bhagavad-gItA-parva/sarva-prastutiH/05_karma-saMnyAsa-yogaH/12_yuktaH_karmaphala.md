@@ -59,6 +59,11 @@ title = "12 युक्तः कर्मफलम्"
 
 भाष्यार्थवु :- ऒंदे कर्मक्कॆ बंध हेतुवागोणवू बंधमोक्षक्कॆ हेतुवागोणवू सह सहकारिविशेषदिंद कूडुत्तदॆ, हेगॆंदरॆ, फलाभि संधियुक्त वागि अनुष्ठिसिदरॆ बंधक्कू, फलाभिसंधिरहितवागि ईश्वर प्रीतिगागि नडॆसि तानु माडलिल्लवॆंब अनुसंधानविद्दरॆ बंधक निवृत्ति, सहकारियागुत्तदॆंबुदन्नु विशदीकरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 He who is devoted (to the quest for self-realisation) gives up the frunts of works and attains enduring peace. One who is not (so) devoted gets attached to the fruits (of works), being impelled by desire, and becomes subject to bondage
+</details>
 </details>
 
 **युक्त** आत्म-व्यतिरिक्त-फलेष्व् अचपल आत्मैक-प्रवणः,
@@ -122,6 +127,18 @@ Self. Performing acts for attaining desired fruits is the meaning – काम�
 
 माति-ऎंदरॆ, स्थिरा-स्थिरवाद आत्मानु भवरूपवाद, निर्वृति माति सुखवन्नु हॊंदुवनु भगवदुपासनक्कॆ अर्हनागुवनॆंब भाववु. नैषिकीं शां ऎंदु मूलदल्लिरुवदक्कॆ साक्षान्नॊक्षवन्ने कर्मयोगनिष्ठनु हॊंदु वनु ऎंब भ्रम निवारणक्कागि अदक्कॆ व्याख्यानवागि, स्थिरां आता नुभवरू पां निवृति वाति ऎंदु श्री यतिवर्यरु व्याख्यान माडिरुत्तारॆ; कर्म योगवन्नु हीगॆ अनुसुवदरिंद स्थिरवाद आत्मानुभवरूपवाद सुखवन्नु हॊंदुवनॆंदु अर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who 18 devoted (or yukta) 18 one who is free from longing towards fruits other than (the realisation of) the self and is exclusively devoted to the self. Giving up the fruits of works and performing works only with a view to purify the self, he attams enduring peace that is, be attains the bliss which 18 of the form of the experience of the self and is lasting One who is not (so) devoted has longing for fruits other
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** 11) sake of self-purification
+
+Such a yogin not going after fruits of action but mainly concerned with the self and self- purification attains ever-lasting peace of the nature of bliss emanating from 'lasting experience of the self'.
+</details>
 </details>
 
 **अयुक्त** आत्म-व्यतिरिक्त-फलेषु चपल आत्मावलोकन-विमुखः **काम-कारेण फले सक्तः** कर्माणि कुर्वन् नित्यं कर्मभिर् **बध्यते** -- नित्य-संसारी भवति।
@@ -175,6 +192,16 @@ sloka.
 
 अयुक्त ऎंदरॆ, आत्मव्यतिरिक्त फलगळल्लि चपल नागिरुववनु, आकारणदिंदलॆ, आत्मावलोकन विमुख - आत्मस्वरूपवन्नु साक्षात्करिसुवदक्कॆ विमुखनागि, कामकारेण - आशॆय प्रेरणॆयिंद, फलेसक्त फलदल्लि संबंधवुळ्ळवनागि, काणि कुर्श्व - कर्मगळन्नु माडुववनागि, नित्यं यावागलू, करभि र्बध्यतॆ - कर्मगळिंद बंधिसल्पडुत्तानॆ ऎंदरॆ, नित्य सं सारी भवति - यावागलू संसारबंधदल्लिरु ववने आगुवनु. ताने नित्य संसारि यागुवहागॆ माडिक्कॊळ्ळुवनॆंब भाववु. निबद्धतॆ ऎंबुदक्कॆ नितरांबते ऎंबर्थवु तोरिबरुवदरिंद नित्य संसारी भवति ऎंब प्रयोगवु. हीगॆ मोक्षार्थियागि फलाभि संधिरहितनागि कर्मगळन्ननुष्ठिसि, परम पुरुषाराधन रूपदल्लि आतनल्लि समर्पिसि, माडुवदिल्लवु ; तनगॆ प्राप्तवाद करण कळेबरग ळिंद नडॆदुदु ऎंब अनुसंधान बरुवतनकवू नित्य संसारि ऎंब भाववु. आत्म स्वरूप याथात्मवन्नरितवनु आतर वस्तुगळल्लि ममतॆयन्निडदॆ फलदल्लि सण्ण विडदॆ कर्ममाडुत्तानादुदरिंद, मोक्षक्कॆ साधनभूतवाद आत्मसाक्षात्कार वन्नु हॊंदुत्तानॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+than the self He is disinclined to the vision of the self Being impelled by desire, he becomes attached to the fruits (of work) and performs works and gets bound for ever by karmas That is, thus be is per- petually in the cycle of births and deaths.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+On the otherhand an unsteady person led by desire becomes ‘attached to fruits of actions' and remains tied down to samsaara i.e. cycle of birth and death.
+</details>
 </details>
 
 अतः फल-सङ्ग-रहित इन्द्रियाकारेण परिणतायां प्रकृतौ कर्माणि सन्न्यस्यात्मनो बन्ध-मोचनायैव कर्माणि कुर्वीतेत्य् उक्तं भवति।  
@@ -202,6 +229,21 @@ What is said is this: Free of attachment for fruits and attributing one's action
 हागॆ आत्म स्वरूप यथार्थज्ञानविल्लदवनु, आत्मव्यतिरिक्त विषयगळल्लि लंपटनागुवदरिंद आत्मसाक्षात्कारविल्लदवनागि, संसारबंधदल्लि बिद्दु तॊळलुवनॆंदु हेळल्पट्टितु. हिंदॆ ८नॆय श्लोकद वकिंचित्करोमि ऎंदा रंभिसि ई श्लोकांत्यदवरॆगू माडल्पट्ट उपदेशद मुख्यसारांशवन्नु ई मुंदिन वाक्यदिंद तिळिसुत्तारॆ- अतः - आ कारणदिंद, फलसङ्गरहित- अनुष्टि सुव कर्मफलदसंबंधविल्लदवनागि, इंद्रियाकारेण परिणतायां-इंद्रिय गळ रूपदिंद परिणामवन्नु हॊंदिद प्रकृत - प्रकृतियल्लि, कराणिसंन्यस्य कर्मगळन्नु इट्टु ऎंदरॆ, प्रारब्ध कर्मानुगुणवागि देहवु कॆलसगळन्नु नडॆसु तवॆ ऎंब अनुसंधानवुळ्ळवनागि, काणि कुत कर्मगळन्नु माडतक्कद्दु. इत्युक्त॰ भवति - ऎंबभिप्रायवु उपदेशिसल्पट्टंतायितु.
 
 कत्वं न स्वरूप प्रयुक्त मिति विवेक विषयेण मनसा साणि
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, what is said is that, devoid of attachment to fruts and attributing works to the prakrts which has evolved into the form of the senses, one should perform works only for the sake of freedom from bondage of the self
+
+Then, the making over of the agency to the pakriti wluch has evolved into the form of the body is taught
+
+**Notes:**  
+232 This city is the human body, the nine gateways being the eyes, the ears, the nostrils, the mouth and the organs of excretion kath Up (VI) makos the gateways eleven-probably adding the fontanelle and the navel T C thus makes clear the figure The city is the body, the senses are the citizens, the Lord is its ruler and the individual self is a servant of the Lord Verse 15]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That is, unattached to fruits and attributing actions to Prakriti (Brahman) which has assumed the 'form of senses', one's actions should be aimed at freeing onself from samsaara (12).
 </details>
 </details>
 </details>

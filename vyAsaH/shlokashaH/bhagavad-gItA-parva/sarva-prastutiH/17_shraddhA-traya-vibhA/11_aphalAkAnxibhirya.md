@@ -74,6 +74,16 @@ Sloka 17.11 17.11
 
 भाष्यार्थवु, फलाकांक्षा रहितैः पुरुषोः- इदु अफलाकांक्षिभिः ऎंबुदर व्याख्यानवु, फलदल्लि आशॆयिल्लदिरुव पुरुषरिंद, फलविल्लद कर्मविल्लवु; मत्तु प्रयोजनमनुद्दिश्य नमंदोपिप्रवर्तते ऎंदु हेळिरुव हागॆ याव अधिकारिये अगलि, प्रयोजनविल्लदकारदल्लि प्रवर्तिसुवदिल्लव, हीगिरु वाग युज्ञानुष्ठानक्कॆ शास्त्रविहित फलवुंटु, अदु बंधकवादुदु; अंतह फलवु मोक्षार्थिगॆ बेकिल्लवादुदरिंद फलाकांक्षा रहितै ऎंदु व्याख्यान माडिदरु ; हागॆ बंधकरूपफलवन्नु कॊडुव कर्मवन्नु फलापेक्षॆयिल्लदॆ ताने एकॆ अनुष्ठिसबेकु ? ऎंदरॆ, हागॆ फलाकांक्षॆरहितनागि तनगॆ विहितकर्म वन्नु अनुष्ठिसिदरॆ परम पुरुषनु प्रीतनागुवनॆंबर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 That sacrifice (or worship) is characterised by the saliva-guna which is performed by those who have no desire for fruits, with their manda convinced that it assuredly should be performed as laid down in the kūstras
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The sacrifice (worship) characterised by sathva is offered by those who expect no return with the conviction that it should ) be offered as ordained in the scriptures
+</details>
 </details>
 
 **विधिदृष्टः** शास्त्र-दृष्टः, मन्त्र-द्रव्य-क्रियादिभिर् युक्तः।
@@ -151,6 +161,16 @@ Sloka
 20. no]
 
 रिंद अपेक्षितवल्लवॆंब भावदिंद, अदन्नु अनुष्ठिसुवदु मात्र तन्न कर्तव्यवॆंदु, मनस्समाधाय, मनस्सिगॆ शांततॆयन्नुंटुमाडि यो यज्ञः इज्यते- याव यज्ञवु अनुष्ठिसल्पडुत्तदो, सः- अंतह यज्ञव, सात्विक- सात्विकवा दुदु. इल्लि यष्टव्यं ऎंदिष्टु मात्र विरुवदक्कॆ भगवदाराधनन स्वयं प्रयोजन तयायष्टव्यं ऎंब व्याख्यानवु हेगॆ? ऎंदरॆ मुमुक्षु विन कर्मानुष्ठानवु कर्मयोगदल्लि हागॆये उपपादितवागिरुवदन्नु मनस्सिनल्लिट्टु अदन्नु ज्ञापककॊडुवदक्कागि हागॆ प्रयोगवु, स्वयंप्रयो जनवॆंदरॆ यज्ञानुष्ठानवु परम पुरुषन प्रीतियन्नु संपादिसिकॊडु वदाद्दरिंद आ यज्ञानुष्ठानवे स्वयंप्रयोजनवे विना, अदरिंदुंटागुव अल्पारफलगळल्लवॆंदु तोरिसुवदक्कागि हागॆ व्याख्यानवु, यष्टव्यमेव ऎंबल्लिरुव अवधारणदिंद ई अर्थवु सूचितवु. यज्ञशब्दद यजदेव पूजा यां ऎंब धात्वर्थवु परमपुरुषाराधनरूपवादुदु यज्ञवॆंदु बोधिसु वदरिंद हागॆ उपपादनवु. इल्लि मनस्समाधाय ऎंबुदर तात्पर्यवु मनस्सिन शान्यतॆय ऐकाग्रतॆयू यज्ञानुष्ठानदल्ले इरबेकॆंदू, अदु संपूर्णतॆयन्नु हॊंदुवदक्कागि बेकाद श्रद्धायुक्तवागिरबेकॆंदू, हेळि द॰तायितु. अल्पार फलकॊडुव यज्ञगळन्नु परम पुरुषाराधनरूपदल्लि माडिदरू बंधकवागुवदिल्लवो ? ऎंदरॆ नकर्मलिप्यतेनरे ऎंदु श्रुतियु हेळिरुवदरिंद बंधकवल्लवु. नरे-अंतह अल्पास्थिरफलगळल्लि नरमतइतिनरः ऎंब व्युत्पत्तियिंद, ऐहिक मॊदलादवुगळल्लि ममतॆयन्नु तॊरॆद प्रपन्न नल्लि नकर्मलिप्यते परम पुरुषाराधनॆय रूपदल्लि अनुष्ठिसल्पट्ट यज्ञादिकरवु लेपिसुवदिल्लवु, बंधकवल्लवु ऎंब भाववु, इल्लि सात्विकयज्ञद लक्षणमात्र हेळल्पट्टितु. मूलदल्लि अंतह सात्विक यज्ञानुष्ठानद फलवु हेळलिल्लवु ; एकॆंदरॆ इदु हिंदॆये द्वितीय तृतीयाध्यायगळल्लि हेळल्पट्टिरुवदरिंद ऎंदु भाविसतक्कद्दु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That sacrifice is characterised by the quality of sattva, which 18 performed by persons who have no desire for fruits, with their minds convinced that it should assuredly be performed, that is, that it should be performed for its own sake as worship of the Lord and as enjoined in (scriptural) mandates (vidhidrsta), that is, as found in the sastras associated with hymns, materials and rituals
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Sattva is the distinguishing mark of sacrifice performed without any desire for fruits i.e., sacrifice for its own sake as worship of the Lord as prescribed in shaastras with mantras/dravya/ kriye (11).
 </details>
 </details>
 </details>

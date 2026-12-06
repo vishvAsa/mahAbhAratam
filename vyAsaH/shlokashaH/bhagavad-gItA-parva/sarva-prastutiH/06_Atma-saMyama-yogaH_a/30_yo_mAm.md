@@ -118,6 +118,20 @@ Supreme is all pervasive (सर्वव्यापि) and everything is supp
 
 आधेयवु ऎंब तात्पर्यवु तोरिबरुत्तदॆ; आदरॆ इवु मेलॆमेलॆ तोरुव अर्थ गळादरू प्रकरणक्कॆ उपयुक्तवादवुगळु अल्लवु. हिंदिन श्लोकक्कू ई श्लोकक्कू संस्कृतियु आग दॊरॆयुवदु दुर्लभवु. तस्य ऎंबुवदु ई योगियन्नु कुरित विषयवु. अदैतिगळु आक्यवन्नु हेळि ई मेलिन अर्थवन्नु समर्थनॆ माडु तारॆ. हिंदिन श्लोकदल्लि सव दर्शित्ववु हेळल्पट्टिते विना आत्मक्यवल्लवु. समभाव वॆंदु हेळिदुदरिंद पृथाव उंटॆंबुदु सिद्धवु. इदू अल्लदॆ नवाहं ऎंब श्लोकदल्लि ई आत्मरू सर्वॆश्वरनू सह हिंदॆये इद्दर, ईगलू इद्दा मुंदॆयू इरुवरु ऎंदु हेळिदुदरिंद आत्मकत्ववु गीता प्रमाणदल्लि सिद्धि सुवदु कष्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 He who sees Me in all (selves) and sees all (selves) in Me -to ham I am not lost, nor is he lost to Me
+
+He who, having reached a more developed stage of yoga and realised (intellectually) similarity of nature with Me, sees similarity to Myself in all things which are selves, when they are free of punya and papa and when they remain in their own essential nature, as declared in (the Srut text), "Being untainted, he (ie, the wise seer) attains the highest degree of equality (with the Brahman)” (Mund. Up III 13), and sees Me in all things which are selves and sees all things that are selves in Me that is, on seeing one of them (te, the selves), sees another also to be thus, on account of their similarity to one another to such a person, who sees the nature of his own self, I do not become lost because of the state of similarity to him that is, I do not attain the state of being invisible (to him) He (1 e., that yogin), seeing his own self as similar to Me, always remains within sight to Me also when I am seeing Myself, because of similarity with Me 300
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He who sees Me in every self and sees every self in Me, never loses sight of Me, and I never lose sight of him.
+
+Jeeva - Paramaathma saamya- at the highest of maturity, those who perceive similarity with Me, thereby all selves to Myself, then they will be freed from good and evil and remain in their own essence as stated in Mundaka Up. 3.1.3:.. sees Me in all selves and all selves in Me.
+</details>
 </details>
 
 अन्योन्य-साम्याद् अन्यतर-दर्शनेन अन्यतरद् अपीदृशम् इति पश्यति
@@ -221,6 +235,11 @@ In this sloka, contemplation of the state of परमसाम्य with प�
 भ, मां पश्यति, समात्मवस्तु च मयिपश्यति ; अन्नोन्यसाम्रादन्यतर हर्तनेन अन्यतरद दृशमितिपति, तस्य स्वात्मरूपं पठ्य तोहं तत्वा म्यान्न प्रणश्यामि - नादर्शन मुप मि ; ममा मां पत्यतो वाम्यात् स्वात्मानं मत्सममवलोकर्य सदा उपयाति ॥३oll वन्नु, मयिपशृति - नन्नल्लि काणुवनो ऎंदरॆ ननगॆ समान भावदल्लिरुव हागॆ कालु पनो, इदरभिप्रायवेनॆंबुववन्नु उपदेशिसुत्तारॆ.
 
 ऒंदु व्यक्तिय दर्शनदिंद सर्वव्यक्तिदर्शन उंटागुत्तदॆंब भाववु. इंतह कर्मयोगिगॆ श्री कृष्णनु तानु माडुव अनुग्रहवन्नु उत्त रार्धदिंद तिळिसुत्तारॆ. हीगॆ आत्मरुगळिगॆ परमात्मनॊंदिगॆ समभाववन्नु तिळि दवनिगॆ सर्वज्ञनाद नानु अदर्शनवन्नु हॊंदुवदिल्लवु. ऎंदरॆ अवनिगॆ नानु सदा दर्शनवन्नु कॊडुत्तिरुवॆनु. भक्तियोगदल्लि नन्नन्नु साक्षात्करिसुवदक्कॆ अर्हनागि माडुवॆनॆंब भाववु. हागॆये आ विसाकदॆलॆयन्नु हॊंदिद योगि यु ननगॆ अदर्शनवन्नु हॊंदुवदिल्लवु. इल्लि प्रणश्यामि, प्रणश्यति ऎंब पद गळिगॆ साधारणवागि तोरुव नष्टवागुवदु ऎंबर्थवल्लवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one perceiving his own self as being similar to Me will remain within My sight i.e., I am viewing myself, owing to similarity of his self with Me' (30).
 </details>
 </details>
 

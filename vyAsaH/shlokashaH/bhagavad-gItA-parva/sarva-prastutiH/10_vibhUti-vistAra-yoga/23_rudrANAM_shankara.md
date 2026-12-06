@@ -62,6 +62,20 @@ title = "23 रुद्राणां शङ्करश्चास्मि"
 
 शरोहम- प्रधाननागिरुव शरनामक रुद्रनू नाने; यक्षरक्षसां- यक्षरक्षस्सुगळल्लि, वैश्रवणोहम् - विश्रवस्सिन पुत्रनागि, धनैश्वर्यगळिगॆ अधिपतियागि, रावणनिगॆ तम्मनागि प्रख्यातनागिरुव कुबेरनू नाने, यक्षरक्षस्सुगळन्नु इल्लि ऒट्टु गूडिसि हेळिरुवदु जातियल्लि अवरुगळिगॆ तुंबा व्यत्यासविल्लवॆंब भावदिंद ऎंदु ऊहिसबहुदु. ताने राक्षसनल्लदिद्दरू राक्षसराजनिगॆ तम्मनु, अथवा अवरिब्बर पंगडक्कू कुबेरनु अधिपति ऎंब भावदिंदलादरू इट्टु कॊळ्ळबहुदु ; वसनां अष्टानां अष्ट वसुगळल्लि पावकोहम्-श्रेष्ठनाद पावकनामकनु नाने ; शिखरिणां ऎंदरॆ शिखरशोभिनां पतानां-शिखरगळिंद शोभिसुव पर्वतगळ मध्यदल्लि, मेरु रहम्-स्वर्णरत्नगर्भितवागि माहात्मियन्नु हॊंदिद मेरु पर्व तवु नाने, पर्वतगळल्लि मेरुवु नानु ऎंदु हेळदे, शिखरिणां ऎंब प्रयो गदिंद सामान्य पश्वतगळु हेळल्पडलिल्लवॆंदू शिखरदिंद शोभायमानवाद पर्वतगळु विशेषिसि हेळल्पट्टवॆंदू तिळिसुवदक्कागि शिखर शोभिनां ऎंब दागि व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 Among the Rudras, I am Sankara, and (I am Kubera) the lord of wealth in relation to the Yaksas and the Raksasas
+
+I am the
+
+510." The twelve Adityas are called Dhatr, Aryaman, Mitra, Varuna, Indra, Vivaevat, Pusan, Parjanya, Amia, Bhaga, Tvaert, and Vimu The Puranas make them the twelve suns shining during the twelve months of the year, one for each month... In the Mahabharata and in a wide range of our sacred literature, Visnu is regarded as the chief among the Adityas" (LG II., PP 276-7)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among the eleven Rudras I am Shankara ; among yakshas and Raakshasas I am Kubera (The Lord of wealth); of the Vasus, I am Agni and of the mountains I am meru
+</details>
 </details>
 
 **यक्ष-रक्षसां** वैश्रवणो ऽहम्;
@@ -106,6 +120,11 @@ Among the eight Vasus I am Agni.
 
 शिखरि ऎंबल्लि प्रत्ययदिंदले विशिष्टतॆयू तारा प्रशंसॆयू बोधिसल्पट्टवॆंदु तिळियतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+god of fire among the Vasus, and among mountains with (beautiful) peaks, I am Meru
+</details>
 </details>
 
 **शिखरिणां** शिखर-शोभिनां पर्वतानां मध्ये **मेरुर् अहम्॥**
@@ -140,6 +159,24 @@ Eight Vasus are mentioned as – आपः, ध्रुवः, सोमः, �
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मुंदॆये स्थावराणां हिमा लयः ऎंदु इरुवदरिंद इल्लि सामान्यतः हेळल्पट्टितॆंदू मेरुशि खरिणा महं ऎंबल्लि विशेषतः हेळल्पट्टि तॆंदू भाविसबहुदु शिखरिणां ऎंबुदरिंद विशेषवन्नु हेळि, आ शिखरिगळल्लि मेरुवु श्रेष्ठवादुदॆंदु हेळल्पट्टितु ॥२३॥ मूलक्कॆ अर्थवु:-पुरोधसांच-राजपुरोहितरुगळल्ल, हे पार्थ. ओ पृथु ऎंबवळ कुमारनाद अर्जुननॆ, मां- नन्नन्नु, मुख्यं-मुख्यनाद बृहस्पतिम् - बुद्धि श्रेष्ठरल्लि अग्रगण्यनागि देव पुरोहितनाद बृहस्पतिय न्नागि, निद्दि-तिळि; ज्ञानविज्ञानगळिंद बृहत्ताद पति ऎंबुदरिंदले बृहस्पति शब्दक्केने उत्कर्षवु; सेनानीनां-सेनानायकरल्लि, स्कंदः- देवसेनानायक नु अहमस्मि नानागिद्देनॆ; इल्लि अहं ऎंदु प्रथमाविभक्तियु इरुवदरिंद, पूर्वार्धद अन्वयवु कूडुवुदिल्लवु सरसां-भूमियिंद सुत्तुवरियल्पट्ट जलाशयगळल्लि ऎंदरॆ प्रवाहविल्लदॆ सरस्सुगळॆंदु हेळिसिकॊळ्ळुव जलाशयगळल्लि ऎंब भाववु, सागरोस्मि नानु श्रेष्ठ वाद, अगाधवागि अलॆगळिंद घोषिसुव, अनेकरत्न गळिगॆ आकरवागि बहुविशालवागिरुव, प्रसिद्ध नाद सागरनागिरुत्तेनॆ ।२४।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among the eleven Rudras, I am Sankara In relation to the Yakṣas and the Raksasas, I am (Kubera) the son of Vibra vas.513 I am the god of fire among the eight Vasus Among those with peaks, that is, among those mountains which shine with (beautiful) peaks, I am Meru
+
+**Notes:**  
+513 Both Raksasas and Yaksas are said to be descended from Pulastys or, according to another account, from Khadi Kubera 18 regarded as the lord of both, though he is a Yaksa.  
+514. "Briefly, japa is silent meditation we perform a japa, when, muttering inaudibly, we go through a formula known as a mantra. In this process, the mind is concentrated on the object of meditation.."(L. G. II, p. 281).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Among eleven Rudras I am Shankara.
+
+Among Yakshas and raakshasaas, I am Kubera, the son of Vishravas.
+
+Among the eight vasus, I am Agni; among the mountain ranges adorned with mounts, I am Meru (23).
 </details>
 </details>
 </details>

@@ -118,6 +118,31 @@ They also know that संसार is अपुरुषार्थ of the hig
 
 नावॆयु, ई नावॆयु सिक्किदकडॆगॆ ई संसार समुद्रदल्लि हॊडॆदुकॊंडु होगि ई ऒळगिरुव आत्मनु ऎल्लि नाश माडुत्तदो ऎंदु गुरुवॆंब ऒळ्ळॆ, नावॆयन्नु नडॆसुवनिद्दानॆंदु हेळिदरु. अदू अल्लदॆ, मयानुकूलेन नभस्वते रितं - अनुकूलवाद गाळिय रूपदल्लिरुव नन्निंद प्रेरितवादुदु; इंतह शरीरवॆंब नावॆयन्नु कॊट्टिद्दरू, ई संसारवॆंब समुद्रवन्नु, यावनु नतरेत - दाटुवदिल्लवो, स आत्महा - अंतवनु तन्न आत्मावन्नु ताने नाशमाडिकॊळ्ळु वनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+in the com- Sri Madhva who is the
+
+3. Persons who have no faith in this dharma, O Arjuna (Parantapa), persist, without attaining Me, in living on in the mortal path of
+
+samsara
+
+Persons remaining without faith even after having reached the stage suitable for the practice of this dharma, which is called worship, which is of the form of being surpassingly dear on account of its having for its object Myself who am surpassingly dear, which is the means for the attainment of Myself constituting final beautitude and which is inexhaustible--they do not have the eagerness resulting from con- fidence (in the dharma) Without attaining Me, they go on living and living in the path of samsara whose nature is death.15 The meaning is 0, what a wonderful thing this is 1416
+
+Listen then (to a description) about the greatness surpassing all thought of Myself, who am the object of attainment 417
+
+**Notes:**  
+415. The path of sahara is mortal because it obstructs and harasses the self, or because death is experienced in it (T. C.).  
+416. The power of evil karma is so wonderfully great (T C.)  
+417. So far the greatness of the means of attainment has been taught. Mow it is stressed by a description of the greatness of the object of attainment (T. C.). B. G-8 THE BEAGAVAD-GITA prietor in order to sustain and rule this universe
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord emphasizes the all-important 'faith' without which such of those who become suitable for practice of this Dharma which having Me as goal
+
+is immensely dear being means to attain Me, will slide back to samsaara.
+</details>
 </details>
 
 अहो महद् इदम् आश्चर्यम् इत्य् अर्थः।
@@ -152,6 +177,11 @@ Sloka
 
 हीगिद्दरू कूड ई सुसमयदल्लि तन्नन्नु भजिसिदवनु निर्भाग्यनु, तन्न आत्मावन्नु ताने हाळुमाडिकॊळ्ळुववनॆंदु हेळल्पट्टितु. इदु तुंबा आश्चय्य वादुदु ऎंब भाववु. अहो आहह, इदं - हीगॆ परम पुरुषार्थदिंद हिंतिरुगुवदु, महदाश्चर्यमित्यर्थः - महत्ताद आश्चर्ययुक्तवादुदॆंब भाववु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord, calling it strange, says that it is caused by the evil Karma.
+</details>
 </details>
 
 शृणु तावत् प्राप्य-भूतस्य ममाचिन्त्य-महिमानम् --
@@ -166,6 +196,11 @@ Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि आश्चर्यवु यावुदु ? ऎंदरॆ सुकृतवन्नु अनुष्ठिसुव वेळॆयल्लि विघ्नवागि प्रारब्ध कर्मवु तलॆदोरुवदु; अथवा, निरतिशय सुखद ज्ञानविद्दू, तत्पाप्तियु नन्न अनुग्रहदिंद सुलभवागिद्दरू, श्रद्धॆ इल्लदॆ साधनानुष्ठान माडदिरुवदु. प्रारब्ध कर्मवासना जनित प्रतिबंधकरूप अंतश्यतुगळन्नु नीनु आ कारणदिंद जयिसतक्कद्दॆंब भावदिंद परंतप ऎंब संबोधनॆयु
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Then the Lord goes on to talk about 'His inconceivable glory', the final goal (3).
 </details>
 </details>
 </details>

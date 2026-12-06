@@ -78,6 +78,26 @@ Bhashya is unique in interpreting this sloka.
 
 भाष्यार्थवु :- देव-ओ देवनॆ ! तवदेहे - निन्न देहदल्लि, सा देर्वा समस्त देवतॆगळन्नू, पश्चामि, ऎंदरॆ निन्न देहद एकदेशदल्लि समस्त देवतॆगळन्नू नोडुत्तेनॆ. देवतॆगळू इतर प्राणिवर्गवू ऎल्लवू परम पुरुषन शरीरवु. ई शरीरगळन्नु आतन दिव्यमंगळ विग्रहदल्लि नोडुत्तेनॆ, ऎंदरॆ कण्णु किवि मूगू मॊदलादवू शरीरवे, इवुगळन्नॆल्ला नम्म देहदल्लि हेगॆ काणुत्तेवो हागॆ ऎंदु भाविसतक्कद्दु. तथा हागॆये ऎंदरॆ प्रा विशेषगळाद देवतॆगळु हेगो हागॆये, र्सा-समस्तगळाद, प्राणिविशेष गळ संघगळन्नु, तथा-हागॆये, ईशं कमलासनस्थं ऎंदरॆ कमलासने ब्रह्मणि- कमलवे आसनवागि उळ्ळ चतुर्मुखनल्लि, स्थितं ईशं ऎंदरॆ तन्मते वस्थितम् आतन अभिप्रायानुसार नडॆयुव रुद्रनन्नू, तथा हागॆये, देवर्षि प्रमुर्खा - नारदरे मॊदलाद देवर्षिगळे मॊदलाद, र्सा ऋर्षी-समस्त ऋषिगळन्नू, मत्तु दिर्व्या ऎंदरॆ दीर्पा-तेजस्सिनिंद बॆळ गुत्तिरुव, उरगांश्च ऎंदरॆ वासुकि तक्षकरे मॊदलाद सर्पजातीयरन्नू, सत्यामि-नोडुत्तेनॆंदु अर्जुननु अरिकेमाडिकॊंडनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+15 I see, O Lord, in Your body all- he gods, as well as all the groups of various beings, Brahma (the creator), Siva who e in Brahma, the sages and the snakes of flaming lustre 543
+
+O Lord I see in Your body all the gods, as well as all the groups of various kinds of living beings similarly Brahma of four faces who rules over the egg-shaped universe so too Siva (1a) who 18 kamalasanastha, who is in Brahma whose seat is the lotus, that is, Siva who loyally accepts the opinion of Brahma 544 so also all the seers of whom the divine sages are the foremost and the snakes of flaming lustre like Vasuki, Taksaka and others
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** roopam
+
+O Lord!
+
+I am seeing all the gods in your body.
+
+Likewise all types of living beings, Brahma (Chaturmukha, the ruler of the cosmic egg) on his lotus seat, Siva within Brahma (meaning his obedience to Brahma), seers especially devarshis and shining snakes like Vaasuki, Taksaka etc., (15).
+</details>
 </details>
 
 तथा **ईशं कमलासनस्थं** कमलासने ब्रह्मणि स्थितम् ईशं तन्-मते ऽवस्थितं

@@ -68,6 +68,16 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, Yoga is neither for him who overeats nor for him who observes a complete fast; not for him who is given to too much sleep, not for him either, who is ceaselessly awake.
+</details>
 </details>
 
 अत्यशनानशने योग-विरोधिन्य्
@@ -113,6 +123,13 @@ The sloka युक्ताहारविहारस्य is teaching about 
 
 योगः संपन्नो भवति – The sloka has योगो भवति दुःखहा – which may give a wrong idea that yoga is readily available. In order to remove that doubt, bhashya is संपन्नो भवति – for such a Yogi, the meditation gets perfected.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+After talking about as to how mind should be fixed on Him, the Lord now talks about the other aspect of Yoga for effecting purification : Over-eating and observing excessive fasting are 'opposed' to Yoga.
+
+Similarly excessive (vihaara) recreation and non- recreation too; excessive sleep and ceaseless vigil, and so too are overwork and sloth or idleness (16).
 </details>
 </details>
 </details>

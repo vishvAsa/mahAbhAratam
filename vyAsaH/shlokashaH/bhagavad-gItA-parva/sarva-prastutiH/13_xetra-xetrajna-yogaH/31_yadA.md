@@ -76,6 +76,20 @@ When he perceives that the diversified 'modes of existence' of all beings as men
 
 प्रकृतिपुरुष तत्वद्वयात्म केषु देवादिषुसद्वेषु भूतेषु सत्तु - प्रकृति पुरुष ऎंदरॆ क्षेत्र क्षेत्रज्ञ हीगॆ ऎरडु तत्वगळ समेळन रूपगळाद देवा मनुष्यादिगळागिरुव सर्व भूतगळु ऎंदरॆ प्राणिगळु इरलागि, आत ऒ॰दे सत्यवु मिक्किद्दॆल्ला मिथ्या ऎंब अभिप्रायक्कॆ ई श्लोकदल्लि अनुकूलविल्लवॆंदु तोरिसुवदक्कागि सत्तु ऎंब प्रयोगवु, तेषां - अंतह प्राणिगळ, देवत्व मनुष्यत्व प्रस्तत्व दीर्घ मॊदलागि पृथक्षानं - बेरॆ बेरॆ भाववु एकस्थं ऎंदरॆ एकतत्वस्थं एकवॆंदरॆ एकतत्ववाद प्रकृतियल्लि स्थं - इरु ववनन्नागियू, ऎल्लि इरुववनु ऎंदरॆ क्षेत्रदल्लि ऎंदु तिळिसुवदक्कागि, प्रकृ तिस्थं ऒंदे प्रकृति तत्वदल्लॆल्ला इरुवनन्नु, इल्लियू अद्वितवु हेळल्पडलिल्लवु, आदरॆ आ वैषम्यवु, नात्मस्थं - आत्मरुगळल्लि इल्लदॆ इरुवहागू, स्वरूपतः ऒंदे विधवागिरुववरॆंदू हेळल्पट्टितु, यदापश्यति - यावाग ज्ञानचक्षुस्सि निंदॆ तिळियुवनॊ, तत एव - आ कारणदिंदले ऎंदरॆ प्रकृति एव - प्रकृति मूलकवागिये, हीगॆ विविध विचित्रवागिरुव प्रकृतिसंबंधविरुवदरिंदले उत्तरोत्तर पुत्र पौत्रादि भेददिंद विस्तारंच - विस्तारवादुदागि ऎंदरॆ एविधवगि तोरुत्तवॆंदु, यदास शृति - यावाग ज्ञानवुळ्ळवनागुत्तानो, तदैव - आगलेनॆ, ब्रह्मसंपद्यते ऎंदरॆ अनवन ज्ञा, काकार मात्मानं प्रातीत्यर्थ8 - सिरवधिकवाद ज्ञानवे मुख्य स्वरूपवा गिरुव आतावन्नु हॊंदुत्तानॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 When one understands the independent individuality of embodied beings as rooted in one basis, as also their evolution from it alone, then he attains the brahman (or the self in its purity)
+
+When one sees that, while all embodied beings, like gods and others, are constituted of the two principles of the prakrts and the self, their independent individuality as divine, human, short, long, and so on, is rooted in one basis-18 rooted in the prakrts and not in the self--and when he sees their evolution into sons, grandsons and such other different beings in succession, as from it alone, that is, from the prakrts only, then alone he attains the brahman The mean- ing is that he attains the self as free from limitations and as solely of the form of knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** spreading forth of all beings from It alone , that very moment he attains Brahman.
+
+The one who sees that on the basis of the principle of Prakriti and Purusha, the combination gives rise to devas and other creatures, and that being divine, human, tall, short etc is at the base of one common premise in the Prakriti and not in the self, and that spreading further into sons, grandsons etc is the handiwork of Prakriti alone, he reaches Brahman - that is, attains self in its purest form.
+</details>
 </details>
 
 **तत एव** प्रकृतित एवोत्तरोत्तर-पुत्र-पौत्रादि-भेद-**विस्तारं च** यदा पश्यति;
@@ -132,6 +146,16 @@ then he reaches the brahman. The meaning is that he attains the self devoid of l
 
 इवु. ऒंदेयागिरुव वस्तुविगॆ सम शब्द प्रयोगवु समंजसवागुवदिल्लवु; अदू अल्लदॆ ब्रह्म संपतिगॆ ऐक्यज्ञानवीग मुख्यवु, य दा तत एव विस्तारं च अनुपश्यति 5दा ब्रह्मसंपद्यते ऎंदु अन्वयिसिदरॆ, भेदज्ञानवु ब्रह्म संपत्तिगॆ हेगॆ उपकारकवु ऎंदु केळ बेकागुत्तदॆ. भेदज्ञानवु भमज्ञान वॆ॰दु हेळुववरिगॆ अ॰तह ज्ञानवु ब्रह्म संसत्तिगॆ हेगॆ आवश्यकवु ? ब्रह्म संस तिगॆ भ्रमज्ञानवु विरोधवु. ब्रह्म संपद्यते ऎंबल्लिरुव क्रियॆगॆ कवु, यः अनुपश्यति, सः ब्रह्म संपद्यते, ऎंदु हिंदॆ ऎरडु श्लोकगळल्लू प्रयो गिसिरुव हागॆ यच्छ तच्छब्दगळन्नु इल्लियू इट्टुकॊळ्ळबेकागिरुवदरिंद ब्रह्म संपत्तियन्नु हॊंदुवने बेरॆ, परब्रह्मवे बेरॆ ऎंबुदु तप्पिद्दल्लवु. आदुद रिंद अप्पॆ ताभिप्रायक्कॆ प्रत्युत विरोधवु. व्यावहारिक दॆशॆयन्नु बोधिसित ऎंदु हेळ वादवन्नु पूरैसुवदादरॆ, व्यावहारिक दॆशॆयन्नु कुरिते ई गीतोप देशवॆंदु ऎल्लियू हेळिल्लवु. आदुदरिंद प्रकृतितः विस्तारं स्वरूपतः प्रकृत्यां एकतत्वस्लं, हीगॆ क्षेत्र क्षेत्रज्ञ ज्ञानवु ब्रह्म संपत्तिगॆ आवश्यक वॆंदु हेळुवदु समंजसवाद अर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+690. According to Sri Sankara the basis is the one and only Self  
+691. For all this evolution, the presence of the self is needed. But it is not required that the self should be liable to the changes undergone by the vehicle of its experience (T. C).
+</details>
+
+
+
 </details>
 </details>
 

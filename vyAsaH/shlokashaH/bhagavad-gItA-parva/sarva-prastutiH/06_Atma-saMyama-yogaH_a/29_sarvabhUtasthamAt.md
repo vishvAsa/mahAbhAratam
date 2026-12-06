@@ -77,6 +77,16 @@ On account of the similarity between one self and other selves when They are sep
 भूत-शब्दो ऽत्राचिद्-विशिष्ट-चेतन-वाचको ऽपि  
 "सत्यं भूत-हितं प्रोक्तम्" इत्यादिष्व् इव चेतनांश-परः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+farà aingmicar adar aggrin: 11:38 11
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** has become Brahman , supreme
+</details>
 </details>
 
 **योग-युक्तात्मा** प्रकृति-वियुक्तेष्व् आत्मसु **सर्वत्र** ज्ञानैकाकारतया **सम-दर्शनः**  
@@ -134,6 +144,24 @@ The final state of that vision is attained in four successive modes as taught he
 स्वरूपवु तिळिद हागॆ ऎंबभिप्रायवु. एकॆंदरॆ “ सर प समदर्शिनः " इति वचनात्, योग याज्ञवल्क, स्मृतियल्लि इल्लियू हिंदॆ (गी, ५-१८) रल्ल हेळिरुवदरिंदलू, मत्तु मुंदॆ ६३नॆय श्लोकवाद “योयं योग
 
 या प्रोक” ऎंबल्लि अनुवादमाडि हेळिरुवदरिंदलू, मत्तु ई अभिप्रायवे हिंदॆ “निरोषं हि समं ब्रह्म” इति वचनाच्च ऎंदु हेळिरु पदरिंदलू, आत्मरुगळॆल्ला ज्ञानैकाकारतॆयिंद समरु. इदरिंद तन्न मत्तु इत रर आत्मरुगळॆल्ला स्वरूपतः ऎल्ला समवॆंदु हेळल्पट्टितु. आ स्वरूपवॆंता द्दॆंदरॆ नैकाकारतया ऎंबुदरिंद ज्ञानरूपवादुदॆंदु हेळिरुत्तारॆ. ज  आदरॆ लोकदल्लि साम्य तोरदॆ परस्पर भेदवे तोरुत्तदॆयल्ला, कारणवेनॆंदरॆ प्रकृतितत्वात् ऎंदु व्यक्तपडिसिरुत्तारॆ; कर्ममूलकवागि बंद देहदिंदुं टादुदरिंद प्रकृतिगतत्वात् ऎंब प्रयोगवु. ई संदर्भदल्लि श्री पराशरो क्तियु स्फूर्तिगॆ बरुत्तदॆ. पुमान्न देवो न नरो न पशुर च पादपः । शरी राकृति भेदास्तु भूपैते कयोनयः” (वि. पु. २. १३, ९८.) “नायंदे वो नम ना नटर ‌स्थानरोपिवा । ज्ञानानंद मयात शे महि परमात्मनः ॥ ऎंब प्रमाणवू अनुसंधेयवु. उपादि मूलक बेरॆ बेरॆयागि तोरुत्तारॆये विना, ऎल्लर आत्मस्वरूपवू समानवादुदे, ऎल्ला आत्मरू ज्ञानस्वरूपवाद अणु रूपरागि, विभुवाद धर्मभूतज्ञानदिंद युक्त रादवरु. सर्वभूतस्थं ऎंबल्लिरुव भूतशब्दवु सामान्यवागि प्रकृतियिंद सेरिद आत्मावन्नु बोधिसिदरू, इल्लि आत्मवे उद्देशवादुदरिंद चेतनांशवे हेळल्पट्टितॆंदु भाविसतक्कद्दु. योगयुक्ता ऎंदरॆ योगदल्लि नियमिस ल्पट्ट मनस्सुळ्ळवरॆंदागलि, अथवा योग समाधियन्नु हॊंदिद आत्मस्वरूप वुळ्ळवरॆंदागलि अर्थमाडबहुदु. इल्लि कॆलवरु आत्मशब्दक्कॆ परमात्मनॆंदु अर माडिरुत्तारॆ. सर्वभूतगळल्लि परमात्मनिद्दानॆंदू, परमात्मनल्लि सर्व भूतगळिवॆ ऎंबर्थदिंद समदर्शित्ववू सिद्धिसुवदरिंद हागॆ अर्थ माडिरु तारॆ ; इदू अल्लदॆ, आत्मनु सर्वभूतगळल्लू,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29. He whose mind is engaged in yoga (or vision of the self) has equality of vision everywhere he sees his self as existing in all beings (ie, selves) and all beings (ie, selves) in his self
+
+Because there is similarity between his self and other beings (s e, selves), when they are in a state of separation from the prakrts, on account of (all of them) having only nature of knowledge, and because the inequality among them rests on the prakrti, one whose mind is engaged in yoga has equality of vision everywhere, in respect of all selves as separated from the prakrti, on account of their having the nature only of knowledge he sees his self as existing in all beings (or selves) and all beings (or selves) in his self
+
+The meaning is that he sees his self as similar in form to every being (or self) and all beings (or selves) as similar in form to his self It is taught that when one self 18 seen, all things which are selves become seen, on account of all things which are selves being similar to it ( e., the self which is seen) This 18 supported by the statement, "He has equality of vision everywhere," the repetition of the same in "This yoga as (the vision of) equality, which has been taught by
+
+You" (VI. 33), and the statement, "For that which, when unsullied for free of contact with the prakrt), everywhere is the brahman" (V 19) 99
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord now explains that there are four degrees of the mature stage of Yoga, in the following four texts: 29 - 32.
+
+The first of these texts 6.29 talks about Jeevaathma Saamya similarity of one self and other selves. If they are separated from Prakriti all selves are by Themselves of the nature of knowldege. Bodies or Prakriti give rise to inequalities and the yogin with his
 </details>
 </details>
 
@@ -254,6 +282,18 @@ The process of practicing Yoga was taught. It was also told that one has to medi
 ऎंदु मेलॆ हेळिद अभिप्रायवन्ने व्यक्तवागि श्री यतिवररु “स्वात्मनः” ऎंदा रंभिसि, प्रकृतिगतत्वात् ऎंबुदर अंत्यदवरॆगू समत्ववॆल्लि, वैषम्यवॆल्लि ऎंबु दन्नु विशदीकरिसिरुत्तारॆ ; उपाधियिंद वैषम्यवू स्वरूपतः साम्यवू ऎंदु भाविसतक्कद्दु.
 
 आगलि तन्न आत्मा इतर भूतगळल्लि, इतर भूतगळल्लिरुव आत्मा तन्नल्ल नोडतक्कद्दॆंदु व्यक्तवागि मूलदल्लि हेळिरुवाग, निम्म अर्थवु हेगॆ समंजस ऎंदाक्षेपिसिदरॆ, जीवात्मनु स्वरूपतः अणुवागिरुववनु ; इंतवनु ऎल्ला भूत गळल्ल, मत्तु ऎल्ला भूतगळल्लिरुव आत्मरु तन्न आत्मनल्लि इद्दानॆंदु हेळुवदु असमंजसवादुदरिंद आ प्रयोगगळिगॆ अंतह समत्वदल्लि अभिप्रायवॆंदु तिळि सुवदक्कागि मूलदल्ले सत्र समदर्शनः ऎंब प्रयोगविरुत्तदॆ. आगलि परमा तनु विभुवादुदरिंद हागॆ अर्थ हेळकूडदे ऎंदरॆ प्रकरणविरोधवु आग उंटागुत्तदॆ. ईग हेळुत्तिरुवदु भक्तियोगाङ्गवाद आत्म चिस्तनवु, हागल्लवु परमात्मपासनवे ऎंदरॆ अध्यायांत्यदल्लि इदक्किंत हॆच्चिन योग ऒंदुंटु ऎंदु हेळिरुवदक्कॆ सामंजसवु दूरीकृतवागुत्तदॆ. अदू अल्लदॆ मुंदिन श्लोकदल्लि पुनरुक्ति दोषवु प्राप्तवागुत्तदॆ. मुंदॆ ३३नॆय श्लोकदल्लि अर्जुन प्रश्नॆयल्लि साम्य मात्रवे तोरुत्तदे विना, परमात्मन परस्पराधाराधेय भाववु ऎंदरॆ ऐक्यवु तोरिबरुवदिल्लवु. आदुदरिंद जीवात्मरुगळ प्रकृतिवियुक्त दशॆयल्लिरुव स्वरूपवू ज्ञानैकाकारतॆयिंद समवाद प्रयुक्त अवरुगळ साम्य मात्रवु इल्लि हेळल्पट्टितॆंदु बाविसतक्कद्दु. ईक्षते ऎंब क्रियापदविरुवदरिंद तन्न आत्म चिन्न नदिंद तन्न आत्मस्वरूपवु यावाद दृष्टवायितो, आग इतरर आत्मस्वरूपवू सह हागॆये ऊहिसबहुदॆंब भाववु इल्लि तोरिबरुत्तदॆ. ॥२९॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+299 Sri Sankara understands the teaching here to be about the Brahman being the sole reality Sri Madhva takes the atman' to be the Lord here According to Sri Ramanuja, the sama dar ana or equality of vision mentioned in the second line of the stanza 18 explained in the first line in terms of seeing all selves in one's self and one's self in all selves When of two similar things it is said that each is seen in the other, it is their similarity which is meant The context, and earlier and later statements also indicate only equality among the selves  
+300 It is only in the state of final release that the self attains the highest degree of similarity with the Lord But the yogin, who knows this from the Srut, sees in his version the self, when freed from karma, as like unto the Lord and the Lord as like unto the self The experience of the Lord as similar to the self is never lost to him, even as the special regard of the Lord never fails him. (The verb, na', 18 used here in sense of getting out of sight or becoming invisible, which is also one of its recognised meanings) Sri Madhva takes the Lord not being lost to the yogin as His continuing to be responsible for his welfare and progress, his not being lost to the Lord means that he becomes the devotee of the Lord
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+mind, riveted in Yoga perceives sameness in the nature of all selves, and as centres of Intelligence, differences being caused by the bodies. Thus such a yogin sees himself as abiding in all beings and vice versa. Hence once one self is 'visualised' all other selves are also 'visualised'. The texts 6.29, 6.33 and also 5.19 support this concept (29).
 </details>
 </details>
 </details>

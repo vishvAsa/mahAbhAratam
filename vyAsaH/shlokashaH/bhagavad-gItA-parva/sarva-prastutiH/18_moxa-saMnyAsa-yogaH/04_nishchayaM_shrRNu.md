@@ -73,6 +73,18 @@ Sloka 18.4 18.4
 
 र्भदल्लि सश्वेश्वरनागि लोकगुरुवागिरुव नानु यथार्थवाद सिद्दा स्वाभि प्रायवन्नु भरतसमनागिरुव निनगॆ तिळिसुवदु नन्न इति करव्यतॆयादुदरिंद अदन्नु हेळुवॆनु केळु ऎंदु तिळिसुत्तारॆ. तत्र ऎंदरॆ आ संदर्भदल्लि, याव संदर्भदल्लि ऎंदरॆ एवं वादि विप्रतिपन्नॆ-हीगॆ पूर्वपक्षगळिगॆ निश्चयार्थवु तिळियदे निप्रतिपत्ति उंटागि इरुव, त्यागे-त्याग शब्दार्थदल्लि, त्याग विषय निश्चयं-त्याग विषयवाद निश्चयाभिप्रायवन्नु, मत्तः लोकगुरुवागि सज्ञनागिरुवदरिंद भ्रम विप्रलंभादिगळु याववू इल्लद नन्न मूलकवागि स्वल्पवू आ कारणदिंद विप्रतिपत्तिगॆ कारणविल्लद हागॆ, शृणु-केळु ; अदेनॆंदरॆ हेळुत्तारॆ. त्यागः बिडतक्कद्दॆंबुदु, क्रियॆ माणेष्टे माडबेकागिये इरुव, वैदिकेषु करसु-वैदिक करगळल्लि, फल विषयतया-फल विषय दिंदलू, कर विषयतयाकर विषयदिंदलू, कर विषयताच कत्व विषयदिंदलू सह, पूत्व मेव हि हिंदॆयेने, त्रिविधः-मूरु विधवुळ्ळद्दॆंदू, संप्रकीर्तितः-चन्नागि विश्लेषिसि उपपादिसल्पट्टितु. नीनु अदन्नु ज्ञापकक्कॆ तंदुकॊळ्ळदॆ प्रश्निसिरुत्तीये, वैदिक करगळ विषयदल्लि त्यागवॆंदरॆ, वैदिकवागि माडबेकाद करगळन्नु संपूर्णवागि त्यजिसतक्कद्दॆं बर्थवु ऎंदिगू अल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 In regard to that (much-debated) tyaga, hear from Me the esta blished conclusion, O Arjuna (Bharata-sattama) Tyaga, indeed, 0 Arjuna, (Purusa-vyāghra), has been described to be of three kinds
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O tiger among men, first listen to My judgement about Thyaaga ( abandonment) , as Thyaaga has declared to be of three kinds 5(a) Acts of sacrifice, gifts , austerities should not be given up; they must be performed
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **त्यागः** क्रियमाणेष्व् एव वैदिकेषु कर्मसु फल-विषयतया, कर्म-विषयतया, कर्तृत्व-विषयतया च पूर्वम् एव हि मया **त्रिविधः सम्प्रकीर्तितः** --
@@ -129,6 +141,11 @@ Sloka
 
 क्षत्रियनाद निन्न इतिकर ता रूपवाद युद्धवन्नु सत्वविध व्याकुलतॆयन्नु बिट्टु माडु ऎंदु उपदेशवु. इदर तात्सरवन्नु यतिवररे व्यक्तपडिसु त्तारॆ. मयिकराणि सस्य ऎंबल्लि सन्नस्य ऎंबुदरिंद करवन्नु संपू र्णत्यागवॆंबर्थमाडलु साध्यवे इल्लदुदरिंद, सन्मास त्याग शब्द गळॆरडू ऒंदे अर्थवुळ्ळवुगळादुदरिंद आ शब्दगळिंद कल्मद फलद त्यागवू, ममता त्यागवू, करत्व त्यागवू बोधिसल्पट्टवु. मुमुक्षुविगॆ विहित वैदिक कम्म गळन्नु संपूर्णवागि त्यजिसलु साध्यविल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to that thing about which there are such conflicting Views from disputants, namely, tyqu, hear from Me the established Conclusion Tyaga hus, indeed, been described by Me with respect to works which are sanctioned by the scriptures and are being performed, to be of three kinds47 -as relating to the fruits, as relating to the works themselves and as relating to the agency in the statement, "Making over all actions to Me with a mund devoted to the self, free from desire and selfishness, fight without (the) fever (of desire and anxiety)" (III 30) The giving up of fruits consists in taking the view, "Starqa and such other fruits, resulting from works, do not belong to me Tyaga as relating to the works (themselves) 18 the complete giving up of the sense of possession in works, which consists in the belief, "These works are mune, because they are the moans for the fruits which are
+</details>
 </details>
 
 कर्म-जन्यं स्वर्गादिकं फलं मम न स्याद् इति फल-त्यागः।
@@ -144,6 +161,13 @@ The renunciation of fruits consists in the following manner. 'Heaven and such ot
 
 कर्मजन्यं स्वर्गादिकं फलं मम न स्याद् इति फलत्यागः – Renunciation of fruits is thinking that ‘Fruits such as svarga and others that arise from karmas are not mine’.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(to be) mine."
+
+RAMANUJA-BHABRYA
 </details>
 </details>
 
@@ -171,6 +195,11 @@ Renunciation pertaining to ka karma is ‘giving up the idea of selfishness of t
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिंद आ करगळन्नु यथा विधि नडॆसि मूरन्नु त्यागमाडबेकु ; यावुवॆंदरॆ-(१) करजन्यं स्वर्गा दिकंफलं ममनस्यादिति फलत्यागं-करदिंदुंटागुव स्वर्गवे मॊदलाद, ई आदिशब्ददल्लि ऐहिकगळू सेरिदवु, फलगळु ननगॆ उंटागदिरलि ऎंदु फलवन्नु सात्विकत्यागवन्नु हेळि बिडोणवू, (२) मदीय फलसाधनतया नन्न संबंधवाद फलवन्नु साधिकॊडुवदर मूलक, मदीय मिदं करोति नन्न संबंधवादुदे ई करवु ऎंदु, करणि ममतायाः परित्यागः-करदल्लि ममतॆयन्नु संपूर्णवागि त्यागमाडुवदु, इदु कर विषयस्तागः- इदु कर विषयवाद त्यागवु ; (३) सरेश्वरे कानुसंधानेन स श्वरनल्ले करत्ववु ऎंब अनुसंधानदिंद, आत्मनः करता त्यागः-तनिगिरुव कत्ववन्नु बिडोणवु इदु कत्वविषयवाद त्यागवु. त्यागः क्रिय माणेष्टेव ऎंदारंभिसि हेळिरुव वाक्यद ताक्षरवेनॆंदरॆ, मुमुक्षुविगॆ विहित करगळन्नु बिट्टु बिडुवदु सात्मना सरियल्लवॆंदु तिळिसुवदक्कागिये क्रियमाणेषु करसु ऎंब प्रयोगवु. हागादरॆ त्यागवु याव विषयदल्लि ऎंदरॆ फल, कर ममता कत्याभि संधिगळल्लीग त्याग विरतक्कद्दॆंदु उपदेशिसि हिंदॆ मयिकराणि सन्नस्य (गी, ३, ३०) ऎंब श्लोकवन्नु उदाहरिसिदरु. इदरिंद ज्ञानियु विहितकरगळन्नू त्यागमाडबहुदॆंब अभिप्रायवु सरियल्ल वॆंबुदु सूचिसल्पट्टितु. अनेकरु प्रपन्ननिगॆ विहितकरगळु आवश्यकतॆयिल्लवॆंब अभिप्रायदिंद अज्ञानद विजृंभणॆयन्नु प्रकटिसुत्तारॆ. इदु श्रुति मत्तु गीता इतर स्मृति पुराणेतिहास सकल उक्तिगळिगू परम परम विरुद्ध वु. विरुद्धवु. करगळिगॆ ई ई फलवॆंबुदु व्यक्तवु. आदुदरिंद यज्ञ दान तपस्सुगळिगॆ फल गळुंटु. आदुदरिंदले करजन्यं स्वर्गाधिकं फलं ममनस्सादिति फल त्यागः ऎंब व्याख्यानवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Työga as relating to agency is the giving up of the
 </details>
 </details>
 
@@ -202,6 +231,14 @@ Renunciation pertaining to doership is giving up the idea of doership of Self by
 [ 20e. s
 
 आतन सङ्कल्ल विल्लदॆ नडॆयुवुदिल्लवॆंदु मुंदॆ १४नॆय श्लोकदल्लि हेळुवदरिंद, परात्तु तप्पुतेः ऎंब ब्रह्मसूत्रदल्लि उपपादितवाद हागॆ, परम पुरुषनल्लि कर त्वानुसंधानवु उंटागुवदरिंद, तन्न करत्वद त्यागवॆंब भाववु. इंद्रि यगळिंद कूडिद तन्न शरीर तानु, मत्तु परमात्म हीगॆ मूरक्कॆ अधीन वागि करत्वविरुवाग तनगॆ मात्रवे करत्व उंटॆंबुवनु तिळिदवनल्लवु. आदुदरिंद परम पुरुषायत्तवादुदरिंद स्वकत्व त्यागवॆंदु भाविस तक्कद्दु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+agency of oneself by attributing the agency to the Lord of all.
+
+**Notes:**  
+849 This is in contrast with Sri Sankara's view that works should be performed only till the desire to know the Brahman arises and that they should be given up thereafter Sri Madhva agrees that works are necessary even for aacetics their yoga is the wisdom-sacrifice, their dina the giving of knowledge and the assurance of freedom from fear, and their tapas purity and continence. THE BHAGAVAD-GIM
 </details>
 </details>
 </details>

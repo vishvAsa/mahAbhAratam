@@ -76,6 +76,26 @@ Thus being endowed with a mind associated with the Yoga called Sanyasa, thinking
 
 वाद करयोग ज्ञानयोगवॆंदू एकॆ अर्थ माडकूडदॆंब आक्षेपणॆ बंदीतु. आदुदरिंद हिंदिन श्लोकद प्रकृतार्थद अनुवादवॆंदु तिळिसुवदक्कागि हागॆ भाष्यवु योग शब्दक्कॆ इल्लि अनुवाद अथवा ज्ञानवॆंबर्थवु मुख्यवागि ज्ञानियाद भक्तियोगनिष्ठनिगॆ लौकिक वैदिक कर्मगळन्नॆसगुवदरल्लि ऎरडु अनुसंधानवु मुख्यवॆंदु तिळिसिरुत्तारॆ. (१) तानु परमात्मनिगॆ शेषभूत नागि, अवनिंद नियाम्यनु, अंतह ज्ञानदिंद तानु परमानंद भरितनागिरु विकॆयु, (२) तानु माडुव समस्त देह धारणादिरूप लौकिक कर्मगळू नित्य नैमित्तिक कर्मगळू आतनिगागिये ; आद्दरिंद अदु भगवदाराधनॆय रूपवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+28 In this manner, being the possession of a mind which is imbued with the discipline of renunciation, you will become fire from the bonds of ha gelding auspicious as well as inauspicious frints Liberated (therefrom), you will come to Me
+
+In this manner, being in possession of a mind which is mibued with the discipline (yoga) cailed sannyasa (remuneration,"
+
+456 that 18, holding yourself to be oue whose sole delight is in subservience to and dependence on Me and in being subject to My control, and all work to be My worship, and carrying out secular work and religions ritual (with this conviction), you will become free from the countless bonds, which are called old karmas which veld auspicious as well as mans-
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** as an offering to Me (27)
+
+With your mind firmly fixed in Yoga, known as sannyaasa, and
+
+O partha, those who take shelter in Me, even be they of lower birth, women, vaishyas, shudras, can attain the Supreme destination.
+
+being subservient to Me, being controlled by Me and your worshipful acts providing delight to you, you will, engaging in Vedic actions, free yourself from Karmas from beginning-less time - these kannas comprising both good and evil results are now hindering you from attaining Me and once you are freed from them you will come to Me (28).
+</details>
 </details>
 
 **शुभाशुभ-फलैर्** अनन्तैः प्राचीन-कर्माख्यैर् **बन्धनैर् मत्-प्राप्ति-विरोधिभिः सर्वैर् मोक्ष्यसे;**
@@ -110,6 +130,22 @@ So when one gives up attachment and performs all actions there will be no bondag
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ अनुसंधानवु अत्यावश्यकवु. इदु भक्तियोग निष्पत्तिगॆ परमोपकारवागि कॊनॆगॆ मोक्ष प्राप्तियुंटागुत्तदॆंब भाववु. सरो मोक्षसे ऎंदु मूल दल्लि इल्लदिरुव सर्व शब्द प्रयोगदिंद भगवत्पाप्तियु दॊरॆयबेकादरॆ, समस्त पुण्य पापगळू नाशवागबेकॆंदु विशदवागि उपदेशिसुवदक्कागि ऎंदु तिळि यतक्कद्दु, श्रीमच्छंकराचार्यरु, विमुक्तः बंधनैः ऎंबुदक्कॆ मूलदल्लि ल्लदिरुव जीवन्नेव ऎंबुदन्नु सेरिसि, जीवन्मुक्तियुंटागुत्तदॆंदु वाख्यान बरॆदिरुत्तारॆ. पुण्य पापगळॆल्ला जीवविरुवागले तॊलगिद पक्षदल्लि हागॆ व्याख्यान माडि जीवन्मुक्तनागुवनॆंदु ऒप्पिकॊळ्ळबहुदु. पुण्यपापगळु ब्रह्मवित्तिगॆ यावाग क्षय हॊंदुत्तवॆ ऎंब संदर्भदल्लि “भोगेन तरे कृपयित्वाथ संपत्ते” (शारी, ४. १. कॊनॆय सूत्र.) अरब् कार्यगळाद पुण्य पाप गळन्नु, भोगेन - फलानुभवदिंद क्षपयित्वा - कळॆदुकॊंडु, अथ - प्रारब्द कर्मावसानदल्लि, सम्पते - परब्रह्मवन्नु हॊंदुत्तानॆ. प्रारब्ध फलगळन्नु ऎष्टु शरीरगळन्नॆत्ति कळॆदुकॊळ्ळबेको, अष्टु शरीरगळन्नॆत्तिदनंतरवे परब्रह्म प्राप्ति ऎंदु हेळिरुवदरिंद, जीवविरुवागले प्रारब्धगळु कळॆयदे इरुवदरिंद जीवन्मुक्तियॆंबुदु शास्त्र सम्मतवादुदल्लवु. ई जन्मदल्ले खंडितवागियू परब्रह्मप्राप्तिये नियतविल्लदिरुवाग जीवन्मुक्तियु हेगॆ ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+454 7 ( says that all actions prompted by whatever aus human nature, de stres or religious commandments are comprehended here, and illus trations given of actions from such different uses
+
+picious fruits and which hinder (your) attainment of Myself Liberated from them457 it is to Me only 458 you will come
+
+Hear about this supreme nature of Mine, which transcends the
+
+world
+
+**Notes:**  
+457 Sri Sankara say that the person following the discipline described here is liberated from bonds even while alive and attains the Lord after death  
+458 Tsuggests that the emphasis indicated by era (rendered as only' in to Me only ") means that salvation 18 attained quickly by one who, along with the practice of bhakti yoga, makes over all work to the Lord, as taught in verse 27 Compare Note 177  
+459 Sri Sankara illustrates the impartiality of the Lord by the example of the fire which warms all who approach it Anandagırı explains that just as the sun's light, though pervading everywhere, is reflected well only from a clean mirror, the Lord is present particularly only in those from whose munde devotion has removed all dirt
 </details>
 </details>
 

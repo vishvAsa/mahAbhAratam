@@ -120,6 +120,22 @@ The nature of saatvika tyaaga was examined earlier and going to be in future als
 
 विषयवादुदरिंद अदक्कनुगुणवाद ज्ञानवॆंदु अर्थमाडुवदे उचितवादुद रिंद ज्ञानशब्द कैकत्रव्यविषयज्ञान ऎंब व्याख्यानवु, माडबेकाद करद विषयवाद सामान्य ज्ञानवु, भेयंच-मत्तु जेयवु ऎंदरॆ कत्रव्यंकर शास्त्रदल्लि माडबेकॆंदु हेळिरुवकरवु, मत्तु परिज्ञाता ऎंदरॆ तस्यबोद्दा- आ क विषयवन्नु चॆन्नागि तिळिदवनु ; इति-हीगॆ, त्रिविधक चोदना ऎंदरॆ बोधबोद्धव्य बोद्धयुकॊ ज्योतिष्टोमादिकविधिरित्यर्थः, ज्ञान मत्तु ज्ञानदिंद तिळियबेकाद कत्रव्य, तिळियुव अधिकारि, ई मूर रिंद सेरिद ज्योतिष्टोमवे मॊदलाद करानुष्ठानवन्नु बोधिसुव विधि ऎंब तात्परवु. तत्र-ई ज्ञान, कत्रव्यकर, परिज्ञाता ई मूररल्लि, बोद्दव्यरूपंकर-तिळियबेकाद करव्यवाद करवु, त्रिविधंसंगृह्यते करणंकर करेति-करण करकरा ऎंदु हागॆये मूरन्नुळ्ळद्दागि तिळियल्प ट्टिरुत्तदॆ. अवु यावुवॆंदरॆ करणं-ऎंदरॆ साधनभूतं द्रव्यादिकम् करक्कॆ साधनभूतवागिरुव द्रव्यवे मॊदलादवुगळन्नुळ्ळ सलकरणॆयु, कर ऎंदरॆ यागादिकं-यागवे मॊदलादवु. इल्लि यागादिगळल्लदॆ बेरॆ विध कर गळु हेळल्पडलिल्लवॆंबुदन्नु चोदनाशब्ददिंद ग्रहिसबहुदु, इतरवादवुग ळन्नु व्यावरिसि हेळुवदक्कागि यागादिकं ऎंब भाष्यवु. कल्ला ऎंदरॆ अनुष्ठातेति-अनुष्टिसुवनु ऎंऒदागि मूरन्नुळ्ळदु करवु ऎंब तात्परवु. इल्लि ज्ञान ज्ञॆय ज्ञातृशब्दगळु सामान्यवागि व्याख्यानमाडलु साध्यवा दरू, करचोदनक्कॆ वैविध्यवन्नु स्थापिसबेकागिरुवदरिंदलू, चोदना अर्थवु शास्त्र विधियन्नु बोधिसुवदरिंदलू, ज्ञानशब्दक्कॆ सामान्यार्थवन्नु त्यजिसि, कत्रव्य यागादिकंकरविषयज्ञानवॆंदु अर्थ माडिरुत्तारॆ, इदरिंद सत्व विषय शास्त्रज्ञानवु ज्ञानशब्ददिंद सामान्यवागि माडिरुव अर्थवु प्रकरणक्कॆ अनुकूलिसुवदिल्लवॆंदु हेळिदंतायितु, इल्लि त्रिविधा कर चोदना ऎंदिरुवदरिंद करचोदनवे मूरु विधवॆंदु भाविसतक्कद्द इवु ; त्रिविधा ऎंबुदु बहुहर्थदल्लि प्रयोगिसिरुवदरिंद ऒंदे चोदनवु मूरु अंशगळन्नु अथवा प्रकारगळन्नू ऒळगॊंडदु ऎंब भाववु; आदुदरिंदले इदन्नु चॆन्नागि व्यक्तपडिसुवदक्कागि बोधबोधव्य बोद्धयुक्त ऎंबुदागि व्याख्यानवु, चोदनाशब्दक्कॆ कल्मविधि ऎंदु अर्थमाडिरुत्तारॆ ; इदु शास्त्रदल्लि विधि निषेधवाक्यगळ मूलकवागि चोद नवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 Knowledge, the object of knowledge and the knowing subject these form the triple incitement to action Threefold is action in conosse desorption as the instrument, the action and the agent
+
+Knowledge (here) is the knowledge about the work that ought to be done And the object of knowledge is the work that ought to be done The knower 18 he who understands it
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The three motivators to action are, knowledge, object of knowledge and the knower. The means (the instrument), the act and the agent are the threefold constituents of action.
+
+The Lord explains how the actions are induced by various Gunas such as Satthya and the desirability of the Saathvic kind - as the self is thought of as agent, it leads to the growth of Satthva': 1.
+
+Knowledge about actions that should be undertaken, 2. act itself which should be performed 'forming the object of knowledge' 3. the one who knows the act- the knower; the vedic injunctions to do acts like jyothistoma combine knowledge/its object/the knower.
+</details>
 </details>
 
 तत्र बोद्धव्य-रूपं कर्म त्रिविधं सङ्गृह्यते  
@@ -184,6 +200,20 @@ Sloka
 Cabot
 
 बहुदु ; अथवा करणः सहः ऎंदु षष्ठितत्पुरुषवादरू आगबहुदु. करणं ऎंबुदक्कॆ साधनभूतंद्रव्यादिकं ऎंब व्याख्यानवन्नु “ स्नेहि भिर्यजेत दध्वाजुहोति ” इत्यादि वाक्यगळल्लि यज्ञक्कॆ भत्तवू, होमक्कॆ मॊसरू हीगॆ विधिसल्पट्ट द्रव्यादिगळन्नु मनस्सिनल्लिट्टु माडिद व्याख्यानवु इल्लि करणं ऎंदरॆ यावुदर मूलक ज्ञायते तिळियल्पडु तदो अदु, इंद्रिय ग्रामवु, हागॆ अर्थमाडबहुदल्ला ? अदू अल्लदॆ पू ार्धदल्लि हेळिदवे इल्ल, करणं, करकर्ता ऎंदु एकॆ अर्थमाड कूडदु ? ऎंदरॆ हिंदॆ हेळिदवे पुनः बेरॆ पदगळिंद हेळल्पट्टवॆंदरॆ स्वारस्य भंगवु. पूरार्धदल्लि हेळल्पट्ट ज्ञानवू, उत्तरार्धदल्लि हेळल्पट्ट करवू मत्तु अधिकारियू सह, सात्विकराजसतामसरूपदल्लि मूरु विधवॆंदु उप पादिसुवदरिंद, हीगॆ अर्थमाडुवदरल्लि स्वारस्यवु हॆच्चु. पूरार्धदल्लि करचोदना, उत्तरार्धदल्लि करसज्ञहः ऎंदु भिन्नवागि हेळल्पट्टिरुव दरिंद पुनरुक्तिदोषविल्लद हागॆ सरियागि भाष्यवन्नु अनुग्रहिसिरुत्तारॆ पूरार्धद अधिकारियन्नु परिज्ञाता ऎंदु, ज्ञानदिंद चन्नागि विमर्शिसि तिळि युवनॆंदु हेळि, अनंतर आतने आ करक्कॆ कावागुत्तदॆंदु का ऎंदु हेळल्पट्टनॆंब स्वारस्यवू उंटागुत्तदॆ ; आदुदरिंदले कच्चा ऎंदरॆ अनु प्राता ऎंदु इल्लि व्याख्यानमाडि, अल्लि बोड्ता ऎंदु व्याख्यानमाडिरु त्तारॆ. पूर्वार्धदल्लि ज्योतनिव ऎंब सूत्राभिप्रायवु ; उत्तरार्धदल्लि काशास्त्रार्थवात् ऎंब सूत्राभिप्रायवु. ॥१८॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In this way. tmple is the incitement to action
+
+The meaning is that the mandate relating to rites like the jyotstoma are associated with knowledge. the object of knowledge and the knower Therein, the work which constitutes the object of knowledge is concisely described as threefold, as the instrument, the action and the agent The instrument consists of the materials and other things which constitute the means The action is the sacrifice etc The agent is one who performs the action
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Action itself - the object of knowledge - is described as instrument / action agent which are material means/sacrifice/performer
+
+respectively (18).
 </details>
 </details>
 </details>

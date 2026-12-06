@@ -86,6 +86,20 @@ Nammalwar says - Kirpan killen anru ilan muna naaLaal..
 
 नस्य - कर्मदल्लिरुव ऎंदरॆ कानुष्ठानदल्लिरुव, मत्तु तयावृता -अंतह . अनुष्ठानदिंद निरत कल्मषस्य - कळॆदु होद पुण्यपापगळन्नुळ्ळ, ते - निन्न, बुद्दि8 - बुद्धियोगवु, यदा - यावाग, मोह कलिलं - ऎंदरॆ अत्यल्प फल सङ्ग हेतु भूतं मोहसं कलुषु - तुंबा अल्पवाद फलसंबंधक्कॆ कारणभूतवागि पुण्यपापरूप सांसारिक कर्मदिंदुंटागुव मोहरूपवाद दोषवन्नु, व्यतितरिष्यति - होगलाडिसुत्तदो, तदा-आग, अस्मतः-“प्रियो हि ज्ञानिनोत्यर्थं अहं” ऎंदू, “सर्वस्य शरणं सुहृत्” ऎंदू हेळिरुव हागॆ निनगॆ परम सुहृत्तागि आप्ततमनाद नन्निंद, इतःपूर्व॰ - इदक्कॆ पूर्व दल्लि, त्याज्य तयाश्रुतस्य फलादेः फलाभिसंधियन्नु बिडतक्कद्दॆंदु उपदेशिसल्प ट्टु दुदर, मत्तु इतः पश्चात् - इन्नु मेलॆ, शोतव्यस्यच-यावुदु त्याज्यवु यावुदु उपादेयवॆंदु उपदेशिसल्पडुवुदर, कते - विषयदल्लि, स्वय मेव - नीने ऎंदरॆ मुंदक्कॆ नन्न प्रयत्न बेकागदेने, निदं - हिंदिन निन्न अतिक्रम विषयक्कागि परितापवन्नु, गंतासि ऎंदरॆ गमिषसि-हॊंदुवि, इल्लि गंता असि ऎंदु पदवल्लवॆंदु तिळिसुवदक्कागि गंतासि ऎंदरॆ गमिष्यसि ऎंदु व्याख्यान माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+52 When your intelligence gets beyond the turbid mass of delusion, then you will feel disgust for what is to be heard as well as for what has been (already) heard
+
+When the intelligence of yourself who are engaged in work in the aforesaid manner and are purified from sins through such conduct, gets beyond the turbid mass of delusion-the dense impurity of sin which Is of the nature of delusion and which is the cause of attachment to very insignificant fruits-then, towards fruits and such other things which have been heard from Us as worthy of rejection as well as towards what is to be heard (of similar things), you of your own accord will surely feel disgust, that is, will feel (disgust) at once
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When your intellect has fully crossed the mire of delusion, you will then grow indifferent to the enjoyments of this world, and what you shall hear and what you have already heard.
+
+If you perform actions thus and get purified thereon, your intellect will cross the mire of delusion which engenders attachment to immeasurably small results, of which a lot has been heard and more will be heard later.
+</details>
 </details>
 
 तदास्मत्त इतः पूर्वं त्याज्यतया श्रुतस्य फलादेर् इतः पश्चाच् **छ्रोतव्यस्य** च कृते स्वयम् एव निर्वेदं गन्तासि गमिष्यसि।
@@ -140,6 +154,19 @@ Sri Krsna now teaches the goal called self-realisation (Yoga) which results from
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सरियाद ज्ञान उंटादनंतर परितापक्कॆ कारणवेनॆं दरॆ हेयवादुदरल्लि मनस्सन्निट्टॆने, उत्कृष्टवादुदन्नु कै बिट्टॆने, ऎंबदागि निर्वेद उंटागुत्तदॆ. ई निर्वेदवु हुट्टदिरुवदक्कॆ कारणवु, कर्मगळन्नु फलाभि संधियॊंदिगॆ आचरिसोणवु. यावाग कर्मगळन्नु फलाभि संधिरहित वागि आचरिसुत्तीयो, आग कारणाभावात्कार्याभावः ऎंबहागॆ कारणवे इल्लदिद्दरॆ कार्यवु हेगॆ इल्लवो, हागॆ सांसारिक मोहरूप दोषवे इल्लवागि, इदुवरॆगू इंतह मोहरूप दोषयुक्त प्रवृत्तियन्नु अन्यायवागि हॊंदिद्दॆने ऎंब निर्वद उंटागुत्तदॆ. ई निर्वेदवे मोक्षक्कॆ तळहदि ऎंब भावदिंद ई निर्वेदवु तानागिये उंटागुत्तदॆंदु हेळिरुत्तारॆ. ई निर्वॆद यावाग उंटायितो आग साधनानुष्ठान विषयदल्लि अनिर्वेद उंटागु इदॆंबुदू सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna now) teaches the fruit known as self-realisation (yoga) and fornung the goal of the performance of duty, which is taught in the passage beginning with "Listen to this (other attitude) in regard to karma-yoga" (II 39), which is based on knowledge about the real nature of the self and is refined by a particular attitude of mind
+
+**Notes:**  
+78 The original has the expression, gantia, which Sri Ramanuja glosses as gamıyası, Gantas, it is pointed out by T C, should not be split up into 'ganta' (goer) and as' (you are) As it has to govern the noun, nirvedam', in the accusative case, the t/r suffix could not have been used The indication of future makes the trih suffix inappropriate Hence the nominal form 'ganta' from the verb qam could not have been constructed in the only two possible ways Taken as a single word, gantası 18 second person singular of the peri phrastic future, which is used to represent actions in the distant future But here only the simple future is intended, and no time lag is suggested between erossing the delusion and feeling disgust Hence Sri Ramanuja's gloss makes 'gantāss' equivalent to gaminya, second person singular of the simple future
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+On your own you will experience immediately 'a feeling of disgust for them all' (52).
 </details>
 </details>
 </details>

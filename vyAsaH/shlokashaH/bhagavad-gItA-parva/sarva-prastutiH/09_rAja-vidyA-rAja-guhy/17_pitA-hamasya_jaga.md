@@ -88,6 +88,26 @@ There exists always a father or mother in a chain. All of them are I only is the
 
 उत्पत्तिगॆ साधकवागिरुव चेतनविशेषवन्नु बोधिसुत्तदॆ ; ई धातृ शब्दवु धातृशब्दवु मुंदॆ पितामह शब्ददॊंदिगॆ सेरिद्दरू चतुरुखनन्नु भोधिसुत्तदॆंदु अर्थ माडुवदु अप्रस्तुतवॆंदु तिळिसुवदक्कागि, तत्र तत्र धातृन इरुववरु ऎंदु साक्षात् तन्न उत्पत्तिगॆ मातापितृगळु हेळिरुवदरिंद गोबलवर्धन्यायप्रकार इतर प्रयोजकरु सूचिसल्पट्टरॆंदु व्याख्यान माडिरुत्तारॆ रुद्रेंद्रादिगळु ऒंदु वेळॆ हेळल्पट्टिद्दरादरू हागॆ अर्थ माडबहुदागित्तु. ई अर्थगळे प्रस्तुत विषयक्कॆ उचितवादुवु. धातृशब्दद धात्वर्थवु धारण पोषणॆगळन्नु बोधिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 I am the father, mother, creator and grandfather of this universe (I am) the purifying object of knowledge, (I am) the syllable, 'Om', and also the Rgreda, the Samaveda and the Yajurveda
+
+In respect of thus universe which consists of movable and immova- able things, it is I alone who am everywhere acting as father, mother, (reator and grandfather Here the word, 'dhatr' (creator), stands for that particular soul who brings about (and benefits from) the birth (of beings) and is different from the father and the mother 434 Whatso- ever is the object to be known from the Vedas and is purifying, I alone im that It is I who am the pranava (the syllable Om '), which brings about the knowledge and constitutes the seed of the Vedas Again, it Is I alone who am the Veda, consisting of the Rk, Saman rnd Yajus
+
+**Notes:**  
+434 This may refer to such a person as the maternal grandfather who brought his daughter is in a sense responsible for the birth of his grandson  
+435 Sri Sankara glosses gatas karma phala, the fruits of karma while Sri Madhva interprets it as the goal to be reached by aspirants after salvation Sri Ramanuja's interpretation would make it stand for worlds like Svarga, the earth, etc, or the objects of enjoyment therein, says T  
+436 Sri Sankara renders meusa' as He in whom all creatures live  
+437 Sri Sankara seems to read prabharah pralayassthunam in the second line of the verse
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I am the ruler of this universe, the father, mother, grandfather; I am the object of knowledge, the purifier the syllable OM and the vedas Rik, Yajur and Saama.
+
+To the world comprising moving and non-moving entities, I am the father, mother, dhaartru; grandfather the word 'dhaartru' represents someone other than parents aiding birth (not Chaturmukha Brahma).
+</details>
 </details>
 
 यत् किञ्चिद् वेद-**वेद्यं पवित्रं** पावनं, तद् अहम् एव।
@@ -120,6 +140,11 @@ Sloka
 
 तत्पयोजकरु हेळल्पट्टरॆंदु अर्थ माडबहुदु. यंचि द्वेदवेद्यं पवित्रं-पावनं तदहमेव वेदगळिंद पावनवागि शेष्ठ वादुदु याव स्वल्प वागलि तिळियतक्कद्दु यावुदुंटो अदू नानेये हागादरॆ पावनवल्लद्दु तानल्लवो ऎंबाक्षेपणॆगॆ इल्लि कारणविल्लवु. इल्लि भक्ति योगनिष्ठनाद महात्मनिगॆ बेकादुदु पावनवाद वेदवेद्य विषयवादुदरिंद हागॆ हेळल्पट्टितु ; सत्ववेदवेद्यवू अवने ; अदरल्लि संदेहविल्लवु. हागादरॆ पावनवल्लद्दू अवनॆयो ? ऎंदरॆ, मुंदॆ १९नय श्लोकदल्लि मृत्युवू नाने ऎंदु श्री कृष्ण भगर्वारवरु हेळिकॊळ्ळुत्तारॆ. कॆलवरु पवित्रं ऎंबुदन्नु ओार ऎंबुदक्कॆ विशेषणवागि माडिरुत्तारॆ. नपुंसक लिंगवादुदरिंद वेद वेद्यं ऎंबुदक्कॆ विशेषणवॆंदु भाविसुवदे उचितवु; वेदवेद्यनु नानु ऎंदु हेळल्पट्टितु, इदक्कॆ साधकवु नाने मत्तु साक्षाद्वेदगळू नाने ऎंदु मुंदॆ हेळल्पडुत्तवॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Pavitram' - that concerning purifying mentioned is Vedas in Myself.
+</details>
 </details>
 
 वेदकश् च वेद-बीज-भूतः प्रणवो ऽहम् एव।
@@ -140,6 +165,11 @@ I am the Pranava, which originates knowledge and forms the seed of the Vedas.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वेदकश्च वेदबीजभूतः प्रणवोहमेन - वेद्यवन्नु तिळिसतक्क वेदक्कॆ बीजरूपवागिरुव प्रणववू नाने, ऋक्षाम यजुरात्मकॊ वेदश्चाहमेवऋगादि मूरु वेदगळू नाने; नाल्कु वेदगळिरुवाग मूरे वेदगळु हेळल्पडलु कारणवेनॆंदरॆ, अथर्वणवेदवु सामवेददल्ले सेरिदुदु ऎंब भावदिंद.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am pranava, the seed of Vedas originating Knowledge - Rik, Yajur and Saama Vedas are Myself (17).
 </details>
 </details>
 

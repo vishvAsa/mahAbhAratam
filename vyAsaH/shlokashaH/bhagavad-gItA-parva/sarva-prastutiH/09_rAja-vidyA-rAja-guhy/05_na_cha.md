@@ -86,6 +86,17 @@ And yet 'beings do not abide in Me,' as I do not support them as a jug or any ki
 "**मत्स्थानि ... न च मत्स्थानि**" इत्य् एतद् व्याहतम् इत्य् अत्राह -- **न घटादीनाम्** इति।  
 मूर्तं हि मूर्तान्तरं पतन-प्रतिघातिना संयोगेन धारयति; न तथाऽत्रेति भावः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4 The whole of this universe is pervaded by form) is not manifest All beings abide Me,
+
+in them
+
+whose nature (lit. I do not remain
+
+5 Again, these do not abide in Me. Look at My divine innate qualties I am the upholder of all beings and yet I do not abide in the beings My will keeps beings in existence.
+</details>
 </details>
 
 कथम्? मत्-सङ्कल्पेन।
@@ -103,6 +114,11 @@ How then are they contained; By My will.
 शरीर-शरीरिणोर् इव सम्भवम् अभिप्रेत्याह -- **मत्-सङ्कल्पेनेति**।  
 स्वेच्छाधीन-धारकत्वं हि विहितम्;  
 अ-स्वतन्त्रतया धारकत्वं तु निषिध्यत इत्य् अविरोध इति भावः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All this universe in its entirety, consisting of animate and in- animate things, 18 pervaded by Me, the Internal Ruler, whose murti (lit. form) 18 not manifest, that is, whose essential nature is not made known. The meaning is that all this is pervaded by Me as the pro-
 </details>
 </details>
 
@@ -126,6 +142,20 @@ Behold My divine Yoga power, namely, My wonderful divine modes, unie to Me alone
 इति पाठात् सङ्कल्प-रूपं ध्यानम् इह योगः; युज्यमान-स्वभावादिर् वा।  
 "**पश्य मे योगम्**" इत्य् उक्ते योग-स्वरूपम् एवानन्तरं वक्तव्यम् इति तद्-आकाङ्क्षा दर्शयति -- **को ऽसाव्** इति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, in the Antar- yami Brahmana (s.e., Brh. Up. III. 7), in the texts, "He who remains in the earth .....whom the earth does not know" (Brh Up. III 7.3.) and "He who remains in the individual self whom the self does not know" (Madh. Brh. Up III 7.22), the pervasion here, there and everywhere by the Internal Ruler, who is not seen by the entire group of animate and inanimate things, is declared Hence all beings abide in Me: that is, all beings are in Me who am the Internal Ruler In the same Brahmana, by the texts, "He whose body is the earth who controls the earth from within" (Brh Up III 7 3) and "He whose body is the self He who controls the self from within " (Madh. Brh Up. III 7.22), it is taught that (in regard to all things) existence and regulation (of their activities) are dependent on Him, as it has been shown that they are subject to His control on account of being His body, so also His proprietorship over all things is taught
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Nay, all things do not abide in Me behold the wonderful power of My divine yoga; though sustainer and creator, I am not a part of the cosmic manifestation.
+
+I do not contain the beings as a jug contains water.
+
+They are contained by My will and behold My Yoga power and incomparable divine modes: I am the sustainer of all beings, I am not in them.
+</details>
 </details>
 
 > **भूतभृन् न च भूतस्थो ममात्मा भूतभावनः।**
@@ -143,6 +173,13 @@ Behold My divine Yoga power, namely, My wonderful divine modes, unie to Me alone
 
 **भूतभृन् न च भूतस्थ** इत्य् अत्रार्थौचित्याद् अहम् इत्य् एव विशेष्यम्।  
 अथवा "**भूतभावनः**" इतिवत् "**ममात्मा**" इति निर्दिष्ट-सङ्कल्प-विशेषणत्वे ऽपि फलित-कथनं -- **सर्वेषां भूतानां भर्ताऽहम्** इत्यादि।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But I do not abide in them That is, I am not, however, dependent on them for My existence for My existence Again, (these) beings do not abide in Me My being their support does not resemble that of pots and similar things in relation to water etc (contained in them) How (are they supported)? By My will. Look at My divine innate qualities" That is, see My wonderful divine innate qualities, which are unique to Me and which cannot be found anywhere elsewhere What are these innate qualities (yoga)? "I am the upholder of all beings, and I do not abide in the beings. My will keeps beings in existence" That is, I am the supporter of all beings, and yet there is no help to Me whatever from them My will alone keeps all beings in existence It is My will which 18 mental that is responsible for the existence and 13 the sustainer and controller of (all) beings
+
+18,
 </details>
 </details>
 
@@ -174,6 +211,18 @@ My will alone projects, sustains and controls all beings.
 धारण-नियमनयोर् एव प्रकृतत्वात्; अनन्तर-श्लोके च निर्दिश्यमानत्वात्; सृष्टेश् च ततो ऽप्य् अनन्तरं वक्ष्यमाणत्वाद् अत्र **भूतभावनः** इत्य् एतत् सत्ता-तादधीन्य-नियमनाद्य्-उपलक्षणम् इत्य् अभिप्रायेणाह -- **धारयिता नियन्ता चेति**।  
 अथवा **भूतभृन् न च भूतस्थः** इत्य् अस्यैवायम् अर्थः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+From them, there is no help
+
+He (Sri Krana) gives an example to illustrate that all these (beings) have their existence and activity dependent on His own will.
+
+**Notes:**  
+418. Yoga' may be interpreted as 'will' on the basis of its meaning as "thought' or meditation', which may be regarded as functioning in the form of will in this context. Alternatively, in the sense of that which is associated', it can refer to the innate qualities of the Lord (T C).  
+419. Of. Sri Sankara's interpretation that the Lord speaks of 'My diman' there only in the manner of the world, after differentiating the body and super- imposing egoity thereon "Sridhars sums up the meaning thus The jiva or the emobodied Self, bearing the body and maintaining it, remains clinging to ahankara or egotism. I, though maintaining and bearing all beings, do not remain in them, as I am free from ahankara." (Mahadeva Sastr.) Verse 6]  
+420 Sri Sankara interprets that all beings rest in the Brahman without contact, even as the air rests in the ether of space. The point, in Sri Madhva's view, is that there is no transference of properties between the ether and the air or between the Lord and the things abiding in Him. T C. points out that Sri Ramanuja's commentary takes into account the context which has reference to the Lord's control and supervision over all things.
+</details>
 </details>
 
 सर्वस्यास्य स्व-सङ्कल्पायत्त-स्थिति-प्रवृत्तित्वे निदर्शनम् आह --
@@ -183,6 +232,13 @@ My will alone projects, sustains and controls all beings.
 <details><summary>आदिदेवानन्दः</summary>
 
 He gives an illustration to show how all beings depend on His will for their being and acts:
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+My sankalpa (will) supports all beings.
+
+Being a supporter of all beings 'I derive no help for Myself" (5).
 </details>
 </details>
 </details>

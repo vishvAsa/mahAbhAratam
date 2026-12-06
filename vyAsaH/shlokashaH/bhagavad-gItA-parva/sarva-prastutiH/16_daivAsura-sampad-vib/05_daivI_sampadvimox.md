@@ -75,6 +75,20 @@ n an orderly way.
 
 स्वप्रकृत निर्धारण तात् तन्नदु दैवी प्रकृतिये आसुरी प्रकृतिये ऎंबुदु निर्धारणवागलिल्लवादुदरिंद, आतिभीताय - तुंबा भयगॊंड, अर्जुन दैव - अर्जुननिगेने, आह - भयशोकोपशमनक्कागि हेळुत्तारॆ. आदरॆ हिंदिन श्लोकदल्लि भयाक्रांतनादनु अर्जुननु ऎंदु यावदन्नू हेळदे इरु वाग, अतिभीतायार्जुनाय ऎंब व्याख्यानवु हेगॆ साधुवु?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5. The wealth of the gods is deemed to be (the means) for emancipa- tion, that of the demons for inevitable bondage
+
+The wealth which is divine, that is, which is of the form of obedience to My commands is for emancipation, for bringing about deliverance from bondage The meaning is that it works, step by
+
+step, for the attainment of Myself The wealth which is demoniacal, that 11, which is of the form of violating My commands, is for bondag The meaning is that it works for bringing aboutyou fall.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** There are only two types of created beings in this world the divine and the demoniac. Those with divine nature has been dealt with at length; now hear from Me, O Arjuna, about demoniac type.
+</details>
 </details>
 
 **आसुरी** मद्-आज्ञातिवृत्ति-रूपा सम्पन् **निबन्धाय** भवति;  
@@ -170,6 +184,27 @@ Indicating Arjuna that his grief is misplaced, Krishna tells him not to feel sad
 दैवी संपद्वि मोक्षाय ऎंदु हेळिरुवदरिंदलू, इल्लि अतनु दैवी स्वभाववुळ्ळवनॆंदू हेळिरुवदरिंदलू, अर्जुननिगॆ मोक्षवॆंबुदु सिद्दवु. इद रिंद अर्जुननु इंतह अमोघोपदेशवन्नु हॊंदिद्दरू उपायानुष्ठान माडलिल्लवॆंब वादवु निरस्तवु. माशुचः ऎंदु हेळि मुंदॆ दैवींस पदं अभिज तोसि ऎंदु समाधानमाडिरुवदरिंदले तानु दैवीस्वभावनो अल्लवो ऎंब संदेह निमित्त शोकवॆंबुद मूलदिंदले व्यक्तपडुवदरिंदले युद्धवु
 
 बेडवॆंदु आदियल्लि उंटाद शोकवल्लवॆंबुदु व्यक्तवु. एकॆंदरॆ आ शोकक्कॆ ऎरडनॆय अध्यायदल्ले देहात्म विषयकवाद नानापरियाद उपदेशद मूलक समाधानवु समग्रवागि हेळल्पट्टु अदु निवृत्तिसिहोयितु. ईगिन शोकक्कॆ कारणवॆंबुदु मूलदल्ले सुव्यक्तवु. माशुचः - अळबेड, एकॆ॰दरॆ संपदं दैवीम भिजातोसि - नीनु दैवी संपत्तिनॊंदिगॆ हुट्टिरुवॆ ऎंदु कारणवु हेळल्पट्टिरुवरिंद, आसुरीसंपत्तिनॊंदिगॆ ऎल्लि जनिसिद्देनो ऎंदु इल्लि अर्जुन निगॆ विषादवॆंबुदु व्यक्तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To Arjuna who, on hearing this, became exceedingly alarmed on account of his character remaining undermined, He (Sri Krona)
+
+5 Do not grieve, O Arjuna (Pandava). You are born for the dirine wealth
+
+"Do not indulge in grief Certainly, you are born for the divine wealth, O son of Päpdu" The purport is that this is so because you are the son of Pandu, who was pre-eminent among the nighteous
+
+**Notes:**  
+784. Cf Sri Sankars who renders' sarga' as that which is created'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'dhaivee'- the divine destiny which fulfills My commandments; 'vimokshaayaa'- getting liberated from bondage, that is, attaining Me. Transgressing My commandments amounts to bondage
+
+through degradation.
+
+Seeing Arjuna getting alarmed on hearing this, Sri Krishna reassured him thus: You are born with a divine destiny and there is no need to grieve. You are the son of Paandu who was eminently righteous (5).
 </details>
 </details>
 </details>

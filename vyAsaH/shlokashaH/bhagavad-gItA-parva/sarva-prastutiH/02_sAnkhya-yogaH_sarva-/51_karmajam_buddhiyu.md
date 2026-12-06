@@ -72,6 +72,20 @@ They reject the phala of the karmas but not the karmas – they keep doing karma
 
 १. “तदा ? र्द्वा पुण्य पापे विधूय निरंजनः परमं साम्य मुपैति (मुंडक ३. १. ३). २. स आगच्छति विरजां नदीं तत्सुकृत दुष्कृते निध नते ॥ (कौषीतकी), ३. यथेषिका तूल मग्ग प्रोतं प्रश्नॆयेत, एवं हास्य सर्वॆ पात्मानः प्रदूयंते ॥ ४ “यथा पुष्कर पलाश आपोन शिष्यने एवमेदं विदि पापं कर्म नल्लिष्यंते” ॥ (छा २. ४. १४. ३) ५. “तद्विष्य 3 परमं पदं सदा पश्यंति सूरयः दिव चक्षुराततं” इत्यादि.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+51 The wise, who have the (appropriate) mental disposition, do, indeed, give up the fruits born of work Then they are freed of the bon- dage of birth and go to the place where there is no suffering
+
+Those who have the (appropriate) mental disposition, perform work, giving up the fruits born of work On account of this, they are completely freed from the bondage of birth and go to the place where there is no suffering " The meaning of 'indeed' (ht) is that this (teaching) is well known in all the Upanishads
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.51):** For, wisemen possessing evenness of mind, renouncing the fruits of action, are freed from the shackles of rebirth, and go to the region beyond all ills.
+
+Exercising 'Buddhi Yoga', while performing actions and renouncing their fruits, they overcome rebirth and reach regions beyond ills.
+</details>
 </details>
 
 हि प्रसिद्धम् एतत् सर्वासूपनिषत्स्व् इत्य् अर्थः।
@@ -93,6 +107,11 @@ They reject the phala of the karmas but not the karmas – they keep doing karma
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (सुबाल), ६. “यदा सर्व प्रवचन्ने कामायेस्य हृदिस्थि ताः । अथ ममृतो भवत ब्रह समत्तु ते' (कठ, २. ६. १४.) इत्यादनेक प्रमाणगळिंद हि प्रसिद्दवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Hi' connotes that this pronouncement' is well known in all the Upanishads' (51).
 </details>
 </details>
 </details>

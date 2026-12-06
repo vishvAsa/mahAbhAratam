@@ -66,6 +66,7 @@ title = "33 यथा सर्वगतम्"
 
 भाष्यार्थवु-अपृथक्सिद्द विशेषण रूपदल्लि देहसंबंधवु बहुकालदि दलू अनुसरिसिबंदरू आत्मस्वरूपक्कॆ एनॊंदु च्युतियिल्लवॆंदु “नकरोति न ते” ऎ॰दु हेळल्पट्टितल्ला, अदु हेगॆ ? रुमा काव्यन्यायद प्रकार काव्यवन्नु लवणांबुधियल्लि इट्टरॆ “संसर्गज दोष गुणाभवंति” ऎंदु हेळिरुवहागॆ संसर्गदिंद लवणयुक्तवागुवदरिंद दोषविल्लदिरुवदु हेगॆ ?
 </details>
+
 </details>
 
 यथा **आकाशं सर्वगतम्** अपि सर्वैर् वस्तुभिः संयुक्तम् अपि **सौक्ष्म्यात्** सर्व-वस्तु-स्वभावैर् **न लिप्यते;**
@@ -87,6 +88,16 @@ As the 'all-pervading ether,' though in contact with all substances, is 'not tai
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “शुष्कणार दह्यते मित्रभावात्” ऎंदु हेळिरुवहागॆ ऒणगिद कट्टिगॆय सहवासदिंद हसी कट्टिगॆयू कूड दहिसि होगुवदिल्लवे? मत्तु “यं प्राप्याति पवित्राणि वस्त्राणाभरणानिच ! अशुचित्व॰ क्षणाद्यानि किमन्यद शुचिस्ततः” ऎंदु देहसंबंधदिंद अति पवित्रवाद वस्त्रगळू आभरणगळू कूड क्षणमात्र संसर्गदिंद अपवित्रवागुत्तवॆ ऎंदु हीगॆल्ला हेळिरुवाग, अनादि संसर्गविरुव ई देहदिंद आत्म स्वरूपक्कॆ यावच्युतियू इल्लवॆंब उपदेशवु हेगॆ ? ऎंदरॆ, ऒंदु निदर्शन मूलक समाधानवन्नु हेळुत्तारॆ. आकाशवु, सत्वगत मपि ऎंदरॆ सद्वस्तु भिंयुक्त मपि-ऎल्ला वस्तुगळिंद सेरिद्दरू ऎंदरॆ ऎल्ल वस्तुगळल्लि व्यापिसिद्दरू कूड, सौत् तुंबा सूक्ष्मद्रव्यवादुदरिंद, स स्वभावै- आ समस्त वस्तुगळ स्वभावदिंदलू, यथा हेगॆ, नलिप्यते-लेपिसल्पडुवदिल्लवो
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As the all-pervading ether is not tainted by reason of its subtlety, even so the self, though stationed in the body everywhere, is not tainted
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Just as the all- pervading ether, due to its subtlety is not tainted, similarly the self situated in the body all over does not get tainted.
 </details>
 </details>
 
@@ -111,6 +122,20 @@ even so the self, though 'present in all the bodies,' everywhere, namely, in div
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तथा - हागॆये, आत्मा - आतावु, अति सौक्षात् - आ वायुविगि॰तलू सूक्ष्मवागि अणुरूपदल्लिरुवदरिंद सत - ऎल्ला कडॆयल्ल ऎंदरॆ, देव मनुष्यादि देहदल्लि, अवस्थितोपि - इद्दरू कूड, तहसभाति – तानु हॊंदिद आयाया देहगळ स्वभावगळिंद न लिप्यते - लेपिसल्पडुवदि इवु. ई जीवात्मनु अणुवादुदरिंद इतर पदार्थगळिंद अंतर्व्याप्तियिल्लवु. हागॆ अ॰तर्व्याप्तियिद्दरेनॆ स्वरूपक्कॆ इतर वस्तुविन उसहतियुंटु. हागॆ अति सूक्ष्मवागि अणुवाद आत्मावन्नु व्यापिसुवदु याव वस्तुविगू साध्यविल्लदु दरिंद, स्वरूपविकारवन्नु याव वस्तुवु उंटु माडलारदु. आदुदरिंद देव मनुष्यादि ऎष्टु देहगळल्लिद्दरू स्वरूप विकारवू आ देह स्वभावगळ लेपवू इल्लवॆंदु हेळल्पट्टितु. ऒंदु वेळॆ अंतह प्रवे शविद्दु दादरॆ स्वरूप विकारवा गलि स्वभाव लेपवागलि इद्दे तीरबेकॆंब नियमवेनू इल्लदिद्दरू, ऒ॰दु वेळॆ अ॰तः प्रवेशविद्दरॆ स्वरूप विकारवन्नु उंटुमाडिदरू माडबहुदु ऎंदु अ॰गीकरिसबहुदु. यावाग अंतर्व्याप्तिये इल्लवो, आग स्वरूप विकारद मूलक आ वस्तु स्वभावलेपवू इल्लवॆंब भाववु. हिंदॆ ऎरडनॆय अधा यद २४नॆय श्लोकदल्लि “अच्छेद्यो य मदाह य मद्यो शोष्य एवच” आत्मनु छेदिसल्पडुवदक्कागलि, सुडल्पडुवदक्कागलि, तोरि सल्पडु वदक्कागलि ऒणगिसल्पडुवदक्कागलि अर्हनल्लवु ; एकंदरॆ आतनु अणु परिमाण वुळ्ळवनु छेदिसुव, दहिसुव, तॊरिसुव शोषिसुव वस्तुगळिगॆ ई अणुवन्नु व्यापिसुव शक्तियिल्लवॆंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As the ether, though all-pervading, that is, in contact with all things, is not tainted by the qualities of all (those) things by reason of its subtlety, even so the self, though stationed in the body, everywhere, that is, in gods, mon etc, is not tainted by reason of its oxceeding subtlety, by the qualities of all these bodies
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+[Although the self does not act being bereft of gunas, how is it that despite Its constant association 'with the qualities of the body' remains untainted?
+
+The Lord replies :] Just as the all- pervading ether despite being in contact with all substances, it being subtle, remains untainted, so also the self though present in various bodies like devas, men etc, because of
+
+its subtleness, remains untainted (32).
 </details>
 </details>
 </details>

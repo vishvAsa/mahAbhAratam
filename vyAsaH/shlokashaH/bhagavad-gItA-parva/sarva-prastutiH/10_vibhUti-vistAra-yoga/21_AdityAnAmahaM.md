@@ -147,6 +147,16 @@ Answer – There is no place for imagining the power of words here – शब्
 
 द्वादशसंख्या संख्यातानां - हन्नॆरडु संख्यॆयिंद ऎणिसल्पट्ट, आदित्यानां- आदित्यरल्लि, द्वादश यः उत्कृष्ट:- हन्नॆरडनॆयवनु, यावनु उत्कृष्ट नागि, विष्णु र्नामादित्य - विष्णु शब्ददिंद निर्देशिसल्पट्ट आदित्यनो, सोजहं अवनू नानु; इल्लि षष्ठि यु निर्धारणषष्ठि यादुदरिंद अवरुगळल्लि उत्कृष्ट ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. कॆलवरु व्याप्तियिंद विष्णुवु ऎंदु साक्षात्तागि परमात्मनन्ने बोधिसुत्तदॆंदु अर्थ माडिरुत्तारॆ. इदु सरियल्लवु. द्वादशादित्यरु यारॆंदरॆ: मारीचात् काश्यपाज्ञातास्त्रऽदित्या दक्ष कन्यया । तत्र विष्णु शक्रश्च जज्ञाते पुनरेव हि । अरमा चैव धाता च त्वष्टा पूषा तथैव च । विवर्स्वा सविताचैव मि वरुण एव च । अ॰शु र्भगश्चाति तेजा आदित्या द्वादश स्मृताः” (वि. पु. १. १५. १३१) ऎंब श्लोक गळल्लि विष्णुवु निर्धारण षष्ठिय मूलक ई १२ आदित्यरल्लि विष्णु नामक आदित्यनु नानु ऎंदु प्राधान्यतः हेळल्पट्टिरुत्तदॆ. इदरिंद ऒब्बने सूरनिगॆ १२ विध गळाद देहगळॆंब कॆलवर अभिप्रायवु “उत्कृष्ट शब्ददिंद सुतरां कूडुव दिल्लवु. अमर निघंटिनल्लि “आदित्य विश्ववसव” ऎंदारंभिसि “रुद्राश्चगण देवताः” गणदेवतॆगळॆंदु हेळल्पट्टिरुवदरिंद, बेरॆ बेरॆ आत्मरुगळु ऎंदु भाविसतक्कद्दु. विष्णु पुराणद प्रथमांश द्वाविंशोध्यायद ३नॆय श्लोकदल्लि “आदित्यानां पतिं विष्णुं” ऎंदु आदित्यगणक्कॆल्ला अवरल्ले ऒब्बनाद विष्णु वु पतियादवनु ऎंदिरुत्तदॆ. आदित्यरॆल्ला ऒब्बनाद आदित्यनिगॆ इरुव देहगळॆंदु अपार्थ कल्पिसिदरॆ, अवरुगळिगॆ विष्णुवु राजनु ऎंदरॆ आ देहगळिगॆ राजनु ऎंदु अर्थमाडलु आगुत्तदॆये ? आदुदरिंद ई विष्णु वु विष्णंशावतारियागि उपेंद्रनॆंदु हेळिसिकॊळ्ळुववनु काश्यपराद अदितियल्लि जनिसिदवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+21 I am Visnu among the Adityas, the radiant sun among shining heavenly bodies Among the Maruts I am Maric In regard to asterisms I am the moon (who is their lord)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Marecchi and the the stars
+</details>
 </details>
 
 **ज्योतिषां** जगति प्रकाशकानां यो **ऽंशुमान् रविर्** आदित्य-गणः, सो ऽहम्;
@@ -188,6 +198,16 @@ what is understood is the existence of one and non-existence of others. Why can�
 ॥ २१ ॥
 
 सूर प्रकाशनादुदरिंद अंतहवनन्नु व्यावरिसि अर्थ माडबेकागिरुवदरिंद तन्निंद सृष्टिसल्पट्ट जगत्तिनल्लिरुव ऎल्ला प्रकाशवुळ्ळवुगळु ऎंदु जगति ऎंदु प्रयोगिसिरुत्तारॆ. जगत्तिनल्लि सूरनिगिंत महत्ताद ज्योतिस्सुळ्ळवनिल्लवाद्दरिंद रविः अंशुर्मा ऎंदु हेळल्पट्टिरुत्तदॆ इल्लि मतुप् प्रत्ययदिंद निर्धारणॆगॆ उपयुक्तवाद अतिशयित प्रकाशयोगवु हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Among the Adityas, who are reckoned as twelve in number, I am the twelfth Aditya, named Visņu, who is the most important 610 Among shining heavenly bodies, that is, among the light-giving objects m the world, I am the sun, that 15, the class of Adityas I am that Marici who is the most eminent among the Maruts In regard to asterisms, I am the moon The use of the genitive case here is not to specify (one out of a group), but in the same way as in the statement, "I am consciousness in (all) beings" (X 22) I am that moon who 18 the lord of the asterisms 511
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord says that He (Vishnu) is the Twelfth, most prominent, of the Twelve Adityas; among the luminous bodies, I am the Sun; of the Maruths, I am paramount Maricha.
 </details>
 </details>
 
@@ -262,6 +282,20 @@ The answer to this is given as – when it is possible to take in the primary se
 वासवः । चेतना ॥
 
 कालः” “उद्भवर भविष्यतां” “दूतं छलयताम” “तेजजस्विना महम् ” “जयोस्ट्” ऎंबल्लियू कूड निर्धारणषष्ठियु कॊडुवदिल्लवु. आदुदरिंद च॰द्रनिगॆ नक्षत्रजातीयत्वविल्लदुदरिंद संबंध सामान्य षष्ठ र्थ वन्नु हेळुवदे उचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+511 The genitive can also indicate mere relationship of some kind The moon, not being included among asterisms, is here regarded as their lord  
+512. That is, the five organs of sense, the five organs of action and manas (or the faculty of attention).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Of the stars, I am the moon.
+
+The usage here is to be taken in the same way as 'Amongst creatures, I am the "Chaitanya" - consciousness' (21).
 </details>
 </details>
 </details>

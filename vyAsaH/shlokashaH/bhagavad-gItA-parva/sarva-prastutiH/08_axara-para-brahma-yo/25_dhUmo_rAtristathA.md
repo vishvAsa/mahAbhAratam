@@ -74,6 +74,23 @@ This is also indicative of पितृलोक etc that are present in the pat
 
 सुवंताद्दु. इल्लि आदि पददिंद आकाश चंद्र मॊदलादवु हेळल्पट्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 Smoke, night, similarly the dark (fortnight of the waning moon), and the six months of the (sun's) southern progress-(departing) in (the path characterised by) these, the yogin attains the light of the moon and comes back
+
+This also is indicative of the world of the manes and such other stages in the path described by epithets beginning with smoke. Here the word, 'yog', relates to one who is connected with good deeds.
+
+**Notes:**  
+409 The devayana, the path of the gods, is described in the Vedas and Upanishads as the path by which departing souls travel to attain the hoaven of their salvation The Chandogya text (V 10 1) quoted in the commentary to verse 22 above, doscribes the path in some detail. Laght is first reached on this path by the departing soul The day, the fortnight of the waxing moon, the six months of the northern progress of the sun, the year, the sun, the moon and lightning are further stages in the journey The person of the lightning, who is supramundane, then leads the soul to the Brahman The pur-yana or the path of the manes is taken by those souls which are to be reborn They first reach smoke, and thence they pass on to night, the fortnight of the waning moon and the six months of the southern progress of the sun They do not reach the year, or the stages subsequent thereto men. tioned in connection with the deva-yona But from the months they proceed to the world of the manes, the skyey expanse and the moon As verses 24 and 25 are meant to describe the paths by which emanci- pated and bound souls depart, it is pointed out that time' there has the implied meaning of path' The several stages in these paths are taken to be presided over by deities connected with particular periods of time See 8 B (IV 3. 1-5) Originally regarded as the paths by which souls dying at propitious and unpropitious times travelled the deva-yana and pur-yana appear later to have come to stand for two different ideals of ethics, one leading through dis- interested deeds to salvation, and the other, through interested good works, to recurring births "It is to be noted," says Prof M Rangacharya," that we have to recognise here the superposition of a well-known Vedantic teaching on the old tradition of the deva-yana and the pur-yana" (LG II. p. 165). For an interesting theory about the two paths, see B. G Tilak's The Archic Home in the Vedas.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The other path is ruled by gods of smoke, night, dark night, and six months of dakshinaayana / sun's southward course; The yogin set on this path returns.
+
+[[२६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 अत्र **योगि**-शब्दः पुण्य-कर्म-सम्बन्धि-विषयः।

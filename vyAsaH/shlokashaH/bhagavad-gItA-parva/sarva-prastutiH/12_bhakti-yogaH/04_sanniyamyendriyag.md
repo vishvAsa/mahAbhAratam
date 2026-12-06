@@ -43,6 +43,18 @@ title = "04 सन्नियम्येन्द्रियग्राम�
 
 [[३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** (Ch.12: Text 4-6] Fully controlling all their senses, and even minded towards all devoted to the welfare of all beings, they too come Me.
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **ये त्व् अक्षरं** प्रत्यग्-आत्म-स्वरूपम्  

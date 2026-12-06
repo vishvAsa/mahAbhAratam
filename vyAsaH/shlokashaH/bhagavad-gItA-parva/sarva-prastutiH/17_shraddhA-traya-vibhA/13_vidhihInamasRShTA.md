@@ -72,6 +72,18 @@ Sloka 17.13 17.13
 
 भाष्यार्थवु-विधिहीनं ऎ॰ द रॆ ब्राह्मणोक्तिहीनं-ब्राह्मणर अनुज्ञॆ इल्लदुदु, इदर तात्पर्यवन्नु विवरिसुत्तारॆ. सदाचारयुकि- संप्रदायरीत्या अनुष्ठानवुळ्ळ, ब्राह्मणैः ब्रह्मवित्तुगळाद ब्राह्मणरु गळिंद, ब्राह्मण शब्दक्कॆ ब्रह्मवित्तुगळॆंबुदे मुख्यार्थवु, ब्राह्मणयोनियल्लि हुट्टिदवनॆंबुदु सामान्यार्थवु, अदन्नु तिळिसुवदक्कागि विद्वद्धि-ब्रह्मवित्तु गळाद ज्ञानिगळिंद, यजस्व-यज्ञ माडबेकॆंदु सल्पिसिरुत्तेनॆ, अनुज्ञॆ यन्नु दयपालिसबेकॆंदु अधिकारियु प्रार्थिसिदुदक्कॆ प्रतिवचनवागि यजस्व यज्ञवन्नु माडु, इत्युक्ति हीनमित्यर्थ-ऎंब प्रतिवचनरूप उक्ति इल्लद ऎंब तात्पर्यवु ; प्रतिदिनदल्लि नडॆयुव कर्मगळल्लदॆ विशेषकर्मगळिगॆल्ला ब्राह्मणरन्नु तोषयि ऎंदु संतोषगॊळिसि, अवरुगळ अनुज्ञॆयन्नु पडदे अनुष्ठिसतक्कद्दे सत्संप्रदायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13. The sacrifice which is without authorisation, which makes use of materials not sanctioned by the bästras, which is performed without chanting holy hymns and without giving away gifts, and which is not actuated by forth-(such a sacrifice), they say, 18 characterised by the tamoguna
+
+They declare that sacrifice to be characterised by tamoguna, which is without authorisation, without the (approving) words of Brahma pas, the meaning being that it is without the injunction, "Perform the sacrifice", from Brahmanas who are learned and of good conduct which 18 asretanna, 87 that is, which uses materials (or wealth) not prescribed in the sastras in which holy hymns are not chanted which is without distribution of gifts and which is not actuated by faith
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** mantra - -
+</details>
 </details>
 
 **असृष्टान्नम्** अचोदित-द्रव्यम्।  
@@ -132,6 +144,11 @@ which is performed without recitation of hymns; and which is bereft of gifts and
 Taamasa Yajna is inferior to Raajasa and Saatvika yajnas. Saatvika yajna is ordained in Shastra. Raajasa yajna is also ordained in shastra but performed for own benefits. Taamasa is without vidhi – not ordained in shastra.
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Vidhiheenam' means that sacrifice having no authority of Braahmanas, and approval from them saying 'undertake the sacrifice' and such as one in Taamasa; it employs materials not 'sanctioned' by shaastras, nor done with Vedic hymns, gifts (dakshina) and faith (shraddha) (13).
+</details>
 </details>
 
 अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीर-वाङ्-मनोभिर् निष्पाद्यतया तत्-स्वरूप-भेदं तावद् आह --
@@ -146,6 +163,11 @@ Now, to explain the threefold division of austerities according to their source 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 व्याख्यानवन्नु दयपालिसलिल्लवु. मन्महीनतॆयू श्रद्धाहीनतॆयू इवॆल्ला दॊड्ड न्यूनतॆगळु, महादोषवागि परिणमिसि, अंतह यज्ञाधिकारियु ब्रह्मरक्षस्सागुवनॆंदु शास्त्रगळल्लि हेळल्पट्टिरुत्तदॆ. आदुदरिंद सात्विकयज्ञाधिका रियु ऎल्लि इंतह दोषगळु अज्ञातवागि ऎल्लि उंटागुत्तदो ऎंब भीतियिंद प्रायश्चित्त रूपदल्लि हेळुवदेनॆंदरॆ- “ महीनं क्रियाहीनं भक्तिहीनं जनार्दन (हुताशन) । यद्दु तंतु मयादेव परिपूणनदस्तुते । प्रायश्चित्तान्य शेषाणि तपःकरात्मकानि । यानितेषा मशेषाणां कृष्णानुस्मरणं परम् 22 ऎंबदागि ; याव यज्ञवे आगलि शास्त्रविधियन्नु अनुसरिसिदुदागिरबेकु. हागल्लदॆ इद्दरॆ '' निहतस्य च यज्ञस्य सद्यः करा विन शृति” ऎंदु हेळल्पट्टिरुत्तदॆ (रामा, बाल. ८. १७)
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Then, in order to describe the threefold division of austerities, based on the gunas, He (Sri Krapa) here mentions the varieties in the nature thereof, as a result of their being carried out by the body, the speech or the mind.
 </details>
 </details>
 </details>

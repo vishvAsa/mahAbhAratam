@@ -59,6 +59,20 @@ Sloka 17.18 17.18
 
 भाषार्थवु-मनसा आदरवु, सत्कार शब्दार्थवु ; वाचाप्रशंसा- वाक्किनिंद श्लाघनॆयादरो, मानः ऎंदु हेळिसिकॊळ्ळुत्तदॆ ; शारीरो नमस्कारादिः-शरीरसंबंधवाद नमस्कारवे मॊदलादवु, आदिपददिंद शुशू पादिगळु हेळल्पट्टवु, इवु पूजा ऎंदु हेळिसिकॊळ्ळुत्तवॆ; फलाभिसनि पूर्वकं फलगळल्लि अपेक्षॆयमूलकवागि, सत्कारार्थं-मेलॆ हेळल्पट्ट सत्कारमान पूजॆगळिगागि, दन हेतुना-दंभक्कागि, यत्त पतिक्रियते- याव तपस्सु अनुष्ठिसल्पडुत्तदो, तत्-अंतह तपस्सु, इह-ई प्रकरणदल्लि, राजसंप्रोक्तं राजसवॆंदु हे ळ ६ तु ; स्वर्गाधि फल साधनतेन- स्वर्गवे मॊदलाद फलगळन्नु साधिसिकॊडुवदरिंद, अस्थिरत्वात्-अस्थिरवादुद रिंद, चलं ऎंदू, अध्रुवं ऎंदू हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 And that austerity is here called rājasa which is performed with ostentation for the sake of winning respect, praise and adoration It is unsteady and unenduring
+
+Esteem by the mind is respect (sathara) Commendation by speech is praise.
+
+Adoration consists of such physical acts as bowing down in prostration.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Penance performed with ostentation for gaining renown, honour and reverence is said here to be Raajasa. It is neither steady nor permanent.
+</details>
 </details>
 
 फलाभिसन्धि-पूर्वकं सत्काराद्य्-अर्थं **च दम्भेन** हेतुना **यत् तपः क्रियते तद् इह राजसं प्रोक्तं**  
@@ -73,6 +87,11 @@ That austerity, practised with expectation of rewards like respect, etc., mentio
 <details><summary>वेङ्कटनाथः</summary>
 
 "अफलाकाङ्क्षिभिः" \[17।17\] इति सात्त्विकस्य तपसो विशेषणाद् इह फलाकाङ्क्षा अर्थ-सिद्धेत्य् अभिप्रायेणाऽऽह -- **फलाभिसन्धि-पूर्वकम्** इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Respect' (shown by others), praise verbal admiration, 'Reverence' through prostration etc. Austerity performed expecting rewards, like afore-mentioned respect etc. is known as Raajasa.
 </details>
 </details>
 
@@ -117,6 +136,16 @@ Sloka
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 चलत्ववॆंदरॆ, पात भयेन चलन हेतुत्वं-स्वर्गानुभव मुगिदनंतर अल्लिंद भूलोकक्कॆ बीळुव भयविरुवदरिंद चलनक्कॆ कारणवु. अध्रुवत्ववॆंदरॆ क्षयिष्णुत्वं- अशाश्वतॆयु, हीगॆ पतनभयवन्नू अशाश्वतॆयन्नू हॊंदिरुवदु राजस तप सैंब भाववु. सत्कारमान पूजार्थंवॆंबुदर व्याख्यानदल्लि मूलदल्लिल्लद फलाभिसन्धिपूर्वकवाद सत्कारार्थं ऎंब व्याख्यानवु हेगॆ ? ऎंदरॆ, हिंदिन श्लोकदल्लि अफलाकांक्षिभिः ऎंदु सात्विकविषयदल्लि हेळल्पट्टिरुवदरिंद आर्थवागि राजसादि तपस्सुगळिगॆ फलाभिसंधियुंटॆंबुदु व्यक्तवु. सत्कार मानपूजॆगळू दंभवू इवॆल्ला फलगळे ऎंब भाववु, अदू अल्लदॆ चलवागि यू अध्रुववागियू इरुव स्वर्गादिप्राप्तियु फलवु ऎंदू, मूलदिंद ऊ ग्रहिसबहुदु. आ भोगादिगळु मुगिदनंतर चलनत्वविरुवदरिंद चलं ऎंदु हेळल्पट्टितु. हागॆ आ कारणदिंद अशाश्वतवादुदरिंद अध्रुवं ऎंदू हेळल्पट्टितु. चलत्ववु पातभयदिंद ऎंदू अध्रुव शब्दक्कॆ क्षयिष्णुत्वं ऎंदू, हेळिरुव व्याख्यानवु “ स्वर्गपि पातभीतस्य क्षयिस्टोरा निवृ तिः '' ऎंब प्रमाणवाक्यवन्नु स्मरिसुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That austerity which is performed with expecta- tion of fruits for the purpose of winning respect and such other things and is for the sake of ostentation, that (austerity) is here said to be characterised by the quality of rajas It is unsteady and unenduring, because of its being impermanent as being the means for fruits like Svarga Unsteadiness is being the cause of swerving (from a steady condition) through the fear of falling Being unenduring is the tendency to dochine and waste away
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Its rewards temporary stay at heaven, the fear of falling 1 respect etc. are neither steady nor permanent (18).
 </details>
 </details>
 </details>

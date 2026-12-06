@@ -102,6 +102,18 @@ The Yogin who is steady in the practice of Karma Yoga, should 'constantly', i.e.
 
 भाष्यार्थवु :- ई अध्यायदल्लि मुख्यवागि हेळल्पडुव कर्मयोगिय आत्म चिंतनॆयु ई श्लोकदॊदलुगॊंड, विधिसल्पडुत्तदॆ. योगि ऎंदरॆ उत्त प्रकार कयोग निष्ठः - हिंदॆ हेळिद लक्षणगळन्नु कर्मयोगनिष्कनु, हिंदॆ अनेक कडॆगळल्लि योगी ऎंब हब्बवु कर्मयोग निनल्लि बोधिसुवदरिंद कर्मयोगनिष्ठनॆंदे भाग्यवु. आदुदरिंद यो शब्दवु सन्यासियन्नु बोधिसु इदॆंब अभिप्रायक्कॆ कारणविल्लव, सततं ऎंदरॆ यावागलू ऎंबर्थवन; प्रतिदिनवू क्षिप्तनागि माडबेकादुदरिंद, अहरहयोग ले - प्रतिदिनदल्ल योगाभ्यासकालदल्लि, आत्मानं युंजीत ऎंदरॆ आत्मानं युक्तं कुनि त- आत्मावन्नु कुरित समाधियन्नु अनुष्टिसतक्कद्दु ऎंदरॆ तात्पर्यवन्नु वुत्पतिगनुगुणवागि तिळिसुत्तारॆ, सदर्शन निम्मं कशीत्यर्थः - तन्न साक्षात्मारनिष्ठनागि माडतक्कद्दु ऎंब तात्पर्यवु, साक्षातारवु, अभ्यास दिंद उंटागतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10. The yogin should constantly apply his mind to (the practice of) yoga, staying in a solitary spot all alone, having discursive thinking under control, free from desire and without the sense of possession
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Remaining in a secluded place all by himself , the Yogin should, controlling his thought and mind, fix his mind on Yoga, free from desires and 'void' of the sense of possessions.
+
+'Yogi' meaning the one having the aforesaid characteristics, should while practising Yoga daily (sathatham), fix his mind for its practice and try to get the vision of self (yunjeetha).
+</details>
 </details>
 
 **रहसि** जन-वर्जिते निःशब्दे देशे **स्थित एकाकी** तत्रापि न स-द्वितीयः;
@@ -140,6 +152,11 @@ meaning even relatives, friends or students etc who may be present in a private 
 
 आ निर्जन प्रदेशदल्लि कूड तनगॆ बेकाद सहाध्यायिगळे आगलि, शिष्यनेयागलि ऎरडनॆयवरु यारू इल्लदवनागि, यतचिता त्या ध्यानरूपवृत्तियिंद निग्रहिसिद मनस्सळ्ळवनागियू मत्तु इन्नू यावुदन्नू स्मरिसदहागॆ निग्रहिसिद मनस्सुळ्ळ वनागियू, इल्लि आत्मा ऎंदरॆ मनस्सु, चित्तवॆंदरॆ स्मरिसुव अवस्थॆयल्लिरुव मनस्सु; निरशीः - ऎंदरॆ, आत्मतिरि कृष्ण वस्तुनि निरपेक्षः - अम्म व्यतिरिक्तवाद समस्त वस्तुगळल्लि आशॆयिल्लदवनागि, अपरिग्रह ऎंदरॆ तम्म ति रि कस्मिं शिरसि ममता रहितः - आ आत्म व्यतिरिक्तवाद याव वस्तुविनल्ल ममतॆ इल्लदवनागि, आत्मानं युंजीक ऎंब तात्पर्यवु. इल्लि रहसि एकाकी ऎंब पदगळिंद पौनरुक्ति एनू इल्लव; रहसि ऎंबुदरिंद निश्यब्दवागिरुवदरल्ल, एकाकी ऎंबुदरिंद मत्तॊब्बरु यारू इल्लदिरुवदरल्लि तात्पर्यवु, शब्दवू इन्नॊब्बळ सानि द वू ऎरडू योगाभ्यासक्कॆ भंगगळु ऎंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The yogin who is thus devoted to karma-yoga should constantly, that 18, day after day at the time of the practice of yoga, apply his mind to the practice of yoga, that is, make himself intensely absorbed in Nooing his self Such is the meaning He must stay in a spot which is solitary, that is, devoid of people and free from noise And even there, he must be all alone, that is, must not have a second person (as his companion)
+</details>
 </details>
 
 तत्रापि **यत-चित्तात्मा** यत-चित्त-मनस्कः;
@@ -167,6 +184,11 @@ He should 'control his thought and mind,' i.e., he should control the activities
 साक्षात्कारवु लभिसिद नंतर म अदक्कॆ ध्यानकालगळल्लि सुलभवागि साक्षात्कारवु शीघ्र नाळ) उं कत्तॆदॆ. इल्लि आत्मानं ऎंदरॆ मन स्पंदर्थमाडिदरू सरिहोगुत्तदॆ. वाक्यदल्लि क कर्म क्रियापदगळ अन्वय वन्नु योगी सततं आत्मानं युंजित ऎंबुदरिंद तोरिसिरुत्तारॆ हेगॆ ष षोध्यायवु
 
 ई ऎरडु पदगळिंदल. सन्यासियु इल्लि हेळल्पडलिल्लवॆंबुदु व्यक्तपडुत्तदॆ. योगा भ्यासेतर कालगळल्लि एकाकि इल्लदॆयू रहस्यद आवश्यकतॆयु बेकिल्लदॆ इर बहुदॆंदु तोरिबरुवदरिंद योगि शब्ददिंद सन्यासियु हेळल्पडलिल्लवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Remaining alone in a silent / solitary spot, he should control the thinking process.
 </details>
 </details>
 
@@ -209,6 +231,16 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 अपरिग्रह तम्म तिरिक्त कस्मिं शि दसि मनतार हितः ॥१०॥
 
 ध्यानिसतक्कद्दॆंदरॆ हेळसदॆ, रहसि ऎंदरॆ जनवरि ते निश्यब् देशी - जनगळु यारू इल्लदिरुवदरिंद निश्यब्दवाद स्थळदल्लि, जनगळु यारू ईतनु ध्यानिसुव स्थळदल्लि इल्लदे इरबहुदु ; आदरॆ हॊरगॆ गद लवादरॆ आगलू ध्यानवु कैगूडुवदिल्लवु; आदुदरिंद हॊरगू ऒळगू निश्यब्दवागिरबॆ कॆंबुदु रहसि ऎंबुदर अर्थवादुदरिंद जनवर्जिते निश्यबे ऎंबॆरडु विशे षणगळन्नु कॊट्टिरुत्तारॆ. अदु, क्लिप्तकालदल्लि सत्वगुणाभिवृद्धि युंटागुव पूर्वाह्नदल्लि नियमनानुसार प्रतिदिनवू नडॆयतक्कद्दागिरुवद रिंद हागॆ भाष्यवन्नु बरॆदिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He must have under his control his atman as chilla, that is, he must have his discursive thinking under control 282 He must be free from desire, that is, he must not depend on anything whatever other than the self and be without the sense of possession, that is, without the feeling of 'mine-ness' in regard to anything other than it (the self)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Niraashech' - free from desire and not depending on anything save self and be devoid of the sense of possession/mineness excepting the self (10).
 </details>
 </details>
 </details>

@@ -77,6 +77,13 @@ The wise, that is those who have realized the real nature of the Self, perceive 
 गळुळ्ळ, समस्त मनस्करल्लि 4G आत्मरुगळु हेळलु, गो हत्ति स्वल्प कादित्तु अत्यंत ऎषमातितय जतीयमानीवु आत्मसु - गोवु, आनॆ, नायि, नायि बेयिसि तिन्नुववरु इवरे मॊदलाददल्लि, ज राज तामस गुण भेददिंद अत्यंत व्यत्यासदिंद आकागळल्लि तोरिसुव आत्मरुगळल्लण सह, पंडिताः ऎंदरॆ, आ याधा निदे - आत्मस्वरणदर निजतियन्नरितवरु, इंतह कर्मयोगिगळु ऎंब भाववु, इल्ल प्रकरणक्कॆ बेकाद पांडित वु इदरिंद हेळल्पट्टितु, पक्ष ऎंदरॆ, ऊहापोह शक्तियु, अदिरुववनिगॆ पंडित नॆंदु हॆसरु, आनॆ काकारयण - ज्ञानने मुख स्वरूपवागिरुवदरि॰दॆ, सति - इवॆल्ला प्राणिगळल्लिरुव प्रत्मरुगळल्लिल्ल, समदनः - समत्ववन्नु काणुव "शीलवुळ्ळवरागिरुत्तारॆ. निष्ठॆ सूतारस्सु, वतवागि तोरिसिरुव
 - आकारनाद, प्रकृत - * शरीरातिभेदिन्नु - भूते करयो नयः” ऎंदु हेळिरुवागि प्रकृतियिरद बेहक्कॆ संबंधिसिदुदु नात्मनः - आत्मनिगॆ (हक वचनपु) संबंधिसिदुदवु. शरीरविद्दुदादरॆ, भेदवु तप्पिल्लवॆंब भाववु, हागॆये आ शरीरद सात्विक राजस तामस भेद दिंद, ज्ञानदल्लि, गसदल्लि तारतम्यवु तप्पिद्दल्लवॆ॰ब छाववु, शरीरगळिल्लदॆ प्रकृतिवियुक्तवाद आत्मन स्वरूपवॆंतहुदॆंदु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. आत्मातु - आत्मनादरो, सत्व - ऎल्ला प्राणिगळल्ल, ज्ञान् का कारतया ज्ञान स्वरूळवुळ्ळवनागि ऒंदे विधवागिरुवदरिंद सम: - समवादुदु, इति - ऎंदु, पठ्य त्यर्थ - नोडुवरॆंबभिप्रायवु. आत्मरल्ला समरॆंदु हेळिदु दरि॰द, इल्लिय आत्म बहुत्ववन्नु ऒप्पिकॊंडागायितु. सम शब्दवन्नु सयो गिसबेकादरॆ, परस्पर समवॆंबभिप्रायवु उंटागुवदरिंद अताभिप्राय अनुकूलविल्लवु. ऒंदे आत्मविद्दु दादरॆ आत्मरुगळिगॆ एकत्व, हेळबेके विना समत्व वन्नु हेळकूडदु. लोकदल्लिरुवरॆल्ला ऒंदे आत्मा, मिक्किद्दॆल्लवू मिथ्या ऎंदु हेळु नवरिगॆ समवु इल्लवे इल्लवु. जीवसमानाधिकवे कडुवदिल्लवु. तत् त्वं असि ऎंबल्लि समानाधि कारण्यवु, अदक्कॆ मॊदले इल्लवु ऎरडू ऒंदेयाद नंतर समत्व ऎल्लियदु ? ॥१८॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18.
+
+The wise see alike in regard to one well endowed with learning and humility, a Brahmana, a cow, an elephant, a dog and a dog-eater (or an outcaste)
+</details>
 </details>
 
 **विद्या-विनय-सम्पन्ने ब्राह्मणे**  
@@ -121,6 +128,20 @@ The nature of the state of Self realization is explained here which was mentione
 
 विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः – The differences in bodies can be perceived directly as it is प्रत्यक्ष. Since the souls are embodied in the respective bodies, one cannot reject the differences in knowledge also. So how is it possible to posit similarity? Is the question which arises here. That is answered here. The differences are due to
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The wise are those who know the real nature of the self They see alike everywhere in regard to souls which are perceived to be extremely different in form (from one another)-such as one who 18 well endowed with learning and humility, a mere Brāhmaṇa, 243 a cow, an elephant, a dog and a dog-eater and similarbeings, because they (all) have the sole form of knowledge The meaning is that the difference of forms is due to the prakrti and not to the self, and that they see the self as similar everywhere on account of its having the sole form of knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The humble sages look with an equal eye on one endowed with learning and humility, a Braahmana, a cow, an elephant, a dog and a dog-eater.
+
+'Vidya' and 'Vinaya' are the two great qualities of sages who see in a Braahmin, a cow, an elephant, a dog, a dog - eater etc 'the same form of knowledge' or Aatman's true nature in them also.
+
+Their (the creatures mentioned) dissimilar embodiments, they understand, are due to Prakriti - that is, the wise understand that all selves, distinct though, have the same form of knowledge (18).
 </details>
 </details>
 

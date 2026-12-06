@@ -85,6 +85,22 @@ Sloka 10.17 10.17
 
 मूलद त्वां ऎंब शब्ददिंद बोधितार्थवन्नु व्यक्तपडिसिरुत्तारॆ-चिन्ननीयं ध्यानिसलु योग्यनाद, त्वां ऎंदरॆ परिपूर्णेश्वरादि कल्याणगुणगणं- परिपूर्णवाद ऐश्वर्यवे मॊदलाद कल्याणगुणगळ समूहवन्नू हॊंदिरुव निन्नन्नु, कथं विद्याम् हेगॆ साक्षात्करिसबहुदु ? हेळु. तन्न प्रश्नाभिप्राय वेनॆंबुदन्नु मुंदॆ व्यक्तपडिसिरुत्तानॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 Practising (the) yoga (of devotion) and engaged constantly in meditation, how shall I know You?
+
+O Lord' in what varied dispositions of the mind are You to be meditated upon by me?
+
+Practising yoga,503 that is, following the discipline of devotion, and engaged constantly in meditating with devotion on You, that is, having started to meditate (on You)-how shall I know You, the object of meditation, as fully possessed of a multitude of auspicious qualities like sovereign power?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Jnaardhana, tell me once more in detail about Your attributes and glories; for I know no satiety in hearing Your nectar-
+
+The yogin or devotee that I am, meditating on You constantly, more precisely having started meditation, You tell how I should realise You, as possessing auspicious attributes like Overlordship etc?
+</details>
 </details>
 
 
@@ -117,6 +133,16 @@ Sloka
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पूरैक्त बुद्धिज्ञानादि भावव्यति रिक्त स्वनुपु - हिंदॆ उपदेशिसल्पट्ट बुद्धिज्ञानगळिगिंत बेरॆयागि हिंदॆ उपदेशिसल्पडदे इरुव, केसु केसु च भावेषु - याव याव वस्तुगळल्लि, मया-नन्निंद, नियंतृतेन - नीनु अवुगळिगॆल्ला नियन्ना ऎंब भावदिंद, चिन्निसि ध्यानिसलु योग्यनु ? अर्जुननु महा प्राज्ञनु, हिंदॆ हेळिदुदन्ने पुनः हेळु ऎंदु केळलिल्लवु. हिंदॆ उपासनॆय विषयदल्लि हेळिद बुद्धि ज्ञाना दिगळल्लदॆ हॊस विषयवन्ने कुरितु प्रश्निसिरुत्तानॆंदु तोरिसुवदक्कागि “पूर्वोक्त बुद्धिज्ञानादिगळिगॆ व्यतिरिक्तवागि, याव याव वस्तुगळल्लि, निन्न अंतर्यामित्ववु माहात्मयन्नु हॊंदिरुवदरिंद, नीनु अवुगळल्लि, आत्म नागिद्दि ऎंदु ध्यानिसिलु योग्यनु ऎंदु प्रश्निसुत्तानॆ; आदुदरिंद पुनरुक्तियु ऎंदिगू अल्लवॆंब भाववु. आदरॆ मुंदिन श्लोकदल्ले भूयः कथय- पुनः हेळु ऎंदु इदॆयल्ला ऎंदु आक्षेप तंदरॆ, हिंदॆ हेळिदुदु सहवागि ईग अदर विस्तरोपदेशवन्नु प्रार्थिसिरुवदरिंद प्रकरणवेनो ऒंदेयादुद रिंद, भूयः ऎंब प्रयोगवु. हिंदॆ हेळिदुदन्ने हेळु ऎंब प्रार्थनॆ यल्लवु, आ विभूतिगळ विषयदल्ले हॊस विषयगळन्नु तिळियबेकॆंब प्रश्नॆ यॆंदे भाविसतक्कद्दु, ॥ १७ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And in what varied mental disposi- tions,504 which have not yet been mentioned and which are different from intelligence, discriminatory knowledge and other mental dis- positions mentioned previously (in X 4-5), are You to be meditated upon by me in (Your) capacity as controller?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+And in what modes of mental dispositions as yet untold different from the buddhi (intelligence) and Jnaana (knowledge) spoken of earlier and controlled by You, You are to be meditated upon (17).
 </details>
 </details>
 </details>

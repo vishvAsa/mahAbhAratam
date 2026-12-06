@@ -103,6 +103,16 @@ All men of this world are 'controlled', i.e., constantly accompanied by their ow
 
 गळुळ्ळ, कावै ऎंदरॆ इच्छाविषय भूतैः - इच्छॆगळिगॆ विषयगळाद पुरुषार्थ गळिंद, हृत मरूपज्ञानाति - आ कारणदिंदले अपहरिसल्पट्ट नन्न स्वरूप विषय ज्ञानवुळ्ळवरागि, इदु मूलद हृतज्ञाना ऎंबुदर भाष्यवु. इल्लिन ज्ञानशब्दवु ई अध्याय प्रारंभदल्लि हेळिद विज्ञानयुक्तवाद ज्ञानवन्ने बोदिसुवदरिंद, हृतमत्सरूपज्ञाना ऎंदु व्याख्यान माडिरुत्तारॆ. तत्र त्याम सिद्धर्थ॰ - आ आ इष्टार्थगळ सिद्धिगोस्कर, हीगॆ हृतज्ञानरादुद रिंदले, अन्य देवताः ऎंदरॆ मद्वतिरिक्ताः केवलेनादि देवताः- ननगिंत बेरॆयाद केवल इंद्रादि देवतॆगळन्नु, मद्यतिरिक्तवॆंदु एकॆ हेळिदरु ऎंदरॆ ईश्वर कोटिगॆ सेरदॆ जीवकोटिगॆ सेरिदवरॆंब भाववु. इवरु परमार्त्मल्लदॆ स्वरूपतः परमात्मनिगिंत भिन्नरागिरुव इतर आत्मरुगळु. नित्यनित्यानां” ऎंब मत्तु इन्नू इतर अनेक श्रुतिगळल्लि हेळिरुव हागॆ परमात्म ल्लदॆ इतर आत्मरुगळू, उंटॆंदु तिळिसुवदक्कागि ऎंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 Bound down by their own nature, such as have their knowledge stolen away by various desires, resort to other gods, adopting the several religious disciplines (required)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Dictated by their inherent nature and their intelligence having been carried away by desires, they resort to other deities adopting disciplines peculiar to each.
+</details>
 </details>
 
 तैस् तैः स्व-वासनानुरूपैर् गुण-मयैर् एव कामैर् इच्छा-विषय-भूतैर् हृत-मत्-स्व-रूप-विषय-ज्ञानास्
@@ -146,6 +156,20 @@ Paramatman is lost. That is the reason why one resorts to worshipping other deit
 सप्त ध्यायवु
 
 हिंदॆ उपदेशिसिदुदक्कॆ हृतज्ञाना ऎंदु इल्लि हेळिरुवदु विरोधवागुव दिल्लवो ? ऎंदरॆ इल्लवु. अल्लि हेळिदुदु विहितकर्मगळॊंदिगॆ करयोगानु ज्ञानरूप आराधनॆयन्नु भगवंतनल्लि समर्पिसोणवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All wordly men, indeed, are bound down, that is, are eternally linked with their own nature, with the subtle impressions (of their previous karmas) relating to things constituted of the gunas.
+
+Their knowledge about My essential nature is stolen away by various kāmas, that is, objects of desire, which are in accordance with the subtle impressions of the karmas (of these persons) and which are made of the gunas For the sake of fulfilling these various kinds of desires, they resort to, that is, seek and worship other gods, who are different from Me, such as Indra and others, by themselves, 358 adopting the several disciplines (required), that is practising the several rites which are specially required for the propitiation of these particular gods.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now the Lord goes on to say how difficult it is to find such a person.
+
+The nature made up of Vaasanaas (subtle effects) emanating from the three Gunas (Satthva, Rajas, Tamas) control the men of this world.
 </details>
 </details>
 
@@ -217,6 +241,11 @@ Gods with the prescribed karmas. That is explained by Swamy Deshika as विश
 गीतॆयल्लि अदैताभिप्रायक्कॆ ऎल्लियू अनुकूलवे इल्लवु. इल्लि अन्यदेवता भजनरन्नु हृतज्ञानरॆंदु हेळिरुवदु एतक्कॆंदरॆ :- प्रतिबुद्दान सेवनॆ यस्मात्परिमितं फलम् ” अवरिगॆ मोक्ष कॊडुव शक्ति इल्लदॆ, अल्पास्सिर फलगळन्नु कॊडुववरादुदरिंद ई संदर्भदल्लि “ आरोग्यं भास्करादिच्छेत् धनमिच्चॆद्दु ताशनात् । ईश्वराज्ञानमच्छे क्षमिच्छेनार्द नात् ” ऎंब श्लोकवू अनुसंधेयवु (ब्रह्मांडपुराणॆ.) हीगॆ अन्यदेवताः प्रपद्य ऎंदु व्यक्तवागि मूलदल्लिद्दरू, कॆलवरु ई श्लोकवु ज्ञानियल्लदॆ मिक्क मूरु मंदिगळ विषयवादुदु ऎंदु अभिप्राय पडुवदु आश्चर्य
 
 । वागिरुत्तदॆ. श्री यामुनेयर सण्ण हश्लोकवाद “ऐकाव्यं भगवतेषां समान मधिकारिणां” (२८) ऎंबुदरिंद ई नाल्वरु ऐकाव्यदिंद भगवंत नन्नॆ आश्रयिसिदवरु. अन्यदेवतॆगळन्नु ई नाल्वरू आश्रयिसिदवरल्लवु. ई अभिप्रायदिंदले चतुधा भजन्ने मां ऎंदु नन्नन्ने प्रपदन माडि आश्रयिसि उपासिसुवरु ऎंदु हेळल्पट्टितु. आ मूवरिगू ज्ञानिगू परमात्म भजनदल्लि व्यत्यासवेनॆंदरॆ, आ मूवरू फलसिद्दियवरॆगू परमात्मनन्नु भजिसुववरु, ज्ञानियादरो परमै कानियागि यावागलू परमात्म नन्नॆ भजिसुववनु. ई श्लोकदल्लि हेळिरुव हागॆ अन्यदेवतॆगळन्नु भजिसुववरिगॆ पुनः पुनः संसार प्राप्तिये विना मोक्षविल्लवु. अन्यदेवतॆगळिगॆ यारिगू मोक्षवन्नु कॊडुव शक्तियु इरुवदिल्लवु ; मुकुंदनिगॆ मात्रवे आ शक्तियु. श्रुति स्मृति इतिहासगळु विष्णु पुराण इवुगळल्लि ऎल्लियू ब्रह्मर॰द्रादिगळु मोक्षवन्नु कॊट्ट इतिहासविल्लवु. मांडेयरिगॆ कृपॆगॆदुदु परम पुरुषन कृपॆये, अल्लि रुद्रनु पुरुषाकाररूपदल्लि सहायकनु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With the consequent Karmas, which give rise to desires, My essential nature appears masked and as a result they seek other deities like Indra and others believing that they are different from Me; this entails rituals to propitiate those deities (20).
 </details>
 </details>
 </details>

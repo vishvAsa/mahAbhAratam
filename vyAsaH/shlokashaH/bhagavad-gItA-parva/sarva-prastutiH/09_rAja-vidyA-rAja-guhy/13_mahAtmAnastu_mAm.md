@@ -87,6 +87,11 @@ Those who, through their multitude of good acts, have taken refuge in Me and hav
 
 संचय्य ऎंब प्रयोगक्कॆ कारणवेनॆंदरॆ, उपाय वाद भक्तियोगवन्नवलंभिसबेकॆंब इच्छॆयुंटागबेकादरॆ तुंबा सुकृतविर बेकॆंदु हिंदॆ ७-१६ रल्लि “चतुर्विधा भजन्ने मां जनास्सु कृतिनोर्जुन” ऎंबुदन्नु ज्ञापिसुवदक्कागि ऎंदु भाविसतक्कद्दु. दैवीं प्रकृतिमाश्रिताः- मोक्षसाधकवाद सत्तोद्रेकवुळ्ळ स्वभाववन्नु आश्रयिसिदवरागि, आ कारणदिंद, महात्मानः - महामनस्करॆंदु हेळल्पडुवरो, दैवी आसुरप्रकृतिगळिगिरुव व्यत्यासवॆल्ला मुंदॆ देवासुर विभागाध्यायवाद १६ रल्लि विस्तरिसि हेळल्पडु इदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 But, O Arjuna (P'ārtha) those who are associated with the prakrt which is divine, are great-souled they understand Me to be the indestructible source of all beings, and then become so devoted to Me as to have (their) mind bestowed on none else
+</details>
 </details>
 
 **भूतादिम् अव्ययं** वाङ्-मनसागोचर-नाम-कर्म-स्वरूपं परम-कारुणिकतया साधु-परित्राणाय मनुष्यत्वेनावतीर्णं मां **ज्ञात्वाऽनन्यमनसो मां भजन्ते** --
@@ -114,6 +119,13 @@ Knowing Me to be the immutable source of all beings, namely, as the Lord whose n
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ते - अंतवरुगळु, भूतादिमव्ययं ऎंब पदगळल्लि तोरुव परत्व वेनु, आश्रयोपयुक्त गुणगणगळेनु इवुगळुळ्ळवनॆंदु व्याख्यान माडु तारॆ-वात्मन सागोचरनाम करस्वरूपं - वाक्किगू मनस्सिगू सह गोचरवागद तन्न दिव्याद्भु तार्थगळुळ्ळ नामवेनु, तन्न अतिमानुष दिव्य चेष्टितगळेनु, इवुगळ माहात्मयन्नु प्रदर्शिसुव स्वरूपवुळ्ळ, इदु भूतादि शब्दद परत्व सूचकवाद अनुवादवु; हीगॆ वाह्मनसागोचरवादरॆ उपासनॆयु हेगॆ ऎ॰दरॆ, ई उपासनॆय सुलभवाद अनुष्ठानक्कागिये तानु अजह स्वभावनागि अवतरिसिरुत्तेनॆंदु सूचिसुवदक्कागि अव्ययं ऎंब प्रयोगवु. इ॰तह दिव्य मक्कळविग्रहवन्नु बहु सुलभवागि उपासिसबहुदॆंब भाववु ज्योतितवु तनगॆ मनुष्यत्वद मूलक सत्वज्ञादिगळिगॆ न्यूनतॆयिल्लवु, कर मूलकवागि ज्ञानतिरोधानवागलि, केशादिगळागलि यावुवू इल्लवॆंबुदू तोरिबरुत्तदॆ. तानु दयाद्र्रहृदयनागिये अवतरिसिरुवदरिंद मुख्यवागि साधु परित्राणवे तनगॆ मुख्य प्रयोजनवॆंबुदू प्रदर्शिसल्पट्टितु. परम कारुणिकतया- परम कारुण्यदिंद, साधुपरित्राणक्कागि, मनुष्यतेनावती र्ण॰ - मनुष्यनागि अवतरिसिरुव, मां नन्नन्नु, इदु अव्यय शब्ददिंद तोरिबरुव अर्थवु, तानु मनुष्यावतारियागिद्दरू, तनगॆ सहजगळाद परत्व सौलभ्यादिगळु यावुवू ई मनुष्य रूपदिंद व्ययवन्नु हॊंददॆ अजह स्वभावनागिये इरुवॆनॆंब भाववू द्योतितवु, इंतह मां नन्नन्नु, ज्ञात्वा- यथार्थवागि तिळिदवरागि, अनन्यमनसः - बेरॆ इन्नु यावुदरल्लि मनस्सन्नु बिडदे नन्नल्ले मनस्सन्निट्टवरागि, एकाग्र चित्तरागि ऎंब भाववु, भजनॆ - उपासिसुत्तारॆ, अनन्यमनसः भजनॆ ऎंब प्रयोगदिंद तोरिबरुव तात्पर वन्नु मुंदिन वाक्यदिंद विवरिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O son of Pritha Kunti), those great souls who have embraced My divine nature worship Me steadfastly knowing Me to be the imperishable prime source of beings Constantly striving for eternal comm- union with Me , they perpetually worship Me singing My glories, bowing down again and again to Me with devotion.
+
+The high-souled beings have taken refuge in Me through a large number of good acts (sukrutha) and know My divine nature and acts to be beyond thought and speech and that My compassion has brought Me down in human form.
 </details>
 </details>
 
@@ -156,6 +168,20 @@ Sloka
 मयातिरेकेण - नानु अवरिगॆ निरतिशयप्रियनागुवदरिंद, मध्वजनेन विना - नन्न उपासनविल्लदिद्दरॆ, मन सश्चा तनक बाह्य करणानां चधारणं - मनसू आ कारणदिंद अवर चित्मा-
 
 देह बाहेंद्रियगळु, इवुगळ धारणवन्नु, अलभमानाः - हॊंदलशक्तरागि, मजनैक प्रयोजनाः - इदु अनन्य मनसः ऎंबुदर भाष्यवु, नन्न ध्यानवे मुख्य प्रयोजनवुळ्ळवरागि, भजने - उपासनॆयन्नु माडुत्तारॆ. नीनु पार्थनागि इंद्रन मगनागिरुवदरिंद नीनू दैवी प्रकृतियुळ्ळवनागि ज्ञानियागि उपासनानुष्ठानमाडलु योग्यनॆंबुदू सूचितवु. ई श्लोकदल्लि ज्ञानियु आर्तनिगिंतलू मत्तु अर्थार्थिगिंतलू विलक्षणनु ऎंबुदु महा त्मानः मत्तु अनन्य मनसः ऎंबॆरडु शब्दगळिंद व्यक्तपडुत्तदॆ. ई वैलक्षण्य वन्नु तिळिसुव उद्देशदिंद मरजनेन विना मनसा त्मन बाह्य करणा नांच धारण मलभमानाः ऎंदु व्याख्यान माडिरुत्तारॆ. आर्तनू अर्था र्थिगळू सह मदौजनैक प्रयोजनरल्लरॆंब भाववू सह तोरिबरुत्तदॆ. एकॆंदरॆ भजनदॊंदिगॆ अवरिगॆ बेकाद नश्वर पुरुषार्थवन्नू अपेक्षिसुवदरिंद हिंदॆ हेळिद एकभक्तियु अवरल्लिल्लवु. (गी. ७, १७).
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who by (the effect of) the numerous virtuous actions done by them, have sought refuge in Me, therby hay mg all the bor ds of sin annihilated, and are in association with the prahrt which is divine, are great souls Understanding Me to be the indestructible source of all beings, that is, as One whose name, work and essential nature are beyord the range of mind and speech and who has incarnated as a man 29 out of supreme compassion with a view to ensure the protection of the good, they become devoted to Me, having their minds bestowed on none else On account of Myself beug exceedingly dear to them, they are unable, without worshipping Me. to find sustenance for the mind, the self and the external organs of sense, and they become devoted to Me having (such) worship of Myself as their sole object
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+With resolute worship they find
+
+sustenance for their mind, self and external organs.
+
+Their sole object is to be devoted to Me (13).
 </details>
 </details>
 </details>

@@ -61,6 +61,11 @@ Therefore, as told earlier, one whose mind is established in Me having शुभ
 
 मूलक्कॆ अर्थवु : “यदा संहरते” ऎंब श्लोकवन्नारंभिसि माड ल्पट्ट इंद्रिय निग्र होपदेशवु इल्लि उपसंहार माडल्पडुत्तदॆ. इंद्रियगळन्नु विषयदल्लि प्रवर्तिसद हागॆ यावनु निग्रहिसुत्तानो आतनिगीग आत्मावलोकन रूप प्रज्ञॆयु दॊरॆयुत्तदे विना अन्यथायिल्लवॆंदु हेळुत्तारॆ. इदरिंद ज्ञानयोगवु परमात्मनल्लि मनस्सन्निट्टु, मनस्सिनिंद इंद्रियगळन्नु निग्रहि सिद हॊरतु साध्यविल्लवॆन्नुत्तारॆ. तस्मात् - इंद्रियगळिगॆ वशवाद मनस्सु प्रज्ञा प्रतिष्ठॆगॆ विरोधियागुवदरिंद, हे महाबाहो - ओ हॆच्चाद भुज पराक्रमवुळ्ळ अर्जुनने, यस्य - याव सर्वॆश्वरनल्लि, मनस्सिट्टिरुव सुकृतिगॆ, इंद्रियाणि - इंद्रियगळु, सत्वशः - ऎल्ला कडॆयिंदलू, इंद्रियार्थभ्यः – विषयगळिंद, निगृहीतानि - निग्रहिसल्पट्टिवॆयो, तस्य - अंतवन, प्रज्ञा आत्मावलोकन रूप प्रज्ञॆ यु, प्रतिष्ठि ता-स्थिरवादुदु, महाबाहो ऎंब संबोधनॆयिंद बाहु पराक्रमदिंद शत्रुगळन्नु जयिसुव हागॆ, ई अंतरिं द्रियद मूलक शत्रुगळाद बाहेंद्रियगळन्नु जयिसलु नीनु समर्थनैय्या' ऎंब भाववू द्योतितवु; अथवा नीनु शत्रुजयदल्लेनो समर्थनु; आदरॆ मन स्सन्नु वशदल्लिट्टु, अदु इंद्रियगळन्नु जयिसुव हागॆ माडुवदु अष्टु सुलभ वल्लवॆंब भाववू सूचितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+68 Therefore, O mighty-armed (Arjuna), his understanding is well established whose senses are in every way withheld from sense-objects
+</details>
 </details>
 
 
@@ -92,6 +97,26 @@ Therefore, in the way described above, he whose mind is focussed on Me the auspi
 भाष्यार्थवु :- तस्मात् - आ कारणददॆशॆयिंद, उक्रेन प्रकारेण - मेलॆ हेळिद रीतियिंद, यस्य - ऎंबुदक्कॆ व्याख्यान माडुत्तारॆ मयि - दिव्य मक्कळ विग्रह युक्तवागिरुव नन्नल्लि, निविष्ट मनसः मनस्सुळ्ळ, यस्य - याव सुकृतिय, इंद्रियाणि - इंद्रियगळु,
 
 र्थेभ्यः - विषयगळिंद, सत्वशः - संपूर्णवागि ऎल्ला संदर्भदल्लू, निही तानि - निग्रहिसल्पट्टिवॆयो, तव - अंतवनिगेने, आत्मनि प्रज्ञा - आत्मन विष यदल्लि सरियाद ज्ञानवु, प्रतिष्ठिता भवति - प्रतिष्ठितवागिरुवुदागुत्तदॆ. इल्लि, यस्य ऎंबुदक्कॆ मूलदल्लिल्लद “उक्रेन प्रकारेण शुभाश्रये मयि निविष्ट मनस” ऎंब विशेषणवन्नु कॊडलु कारणवेनॆंदरॆ, इंद्रिय निग्रहक्कॆ सर्वॆश्वरनल्लिट्ट मनस्से हेतुवॆंदु हिंदॆ हेळिदुदन्नु पुनः ज्ञापिसुवदक्कागि हेळल्पट्टितॆंदु भाविसतक्कद्दु, इल्लि शुभाश्रये मयि ऎंदु हेळिरुवदरिंद ध्यानक्कॆ दिव्य मक्कळ विग्रहवे आवश्यकवॆंदु श्रुति स्मृति पुराणेतिहासगळल्लि हेळिदॆये विना निर्गुण ब्रह्मनल्लवु, ऎंब भाववू सूचितवु. परब्रह्मवु निर्विशेषवादरॆ ध्यानक्कॆ अर्हतॆये इल्लवु. ई श्लोकवू यतिय विषयवॆंदु कॆलवरु अभिप्रायपडुवदक्कॆ आधारवेनू तोरलिल्लवु. इंद्रिय निग्रहक्कॆ यत्या श्रमवे आवश्यकवॆंदरॆ, गृहस्थाश्रमक्कॆ निकृष्ट भाववन्नु कल्पिसिदंतागुत्तदॆ. ब्रह्म विद्यॆयु ऎल्ला आश्रमिगळिगू विहितवादुदॆंदु “कृता भावात्तु गृहि कोप संहारः” ऎंब ब्रह्म सूत्रदल्लि समस्ताश्रमिगळिगू ब्रह्मविद्यॆयल्लि अधि कारविरुवदरिंद गृहस्थाश्रमिगू उंटु ऎंदु तिळिसुवदक्कागि गृहस्थाश्रमि यन्नु मुंदु माडिकॊंडु, “सखवं वर्तय्र यावदायुषं ब्रह्म लोकमभिसंपद्यते न च पुनरावर्तते” (छा॰. ८. १५. १०) हीगॆ देहाव सानदवरिगू वर्तिसिदरॆ दिव्य वैकुंठलोकवन्नु हॊंदुवनु पुनरावृत्तियिल्ल वॆंदु हेळि श्रुतियल्लि उपसंहारमाडल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, he whose mind is fixed in the manner above described on Me, who am holy and auspicious and the only object fit for medi- tation (he) whose sense are in every way witheld from sense-objects-- in his mind alone the (right) understanding becomes well established
+
+(Sri Krsna now) describes the state of excellence attained by one whose senses are thus kept under control and whose mind is tranquil 90
+
+**Notes:**  
+90 In vorses 69-71, the results of the four stages of jana yoga, outlined in verses 55-58, are described T C suggests that the first two verses here are concerned with the effects of the rasikura and the ekendriya stages, while the third verse refers to the yalam mna in vihaya kimin' (giving up desires) and to the vyatıreka stage in ' nissp sha'' (he who is without attachment or desire) Alternatively the four stages may be regarded as having been deal. with in the first two vorses, the third being a summing up  
+91 The ultimate stage of juana-yoga where the overwhelming interest in the nature of the self prevents the mind from taking note of anything else, appear to be indicated here TC points out that samyama' is not used here in the technical sense of comprising together dharana (stodving of the mind), dhyana (contemplation) and sumadh (profound meditation) of Patanjali's yoga of eight stages It merely refers to achieved self control leading to success in jñāna yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Therefore, O mighty-armed, for him whose senses are restrained from their objects on all sides, his wisdom is firmly set.
+
+[This is to suggest that hankering after sensual pleasures masks one's spiritual longing, and consequently the mind falls an easy prey to them].
+
+He whose mind is fixed on Me, the auspicious (shubhaashraya) object for meditation, in the afore-described manner and controlled from sense-objects in every manner, in his mind alone is wisdom firmly set (68).
 </details>
 </details>
 

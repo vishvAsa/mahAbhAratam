@@ -118,6 +118,20 @@ erformed as told?
 
 कदाचि हागादरॆ अंतह यज्ञ दान तपस्सुगळन्नु एकॆ माडतक्कद्दॆंबुदु न्यायवाद आक्षेपवु. आदुदरिंद उत्तरार्धदिंद कारणवन्नु हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 The works of sacrifice, giving of gifts, and austerities must not be given up but all this must needs be performed.
+
+The works of sacrifice, giving of gifts, austerities and the like which have been enjoined in the Vedas should never be given up by one who aspires for final release, but should be done day after day till death 4
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (18.5):** (b) For sacrifice, charity and austerities are the means of puri- fication for the wise
+
+Sages like Kapila and those who agree with him, say that sacrifices themselves should be renounced as they bind those aspiring for release, while other learned ones contend that sacrifices etc should not be given up (3).
+</details>
 </details>
 
 कुतः?
@@ -181,6 +195,18 @@ Acts like sacrifices, gifts and austerities associated with the different statio
 दरॆ सालदु ; सहेतुकवागि हेळबेकॆंदु शास्त्र पब्‌गळन्न नुसरिसि कारणवन्नु तिळिसुत्तारॆ. हागॆ तिळिसुवाग (1) “ धण पापमपनुदति ” कषाये कण्मभिःपक्कॆ ततोज्ञानं प्रवरते” “ कषाय सक्तिः कराणि ज्ञानंतु परमागतिः”, “ अविद्यया मृत्युं तीरा विद्ययामृतमश्नुते ”, इत्यादि शास्रोपदेशगळन्नु मनस्सिनल्लिट्टु अवु पावनानि-उपासन निष्पत्तिगॆ प्रतिबंधकगळाद समस्त, प्राचीन करगळन्नु होगलाडिसि, मोक्षार्थिगळन्नु पवित्रीकरिसुत्तवॆंदु उपदेशिसुत्तारॆ.
 
 यज्ञ दान तपः प्रकृतीनि मूलदल्लि चकारक्कॆ प्रधृतीनि ऎंदु अर्थ माडिदरु, यज्ञवू दानवू तपस्य इवे मॊदलादवुगळू सह, इवु वर्णा श्रम संबंधीनि कराणि-मोक्षार्थिगळ वर्णाश्रम संबंधिगळागिरुव करॆ गळाद प्रयुक्त, मनीषिणां ऎंदरॆ मनन शीलानां- परमात्मनन्नु निरं तरवागि तैलधारावच्छिन्न संतति रूपदल्लि उपासनॆय मूलक मनन माडुव शीलवुळ्ळवरिगॆ, पावनानि-ई मनन मूलक उपासन निष्पत्तिगॆ प्रतिबंधक पापगळन्नु होगलाडिसि पवित्रीकरिसुवंतवुगळु ; इल्लि मननवु- उपासनॆ यु ; मुमुक्षणां-मोक्षार्थिगळागि, यावजीव मुपासन कुर तां-याजीववू उपासनॆ यन्नु माडतक्कद्दॆंब विधिगनुगुणवागि उपासनॆ यन्नु कैकॊंडिरुववरिगॆ, उपासन निष्पत्ति विरोधि प्राचीन करविनाशनी नीत्यर्थः-पावनानि ऎंबुदर तात्पर वेनॆंदरॆ उपासनवु कैगूडलु विरो धिगळाद प्राचीन करगळन्नॆल्ला नाशमाडुवुवु ऎंब भाववु. इल्लि मनन वॆंदरॆ उपासनवॆंब भाष्यद आशयवेनु ऎंदरॆ श्रवणानंतर हेळुव मनन शब्ददिंद मेलॆ उदाहरिसिरुव बृहदारण्यक वाक्यवाद एतमेव विदित्वा मुनिर्भवति ऎंब वाक्यानुसार उपासनवु हेळल्पट्टितॆंब तात्परवु. संदर्भदल्लि “ एतमेव विदित्वा मुनिर्भवति” ऎंबुदक्कॆ श्रीरण्ण रामा नुजर भाष्यवेनॆंदरॆ एतमेवात्मानं विदित्वा एतमेनत्मानं विदिता मुनिः- मननशीलः, योगी भवति, नान्य मित्यर्थः, परमात्मनन्नु हॊंदबेकॆंदिरुव मोक्षा र्थियु परमातोपासनॆयन्ने माडतक्कद्दु, अन्य देवतॆयन्नु उपासिस तक्कद्दल्लवु. हेगॆंदरॆ गंगामूलवन्नु हॊंदबेकॆंदिरुववनु गंगॆयन्ने नोडुत्ता पश्चिमक्कॆ तॆरळबेके विना गंगॆय उत्तर, दक्षिण दिक्कन्नु नोडु ता होदरॆ, हेगॆ दॊरॆयुवुदिल्लवो हागॆ ऎंब भाववु. आदुदरिंदले मनीषिणां ऎंदरॆ मननशीलानां ऎंदु ई श्रुतिवाक्यवन्नु मनस्सिनल्लिट्टु व्याख्यान माडि मननवॆंदरॆ परमात्मपासनॆ ऎंदु अर्थमाडि, परमा
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Why?
+
+Sacrifices, giving of gifts, austerities and other such works are the means for purification to the wire
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He who renounces acts for fear of physical strain and discomfort, performs a Raajasika form of abandonment; he reaps the fruit of renunciation.
 </details>
 </details>
 
@@ -256,6 +282,16 @@ Sloka
 (१) प्रश्नॆ ५. ५. (२) शारी, ४, १. १२, (३) छा॰. ८,अ५.१. (४) शारी, ४.१.१३ (५) ५.२४.३, (६) ४.१४.३.
 
 llell
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Works such as sacrifices, giving of gifts and austerities are connect- ed with the castes and orders of life and are the means for purification to the wise, that is, to those given over to meditation Meditation 18 worship The meaning is that to the aspirants after final release who perform such worship throughout their lives, they (ie., the sacri- fices etc) are destroyers of the ancient karmas which obstruct the consummation of such worship
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+which is worship). Such worship or Upaasana should continue till one's death as they erase previous karmas impeding fulfillment of such worship (5).
 </details>
 </details>
 </details>

@@ -72,6 +72,18 @@ The men of 'small understanding' means those whose understanding is poor, who wo
 
 वंति - कॊनॆगॆ नन्नन्ने उपासिसि, नन्न प्रीतियन्नु संपादिसिकॊंडवरागि, सोरुते र्सा कार्मा सह ब्रह्मणा विपश्चितेति ” ऎंदु हेळिरुव हागॆ परिपूर्ण ब्रह्मानुभव रूपवाद नन्न सायुज्यवन्नु हॊंदुवरु. न च पुनर्निवर - “ अनावृत्तिश्यब्दात् ” ऎंब सूत्रानुसारवागियू, * न च पुनरावत्रते ” ऎंब श्रुत्यनुसारवागियू, पुनः अल्लिंद तिरिगि बरुव दिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+23 However, in relation to such (persons) whose intelligence is directed towards the mean (gods and results), this frust (of their worship) happens to be finite, The worshippers of the gods go to the gods, and those who are devoted to Me come even unto Me
+
+In the case of those men whose intelligence is directed towards the mean, that is, whose powers of comprehension are slight and who worship only Indra and other such gods, this fruit of their worship
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The fruits gained by such men of small understanding are limited and temporary The worshippers of these demigods go to
+</details>
 </details>
 
 कुतः? **देवान् देव-यजो यान्ति** -- यत इन्द्रादीन् **देवान्** तद्-याजिनो **यान्ति।**
@@ -222,6 +234,26 @@ Bhagavan only even if it is after a very long time and so it is नित्य 
 सर्वॆश्वरनन्ने भजिसुववरिगुंटागबहुदाद महात्मयन्नु प्रदर्शिसि, इवॆरडु विध भजनगळिगू इरुव वैलक्षण्यवन्नु व्यक्तपडिसुत्तारॆ. देवतॆगळन्नु उपासिसिदवरु देवतॆगळन्ने हेगॆ हॊंदुवरो हागॆये, मद्भक्ता यानि मा महि” इल्लिरुव अपि शब्दवु वैलक्षण्यवन्नु सूचिसुत्तदॆ. आदुदरिंद मद्भक्ता ऎंबुदरॊंदिगॆ सेरिसि व्याख्यान माडिरुत्तारॆ, नन्न भक्तरादरो, अवरु ऒंदु वेळॆ काव्य फलवन्नु अपेक्षिसिदरॆ अदन्नू कॊट्टु, अनंतर कडॆगॆ नानु कॊडुव हॆच्चिन फलवादरो, मां या - नन्न सायुज्यवन्ने हॊंदुत्तारॆ ऎंदु हेळुत्तारॆ. ऐहिकगळ आशॆयन्नु तॊरॆदु मोक्षार्थियागि ज्ञानियागि भक्तु पायवन्नवलंबिसिदवनादरॆ नन्न सायुज्यवे ऒडनॆ उंटागुत्तदॆ, हागल्लदॆ अर्थार्थियागिद्दरू, आर्तनागिद्दरू, नन्न भजनद माहात्मियिंद आ अल्प सारवन्नु निराकरिसि, कालानुकूलदल्लि आतनु ज्ञानियागि नन्न सायुज्यवन्नु हॊंदुव संभव उंटु. इदीग नन्न भजनक्कू अन्यदेवता भजनक्कू इरुव व्यत्यासवॆंदु हेळुत्तारॆ. तेषामेव करणां – आ नन्न भक्तरुगळु माडुव भजनरूपवाद कर्मगळु, आर्तार्थार्थिगळु माडुव कर्मगळू कूड, मदा राधनरूपतां ज्ञात्वा - नन्न आराधन रूपवादवॆंबुदन्नु तिळिदंतावरागि, परिच्छिन्न फलसंङ्गंत्यक्का - तावु माडुत्तिद्द कर्मगळु अल्पास्थिर फलगळुळ्ळ वादुदरिंद अंतह परिमितियुळ्ळ ऐहिकादि फलगळ सण्ण वन्नु त्यजिसिदवरागि, अनंतर मणनैक प्रयोजनः - नन्नन्नु प्राप्तवागि अपेक्षिसुवदरिंद ननगॆ प्रीतियन्नुंटुमाडुवदे मुख्य प्रयोजनवुळ्ळवरागि, मां प्रापु
 
 “ भगवन्त समुद्दिश्य तदेकशरणानराः । कदाचिन्न च हीयन्ने काम्य करता अपि ” काव्य फलापेक्षॆयुळ्ळवरागि भगवंतनन्ने शरण हॊंदिदवरिगॆ ऎंदिगू न्यूनतॆ इरुव दिल्लवु ऎंदरॆ कालक्रमेण मुक्तियन्ने हॊंदुवरॆंब तात्पर्यवु. अन्यदेवता भजनक्कादरो आ देवता सायुज्यदल्लि मात्रवे परिसमाप्तिये विना भगवत्पाप्तियु इल्लवॆंबुदु सिद्दवु. आदुदरिंद मोक्षार्थिगॆ अन्न देवता भजनदिंद इष्टवु सिद्धिसदु, स्वरूपक्कॆ कुंदकवु. ई नारायणीयर अर्थवू भाष्यदल्ले अंतर्गतवु. एकॆंदरॆ “ तेषामेव करणां मदा राधनरूपतां ज्ञात्वा” ऎंबुदरिंद इदन्नु ऊहिसबहुदु. हागल्लदॆ मद्भक्ता ऎंबल्लि ज्ञानिगळु मात्रवे श्री भाष्यकाररिंद हेळल्पट्टरॆंदरॆ, मुंदिन श्लोकावतारिकॆयल्लि इतरेतु ऎंब प्रयोगविरुवदरिंद, आरनू, अर्थार्थि, पुनरावृत्ति इल्लद जिज्ञासुवू ऎल्लरू, इतरेतु ऎंबल्लि सेरबेकागि बरुवदरिंद श्री कृष्ण भगर्वारवरिंद उदाररॆंदू सुकृतिगळॆंदू कॊंडाडल्प ट्टवरन्नु अबुद्धयः - ज्ञानशूश्यरॆंदू, परत्ववन्नु तिळियदवरॆंदू हेळ बेकागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 mean and also finite 61 Why? The worshippers of the gods go to the gods-because their worshippers go to the gods like Indra And Indra and others are indeed of finite enjoyments, and they live only for a specified length of time Therefore those who attam equality of enjoyments with them ship down along with them (when their worlds are involved in dissolution), but My devotees, knowing that these works of theirs are of the nature of My worship and giv mg up attachment to finite results, attain Me, having for their sole purpose pleasing Me That is, they do not return agam (to the circuit of births and deaths) For He (Sri Krana) teaches later "But, after attaming Me, O Kaunteya, there is no rebirth" (VIII 16) 16.3
+
+He (Sri Krsna now) proceeds to state " But others (e, those who worship other gods) make useless even My incarnations among men and other bengs, taken so that I may be the refuge of all "
+
+**Notes:**  
+361 Sri Sankara appears to take the first line as consisting of two sentences 362 Sayujyam' is sometimes used in the sense of union so as to become one or absorption Here it is explained by TC as having quality of enjoyments' it may mean also having equality of attributes"  
+363 TC quotes Naraya arya to the effect that even those devotees of the Lord who desire from Him other things than moka will progress spiritually and in due course attain final emancipation'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These unintelligent men not knowing that I am the Supreme Personality of the Godhead (Krishna), unsurpassable and imperishable, think of Me to have assumed finite form through birth.
+
+Covered by Yogamaaya (divine potency) I am not manifest to all. Hence the ignorant folk fail to recognise Me as the unborn and imperishable (immutable).
+
+Such men of poor understanding whose worship fetches limited. and temporary results end up in 'lokas' of respective demigods. Indra and other demigods enjoy limited happiness and last for a limited duration. These demigods fall in due course when their devotees also follow suit. It is only My devotees renouncing attachments and knowing that pleasing Me alone is their final goal never return to samsaara. As will be taught later (8,16) - on reaching Me, O Arjuna, there is no rebirth (23).
 </details>
 </details>
 

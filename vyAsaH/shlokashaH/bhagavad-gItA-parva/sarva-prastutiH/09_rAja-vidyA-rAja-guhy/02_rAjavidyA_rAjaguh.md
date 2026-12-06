@@ -101,6 +101,18 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 - गुह्यानां राजा । राज्ञां विद्येति वा राजविद्या, राजानो हि विस्तीर्णागाधमनसः, महामनसाम् इयं विद्या इत्यर्थः - The greatness of this means which is of the form of devotion or bhakti compared to all other means is indicated by the word राजविद्या. In order to remove any doubt that the word राज is not about क्षत्रियs which would then give rise to the doubt whether ब्राह्मणs are eligible or not, it is explained as विद्यानां राजा. It stands as the king among vidyas. The bhashya राज्ञां विद्येति वा indicates that the usage of राज is in गौणार्थ – secondary sense as shown in Bhashya महामनसामियं विद्या. महामनस एव गोपनीयगोपनकुशला इति तेषाम् एव गुह्य म् । इदम् उत्तमम् पवित्रं मत्प्राप्तिविरोध्यशेषकल्मषापहं – The word पवित्रं along with उत्तमम् shows it destroys all sins that are opposed to not only performance of means but also भगवत्प्राप्ति. प्रत्यक्षावगमम् - अवगम्यते इति अवगमो विषयः, प्रत्यक्षभूतोऽवगमो विषयो यस्य ज्ञानस्य तत् प्रत्यक्षावगमम् – This is in बहुव्रीहि समास through कर्मणि प्रयोग. This is not qualifying ज्ञान. That knowledge which has प्रत्यक्ष विषय or an object that is directly perceived, is प्रत्यक्षावगम. Meaning of अवगम is विषय as explained अवगम्यते इत् अवगमो विषयः ।
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 This is a royal science, a royal mystery, the most purifying Its subject can be directly perceived It 18 accordant with dharma, very easy to be worked out in practice and inexhaustible
+
+(This 18) a royal science, the king among sciences a royal mystery, the king among mysteries. Alternatively, the royal science' may stand for the science of kings' And kings indeed are those who have wide-ranging and profound minds The meaning is that this is the science for those of great minds And this is indeed their secret, because those of great minds alone are skilled in preserving secrets It is the most purifying in the sense that it removes all the sins which stand in the way of attaining Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is a sovereign science and may also mean science practised by kings; also meaning that this secret of all secrets can be kept safely by the great-minded alone!
+</details>
 </details>
 
 **उत्तमं पवित्रं** मत्-प्राप्ति-विरोध्य्-अशेष-कल्मषापहं
@@ -160,6 +172,16 @@ It is realised by 'direct perception'. Avagama' is that which is apprehended - t
 भक्तिरूपेण उपासनेन उपास्यमानः अहं तदानीम् एव उपासितुः प्रत्यक्षताम् उपागतो भवामि इत्यर्थः - There may be a doubt here – उपासना is स्मृतिसंततिरूप means continuous stream of contemplation – that fact that it is a continuous steam indicates the object is not directly seen. So how can it be called so? The answer is Bhagavan says clearly (as explained in Bhashya) that भक्तिरूपेण उपासनेन अहं तदानीमेव प्रत्यक्षताम् उपगतो भवामि. Bhagavan assures that HE reveals HIMSELF to the meditator who is so devotedly lovingly meditating on HIM. It is also told elsewhere here as भक्त्या त्वनन्यया शक्यः (11- 54).
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Its subject can be directly perceived $14 Avagama' is that which is understood, the subject of knowledge That knowledge whose subject is realisation which has become direct perception- that (knowledge) 18 such that its subject can be directly perceived The meaning 18," I, when worshipped by worship in the form of loving devotion, attain even the state of being directly perceived by the worshipper"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Supreme purifier of all blemishes that block my attainment, it is realised by direct perception'-'Avvyayam' whose object is directly realised; in other words, I become perceptible to those who worship Me with bhakti.
+</details>
 </details>
 
 अथापि **धर्म्यं** धर्माद् अनपेतं  
@@ -208,6 +230,16 @@ Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is calle
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Even so, it is accordant with virtue, that 18, not separated from virtue The characteristic of virtue (dharma) is that of beug the means for final beatitude The meaning is that though it is of it self of the nature of supreme bliss on account of its being capable of bring- ing about even then the vision of Myself, yet it is the means for fully and perfectly attaining Me, which attamment is unsurpassed and final beatitude
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Being in accordance with Dharma meaning' the highest good', it leads to the vision of Myself and allows itself to be means to attain Me.
 </details>
 </details>
 
@@ -266,6 +298,19 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 
 एवंरूपम् उपासनं कुर्वतो मत्प्रदानं कृते अपि न किंचित्िं कचित्िं कचित् कृतं मया अस्य इति मे प्रतिभाति इत्यर्थः – For such a devotee who adopts such bhaktiyoga or upasana, even after giving MYSELF, I fell I have not done anything in return – is the meaning.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because of this, indeed, it is very easy to do, carried out with great ease, it is to be performed because of its being exceedingly dear It is inexhaustible, exempt from decay It does not waste away, even after bringing about the attainment of Myself The meaning 19 that with reference to one who carries out this kind of worship, even though the giving away of Myself (to him) is done, it appears to Me that nothing has been done by Me at all to hum
+
+**Notes:**  
+414. Avagama' being masculine, pratyakṣāvagamam' in neuter can only be a bakueriks compound qualifying 'janam'; hence' avagama' pound word cannot mean knowledge, but only its contents (T. C) takes the expression to stand for the means of knowing the Lord, Internal Ruler of every sense (or aksa)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is enjoyable to practise, imperishable even after attaining Me- 'I give myself up' to such a devotee, but I still think I have given him nothing (2).
 </details>
 </details>
 </details>

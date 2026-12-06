@@ -51,6 +51,7 @@ title = "15 यं हि"
 
 भाष्यार्थवु :- धैय्ययुक्तं - धैश्यवन्नु हॊंदिरुवंथा (इदु धीरं
 </details>
+
 </details>
 
 **यं पुरुषं** धैर्य-युक्तम् अवर्जनीय-दुःखं सुखवन् मन्यमानम्,  
@@ -115,6 +116,22 @@ O Arjuna, only that person who treats these happiness and sorrow as equal, who h
 
 ऎंब भाववु. अमृतत्व साधनतया - मोक्षसाधनॆगागि, स्वव चितं युद्दादि करॆ - तन्न वर्णक्कॆ ऎंदरॆ ई संदर्भदल्लि क्षत्रिय वर्णक्कॆ योग्यवाद युद्धवे मॊदलाद करवन्नु, अनभिसंहित फलं - फलापेक्षॆयिल्लदॆ, काण माडुवंथा, यं पुरुषं - याव पुरुषनन्नादरॆ, तदनरत शस्त्रपातादि मृदु क्रूर स्वाति - आ युद्धक्कॆ सेरिद शस्त्रगळ बीळोणवे मॊदलादवु गळिंद मृदु क्रूर संबंधवुळ्ळ अनुभवगळु (इदु एते ऎंबुदरभिप्रायवु) नव्वथयनि - चित्तचांचल्य उंटागुव हागॆ बाधिसुवदिल्लवो, स एव - अंतह पुरुषने, अमृतत्वं साधयति मोक्षप्राप्तियन्नु साधिसिकॊळ्ळुवनु. त्यादृशः, पुरुषर्षभनाद निन्नंतवनु, न दुःख सहिष्णुरित्यर्थ-दुःखवन्नु सहिसदिरुव नागतक्कद्दल्लवॆ॰बभि प्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 That steadfast man, O Arjuna (best of men), whom these (contacts) do not harass, and to whom pain and pleasure are the same, he qualifies for immortality
+
+That man endowed with steadfastness, who looks upon unavoidable pain as like unto pleasure, and who performs without attachment to results war and such other works suited to his caste, as a means for the attainment of immortality him the fall of weapons and such other soft or harsh contacts which are involved in this (performance of war and other works) do not harass The meaning is that he alone attams immortality, and not a person like you who cannot bear hardship As the souls are immortal, what has to be done here extends so far (e to endurance only and not to grief) This is the gift
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, the wiseman to whom pain and pleasure are alike and who is not affected by these contacts, he becomes eligible for immortality The unreal has no existence, the real never ceases to be. The seers of truth have concluded the reality of both by
+
+The Lord goes on to explain as to why they should be endured: A courageous person is one who regards pain as inevitable as pleasure and goes on to perform his duties like war in keeping with his varna, not attached to its fruits, but with the goal of achieving Immortality.
+
+Unlike perons like you who cannot tolerate grief, that person who in war is not troubled by impact of weapons / soft or harsh contacts, he will achieve Immortality.
+</details>
 </details>
 
 अत आत्मनां नित्यत्वाद् एतावद् अत्र कर्तव्यम् इत्य् अर्थः।
@@ -149,6 +166,13 @@ As the selves are immortal, what is to be done here, is this much only. This is 
 
 आत्मनां नित्यतात - जीवात्मरु नित्यरादुदरिंद, एतावत् - इष्टु मात्र; अत्र - ई संदर्भदल्लि, कत्रव्यमित्यर्थ - माडतक्क दॆंब भाववु. स्ववचित कवन्नु फलाभिसंधि रहितनागि माडुवदू, हागॆ माडुव कालदल्लि उंटागबहुदाद दुःखगळन्नु सहिसिकॊळ्ळुवदू, इदीग कर्तव्यवु. हीगॆ माडिदुदादरॆ उत्तरोत्तर मोक्षप्राप्तिगॆ अनुकूलवागुत्त दॆंदु हेळल्पट्टितु. इदु कर्तव्यवॆंदु हेळल्पट्टितु. हागॆ माडदिद्दरॆ बाधक वेनु ऎंदरॆ, अमृतत्व साधनवागदॆ यावागलू केशादिगळन्ने अनुभविसुवनु. स्वधरवन्नु बिट्टुदुदरिंद भगवग्रहरूप प्रत्यवाय उंटागुवदु, धैय्यादि गळिल्लदॆ दीननागुवदरिंद क्षत्रियनिगॆ इहलोकदल्लि अपयशस्सिगॆ कारणवागुवदु ऎंबभिप्रायवु. शास्त्र विहितवाद आज्ञारूप करगळू मत्तु इतर साधुकर गळू अल्लदॆ, इतर दुष्करगळन्नॆसगुवागलू सुखदुःखगळु तात्कालिकवागि प्राप्त वागबहुदु. इंतह चौर, परदारगमन मॊदलादवुगळन्नु माडुवाग उंटाग बहुदाद केशादि सहनदिंद अमृतत्ववु लभिसुत्तदॆ ऎंब अपार्थवन्नु तप्पिसु
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is all that needs to be done, as the individual selves are immortal.
+
+Such is the meaning.
+</details>
 </details>
 
 यत् त्व् आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तम् उक्तं --  
@@ -165,6 +189,20 @@ Because of the immortality of the selves and the natural destructibility of the 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वदक्कागि स्ववर्णोचि तं युद्धादिकं कर ऎंदु मूलदल्लिल्लदिद्दरू हागॆ व्याख्यान माडिरुत्तारॆ. अमृतत्वाय कल्पते ऎंब प्रयोगवे इदन्नु सूचिसुत्तदॆ. देहियाद पुरुषनिगॆ इवु अवर्जनीयगळु ऎंदु बोधिसुवद कागि तदंतर्गताः ऎंदु भाष्यवु. हे पुरुषर्षभ ऎंब संबोधनो यिंद, नीनु हीगॆ सुखदुःखगळन्नु समवागि भाविसि कोशादिगळन्नु सहिसिकॊळ्ळु वदक्कू क्रमेण अमृतत्ववन्नु साधिसिकॊळ्ळुवदक्कू निनगॆ योग्यतॆयुंटॆंबुदू सूचितवु. आदुदरिंदले त्वाशः - निन्नंतवनु, ऎंदरॆ क्षत्रिय कुलदल्लि उत्पन्ननागिरुववनु ऎंब प्रयोगवु ; अत्रकर्तव्यं ऎंब प्रयोगदिंद ईग निनगॆ प्राप्तवागिरुव संदर्भवु अंताद्दे. सुखदुःखानुभव गळु अवर्जनीयवु. आदुदरिंद शस्त्रपातादि केशगळन्नु नीनु सहिसलेबेकु. हागॆ सहिसिदुदादरॆ निनगॆ परम निश्रेयसप्राप्तिगॆ हेतुवागुत्तदॆ, हागॆ सहिसदॆ युद्ध काव्यवन्नु त्यजिसिदुदादरॆ निश्रेयस्सु तप्पिहोगुव मात्रवे अल्लदॆ, प्रत्युत प्रत्यवायक्कू गुरियागु ऎंब भाववू सूचितवु; मूलदल्लि सोमृतत्वाय कल्पते ऎंदिरुवदरिंद, हागॆ माडदवनिगॆ अमृ तत्वविल्लदॆ ई केशगळन्ने पदे पदे अनुभविसुत्तले इरुवनॆंब भाववु व्यक्तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The minortality of the souls and the natural destructibility of bodies, which were pointed out as opposed to any justification for (Arjura's) sorrow in the words, "The wise do not feel sorry for the inanimate (bodies) or for those from whom the principle of life cannot depart (ie, the souls)" (II-11)--these it is which Sri Krsna begins to elucidate (next)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+There is no ground for grief as the selves are immortal and bodies get destroyed naturally.
+
+In text 2.11, it was stated: 'the wise men do not lament for dead nor for the living'.
+
+(15).
 </details>
 </details>
 </details>

@@ -72,6 +72,18 @@ In the previous sloka it was told that ‘अयं लोको नाभिज
 
 अतीतानि - कळॆदु होद, वरमानानि - ईगिरुव, अनागतानि च - इन्नू बार दिरुव ऎंदरॆ मुंदॆ बरुव, साणि भूतानि-समस्त प्राणिगळन्नू, अहं वेद ऎंदरॆ जानामि-नानु सर्वज्ञनादुदरिंद ई क्षणदल्लि कूड तिळिदिरुवॆनु, अवर विषयदल्लि एनन्नु तिळिदिरुवॆनॆंदरॆ,-मांतु वेद नकरन अवरुगळल्लि यारॊ ब्बनू सत्व समाश्रयणीयक्कागि अवतरिसिरुव नन्नन्नादरो तिळियदे इरुव नॆंबुदन्नु ; तात्पर्यवु स्वल्प गूढवादुदरिंद श्लोकार्थवन्नु विशदीकरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 Hidden by the prakrts (māyā) characterised by association (with various configurations), I am not clearly evident to all This foolish world does not know Me, who am unborn and the imperishable (in the human form)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, I know all beings, past as well as present and also those yet to come; but Me no one knows.
+
+Those that existed, now present and those to follow, I know them all, but no one knows Me.
+</details>
 </details>
 
 मयानुसन्धीयमानेषु काल-त्रय-वर्तिषु भूतेषु माम् एवं-विधं वासुदेवं सर्व-समाश्रयणीयतयावतीर्णं विदित्वा माम् एव समाश्रयन् न कश्चिद् उपलभ्यत इत्य् अर्थः।
@@ -94,6 +106,20 @@ Among the beings existing in the three-fold divisions of time whom I look after,
 भाष्यार्थवु:-हीगॆ कृष्णावतारियागि, लोक हितमाडुवदक्कागि सर्व समाश्रयणीयक्कागि सौलभ्य कृपातिरेकगळिंद प्रेरितनागिद्दरू लोकद जनरु तन्न दिव्याद्भुत चेष्टितगळन्नु तिळियदे होदरॆंबुदेनो सरिये ; आदरॆ हिंदिन अवतारगळल्लू हागॆये ऎंदु अर्जुननु प्रश्निसबहुदॆंदु भाविसि तावे हिंदॆयू हीगॆये, मुंदिन अवतार कालगळल्लू हीगॆये ऎंदु हेळुत्तारॆ नानु सर्वज्ञनादुदरिंद त्रिकालविषयवॆल्ला ननगॆ तिळियुवदु ऎंदु हेळुत्तारॆ.
 
 मयानुसंधीयमानेषु कालत्रयवरिदु भूतेषु-सर्वज्ञनादुदरिंद सदा कैकालिकरन्नू साक्षात्करिसुव शक्तियुळ्ळ नन्निंद मूरु कालदल्लिरुव प्राणि गळल्ल, मात्रवं विधंवासुदेवं .. हीगॆ योगमाया समावृतनागि अद्भुतवीर्यगळन्नु प्रदर्शिसुत्तिरुव वसुदेव पुत्रनागिरुव नन्नन्नु, अथवा परवासुदेवनाद नन्नन्नु, हीगॆ ऎरडनॆय अर्थवन्नु हेळदिद्दरॆ, वसुदेवपुत्र नन्नु हिंदिनवरु तिळियुवदू, कल्कवतारकालदल्लि मुंदिरुवरु तिळियुवदू सामंजस्यविल्लदुदागुत्तदॆ. अथवा सत्व समाश्रयणीयत्वाय अवतीर्ण॰- ऎल्लरू आश्रयसलि ऎंब कृपौदार्यभावगळिंद कृष्णनागि अवतरिसिरुवदन्नु, विदित्वा नन्न दिव्याद्भुत चेष्टॆगळिंद तिळिदु, मामेव समाश्रर्य-अन्यदेवतॆ गळन्नु त्यजिसि नन्नन्ने आश्रयिसुववनु, न कश्चि दुपलभ्यते-ज्ञानिय हॊरतु इन्नु यारू तोरिबरुवदिल्लवु. इदीग श्लोकतात्पर्यवॆंदु व्यक्तपडिसिदरु, इदरिंद फलितार्थवेनु ऎंदरॆ हेळुत्तारॆ. अतः - आकारणदिंद, ज्ञानी सदुल्ल भ एव-नन्नन्नु साक्षात्करिसुव ज्ञानियु दॊरॆयुवदु तुंबा कष्टवॆंब तात्पर्यवु. इदॆल्ला हेळुवदक्कॆ कारणवु ज्ञानिय दौर्लभ्यद उपपादनॆगागि ऎंदु तिळियतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hidden by the prakrts called yoga ('association'), being in the form of human and such other configurations which are all peculiar to individual selves, I am not clearly evident to all This foolish world, by seeing in Me merely the human or other configuration (with- out seeing My transcendence), does not understand that I whose deeds excel those of Vayu and (even) Indra, whose radiant splendour 18 greater than that of the sun and fire, who though being observed am yet unborn and imperishable, who am the only cause of the entire universe, and who am the Lord of all-(that I) have assumed (a form similar to) the human form so that I may become the refuge of all 365
+
+Berg auchanfa aderanta anga |
+
+96. I know those beings that have passed away, (these) that are in existence now, and also (those) that will come into existence in future: but Me, no one knows.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The knower of past, present and future, that I am, those living in respective periods do not know that in order to enable them to take refuge I have taken birth as Vaasudeva.
 </details>
 </details>
 
@@ -122,6 +148,21 @@ Therefore, the one who knows Me really (Jnanin) is extremely difficult to be fou
 मामेव समाश्रयन्नु कश्चिन्नु पलभ्यत इत्यर्थः ।
 
 हिंदॆ २०नॆय श्लोकक्कॆ कॊट्टिरुव “ दुर्लभत्वमेवो पपादयति ” ऎंब अवतारिकॆयु ई श्लोकांत्यदवरॆगू अन्वयिसुत्तदॆंदु भाविसतक्कद्दु. इदन्ने ज्ञानी सुदुल्लभ एव ऎंबुदरिंद व्यक्तपडिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I know, that is, I understand all beings-those that have passed away, those that are in existence at present and those that will come into existence in future But Me, no one knows The meaning is that among the beings living in the threefold divisions of time (s.e., the past, the present and the future) that are thought over by Me,- (among these) no one is known who understands Me to be of this kind and to be Vasudeva incarnating in order to be an object of refuge to all, and thereafter resorts to Me only Therefore, the man of wisdom is indeed extremely difficult to find
+
+So also (it 18 said)
+
+**Notes:**  
+366. Sel Sankara understands the deandos (pair of opposites) mentioned in the stanza to be none other than desire and aversion.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One who knows Me really (jnaanin) is rare to find (26).
 </details>
 </details>
 </details>

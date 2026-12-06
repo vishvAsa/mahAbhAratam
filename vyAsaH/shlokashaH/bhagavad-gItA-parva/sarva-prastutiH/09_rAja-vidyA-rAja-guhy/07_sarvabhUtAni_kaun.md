@@ -133,6 +133,26 @@ movables and immovables attain MY Prakruti – means that which is being my body
 
 बहुदो ? ऎंदरॆ अदू साध्यवल्लवु, अप्रत॰ - अनुमानप्रमाणदिंदलू तिळियलु साध्यविल्लवु. हागॆ प्रत्यक्षानुमानगळिंद श्रेयवल्लदिद्दरॆ, परमात्म नॊंदिगॆ स्वरूपैक्यवन्नु हॊंदित्तो ऎंदरॆ हागल्लवु, अविजेयं - तिळियल साध्यस्थितियल्लित्तु, नीरु हालिनल्लि सेरिदहागॆ इत्तॆंबभाववु. श्रुतियू मुंदॆ तमो परे देवे एकीभवति ऎंदु हेळुत्तदॆ. एकवल्लदे इद्दुदु अदरॊं दिगॆ एकवागिदॆ ऎंदरॆ अदरॊंदिगॆ सेरिदॆ ऎंबुदे अर्थवु. स्वरू पैक्यवल्लवॆंदु इन्नू विशदीकरिसुवदक्कागि ऎंदू, प्रसुप्त मिन सत्वतः-सुषुप्तियल्लि जीवात्मनु परमात्मनल्लि एकीभविसिरुवदरोपादियल्लि, अथवा हिंदिन वाक्यगळिंद अचितळ यवू, प्रसुप्तं ऎंबुदरिंद चिदंशप्रळयवू हेळल्पट्टवॆंदू ग्रहिसबहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7. At the conclusion of the kalpa, O Arjuna (Kaunteya), all beings (are caused to) get into My Prakri
+
+agarn create them at the com-
+
+mencement of the kalpa
+
+All things, consisting of the animate as well as the inanimate, at the end of the period of a four-faced (Brahma), according to My will, get into the prakrts, which is Mine that is, which forms Mv body, which is described by the word, 'tamas', and which is incapable of division into name and form I again create the very same (se, similar) beings at the beginning of the (next) kalpa.
+
+Accordingly, Manu says "This (universe) was in the condition of tamas After thinking and willing (that He would become manı- fest), He (with the desire of creating various kinds of creatures) out
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, at the final end of a cycle all beings enter into My prakriti and at the beginning of another creation (cycle), I send them forth again.
+
+At the end of Brahma's life dictated by My will all entities enter My prakrithi, My body, designated as Tamas since at this stage the mass cannot be differentiated into 'name and form'.
+</details>
 </details>
 
 **तानि** एव भूतानि **कल्पादौ पुनर् विसृजाम्य् अहम्।**
@@ -163,6 +183,11 @@ I again send forth the very same beings at the beginning of a cycle.
 
 कौन्तेय – Swamy Deshika gives an explanation for usage of this word. Just as you know that you are the son of Kunti through the word of आप्तs, in the same way know from ME the process of the creation of the entire world from my body.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of His body "(Manu, I. 5 8) 41 The Srutis also teach the same in texts like "He whose body is the avyakta" (Sup Up VII), and "The avyakta 18 absorbed back into the aksara, the aksara 18 absorbed back into the tomas" (Ibsd. II), and in "There was tamas, intelligence was in the beginning concealed by tomas" (Tasil Br II 89)
 </details>
 </details>
 
@@ -224,6 +249,17 @@ In these slokas, the facts that Narayana is the ultimate cause of creation and H
 
 हीगॆ समष्टि व्यष्टि सृष्टिगळु ई श्लोकगळल्लि उपपादिसल्पट्टिरुवदरिंद, यथाहवनु' ऎंदु हेळि ई श्लोकगळन्नु उदाहरिसिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+481. Manu, Sub Up. and Tast Br are quoted to show that at the time of the great dissolution matter in its subtlest state and the individual selves are mixed up in the avibhaktalamas which forms the body of the Lord Manu and Gild may be regarded as elaborations of the teaching of the Śruts texts quoted. The passage from Menu is here given in full so that the purport can be clearly erstood "This (universe) was in the condition tomas, incapable of direct paoption, devoid of characteristics, uninferable and altogether incapable of Morantlated knowledge, as if it were in a condition of dreamless sleep Then Self-existent Divine Lord, being posessed of that splendour which consists of the knowledge of His will operating on the great external elements, being fest, became manifest as the dispeller of darkness After thinking and willing to the effect that He would become manifest). He, with the desire of creating various kinds of creatures from His body, created the waters alone at Ant and therein put His seed. Thas (seed) became a golden egg, in brilliancy equal to the sun in that (egg). He Himself was born as Brahma the progenitor of the whole world." (Menu, I. 5-6.) Verso 9]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Manu says: This universe becoming Tamas was produced by Him out of His body by an act of will' (1.5.8).
+</details>
 </details>
 
 श्रुतिर् अपि --
@@ -264,6 +300,11 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 दागित्तु ; हागॆ हेळदॆ श्रुतियु भ्रमनिवारणक्कागि, बदलायिसि, तमो परे देवे एकीभवति ऎंदु हेळिरुवदरिंद स्वरूपैक्यवन्नु हेळलु साध्यवे इल्ल वायितु. आ अभिप्रायवन्ने तम आसीत्, तमसा गूढ मग्नॆ प्रकेतम् तमस्सु प्रळयदल्लि मत्तु सृष्ठिगॆ मुंदॆयू इत्तु ; परब्रह्मवु अतिसूक्ष वागिद्द अदरॊंदिगॆ सेरिकॊंडु इद्दनु ऎंदु हेळितु. आदरॆ मॊदलु तमश्य रीरकनागिये इद्दनु, ईगलू तमशरीरकनागिये इद्दानॆ. हागादरॆ ई प्रळयदल्लि एनन्नु हेळिदंतायितु ऎंदु प्रश्निसिदरॆ, मॊदलु तमस्सागिद्दु दु इन्नू अतिसूक्षावस्थॆयन्नु हॊंदितु ऎंदु श्रुतियु तिळिसुत्तदॆ. प्रळयदल्लि परमात्मनॊंदिगॆ सेरुवदक्किंत मुंदॆ बेरॆयागित्तु, ईग ऒट्टिगॆ सेरितु ऎंबर्थ वल्लवु. यावागलू ऒट्टिगेने इरुवंथाद्दु ; यावागलू आतनिगॆ अपृथक्सिद्द विशेषणवागि शरीरवे ; ईग प्रळयदशॆयल्लादुदेनु ऎंदरॆ अत्यंत सूक्ष तापत्तियु ऎंदु तिळियतक्कद्दु. ई भाववु ई श्रुतियिंद, तमसा गूढ म प्रकेतं ऎंबुदरिंद सुव्यक्तवु. हीगॆ अत्यंत सूक्ष्मदशॆयन्नु हॊंदुवदक्कॆ शास्त्रदल्लि अविभागवॆंदु हॆसरु ; पुनः सृष्टि कालदल्लि विभागवॆंदरॆ स्कूलदरॆ यन्नु हॊंदुविकॆ ऎंबरवु.
 
 ई प्राकृतिक प्रळयवू, पुनः समष्टि व्यष्टि सृष्टिगळू, इवॆल्लवू हेगॆ नडॆ सुत्तेनॆंदरॆ, सल्प मात्रदिंदले नडॆसुत्तेनॆ ऎंदु हेळुवदे मुख्यवादुदु. अदन्नॆ ई श्लोकदल्लि पश्यमे योगमैश्वरं ऎंदु हिंदॆ हेळिदुदन्ने विस्तरिसि हेळिरुत्तारॆ. श्री पराशररू ई अभिप्रायवन्ने समर्थिसि हेळिरुत्तारॆ. हेगॆंदरॆ “मनसैत जगत्नं संहारंच करोति यः । तस्यारि पक्ष क्षपणे किया नुद्यमविस्तरः” (वि. पु. ५. २२. २५) सल्प रूप मनस्सिनिंदले सृष्टि संहारगळन्नु नडॆसुववनिगॆ शत्रुपक्ष विनाशक्कागि विस्तारवागि महत्पयत्न बेके ऎंब तात्पर्यवु. इल्लि कौनॆय ऎंब संबोधनॆयु साभिप्रायवुळ्ळ दागिरुत्तदॆ. नीनु कुंतीपुत्रनागिरुवदन्नु आप्तवाक्यदिंद हेगॆ तिळिदु नंबिरु वॆयो, हागॆये ई विश्ववॆल्ला नन्न गर्भदल्लिद्दुदु नन्निंदले सृष्टि कालदल्लि उत्पन्नवादवॆंबुदन्नु निनगॆ परमाप्तवाद नन्न वाक्यदिंदले निस्संशयवागि नंबतक्कद्दागिरुत्तदॆंब भाववु तोरिबरुत्तदॆ. आदरॆ ई उपदेशवु शोतृ गळल्लि नंबिकॆयु कम्मियागिद्द पक्षदल्लि, मनुविन वाक्यवु परमभेषजवॆंब शास्त्रदल्लिन प्रतीतिये इरुवदरिंद आ वाक्यगळन्नु उदाहरिसि अवरू कूड श्रुति प्रति पन्नवाक्यगळन्ने हेळिरुत्तारॆंदु सुबालोपनिषद्वाक्यगळन्नु उदाहरि सुत्तारॆ. आ श्लोकगळल्लि उपपादितवागिरुवदेनॆंदरॆ- (१) परतत्ववु श्री मन्नारायणने ऎंदू (२) आतने समस्तक्कू, अंडसृष्टिवरिगिन समष्टि सृष्टिगू मत्तु चतुर्मुखन मूलक नडॆयुव सर्वविध व्यष्टि सृष्टिगू सह कार णनू ऎंदू, (३) इवुगळन्नॆल्ला तन्न सज्जल्पदिंदले नडॆसुवनॆंदू, (४) नाना विधवाद व्यष्टि सृष्टि लयगळन्नू चतुर्मुख रुद्रशरीरकनागि नडॆसुवनॆंदू हेळल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Taitthriya Braahmana (1.8.9) says 'There was Tamas; the intelligence was concealed by Tamas' (7).
 </details>
 </details>
 </details>

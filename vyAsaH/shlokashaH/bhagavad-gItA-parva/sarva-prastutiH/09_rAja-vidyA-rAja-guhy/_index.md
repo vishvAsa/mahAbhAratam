@@ -60,6 +60,20 @@ The distinguishing characteristics which differentiate the four types of seekers
 
 भाष्यार्थवु:-हिंदॆ एनु हेळल्पट्टितु, मुंदॆ एनु हेळल्पडुत्तदॆ, इवर डक्कू सज्जति हेगॆ ऎंदु ऒंदु वाक्यदिंद व्यक्तपडिसि, मुंदिन वाक्यदिंद ई ऒंबत्तनॆय अध्यायदल्लि एनु हेळल्पडुत्तदॆ ऎंबुदन्नु सहवागि सूचिसु त्तारॆ. - हिंदॆ ऎंटनॆय अध्यायदल्लि, उपासकभेद निबंधना विशेषाः – ई नाल्कु विध उपासकरिगू इरुव भेदक्कॆ कारणभूतवाद विशेषगळु ऎंदरॆ ज्ञातव्यगळाद उपादेयगळाद विशेषगळु ऎंब भाववु, उपपादिताः - उप पादिसल्पट्टवु. इदानीं-ई ऒंबत्तनॆय अध्यायदल्लादरो, (१) उपासनाद परमपुरुषन महात्मियू, (२) ज्ञानिनांच विशेषं विशोध्य - ज्ञानि गळ वैलक्षण्यवन्नू अनुवाद मूलक विवेचनॆ माडि हेळि (३) भक्ति रूपस्य
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Particulars connected with the differences among various types of worshippers have been explained Now the nature of the worship in the form of loving devotion 18 taught after an examination of th greatness of the Supreme Person who 18 the object of worship and the high worth of the men of wisdom (who worship Him with loving devotion) 412
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+shubhaath (1)
+
+raaja-vidyaa raaja-guhyam pavithram idam utthamam pratyakshaavagamam dharmyam su-sukham karthum avyayam (2)
+
+ashraddhadhaanaaḥ purushaa dharmasyaasya parantapa apraapya maam nivartanthe mruthyu samsaara - varthmani
+</details>
 </details>
 </details>
 

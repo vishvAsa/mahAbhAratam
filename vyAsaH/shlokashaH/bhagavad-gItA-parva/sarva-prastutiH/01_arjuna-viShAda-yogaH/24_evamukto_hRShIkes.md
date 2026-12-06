@@ -91,6 +91,18 @@ Sanjaya said: “O DhRutharaashtra! Thus requested by Arjuna (GudaakeSa – who 
 
 अर्जुननु यावाग ऎल्ला योधरन्नू नोडलु योग्यवाद स्थळवन्नु नोडि ऎरडु सेनॆय मध्यदल्लि निल्लिसु ऎंदु केळिकॊंडनो, ऒडनॆये, भीष्म द्रोणादिगळॆल्ला नोडुत्ता इद्दहागॆये श्रीकृष्णनु अंतह स्थळदल्लि निल्लिसि, ऎल्ला शत्रुराजरन्नू नोडु ऎंदु हेळिदनॆंदु संजयरु धृतराष्ट्रनल्लि अरिकॆ माडिकॊंडरु. ॥२४, २५॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sanjaya said: O king thus addressed by Arjuna, Sri Krishna drew up the best of chariots between the two armies, in front of Bhishma and Drona and all other kings, and said ' Arjuna, just behold all the Kauravas assembled here'.
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

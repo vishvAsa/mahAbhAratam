@@ -60,6 +60,7 @@ title = "73 नष्टो मोहः"
 
 प्रेत्य सुखंवसेर् ” ऎंदु हेळिरुवदू अर्जुननू करिष्यवचनंतव ऎंदु हेळिरुवदन्नु समर्थिसुत्तदॆ. उपासनव्यतिरिक्त कालगळल्लू हागॆये सकृत् शरणागतियन्नु अनुष्ठिसिदनंतरवू माडबेकाद इतिकरव्यगळॆल्ला ई ग्रंथदल्लि उपदिष्टवु. अवुगळॆल्लवू ई “ करिवचन॰तव ” ऎंबल्ले अंतर्गतवु. स्वक्षसादा‌नष्टोमोहः ऎंदु हेळिरुवदरिंद अनुग्रहिसुव स्वामिये बेरे, अनुग्रहवन्नु हॊंदुव शेषने बेरॆ; हीगॆ स्वामियु तनगॆ शेषभूत नादवनिगॆ अनुग्रहिसि संतोषिसुवनॆंब भाववु तोरिबरुवुदरिंद एकात्मवादक्कॆ ई श्लोकदल्लि अवकाशविल्लवु, ताने ऒंदु अवस्थॆयल्लि, अनुग्रहिसुवदु तनगेने इन्नॊंदवस्थॆयल्लि अनुग्रहवॆंबुदु हास्यास्पदवागि तोरुत्तदॆ “नित्य: चेतनः एकः नित्यानां बहूनां चेतनानां कर्माविदधाति” ऎंदल्लवे श्रुत्यद्धवु. ई श्लोकदल्लि अर्जुननु तनगॆ मोहवित्तॆंदू, संदेहवित्तॆंदू, स्मृति इरलिल्ल वॆंदू, ऋजुभावदिंद ऒप्पिकॊंडिरुत्तानॆ. तम्म गुरुगळु एनादरू तप्पुगळन्नु शिष्यरल्लि तोर्पडिसि तिद्दिदरॆ अवुगळन्नु सहृदयरागि ग्रहिसि तिद्दिक्कॊंडु अदक्कागि गुरुगळल्लि कृतज्ञताभाववन्नु इडतक्कद्दॆंबुदन्नु अर्जुन प्रवृत्ति यिंद मुख्यवागि ग्रहिसतक्कद्दागिरुत्तदॆ. तन्न अभिप्रायवन्नु खंडिसिदरे ऎंबुदरिंद अहंभाव कोप अगौरवादिगळन्नु संपूर्णवागि त्यजिसतक्कद्दु. गुरूपदेशदल्लि माहात्मियुंटॆंदु भाविसि, संपूर्णवागि गौरववन्नु कॊट्टु अदक्कॆ यावजीववू कृतज्ञताभाववन्नु प्रदर्शिसबेकॆंब भाववन्नू सह ई अर्जुनन करिवचनंतव ऎंब अमोघोक्तियिंद ग्रहिसतक्कद्दागिरुत्तदॆ. तम्म अपार्थगळन्नु शास्त्रज्ञरु खंडिसिदरॆ, बिद्दरू मीसॆ मण्णागलिल्लवॆंदु हेळुव हागॆ तम्म अभिप्रायवन्ने युक्तिगळिंदलू कुतरगळिंदलू साधिसलु प्रवरिसुवदन्नु कंडिरुवॆवु. इंतह कुतरगळन्नॆल्ला शिष्यनु तन्न विवेकदिंद दूरीकृतमाडि गुरुगळु उपदेशिसिद शास्त्र सम्मतगळाद अभिप्रायानु गुणवागि वर्तिसतक्कद्दॆंबुदन्नु अर्जुनन करिष्यवचनंतन ऎंब अमो फोक्तियिंद ग्रहिसतक्कद्दागिरुत्तदॆ.
 </details>
+
 </details>
 
 
@@ -99,6 +100,24 @@ Arjuna said 'Delusion' or misapprehension is perverted knowledge. By Your grace 
 
 करणः कृतज्ञतॆयन्नु प्रदर्शिसुवदक्कागि, लोकदल्लि पितावादवनु तन्न प्रिय पुत्रनिगॆ माडिद समस्त उपकारगळिगू योग्यवागि एनन्नु माडलु असमर्थनागि, आतनु एनादरू उपदेशिसिदरॆ “ बाढं ” ऎ॰दु हेळि अकरिसुवदु हेगॆ पुत्रन इति कर व्यवो, हागॆये इल्लू लोक पिताविन उपदेशवन्नु स्वीकरिसि बाढम् ” ऎंदु हेळुव हागॆ करिष्य वचनं तव ऎंदु हेळि सरोप देशवन्नु शिरसावहिसुत्तानॆ. मोहवॆंदरॆ विपरीतज्ञानं-यथार्थवादुदक्कॆ व्यत्यस्तवाद ज्ञानवु ; तत्रसादात् तम्म अनुग्रहदिंद, तप्पिनष्टं-आ विपरीतज्ञानवु नष्टवायितु; स्मृतिः-ऎंदरॆ यथावस्थित तत्वज्ञानं सत्यवागिरुव तत्वत्रयगळ यथार्थज्ञानवु, तज्ञ-अदू कूड लब्ध॰-दॊरॆ यितु. इल्लि स्मृति शब्दक्कॆ यथावस्थिततत्वज्ञानवॆंब भाष्यवु हेगॆ ऎंदरॆ * सनोदेवक्कु भया त्या संयुनक्तु” ऎंब तैत्तरीय वाक्यवे श्वेता श्वतरदल्लियू, “सनोबुद्धाशुभया संयुनक्ति” ऎंदु हेळल्पट्टिरुवुदरिंद स्मृति मत्तु यथार्थ बुद्धि अथवा यथार्थज्ञानवु पठ्यायपदगळादवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+73 Through Your grace, gone is my delusion and (accurate) know ledge obtained Rid of doubts I stand (restored to my normal state) I will act according to Your word
+
+Delusion is perverse
+
+knowledge Through Your grace that
+
+(delusion) of mine 18 gone Smrti is the knowledge of the nature of things as it is, that has been obtained 44
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna Said: O infallible Krishna, by Your grace my delusion is gone and I have gained my knowledge (smrithi). Shorn of all doubts, I stand stead-fast; I will do your bidding.
+
+Arjuna Said:
+</details>
 </details>
 
 
@@ -124,6 +143,11 @@ Misapprehension here is the misconception that the self is the Prakrti (body-min
 नष्टवाद विपरीतज्ञानवु ऎंथाद्दु, प्राप्तवाद यथार्थज्ञानवु ऎंथाद्दॆंदरॆ, मुंदॆव्यक्त पडिसुत्तारॆ-(१) अनात्मनि-प्रकृत, आत्मावल्लद शरीरदल्लि आत्माभि मान रूपो मोह-आत्मा ऎंब अभिमानरूपवाद भ्रमॆयु, इष्टु मात्रवे अल्लदॆ इन्नू याव यावविध भ्रमॆयु ऎंदरॆ हेळुत्तारॆ. (२) परम पुरुष शरीरतया- परम पुरुषनिगॆ शरीरवागिरुवदरिंद, तदात्मकस्य आ परम पुरुषनन्ने आत्मावागिवुळ्ळ, कृत्सस्य-समस्तवाद, चिद चिद्वस्तुनः चिदचिद्वस्तुगळिगॆ, अतदात्माभिमानरूपश्च मोहः-आ परम पुरुषनु आत्मा वल्लवॆंब मोहवू सह ; ऎंदरॆ प्रकृतिय स्वतंत्रवू तानू मत्तु इतर जीवात्मरू ऎल्लरू स्वतंत्ररू ऎंब भ्रमॆयु, श्रुतियु जगत्तिन वस्तुवाद चिदचित्तुगळॆल्ला सत्येश्वरनिगॆ शरीरवॆंदू अवुगळिगॆल्ला सत्येश्वरनु आत्मावॆंदू बोधिसुत्तदॆ (गी. १०-२० परांबरिसि) “तत्सत्वं वै हरेस्तनुः ” ई जगत्सत्वं शरीरं ते ” इत्याद्यनेक महर्षिवाक्यगळुंटु, जगत्तिन सत्तास्थिति नियमगळि गॆल्ला सत्येश्वरने कारणवु ऎंबुदे स्मृतियु हीगॆ ऎरडु विधगळाद भ्रम गळुंटु अवु यावुदॆंदरॆ (१) देहात्मभानियु-शरीरवे आत्मा ऎंबुदु ; (२) स्वतंत्रात्मभ्रांतियु ; यथार्थवाद तत्वत्रयज्ञान उंटादरॆ इवॆरडू तॊलगुत्तवॆ. हेगॆंदरॆ देहवु ज्ञानविल्लदुदु आत्माज्ञानविरुवुदु, तन्नन्नु ताने तिळियुवदु, हीगॆ लक्षणगळिरुवदरिंद पृथक् ऎंब ज्ञान उंटादरॆ अ॰तहमोहवु होगुत्तदॆ. स्वतंत्रात्मभानियु तॊलगबेकादरॆ, अनेक संदर्भगळल्लि तन्न सच्चल्पवु नॆरवेरदॆ होगुवदक्कॆ कारणवेनॆंदु विमर्शिसि, प्रतियॊंदु तन्न प्रवरिगू तन्न सङ्कल्लवू परमात्म प्रेरणॆयू सह अवश्यक
 
 वॆंदु गी, १८-१४, १६नॆय श्लोकदल्लि हेळिरुव ज्ञानदिंदलू, “द्वासुपर्णा (मुं. २.३.१) द्वावजावीशनीश” (श्री १. ९) मत्तु ई ग्रंथदल्ले हेळिरुव हागॆ “ उत्तमः पुरुषः” (गी, १५ ) इत्यादि प्रमाणगळ ज्ञानदिंदलू तॊलगुत्तदॆ. ई स्वतंत्रात्मभागेने सेरिद इन्नॊंदु भ्रा यावुदॆंदरॆ दासनाद तानू स्वामियाद परम पुरुषनू इब्बरू ऒंदे ऎंब (३) जीवे शैक्यभ्रानियु, आत्माऎंदिरुवनु ऒब्बने ऎंब मोहवु. “भोक्ता भोग्यं प्रेरितारंच मा” (२१-१२) प्रधान क्षेत्रज्ञ पतिर्गुणेशः (शे. ६.१६) * पृथगात्मानं प्रेरितारं चमत्सा ) * करं प्रधानं अमृताक्षरं हरः । करात्मानावीशते देव एकः” (मुं ) इत्याद्यनेक भेदश्रुति प्रमाणगळिंद ई विध स्वतंत्रात्म भ्रांतियन्नु कळॆदु कॊळ्ळबहुदु. आदुद रिंदले तत्वत्रयद स्वरूप स्वभावगळन्नु विमर्शिसि तिळिद ज्ञानवु ई मूरुविध भ्रमगळन्नू नाशपडिसुत्तदॆ. इवॆल्ला हिंदॆ ई ग्रंथदल्ले व्यक्तवागि हेळिरु वदरिंद नग्न मोहः ऎंदु अर्जुननु हेळिदनु. इष्टे अल्लवु ; इन्नू ऒंदु भ्रमॆयु तॊलगितु ऎंबुदू तोरिबरुत्तदॆंदु हेळुत्तारॆ. विहित गळाद नित्यनैमित्तिकगळू मत्तु तनगॆ सेरिद विषयदल्लिन इति कर व्यतॆगळल्ले सेरिद काव्य कण्मगळू बंधकगळॆंदु अर्जुननु तिळिदिद्दनु ; इदू ऒंदु भ्रमवु ; अवुगळन्नु भगवंतन प्रीत्यर्थवागि फल, कत्व ममतॆगळिल्लदॆ भगव दाराधनॆय रूपदल्लि माडि, आतनल्लि समर्पिसिदरॆ बंधकवल्लवॆंब ज्ञानदिंद आ भ्रमॆयू तॊलगितु ऎंदु नष्टो मोह! ऎंबुदरिंद हेळल्पट्टितॆंदू भाविसबहुदॆंदु मुंदिनवाक्यदिंद तिळिसुत्तारॆ. नित्य नैमित्तिक रूपस्य करण-नित्यनैमित्तिक रूपदल्लिरुव करवु, परम पुरुषाराधनतया परम पुरुषन आराधनॆय रूपवादुदरिंद, तत्पापाय भूतस्य-आ परम पुरुषन प्राप्तिगॆ साधन भूतवादुदक्कॆ, बंधक बुद्धिरूपश्च मोहः आ पुनसंसारक्कॆ हेतुभूतवागुत्तदॆंब तिळिवळिकॆयाद भ्रमवू सह हीगॆ सरोविनष्टः-समस्तभ्रमवू नष्टवायितु. नित्यनैमित्तिक रूपेतिकरव्यगळु कॆलवर अभिप्रायद प्रकार बंधकगळु अथवा अनावश्यकगळु अवुगळु निवृत्ति धरगळागुवुदिल्लवु ऎंब ई अभिप्रायवु प्रथमतः श्रुतिविरुद्धवु ; याकॆंदरॆ श्रुतियु * कुन्नॆ देह कराणि जिजीविषेच्छत‌० समाः । एवंत्वयि नान्य थे तोस्ति नकर लिख्यतेनरे (ईशा, २) यावजीववू नित्य नैमित्तिक गळन्नु माडतक्कद्दु ; भगवत्यर्थवागि माडल्पट्टु भगवंतनल्ले समरिसि दरॆ, आ कल्मफलवु बंधकवागि परिणमिसुवदिल्लवु ऎंदु हेळिरुत्तदॆ. ई ग्रंथदल्ले अवु अगत्य माडतक्कद्दु ऎंदु नत्याज्यं कार मेवतत् (गी, १८) ऎंबल्ल, स्वीकरणभरत संसिद्धिंलभतेनरः (१, १८, ४५) ऎंबल्ल
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The delusion which consists in mistaking as the self the prakt which is other than the self, that which consists in looking on the sum of things-made up of the animate and inanimate and, on account of being the body of the Supreme Person, having Him for its Self-as not having Him for its Self, and that which consists in the view that the works obligatory and occasional, tend to bind, when, being the worship of the Supreme Person, they form the means for attaining Him-all (this delusion) 18 gone
 </details>
 </details>
 
@@ -155,6 +179,20 @@ The various phases of knowledge that cleared the misunderstanding may be catalog
 
 ४, परम पुरुषन प्रीत्यर्थवागिये जीवात्मनु नित्यनैमित्तिक विहित काव्य करगळन्नु नडॆसतक्कद्दु. निषिद्ध करगळन्नु त्यजिसतक्कद्दु, शमदमादि आत्म गुणगळन्नु हॊंदि ऐहिकदल्लि वैराग्यवन्नु हॊंदतक्कद्दु. ५. ई हेयदेह वियोगक्कागियू निरतिशयसुख प्राप्तिगागियू नित्यनैमित्तिकादि विहित करगळिंद साध्यवाद भक्तिरूपवन्नु परम पुरुषन उपासनवन्नु माडि आत नन्नु हॊंदतक्कद्दु. इंतह ज्ञानवु लब्धवायितॆंदु स्मृतिर्लज्ञा ऎंबुद रिंद हेळल्पट्टितु. हीगॆ पूल्वार्धार्थवन्नु विस्तरिसि हेळिदरु, स्मितो गतसंदेहः ऎंब अर्थवन्नु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The knowledge of the self as having for its sole defining attribute the character of being the knower, thus being different from the prakti and devoid of its qualities and having for its essential nature utter subservience to and complete dependence on the Supreme Person and subjection to His rule, the knowledge of the truth about the Supreme Person who is denotable by the expression, 'Supreme Brahman', who 18 the great ocean of all auspicious qualities such as knowledge, strength, sovereignty, valour, power and glory, each of limitless excellence and natural (to Him), whose essential nature consists solely of auspicious- ness, who is opposed to all that is evil without exception, and to whom the rise, protection and dissolution of the entire universe are sport, and the knowledge that You are Vasudeva, the Supreme Person, He who is to be known from the Vedanta, and who can be attained only by the worship of the Supreme Person which has taken the form of
+
+devotion, which can be brought into being by restraint of the senses and control of the mind, the giving up of forbidden actions and the performance of occasional and obligatory rituals having the sole objective of the satisfaction of the Supreme Person, which is to be intensified day by day and which rests on the discriminatory knowledge of the higher and lower principles as being really of this kind and on its practical application-(all this) has been gained
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Moha - is perverted knowledge (delusion); by Your grace it has been annihilated. Smrithi (memory) is knowledge of things 'as they really are'! By Your grace I have acquired it. The misconception ('moha') viz., 1) that self is the Prakriti which really is non- self; 2) of not appreciating all sentient and non- sentient entities have Him as their Aathman and 3) of all actions, obligatory and occasional, do not cause bondage but 'forming' means to propitiate' the Supreme Being is gone. To recapitulate the 'various phases of knowledge 'that cleared the misunderstanding are summarised as follows: 1) The self is different from Prakriti, devoid of Prakriti's nature; it's the knower of Prakriti 2) self is subservient (sesha) to Supreme Person, whose true knowledge is connoted by the term 'Supreme Brahman' 3) To describe Supreme Brahman - He is an ocean of auspicious attributes, like knowledge / strength / glory/power /radiance etc., all unbounded and natural; solely auspicious, he is without trace of evil; Origin, sustentation and dissolution
+
+of the Universe is a mere sport to Him. 4) Vaasudeva (Sri Krishna) is the Supreme Person, 'known from the Vedanta 'can be attained by worship in the form of Bhakthi, which can materialise through control of senses/mind/abandoning prohibited acts/performance of occasional and obligatory acts with the express goal of satisfying the Supreme Person. Bhakthi has to be nourished day in and day out by constant practice of knowledge discriminating higher and lower truths. ALL THIS HAS BEEN ATTAINED BY ME (Arjuna).
+</details>
 </details>
 
 
@@ -175,6 +213,16 @@ Therefore I stand steadfast, freed from the doubts and devoid of the depression 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ततश्च-हीगॆ मोहज्ञानवु कळॆदु यथार्थज्ञानवु लभिसिदुदरिंदले, बंधुस्नेह कारुण्य प्रवृद्ध विप रीत ज्ञानमूलात् सरस्मात् अवसादात् बंधुगळल्लि स्नेह मत्तु करुणॆ यिंद वृद्धियन्नु हॊंदिद, भ्रमरूपज्ञानवे कारणवागिवुळ्ळ समस्त दैन्य भावदिंद, गतसंदेह - होगल्पट्ट संदेहवुळ्ळवनागि, स्वस्थः स्थितो- स्वस्थ चित्रनागिद्देनॆ, नानु शास्त्र मनस्कनागिद्देनॆंब भाववु. मुंदॆ करिष्य वचनंतव-ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ. इदानीमेव - ईगले ऒडनॆये, युद्धादिका व्यता विषयं - युद्धवे मॊदलाद कल्मयोगक्कॆ आवश्यक माडबेकाद नित्य नैमित्तिकगळिंद कूडिद कल्मानुष्ठानुष्ठानद विषय वाद, तव वचनं-तम्म मातन्नु ऎंदरॆ तम्म विशिष्टोपदेशवन्नू, करिष्य नडॆसुवॆनु; यथोक्तम्तम्म उपदेशानुगुणवाद, युद्दादिकम्- युद्धवे मॊदलादवन्नु, करि इत्यर्थः - माडुत्तेनॆंब तात्परवु करिष्य वचनंतव - ऎंदरॆ तम्म हेळिकॆय प्रकार युद्ध माडुत्तेनॆंबर्थ मात्रवे अल्लवु, आ युद्धवु ऒंदुमहत्ताद मोक्षप्राप्तिगॆ अण्णवु. रॊंदिगॆ भक्तियोगक्कॆ साधनवॆंदु हेळिद करयोगवन्नू अदरिंद अनुग्रहित वाद भक्तियोगवन्नू, इवुगळिगॆ अङ्गवाद नित्य नैमित्तिकगळॊंदिगॆ अनुष्ठिसि परमपदवन्नु हॊंदुव प्रयुत्नवन्नु माडुवॆनु. अदु कष्टवादरॆ, नित्यनै मित्तिकगळु अ व श नडॆसबेकादवादुदरिंद अवुगळन्नु प्रथमतः आ श्य अनुष्ठिसिकॊंडु लघपायवाद भरन्यासवन्नागलि अनुष्ठिसुवॆनु. दुष्ट निग्रहवु क्षत्रिय धरवादुदरिंद, अदन्नु ब्रह्मविद्यॆगॆ उपकारवागियू निन्न प्रीत्यतिशयवन्नु संपादिसुवदक्कागियू युद्धवन्नु नडॆसुवॆनु ऎंब अर्थवु. आदरॆ हीगॆ भाषॆयन्नु कॊट्टिद्दरू अर्जुननु युद्धवन्नु मात्र नडॆसि मुंदक्कॆ कयोग भक्ति योगानुष्ठानगळन्नु नडॆसलिल्लवु. स्मृतियु लब्धवागि द्दरॆ श्रुतियु हेळिरुवदु “ स्मृतिलंबे सत्यग्रनां विप्रमोक्षक ” (छां
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And therefore, I stand easy in mind (restored to my normal state), with doubts dispelled and freed of all dejection having its roots in the perverse knowledge fostered by (misplaced) mercy and affection for relatives Even now I shall carry out Your words about fighting and such other things having to be done necessarily The meaning Is that I shall perform fighting and such other things, in the manner taught
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence I stand firm, 'freed from the doubt and depression' born of perverted knowledge supplemented by 'compassion and love for relatives'. Now I will do your bidding - I shall fight as instructed by You (73).
 </details>
 </details>
 
@@ -237,6 +285,15 @@ Sanjaya now relates to Dhrtarastra who had estioned him earlier as to what his s
 (५) जगत्तिन सृष्टि स्थिति लयादिगळिगॆल्ला कारणनु सश्वेश्वरनु, जीवात्मनिगॆ ई शक्तियिल्लवु. आतनु जगत्तन्नु सृष्टिसि व्यापिसिरुवनु ; हीगॆ व्यापिसिद्दरू हेयसंबंधवू आतनिगिल्लवु, आतनल्लि हेयगुणवे इल्लवु ; कल्याणगुणगण महोदधियु. कृपामहोदधियागि जीवात्मनिगॆ सत्वविधश्रेयस्सन्नु उंटुमाडुववनु अवने (६) ईगिन नम्म बद्ध दॆशॆयु हेयवादुदु ; नावु प्रकृतिस॰ब॰ध तॊलगुवयत्नवन्नु माडबेकु ; इदक्कॆ सिद्धोपायनु अवने ; आदुदरिंद
 
 अवन अनुग्रहवन्नु संपादिसुवुदक्कागि, आतन आराधनारूपदल्लि आतनिंद विहित करगळाद नित्यनैमित्तिकगळन्नु इन्नू इतर इति कर व्यतारूप करगळन्नू, फल, करत्व सङ्गगळ त्यागपूरकवागि भगवप्रीतिगागि आतनल्लि समक्षिसि यावजीववू अनुष्ठिसतक्कद्दु. (2) इंतह करयोगदिंद प्रीतनाद भगवंतनु उपायानुष्ठानक्कॆ प्रतिबंधकगळन्नॆल्ला होगलाडिसि, तन्न उपा सनवु कैगूडुवहागॆ माडि, तन्न लोकवाद दिव्य वैकुंठक्कॆ करॆसिकॊंडु, परिपूर्ण ब्रह्मानुभवरूप आनंदवन्नू तनगॆ सत्वविध कैंकरवन्नु माडुव सुकृतवन्नू उंटुमाडुवनु ; ऎंबुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To Dhrtarastra who had asked (in I 1) what his sons and the Pandavas would be doing in the war
+
+**Notes:**  
+944 Smrts' here means knowledge and not memory, because this teaching has not been heard before by Arjuna The use of the word in this sense is not unknown See M Nar (X 3) (T C) Sri Sankara renders the word here as memory of the true nature of the Self'  
+945. The other things include all things up to bhabis-yoga (T C.)
 </details>
 </details>
 </details>

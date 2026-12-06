@@ -63,6 +63,18 @@ title = "52 विविक्तसेवी लघ्वाशी"
 
 [[५१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Living in a secluded place, eating but little, controlling body, mind and power of speech, ever engaged in Yoga of meditation and taking refuge in dispassion
+
+'vivikthasevi' meaning residing in a place having no hindrances to meditation, eating little, directing the operations - yatha vaak kaaya manasah - of body, speech and mind to enable Yoga of meditation constantly until death; developing aversion to all objects 'except the one entity to be meditated upon' and practising detachment to everything conscious of the imperfection of all objects (52).
+</details>
 </details>
 
 </div>

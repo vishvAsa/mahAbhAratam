@@ -91,6 +91,18 @@ them. Explaining each other the most wonderful divine acts of MINE.
 
 नन्नल्ले इडल्पट्ट मनस्सुळ्ळवरागुत्तारॆ, एकांतिगळागुत्तारॆंब भाववु. (२) मुद्द तप्राणा ऎंदरॆ मद्द तजीविता-नन्नन्नु हॊंदिद जीववुळ्ळवरागि, प्राण शब्दक्कॆ इंद्रियगळॆंदु कॆलवरु अर्थमाडुत्तारॆ, मनस्से भगवंतनल्लिरुवाग मनस्सिगॆ अधीनगळाद इंद्रियगळू आतन वशवादवॆंदु अर्थमाडुवदरल्लि अष्टु स्वारस्यविल्लवु, आदुदरिंद, मया विनात्मधारण मलभमाना इत्यर्थ:- नानिल्लदिद्दरॆ तमगॆ प्राणधारणॆये साध्यविल्लदहागॆ भाविसुवरु ऎंबुदे तात्प र्यवु. श्री कुलशेखररू ई अभिप्रायवन्ने “नित्यं त्वच्चरणारविंदयुगळ ध्यानामृतास्वादिनामस्माकं सरसीरुहाक्ष सततं संपद्यतां जीवितं” ऎंब वाक्यदल्लि तोर्पडिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 With their minds concentrated on Me, with their life placed in Me, instructing one another and ever speaking about Me, they feel at all times satisfaction and delight
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** prajnas centered in Me, about My greatness and speaking of Me they live in contentment and bliss always.
+
+Such people are unable to hold their lives without their minds fixed on Me i.e., with their 'praanas' centered on Me they live.
+</details>
 </details>
 
 स्वैः स्वैर् अनुभूतान् मदीयान् गुणान् **परस्परं बोधयन्तः,**  
@@ -132,6 +144,16 @@ Nammalwar’s tiruvaimozhi was an outpouring of bhakti which he could not contai
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि बोधयंतः कथयंतः ऎंब ऎरडु पदगळू पृथक्कागिरुवदरिंद अवुगळिगॆ बेरॆ बेरॆ अर्थ कल्पिसुवदु न्यायवॆंदु तोरि व्यत्यासवन्नु प्रदर्शिसुत्तारॆ. (३) सैः सैरनुभूर्ता मदीर्या गुर्णा अवरुगळिंद अनुभविसल्पट्ट नन्न कल्याणगुणगळन्नु, परस्परं बोध यंतः- परस्पर बोधिसुववरागि, (४) मदीयानि दिव्यानि रमणीयानि कर्माणि च कथयंतः नन्न संबंधपाद असदृश्यगळागि अतिमानुषगळागि भोग्य भूतगळागि, मनोहरगळाद दिव्याद्भुत चेष्टितगळन्नु वर्णिसुववरागि, मुख्यवागि बोधशब्ददिंद माहात्म तिळियदवरिगॆ कल्याण गुणगळ उप देशवू, कथन शब्ददिंद दिव्य चेष्टितगळ वर्णनॆयू हेळल्पट्टवॆंब भाववु ; मदीर्या गुर्णा ऎंदु हेळिरुवदु, भगवंतन स्वरूप निरूपक धर्मग ळेनु, निरूपित स्वरूप विशेषणगळेनु इवॆरडुविध गुणगळू हेळल्पट्टवु ऎंदु भाविसतक्कद्दु; तुष्यंति रमंति शब्दगळु ऎरडू संतोष सूचकगळागिरुवद रिंद दिव्यचेष्टित श्रवण ऒंदरिंदले ई ऎरडू उंटागुत्तदॆंदु अर्थ हेळु वदु अष्टु स्वारस्यविल्लवॆंदु भाविसि, इवॆरडक्कू अभिप्राय भेदवन्नु उप देशिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+With their minds concentrated on Me, that is, with their minds fixed well in Me with their prānas488 placed in Me, that is, with their life placed in Me, which means that they are unable to sustain them- selves without Me they instruct one another about those qualities of Mine which have been experienced by each one of them and speak about My divine and delightful deeds 489 They feel satisfaction and delight at all times those who speak are satisfied at their speech which has no ulterior purpose (and is an end in itself), and those who listen, by hearing of it, which is so dear that love for it cannot be surpassed and is boundless, feel delighted
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+By speaking amongst themselves on their experiences, My attributes and adorable deeds, they lead their lives with contentment and bliss ; their narrations are spontaneous and dear to the listeners (9).
 </details>
 </details>
 

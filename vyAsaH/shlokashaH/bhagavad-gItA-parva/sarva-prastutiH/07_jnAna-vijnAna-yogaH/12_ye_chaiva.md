@@ -116,6 +116,24 @@ Krishna that HE is the sole efficient and material cause of everything.
 
 नाहं कदाचिदपि तदायत्तस्थिति-नानु ऎंदिगागलि अवुगळिगॆ अदीनवाद स्थिति युळ्ळवनल्लवु, इदन्नु हेळबेकाद आवश्यकतॆ एनॆंदु केळबहुदु, इदर तात्सर वन्नु मुंदॆ व्यक्तपडिसुत्तारॆ. अन्यत्र-बेरॆ कडॆयल्लादरो ऎंदरॆ जीवात्मर विषयदल्लादरो, आत्मायत्तस्थितिष्टेपि शरीरस्य-यद्यपि आत्माविगेने अधीन वाद स्थितियन्नु शरीरवु हॊंदिद्दरू कूड, शरीरेण-शरीरदिंद, आत्मन स्मित अपि उपकारो विद्यते-आत्मनिगॆ शरीरदल्लि इरुवदरल्लि कूड उपकारवुंटु. देहवु सरियागिद्दरल्लवे आत्मु अदरल्लि वसिसुवनु, शरीरवु भेदिसल्पट्टरॆ आत्मनु निल्ललारनु, आदुदरिंद शरीरदिंद आत्मनिगॆ उपकारवुंटु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+za gàfa anfafs aeg àg à aft 11:23 11
+
+12. Those things which are sättvika, those which are rajasa and those which are tamasa, understand them to have proceeded from Me But I am not in them, they are in Me
+
+Why, indeed, should this be stated with the help of particular examples? Whatever things exist in the world as sättvika, rajasa or tamasa things and in the form of bodies, senses, objects of enjoy- ment and their several causes, understand them all to have proceeded from Me alone, and that they abide in Me alone on account of them being My body 341
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Know that all states (modes) of being viz Satthva (goodness), Rajas (passion) and Tamas (inactivity) have evolved from Me alone. In one sense I am everything but independent. I am not under the modes of material nature but they are within Me.
+
+Why should it call for special mention?
+
+Because, know them that all states / modes of qualities like Satthva (goodness), Rajas (Passion) and Tamas (Inactivity) comprising bodies, senses and objects of enjoyment have all originated from Me and they abide
+</details>
 </details>
 
 **न त्व् अहं तेषु** नाहं कदाचिद् अपि तद्-आयत्त-स्थितिर्,  
@@ -167,6 +185,18 @@ Bhashyakarar.
 ४. क्रीडतो बालकव चेष्टां तस्य निशामय (वि.पु. १.२.१८.) बालन हागॆ आडुत्तिरुव विष्णुविन विचित्र चेष्टॆयन्नागि तिळि,
 
 ५. हरे विहरसि क्रीडा कन्नुकैरिव जन्नुभिः-ओ श्रीहरिये आटद चंडु गळोपादियल्लि प्राणिगळॊंदिगॆ विहरिसुत्तीयॆ. (विष्णु धर्म) हीगॆ सर्व जग द्वापारगळु परमात्मनिगॆ लीलॆ ऎंबुदक्कॆ इन्नू अनेक प्रमाणगळुंटु. ॥१२॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But I am not in them That is, I do not at all at any time depend for My existence on them Elsewhere (that is, in the case of other beings), though the body depends for its existence on the self, still there is help for the existence of the self by the body To Me, however, there is no help at all of that kind by them meaning is that mere sport is the purpose (served by them in relation to Me)
+
+The
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+in Me as My sharira (body), but I am not in them; in the sense that I do not do not depend on them for My existence- they merely serve the purpose of My leela (sport) (12).
 </details>
 </details>
 </details>

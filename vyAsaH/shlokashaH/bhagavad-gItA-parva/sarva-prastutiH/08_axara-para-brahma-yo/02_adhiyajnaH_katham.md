@@ -139,6 +139,18 @@ The best Bhagavān responded thus:—
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Krishna who is Adhiyajna here and how does he dwell in this body? And how are You to be realized at the time of death by those with the self- controlled mind?
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

@@ -65,6 +65,13 @@ title = "13 ज्ञेयं"
 
 उळ्ळदुदु ; अनादियादरू ननगॆ शेषभूतवादुदु ; इदरिंद ईश्वरनिगॆ दास नागिरुव पारतवु बोधिसल्पट्टितु. पूरार्धदल्लि स्त्रीयं ऎंब प्रयोगविरु वदरिंदलू, मत्तु उत्तरार्धदल्लि अनादि मक्षरं ब्रह्मं ऎंबुदन्नु मेलॆ अन्वयिसिद प्रकार मूरु पदगळागिल्लदॆ, अनादिमत्, परंब्रह्म ऎंदु ऎरडु पदगळागि भागिसि, प्रकरणवु क्षेत्रज्ञ विषयवॆंबुदन्नु मरॆतु परंब्रह्मविषय ऎंदु कॆलवरु अर्थमाडिरुत्तारॆ. यज्ञाामृतमश्नुते ऎंदु बेरे इरु वदरिंद हीगॆ संशयपट्टु अर्थमाडलु ई प्रयोगवु सहकारियागिरुत्तदॆ. श्री व्यासमहर्षिय दिव्य सूक्तिगळिगॆ अर्थमाडुवाग प्रकरणवेनु, पूरो रोक्तिगळिगॆ सज्जतियेनु, इवॆरडन्नू चॆन्नागि गमनिसदॆ मेलॆ मेलॆ तोरुव हागॆ अर्थ माडिदरॆ सामंजस्यवु पलायन सूक्तवन्नु जपिसुत्तदॆ. तत् - आ जीवतत्ववु आग, 'नसदुच्यते - सत्तॆंदू हेळिसिकॊळ्ळुवदिल्लवु, नासदुच्यते , असत्तॆंदू हेळिसिकॊळ्ळुवदिल्लवु. कार्यकारणरूपगळाद सृष्टि स्थितिगळिगॆ आतनु सेरुवुदिल्लवु. कार्यावस्थॆयल्लि देवमनुष्यत्वा रूपदल्लिरुवाग ईतनिगू, परमात्मनॊंदिगॆ सेरि लीला विभूतिय सृष्टिगॆ सिलुकिरुवदरिंद सत् ऎंब व्यपदेश वुंटु. कारणावस्थॆयल्लि नाम रूपादिगळिल्लवादुदरिंद, आग परमात्मनॊंदिगॆ सूक्ष्म रूपदल्लिरुवदरिंद अस च्छब्द वाच्यत्ववु आतनिगुंटु. ई ऎरडु अवस्थॆगळिगू सिक्कदे इरुवदु ईतन दिव्य स्वरूपवु; अमृतत्ववन्नु हॊंदलु योग्यवादुदु. इदन्ने मुंदॆ विवरिसि सर्ग, नोपजायन्ने प्रळय न व्यथन्ति च ऎंदु हेळल्पडुत्तदॆ सर्गावस्थॆयन्नु ऎंदरॆ सृष्टियन्नु हॊंदुवाग ईतनु सच्छब्ददिंद व्यवहरिस ल्पडुवनु . आदुदरिंद ईतनु प्रकृतिवियुक्तनागि तन्न नैजस्वरूपदिंद भास माननागिरुवाग सत् असत् ऎंब व्यवहारगळु ईतनिगिल्लवॆंदु उपदेशिसि- दरु. आदुदरिंद ईतन स्वरूपवु परम महत्तादुदु. इदे मुंदॆ ज्योतिषां ज्योतिः ऎंदु प्रतिसल्पडुत्तदॆ. हागॆ सदसच्छब्द प्रयोगगळु प्रकृतियिंद कलुषितवाद जीवात्म स्वरूपक्कॆ उंटो ऎंदरॆ हागॆ प्रयोग गळुंटॆंदु श्री यतिवर रु उदाहरिसुत्तारॆ. ब्रह्म शब्दक्कॆ, प्रकृति, जीवात परमात्म, वेदवॆंबर्थगळुंटु ; प्रकरणानुगुणवागि अर्थ माडबेकु; ; क्षेत्रज्ञ विषयवे ई हदिमूरनॆय अध्यायदल्लि हेळल्पडुवदरिंद जीवात तत्ववे विवक्षितवॆंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I shall now speak at length about that which ought to be known, knowing which one attains the immortal self. It is Brahman having Me for the Highest is beginningless; neither, being nor non -being.
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 अमानित्वादिभिः साधनैर् **ज्ञेयं** प्राप्यं **यत्** प्रत्यग्-आत्म-स्वरूपं **तत् प्रवक्ष्यामि; यद् ज्ञात्वा** जन्म-जरा-मरणादि-प्राकृत-धर्म-रहितम् अमृतम् आत्मानं प्राप्नोति।
@@ -85,6 +92,13 @@ I shall declare that nature of the individual self (brahman) which is the object
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 यत् ज्ञात्वा - याव ई स्वरूपवन्नु तिळिदव नागि, जन्मजरामरणादि प्राकृत धरगळिल्लद, अमृतंआत्मानं ऎंदरॆ सर्ग प्रळयादिगळिगॆ सिक्कद आत्मस्वरूपवन्नु, पाति - हॊंदुवियो, अंतह स्वरूपवन्नु, प्रवक्षामि ऎंदु अन्वयवु. पुनरावृत्तियिल्लदिरुव आत्मस्वरूप वन्नु हॊंदुवनु ऎंब भाववु. इंतह अवस्थॆयु ईग आगंतुकवादुदागि जन्यवादुदल्लवु, जन्यवादुदादरॆ अशाश्वतवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 I shall (now) peak of that which is the thing to be known and by knowing which one attains the immortal (self)-the beginningless brahman to which I am superior and which can be said to be neither existent nor non-existent
+
+I shall speak of that essential nature of the individual self which is to be known, that is attuned through freedom from arrogance and such other means, and by knowing which one realises the self as immortal, as free from birth, old age, death and such other material attributes
 </details>
 </details>
 
@@ -169,6 +183,11 @@ I shall declare that nature of the individual self (brahman) which is the object
 
 भागोजीवप्प विज्ञॆय सृचाननाय कल्पते” ई जीवात्मन स्वरूपवु अणु ऎंदु वर्णिसल्पट्टिरुत्तदॆ: कूदलॆळॆय कॊनॆयन्नु नूरागि भागिसि, अदर ऒंदु भाग वन्नु पुनः नूरागि भागिसिदरॆ ऎष्टु सूक्ष्मतरा॰शवो, हागॆ इरुव ई जीवनु कॊनॆगॆ देहसंबंध तप्पिदस्थितियल्लि ईतन धरभूतवाद ज्ञानवु बृहत्तागुत्तदॆ ऎंदु आश्चद्यवन्नु तोरिसुव हागॆ श्रुतिय इ॰तह अणु स्वरूपक्कॆ इंतह बृहत्व गुण वुंटॆंदु बोधिसिरुत्तदॆ.” इतिहि शूयते - हीगल्लवे श्रुतियु हेळिरुत्तदॆ. ई बृहत्त्ववु धरवाद ज्ञानक्कॆ इद्दरॆ, अदु नैजवागिद्दरॆ, ईग एक आ धरभूतज्ञानक्कॆ विभुत्वविरुव हागॆ तोरुवदिल्लवु ? ऎंदरॆ कारणवन्नु तिळिसुत्तारॆ- शरीर परिच्छिन्नत्वंच- शरीरदिंद सचवन्नु हॊंदिरुवदा दरॆ, शरीरदिंद सजचवॆंदु हेळिदुदरिंद शरीरविल्लदिद्दरॆ सचवु इल्ल वॆंब भाववु ; यावुदक्कॆ संचविल्लवॆंदरॆ आत्मन धरभूतज्ञानक्कॆ ऎंब प्रायवु एककालदल्लि सत्ववन्नू प्रत्यक्षीकरिसुव सहजवाद गुणवु ई आत्म निगॆ उंटु ऎंबुदु तात्सरवु : हीगिल्लदॆ ईग प्राप्तवागिरुव ज्ञानसचवु, अस्य करकृतम् - ई जीवात्मन प्रारब्ध कमूलक प्राप्तवादुदु ; कर बंधानुकस्य च - ई करॆ बंधदिंद बिडुगडॆयन्नु हॊंदिदवनिगादरो, आन प्रैम् - बृहत्त्ववु ऎंदरॆ विभुत्ववु ; हागॆ ज्ञानगुणवु विभुवागुवदरिंद म् - सत्वज्ञवन्नु हॊंदुवनु ऎंबर्थवु. ई संदर्भदल्लि पूत्व पक्षियु, पकृति वियुक्त जीवात्मनु परब्रह्मने आगुवदरिंद नावू आनंत्यवन्ने हेळुवव, आदुदरिंद परंब्रह्म ऎंदे पदमाडलु अभ्यंतरवेनु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Anadi' 18 that which has no beginning Now, for this individual self, indeed, there is no origination And for this reason, indeed there 18 no end To this effect, the Śruti declares "The intelligent (self) is not born, nor does it die " (Kath Up II 18) Matpara' is what has Me for its superior 660 Indeed, it has been said (earlier in the Gita) "But know that which is other than this (lower one) and which is life- constituting to be the higher prakrti belonging to Me" (VII 5) For by reason of its being the body of the Lord, the essential nature of the self finds its joy only in complete dependence on the Lord So, the Śrut declares "He who, dwelling in the self, is within the self, whoin the self does not know, whose body is the self and who controls the self from within "(Mudh Brh Up III 7 22) Similarly, there are also such passages as the following "He is the cause, He is the Lord of what is the lord of the senses (1 e, of the individual self) He has no progenitor and no superior" (Svet Up VI 9), and "He is the Lord of the prakrti and of the individual selves and the regulator of qualities" (Ibid, VI 16)
+</details>
 </details>
 
 **ब्रह्म** बृहत्त्व-गुण-योगि;  
@@ -230,6 +249,15 @@ That which is conjoined with the ality of infinite dimension or extensiveness ca
 
 (६) ५, १४, २६ (७) गी, १४-२७ (८) गी, १८, ५४.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The brakman is that which is associated with the quality of (infinite) extensiveness that 18, it is a thing different from such things as the body, and free by itself of being conditioned by the body and such other things thus, it means the principle (of the individual self) which coguses the Letra For it is revealed in the Sruts "He (ie, the atomic individual self) too becomes fit for infinity" (Svet Up V 9) Its being conditioned by the body
+
+18 brought about by its karma This infinity is only in regard to one emancipated from the bonds of karma
+
+The word, brahman', is applied to the (pure) individual self also in the following passages (of the Gita) He, rising above these qunas, becomes fit for the state of brahman (or the self in its essential purity)" (XIV 26), "For I am the basic support of the brahman who is indestructible and immortal" (XIV 27) and "Having realised the state of the brahman, and being tranquil in spirit, he neither grieves nor desires The same to all beings, he attains supreme devotion for Me" (XVII 54)
+</details>
 </details>
 
 **न सत् तन् नासद्** उच्यते --  
@@ -285,6 +313,11 @@ It (brahman) is said to be neither being nor non-being. The terms 'being' and 'n
 
 ब्रह्मवे अथवा प्रकृतिये ऎंब विचारदल्लि, सत्य, असत् अव्याकृत शब्दगळु प्रकृतियन्नु बोधिसुत्तवॆंदु भाविसि पू पक्षमाडि, सत्, असत्, अव्याकृत मॊदलाद समस्त जगत्कारणत्ववन्नु बोधिसुव शब्दगळॆल्ला परमात्मनन्ने बोधिसुत्तवॆंबुदु स्थापितवु. हीगिरुवाग ई सत्, असत्, अव्याकृत शब्दगळु करबद्धनाद जीवात्मनल्लि हेगॆ अन्वयिसुत्तवॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This (brahman) is said to be neither existent nor non-existent 661 By the words, 'existent' and 'non-existent, the essential nature of the self cannot be denoted, because of its being without the two states comprising effect and cause However, it is said to be existent, while in the state of effect, because of its possessing names and forms like those of the gods etc Being incapable of (having) these (names and forms) while in the condition of cause, it is stated to be non-existent Accordingly, we have Sruti texts like the following Non-existent, indeed, was This (Brahman) in the beginning, from It the existent was born "(Taut Up II 7 1), and "Indeed, this was then undifferentiated. It has now been differentiated by names and forms" (Brh Up I 47) The association of the self with the two states of effect and cause, however, is brought about by its being wrapped around by the ignorance consisting of karma, it is not brought about by its essential nature Because of this, the essential nature of the solf is not described by the words, 'existent' and 'non-existent ' If it is said that, in the text, "Non-existent, indeed, This was in the beginning" (Tartt Up II 71), the Supreme Brakman in the causal state is spoken of-none the less, the Supreme Brahman, while in the condition of cause, has for His body the intelligent and non-intelligent
+</details>
 </details>
 
 कार्य-कारणावस्था-द्वयान्वयस् त्व् आत्मनः कर्म-रूपाविद्या-वेष्टन-कृतः, न स्वरूपतः;  
@@ -333,6 +366,17 @@ The self's conditions as effect and cause have arisen on account of veiling by A
 भूतज्ञानदिंद कंगॊळिसुवनागुवदरिंद आग ब्रह्मशब्ददिंद वाच्यनागुवनु ऎंबुदु तात्परवु. कॆलवरु इल्लि जेयं ऎंबुदु परमात्मपरवॆंदु अर्थमाडिरुत्तारॆ. एकॆंदरॆ 'नारायणं महाजेयं” ऎंदु इरुवदरिंद हागॆ अवर तात्सरवु. क्लीय वॆंदरॆ तिळियलु योग्यवादुदु, अदु यावुदॆंबुदन्नु प्रकरणद मूलक तिळियतक्कद्दागिरुत्तदॆ. ई अध्यायदल्लि हेळतक्क ज्ञानवु “क्षेत्र क्षेत्रज्ञयो र्ज्ञानम्” ऎंदु व्यक्तवागि हेळल्पट्टिरुवदरिंद अंतह क्षेत्रदल्लिरुव क्षेत्रज्ञ नाद बद्ध जीवन विषयवाद ज्ञानवु. बद्ध दॆशॆयल्लि ई जीवात्मनिगॆ सत् मत्तु असच्छब्दगळिंद प्रयोगवुंटॆंदू, मुक्तनागि परिशुद्धनादाग ई ऎरडु शब्द गळिंद व्यवहरिसल्पडुवदिल्लवॆंदू मुक्तदॆशॆय वैलक्षण्यवन्नु हेळुव प्रकरणवु, ई १३नॆय अध्यायदल्लि बोधितवादुदु, क्षेत्र, मत्तु क्षेत्रज्ञर विषयवे ऎंबुदु अध्यायारंभ श्लोकगळि॰द एर्पडुवदू अल्लदॆ अध्यायांत्यदल्लि, निगमन श्लोकदिंदलू गॊत्तागुत्तदॆ.
 
 क्षेत्र क्षेत्रज्ञयो रेव मन्तरं ज्ञानचक्षुषा । भूतप्रकृति मोक्षंच ये विदु र्याते परम् ऎंबल्लि भूत प्रकृति मोक्षंच ऎंब प्रयोगवु अर्थवादरॆ ई श्लोकवू अर्थवागुत्तदॆ. हागॆये इवुगळे हेळल्पट्टवॆंबुवदु अध्याय मध्यदल्ल ग्रहिसबहुदु, अल्लि “प्रकृति॰ पुरुषंचैव विद्द नादी उभावसि” (१९) ऎंदु क्षेत्रक्षेत्रज्ञरे हेळल्पट्टिरुवदु, इदरिंद हिंदिन शोकवाद “इति क्षेत्रं तथाज्ञानं जेयं चोक्तं समासतः” ऎंबल्लि क्षेत्रं ऎंदु ऒंदन्नु हेळि, जोयं ऎंदु इन्नॊ॰दन्नु हेळिरुवदरिंद अदक्कॆ क्षेत्रज्ञ नॆंदे अर्थ माडि जीवात्मने हेळल्पट्टनॆंदु भाविसतक्कद्दु, आदुदरिंद इल्लि जेय शब्ददिंद जीवात्मने हेळल्पट्टिरुवदरिंद परमात्मनु हेळल्पट्टनॆंब भ्रमॆयु कूडदु. ॥१२॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+things in a subtle state, incapable of being differentiated by names and forms; hence the nature of the body and of the individual self in the causal state can also be denoted by the word, 'non-existent' But, this state of the individual self is brought about by karma Thus the essential nature (of the self) in its purity cannot be indicated by the words, 'existent' and 'non-existent
+
+**Notes:**  
+659 Sri Sankara and Sri Madhya take the jucyam to be the Supreme Brahman 600 inadimatparambrahma in the second line of the verse is split by Sri Sankara asanidimat' and param brahma, and by Sri Rāmānuja as 'anadı' and matparam brahma' Sri Sankara also notices the latter way of splitting up Apparently, it was adopted by some school of Bhedbheda thinkers For, according to Sri Sankara, they interpreted "that which is without begin ning and of which I am the Supreme Energy named Vasudeva" ile points out the inconsistency in these thinkers, who denied attributes to the Brahman, postulating a supreme energy for Him Sri Ramanuja construcs and and malparam without involving himself in such a contradiction because, in his view, the Brahman is full of every kind of auspicious attributes Sri Madhva prefers anddimat and parani brahma, rendering analimat as being devoid of a body which is a thing having a beginning'.  
+661. Sri Sankara understands by this that the Supreme Brahman is beyond the range of all affirmative and negative propositions  
+662 The terms, 'existent' and 'non-existent, are used with reference to the Brahman in the conditions of effect and cause, mediately through the selves and matter which suffer these conditions. So they may be used of the selves also But as these are brought about in the solves through karma and do not appertain to their essential nature the two terms should not properly be used of them (T C.)  
+663. T. C refers to an unacceptable view to the effect that this verse teaches the association of the Lord, who is the Self of the universe, with the hands and other organs taken up by the selves through barma and those taken up by Himself out of His own free will.
 </details>
 </details>
 </details>

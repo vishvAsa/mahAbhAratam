@@ -127,6 +127,24 @@ Because the gods such as Indra and others also unite into Paramatman during प�
 
 गळिगॆ भोक्ता ऎंदु हिंदॆ “भोक्तारं यज्ञतपसां” ऎंब (गी ५ २९) श्लोक दल्लू उपपादितवु ; मत्तु ताने फलप्रदाता ऎंबुदू सह हिंदॆ “लभते च ततः कार्मा मदैव विहिर्ता हि र्ता” ऎंब (गी, ७. २२) श्लोकदल्लू उप पादितवु. इल्लि प्रभुशब्दवु समर्थनु ऎंबर्थदल्लि उपयोगिसिरुवदरिंद फल वन्नुंटुमाडुवदरल्लि समर्थनु. आतन सत्य संकल्पतॆय माहात्म, अंथा ऎंब भाववु. इंद्रादिगळन्नु कुरितु काव्य फलार्थियु यज्ञगळन्नु अनुष्ठ सिदरू फल कॊडुववनु परम पुरुषने ; एकॆंदरॆ इंद्रादिगळ स्वंत स्वत्तागि यावुवू इल्लवु, सर्ववू सर्वॆश्वरन विभूतियादुदरिंद सर्वॆश्वरने कॊडु नवनु, ऎंदु हेळिदंतायितु. आगलि यज्ञादिगळु नडॆयुवदरिंदल्लवे फलवु? कृषियिंदल्लवे धान्य प्राप्तियु ? हीगिरुवाग यज्ञादिगळे फलप्रदवल्लवो ? ऒंदुवेळॆ यज्ञवु भूतकालदल्लि नडॆदु ऒडने फलविल्लदिद्दरू अपूर्व अथवा अदृष्टवॆंबुदुंटागि फलप्राप्तियल्लवो ? ऎंदरॆ फलवत उपपत्तॆ ऎंब ब्रह्मसूत्रदल्लि ई अचेतनगळाद यज्ञगळिंद याव फलवू दॊरॆयलारदु. अपूर्वकल्पनॆयु अनावश्यकवु, फलवन्नु कॊडुववनु सकल कराराध्यनाद भगवंतने ऎंदु तिळियुवदु,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 Indeed, I am the enjoyer and (am) also the lord, in fact, of ali sacrifices But they do not recognise Me, (as I am) in reality, and therefore they slip down
+
+"And also the lord in fact " The meaning is that I alone am the giver of fruits everywhere (in respect of all sacrifices)
+
+Ho (Sri Krsna Low) proceeds to say "What a great wonder is this, that, of those engaged in one and the same ritual, by reason merely of difference in intention, some become entitled to very trifling fruits and are liable to slip down, while others become entitled to the fruit in the form of the attainment of the Supreme Person, which is bliss of limitless excellence
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, even those devoted to other gods worship Me alone, though in a wrong way.
+
+I am the only Lord, the giver of rewards according to circumstances.
+
+The Lord exclaims how strange and wonderful it is that while the same efforts beget small rewards due to the 'difference in intention' while others get the reward of the attainment of the Supreme Person - 'unalloyed, limitless and incomparable' (24).
+</details>
 </details>
 </details>
 

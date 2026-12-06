@@ -106,6 +106,22 @@ Bhashyakarar makes a wonderful statement here as – छेद्यादिव
 
 भाष्यार्थवु :- छेदनादि कम्मगळिगॆ अर्हवागि प्रत्यक्षदल्लि इंद्रियगळ मूलक तिळियुव वस्तुगळ हागॆ आत्मावन्नु तिळियलु साध्यविल्लवादुदरिंद आतनु व्यक्तनल्लवु, अव्यक्तनॆंदु हेळि आ कारणदिंद प्रत्यक्ष प्रमाणदिंद गोचर वाद आ छेद्यादि योग्यवस्तुगळिगिंतलू विलक्षणनु ऎंदु हेळुत्तारॆ. वेदनादि योग्यानि वस्तनि - छेदनादिगळिगॆ योग्यगळाद वस्तुगळु, हैत प्रमाति – याव प्रमाणगळिंद, व्यज्य व्यक्तपडुत्तवॆयो, तै-आ प्रत्यक्ष प्रमाणगळिंद, अयमात्मा ई आत्मनु, नव्यज्यते व्यक्तपडुवदिल्लवु; इति-आ कारणदिंद, अव्यक्त- ई आत्मनु अव्यक्तनॆंदु हेळिसिकॊळ्ळुवनु; ऎंदरॆ नम्म इंद्रियगळमूलक ग्राह्य नल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+25 This (self) is said to be non-manifest, inconceivable, and immo- difiable Hence after knowing it to be such, it does not become you to feel
+
+sorry
+
+This self is not made manifest by those means of knowledge by which material objects, capable of being cut and undergoing similar operations, are made manifest hence it is non-manifest And it is inconceivable, being different in kind from what is capable of under- going cutting and similar operations As it is different in land from all material objects, it cannot be thought of as possessing the essential quality of any of them Hence it is immodifiable, absolutely incapable of modifications 53
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The self is said to be unmanifest (invisible), inconceivable, and immutable (unchanging). Therefore knowing It thus, it does not befit you to grieve.
+
+The self is not coming within the scope of Pramaanas (means of knowledge) like those objects which can be cracked etc 'are made manifest'; it is unmanifest (avyaktha) being different from such objects ; it is inconceivable since it is different from all objects - it is unchanging, does not allow itself for modifications.
+</details>
 </details>
 
 
@@ -227,6 +243,16 @@ So knowing this self to be possessed of the above mentioned alities, it does not
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अंतह याव छेद्य स्वभावगळ मूलकवागियू इंतवनॆंदु चिंतिसलनर्हनादुदरिंद अचिंत्य नॆंदु हेळिसिकॊळ्ळुवनु, अतश्चानिकारः - आ कारणदिंदले हिंदॆयू मुंदक्कू कूड, अविकारनु ऎंदरॆ, विकारानु - याव विकारगळिगू अनर्हनु, विकार शून्यनु, तस्मात् - आ कारणगळिंद, उक्त लक्षणमेन मात्मानं - मेलॆ हेळिद लक्षणगळन्नुळ्ळवनॆंदु ई आत्मनन्नु, विदित्वा - शास्त्र मुखदिंदलू, नन्न उपदेश दिंदलू तिळिदवनागि, तत्ते - अदक्कागि, ऎंदरॆ आत्मन विषयदल्लि, नानुशो चितु मल्लसि - नीनु शोकिसलु योग्यनल्लवु. ॥ २५ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, after knowing this self to be possessed of the above- mentioned attributes, it does not become you to feel sorry for its sake
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus knowing this self to have those qualities, it does not befit you to lament for Its sake (25).
 </details>
 </details>
 </details>

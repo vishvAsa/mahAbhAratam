@@ -67,6 +67,26 @@ Some others perform homa with the activities or functions of senses and prana in
 
 भाष्यार्थवु :- हिंदिन श्लोकदल्लि “इन्नियेभ्यः परार्था” ऎंब श्रुत्यर्थद रूपदल्लि नियमनवु हेळल्पट्टितु. ई श्लोकदल्लि “ अर्थभ्यश्च परं मनः” ऎंब श्रुत्यर्थवन्नु उपसादिसुव कर्मयोगनिष्ठॆ यु हेळल्पडुत्तदॆ. “आत्मसंयम योगाग” ऎंबल्लिरुव आत्म शब्दवु मनस्सन्नु बोधिसुत्तदॆ. सर्वाणि इंद्रिय कर्माणि - समस्त इंद्रिय कर्मगळन्नू, प्राण कर्माणि च - प्राणवायु निन चेष्टितगळन्नू कूड, जुहूति - होममाडुत्तारॆ इदर तात्पर्यवे नॆंबुदन्नु तिळिसुत्तारॆ.-मनसः - मनस्सिगॆ, इंद्रिय प्राण कर प्रवणता निवारणे - इंद्रियगळिगू मत्तु प्राणक्कू अवुगळ कर्मगळल्लि आकॆयन्नु तप्पि सुवदरल्लि, प्रयतन्ने इत्यर्थ - प्रयत्नपडुत्तारॆंब तात्पर्यवु ॥२६॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 Others offer as oblation all the activities of the senses and the activity of the vital breaths into the fire of the yoga of the restraint of the mind, which is kindled by knowledge
+
+Others offer as oblations all the activities of the senses and the activities of the vital breaths (pranas) into the fire of the yoga of the
+
+restramt of the mind which is kindled by knowledge
+
+The meaning
+
+18 that they strive to prevent the mind from getting addicted to the activities of the senses and the vital breeths 201
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Others sacrifice all the functions of their senses and the activity of the vital breaths as oblations into the fire of the Yoga of restraint of the mind kindled by knowledge.
+
+Yet others sacrifice all functions of the senses and of the vital breath in the fire of Yoga, Yogaagni, of restraint of the mind sparked by knowledge - prevent the mind from attaching itself to the functions of senses and vital breaths (27).
+</details>
 </details>
 
 मनसा इन्द्रिय-प्राणानां कर्म-प्रवणता-निवारणे प्रयतन्त इत्य् अर्थः।
@@ -104,6 +124,14 @@ Gods, Prajapati said ‘द’ and they said they understood. He asks them what 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अन्ने - इन्नु कॆलवु कर्मयोगिगळु, ज्ञानदीपिते - ज्ञानदिंद प्रकाशिसल्पट्ट मनस्संयम योगा - मनस्सन्नु निग्रहिसुवदे ऒंदु योगवु, तद्रूप वाद अग्नियल्लि (अग्नियु आज्यदिंद हेगॆ प्रकाशिसुत्तदॆयो हागॆ मनस्स॰यम वॆंबग्नियु मेलॆ हेळिद ऎरडु विध ज्ञानाकारतॆयिंदलू प्रकाशवन्नु हॊंदिरु वदु ऎंब भाववु.) इल्लि इंद्रिय कर्मगळॆंदु हेळल्पट्टिरुवदु दर्शन, स्पर्शन, मॊदलादवू, भाषण दान मॊदलादवुगळू प्राण कर्मगळु-उस नि निश्वा सगळू, आहार सेवनादिगळु मॊदलादवु ; इवु प्राणेंद्रियगळ संवाददल्लि तोरिबरुव हागॆ इंद्रियव्यापारगळिगू हेतु भूतवादवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+201 Here the kindling knowledge" 18 meditation on the true nature of the self (TC) In this stanza, the reference is to control of the mind, which may retain a longing for the pleasures of the senses even when one is trying to get over them Cf III 42  
+202 The penance of kichra involves regulated fasting Candrayana requires a gradual diminution of food during the waning moon and similarly gradual increase in food during the waxing moon  
+203 According to G S (23), karma yoga includes resorting to austerities, sacred waters, gifts and sacrifices
 </details>
 </details>
 </details>

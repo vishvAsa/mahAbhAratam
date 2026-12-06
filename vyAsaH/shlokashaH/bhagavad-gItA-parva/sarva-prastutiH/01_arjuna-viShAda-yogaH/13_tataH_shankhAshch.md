@@ -70,6 +70,18 @@ Then, many Sankha-s, trumpets, kettle-drums, tabors and blow-horns were sounded,
 
 मूलक्कॆ अर्थवु -ततः - आ दुद्योधनन सेनॆयल्लि शंख भेरी घोष गळुंटाद नंतर, श्वेतैर्हयॆ 8- बिळि कुदुरॆगळिंद, युक्त - कट्टिरुव, महति सैंदने - महा प्रख्यातियन्नु हॊंदिद रथदल्लि, स्थित् - बिजमाडिरुव, माध वः - लक्ष्मीपतियाद श्री कृष्णनू, पांडवशैव - पांडुविन पुत्रनाद अर्जु ननू सह, दिव्यवाद शंखगळन्नु, प्रदक्ष्मतुः-ऊदिदरु. हृषीकेशः - समस्तर
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Then suddenly conches, kettle drums, bugles, tabors and blow-horns blared forth and the combined sound was tumultous.
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

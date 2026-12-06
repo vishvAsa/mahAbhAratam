@@ -125,6 +125,20 @@ Sloka
 एवं सत्व समाविष्टो मेधावी यथावस्थित तत्वज्ञान स्तत एव भिन्न संशयः, कण्मणि सण्ण फल करत्व त्यागी नष्ट कुशलं कर, कुशले च करणि नानुष ते ; अकुशलं कानिष्ट फलं, कुशलंच क स्मरूपस्वर्ग पुत्र पान्नाद्यादि फलम् ; सत्व र्स्म कण्मणि ममता रहितत्वात्, त्यक्त ब्रह्मव्यतिरिक्त सत्व फलात् त्यक्त काळ्मॆ, तयोः क्रियमाणयोः प्रीतिद्वेष् नकरोति; इरुत्तानॆंदु ई श्लोकदल्लि हेळल्पडुत्तदॆंदु श्री निगमांत देशिकरवरु अव
 * तारिकॆयन्नु दयपालिसिरुत्तारॆ. इदरिंद हिंदॆ हेळिद त्यागवु सात्विकवल वॆंबुदु समर्थिसल्पडुत्तदॆ. एवं-हिंदॆ हेळिद प्रकार, सत्वसमाविष्टः सत्वगुणाभिवृद्धियुक्तनु, आदुदरिंदले मेधावि ऎंदरॆ यथावस्थित तत्व ज्ञानः-यथार्थवाद तत्वज्ञानवुळ्ळवनु. आचाररु उपदेशिसिद यथार्थ ज्ञानवन्नु ज्ञापकदल्लि धरिसिरुववनु, मुख्यवागि जीवात्म परमात्म स्वरूप गळ यथार्थ ज्ञानवुळ्ळवनु, तत एनआ कारणदिंदले, भिन्न संशयः-कत्तरिसि होद सत्व संशयवुळ्ळवनु, भ्रांतिगळॊंदू इल्लदवनु, देहात्म भ्रमॆ, स्वतं तात्म भ्रमॆ, जीवात्म परमात्मक्कॆ भ्रमादिगळॆल्लदवनु, करणि सङ्ग फल कत्व त्यागी-इदु मूलद त्यागी ऎंब शब्ददल्लि अडगिरुव अर्थवु, करदल्लि सण्णवन्नू ऎंदरॆ ममतॆयन्नू, कत्ववन्नू फलवन्नू हीगॆ मूरन्नू त्यागमाडिदवनु, तनगॆ विहितवाद कल्मवन्नु परम पुरुषाराधनॆ रूपवॆंदु आतनल्लि समर्पिसिद मॊक्षार्थियु, निद्वेष्ट कुशलं करकुशलवाद कर वन्नु द्वेषिसुवुदिल्लवु. कुशलेचकरणि-कुशलवाद करदल्लि, नानु षते- संबंधवन्नु ऎंदरॆ ममतॆयन्नु इडुवुदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 One who has renounced, being imbued with the saliva, having wiadom and with doubts cut off, neither hates mauspicious works, nor becomes attached to those that are auspicious
+
+One who is thus imbued with the sattva, who has wisdom that is. has knowledge of the ultimate reality as it really is, who, because of this, indeed, has his doubts cut off, and who has given up attachment to works and (their) fruits (such a person) neit her hates inauspicious works, nor becomes attached to auspicious works Inauspicious works are productive of undesirable results and auspicious works have for their fruits desirable fruits in the form of Starga, sons, cows, food etc
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** One who has abandoned, who is saturated with satthva, being wise with doubts cleared away such an one neither hates disagreeable acts nor clings to agrecable ones.
+
+He alone renounces attachment to and fruits of work who, filled with satthva, has the knowledge of reality 'as it is' shredding all he neither works producing harmful effects nor those the doubts
+</details>
 </details>
 
 अकुशलं कर्म अनिष्ट-फलम्;  
@@ -193,6 +207,18 @@ On account of his renouncing all results other than the Brahman and on account o
 
 सर्त्व करणि- समस्त करदल्लि ममतारहितत्वात्-ममतॆयु आ त्यागिगॆ इल्लदिरुवद रिंदलू, त्यक्त ब्रह्म व्यतिरिक्त स फलत्वा त्-बिडल्पट्ट परब्रह्मप्राप्तियल्लदॆ मिक्क समस्त फलगळन्नू हॊंदिरुवदरिंदलू, त्यक्त कर त्याच्च-करत्ववन्नू त्यागमाडिरुवदरिंद (इवॆल्ला हिंदॆ ९नॆय श्लोकदल्लि हेळल्पट्टवु) तयोः- ई ऎरडु विधवाद अकुशल कुशल करगळु, क्रियमाणयो माडल्पट्टरू कूड, प्रीतिद्वेष नकरोति-अवुगळल्लि द्वेषवन्नू प्रीतियन्नू माडुवदिल्लवु. करवु माडल्पट्टरेने उद्वेग संतोषगळिगॆ कारणवागि द्वेषसण्ण बुद्दिगळ न्नुंटुमाडबेकाद प्रयुक्त, तयोः क्रियमाणयो ऎंब व्याख्यानवु,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In respect of these two (types of works) which are being performed he entertains neither love nor hatred, because of his being free of the sense of possession 86 because of his having given up all fruits other than the Brahman and because of his having given up the sense of agency
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+leading to worldly prosperity.
+
+Renouncing all desirable / undesirable results, excepting Brahman, he displays no love or hatred for the said works.
+</details>
 </details>
 
 अनिष्ट-फलं पापं कर्म अत्र प्रामादिकम् अभिप्रेतम्;
@@ -241,6 +267,18 @@ sune.no]
 
 हागॆ वागि काव्य करवॆंदर्थ माडि स्वर्ग पुत्र पश्वन्नादिगळॆंदु अर्थमाडि अवु गळल्लि त्यागिगॆ सण्ण विल्लवॆंदु हेळुवदेनो न्यायवु. ऒप्पतक्कद्दॆ ; आदरॆ अकुशलवु प्रामादिक पापकरवॆंदर्थमाडि, अवुगळन्नु नद्वेष्टि ऎंबुदु हेगॆ समंजसवु ? अवुगळल्लि फलसङ्ग विल्लदिद्दरू, अदु विरुद्ध फलवन्नु कॊडदे इरलारदु ; पापकृत्पापमश्नुते ऎंब महर्षिय वाक्यवू उंटु. पापफलविल्लदिद्दरॆ पापवन्नु माडदे इरुवदक्कॆ याव तडॆयू इरुवदिल्लवु ; नरकादि फलगळन्नु कॊडुव पापकरवन्नू द्वेषिसुवदिल्लवॆंदु हेळुवदु हेगॆ समसवु ? इंतह आक्षेपगळिगॆ अवकाशविल्लदे इरुवदक्कागि प्रामादिक मभिप्रेतव ऎंदु व्याख्यान माडिरुत्तारॆ. कॆलवर अभिप्रायद प्रकार प्रपन्ननिगॆ बुद्दि पूराघद लेपवू इरुवदिल्लवु. हीगिरुवाग प्रामादिक मात्रवे ऎंदु हेगॆ अर्थमाडुत्तीरि ऎंब आक्षेपद समाधानक्कागि “ नावि रतोदुरितात् ” ऎंब श्रुतिवाक्यवु उपात्तव.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Here sinful works that lead to undesirable results, are regarded as arising through madvertence 857 For it has been revealed in the scriptures that failure to turn away from evil conduct is opposed to the birth of knowledge But one who has not ceased from evil conduct, is not tranquilled, is not di tracted, is not content in mind also, will not attain Him by knowledge" (Kath Up 11 24) Therefore, the renunciation which 18 in accordance with the sustras is the giving up of the sense of agency, attachment and fruits in regard to the works and not the giving up of the works themselves
+
+He (Sri Krana) speaks about this
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Kathopanishad (1.2.23) states: One who has not distanced himself from bad conduct, is not tranquil / composed / peaceful mentally, cannot get Him by knowledge (prajnaana).
+</details>
 </details>
 
 अतः कर्मणि कर्तृत्व-सङ्ग-फलानां त्यागः शास्त्रीयस् त्यागः, न कर्म-स्वरूप-त्यागः।  
@@ -271,6 +309,19 @@ In this sloka, for one who does renunciation as per shastra having his roots in 
 हीगॆ त्यागिगॆ कल्मगळन्नु माडलु तॊंदरॆ इल्लदॆयू भयविल्लदॆयू इरुवदरिंद, आतनु सत्व करगळन्नू कत्व ममताफल त्यागगळॊंदिगॆ नडॆसुवदरिंद संपूर्णवागि करवन्नु त्यजिसलु कारणवे इल्लदुदरिंद करत्यागवॆंदरॆ, करगळन्नु श्रद्धया अनुष्टिसि बिट्टु, मेलॆ हेळिद मूरर त्यागवन्नु माडि, परमपुरुषाराधनॆयॆंदु भाविसि, आतनल्ले आ माडिद करगळन्नॆल्ला समर्पिसतक्कद्दॆंदु निगमनमाडि
 
 हेळिदरु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+855 A chain of causes and effects is suggested in the order in which the descriptive epithets in the verse are explained in the commentary (T()  
+856 TC explains that this moans he considers these works as if they were performed by others for themselves  
+857 The sativa-samiva comes to perform aku-dlam karma only through inadvertence According to Sri Sankara, kamyn karma is inauspicious and nitya-karma auspicious
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+As per shaastras, therefore, abandonment (Thyaaga) fruits of actions, and not total abandonment of actions as such (10).
 </details>
 </details>
 </details>

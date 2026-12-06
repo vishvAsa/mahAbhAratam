@@ -95,6 +95,22 @@ What was told earlier that one who has very bad conduct but is involved in the w
 
 याव फलदल्लि मनस्सिल्लदॆ, स्वयं प्रयोजनवाद नन्नन्नु हॊंदुव उपायानुष्ठानदिंद, विधूतपापत दैव - कॊडहल्पट्ट पापगळु णदरि॰द ऎ॰दरॆ नष्टगळाद पापगळुळ्ळोण दरि॰द, समूलोन्मूलित रजस्तमोगुणः - संपूर्णवागि रजस्तमोगुण गळिंदुंटागुव हावळियन्नु मूलोत्पाटन माडिदवनागिरुववनु, चॆत्र॰ - बहु बेगनॆ ऎंदरॆ उपायानुष्ठानवन्नारंभिसिद स्वल्प कालदल्ले, धरात्मा भवति - उपासनदल्ले दृढचित्रवन्नु ळ्ळवनागुवनु ; ऎंदरॆ क्षिप्रमेव विरोधि रहित सपरिकर मदजनैकमना भवति - बेगनॆ पापगळ संबंधविल्लद परिकर गळि॰द कूडिद उपासनद मूलकवागलि अथव भरन्यासद मूलकवागलि नन्नन्नु आश्रयिसुवदरल्लि मनस्सुळ्ळवनागुवनु ; इल्लि धरात्मा ऎंबल्लि धर्म शब्दवु उपायानुष्ठानरूप उपासनवन्नागलि भरन्यासवन्नागलि, आत्मा ऎंब शब्दवु मनस्सन्नु, बोधिसुत्तवॆ ऎंब तात्पर्यवु. आदुदरिंद यावसु धरात्मा आगुत्तानॆ ऎंदरॆ, हिंदिन श्लोकदल्लि सुदुराचारनागिद्दरू सत्यवसित बुद्दि युळ्ळवनागि अनन्य भाक्कागि यावनु परमात्मनन्ने मनस्सिनिंद सदा भजिसु तानो अवनु ऎंबुदे क पदवु, “अनन्य भाक्” ऎंदु २० नॆय श्लोकदल्लि हेळल्पट्टवनु इल्लि उद्देशवु ऎंबुदु व्यक्तवु. आतनू साधु रेव ऎंदु हेळिदरु. अदन्ने ई श्लोकदल्लि उपपादिसुत्तारॆ एवं रूप भजन मेव हि - ई विधवाद भजनवेयल्लवे हिंदॆ ई अध्यायद मूरनॆय श्लोकदल्लि धर स्यास्य परंतप ऎंदु इत्यु क्रमे - ऎंदु अध्यायद उपक्रमदल्लि, धम्मशबो दितं - धरवॆंब शब्ददिंद उपायानुष्ठानवु हेळल्पट्टितु. हीगॆ प्र॰ भवति धरात्मा ऎंबुदरिंद हिंदिन दुराचार संततियॆल्ला कळॆयितु, उपासनद लेनो आसक्तियुंटायितॆंदेनो भाविसोण ; आदरॆ दुराचारदल्ले इदु वरॆगू सक्तवाद मनस्सु. अदर वासनॆयिंद हेगॆ बिडुगडॆयन्नु हॊंदि मुंदक्कॆ प्रतिबंधकविल्लदॆ इद्दीतु ? ऎंब शंकॆगॆ समाधानवन्नु हेळुत्तारॆ. आ दुराचार वासनॆय तंटॆयु संपूर्णवागि कळॆदु होगुत्तदॆंदु मुंदिन वाक्यदिंद हेळल्पडुत्तदॆ. ऒळ्ळॆ आचारद महिमॆयु एनॆंदरॆ हिंदॆ माडिद पापगळु उपासनानुष्ठानक्कॆ प्रतिबंधकगळागि परिणमिसदे होगोणवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+31 Soon he becomes one whose mind 18 devoted to the dharma (of worship) and attains to enduring peace 0 Arjuna (Kaunteya), give the assurance (on My behalf) that My devotee 18 never ruined
+
+He soon becomes one whose mind is devoted to the dharma (of worship), the qualities of rajas and tamas in him being completely pulled up from the roots by his having shaken off all sins through the worship of Myself without any ulterior object, brought about by My being dear to him That is, soon indeed he becomes one whose mund 18 exclusively concerned with My worship with all its auxiliaries and with all hindrances removed For it is worship of this kind which was indicated by the word, ' dharma', at the begining (of this chapter) in the statement, "in this dharma, O Arjuna (Parantapa)" (IX 3) He attams enduring peace that 18, he attains to permanent abstinence from conduct opposed to the attainment of Myself (a stato of absti- nence) from which there will be no backsliding
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Very soon he becomes righteous and attains everlasting peace. O son of Kunti declare it for sure that My never
+
+to
+
+My being very dear to him and worshipping Me without any hidden motive, and with Rajas and Tamas getting eradicated, he
+</details>
 </details>
 
 एवं-रूप-भजनम् एव हि  
@@ -232,6 +248,16 @@ One who has bkahti very soon becomes धर्मात्मा – dharma is �
 (१) उपरिचरवसुविन वृत्तांतवु-इंद्रनु भूमिगॆ बंदु यज्ञ माड लुपक्रमिसिदाग बृहस्पतियु अदक्कॆ बेकाद पिष्टवन्नु पशुमाडुवदक्कागि तॆगॆदु कॊंडु बन्नि ऎंदु आज्ञापिसिदनु. अदन्नु केळि देवतॆगळु पिष्ट पशु कूडदॆंदू, साक्षात् पशुवाद मेकॆयन्ने तरतक्कद्दॆंदु हेळिदरु. अदक्कॆ ऋषिगळॆल्लरू सेरि
 
 इदु कृतयुगवागिरुवाग हेगॆ प्रत्यक्ष पशुवधॆयु ? इदु श्रुतिविरुद्धवादुदु, आदुदरि॰द अजवॆंदु करॆयल्पडुव बीजगळ हिट्टिनिंद माडिद पशुवन्ने तरतक्क द्दॆंदु हेळिदरु. हीगॆ विवादवु नडॆयुत्तिरुवाग उपरिचरवसुवॆंब राजनु अल्लिगॆ बरलु ; आग अवरिब्बरू नम्मगळ संशयवन्नु परिहरिसतक्कद्दॆंदु राजनन्नु प्रार्थिसलु ; ईतनू देवतॆयादुदरिंद देवतॆगळ पक्षवन्नु हिडिदु तीर्पन्नु कॊट्टिदुदरिंद ऋषिगळिंद शपिसल्पट्टु भूमियन्नु भेदिसिकॊंडु ऒंदु विवर दल्लि बिद्दनु. आग देवतॆगळु तम्म पक्षवागि हेळिदुदक्कॆ आ राजनिगॆ ई दुरवस्थॆ ब॰ते ऎंदु परितापगॊंडवरागि निनगॆ शीघ्रशाप विमोचनॆयागलि ऎंदु वर नन्नित्तु हॊरटु होदरु. ई वरबलदिंद वसुवु श्रीमन्नारायणन मुख दिंद बंद विश्वक्केनमंत्रवन्नु जपिसि, पूजिसिदनु. इदक्कॆ श्रीमन्नारायणनु प्रीतनागि वैनतेयरन्नन्नु, करॆदु, नीनु होगि ब्राह्मणरिंद शापग्रस्थनागि बिद्दि रुव उपरिचरवसुवन्नु विमानदल्लि कूरिसि ब्रह्मलोकवन्नु हॊंदिसुवदॆंदु हेळलु, हागॆये गरुत्मंतनु स्वामिय आज्ञॆयन्नु नॆरवेरिसिदनु. ई इतिहास वन्नु भीष्मरु युधिष्ठिरनिगॆ उपदेशिसिरुत्तारॆ. आ राजनु “धात्मा संशित व्रतः” ऎंदु हेळिरुवहागॆ नारायण भक्तनु ; शापदिंद मनुष्यलोकदिंद बंदिद्दनु. पुनः सत्येश्वरन कृपॆयिंद ब्रह्मलोक प्राप्तियुंटायितु. (२) प्रह्लाद वृत्तांतवु. प्रह्लादनु महाभक्त शिखामणियु ; श्री पराशररु “ धात्मा सत्य शौचादि गुणाना माकरः परः । उपमान मशेषाणां साधूनां यस्सदाभवत् ” नित्य नैमित्ति कानुष्ठानगळिंद सेरिद उपासनदल्ले सक्तवाद मनस्सुळ्ळवनॆंदु सत्य शौचादि कल्याणगुणगळिगॆ आकारनॆंदू, आ कारण दिंद परम श्रेष्ठनॆंदू, इतर साधुगळिगॆल्ला दृष्टांतरूपदल्लिद्दानॆंदू हीगॆल्ला स्तुतिसिरुत्तारॆ. इंतवनु ऒंदु कालदल्लि सत्वश्वरनॊंदिगॆ ऎदुरिसि निंतु, अनंतर अदु तन्न तप्पॆंदु तिळिदवनागि ऎच्चॆत्तुकॊंडनॆंदु हेळल्पट्टिरुत्तदॆ. (३) पापिष्ठनाद क्षत्र बंधुवु, भगवन्नाम प्रभावदिंद मुंदिन जन्मदल्लि तन्न जातियन्नु स्मरिसिदवनागि तुंबा वैराग्यवन्नु हॊंदिदवनागि भगवंतनन्नु शरणुहॊंदि, मुक्तियन्नु हॊंदिदनु. ई वृत्तांतक्कॆ श्रीमद्रहस्यत्रयसारद गुरुपरंपरासारद ५० नॆय पुटवन्नु परांबरिसि. इल्लि शरणागतिय मूलक अनुग्रहवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+O Kaunteva (Arjuna), do you yourself give the assurance in this manner 463 One who has taken the first steps in devotion to Me, even though he is tangled with conduct which is opposed (thereto) 18 not ruined But, on the other hand, in virtue of the greatness of his devotion to Me, he destroys the entire host of hindrances Attaining a permanent state of freedom for hindrances, very soon he becomes a man whose devotion is full and perfect
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+" becomes righteous very soon, his mind gets tuned to My worship with no hindrance in the path. The term Dharma in 9.3 (Ashraddhaanam purusha dharmasyaasya .) refers to this type of worship. He reaches an eternal state from which there is no return to samsaara. Arjuna you may assert positively that one who has begun doing bhakti to Me will not perish despite being subject to some misconduct. The greatness of his Bhakti to Me will destroy totally all that is opposed to it and he will shortly be filled with perfect Bhakti (31).
 </details>
 </details>
 </details>

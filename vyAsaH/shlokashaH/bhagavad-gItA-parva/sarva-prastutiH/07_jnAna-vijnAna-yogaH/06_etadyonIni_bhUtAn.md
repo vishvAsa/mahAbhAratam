@@ -52,6 +52,11 @@ title = "06 एतद्योनीनि भूतानि"
 
 मूलक अधीनगळागि, शेषगळागि, नियाम्यगळागिवॆ ऎंदू, आ कारणदिंद ताने सर्वकारणनॆंदू, इवॆल्ला कार्यवॆंदू, ई श्लोकदल्लि हेळुत्तारॆ. सर्वाणि भूतानि-समस्त भूतगळू, ई लोकद मत्तु इदर हागॆ इरुव स्वर्गादि इतर लोकगळ समस्त भूतगळू, एतद्योनीनि-ई चिद चित्रगळन्ने कारणवागिवु इवु ; इवुगळ संश्लेषयुळ्ळवे समस्तगळू ऎंदु हेळल्पट्टितु, इति-हीगॆंबु दागि, उपधारय-तिळि, इवॆरडू हिंदॆये, मे-नन्न, संबंधवाद ऎरडु प्रकृति ऎंदु हेळिरुवदरिंद तानु इवॆरडक्कू अंतरात्मा ऎंदू, शेषि ऎंदू, नियामकनॆंदू हेळिदंतायितु. आ कारणदिंद ई लीला विभूतिय सृष्टि, स्थिति, लयादिगळिगॆ तानु कारणनॆंदु उत्तरार्धदिंद तिळिसुत्तारॆ. तथा ऎंदरॆ तथासति-हागादुदरिंदले, ऎंदरॆ ई ऎरडु प्रकृतिगळू नन्नवागि, ननगॆ अधीन गळागि, जगत्तिगॆल्ला कारणभूतगळागिरुवदरिंदले, ऎंबर्थवु ; अहं-नानु, कृतस्य जगतः-समस्त जगत्तिन, इदरिंद समस्त लीला विभूतियॆल्लवू हेळल्प ट्टितु, प्रभवः प्रलयः-सृष्टि लयगळिगू कारणनु ; इत्यु पधारय ऎंदु पूर्वार्धदल्लिरुवदन्नु, इल्लिगू अन्वयिसबहुदु, ऎंदु तिळि ऎंब भाववु, सृष्टि लयगळन्नु हेळिद नंतर अवुगळॊंदिगॆ स्थितियु इद्दे इरबेकादुदरिंद, स्थितियू हेळल्पट्टितॆंदु भाविसतक्कद्दु. इल्लि नित्यविभूतियु हेळल्पडलिल्लवो ऎंदरॆ इल्लवु, एकॆंदरॆ अदु नित्यविभूतियादुदरिंद सृष्टि, स्थिति, लयादिगळिगॆ सिक्किदु दल्लवु. आदरॆ आतनु अदक्कू कारणनल्लवॊ, ऎंदरॆ कारणने, अदक्कॆ लयामात्र विल्लवु, आदरॆ सादियादुदु सांतवागिरबेकल्लवॊ ? ऎंदरॆ सर्वॆश्वरन सङ्कल्ला नुसार नित्येच्छॆयिंद सिद्धवादवुगळु नित्यगळागुत्तवॆ. अनित्येच्छॆयिंद उत्पन्न वादवुगळु अनित्यगळागुत्तवॆंदु तिळियतक्कद्दु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** 'Arjuna, know that all beings have evolved from this two-fold nature of Mine Know for certain that I am both the origin and the dissolution for the entire Universe
+</details>
 </details>
 
 **एतच्**-चेतनाचेतन-समष्टि-रूप--मदीय-प्रकृति-द्वय-**योनीनि** ब्रह्मादि-स्तम्ब-पर्यन्तान्य् उच्चावच-भावेनावस्थितानि चिद्-अचिन्-मिश्राणि **सर्वाणि भूतानि** मदीयानीत्य् **उपधारय**, मदीय-प्रकृति-द्वय-योनीनि हि तानि मदीयान्य् एव।
@@ -84,6 +89,20 @@ title = "06 एतद्योनीनि भूतानि"
 भाष्यार्थवु:-मॊदलु सृष्टिगॆ पूर्वदल्लि समष्टि रूपदल्लिद्द प्रकृति पुरुष राद प्रकृतिद्वयद सम्मेळनदिंद “बहुस्यां प्रजायेय” ऎंदु श्रुतियु हेळुव हागॆ समस्त भूतगळू उत्पन्नवागुत्तवॆ ऎंदू, अदक्कॆ तन्न सच्चल्पवू आवश्यकवॆंदू, बोधिसुत्तारॆ. मॊदलु एतत् ऎंबुदरल्लि तोरुव अर्थवन्नु विवरिसुत्तारॆ एतत्-ई ऎंदरॆ चेतनाचेतगळ, समष्टि रूप-मूलरूपदल्लि रुव, मदीय नन्न संबंधवाद ऎंदरॆ नन्न शरीरवागि ननगॆ शेषवागियू, नियाम्य विभूतियागियू इरुव, प्रकृतिद्वयोनीनि-ई ऎरडु वस्तु गळन्ने कारणवागिवुळ्ळवु ऎंदरॆ अवुगळिंदुंटादवु, यावुवॆंदरॆ, सराणि भूतानि ; इदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ ब्रह्मादि स्तंब पर्याप्त-चतु
 
 ऎंबुदर अर्थवु, चित्तु अचित्तुगळ मिश्रगळाद, मदीयानि नन्न संबंधवाद ऎंदरॆ ननगॆ शेषभूतवागि, ननिगॆ शरीरवागि, नन्न नियाम्य वर्गक्कॆ सेरिदुदागि ऎंब भाववु - सर्वाणि भूतानि समस्त भूतगळू, इति- ऎंबुदागि, उपधारय-तिळि ; आदरॆ मूलदल्लि एतद्योनीनि भूतानि सर्वाणि ऎंदु इष्टे इरुवाग मदीयानि ऎंदु हेगॆ अर्थ माडिदिरि ऎंदाक्षेपिसुव रॆंदु भाविसि कारणवन्नु हेळुत्तारॆ. ऎरडु विध प्रकृतिगळू नन्न स्वत्तागि, “मे” ऎंदु हिंदॆ ऎरडु श्लोकगळल्लू हेळिरुवदरिंद, आ नन्न स्वत्तुगळिंदले नन्न सल्पदिंदले अवुगळ सम्मेळनदिंदुंटाद सर्वभूतगळू सह, मदीयानि नन्न वे नन्न विभूतिवर्गक्केनॆ सेरिदवु ऎंब भाववु. इदन्ने विशदीकरिसुत्तारॆ. तानि नदीय प्रकृतिद्वय योनीनिहि-आ समस्त भूतगळू, नन्नदाद, नन्न स्वत्ताद ऎरडु प्रकृतिगळाद चिदचित्तुगळन्ने कारणवागिवुळ्ळवु ; आदुदरिंद ऎंदरॆ आ ऎरडु द्रव्यगळिंदले ई समस्त भूतगळू नन्न सङ्कल्पदिंदुंटागिरु नवादुदरिंदले, मदीयान्यव-नन्न संबंधवादवुगळे ; आदरॆ प्रकृति शब्दवु अचित्तिगेनो न्यायवु. चित्तिगॆ प्रकृति ऎंब व्यवहारवु हेगॆ कूडुत्त द॰दा क्षेपिसिदरॆ, यद्यपि चित्तिन स्वरूपवु ज्ञानरूपवागि अमोघवादुदादरू, ई अचित्संबंधदिंद ज्ञानतिरोहितवागि, विचित्रवाद कर्मवन्नॆसगुत्ता, भोगा दिगळल्लि सक्तनागि, नानारूपगळन्नु हॊंदिरुव ईगिन रूपक्किंत सृष्टिगॆ पूर्व दशॆयल्लि अचित् पकृतिगॆ समवागिरुवदरिंद प्रकृति शब्ददिंदले परा प्रकृतियॆंदु हिंदॆ हेळल्पट्टनु. इवॆरडन्नू ऒट्टुगूडिसिये इल्लि मूलदल्लिरुव एतत् ऎंब शब्दवु तदनुगुणवागिये श्री यतिवर्यरिंद चेतनाचेतन समष्टि रूप मदीय प्रकृतिय योनीनि ऎंदु व्याख्यानमाडल्पट्टिरुत्तदॆ. मदीय वॆंबुदु हिंदिन मे ऎंब पदगळिंद तोरुवदू अल्लदॆ, श्रुतियू कूड, “यस्य पृथिवी शरीरं” “यस्या पश्यरीरं” “यस्य तेजश्रीरं” ऎंदू “यस्य आत्मा शरीरं” ऎंदू हेळिद हागॆये, “यस्य साणि भूतानि शरीरं” ऎंदु ऒट्टु कूडिसि हेळिरुवदरिंदलू, मदीयानि सर्वाणि भूतानि ऎंदू प्रयोगिसिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 Bear in mind that all beings have these for the source of ther barth I am the (place of) origin as well as the (place) of dissolution of the whole universe
+
+Bear in mind that all beings, who have as their source of birth these two prakrtis of Mine, having the combined forms of the in- telligent soul and non-intelligent matter, who range from Brahma (the four-faced creator) to a clump of grass, who exist in gradations of high and low, and in whom the intelligent soul and the non-intelligent matter are mixed together- (know them all) to be Mine Because they have the sources of birth in My two praktis, therefore, indeed they are Mine That being so, bear in mind that because the entire universe has its source of birth in the two prakrtia, because these two indeed have their source of birth in Me, and belong to Me, therefore I only am the (place of) origin of the entire universe, that I alone am the (place of) dissolution, and that I alone am its proprietor.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Right from Brahma down to a blade of grass all things have originated from the two Prakritis of Mine (comprising self and inanimate matter).
+
+No matter whether they are in superior or inferior form, owing to their origniation in My two forms of Prakriti, "They are Mine'.
 </details>
 </details>
 
@@ -119,6 +138,11 @@ E as the Master or Lord (शेषि) of all these.) of all these.
 रिंद नामरूपगळू, अत्यद्भुत प्रवृत्तिगळू तन्मूलकवागि अवरिगॆ, ब्रह्मरुद्रें द्रादिगळु मॊदलुगॊंडु क्रिमिकीटादिगळवरॆगू उच्चावचावस्थॆगळू, ऎल्ला आयाजंतुगळ प्रळय पूर्वदल्लि प्राप्तवागिद्द कर्मानुसार लभिसुवुवु ऎंब तात्पयवु.
 
 उत्तरार्धक्कॆ भाष्यवन्नु बरॆयुत्तारॆ तथा ऎंदरॆ तथासति ऎंबर्थवु, हागागलागि, अथवा आ ऎरडु प्रकृतियु नन्नदागि ननगॆ शेषभूतवागलागि, मत्तॆ अवॆरडू सेरिरुव समस्त भूतगळू ननगॆ शेषभूतवागलागि, कृत्स्य जगतः-समस्त जगत्तिगू, प्रकृतिद्वय योनितेन ई ऎरडु प्रकृतिगळाद चिद चित्तुगळ सम्मेळन रूपकारणविरुवदरिंद मत्तु तयोर्ध्वयोरपि-आ ऎरडाद चिदचित्र कृतिगळिगू कूड, मद्योनिन मदीयत्तेन च-नाने कारणवा गियू, अवुगळू नन्न स्वयागि नन्न नियाम्य वर्गक्कॆ सेरिदवुगळादुदरिं दले, कृष्ण स्य जगतः-समस्त लीला विभूतिगॆ सेरिद जगत्तुगळिगू, अहमेव प्रभव-नाने उत्पत्तिगॆ कारणनु, अहमेव प्रलयः-नाने लयक्कॆ कार णनू, अहमेव च शे-नाने अवुगळिगॆल्ला स्वामियु इति-ऎंबुदागि, उपधारय-तिळि, यावाग सृष्टिलयगळु हेळल्पट्टवो, स्थितिगू सह ताने कारणनॆंदु हेळुव कॆलसविल्लवॆंदु भाववु. इदु आहमेवच शेषी ऎंबु दरिंदलू व्यक्तपडुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The two Prakritis originate form Me and therefore I'am Myself the origin and dissolution of this Universe.
 </details>
 </details>
 
@@ -214,6 +238,26 @@ Now we agree that Paramatma is the creator, sustainer etc and also owns the two 
 बिडुव संदर्भवल्लदॆ परमात्मनॊंदिगॆ मात्र मॊदलिन हागॆये संश्लेषवन्नु बोधिसबेकागिरुवदरिंद लीयते ऎंबुदक्कॆ बदलागि एकी भवति ऎंदु प्रयोगिसल्पट्टिरुत्तदॆ. एकवल्लदॆ अनेकवादुदु एकवागिरुवहागॆ तोरिदरेने एकीभवति ऎंब प्रयोगवु. इदु वैयाकरणरिगॆ सम्मतवादुदु. (२) ई मुंदिन ऎरडु श्लोकगळु ब्रह्मपुराणदल्लू इवॆ. हे विप्र-ओ बाह्मणनाद मैत्रेयने, विरूपात्आ महा विष्णुविन रूपदिंद इल्लि स्वरूप शब्दवु रूपवाची. ऎरडु रूपगळु उदिते-तस्मात्त मस्संजायते ऎंब श्रुत्यनुसारवागि, उत्पन्नवादवुगळागिवॆ, अथवा दिते ऎंदू, पदच्छेद वन्नु माडबहुदु, आग दिते ऎंदरॆ विभक्तगळागिवॆ. इदक्कॆ उत्तरार्धवु “तस्यव योजन धृते नियुक्त रूपांतरं तत्त्वजकालसंज्ञां” ऎंबुदागि, ई प्रधान पुरुषरुगळु, नियुक्त-सृष्ट र्हवाद संयोगविल्लदिरोणवु हेगो हागे, आ परमात्मनिगागिये, याव इन्नॊंदरिंद धरिसल्पट्टिद्दितो, अदन्ने कालवॆंदु हेळुत्तारॆ. (३) व्यक्तावस्त्रस्वरूपिणी-समष्टि व्यष्टि रूप दल्लिरुव, या प्रकृतिः-याव प्रकृतियु, मयाख्या ता-नन्निंद हेळल्पट्टि तो, अदू मत्तु पुरुषश्च-जीवतत्ववू सह, उभौ एत-ई ऎरडू कूड, लीयते परमात्मनि-परमात्मनल्लि संश्लेषिसिकॊंडिरुत्तवॆ, प्रकृतिगॆ लयवा दरो पुरुषद्वारा ऎंदु तिळियतक्कद्दु, परमात्मा च परमात्मनादरो, सद्वेषामाधार-ऎल्लक्कू आधारनागिरुत्तानॆ. अंतह परमेश्वरनु, विष्णु नामा-विष्णुवॆंब हॆसरुळ्ळवनागि, सः-आतनु, वेदगळल्लू वेदांतगळल्लू अनेक हॆसरुगळि॰द, गीयते-स्तोत्र माडल्पट्टिरुत्तानॆ. हिरण्यगर्भ धातृ, प्रजा पति, रुद्र, सत्, ब्रह्म, आत्मा, शिव, शंभु मॊदलाद हॆसरुगळिंद श्री महा विष्णुवे कॊंडाडल्पट्टिरुत्तानॆंब भाववु. इदरिंद श्रीमन्नारायणनिगिंत पर त्ववन्नु हॊंदिद निर्गुणनाद परशिवनॊब्बनिद्दानॆंब वादवु दूरीक तवु. एकॆंदरॆ नारायण शब्द निर्वचनदिंदले व्यक्तवु, इत्यादिका हि-इवे मॊदलादवुगळुळ्ळवष्टॆ, श्रुतिगळू स्मृतिगळू, इवुगळिंद स्थापितवादुदु एनॆं दरॆ-सर्वॆश्वरनिगॆ शरीरवागि आतनिगेने शेषभूतवागि, स्वत्तागि, नियाम्यवर्गक्कॆ सेरिदवुगळागि ऎरडु प्रकृतिगळु प्रळयकालदल्लि समष्टि रूपदल्लि बहुसूक्ष्मदरॆ यल्लि नामरूपानर्हदशॆयल्लिरुत्तवॆ. अदरल्लि ऒंदु जडप्रकृतियागि स्वरूप विकारवुळ्ळद्दागि अष्टु उत्कृष्टवादुदल्लवु. इदॆक्कॆ धारकवागि, स्वरूप विकारविल्ल
 
 श्लोक ६ll]
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is estab ished in the Srates and Smrtis that these two, praktis and purusa (matter and soul) which constitute the aggregate of (all) the intelligent and non-intelligent beings, have the Supreme Person for their source For to this effect are the following Sruts and Smrts texts and many others of the same kind is absorbed into the aryahta, the avyakta The aksara is absorbed into the tamas with the Supreme Lord" (Sub Up II) 337 O sage, separate from the
+
+The principle of the mahat is absorbed into the algara And the tamas becomes one
+
+form of Visnu, the Supreme Lord, (even in the state of pralaya) are the two forms, pradhana and puruşa (primordial matter and soul)" (V P.1 2 24) and "The prakrts which has been spoken of by me as having a nature both manifest and unmanifest, and the purusa (or the self) are both of them absorbed into the Supreme Self And the Supreme Self is the support of all, and is the Supreme Lord He 18 sung under the name of Visņu in the Vedas and in the Vedanta" (VP VI 4. 39 & 40)
+
+**Notes:**  
+337 This text describes the several stages of involution leading to pralaya or the dissolution of the universe The following note from the translation of the Sribhashya by Prof M Rangacharya and M B Varadaraja Iyengar (Vol I, Note 185, p 172) clearly explains the passage "Four different (ultimate) states of the prakrts or Nature are mentioned in Sub Up II In its primary undifferentiated state, it is called the 4vbhakta tamas in its first differentiated state, it is called the Vibhakta tamas, in its next state, it is called the 4kaars in which even the qualities of satira, rajas and lamas are not seen to be differen tiated and in which it is also said to be promiscuously mixed up with the indivi- dual self, in its last stage, it is called the Avyakta in which the differentiation of the three gunas begins to take place" The Tamas mentioned above in the passage from the Sub Up is conceived to be the Vibhakta-tamas It is absorbed in the Avsbbakta-tamas, which is here identified with the Supreme Lord, because it forms His body For mahat' and' ahankara', see Note 335  
+338 The simile of the thread makes clear how One is the support of all things, how He penetrates them all and remains hidden, and how He is free from dependence on the prairie and other things which are all dependent on Him The expression,' are strung', is interpreted in the sense of finding rest and support in order to prevent any misunderstanding to the effect that, as in the case of the thread, so also in the case of the Lord, there is no external pervation. (T. C.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Shruthis and Smritis declare about Prakriti and Purusha (matter and the self) as given below: Vishnu Puraana (1.2.24) Distinct from the form of Vishnu (the Supreme Lord), the two forms, Prakriti and Purusha, arise.
+
+Vishnu Puraana (6-4.38-39) again............Prakriti described by Me (above) in two forms manifest and unmanifest ....... and the Purusha combine in the Supreme self, the support of all .........." (6).
 </details>
 </details>
 </details>

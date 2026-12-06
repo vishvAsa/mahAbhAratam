@@ -59,6 +59,11 @@ Thus after teaching about the accessories, in order to teach the final state of 
 
 मूलक्कॆ अर्थवु:-हीगॆ योगोपकारकगळन्नॆल्ला हेळि, ई श्लोकदल्लि धैय वस्तुविनल्ले ऐकांत्यवु आवश्यकवॆंदू, अंतवने योगाभ्यासक्कॆ अर्ह नॆंदू हेळुत्तारॆ- यदा - यावाग, चित्र - विवेकयुक्तवागि प्रव ई भिमुखवागि प्रयोजनवन्नु कोरुव मनस्सु, विनियतं - विशेषवागि नियतवागोण हेगो हागॆ, ऎ॰दरॆ आत्म चिन्न नवॆ परमप्रयोजन वॆंदु नियतवागोण हेगो हागॆ, हेगो हागॆ, सिरवागिरो ण हेगो हागॆ, आत्म नोव - आतुविनल्ले, एव कारदिंदलू, विनियतं ऎंबुदरिंदलू एकां इवु हेळल्पट्टित्तु अवतिष्ठते - स्थिरवागि निल्लुत्तदॆ, तवा-आग, सत्व कामेभ्य समस्त कोरिकॆगळिंदलू, निस्पृहः - तॊलगिद आशॆ युळ्ळवनागि, युक्तः आत्मा वलोकनक्क र्हनॆंदु, उच्यते - हेळल्पडुवनु. यारिंद ऎंदरॆ तत्वज्ञरिंद ऎंदु इट्टु कॊळ्ळतक्कद्दु. इतर प्रयोजनगळल्लि आशॆयन्नु तॊरॆदु, आत्मावलो कनवे परम प्रयोजनवॆंदु भाविसि, यावाग चित्रवन्नु आत्मनल्ले इट्टु, एकां त्यवुळ्ळवनागुत्तानो, आगीग आत्मावलोकनवन्नु आरंभिसलु योग्यनागुव नॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18. When the well-restrained mind abides in the self alone, then, free of all longing for all objects of desire, he is said to be fit for yoga.
+</details>
 </details>
 
 **यदा** प्रयोजन-विषयं **चित्तम् आत्मन्य् एव विनियतं**  
@@ -91,6 +96,21 @@ When the mind which usually goes after sense enjoyments, abandons such desires a
 
 आत्मनल्ले नियतवागुवागॆ ऎंदरॆ निश्चलवागि, स्थिरवागि, अवतिष्य - निल्लु तदो, अदा - आग, सकामेभ्यः - समस्त अभिलाषॆगळिंदलू, निस्सहर्स- तॊलगिद आशॆयुळ्ळवनागि, युक्त इत्यु च्यते ऎंदरॆ, योगा इत्युच्यते - आत्मावलोकनद अभ्यासक्कॆ अर्हनॆंदु हेळल्पडुवनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+When the mind which is hunting after useful objects abides in the self alone, that 18, 18 well established (there), that is, on account of finding in the self alone an unsurpassed objective it abides there alone steadily, without movement-then, being free of longing for all objects of desire, one is spoken of as a yukta. He is said to be fit for yoga
+
+**Notes:**  
+292 The sulf, while being knowledge as substance, has also knowledge as an attribute It is dharms bhala-jana (consciousness characterised by the characteristic of awareness'), and its light of knowledge is dharma-bhula jñāna (the characteristic of awareness') Prof M Rangacharya points out that "the steady, unquivering one-pointedness of the flame is intended to indicate that in the condition of internal yogic concentration, there is no movement of the mind at all, and that, nevertheless, it is not all darkness within, but is on the contrary concentrated light" He adds. "The self-luminosity of conscious- ness and its self-awareness become intensified by this process of concentration.. (L G. I., p. 580).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** When the mind thoroughly subdued gets riveted on self alone, then free of all yearning for all enjoyments, one is said to be fit for Yoga.
+
+The mind, usually bent on enjoyments, giving up such desires becomes well established in self alone' and rests steadily motionless there; one with such a mind, free from yearning for desires, is 'said to be integrated.
+</details>
 </details>
 
 **तदा सर्व-कामेभ्यो निःस्पृहः** सन् **युक्त इत्य् उच्यते** --  
@@ -112,6 +132,11 @@ then, being 'free of yearning for all desires,' one is said to be integrated. He
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कॆलवरु, आत्मव - ऎंदरॆ परमात्मनल्ले ऎंदु अर्थमाडिरुत्तारॆ, हिंदॆ मत्तः मत्सगति ऎंदु हीगॆल्ला हेळिरुवाग, बरी आत्मव ऎंब प्रयोगदिंद परमात्मनु हेळल्पडु वने ? इदु कर्मयोगक्कॆ सेरिद आत्मध्यानवु, आदुदरिंद भक्तियोगक्कॆ अण्ण रूपवाद आत्मावलोकळवु इल्लि हेळल्पट्टितु. भक्तियोगवु मुंदॆ हेळल्प सुत्तदॆ; अल्लीग परमात्मन ई भाश्रयवे उपास्यवु. अण्ण वागि विधिसल्पट्ट आत्मचिस्तनॆगॆ शुभाश्रयत्वद आवश्यकतॆयिल्लवु. आ ब्रह्मविद्यॆगळल्लि ई क्रमवु उंटु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such an one is fit for Yoga (18).
 </details>
 </details>
 </details>

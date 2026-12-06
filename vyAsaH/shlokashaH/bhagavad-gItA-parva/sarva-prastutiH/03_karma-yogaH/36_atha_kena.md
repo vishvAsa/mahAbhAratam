@@ -112,6 +112,26 @@ Arjuna said: Impelled by what does a man practising Jnana Yoga commit sin in the
 
 भाष्यार्थवु :- अथ - इदु प्रश्नद्योतक अव्ययवु. हिंदॆ हेळिदुदन्नु सम्मतिसि अदर मेलॆ प्रश्निसुव संदर्भवु, हागादपक्षदल्लि ऎंबर्थवु, अयं - ईतनु ऎंदरॆ कर्मयोगवन्नु आरंभिसदॆ, ज्ञानयोगाय प्रवृत्तः - ज्ञान योगदल्लि प्रसरिसिद, सदृशं चेष्टते ऎंब श्लोकदल्लि ज्ञानर्ना ऎंब दागि हेळल्पट्टवनु, पुरुषः - पुरुषनु, इच्छा प्रकार प्रवृत्तियुळ्ळ चेतन नन्नु निर्देशिसुवदक्कागि इल्लि पूरुष शब्दवु, विषयाननुभवितुं-विषयोप भोगगळन्नु हॊंदलु, अनिच्छन्नपि - इच्छॆ यिल्लदिद्दरू, मूलदल्लि अनिच्छ इपि ऎंदु इष्टु मात्रविरुत्तदॆ, यावुदन्नु इच्चिसदिद्दरू ऎंदरॆ विषया नुभववन्नु ऎंबुदु व्यक्तवु. केन प्रयुक्त - यावुदरिंद प्रेरितनागि, विषयानुभवरूपं पापं - विषयगळ अनुभव रूपवागिरुव पापवन्नु, मूलदल्लि पापं ऎंदु मात्रविरुत्तदॆ, आ पापवु यदूपवॆंदरॆ विषया नुभव रूपवॆंदु हेळिदरु, बलान्नियोजित इव - बलात्कारदिंद आज्ञापिसल्प ट्टवन अथवा प्रेरिसल्पट्ट वनहागॆ यावाग इच्छॆयिल्लवो आग बलात्कारदिंद नियमिसल्पट्ट वनहागॆ ऎंब भाववु, चरति - आचरिसुत्तानॆ ? इल्लि इव शब्दवन्नु नियोजित ऎंबुदरॊंदिगॆ सेरिसि अर्थमाडिरुत्तारॆ, बलादिव ऎंदु बलात् ऎंब शब्द दॊंदिगॆ सेरिसिदरॆ केन ऎंब प्रश्नॆगॆ बलात् ऎंदु ताने उत्तर वन्नु हेळिदंतागुत्तदॆ; अदक्कागि वायु उदक प्रवाह मॊदलादवुगळिंद हेगॆ बलात्करिसि सॆळॆयल्पडुवनो हागॆ ई ज्ञानर्वा आदवनन्नु इच्छॆ यिल्लदिद्दरू बलात्करिसि विषयगळल्लि प्रसरिसुवहागॆ माडुवदु यावुदु ? ऎंब तात्पर्यवु. कर्मवासना तुंबा प्रबलवादुदादरॆ, ईतनिगिरुव ज्ञानविवेक इच्चा लादवुगळु दुर्बलवागि, कामादिगळिगॆ वशनागुत्तानॆंब तात्पर्यवु. कर्म वासनॆदु, आ॰जनेयनन्नु ब्रह्मास्त्रवु बंधिसिदुदक्किंत प्रबलवागि बंधिसुवद रि॰द, स्वामिदत्त विवेक स्वतंत्रज्ञागळु दुर्बलगळागुवुवु ऎंब भाववु. इल्लि बलादिव नियोजितः ऎंबुदरिंद ज्ञानव९ आद ज्ञानयोगिगॆ पापवनु माडुवरु इष्टविल्लवु. आदरॆ प्रबल दुष्टनु बलात्करिसि आज्ञापिसि तनगॆ अधीन
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+36 But impelled by what, O Varsneya (Krona) does this person (undertaking jñana-yoga), commit sin, though unwilling, as if invited (to st) by force 155
+
+Impelled by what does the man who is striving towards jñāna- yoga commit in in the form of enjoying the objects of the senses, as if incited (thereto) by force, even though he is unwilling by himself to enjoy the objects of the senses 2156
+
+**Notes:**  
+155. T C notices and rejects a reading of Yadavaprakasa for the second line: "Anscchaman pr baladatádyeva myostah"  
+156 The subtle impressions from previous actions influence a person through desire and will But why should one be forced to act against his conscious resolves, as if he were an inanimate thing driven by wind or water?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: O descendant of Vrishni, by what is one (practising Jnaana Yoga) impelled to commit sin even unwillingly, as if engaged by force?
+
+Arjuna asks what impels a man, practising Jnaana Yoga, to commit sins such as experiencing the objects of the senses as if compelled by force 'against his own will not to experience' sense - objects (36).
+</details>
 </details>
 </details>
 

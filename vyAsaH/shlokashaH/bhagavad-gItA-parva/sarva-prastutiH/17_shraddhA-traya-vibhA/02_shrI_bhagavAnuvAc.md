@@ -120,6 +120,22 @@ Swamy Deshika explains what exactly is meant by this – शुद्धस्�
 
 विश्वासगळॊंदिगॆ कार साधनदल्लि त्वरॆयु, त्रिविधा भवति मूरु विधगळुळ्ळदु, अवु यावुवॆंबुदु मुंदे सात्विकादिगळॆंदु हेळल्पडुत्तवॆ. मुख्यवागि ब्रह्मादि देवतॆगळू मनुष्यरू सत्व शब्ददिंद इल्लि हेळल्पट्टरु. इल्लिय सत्वशब्दक्कॆ सज्जु चितार्थवे ; एकॆंदरॆ कावरादिगळागि ज्ञानशून्यराद प्राणिगळु व्यावरिसल्पट्टवु. ई उपदेशवु अवरिगॆ कूडुवुदिल्लवादुदरिंद ; इल्लि देहिनां ऎंदु हेळिदुदरिंदले सात्विक राजस तामसाधिक्यगळुळ्ळ मूरु विधगळाद अधिकारिगळिगू श्रद्दॆयू सह सात्विकादि मूरु विध गळु ऎंब भाववु तोरि ऒंदरू, व्यक्तवागि हेळुवदक्कागि उत्तरार्धदल्लि सात्वकी राजसीचैव तामसी चेति ” ऎंदु व्यक्तपडिसिरुत्तारॆ. देहिनां ऎंबुदरिंद ई त्रिगुणगळ संबंधवु चेतननिगॆ देहमूलकवागिये विना स्वरूपतः अल्लवॆंदु तिळिसुवदक्कागि हागॆ प्रयोगवु. ई श्रद्धॆ यु त्रिविध श्रद्धॆयु वागिरलु कारणवेनॆंबुदन्नु तिळिसुवुदक्कागि साच स्वभावजा ऎंदु हेळ ल्पट्टितु. इदर तात्सरवन्नु तिळिसलु प्रथमतः स्वभाव शब्दक्कॆ अर्थवन्नु बरॆयुत्तारॆ-स्वभाववॆंदरॆ स्वा साधारणोभाव-याव अधिकारियो अवनि गेने असाधारणवाद भाववु ; आ अधिकारिगॆ मात्रवे नियतवाद भाववु ऎंदर्थवु ; इल्लि भावशब्दवु धम्म विशेषवन्नु सूचिसुत्तदॆ. अदु यावुदु ऎंबुदन्नु व्यक्तपडिसुत्तारॆ. प्राचीनवासना निमित्तःहिंदिन जन्मगळल्लि माडिद करगळ वासना ऎंदरॆ अभ्यासद मूलकवागि उंटाद, तत्तदुचि विशेषः-आया अधिकारिगळ रुचि विशेषवे. अवरुगळ स्वभावः स्वकीयवाद भाव वॆंदरॆ धम्मवॆंदु हेळिसिकॊळ्ळुत्तदॆ ; यत्ररुचि-यावुदरल्लि ई रुचियु ऎंदरॆ अभिमतवु इरुत्तदो, तत्र-अंतह विषयदल्ले श्रद्धा जायते- श्रद्दॆयु हुट्टुत्तदॆ ; अदन्नु हॊंदबेकॆंब विश्वास उत्साहगळिंद साधिसबे कॆंब त्वरॆयु उत्पन्नवागुत्तदॆंब भाववु ; इदन्ने मुंदिन वाक्यदिंद व्यक्तपडिसुत्तारॆ. श्रद्धाहि-श्रद्धॆयादरॆ यावुदु ऎंदरॆ, स्वाभिमतं एतत् साधयति तनगॆ अभिमतवादुदन्नु इदु साधिसिकॊडुत्तदॆंदु विश्वास पूरैकवाद साधनॆयल्लि त्वरॆयु ; वासनारुचियू श्रद्दॆयू सह, गुण संसर्गजाः-सत्वरजस्तमोगुणगळ संबंधदिंदुंटाद, आत्मधरा-आत्मा विन गुणगळु, तेषां-आ, आत्मधराणां आत्म धरगळाद, वासनादीनां- वासना, रुचि श्रद्धॆगळन्नु, जनका-उंटुमाडुव, देहेयाःकरण विषयगताः देह, इंद्रियगळु, मनस्सु, इवुगळन्नु कुरित, धा-धर गळु, कार् कनिरूपणीयाः-कारदिंद मात्रवे निरूपिसलु साध्यवादवु गळागिरुव, सत्तादयो गुणा-सत्वरजस्तमो गुणगळु ; ई वाक्यद अभि प्रायवन्नु तिळिसुत्तारॆ-सत्वादिगुणयुक्त देहाद्य नुभवजा इत्यर्थ-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAID
+
+2 The farth of (all) embodied beings is of three lands It arises from the natural dispositions It 18 characterised by sattva, by rajas and by tamas Hear about t
+
+The faith of all embodied beings is of three kinds And it arises from their natural dispositions Svabhava (the natural disposition) is the condition (or attribute) peculiar to one's own nature 11 It is the peculiar individual taste (ruos) due to the unconscious subtle impres sions of the past (ie, of earlier births) Wherever there is taste, there faith is born For faith is ardour in respect of the means with the conviction that this (expedient) can bring about one's desired object Unconscious subtle impressions (vasana), taste (ruct) and faith (árad- dha) are the attributes of the self arising from its association with the gunas The saliva and other gunas, which are the attributes of the body, the senses, the internal organ of perception and sense-objects, generate these attributes of the self(namely), väsand and others, (these
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: One's faith can be of three kinds, born of one's own nature, constituted of satthva, Rajas and Tamas. Listen now about it.
+
+Responding to the question, the Lord avers 'the futility of faith and sacrifices' not conforming to Shaastras and expounds the three-fold nature of faith as per shaastras.
+</details>
 </details>
 
 स्वभावः स्वासाधारणो भावः;  
@@ -234,6 +250,15 @@ Vasana (subtle impression), Ruci (taste) and Sraddha (faith) are the alities of 
 
 इल्लि वासना, रुचि, श्रद्दा गुणगळेनु आत्म गुणगळे अथवा शरीर गुणगळे ऎंब विवेचनॆयल्लि, अवुगळु आत्मधरगळु, आदरॆ अवु दे हेनिय मनस्सु इवुगळ संबंधदिंदुंटागुव धरगळॆंदु तिळिसिरु त्तारॆ. बृहदारण्यक वाक्यवाद (३-५-३) “ कामसृविचिकित्सात्रद्दा श्रद्धा धृतिरधृति " क्षीरिं मनएव ?” ऎंबल्लि कामः-विष याभिलाषॆयु, सल्प-व्यवसायवु, विचिकित्सा-सहवु ; श्रद्धा-करगळल्लि आस्तिक्य बुद्धियु, अश्रद्धा अंतह बुद्धियिल्लदिरोणवु, धृतिः-प्रीतियु, अध्य तिः-अप्रीतियु ; प्री-लज्जॆयु ; धी-प्रमाणजन्यज्ञानवु : भीः-मुंदॆ एनु दुःख बरुत्तदॆ ऎंब शंकॆयु, एतत्सत्वं इवॆल्ला गुणगळु, मनः- मनःकरणक ऎंदरॆ मनवॆंब इंद्रियद संबंधमूलक प्राप्तवागुव गुणगळॆंदु हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+All 'Kshetrajnas' embodied beings have a three-fold faith emanating from their Svabhaava, the inborn nature.
+
+Past vaasanas, subtle impressions, give rise to that nature.
+
+Vaasana, Ruchi (taste) and shraddha (faith) all born of Gunas contribute to the qualities of self.
+</details>
 </details>
 
 तेषाम् आत्म-धर्माणां वासनादीनां जनका देहेन्द्रियान्तःकरण-विषय-गता धर्माः  
@@ -280,6 +305,18 @@ should not be rejected is the bhaava.
 अवतारिकॆयु, हिंदिन श्लोकदल्लि श्रद्धा स्वभावजा ऎंबल्लि, अदु आत्मगुणवॆंब अभिप्रायवु उंटागि, अदु सात्विक राजस तामस रूपदल्लि मूरु विधवॆंदु हेळल्पट्टितु. सात्विक राजस तामस गुणगळु देहेय मनस्सुगळिगॆ संबंधिसिदवु ; ई पुरुषनीग श्रद्धामयनु ; सल्प चिकीर्षा प्रयत्न श्रद्धा इवुगळॆल्ला आतनिगॆ संबंधिसिद गुणगळु. इवु सात्विक राजस
 
 हेगॆ ऎंब शज्ञानिवारणार्थवागि उप देशिसुत्तारॆ. अर्थवु-हे भारत-ओ भरतकुलोत्पन्नने ; इदरिंद अभिजात्य मूलक मनस्सिन पारशुद्धवू, हागॆये सात्विकश्रद्धॆयू अर्जुननल्लि द्योति तवु ; सत्वस्य-समस्तरिगू, श्रद्धा-श्रद्धॆयु, सत्वानुरूपा-पुरुषन मनस्सिगॆ अनुरूपवादुदु, भवति-आगुत्तदॆ; ऎंदरॆ मनस्सु सात्विकवागिद्दरॆ श्रद्धॆयु सात्विकवु ; मनस्सु राजसवागिद्दरॆ श्रद्धॆयु राजसवु ; तापुसवागिद्दरॆ तामसवु ऎंब भाववु. इल्लि मनस्सन्नु कुरितु हेळिदुदु देहे यगळिगू उपलक्षणवॆंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+gupas) can be known only through their results. The meaning is that they (s.e., visand, ruos and áraddha) arise from experience with the body and other organs united with sattva and other gunas 813
+
+And therefore this faith is of three kinds as characterised by sattva, by rayas and by tamas. Hear about this faith The meaning is, of whatever nature is this faith, hear about that nature
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Gunas, of course, are 'the qualities of the body/the senses/ internal organs/sense objects' - they influence the qualities of the self; these are vaasanas, originating from body experiences with origin in the Gunas.
 </details>
 </details>
 
@@ -340,6 +377,20 @@ Sloka
 हीगॆ परमगुरुवु तम्म शिष्यरिगॆ उपदेशिसुव संदर्भदल्लि तुंबा जागरूकरागिरुत्तारॆ. आदुदरिंद शाप देशवन्नु सत्व संशयविच्छेद उंटागुव हागॆ यथार्थवागि उपदेशवन्नु माडुववरु अति विरळरॆंबुदु इल्लि तोरिबरुत्तदॆ.
 
 उत्तरार्धदिंद ई अभिप्रायवन्ने व्यक्तपडिसुत्तारॆ-अयं पुरुषः- ई क्षेत्रज्ञनु, श्रद्धामयः-तन्न श्रद्धॆय परिणामरूपनु : देहेय मनस्सुगळु सत्व परिणामवुळ्ळवागलि, रजस्सिन परिणामवुळ्ळवागलि, तमस्सिन परि णामवुळ्ळवागलि इद्दरॆ इवन श्रद्धॆयू कूड अंताद्देयागुत्तदॆ ; इंतह सात्विकराजस तामस श्रद्धानुगुणवागि आतनिगॆ फलवु ऎंबुदन्नु नाल्कनॆय पाददिंद तिळिसुत्तारॆ. य-यावनु, यच्छद-याव श्रद्धॆयुळ्ळवनो, सएवसः-आतनु अंतवने सरि. अंतह फलवुळ्ळवने आगुवनु. सत्व श्रद्धॆयुळ्ळव निगॆ सात्विक फलवु ; रजस्तमोरूपश्रद्धॆयुळ्ळवनिगॆ अंतह फलवे ऎंब भाववु. ई आत्मनिगॆ देहेंद्रिय मनस्सुगळ संबंधवु करवशात् प्राप्तवागिरुत्तदॆ. ई प्राप्तवागिरुवुवु सात्विकवादरॆ, श्रद्धॆयू सात्विकवु, फलवू शुभवु, हागल्लदॆ प्राप्तवागिरुवुवु दुष्टवागि राजस तामसवादरॆ, श्रद्धॆयू राजस तामसवागि दुष्ट फलवु, “ साधुकारी साधुर्भवति, पापकारी पापो भवति ” ऎंबुदू, शुभकृत्युभ मास्कोति पापकृत्पापमश्नुते (रामा युद्ध ११०.२६) ऎंबुदू अनुसंधेयगळु,
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+812 While the self is pure in its essential nature, these are the particular modifications of its attributive knowledge caused by the association, arising from karma, with the prakris made up of the gunas (T C.)  
+813. The sand creates ruci and makes the satira or some such gura predominant What that rect has for its object, that also will be the object of the araddh  
+814. This is said to avoid conflict with what has been said in the previous verse about draddha being evabhārajā  
+815. That is, the depondence of different types of results on different type's of faith.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, faith is three-fold as characterised by Satthva, Rajas and Tamas (2).
 </details>
 </details>
 </details>

@@ -104,6 +104,22 @@ Sloka 11.43 11.43
 
 रुवदु हेळल्पट्टितॆंदरॆ निस्समाभ्यधिकत्ववु सिद्धवु, एकॆंदरॆ, अत्यंत पार तंत्र, कर्मवश्यत्ववे मॊदलादवुगळिंद एनन्नू माडलु शक्तियिल्लद प्रभु वॆनिसुव ई जीवनॆंदु हिंदॆये हेळल्पट्टिरुत्तदॆ. लोकत्रयदल्लि समस्त प्रवृत्तिगळू स्वामि सल्पायत्तवागि, आतन निग्रहानुग्रह रूपवादवुगळु. हीगिरुवाग आतनिगॆ समरागलि अधिकरागलि आगलाररॆंबुदु व्यक्तवु. लोक त्रय शब्दक्कॆ लोक्यते अनेन ऎंब वुत्पत्तियिंद मूरु वेदगळु हेळल्प ट्टवॆंदु भाविसि, ई वेदगळल्लि निनगॆ समरागलि अधिकरागलि उंटॆंदु ऎल्लिया दरू हेळिदॆयो ऎंदरॆ ऎल्लियू इल्लवॆंब भाववू सूचितवु. यावाग इतर चेतनरॊंदिगॆ होलिसि समरू अधिकरू इल्लवॆंदु इल्लि हेळबेकागिदॆयो, आग सत्यरागिरुव इतर आत्मवर्ग उंटॆंदु ऒप्पले बेकु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+43 You are the father of this world of moving and unmoving beings, You are sts teacher and the most worthy of honour (therein) There w none equal to You Whence can there he another greater in the three worlds, O being of unsurpassed glory?
+
+You are the father of this world You are also the teacher of
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** may You are the father of this complete manifestation of the moving and non- moving entities. You are the greatest teacher and worthy of adoration. There is none equal to You even . How could there be anyone greater than You in the of matchless greatness
+
+as we
+
+O incomparable Being, You are the father of this world with moving and non-moving entities.
+</details>
 </details>
 
 **न त्वत्-समो ऽस्त्य् अभ्यधिकः कुतो ऽन्यः लोक-त्रये ऽपि** त्वद्-अन्यः कारुण्यादिना केनापि गुणेन न त्वत्-समो ऽस्ति कुतो ऽभ्यधिकः।
@@ -194,6 +210,22 @@ Paramatman only.
 
 ऎंदु हेळिरुवदरिंद, आकारवाच्यनु विष्णुवे ; रुद्रनल्लवॆंदु अनेक प्रमाण गळिरुवदरिंद इदू हेय प्रत्यनीकनागि कल्याणगुणाकरनागिरुव श्री महा विष्णुवे उपास्यनॆंदु ई श्रुतियू हेळुत्तदॆ इदक्कॆ अर्थ हेगॆंदरॆ, दहरं- सूक्ष्मवागि, विपां, कल्मषरहितनागि, परवेशभूतं श्रेष्ठ गृहभूतनागि रुव, पुरमध्यसंस्थं- ई चेतन क्षेत्ररूपवागिरुव शरीरद मध्यदल्लिरुव, यत्तुंडरीक-याव दहर पुंडरीकवुंटो, तत्रापिदहरं . अदक्किंतलू सूक्ष्मवागिरुव, गगनं- परमाकाशशब्द वाच्यनाद परब्रह्मवु, अथवा स्वयं प्रकाशनाद परब्रह्मनु, विशोकः शोकरहितनागि, पुल्लिंग निर्देशवु छांदसः, तर्स्म-आ परब्रह्मनल्लि, यद-याव अपहत पाल्मत्वादि कल्याणगुणजात वुंटो, तत्-अदू सह, उपासितव्यं-उपासनॆ माडतक्कद्दॆंदु विधिसिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+O being of unsurpassed glory of all moving and unmoving beings this world Therefore, You are the most worthy of honour in this world of moving and unmoving beings There is none equal to You Whence can there be another greater even in all the three worlds! No other 18 equal to You by virtue of even any (single) quality like compassion Whence can there be one greater?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You are the teacher of this world.
+
+Therefore You are the one deserving the most reverence (gareeyaan).
+
+In all the three worlds there is none equal to You.
+
+How could there be one greater than You in the three world's - meaning that none matches Your compassion etc., and there could not be anyone greater.
+</details>
 </details>
 
 यस्मात् त्वं सर्वस्य पिता पूज्यतमो गुरुश् च कारुण्यादि-गुणैश् च सर्वाधिको ऽसि --
@@ -212,6 +244,11 @@ Inasmuch as You are the father of all, the most worthy of reverence, teacher and
 कल्याणगुणगण मत्तु विभूतिगळिंद परिपूर्णनाद परब्रह्मने उपासनॆंदु ऎल्ला कडॆयल्लू विधिसल्पट्टिरुत्तदॆ. इदे सरियाद अर्थवॆंबुदु छांदो ग्यद (८-१) “दहरोस्मिन्ननर आकाशः” ऎंब वाक्यार्थवन्नु चन्नागि परिशीलि सिदरॆ व्यक्तपडुत्तदॆ. हीगॆ सर्व श्रुत्यर्थगळू समंजसवादुदरिंद “इय्य रेककंठ?” ऎंदु प्रयोगिसिदरु.
 
 आदुदरिंद कल्याणगुणमहोदधियागियू, हेय प्रत्यनीकनागियू, सर्वस्रष्टावागियू, सर्वरक्षकनागियू सर्वशरीर कनागियू, सर्वक्कू आत्मा वागियू, सत्तास्थिति प्रवृत्तिगळिगॆल्ला कारणभूतनागिरुव श्रीकृष्ण भगर्वारवरे परतत्ववु, आतन मेलॆ इन्नु याव परतत्वविल्लवॆंदु घंटाघोषवागि ई अद्भुतश्लोकवाद “पितासि लोकस्य” ऎंबुदु तिळिसुत्तदॆंबुदु विशिष्टाद्वत सिद्धांतवु इल्लि उपपादिसिरुव अभिप्रायगळॆल्लवन्नू नम्माळ्वारवरु “ऒन्नुं देवु” ऎंब हत्तु पाशुरगळि॰द गानमाडिरुत्तारॆ. परमात्मनिगॆ असाधारण गळागि श्रुतियल्लि हेळिरुव सर्वधर्मगळू मेलॆ विवरिसिरुवहागॆ श्री कृष्णनल्ले इरुवदरिंद आतने परतत्ववु. आतनु सगुणनु. ई सगुण परमात्मनॆंबुदु व्यावहारिकवागि सत्यवु, निर्गुणनागि पारमार्थिकवागि सत्यवु बेरॆ उंटॆं बुदु ऎंब वादवू ई श्लोकदिंद निरस्तवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You are the father of all, deserving most reverence and characterised by compassion (43).
 </details>
 </details>
 </details>

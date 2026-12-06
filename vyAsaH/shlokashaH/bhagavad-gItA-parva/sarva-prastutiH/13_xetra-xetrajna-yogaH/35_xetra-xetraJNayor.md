@@ -86,6 +86,22 @@ Those who discern thus in the described manner the difference, namely, the diffe
 
 विविच्यतेऽनेनेति **विवेको** ऽत्र व्यावर्तकाकारः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34. Those who thus know, with the aid of the eye of knowledge, the difference between the body and the knower of the body, as also the means
+
+of release from the prakrts in the form of material elements (construing the body)-they reach the highest
+
+Those who know thus, in the manner described, the difference (antaram), that is, the distinction between the body and the knower of the body, with the help of the eye known as that knowledge which deals with what discriminates and (know) also the way of release from the prakrts in the form of material elements (constituting the body) they attain the highest, that is, the self completely freed from bondage
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who perceive with the eye of knowledge the difference between Kshetra and Kshetrajna (Field knower), and the means of liberation from the Prakriti - they reach the Supreme.
+
+Thus the one 'discerning' the difference between body and the knower of the body with the eye of knowledge' and the means of liberation from 'manifested' Prakriti, he attains the self, the highest.
+</details>
 </details>
 
 
@@ -154,6 +170,11 @@ Moksa is that by which deliverance is effected. The means of deliverance as alre
 मोक्ष्यत इति यक्-प्रयोगः।  
 तत्र चायं मोक्ष-शब्दः "अकर्तरि च कारके संज्ञायाम्" [अष्टा.3.3.19] +++(←"चकारः संज्ञाव्यभिचारार्थः")+++ इति करणार्थ-घञन्तः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Moksha, the means of deliverance, is through qualities beginning with modesty (text 13.7).
+</details>
 </details>
 
 
@@ -181,6 +202,20 @@ They, through the knowledge already imparted concerning the differences between 
 "परं याति" इत्य् अनेन चेष्टाप्राप्तेर् विवक्षितत्वं दर्शयन्,  
 पिण्डितं महा-वाक्यार्थम् आह —  
 क्षेत्र-क्षेत्रज्ञयोर् इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Maksa' is that by means of which release is effected The meaning is that it is the means of release such as freedom from arro- gance and other qualities already described Those who, through the knowledge already taught relating to the distinction between the body and the self, understand the distinction between them, and then, after learning that freedom from arrogance and such other qualities constitute the means of release from the prakrts which has evolved into the material elements (constituting the body), put (the qualities) into practice-they, completely freed of bondage, attain the self characte- rised by unlimited knowledge and abidig in its own form
+
+**Notes:**  
+694. What has been taught so far is the eye of knowledge, because it leads to the direct realisation of the self, even as the eye is an instrument of direct perception (TC)  
+695. Bhula-pravrils-mokşam can be understood, according to TC, as release from the prakrts made up of bhitas or elements, or as the release of the individual solves (bhitas) from the prakrts Sri Sankara renders it as delive rance from the ayakta which is characterised by nescience and is the cause of all beings In Sri Madhva's view, it is the means of deliverance from the elemente and from the prakti
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having understood (i) the difference between the body and soul, (ii) modesty etc as being the means for liberation from Prakriti, one needs to practise the said virtues in order to be totally 'delivered' from bondage and reaching the self 'abiding in Its own form' which is one of limitless knowledge (34).
 </details>
 </details>
 </details>

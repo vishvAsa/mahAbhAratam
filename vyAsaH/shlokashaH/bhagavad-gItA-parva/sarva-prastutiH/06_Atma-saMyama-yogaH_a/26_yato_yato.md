@@ -53,6 +53,11 @@ Due to it very nature of being wavering the mind which does not stay focused on 
 
 [[२५-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+36 Whither soever the mind, which is (by nature) wavering and (hence) unsteady (in the self), moves out, he should everywhere there restrain st and bring it under control (so as to remain within) the self alone.
+</details>
 </details>
 
 चल-स्वभावतयात्मन्य् **अस्थिरं मनः यतो यतो** विषय-प्रावण्य-हेतोर् बहिर् **निश्चरति**,
@@ -88,6 +93,20 @@ Wherever the mind, on account of its fickle and unsteady nature, wanders, becaus
 विषयप्रावण्यहेतोः – This means to get associated with the sense object. Or it may also mean in order to indulge in the sense object. Indulgence happens due to being near the sense objects, listening about them or talking about them and so on. It is extremely difficult to know how and in which sense objects one gets deeply engaged.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Whithersoever the mind, which because of its having a wavering nature is unsteady in the self, moves out in consequence of its proneness to have contact with sense-objects, he should, everywhere there, res- training the mind with effort, bring it under control so as to remain within the self alone by reflecting over the pre-eminent happiness (therefrom)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** From wherever the restless and fidgety mind wanders, he should withdraw it then and there and bring it under the
+
+Wherever the restless and unsteady mind wanders due to its inclination towards sense objects, he should, striving to subdue the mind, bring it under control so that he remains in the self by
+
+happiness comes as a matter of course.
+</details>
 </details>
 
 **ततस् ततो** यत्नेन मनो **नियम्य**, **आत्मन्य् एव**  
@@ -111,6 +130,21 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 
 आत्मनि एव अतिशयितसुखभावनया वशं नयेत् – The mind has to be controlled with great effort. That is possible by teaching the mind again and again about the defects in material things and the bliss in the experience of Atman. The mind has to be made to understand that experience of Self is unlimited joy in order to make it interested in it.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+296 The epithets of the yogin in the stanza are re arranged so as to form a chain of causes and effects To become the brahman here, as in V 24, is to realise the es entaal nature of the self As T C puts it, the brahmabhuta is to be differentiated from one who is not free from the qualities of what is not the brakman, that is, not free from the state of misery caused by such things as the delusion of mistaking the body for the self Sri Sankara glosses brahmabhuta' as' jivanmukta' Sri Madhva must be deemed to understand the expression as in V 24- brahmans bhata', which in turn is to be devoted to the Lord as described in V 17' B.-6
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Yogin free from impurities (sins) devoting himself to the Yoga of the self attains easily the supreme bliss of contact with the Brahman.
+
+The Yogin whose mind is 'fixed' in Yoga sees unity (equality) everywhere; he beholds the self as abiding in all beings and also all beings in his self.
+
+'contemplating' on the unexcelled bliss therefrom (26).
 </details>
 </details>
 </details>

@@ -102,6 +102,20 @@ Having integrated the mind with अभ्यास and योग every single da
 indicates there can be some gap in between and that is explained as नित्यनैमित्तिकाविरुद्धेषु. The gap is while performing nitya and naimittika karmas at the prescribed timings.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 With a mind which is characterised by repeated practice and yogic meditation and which does not move towards any other thing, thinking afterwards (at the time of death) of the Supreme Divine Person, one attains (Me)
+
+Thinking of Me, the Supreme Divine Person, in the manner to be described hereafter, 386 at the time of death, with a mind which is charac- terised by repeated practice and yogic meditation, and which does not move towards anything else, one reaches Me alone that is, becomes similar in form to Me by virtue of the attribute of enjoyment and power, lik, Adi-Bharata who attained the state of a deer (after thinking about it at the time of death)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** With a mind disciplined to meditate on Me constantly and not deviating to think of anything else (other than the Supreme Divine Person) one reaches Me, O Arjuna.
+
+With a mind trained through practice and Yoga and concentrating on Me as per the method given in the next two slokas, with the last thought, one reaches Me alone; he attains a form similar to that of Mine just like Bharata who got the form of a deer as he contemplated on it at the last moment.
+</details>
 </details>
 
 अभ्यासो नित्य-नैमित्तिकाविरुद्धेषु सर्वेषु कालेषु मनसोपास्य-संशीलनं,
@@ -119,6 +133,11 @@ Abhyasa is the training of the mind to be often in touch with the object of medi
 **पुनः-पुनर्** इति वचनान् मध्ये ऽवश्यम्-भाविभिः कैश्चिद् व्यवधानं सूचितम् इत्य् अभिप्रायेणोक्तं -- **नित्य-नैमित्तिकाविरुद्धेष्व्** इति।  
 **सर्वेषु कालेष्व्** इति न केवलं योग-काले, तदातनस्य शीलनस्य योग-शब्देनोपात्तत्वाद् इति भावः।  
 आरम्भणम् आलम्बनं, तच् चात्रोपास्य-शब्देन व्याख्यातम्।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Abhyaasa is meditation at all times excepting those when daily/occasional rituals are performed, while Yoga is meditation practised daily at the prescribed times (8).
 </details>
 </details>
 
@@ -143,6 +162,13 @@ Yoga is the meditation practised day by day at the time of Yoga practice in the 
 
 Sloka
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Abhyasa (repeated practice of concentration) means being often and often in touch mentally with the object of worship at all times which do not hinder obligatory and occasional rites But yoga is the meditation in the manner described, practised daily at the time of
+
+yoga
 </details>
 </details>
 </details>

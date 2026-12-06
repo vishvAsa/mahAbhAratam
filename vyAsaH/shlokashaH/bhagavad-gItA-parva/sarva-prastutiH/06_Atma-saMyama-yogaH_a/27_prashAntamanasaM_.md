@@ -61,6 +61,11 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 मिव न दुःखम; संखेत ! एन परं व्याः कमि 1 कर्मगळन्नू तल गळन्नू त्यजिसि, बुद्ध म प्राषण - तत्त्वमस्यादि वाक्यार्थज्ञान उंटा दरॆ, मोक्षवु ऎंब अभिप्रायवु शास्त्रगळिगॆ तु॰बा विर (दुदु. हागॆ वाक्यार ज्ञानदिंद मोक्षवादरॆ दुःखानुभव आग आगबारदष्टे. आदुदरि॰द उषासना दिगळु बेकिल्लदॆ, बरी ज्ञानमात्रदिंद मोक्षनॆंब अभिप्रायवु सरियल्ल वॆ॰दु हेळिदंतायितु. इन्नु कॆलवरु ब्रह्मभूत शब्दक्कॆ परमात्म नल्ले इडल्पट्ट मनस्सुळ्ळवरॆंदु अर्थमाडिरुत्तारॆ. इल्लि परमातोपासनॆयु विधिसल्पट्टितॆंबुदु अवरुगळ तात्पर्यवु. इल्लॆल्ला योगी ऎंब शब्दवु कर्म योगियन्नु हेळुत्तदॆये विना भक्तियोगियन्नल्लवु. भक्तियोगिय विषयवु मुंदॆ एळरिंद ऒंभत्तनॆय अध्यायांत्यदवरॆगू हेळल्पडुत्तदॆ. ब्रह्म शब्दक्कॆ बृहत्वदल्लि अन्वयविरुवदरिंद परमात्म, जीवात्म, वेद, अचित्सकृतियन्नु शब्दवु बोधिसुत्तदॆ. परमात्मनल्लि निभुत्ववू कल्याण गुणाकरत्ववू इरुवद रिंदलू, मुख्य वतिये आयितु. जीवात्मानंतदिंदलू धर्मभूत ज्ञान द्वारा विभुत्ववू इरवदरिंदलू मत्तु जगत्तिगॆल्ला जीवतत्त्ववु असंख्यॆयवा गिरुवदरिंदलू ब्रह्म शब्दवु औपचारिकवागि अन्वयिसुत्तदॆ. वेदान दिंदलू, प्रकृत्यानदिंदलू, ब्रह्म शब्दवु औपचारिकवागि इवुगळिगू, अन्वयिसुत्तदॆ. इल्लि जीवात्म चिन्ननॆयु विधिसल्पट्टिरुवदरिंद ब्रह्मभूत वॆंदरॆ स्वस्वरूपेणा वस्थितं ऎंब भाष्ट्रवे युक्तवादुदु. इल्लि अकल्मषं ऎंबुदक्कॆ आत्मनल्लिट्ट मनस्सुळ्ळवनादुदरि: गग शेष कल्मषं ऎंदु भाष्यवन्नु बरॆयुवदरल्लि पंचगव्य प्राशनदिंद पापनिवारणॆय परमात्मन मूलकवे हेगो, हागॆये इल्ल आत्मनल्लिट्ट मनस्सिनिंद पवित्रतॆयू सह परमात्मानुग्रहदिंदले ऎंदु भाविसतक्कद्दु. इल्लि ब्रह्मभूत शब्ददिंद देहात्म स्वतंत्रात्म भ्रमादिगळिल्लद आत्मयाथात्म स्वरूपद तिळुवळिकॆयिंदिरुवनॆंब भावदिंद स्वस्वरूपेणाव स्थितं ऎंब वनवु ऎंदू भाविसबहुदु. सुखमुत्तमं ऎंदु हेळिरु वदर अभिप्रायवु ए॰दरॆ अंतह स्वरूपेण वस्थितवाद संदर्भगळल्लि दुःखवु प्राप्तवादरू मनस्सु विकारवन्नु हॊंददिरुवदरिंद उत्तम सुखवॆंदु निर्देशि सल्पट्टितु. इंतहत्मानुभवविल्लदवरिगॆ दुःखवु प्राप्तवादरॆ क्षिप्रदल्ले दैन्य वन्नु हॊंदुवनु. ईतनु हागल्लवु; दुःखगळन्नु परिगणिसदॆ इरुववनादुदरिंद ईतन अनुभववु उत्तम सुखरूपनादुदॆंब भाववु. इदक्कॆ उत्तमवु एतरिंद ऎंदरॆ वैषयिक सुखक्किंतलू विलक्षणवाद सुखवादुदरिंद ऎंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 For there comes supreme happiness to this yogin whose mind has been made extremely calm, who is (hence) free of sin, in whom (thereby) rajas 1 allayed, and who has (thus) become the brahman
+</details>
 </details>
 
 ॥6.27॥**प्रशान्तमनसम्** आत्मनि निश्चल-मनसम् आत्मन्य्-अस्त-मनसं
@@ -75,6 +80,11 @@ whose 'mind is at peace,' i.e., whose mind does not swerve from the self, whose 
 <details><summary>वेङ्कटनाथः</summary>
 
 तत्र विप्रकीर्णावस्थितानां पदानाम् अन्वय-क्रमम् अर्थं च दर्शयति - प्रशान्तमनसम् इत्य्-आदिना।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** control of the self alone.
 </details>
 </details>
 
@@ -115,6 +125,16 @@ whose impurities are thery completely burnt away; whose Rajas is thery 'wholly a
 एनं योगिनम् आत्मस्वरूपानुभवरूपम् उत्तमं सुखम् उपैति – the experience of the essential nature of the Self which is of the form of utmost bliss seeks such a yogi.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Supreme happiness which is of the nature of the experience of the self comes to this yogin whose mind has been made extremely calm,that Is, whose mund does not move from the self, whose mind is well placed in the self, all of whose sins without exception are burnt up in conse- quence thereof only, whose rayas thereby alone is allayed, that is, in whom the quality of rajas is annihilated, and who has therefore become the brahman, that is, who remains steadily in his own essential nature.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"Prashaantha manasam'- for the Yogin whose mind abides in the self and due to that his impurites (sins) have been burnt away; for the same reason 1) his Rajas has been destroyed, and 2) brahma bhootham-who has become Brahman-remaining steady as Aathman, his essential nature; 'hi'- connoting 'for that reason' (for) - the supreme happiness, which is identical with experience of the self, comes to that Yogin (27).
+</details>
 </details>
 
 आत्मानुभवरूपम् **उत्तमं सुखम् उपैति।**
@@ -149,6 +169,11 @@ in his essential nature he is atomic in proportion (सूक्ष्म), he h
 
 उत्तमं सुखम् – The word उत्तम indicates that the joy told here is very different from the joy of sense experience. So Bhashya is स्वरूपानुभवरूपम् indicating it is the joy of the experience of the essential nature of the Atman. That joy is unsurpassed and far from even coming into contact with grief. Such joy is told as उत्तमं सुखम्.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Hi' (rendered as ' for ') is used to indicate a casual connection The meaning is "because of the essential nature of the self having the form of supreme happiness "296
 </details>
 </details>
 

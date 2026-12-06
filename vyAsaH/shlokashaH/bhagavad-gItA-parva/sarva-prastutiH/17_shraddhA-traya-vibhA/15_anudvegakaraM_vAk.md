@@ -75,6 +75,20 @@ Sloka
 
 भाष्यार्थवु-वाह्मयतपस्सिन लक्षणगळु हेळल्पडुत्तवॆ. परेषां इतररिगॆ, अनुद्वेगकरं क्रूरवागियागलि, मर्मोद्घाटनॆरूपदल्लि यागलि, निंदारूपदल्लियागलि भयोत्पादकवागियागलि केशवन्नु॰टु माडद, सत्यं यथार्थवादुदागि भूतहितवादुदागियू इरुव, प्रियवादुदागियू अनुकूलवागियू इरुवदु, यद्वां-याव वाक्यवो मत्तु स्वाध्या याभ्यसनंच-वेदाध्ययनवन्नु वुळ्ळुदु यावदो, एतत्-इवॆल्ला, वाल्म यवाद तपस्सॆंदु हेळल्पडुत्तदॆ,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 The speech which is not distressing and which in truthful, agreeable and beneficial, and also the reculation of the Vedan (by way of prayer) are said to be the austerity of speech
+
+The speech which is not distressing to others and which is truthful, agreeable and beneficial, and the recitation of the scriptures (by was of prayer)(all) this is said to be the austerity of speech
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Worship of gods, the braahmanas, one's elders, the enlightened ones, purity, uprightness, continence and поп- violence, these are termed the bodily penance.
+
+Austerity of speech - speaking words, that cause no hurt to others, are truthful, agreeable and beneficial; involves studying Vedic texts (15).
+</details>
 </details>
 
 **स्वाध्यायाभ्यसनं च** इत्य् एतद् **वाङ्मयं तप उच्यते।**

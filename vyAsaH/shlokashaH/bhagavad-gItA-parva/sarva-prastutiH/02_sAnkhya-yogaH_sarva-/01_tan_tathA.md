@@ -74,6 +74,18 @@ When Arjuna thus sat, the Lord, opposing his action said: 'What is the reason fo
 
 भाष्यार्थवु-अर्जुनन शोकवन्नु होगलाडिसुवुदक्कागि प्रारंभिसिदुदु ई द्वितीयाध्यायवु. अदर मॊदलु मूरु श्लोकगळभिप्रायवन्नु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+SANJAYA SAID
+
+1 To him who was thus overpowered by compassion, whose eyes were full of tears and troubled, and who was despondent, Sri Krsna (Madhu- sudana) spoke these words
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (2.1):** Sanjaya said: Sri Krishna addressing Arjuna who was. as said before , overcome with compassion with tears filling his eyes and whose mind was depressed, uttered these words -
+</details>
 </details>
 
 सञ्जय उवाच --  
@@ -101,6 +113,7 @@ Sanjaya said - Lord said When Arjuna thus sat,
 एवम् उपविष्टे पार्थे – Gives the meaning of तं तथा कृपयाविष्टम् अश्रुपूर्णाकुलेक्षणम् । विषीदन्तम् । - repeating the state of Arjuna as told in previous adhyaya.
 
 </details>
+
 </details>
 
 कुतो ऽयम् अस्थाने समुत्थितः शोक इत्य् आक्षिप्य
@@ -137,6 +150,18 @@ the Lord, opposing his action, said: 'What is the reason for your misplaced grie
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एवमुपविष्टे पार्थ-ऎंबुदरिंद हिंदिन अध्यायार्थवु अनुवदिसल्पट्टितु, अर्जुननु हीगॆ शोकाकुलनागि ऒंदुकडॆ सुम्मनॆ कूतुबिडलागि, अस्थाने - योग्यवल्लद संदर्भदल्लि, श्री यामुनेयर श्लोकवन्नु मनस्सिनल्लिट्टु हेळिरु त्तारॆ. इदु तं तथा ऎंबल्लिरुव तथा शब्दार्थवु, समुपस्थितः - प्राप्तवाद, अयं शोकः - ई शोकवु, कुतः - याव कारणदिंदुंटादुदु ? इत्याक्षि - ऎंदु आक्षेपिसि, (इदु मूलद ऎरडनॆय श्लोकद पूर्वार्ध तात्पर्यवु) तमिमं - अंतह ई, विषवस्थं - व्यत्यस्तवाद विषयदल्लुंटाद, अविद्वत्तेवितं तिळिवळिकॆयिल्लदवरिगुंटागबहुदाद, इदु अनार्य जुष्टं ऎंबुदर तात्सरवु, अतत्ववादवुगळिंद आरात् याताः दूरवागि होगिरुववरु आररु, हागल्लदवरु अनार्यरु, अवरुगळिंद हॊंदलु योग्यवादुदु ई शोकवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 Whence has this unworthy weakness, 0 Arjuna come to you in this tryung situation (a weakness) which is loved by the ag- noble, which bars the attainment of Svarga and which brings about dagrace?
+
+3 Do not get into unmanly weakness, O Arjuna (son of Prthā)! That does not become you Give up this base weakness of heart, and arise! O Subduer of foes!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+When Arjuna sank thus to his seat in the chariot, Sri Krishna disapproved of his action and said 'what is the cause of this misplaced grief?
 </details>
 </details>
 
@@ -182,6 +207,21 @@ Arise for battle, abandoning this grief, which has arisen in a critical situatio
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 परलोकवि रोधिनं परलोकद श्रेयस्सु गळिगॆ प्रतिबंधकवादुदागियू, (अस्वर्ग॰ ऎंबु दर व्याख्यानवु अकीरिकरं - निन्न यशस्सिगॆ विरोधवादुदागियू, अतिक्षुद्रं तुंबा नीचवागियू, हृदयद दौर्बल्यदिंदुंटादुदागियू इरुव, शोक वन्नु, परित्यज्य - संपूर्णवागि बिट्टु, युद्धायो - युद्धक्कागि एळु. युद्धायोत्तिष्ठ इति श्री भगवानुवाच - ऎंदु लक्ष्मीयुक्तनाद भगवंतनु हेळिदनु. इल्लि शोकक्के कारणविल्लवु ऎंबभिप्रायदिंद विषमवाद विषयवॆंदु विषमे समु पस्थितं ऎंदु प्रयोगवु, दुष्टराजर निग्रहवु क्षत्रियधर्मवु, अंतह तन्न उचितवाद धर्मत्यागमाडिदुदरिंद हागॆ प्रयोगवु. अर्जुननेनू अज्ञानिय ल्लवु, गुरुगळिंद शिक्षितनागि ज्ञानियु, अंतवनिगॆ अनार जुष्टवाद शोकवु युक्तवल्लवु. हागॆ शिक्षितनागिरुवदरिंद पारलौकिक श्रेयस्सि नल्लि ममतॆयिर बेकु, अंथाद्दन्नु बिट्टु इंतह अस्वर्गवाद शोकदल्लि मग्ननागिरुवदुचितवल्लवु, मत्तु महावीरर कुलदल्लि जनिसि, महापराक्रमि ऎंदू, परंतपनॆंदू हेळि सिकॊंडु, हीगॆ शोकलालसनादरॆ अदु अकीर्तिकरवादुदु, इंतह अति कुद्र वाद हृदयदौरल्यदिंदुंटाद विषादवु निनगॆ ऎल्लिंदय्या बंतु ऎंदु धिक्करिसि, इंतह शोकवन्नु दूर तॊलगिसि युद्धक्कॆ सन्नद्धनागॆंदु श्री कृष्णनु हेळिदनु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As the son of Prtha (Arjuna) sat thus, the Lord objected reproach- fully, “ Whence has come this grief inopportunely ?” And He said (to hum) “Rise to fight, giving up completely this grief, which has come ina trying situation, which is courted by the unwise, which is a hindrance to the attainment of (a happy state in) the other world, which is produt - tive of disgrace, which is extremely base and which is caused by weak- ness of heart"
+
+The son of Prthā ( Arjuna ), being agitated by love, poty and fear of sin in what is righteous, and not knowing that what the Lord said was most beneficial spoke again as follows
+
+**Notes:**  
+22 Sri Rāmānuja explains pradigdha in sprinkling and also suggests upasecana or sauce pradigdha also 18 sauce by upasreya which refers to One of the meanings of Verte 91
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Stand up for battle, giving up this grief completely, this grief which has arisen at a critical juncture and which comes in men bereft of understanding, which is an impediment to attain heaven, which brings ill - fame, is extremely despicable and which is engendered by weak-heartedness' (1-3).
 </details>
 </details>
 </details>

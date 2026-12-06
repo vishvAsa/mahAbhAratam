@@ -97,6 +97,11 @@ What was told as नित्ययुक्ताः in the second sloka is mea
 
 भाष्यार्थवु:-धरामृतं ऎंबुदु कर्मधारयवॆंदु तोरिसुवद क्कागि धम्मंच अमृतंच धरामृतं ऎंब व्याख्यानवु ; धरादनपेतं धर्मदिंदले कूडिदुदु यावुदो, अदु धर' ऎंदॆनिसुत्तदॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ye tu dharmaamritham idam yathoktham paryupaasathe shraddhadhaanaa math-paramaa bhaktaas te 'teeva me priyaah (20)
+</details>
 </details>
 
 धर्म्यं चामृतं चेति **धर्म्यामृतं,** **ये तु** प्राप्य-समं प्रापकं भक्ति-योगं
@@ -119,6 +124,16 @@ But those who follow Bhakti Yoga - 'which is a nectar of virtuous duty,' i.e., w
 
 शास्त्र चोदित धर्मदिंद कूडिदुदु, इदरिंद शास्रोक्तवागि मोक्षार्थ साधन रूपवादु दागि इरुव ऎंबर्थवु. अमृत शब्दवु फलरूप मोक्षवन्नु बोधिसुत्तदॆ; आदुदरिंद मोक्षदहागॆ भोग्यवागि, उपासनकालदल्लि उंटागुव सुखवु निरति शयवादुदु ऎंदु हेळल्पट्टितु. आदुदरिंद “तमेनं विद्वानमृत इह भवति” ऎंदु श्रुतियु ई भोग्यत्ववन्नु कॊंडाडिरुत्तदॆ. श्री देशिकरवरू ई उपासन सुखवु “भजनसुखमेकस्य विपुलं” ऎंदु कॊंडाडिरुत्तारॆ. श्रुतियू “मानस मिति विद्वांसः तस्माद्विद्वांस एव मानसेरम” ऎंबल्लि हागॆये हेळिरुत्तदॆ. जीवन्मुक्तनु ऎंबर्थवल्लवु, जीवदॆरॆयल्ले संपूर्ण मुक्तन भाववु असाध्यवु, येतु - यारादरे, प्राप्य समरि - प्राप्यक्कॆ समवागि माडुव, प्रापकं भक्तियोगं-साद्योपायवागिरुव, भक्ति योगवन्नु, यथोक्तं, ऎंदरॆ “मय्यावेश्य मनोयेवां” इत्यादिना-
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 But those devotees who adopt this nectar of virtuous conduct as taught above, who are full of faith and who hold Me as the highest they are exceedingly dear to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That which is dharma-driven as also like nectar is bhaktiyoga.
+</details>
 </details>
 
 **यथोक्तं** "मय्यावेश्य मनो ये माम्" (गीता 12।2) इत्यादिना उक्तेन प्रकारेण **उपासते,**
@@ -139,6 +154,16 @@ as stated above, i.e., in the manner taught in the stanza beginning with 'Those 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंबिवे मॊदलादुदरिंद नन्नन्नु, उक्रेन प्रकारेण - हिंदॆ १३ नॆय श्लोक दिंदारंभिसि हेळिद प्रकारवागि, उपासते - उपासिसुत्तारो, ते भक्ता8 - अंतह फलाभिसंधिरहितकर्मनिष्ठॆयिंद कूडिद उपासकरु, अतितरां मम प्रियाः - ननगॆ अत्यंत प्रियरु, अर्थार्थियू आतनू भक्तरे; हागॆये जिज्ञासुवू भक्तने; आदरॆ इवरुगळु अतितरां प्रियरागुवदिल्लवु, “उदाराशि सत्व एनैते” ऎंदु इष्टु मात्रवे श्लाघिसल्पट्टितु. हागादरॆ इवरु यारु ऎंदरॆ हिंदॆ “ज्ञानीताव मे मतम्” ऎंदु हेळल्पट्टवरु. नन्न उपा सकरागि नन्नल्ले इट्ट मनोबुद्धिगळन्नुळ्ळवरादुदरिंद, अतितरां मम प्रिया - अत्यंत ननगॆ इष्टरादवरु, अवरिगॆ अनुग्रहवॆंबुदु सिद्दवु ऎंब तात्परवु. इंतह ज्ञानिये पूत्व षट्कद अंत्य श्लोकदल्लि “युक्ततमो मतः” ऎंदू हेळल्पट्टवनु. ई श्लोकवु हिंदॆ अर्जुननिगॆ हेळिद उत्तरवन्ने निगमनदल्लि हेळुत्तदॆंदु भाविसदॆ, कॆलवरु “ अद्वेष्टा सत्वभूतानां” ऎंदु हि॰दॆ हेळिदुदर उपसंहारवॆंदु हेळुवरु. इदु हेगॆ कॊडुत्तदो तिळि यदु. “अद्वेष्टा” ऎंदारंभिसिद श्लोकगळल्लि मनश्यानि इल्लद उपासकन हेगॆ वरिसिदरॆ चित्रसमाधानवुंटागि तन्न अनुग्रहक्कॆ पात्रनागुवनॆंदु एळु श्लोकगळिंद उपपादिसि हेळिरुत्तारॆ. अवॆल्ला ई श्लोकदल्लि ऎल्लि अडगिवॆ ? अर्जुन प्रश्नॆगॆ अध्यायांत्यदल्लि निष्कर्षॆयिंद उत्तरवन्नु हेळि मुगिसबेडवे ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But those who adopt the discipline of devotion,615 which 18 the nectar in accord with virtuous conduct, that is which is in accord with virtuous conduct and is nectar, and which, though the means, 18 equal to the object of attan ment (in being desirable)-(adopt it) as taught above, that is, in the manner stated in the passage beginning with, "Those who fixing their minds on Me (XII 2).- these devoteer are exceedingly deer to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is at once a means with an end in itself, 'conferring bliss' to those practising it as taught in the text 12.2.
 </details>
 </details>
 
@@ -185,6 +210,11 @@ such devotees are exceedingly dear to Me.
 आचार्य हृदयान्वेषिणी
 
 ऎंब कन्नड अर्थ तात्परादिगळू समाप्तवादुवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such devotees are extremely dear to Me (20).
 </details>
 </details>
 </details>

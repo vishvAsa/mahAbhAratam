@@ -74,6 +74,11 @@ title = "48 न वेदयज्ञाध्ययनैर्न"
 
 इल्लि अहं नृलोके द्रष्टुंतदन्नेन नशक्यः ऎंदु गीताचाररु हेळिरुवदर मुख्य तात्परवेनॆंदरॆ ? उपासनदिंद तन्न साक्षात्कारवु अनेक राद मुक्तियन्नु हॊंदुववरिगॆ इल्लिये उपास्य दिव्य मङ्गळ विग्रहानुसार वागि लभिसबहुदु. आदरॆ नीनल्लद इन्नु यारू प्रत्यक्षवागि ई लोकदल्ले ई प्राप्य रूपवन्नु नोडलु साध्यविल्लवु ; मुक्तियन्नु हॊंदिदागले साध्यवे विना ई लोकदल्ले ऎंदिगू साध्यविल्लवॆंबुदु मुख्याभिप्रायवु. नृलोके ! नशक्यः ऎंदु हेळिरुवदरिंद इदु विश्वरूपवॆंदु अन्वयिसलु सात्माना कूडुवुदिल्लवु ; विश्वरूपवन्नु इतररिगू तोरिसिरुवदरिंद.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+can be
+</details>
 </details>
 
 **एवं-रूपः** यथावस्थितो **ऽहं**
@@ -105,6 +110,16 @@ To the question – ‘why no one other than me has seen such form? Is it not po
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:- एवं रूपः ऎंदरॆ यथावस्थितोहं - सरियाद स्वरूप" प्रदर करूपवुळ्ळ नानु. इदरिंद अवतारद मानुषरूपवू कूड अप्राकृतवादरू, अदु यथावस्थित भाववन्नु प्रदर्शिसलारदादुदरिंद, यथाव स्मितरूपवु परवासुदेवरूपवु ऎंदु भाविसतक्कद्दु. मयि भक्तिमतः – `नन्नल्लि विशेष भक्तियुळ्ळ निनगिंतलू, इन्नू कर्मयोगवन्ने सरियागि अनुष्ठ सदे इरुवाग भक्तिमतः ऎंब प्रयोगवु हेगॆ ? ऎंदरॆ नरावतारियागि भक्ति र्मा आदुदरिंद ऎंब भाववु. अनेन - इतरनिंद ऎंदरॆ एकांत भक्तिरहितेन केनापि पुरुषेण - इंतह एकांत भक्तियिल्लद याव साधारण पुरुषनिंदागलि, मेलॆ हेळिद केवल वेद यज्ञादिगळिंद, इल्लि आदिशब्ददिंद मूलदल्लि हेळिरुव, अध्ययन, दान, क्रिया, तपस्सुगळु हेळल्पट्टवु, द्रष्टुं - साक्षात्तागि नोडलु नशक्यं - साध्यवल्लवु. “तमेतं वेदानुवचनेन ब्राह्मणा विविदषंति यजैन दानेन तपसाऽनाशकेन” (बृ. ६. ४. २२.) ऎंबल्लि यज्ञदान तपस्सुगळु वेदाध्ययन इवॆल्लवू परब्रह्मवन्नु तिळियलु साधनवॆंदु हेळिरुवाग, इल्लि अवुगळन्नु निषेधिसि हेळिदुदु हेगॆ ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 Not by (study of) the Vedas. (by) the sacrifices, or (by) recitals of the sacred scriptures, not by gifts, not by rituals nor by fierce austerities can I be seen as of this form in the world of men by anyone other than yourself, O Arjuna (Kurupra ira)!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, in this mortal world, I cannot be seen either through the study of Vedas, or by performing sacrifices, or by charity, or by pious activities or by severe penances.
 </details>
 </details>
 
@@ -166,6 +181,25 @@ In this form, which represents My real nature, I cannot be realised by such mean
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इवुगळु सहकारियागि आगबहुदु. हागादरॆ एतरिंद साध्यवॆंदरॆ, ऐकांतिक भक्तियिंदले मनस्सिन मूलक साक्षात्करिसुवदु साध्य वॆंदु हेळिदरु ; अष्टु मात्रवे अल्लवु ; अंतह भक्तियिंद आतनु सुप्रीत नागि अनुग्रहोन्मुखनागबेकु. हीगादरेने साध्यवे विना अन्यथा साध्यवल्ल वॆंदू, उपदेशिसिदरु. श्रीकृष्णनन्नु मनुष्यावतारियागि ऎल्लरू एनॊंदू व्यत्यासविल्लदॆ नोडुत्तारॆ, अदु ऎल्लरिगू बीदियल्लि होगुत्तिद्दरॆ साध्यवागिदॆ यल्ला ऎंदरॆ आ रूपवु मरॆसिकॊंडिरुव रूपवु ; अहं वो बांधवो जातः ऎंदु हेळलनुकूलवादुदु ; यथावदवस्थितवादुदल्लवु. सत्येश्वरन
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I, of this form, that is, as I am in reality, cannot be seen through such means merely as (study of) the Vedas, (performance of) sacrifices
+
+etc., by any one who is without exclusive devotion and who is other than yourself who are full of devotion to Me
+
+**Notes:**  
+576 By Veda 16 moant listening to the exposition of the meaning of the unptures, while adhyayana' is reciting the sacred texts Kryda' here mean rituals other than vaj, as (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This form being My real nature, I cannot be realised through the medium of Vedas, sacrifices etc., by anyone who is having
+
+'ananya' (exclusive) Bhakti or complete devotion towards Me.
+
+(other than yourself) (48).
 </details>
 </details>
 </details>

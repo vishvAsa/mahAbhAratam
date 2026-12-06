@@ -67,6 +67,18 @@ title = "21 सुखमात्यन्तिकं"
 
 [[२२-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Where one experiences boundless happiness which can be apprehended only by the intellect but is beyond the grasp of the senses , moves not from that condition
+
+[[२३-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 **यत् तद् अतीन्द्रियम्** आत्म-बुद्ध्य्-एक-**ग्राह्यम् आत्यन्तिकं सुखं यत्र च** योगे **वेत्ति** -- अनुभवति,

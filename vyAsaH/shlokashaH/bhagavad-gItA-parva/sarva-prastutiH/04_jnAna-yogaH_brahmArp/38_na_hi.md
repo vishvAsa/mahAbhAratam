@@ -92,6 +92,20 @@ Nothing here in this world purifies like this knowledge; for the knowledge of th
 
 भाष्यार्थवु :- हिंदिन श्लोकदल्लि ज्ञानाग्नि यु सर्वपाप समूहवन्नू दहिसिबिडुत्तदॆंदु हेळिदरु. अदरिंदुंटागुव फलवेनॆंबुदु ई श्लोकदल्लि उस पादिसल्पडुत्तदॆ. तन्न आत्मवे, तन्न नैजवाद पुर्वा' ऎंदु हेळिसिकॊळ्ळलु नन्न कृपॆयिंद अर्हवाद परिशुद्धावस्थॆयन्नु तानागिये हॊंदुत्तानॆंदु हेळुत्तारॆ. आदुदरिंदले यस्मात् तस्मात् ऎंबदागि व्याख्यानवु, यस्मात्-याव कारणद दॆरॆयिंद, आत्मज्ञानेन सदृशं - आत्म ज्ञानक्कॆ समानवाद, पवित्रं ऎंदरॆ शुद्धिकरं - शुद्धि माडुवंथाद्दु, इह ऎंदरॆ जगति - जगत्तिनल्लि, वस्त्रंतरं - बेरे वस्तुवु, न विद्यते- इल्लवो, तस्मात् - आ कारणद दॆशॆयिंद, आत्मज्ञानं- जीवात्मस्वरूपद यथार्थ ज्ञानवु, सत्व पापं नाशयतीत्य‌ 8 - समस्त पाप वन्नू नाशगॊळॆसुत्तदॆंबर्थवु. यस्मात् तस्मात् - ऎंदु व्याख्यानमाडिरु वदरिंद हिंदिन श्लोकक्कू ई श्लोकक्कू इरुव संगतियन्नु व्यक्तपडिसिरुत्तारॆ. ई अत्मयाथात्मज्ञानक्कॆ पवित्र माडुव माहात्मियिरुवदरिंदले ऎल्ला पाप गळू नाशहॊंदुत्तवॆ. अथवा ऎल्ला पापगळू ई ज्ञानदिंद नाशहॊंदुवद रिंद, इदु तुंबा पवित्रीकरिसुव माहात्मियुळ्ळदॆंदू हेळबहुदु. इल्लि ज्ञान क्किंतलू शुद्धिकरवाद वस्त्रंतरवु बेरॆयिल्लवॆंदु हेळिदुदरिंद ज्ञानवू कूड नम्म सिद्धांतरीत्या द्रव्यवॆंदु हेळल्पट्टितु. अवस्थाश्रयत्ववू ज्ञानक्कॆ इरु वदरिंद द्रव्यवॆंदु हेळिसिकॊळ्ळलु अभ्यंतरविल्लवु. इल्लि वस्त्रंतरविल्लवॆंदु हेळिरुवदु सरिये ? याव स्मृतियल्लि “क्षेत्रज्ञ सेश्वर ज्ञानाद्विरु द्विः परमामता” (३. १) ईश्वरज्ञानवु क्षेत्रज्ञनिगॆ सर्वश्रेष्ठवाद पावन वादुदु ऎंदु हेळिदॆयल्ला?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 For there is no purifier here equal to knowledge He who has attained success in karma-yoga finds it (ie, such knowledge) of his own accord in himself in course of time
+
+The meaning is that the knowledge of the self destroys all sin, because here, in this world, there is no other thing which is equal to the knowledge of the self as a purifier, as making for purity
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** ashes.
+
+'Pavithram used to describe 'aathmajnaana' - there is nothing as pure as the knowledge of the self, which destroys all evil.
+</details>
 </details>
 
 
@@ -130,6 +144,16 @@ He who has reached perfection by practising Karma Yoga in its form of knowledge 
 
 उत्तरार्धक्कॆ व्याख्यान बरॆयुत्तारॆ. इंतह आत्म याथात्मज्ञानवु उंटा गुव बगॆ हेगॆ ? इंतह ज्ञानवु आवश्यकवु, अदन्नु हॊंदबेकॆंब अभिसंधिये इल्लदिरुवाग अदु हेगॆ उंटादीतु ऎंब शाविनल्लि कर्मयोगवन्नु अनुष्ठ सुत्ताबरुववनिगॆ स्वयं तानागिये उंटागुत्तदॆंदु श्रीकृष्ण भगर्वारवरु उपदेशिसुत्तारॆ. तत् - ऎंद, तथाविधं ज्ञानं - सर्व पापगळन्नू होग लाडिसुव अंतह माहात्मियुळ्ळ ई ज्ञानपन्नु, यथोपदेशं - गुरुगळिंद हॊंदिद उपदेशक्कनुगुणवागि अथवा लोकगुरुवाद तानु उपदेशिसिद रीतियल्लि, अहरहरनुष्ठियमान ज्ञानाकार कयोगेन - प्रति दिनदल्ल अनुष्ठिसल्पट्ट ज्ञानाकारवुळ्ळ कर्मयोगदिंद, संसिद्धः - सिद्धि यन्नु हॊंदिदवनागि, कालेन - कालक्रमदिंद, स्वात्मनि - तन्न आत्मा विनविष यदल्लि, आत्मसाक्षिकवागिये, स्वयमेव इन्नु यावुदर सहायवू बेकिल्लदॆ लभते - हॊंदुत्तानॆंब भाववु, कषाये कप ततोज्ञानंप्रव रते” ऎंदु हेळिरुव हागॆ कर्मयोगानुष्ठानदिंद पापगळु कळॆदहागॆल्ला ज्ञानोत्पत्तियागुत्ता कॊनॆगॆ परभक्तियू कूड लभिसुत्तदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+212 One who has succeeded in karma-yoga which is of the form of knowledge and which is practised day by day in the way taught, in course of time, of his own accord attains it-that is, knowledge of that kind---in himself.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"Tath' meaning such knowledge being acquired in the manner of teaching ; with daily practice of Karma Yoga in the form of knowledge, one will attain knowledge of own self in due course of time (38).
+</details>
 </details>
 
 
@@ -140,6 +164,11 @@ He who has reached perfection by practising Karma Yoga in its form of knowledge 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna expounds the same lucidly thus:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+II (Sri Krsna) explains the same very clearly thus
 </details>
 </details>
 </details>

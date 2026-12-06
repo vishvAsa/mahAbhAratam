@@ -62,6 +62,18 @@ Bhagavaan Sri-Krishna (Bhagavaan, shaadguNya pari-puurna – with all 6 Opulence
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: Arjuna, how has this despondency overtaken you in this crisis? It is not befitting noble person . It is disgraceful and prevents one from attaining heaven
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

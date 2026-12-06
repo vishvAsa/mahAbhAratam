@@ -78,6 +78,18 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 
 भाष्यार्थवु-हीगॆ ई मूवरू जन्म परंपरॆगळन्नू ऎत्तुत्ता होगि, तम्म तम्म गुणगळ प्रवद्धियन्नु माडिकॊंडरॆ, उंटागुव फलितांशवेनॆं बुदु ई श्लोकदल्लि उपदेशिसल्पडुत्तदॆ. एवमुक्तन प्रकारेण - हिंदॆये हेळल्पट्ट रीतियल्लि, सत्यस्था ऊर्ध्वं गच्छन्नि ऎंदरॆ क्रमेण संसार बंधाक्षं गच्छन्ति - उत्तरोत्तरातिशयित सगुणवुळ्ळ जन्म मूलक क्रमवागि संसारबंध बिडुगडॆयन्नु हॊंदुवरु, ऎंदरॆ दिव्य वैकुंठवन्नु होगि सेरुवरु ऎंब तात्पर्यवु. इदरिंद ग्रहिसतक्क अंशवु संसार बंध दिंद तप्पिसिकॊळ्ळुवदक्कॆ उपायवु सत्वगुणद प्राचुर्यदिंदुंटागुवदु ऎंबुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 Those who remain in the sativa go up, those characterised by the rajas stay in the middle, and those characterised by the tamas, adhering to the activities of this vilest quality, go down.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who abide in the quality of Sattva rise upwards; those in Rajas remain in the middle, and those abiding in tendencies of Tamas go down (hellish worlds).
+
+'Sattvastthaaha oordhvamgacchanthi' means that those abiding in Sattva rise upwards liberated from Samsaara.
+</details>
 </details>
 
 रजसः स्वर्गादि-फल-लोभ-करत्वाद् **राजसाः**  
@@ -110,6 +122,18 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 
 beck ack 6-6 sh
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who remain in the sattva go up thus, in the manner described above, that is, they attain freedom step by step from the bords of samsära As the rajas is productive of covetousness for Svarga and such other fruits, those characterised by the rayas carry out works which are the means for achieving such fruits they when experience those fruits they are again born (in this world) and carry out the very same works Thus, they stay in the middle This (series of experiences) 18 indeed misery for the most part, as it is marked by recurring births
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those given to such results.
+
+They are given to rebirths, engage in the very acts and 'remain in the middle'.
+</details>
 </details>
 
 **तामसास् तु जघन्य-गुण-वृत्ति-स्था**  
@@ -139,6 +163,16 @@ Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever wors
 
 संततियन्नु हॊंदुत्ता हीगॆ मध्यॆ निल्लोणवु ; पुनरावृत्तितया - पुनः पुनः जन्मवॆत्तुवदरिंद, दुःखप्रायवेन- दुःखक्कॆ समानवादुदे, तामसास्तु तमोगुणवृद्धियिंद जन्मवॆत्तुवादरो, जघन्यगुण वृत्ति स्था ऎंदरॆ उत्त रोत्तरनिकृष्टतम गुणवृत्ति षु स्थितः - मुंदॆ मुंदक्कॆ तुंबा निकृष्टगळाद गुणगळू मत्तु वृत्तिगळल्लि इरुववरागि,” अधोगच्छन्ति कॆळकॆळगॆ होगुत्ता दुरवस्थॆयन्नु हॊंदुवरु अदु हेगॆ ऎंबुदन्नु व्यक्तपडिसुत्तारॆ मॊदलु अन्नं कॊनॆयवर्णदवरागि ऎंदरॆ शूद्ररागिरुविकॆयन्नु अथवा पंचम रागिरुविकॆयन्नू, ततः 4 अनंतर, क्रिमि कीटादि जन्मवन्नु, स्थावरं मर गिड मॊदलाद जन्मवन्नू, ततोपि-अदक्किंतलू गुल्मलतां- पॊदरु बळ्ळि यागिरुव भाववन्नू, ततत्त्व अल्लिंद मुंदक्कॆ, शिलाकाष्ठ लोष्ठवादित्व कल्लु कट्टिगॆ मण्णिन हॆंटॆ हुल्लु इवे मॊदलादवुगळल्लि सेरिरुव अवस्थॆयन्नु, गच्छत्यर्थः - हॊंदुवरु ऎंब तात्पर्यवु. शिलालो गळु: प्राणिगळे ऎंदरॆ अवुगळन्नु ई अणुवाद आत्मनु हॊंदि बहुकाल हागॆये इद्दु बिडुव नॆंब भाववु अहलैयु शिलॆयादळु ऎंदरॆ इदे अभिप्रायवु छांदोग्यद ५, १०: टरल्लि आ मेघ भूत्वा प्रवर्षतीत इह “हि यवा” ऎंब वाक्यदल्लि पुनर्जन्मवॆत्तुववनु धमाडिवार्गवन्नु हॊंदिदवनु, मेघ दल्लि सेरिकॊंडु, वर्षद मूलक जलाशयद मूलक भत्त गोधियल्लि सेरि कॊंडु, अदन्नु तिंद प्राणिय रेतस्सिनल्लि सेरिकॊंडु, अल्लिंद योषि दर्भवन्नु सेरि पुनर्जन्मवन्नु हॊंदबहुदु ऎंदु हेळल्पट्टिरुत्तदॆ, आदरॆ शामसियादवनु, देहावसानानंतर वर्षदल्लि सेरिकॊंडनंतर भगवन्नि ग्रहक्कॆ पात्रनादुदरिंद जलाशयवन्नु सेरदॆ शिला काष्ट षानिगळन्नु सेरि लॆक्कविल्ल दष्टु काल अल्लिये इद्दु बिट्टु मुंदक्कॆ श्रेयस्सन्नु हॊंदलु अवकाशविल्लद दुस्थितियन्नु हॊंदबहुदु ऎंब तात्पर्यदिंद श्री यतिवर्यरु हागॆ व्याख्यानवन्नु माडिरुत्तारॆ, आदुदरिंदले ई मेलिन छांदोग्य वाक्यदल्लि * आतो, खलु दरि पतरं' ऎंब प्रयोगवु, हागॆ वर्षदल्लि शिलॆ मॊदलाद स्थळदल्लि बिद्द जीवनु अल्लिंद मुंदक्कॆ हॊरटुबरलु असाध्यवाद दुरवस्थॆयन्नु हॊंदुवनु ऎंब भाववन्नु सूचिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those characterised by the tamas adhere to the activities of the vilest quality, that 18, they adhere to the qualities of the tamoguna, which become increasingly vile The meaning is that they attain (in order) the lowest condition (among human beings), then the state of animals, then birth as worms, insects etc, then the state of immovable things, and even there the state of shrubs and creepers, and finally the states of stones, dried up wood, clod, straw and such things
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those caught in Tamas slide to lower levels with Tamas increasing - they touch lowest of human beings initially and end up as animals, thereon as worms and progressively immovable things, shrubs, creepers and ultimately stone/wood / clod of earth / straw etc: Now the Lord speaks on the effect of holy food and actions done without expecting fruits on those given to Sattva and its gradual ascending trend (18).
+</details>
 </details>
 
 आहार-विशेषैः फलाभिसन्धि-रहित-सुकृत-विशेषैश् च  
@@ -154,6 +188,11 @@ Sri Krsna now teaches about the manner of those in whom the Sattva has gradually
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई श्लोकदल्लि ऊर्ध्व मत्तु अदश्यब्दगळ प्रयोगदिंद श्रेयस्सिगॆ कारणभूतवाद उत्तरो तर जन्मगळू मत्तु केशादिगळिगॆ कारण भूतगळाद निकृष्ण जन्मगळ परंप रयू बोधितवु, मत्तु ऊर्ध्वशब्द स्वारस्यदिंद - सत्वनिगॆ ऒंदानॊंदु कालदल्लि, मोक्षप्राप्तियू तामसिगॆ ऒंदानॊंदु कालदल्लि नरकपाय उंटागबहुदॆंबुदू सूचितवु 11१८!!
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krana) now speaks about the way in which those in whom the sattva has increased in a series of stages through particular kind of food and particular good deeds done without desire for fruits go upward by transcending the gunas
 </details>
 </details>
 </details>

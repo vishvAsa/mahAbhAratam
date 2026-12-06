@@ -62,6 +62,14 @@ title = "43 शौर्यन् तेजो"
 
 भाष्यार्थवु-शौर्यवॆंदरॆ युद्ध निर्भय प्रवेश सामर्थ्यव युद्धदल्लि सैन्यद ऎदुरिगॆ निर्भयवागि प्रवेशिसुव सामर्थ्यवु ; “शूरं भीरुं” ऎंदिरुवदरिंद, युद्धदल्लि ओडिहोगुवनु भीरुवु, हागल्लदवनु शूरनु, आदुद रिंद शौर्यवॆंदरॆ निर्भयवागि सैन्यवन्नु प्रवेशिसि युद्ध माडुव सामर्थ्य वॆंदु भाष्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+43. Herowem, invincibility, resoluteness, skill as also dauntlessness even in battle, generosity, and masterfulness-this is the duty of the Keatriya arising from his innate disposition,
+</details>
+
+
+
 </details>
 
 **तेजः** परैर् अनभिभवनीयता।
@@ -100,6 +108,16 @@ title = "43 शौर्यन् तेजो"
 दाक्ष्याद् धृतेर् विशेषो **विघ्नोपनिपाते ऽपीति** दर्शितः।  
 प्रवृत्ति-सामर्थ्यात् प्रवृत्तापरित्यागो ह्य् अन्य एव।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Heroism (auryam) 18 the capacity to get into a battle without feeling any fear Invincibility (tejas) is the ability to remain undefeated by enemies Resoluteness (dhrts) is the ability, in respect of a work that has been started, to complete it, in spite of obstacles coming up. Skill (daksyam) is the ability to carry out all works Dauntlessness even in battle is not retiring (from battle) even when one's death in felt to be inevitable Generosity is the giving away of one's own wealth till it becomes wholly the property of others Masterfulness is the ability to rule all men other than oneself
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Valour - fighting without fear; Invincibility (power) - remaining undefeated by others; firmness-completing a task already begun despite obstacles; cleverness - able to complete all tasks; Apalaayana - not fleeing when death is staring at one; generosity - gifting possessions even to the full; leadership- able to govern all; these form the inherent nature of (and the duties flowing from them to) Kshathriyas (43).
+</details>
 </details>
 
 **युद्धे चाप्य् अपलायनं** युद्धे चात्म-मरण-निश्चये ऽप्य् अनिवर्तनम्।
@@ -121,6 +139,13 @@ title = "43 शौर्यन् तेजो"
 
 युद्ध चाज्य पलायन - ऎंदरॆ युद्ध चात्ममरण निश्चयेपि - युद्ध दल्लि शत्रुविनिंद तनगॆ मरणवु सिद्धवॆंदु तिळिदिद्दरू कूड, अनिवरनं-हिंतिरुगि ओडिहोगदिरोणवु, दानं - ऎंदरॆ आत्मीयस्य धनस्य - धन्मदिंद गळिसिद तन्न धनद, इल्लि धनशब्दवु दानमाडलु विहितवादुवुगळिगॆल्ला उपलक्षणवु, गृह क्षेत्रगौ मॊदलादुवु, परस्वतापादन पर त्याग:- मुंदक्कॆ तनगॆ एनू संभंधविल्लदहागॆ इतररस्वत्तागि माडुववरॆगू त्यागवु ऎंदरॆ कॊट्टु बिडोणवु, ईश्वरभाववॆंदरॆ स्वव्यतिरिक्त सकलजन नियमन सामर्थ्यम् - तनगिंतलू बेरॆयागि तनगॆ अधीनरागिरुव समस्त जनवन्नू नियमिसुव सामर्थ्यवु; दुष्ट
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This is the duty of the Ksatriya arising from his own innate disposition
+
+Farming cattle-breeding, and trade comprise the duty of the Vaidya arising from his innate dispontion
+</details>
 </details>
 
 **दानम्** आत्मीयस्य द्रव्यस्य पर-स्वत्वापादन-पर्यन्तस् त्यागः;
@@ -130,6 +155,11 @@ title = "43 शौर्यन् तेजो"
 <details><summary>आदिदेवानन्दः</summary>
 
 'Generosity' is parting with one's own possessions to others even to its entirety.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Farming is ploughing (the land) with a view to produce crops The meaning of cattle-breeding is looking after kine Trade In the activity which leads to the amassing of wealth and which consists of buying and selling
 </details>
 </details>
 
@@ -153,6 +183,14 @@ title = "43 शौर्यन् तेजो"
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 निग्रह शिष्ट परिपालनारूपनियमनवु इल्लि विवक्षितवु; इल्लि सकलजन शब्ददिंद तनगॆ अधीनरागिरुव सकलजनवु हेळल्पट्टितु, एतत् - इवॆल्लवू, क्षत्रियस्य स्वभावजं कम्म, तन्न प्राचीन कर्मदिंद क्षत्रिययोनियल्लि जनिसिदवन कर्मवु; मूलदल्लिरुव क्षात्रंकर ऎंबुदक्कॆ क्षत्रियस्य करवॆंदु अर्थमाडिरुत्तारॆ. ई मेलॆ हेळिरुव गुणकरगळॆल्ला रजोगुणमूलवादुवादरू, इवु ईतनिगॆ विहित वृत्तिगळादुदरिंद इवुगळन्नु आतनु कर्म करफल सङ्गगळन्नु तॊरॆदु भगव प्रीतिगागि धर्म युद्धवन्नु माडिदरॆ अवु आतनिगॆ परम श्रेयस्सिगॆ हेतुवागुवद रल्लि संदेहविल्लवु ऎंब भाववु. इदू हिंदॆये हेळल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This is the duty of the Vaisya arising from his innate disposition
+
+**Notes:**  
+903 This refers to onete duty only Bhakts and prapaths are open to him ne to men of other oastes, as taught in IX 32 and elsewhere But T C considers caste duty as primary anything else should be done without hindering it
 </details>
 </details>
 </details>

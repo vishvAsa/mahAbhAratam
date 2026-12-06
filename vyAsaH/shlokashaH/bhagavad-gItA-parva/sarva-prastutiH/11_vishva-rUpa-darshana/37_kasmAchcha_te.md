@@ -101,6 +101,24 @@ Sloka 37 – second half
 
 अदु हेगॆ ऎंदरॆ, ब्रह्मणः ऎंदरॆ हिरण्यगर्भस्कापि, ऎल्ला क्षेत्रज्ञरिगू मूलपुरुषनु चतुर्मुखनु, अ॰तवनिगू कूड, आदिभूतायक- मूल भूतनागि सर्वक्कू कर्तावाद, ई ग्रंथदल्ले ब्रह्मशब्दवु नाल्कु अर्थगळल्लि उपयोगिसिरुवदरिंद इल्लि चतुरुखनु उद्देशनॆंदु हिरण्यगर्भनॆंदु व्याख्यानवु ते- निनगॆ ऎंब भाववु, हिरण्यगर्भादिगळु ई श्लोकदल्लि कर पदवागि हेळदिद्दरू, अल्लि युद्ध दर्शन कांक्षॆयिंद बंद चतुर्मुखादिगळु ऎंदु करपदवन्निट्टु कॊळ्ळबेकॆंदु हिरण्य गर्भादयः-ऎंब व्याख्यानवु कस्मातोः-याव कारणदिंद, ननमस्तुरु- नमस्करिसदे इरुवरु ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 And why should they not, O high-souled one bow down to You who are great, and are the first being and the creator even of Brahmå (the fourfaced creator)?
+
+O high-souled one! for what reason should Brahma and others not bow down to You, who are great and are the first (being) and the cause even of Brahma, that is, of Hirany agarbha the creator?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You, while terrified raakshas flee in all Kasma cha te na nameran
+
+O Mahaathman, to You who are the progenitor of even Brahma viz., Hiranyagarbha, and the First Being, why shouldn't he and others do 'namaskaaras' to You? (37a).
+
+O Anantha (infinite), Devesha (Lord of Lord's), Jagannivaasa (with
+
+You are Vaayu (wind-god), Yama (god of death), Agni (god of fire), Varuna (god of water), Shashaanka (the moon god), Prajapathi (the father of Brahma himself), and the great grand-sire (39a).
+</details>
 </details>
 
 **अनन्त देवेश जगन्निवास त्वम्** ए**वाक्षरं;**  
@@ -120,6 +138,21 @@ O Infinite, O Lord of the gods, O You who have the universe for Your abode! You 
 **तत्-परम्** इत्य् अस्य सामर्थ्याच् चात्राक्षर-सद्-असच्-छब्दानाम् अवर-तत्त्व-विषयत्वं न्याय्यं;  
 तत्र च भावाभाव-शब्दाभिलप्य-विकार-योगितया सद्-असच्-छब्दयोर् अचित्-परत्वं, निर्विकारतया ऽक्षर-शब्दस्य जीवात्म-विषयत्वं चोचितम् इत्य् अभिप्रायेणाह -- **न क्षरती**ति।  
 जीव-स्वरूपस्य निर्विकारत्वे श्रुतिं दर्शयति -- **न जायत** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 O Boundless One, Lord of the gods, O You who have the universe for Your dwelling place! You are the indestructible individual self, (matter which is both) the existent and the non-existent, and that (emancipated self) which is above these
+
+38. You are the First God and the Anorent Purusa the highest mupport of this unwerne
+
+You are
+
+O Boundless One, O Lord of the gods, 0 You who have the universe for Your dwelling place! You are the aksara, that which does not perish is the aksara, that is, the ultimate principle of the individual self For the individual self does not perish, as may be made out from the following and other Sruti texts "The intelligent self is not born, nor does it die" (Kath Up II 18)
+
+[
+
+The
 </details>
 </details>
 
@@ -148,6 +181,16 @@ You alone are the 'existent and the non-existent,' the principle of Prakrti, in 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदरॆ नमस्करिसिये नमस्करिसुवरु ऎंबर्थवु. हीगॆ नानाविधदिंदलू परमोपकारकनागि, समस्तक्कू कारणभूतनागिरुव निन्नन्नु प्राज्ञरु नमस्क रिसदे इरुत्तारॆयो ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+You alone are both the existent and the non-existent ultimate principle of matter (the prakrti), in its states as effect and as cause, is denoted by the words, sat' (that which 1) and avat' (that which is not) 567 You are both the state as effect (of the prakrts) which is denoted by the word sat on account of its being capable of division into names and forms, and also the causal state (of the prakrts), which is denoted by the word, asat, on account of its being incapable of such division What 18 above them, what is above that prakrt and the individual self in association with the prakti and is other than them, namely the category of the emancipated Soul You alone are that also
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hail, hail unto You a thousand times; repeated salutations to You once again (39b)
 </details>
 </details>
 
@@ -197,6 +240,19 @@ You alone are the 'existent and the non-existent,' the principle of Prakrti, in 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदिगू इल्लवॆंब भाववु तोरिबरुत्तदॆ. श्री कृष्णनु हेगॆ सर्वश्रेष्ठनॆंबुदन्नु मुंदिन एळूवरॆ श्लोकगळिंद तोरिसि, इंतह अत्यद्भुत महिमॆगळन्नुळ्ळवनागि, परमोपकारियागि परम हितैषियादवनन्नु यारादरू शरणुहॊंदि नमस्करिसदॆ इरुत्तारॆयो ? आदुदरिंद नीनु निस्समाभ्यधिकनु ऎंदु इन्नॊंदुसल अनुवादमाडि हेळि, प्रसादये ऎंदु अर्जुननु नमस्करिसुत्तानॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, You are the First God, the Ancient Purupa You are the highest support of the universe Because the universe rests in You, therefore You are the highest support of the universe 568 The meaning is that Yor alone constitute the highest support to the univer, which constitutes Your body on account of Your being ite Self
+
+**Notes:**  
+367 Sri Sankara takes ant and asat' to be the concept of existence and non-existence which seek to limit the unconditioned Absolute 568" Where the universe rests during the great dissolution and similar conditions", according to Sri Sankara TC refers to an interpretation of nidhana' as' avyakta' Verse 40]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Universe as Abode), Jeevaathma shareeraka (Jivaatma forming your body), Akshara (imperishable) - The individual self which is not perishable, You alone are the existent (sath) and non-existent (asath); both representing prakriti tattva (principle) - while the 'effect' state is 'sath' (name and forms), the 'asath' state is the cause (here subdivisions are not possible). While bound souls are associated with Prakrithi, the liberated souls are different. You are all these and beyond both (37b).
 </details>
 </details>
 </details>

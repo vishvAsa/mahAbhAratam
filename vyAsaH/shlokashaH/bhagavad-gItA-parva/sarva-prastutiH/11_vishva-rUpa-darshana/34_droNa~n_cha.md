@@ -75,6 +75,11 @@ llaall
 
 भाष्यार्थवु :- अर्जुननु अस्थान स्नेह कारुण्य धराधर भया कुल” नागि कथं भीष्म' ऎंदु हेळि तानु हेगॆ अधर्मवागि तोरुव युद्ध वन्नु माडलि ऎंदु शोकाकुलनागिद्दनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34 Do you slay Drona and Bhisma and Jayadratha and Karna and likewise other heroic warriors, who have been killed by Me Grieve not Fight You will be victorious over the enemies in the war
+</details>
 </details>
 
 द्रोण-भीष्म-कर्णादीन् कृतापराधतया **मयैव** हनने विनियुक्तान् **त्वं जहि;**  
@@ -98,6 +103,18 @@ Say Drona, Bhisma, Karna, etc., who have ben chosen for destruction by me alone,
 अदक्कॆ प्रतियागि ई श्लोकद मूलक सर्व समाधानवन्नु हेळुत्तारॆ.-द्रोण भीष्म कर्णार्दी-द्रोण भीष्म कर्णरे मॊदलादवरन्नु, कृतापराधतया ऎल्लरू अपरादमाडिदुद रिंद, मद्यवनन्निंदले, हनने विनियुर्क्ता कॊल्लल्पड बेकॆंदु नियमि सल्पट्टवरन्नु, त्वं जहि- नीनु जयिसु ऎंदरॆ, त्वं हन्या - नीनु अवरुगळन्नु कॊल्लबेकु ऎंब तात्पर्यवु आदरॆ इवरुगळु बंधुगळु, गुरुगळु तम्मं दिरु, राज्य भोगवन्नु अनुभविसुत्ता इरुववरु, इवरुगळन्नु हेगॆ कॊल्ललि इत्यादि आक्षेपगळन्नु तंदु शोकिसिद्दि यल्लवे, आ विषयदल्लि निनगॆ शोकक्कॆ कारणविल्लवॆंदु मुंदॆ तिळिसुत्तारॆ. एर्तागुर्र ई मेलॆ हेळिद गुरु गळन्नू, बंर्ध-कर्णनू, दुद्योधननू इवरे मॊदलाद अन्यानपि बंधु गळन्नू, इतररू आद, भोगसर्का-सुखवागि भोगगळन्नु अनुभविसुत्तिरुव वरन्नू, कथं हनिष्कामति-हेगॆ कॊल्ललि ? ऎंदरॆ कॊल्लुवदु अधरवल्लवे ऎंबभिप्रायदिंद ऎंब भाववु, मा व्यधिष्ठात ऎंदरॆ मान्यथां कृथाति-
 
 वन्नु माडबेड ; एकॆंदरॆ कारणवु व्यक्तवॆंदु व्याख्यानमाडुत्तारॆ यतः-याव कारणदिंद निनगॆ शोकक्कॆ कारणविल्लवॆंदरॆ, ते- अवरु, कृताप राधा-माडल्पट्ट अपराधवन्नुळ्ळवरु, ऎंदरॆ अवरुगळॆल्ला महापराधिगळु, आदुदरिंदले, मन-दुष्ट निग्रहदल्लि उद्युक्तनागिरुव नन्नि॰दले, हनने विनियुक्ता-कॊल्लल्पडुवदरल्लि नियमिसल्पट्टवरागिरुत्तारो, आ कारणदिंद ऎंब भाववु. दुद्योधनादिगळेनो साक्षात्तागि अपराधिगळु ; आ कारणदिंद अवरेनो हनने विनियुक्ता:- कॊल्लल्पडुवदरल्लि नियमिसल्पट्टवरागिरुत्तारो, आ कारणदिंद ऎंब भाववु. दुद्योधनादिगळेनो साक्षात्तागि अपराधिगळु ; आ कारणदिंद अवरेनो हनने विनियुक्ता ऎंदु ऒप्पतक्कद्दु ई द्रोण भीष्मरुगळागिरुव आचारैरु हेगॆ अपराधिगळु ?
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Do you slay (jaht) Dropa, Bhisma, Karna and others, who have been assigned to destruction by Me alone, for having committed transgressions.562 Grieve not, thinking, "How shall I kill these elders, kinsmen and such others, devoted to enjoyments?" Do not grieve in relation to them through fearing righteousness to be un- righteousness, out of love for kinsmen or out of pity Because men who have committed there transgressions have been assigned to destruction by Me alone Therefore fight without any doubt In the battle, you will overcome will at once conquer563 the enemies There is not the slightest trace of vileness in killing them The meaning is that only victory will be won
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The Lord said: I am inflamed Kaala, the Time-spirit, the great destroyer of the worlds; I have come here to destroy the people. Even without you, all these arrayed in enemy camp must die.
+
+I have chosen Drona, Bhishma, Jayadratha, Karna and others for destruction as they have violated the law of righteousness.
 </details>
 </details>
 
@@ -129,6 +146,11 @@ Be not distressed, considering, 'How can I slay these teachers, relations and ot
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदरॆ ब्रौपदिगॆ अपमान वन्नु दुद्योधन दुश्यासनादिगळु यत्निसिदाग ब्रौपदियु सभिकरन्नु संबो धिसि युधिष्ठिरादिगळिगॆ तन्नन्नु पणवागि इडलु अधिकारवुंटो हेगॆ ऎंदु प्रश्निसिदाग, विदुर विकर्णरिंद अधिकारविल्लवॆंदु हेळल्पट्टरू, भीष्मादिगळु ऎनॊंदू धरसूक्ष्मवन्नु हेळदॆ तटस्थरादुदरिंद महापराधिगळे, ब्रौप दियु सभिकरन्नु कुरितु नानु जितळे जितळल्लवे, सरियागि धरवन्नु तिळिसिरि ऎंदु केळिदुदक्कॆ श्री भीष्मरु निर्भयवागि उत्तरवन्नीयदॆ, आकॆयन्नु कुरितु निश्चयवाद उत्तरवु ननगॆ तोरुवदिल्लवु ; एकॆंदरॆ युधिष्ठिरने इदु मोस वल्लवॆंदु ऒप्पिद्दानॆंदु हेळिदरु. द्रोणादिगळु तलॆबॊग्गिसिकॊंडु सुम्म निद्दरु. कर्णनु प्रतिभटिसि, यावाग ऐदु जनरिगॆ हॆंडतियादळो, आग आकॆयु व्यभिचारियादळु. आ कारण आकॆयु जितळे ऎंदु घोषिसिदनु ई संदर्भदल्लि, “योहि प्रश्नॆ, नविब्रूयाद्धर्मदर्शि सभांगतः” ।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Led by considerations of dharma/adharma, family, or teacher - student relationships, do not be disressed to kill them.
 </details>
 </details>
 
@@ -167,6 +189,13 @@ ny doubt.
 इन्नू अनेक समयगळल्लू पांडवरिगॆ द्रोहचिंतनॆयन्ने माडुत्तिद्दुदरिंद दुष्ट चतुष्ट यक्कॆ सेरिदवनु. अंतवरन्नु वधिसुवदु हेगॆ अधर्मवादीतु ? अंतह विषयदल्लि धर्मवन्नु स्थापिसुवदक्कागिये क्षत्रियन्नु साधारणवागि बिल्लन्नु धरिसिरुवाग, नीनु दुष्टरल्लि कारुण्य तोरिसि शोकिसबहुदो ? मावथिष्टा-ऎंदु हेळिदरु ऎंब तात्परवु. अतः निशयुध्यस्व-आ कारणदिंद यावुदॊंदु शक्तियिल्लदवनागि, इदु गुरुगळ हनन, इदु
 
 बंधुहनन, आ कारणदिंद अधर्मवु इत्यादि शबक्कॆ यावुदू इल्लदवनागि युद्धवन्नु माडु ; इदु मावथिष्टाः ऎंबुदरिंद तोरुव तात्परवागु वदरिंद हागॆ भाष्यवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They have supported evil-minded Duryodhana and have been chosen by Me for destruction.
+
+Without any hesitation you fight and you will win.
 </details>
 </details>
 
@@ -224,6 +253,19 @@ This is told as युध्यस्व जेतासि. Krishna says it wou
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रणेसर्पा जेतासि ऎंदरॆ जेष्यसि युद्धदल्लि नीनु शत्रुगळन्नु कॊंदु जयशीलनागुवि, नीनु नन्न अनुग्रहदिंद जयवन्नु हॊंदुत्तीये, हागादरॆ ननगेनॊंदू दोषविल्लवो ऎन्नुत्तीयो ऎंदरॆ नैतेषां वधॆ नृशंसता गंधु-इवरुगळ वधॆयल्लि दोषलेशवू इल्लवु ; निनगॆ श्रेयस्से उंटॆंबभिप्रायदिंद हेळिदमातॆंदु व्याख्यानमाडुत्तारॆ, इदू कूड माव्य थिष्ठाः ऎंब प्रयोगदिंदुंटागुव अभिप्रायवे ; अपितु. मत्तेनॆंदरॆ, जय एव लभ्यते-जयवे उंटागुत्तदॆ ; तन्मूलकवागि ; यशस्पू, राज्य प्राप्तियू, सुखानुभववू, भगवदाज्ञॆयन्नु नडॆसुवुदरिंद इन्नू इतर अनुग्रहगळू, सह लभिसुवुवॆंबुदू, द्योतितवु. हिंदॆ ई शत्रु पक्षदवरन्नु अर्जुननु गुरुगळॆंदू, बंधुगळॆंदू, धर्मिष्टरॆंदू भाविसिद्दनु. ईग सत्येश्वरनु हागॆ भाविसतक्कद्दल्लवु, अवरू परिपंथिगळे ऎंदु सपर्ता ऎंब प्रयोगदिंद व्यक्तपडिसिदरु ; माव्य थिष्ठाः ऎंब प्रयोगदिंद, अर्जुननाद नीनु याव याव कारणगळिंद शोकिसिदॆयो, आ कारणगळु यावुवु इल्लवादुदरिंद नीनु व्यर्थवागि शोकिसिदि ; शोकक्कॆ हेतुवे इल्लवे ऎंदु हेळिरुत्तारॆ. इदरिंद निन्न तिळुवळिकॆयल्ला तप्पु. निन्न कत्रव्यवन्ने नीनु मरॆतु, अदन्नु त्याग माडिरुत्तीये, ऎंब भाववु. ॥३४।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+502 Jayadratha and Karna had approved of Duryodhana's crimes against the Pandavas In addition to this, Jayadratha had also on one occasion attempted to kidnap Draupadi These two were thus transgressors As regards Bhisma and Dropa, Sri Krsna took the view that they were accountable for failure to restrain Duryodhana Vido M B (V 113 35)  
+503 Jetast' is glossed as jesyas' Compare Note 78  
+504. The crowned head of Arjuna realises the purpose of crowning when it prostrates itself before the feet of the Lord (TC) Kiritin means one wearing & crown
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In killing them there is no iota of cruelty and victory will be the result (34).
 </details>
 </details>
 </details>

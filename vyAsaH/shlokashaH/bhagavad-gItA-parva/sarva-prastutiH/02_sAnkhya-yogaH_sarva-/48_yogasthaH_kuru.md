@@ -92,6 +92,26 @@ as ज्ञानाकारs as told in विद्याविनयसम�
 
 भाष्यार्थवु :- संत्या ऎ ऎंदरॆ राज्य बंधुप्रकृतिषु राज्य, बंधु गळु मॊदलादवुगळल्लि सण्ण, त्या लिप्तनागदॆ, ऎंदरॆ ममतॆयन्नु तॊरॆदु, कराणि ऎंदरॆ प्रकरणानुगुणवाद, युद्धादीनि काणि - युद्धवे मॊदलाद करगळन्नु, योगस्थ - चित्र समाधानदल्लिरुववनागि, कुरु - माडु, राज्यदल्ला दरो फलद्वारा बाधकवु, युद्धदल्लादरो प्रवर्तिसुवदिल्लवॆंबुदरिंद बाधक ऎंब भाववु, आदुदरिंद इवॆरडू बाधकगळादुदरिंद इवुगळल्लि संबंधवन्नु परित्याग माडतक्कद्दु ऎंब भाववु. राज्यादिगळ प्राप्तिरूप फलवन्नू परित्याग माडतक्कद्दु, युद्धवन्नु माडुवदिल्लवॆंब विहितकरपरित्यागबुद्धियन्नू बिडतक्कद्दु ऎंब भाववु, ई अभिप्रायगळन्ने मुंदिनवाक्यदल्लि विशदीकरिसुत्तारॆ. हेगॆ माडबेकॆंदरॆ तिळिसुत्तारॆ :- तदंतर्भूतनिजयादि सिद्धसिदॆनो भूत्वा कुरु-आ युद्धादिगळल्ले सेरिरुव जयपराजयरूपसिद्धि असिद्धि, इवुगळल्लि समचित्तनागि माडु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+48 Fixed in yoga, giving up attachment, do every work, O Arjuna (Dhananjaya) Being the same in relation to success and failure (therein) (do such work). (such) evenness is said to be yoga.
+
+-485
+
+Giving up attachment to the kingdom, relatives ete, and fixed in yoga, engage in war and such other activities Do these, becoming equal-minded in regard to the success and failure arising from the victory etc., which are in them This equal-mindedness in regard to success and failure is what is indicated here by the word, yoga, in (the phrase)" fixed in yoga" Yoga is the calm equanimity of mund which is of the form of evenness in success and failure 74
+
+Again
+
+"3
+
+He (Sri Krsna) now teaches for what purpose this is mentioned
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having no attachment to kindom, relatives etc, fight the war "established in - Yoga", which is also defined as equanimity with regard to success (siddhi) or failure (asiddhi).
+</details>
 </details>
 
 तद्-अन्तर्भूत-विजयादि-**सिद्ध्य्-असिद्ध्योः समो भूत्वा** कुरु।
@@ -113,6 +133,11 @@ Perform these with eanimity as regards success and failure resulting from victor
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सिद्धियल्लि मदोन्मत्तनागदॆ, असिद्धियिंद दीननागदॆ माडु ऎंब भाववु. इदरिंद विहितकर्मवन्नु माडु, फलापेक्षॆयु बेडवॆंदु उपदेशवु. सिद्धसिद्ध सृमोभूत्वा कुरु ऎंबल्लि हेळिरुवदु हिंदॆ ३८नॆय कवाद “सुखदुःखे समेतृत्वा, लाभालाब् जयाजय” ऎंबुदर
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+and again
 </details>
 </details>
 
@@ -162,6 +187,19 @@ Yoga is eanimity of mind which takes the form of evenness in success and failure
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अदन्ने व्याख्यानमाडुत्तारॆ. तदिदं सिद्धसिद्योस्समत्वं “योगस्थः” इत्यत्र - अ॰तह ई सिद्धि असिद्दिगळल्लिरुव चित्र समाधानवे योगः ऎंब पददल्लिरुव, योग शब्दनोच्यते - योगशब्ददिंद हेळल्पट्टिरुत्तदॆ. आदुदरिंद योग वॆंदरॆ सिद्धसिद्यो सृमत्वरूपं चित्र समाधानं - सिद्धि असिद्धिगळल्लि सम भावदिंदिरुव चित्रसमाधानवु. ॥४८॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+19 For (other) work is far inferior to (the work carried out with the appropriate) mental disposition (described above), O Arjuna (Dhananjaya) In the mind (ie, mental disposition), seek refuge (while doing work) Those whose motives (for work) are the results, are patiable All other work is far inferior to the work associated with whatever disposition of mind consists in giving up the principal fruit and mam- tamming evenness in regard to success and failure about the secondary fruits Between these two kinds of work, grat is the disparity which is of the form of (the) supe nonty (of one) and (the) inferiority (of the other) The work associated with the disposition of mind mentioned above removes all miseries arising from the state of samsara, and leads (one) to salvation, 75 which has the character of being the highest object of human pursuit Other (work) leads (one) to samsara whose nature is endless misery Therefore, while work is being done, seek refuge in the aforesaid (disposition of) mind Refuge' (saranam) means place of anode 70 The meaning is 1emam in that (attitude of) mind alone  
+74 The meaning of yoga is here based on the use of the term in Yoga S (I 2) and similar usage (TC) 75 Karma yoga removes all the miseries of samsara without exception, while political policy, medicine, sacrifice, etc, alleviate only particular miseries to a limited extent (TC)  
+76 The word, sarana', may mean, according to 4 S (XXVI. 34), 'means', or' home', or ' protector'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Evenness of mind w.r.t to success and failure is Yoga (48).
 </details>
 </details>
 

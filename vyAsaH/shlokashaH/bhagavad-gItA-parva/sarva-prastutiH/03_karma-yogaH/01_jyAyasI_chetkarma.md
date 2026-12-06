@@ -73,6 +73,24 @@ Where is it told that buddhi is superior to karma? In the sloka ‘दूरे�
 
 साधनवादुदु; आदरॆ कर्मनिष्ठॆयादरो, तस्या आ जन निष्ठॆयन्नु निष्पाद - उंटुमाडुवंथाद्दु ; हीगॆ आत्मावलोकन साधन ८) च जननिष्ठा - आत्मावलोकनक्कॆ साधनभूतवाद ज्ञाननिष्ठॆया दरो, सकलेंद्रिय मनस - समस्त इंद्रियगळु मत्तु मनस्सिगॆ, शब्दादि विषयव्यापारोपरतिनिष्टदॆ ति - शब्दादि विषय व्यापारद शांतियिंद उंटागतक्कद्दॆंदू, अभिहिता - हेळल्पट्टितु. ऎल्लि हेळल्पट्टितु ऎंदरॆ हिंदॆ *यदा संहरते” (गी, २. ५८) ऎंब श्लोकदल्लि हेळिदुदन्नु अनुवादमाडि रेळुत्तारॆ. प्रथमतः प्रथम कान्वयवन्नु दयपालिसि, “एतदुं भवति” ऎन्नुवदरिंद तात्पर्यवन्नु तिळिसुत्तारॆ. हीगॆ इंद्रियव्यापारोपरति निष्ठाद्यं - इंद्रिय व्यापारगळ शांततॆयिंदुंटागुव, आत्मावलोकनवु, निन भयिषितंचेत् - साधिसलु योग्यवादुदादरॆ, सकल कर्म निवृत्ति पू क ज्ञान निष्ठायामेव - सकलकर्मगळ फलाभिसंधिरहितगळाद निवृत्ति पू र्वकवाद, ज्ञाननिष्ठॆयल्लिये, अहं - निनगॆ प्राणप्रियनाद नानु, नियोज यतव्यः - निन्निंद आज्ञापिसल्पडतक्कद्दु. हीगिरुवाग, किमर्थ॰ - एतक्कागि, शीकर्मणि ऎंदरॆ सर्वेंद्रिय व्यापाररूपे आत्मावलोकनविरो धिनि - समस्तगळाद इंद्रियगळ व्यापारवुळ्ळ मत्तु आत्मावलोकनक्कॆ विरोधि माद, कर्मणि - कर्मयोगदल्लि, मां नियोजयसि - नन्नन्नु प्रवर्ति सुवहागॆ आज्ञापिसुत्तियॆ ?” इति - ऎंबभिप्रायवु. मूलदल्लि मे बुद्दि वैहयव ऎंदिरुव दक्कॆ मां मोहव ऎंब भाष्यवु एतक्कॆ ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+1 If it is your opinion, O Krona (Janardana), that mental dis- position is superior to action, why do You urge me to (this) fearful (indul- gence in) action, O Krsna (Kesava)?
+
+"If it is your opinion 100 that mental disposition, indeed, is superior to action, what for, then, do You urge me to fearful (indulgence in) action?" What is said here amounts to this "Steadfast practice of meditation (or jñāna) is alone the means for seeing the self, but the practice of karma is preparatory to it And it was taught that this practice of meditation which constitutes the means for seeing the self could be brought about by the cessation of activities in regard to sound and other objects of the senses by all the senses and the mind 101 If therefore what is desired to be achieved is the seeing of the self which 18 brought about by the cessation of the activities of the senses, I should be directed to engage myself solely in the practice of meditation (or jñānanishtha) which is preceded by the giving up of all karma102 For what purpose then do You urge me to fearful (indulgence in) action, which consists of the activities of all the senses and is a hindrance to
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: O Janaardhana, O Keshava, if You con- sider knowledge (Buddhi) as superior to Action (works), why then do You urge me to this ghastly warfare?
+
+Him alone is He reached. To Him this Self reveals His own Form (1.2.23)'.
+
+The same Upanishad concludes the teaching referring to fruits of knowledge of the Supreme Brahman thus: "The person who has, as charioteer 'the understanding', the mind for his reins, he reaches the other end of (samsaara) journey which is the 'highest abode of Vishnu' (1.3.9)/
+</details>
 </details>
 
 किमर्थं तर्हि **घोरे कर्मणि मां नियोजयसि**?  
@@ -151,6 +169,11 @@ What is said here is this: If the firm adherence to knowledge is the only means 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अर्जुननिगॆ हेगॆ विरोधवागि तोरितु ऎंबुदन्नु तथाहि - ऎंदारं भिसि उपपादनॆ माडुत्तारॆ :-तथाहि - हागॆये सरि, अदु हेगॆंदरॆ ऎंब भाववु, आत्मावलोकन साधन भूतायाः - आत्मावलोकनक्कॆ साधनवाद, सर्वॆंद्रिय व्यापारोपरति रूपायाः - सर्वॆंद्रियगळ व्यापारविल्लदिरुव, ज्ञाननिष्ठॆगॆ, तद्विपर्यय रूपं कर्म - आ ज्ञाननिष्ठॆगॆ व्यत्यस्तवागि इंद्रि य व्यापारगळन्नु हॊंदिरुव कर्मनिष्ठॆयु, साधनं-अदु ज्ञाननिष्ठॆगॆ साधनवु आदुदरिंद तदेव कुरु-आ कर्मनिष्ठॆयन्ने माडु ऎंदू इति वाक्यं - हेळुव मातु, विरुद्ध म् - विरुद्धवादुदु. आदुदरिंद, व्यामिश्रमेन - विरुद्दार्थ दिंद कूडिदुदे; तस्मात् - आ कारणदिंद, एकं ऎंदरॆ अमित्ररूपं नां - परस्पर विरुद्दार्थ तोरिबरदे इरुव वाक्यवन्नु, वद - हेळु; येन वाक्यन याव निन्न अंतह अमिश्ररूप वाक्यदिंद, अनुषेय रूपं - अनुष्ठिसत कंशवन्नु, निश्चित्य - निश्चयिसिकॊंडु, श्रेयः - परम निःश्रेयस्साद मोक्ष वन्नु, प्राप्पु याम् - हॊंदबहुदो, अंतह वाक्यवन्नु वद ऎंबदागि अन्वयवु; इल्लि मोहयसीव-मोहपडिसिद हागॆ तोरुत्तदॆ ऎंदु हेळिरुवद रिंद वास्तववागियू क्कॆ कारणविल्लदिद्दरू मोहविरुवहागॆ भाविसिरुत्तानॆ. मोहवॆल्लि ऎंदरॆ कर्मयोगवु ज्ञानयोगक्कॆ अङ्ग वॆंदु द्वितीयाध्यायांत्य श्लोकदल्लि उपपादितवागिद्दरू ज्ञानयोगक्कॆ कर्मयोगवु साधनवल्लवॆंदुभाविसि, अवु परस्पर स्वतंत्रवादुवु ऎंबुदे मोहवु, ईभम ज्ञानवन्नु मुंदॆ ७-८ नॆ श्लोकगळल्लि होगलाडिसुत्तारॆ. ज्ञानयोगानुष्ठानक्कू अनभिसंहित फलवुळ्ळ करयोगवु साधकवागि अण्णवु. हेगादरू माडि स्वजन गुरुजन हनन रूप घोरकर्मवु तप्पिदरॆ साकु ऎंदु प्रेरितनागिरुवदरिंदले, कर्मयोग माडदॆ ज्ञानयोगमाडु ऎंदु हेळिदरॆ साकु ऎंदु हारैसुत्तिरुवदरिंद, अंतह वासना ज्ञानवु, श्री कृष्णपदेशदल्लि सामंजस्यवन्नु ग्रहिसदॆ, कर्मयोगवु इंद्रिय गळ प्रवृत्तियिरुवदरिंद प्रवृत्तिधर्मवु ; ज्ञानयोगवु निवृतिरूपवादुदु, ऎंदु भाविसि परस्परविरुद्धवॆंदु तिळिदु आक्षेपिसुत्तानॆ. अदु हेगॆ प्रवृत्ति निवृत्ति धर्मगळॆंदरॆ आत्मावलोकनवु संसार निवृत्तिगॆ हेतुभूतवागुत्तदॆंदू, अदू सर्वॆंद्रियोपरति पूर्वकवाद ज्ञाननिष्ठॆयिंदले साध्यवॆंदू श्री कृष्णनु उपदेशिसिदनु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The next four chapters cover 'the vision of the individual self (Pratyagaatman) which is the aspirant's preparation for Bhakti besides the means for achieving the same.
 </details>
 </details>
 
@@ -275,6 +298,23 @@ Bhashya is निश्चित्य श्रेयः प्राप्न�
 अर्जुननिगॆ शास्त्रविहितवागिरुव कर्मवु युद्धदल्लि कॊल्लतक्कद्दागिरुवदरिंद घोर वागि तोरबहुदु, दुष्ट निग्रहवु हेगॆ घोरवॆंबुदु आतनिगॆ तिळियलिल्लवु, आदरॆ ई शास्त्रावतरणरूपोपदेशवु सारत्रिकवागि अन्वयिसुवदु युक्तवादुदरिंद कर्मवु घोर हेगॆ ऎंदरॆ सर्वेंद्रिय व्यापाररूपवागियू, आवश्यकवाद आत्मावलोकनक्कॆ विरुद्धवागियू, एनादरू घोररूपवादुदो ई कर्मानु स्थानवु ऎंदु इतररू भाविसबहुदु. स्थितप्रज्ञता प्रकरणदल्ले, कर्मयोगवु ज्ञानयोगक्कॆ साधकवॆंदु हेळिदुदन्नु मरॆतु व्यामिश्रवाद वाक्यदिंद नन्न बुद्धि यु मोहगॊंडिदॆ ऎंदु अर्जुननु हेळिरुत्तानॆ. सर्वॆश्वरनु ऎंदिगू परमका रुणिकनाद तन्न प्रियशिष्यनाद अर्जुनन बुद्धिगॆ मोहवन्नुंटुमाडलारनु. अर्जुननु चन्नागि तिळिदुकॊळ्ळलु योग्यतॆ इल्लदवनागि मोहगॊंडिरुत्तानॆ. आदु दरिंद मिश्रवाक्यन मां मोहयसीव प्रतिभाति ऎंब प्रयोगवु. हागॆ कृपा सागरनु ऎंदिगू माडलारनॆंब भावदिंद इव ऎंब अव्ययद प्रयोगवू प्रति भाति ऎंब क्रियापडवू. हेगॆ स्वामिश्रवॆंबुव हागॆ अर्जुननु तिळिदनु ऎंबुदन्नु तथाहि ऎंदारंभिसिद वाक्यदिंद तिळिसुत्तारॆ. अर्जुनन मनस्सन्नु ऎरडु विरोधसू चकशज्ञागळु बाधिसुत्तवॆ. हेगॆंदरॆ:-(१)आत्मावलोकनक्कॆ साधनभूतवागिरुवदु सर्वॆंद्रियोपरतियिंद कूडिद ज्ञाननिष्ठॆयु, इदक्कॆ विरोधवागि सर्वॆं द्रिय व्यापारयुक्तवादुदु कर्मनिष्ठॆयु ; ई विरुद्ध धर्मवुळ्ळ कर्मनिष्ठॆयु ज्ञाननिष्ठॆगॆ हेगॆ साधनवु ? (२) अंतह विरुद्धवाद कर्मनिष्ठॆयन्नु ज्ञाननिष्ठॆ यल्लि अपेक्षॆयुळ्ळ ननगॆ माडु ऎंदु हेगॆ उपदेशवु? हीगॆ नन्न बुद्धिगॆ विरोध तोरि बरुत्तदॆंदु तिळिदु व्यामिश्रव वाक्यन ऎंब प्रयोगवु. आदु दरिंद हीगॆ नन्न बुद्धिगॆ विरोध तोरद हागॆ विशदवागिरुव ऒंदु वाक्य वन्नु अप्पणॆ कॊडिसबेकागि प्रार्थिसुत्तानॆ. तदेकं वद ऎंदरॆ ज्ञाननिष्ठॆ कर्मनिष्ठॆगळल्लि यावुदादरू ऒंदन्नु हेळु ऎंदु अर्जुननु प्रश्निसिदनॆंदु अर्थमाडिरुत्तारॆ. हागॆ अर्थ माडुवदु अर्जुन मोहक्कॆ समानवादुदे. ज्ञान निष्ठॆगॆ कर्मनिष्ठॆयु साधनवॆंदु विशदवागि हेळिदनंतर,ज्ञानयोगवागलि
 
 कर्मयोगवागलि ऒंदन्ने हेळुवदु हेगॆ साध्यवु ? आदुदरिंद एवॆं अमिश रूपं वाक्यं वद ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. निश्चित्य ऎंबुदन्नु वद्र ऎंबुदक्कॆ अन्वयिसि कॆलवरु बरॆदिरुत्तारॆ. सर्वज्ञनाद सर्वॆश्वरनिगॆ यावागलू निश्चय ज्ञानविरुवाग, निश्चित्य वद ऎंदु अर्जुननु हेळुवदु, मॊदलु निश्चय ज्ञानविरलिल्लवॆंब दोषवन्ना रोपिसिद हागॆ आगुत्तदॆ. परमात्मनिगॆ अविद्या संबंधवन्नु हेळद नावु हागॆ ऎंदिगू अर्थवन्नु हेळलारॆवु. परमात्मनिगॆ कल्याणगुणाकरत्ववन्नू हेयप्रत्यकत्ववन्नू हेळुववरिगॆ हागॆ अन्वयिसुवदु युक्तवल्लवागि निश्चित्य ऎंबुदन्नु श्रेय आप्पु यां आप्पुयां' ऎंबुदरॊंदिगॆ इल्लि अन्वयिसिरुत्तारॆ. निश्चयज्ञानविल्लदिरुवदु अर्जुननिगॆ, परमात्मनिगल्लवु अर्जुननु निश्चयज्ञानवन्नु अपेक्षिसुवदरिंद हीगॆ अन्वयिसुवदे सरसवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+seeing of the self?"
+
+the
+
+**Notes:**  
+100 Arjuna seems to be referring to II 40  
+101 The reference is to the teaching about the sthitapray, a in Chapter II. (T C)  
+102 All karma would include even dispassionate action (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If you think that 'jnaananishte', devotion to knowledge, is superior to Karma Yoga (action), why is it You want me 'to engage' in this ghastly Karma' - The meaning of this expression is: The only means to 'the vision of self' is 'jnaananishte', then how can Karma lead one to that adherence of knowledge. It has also been stated that this 'jnaananishte' leading to the vision of self results from restraining all the senses and the mind as related to sense objects like sound etc. If so, I should be led to acquire 'firm devotion to knowledge' (jnaananishte), prior to which all works are to be renounced. Why then should I engage in this ghastly deed comprising sense activities and hence an impediment for the vision of the self? (1).
 </details>
 </details>
 </details>

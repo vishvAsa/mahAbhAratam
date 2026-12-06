@@ -141,6 +141,20 @@ In this world, any person at any time cannot be without doing some work. Even if
 
 कर्म - कर्मवन्नु, अकु र्वाणः - माडदेने, न तिष्यति हि - इरलारनष्टे ? जीवात्मनिगॆ प्रकृति संबंध यावाग उंटायितो ऒडनॆये कर्मवन्नु माडलु उपक्रमिसुवनु, कर्म माडदॆ ऒंदु क्षणकाल कूड सुम्मनॆ इरलारनॆंब भाववु. ई “हि” शब्दवु हिंदॆ हेळिदुदे इल्लि समर्थनॆ माडल्पट्टितॆंबुदन्नु सूचिसुत्तदॆ, इल्लि अर्ग्नि लोके ऎंदु श्लोकदल्लिल्लदुदन्नु हेगॆ हेळिरुत्तारॆंदरॆ, मूलद कश्चिच्छब्बवु लोकद सर्वजनक्कू अन्वयिसुत्तदॆंदु तिळिसुवदक्कागि ऎंदु ग्रहिसत कद्दु. उत्तरार्धद सर्वः ऎंब प्रयोगवु ई अभिप्रायवन्नु सूचिसुत्तदॆ. ई अभिप्रायवन्ने उत्तरार्धद अर्थवाद मुंदिन वाक्यगळिंदलू समनॆ माडु त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+5 For none whatever remains at any time without doing work even for a moment Everyone, even against his will, is made to do work by the gunas born of prakrti
+
+For no person whatever living in this world ever remains without doing work Every person, even though he may have resolved, 'I will not do anything', 'is made to do work', that 18, 18 impelled to do work suited to him108 by the gunas born of prakrt-by sattva, rajas and tamas which have developed comformably to his ancient karma Therefore, jñāna-yoga is to be acquired by means of a purified internal organ (antahkarana), after having destroyed the ancient accumulation of sins by the karma-yoga of the aforesaid description and having brought sattva and other qunas under control
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Surely no one can ever remain without doing work; for everyone is caused to act, in spite of himself, by the Gunas born of Nature.
+
+The Lord puts forward this view - At any point of time not one in this world can remain without doing work despite his resolve not to do any work, since the Gunas born of Prakriti compel him to work - the three Gunas increase depending on his past karmas.
+</details>
 </details>
 
 
@@ -243,6 +257,19 @@ Otherwise, one who engages oneself in Jnana Yoga becomes a hypocrite:
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “अविद्यया मृत्युं तीरा विद्यया मृतमश्नुते” ऎंब श्रुतियू इदन्ने हेळुत्तदॆ. अविद्यया विद्यॆयल्लदुदु कर्मानुष्ठानवु, नित्य नैमित्तिक कर्मानुष्ठानदिंद, मृत्युं तीरा - संसार वन्नु दाटि ऎंदरॆ बंधकवाद पाप संचयवन्नु होगलाडिसिकॊंडु, विद्यया- ज्ञानयोगदिंद युक्तवाद उपासनारूप ब्रह्मविद्यॆयिंद, अमृत मत्तु ते मोक्षवन्नु हॊंदुत्तानॆ. ॥ ५ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krpa) declares that one who undertakes jñāna-yoga in any other way (se, without doing karma-yoga) is a hypocrite.
+
+**Notes:**  
+109 Note that vimudhätmä' has been rendered as befooled in mind' and is explained as whose mind is turned away from the self' He gets lost as explained in II 62-3
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The accumulated sins have to be extinguished through Karma Yoga by restraining the negative Gunas resulting in purification of inner organs and attainment of Jnaana Yoga (5).
 </details>
 </details>
 </details>

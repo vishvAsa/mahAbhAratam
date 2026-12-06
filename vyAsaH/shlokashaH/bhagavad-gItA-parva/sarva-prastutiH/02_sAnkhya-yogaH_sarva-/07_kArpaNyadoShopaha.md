@@ -87,6 +87,18 @@ My disposition troubled as to whether it is not selfishness (to kill and live), 
 
 एवमुक्त हृषीकेशं गुडाकेशः परन्तपः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** do not wish to live, are standing in enemy ranks.
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

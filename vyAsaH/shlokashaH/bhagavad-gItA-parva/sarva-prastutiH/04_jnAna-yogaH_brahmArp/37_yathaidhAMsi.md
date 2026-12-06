@@ -53,6 +53,11 @@ title = "37 यथैधांसि"
 रुव, अग्नि 8 - अग्नि यु, एधांसि - कट्टिगॆगळन्नु, भस्मसात्कुरुते - भभूत गळागि माडुत्तदो, तथा - हागॆये, ज्ञानाग्नि ई आत्मविषयवाद यथार्थ
 - ज्ञानवु, सकाणि - समस्त पुण्य पापरूप कर्मगळन्नॆल्ला, भस्मसात्कुरुते भस्ममाडुत्तदॆ ऎंदरॆ उपायानुष्ठानक्कॆ हेतुवागुवहागॆ, सवासनवागि नाशमाडुत्तदॆंब भाववु. ॥३७।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of
+</details>
 </details>
 
 
@@ -84,6 +89,27 @@ A doube may arise here – it is said that ‘नाभुक्तं क्ष
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु :- सम्यक्ष - चन्नागि ज्वलिसुत्तिरुव अग्नियु, इदु समिद्दोगि... ऎंबुदरर्थवु, इंधन संचयमिव - काष्ठ समूहवन्नु दहिसुवहागॆ, एधांसि ऎंदु मूलदल्लि बहुवचनविरुवदरिंद, इंधन संचयं. कट्टिगॆय समूहवॆंदु व्याख्यानमाडिरुत्तारॆ ; आत्मयाथात्म ज्ञानरूप वाद अग्नि यु, जीवात्मगतं - जीवात्मनन्नु हॊंदिद, अनादि........ संचयं - अनादिकालदिंदलू अनुसरिसिबंद पुण्य पापरूप कर्मगळ समूहवन्नु, भस्म करोति - भस्मवन्नु माडुत्तदॆ. हिंदॆ १९नॆय श्लोकदल्लि “ज्ञानाग्नि दग्ध कराणं” ऎंदु सण्ण हवागि हेळिदर्थवे इल्लि विस्तरिसल्पट्टिरुत्तदॆ. आदरॆ मेलॆ उदाहरिसिद “नाभुक्तं श्रीयते कर” ऎंब वचनवु इल्लिगॆ अन्वयिसुवदिल्लवु. उपायानुष्ठान प्रायश्चित्तादिगळन्नाचरिसदे इरुववरिगॆ अन्वयिसुत्तदे विना कर योगभक्तियोगनिष्ठरिगॆ हेळिदुदल्लवु. हागल्लदे होदरॆ उपाय प्रायश्चित्त गळन्नु विधिसुव शास्त्रगळिगॆ वैयर्थ्यवुंटागुत्तदॆ. अग्नियल्लि काष्ठादिगळु भस्म वागुव हागॆ मोक्षपायनिष्यन पुण्य पापगळु भस्मवागुत्तवॆ ऎंबुदु श्रुति यल्ल प्रतिपाद्यवु :--“यथेषुका तूलम प्रोतं प्रदूयेत, एवं हास्य सत्व पात्मानः प्रदूयंतॆ” ऎंब वाक्यवु इल्लि अनुसंधेयवु. ई अभिप्रायवु १८-६६नॆय गीता चरमश्लोकदल्लि स्पुटवागि हेळल्पट्टिरुत्तदॆ. अर्जुननिगॆ सत्व पापगळिंद बिडुगडॆयु ऎंदिगादरू उंटॆ ऎंदु शोकाक्रांत नागिरुवाग, अंतह सत्व पापगळिंद बिडुगडॆयन्नु हॊंदलु उपायक्कॆ अण्ण वागि शरणागतियु विधिसल्पट्टिरुत्तदॆ. ॥३७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+37 As a well kindled fire reduces faggots to ashes, the fire of knowledge reduces all karma to ashes
+
+The fire which 18 in the form of the knowledge relating to the real nature of the self reduces to ashes the collection of endless karmas
+
+accumulated from time without beginning, just as a fire which is well stirred up (reduces to ashes) a collection of firewood 211
+
+**Notes:**  
+211. The comparison of accumulated karmas to a sea to be crossed by the boat of knowledge shows their infinite extent and their duration from time immemorial But as crossing the sea is no guarantee against future lapees, there is the comparison with firewood Karmas can no longer act after being reduced to ashes  
+212 That is, among things other than knowledge of the Lord (T C.)  
+218 T. C. compares II 70-72 The supreme peace or supreme bliss mentioned here is that which arises from self-realisation, and not the bliss or peace of final emancipation Verse 41]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Just like the blazing fire turning firewood to ashes Arjuna, so also does the fire of knowledge burn all Karma
+
+Just as the blazing fire reduces a bundle of firewood to ashes, so also the fire of knowledge 'concerning the real nature of the self' burns into ashes the Karmas accumulated from time immemorial (37).
 </details>
 </details>
 </details>

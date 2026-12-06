@@ -347,6 +347,18 @@ Sloka 8.23 8.23 8.23, 24, 24
 
 [[२४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, I shall now explain to you the time(path) of departure by which the yogins return and also that time (path) by which they do not return.
+
+[[२६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 अत्र काल-शब्दो मार्गस्याहः-प्रभृति-संवत्सरान्त-कालाभिमानि-देवता-भूयस्तया मार्गोपलक्षणार्थः।

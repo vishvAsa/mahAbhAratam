@@ -112,6 +112,24 @@ Even though he has transgressed rules that ought to be followed and has failed t
 
 अदु त्याज्यवागियू, इदॆयो, आदरॆ दुष्ट निग्रहरूप कृतियन आचारवु, ब्राह्मणनिगॆ युक्तवल्लवु; ब्राह्मणनिगॆ योग्यवाद उपासनवु शूद्रनिगॆ युक्तवल्लवु ; शूद्रनिगॆ युक्तवाद मद्य मत्तु मांस सेवनॆयु ब्राह्मण निगॆ निषिद्दवु ; ब्राह्मणनिगॆ विहितवाद यज्ञ शिष्ट सोमपानवु शूद्रादिग ळिगॆ निषिद्दवु ; इंतवरॆल्ला कूड दुराचाररल्लि अंतर्गतरु, तस्मात् अति वृत्तोपि - हागॆ विहितवागि माडतक्कद्दन्नु माडदॆयू, माडकूडदागि परि हरणीयवादुदन्नू माडुत्ता, ऎंदरॆ कृत्याकरण, अकृत्य करणगळ दोषग ळिंद अतिवृत्तोपि - शास्त्र क्रमवन्नुल्लंघिसिदवनादरू, उक्त प्रकारेण - हिंदॆ उपदेशिसिद रीतियल्लि, हेगॆ ऎंदरॆ सतत कीर्तन यतन नमस्कारादिगळिंद (१४ नॆय श्लोक) मां - महा कृपासागरनागि क्षमागुण परिपूर्णनागिरुव नन्नन्नु, अनन्यभाक् - ऎंदरॆ भजनैकप्रयोजनः - भजन मात्रवे स्वयं प्रयोजनवागि, इदरिंद अन्यदेवता संबंधवागलि फलादि संबंधगळेयागलि यावदू इल्लदे, महा विश्वासदिंदलू ऐकांत्यदिंदलू, नन्नन्ने चिंतिसुत्ता, भजतेचेत् - भजिसिदुदे आदरॆ साधुरेवसः ऎंदरॆ वैष्णवाग्रेसर एव सः - विष्णुवे परतत्ववादुदरिंद वैष्णवाग्रेसरने, अवनु भगवद्भक्ताग्रेसरनु भक्त श्रेष्ठनॆंदु, मस्तव्यः - ऎंदरॆ बहुमाव्यः - सन्मानिसलु अर्हनु, मंतव्य क्रियॆगॆ सं ऎंब उपसर्ग संबंधदिंद बहुमंतनॆंदु अर्थहेळुवदे स्वारस्यवु. साधुवॆंदु तिळियतक्कद्दॆंदु इष्टु मात्रवे अर्थहेळुवदु स्वारस्यवल्लवॆंदु मेलॆये मूलक्कॆ अर्थ बरॆयुवागले व्यक्तगॊळिसल्पट्टरु इदॆ. इल्लि साधुरेव ऎंबुदक्कॆ वैष्णवाग्रेसर एव ऎंब व्याख्यान हेगॆ ? ऎंदरॆ अनन्यभाक्कागि यावाग भजिसिदनो, आग अन्यदेवता संबंधविल्लवु, वैष्णवाग्रेसरनॆंदे हेळिदंतायितु. भारत शांति पर्वदल्लि (३५०-३६) “ब्रह्मा णं शितिकंठ॰च याश्चाना देवतास्कृताः । प्रतिबुद्धा न सेवंते यस्मात्परिमितं फलं” इल्लि प्रतिबुद्धनु यारॆंदरॆ “ प्रतिबुद्धस्तु मोक्ष भाक्” ऎंदु हेळिरुवहागॆ मोक्षार्थियागि प्रपन्ननादवनु. इंतवनु, जीव कोटिगॆ सेरिदवरागि मोक्षवन्नु कॊडुव सामर्थ्यविल्लदिरुव, आशाश्वत अल्प फल गळन्नु मात्र कॊडलु योग्यतॆ इरुव, चतुर्मुख रुद्ररन्नु आश्रयिसुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+30 If a man even of exceedingly wicked conduct worships Me, resorting to none else, he must be esteemed (and honoured) as indeed righteous For he is rightly resolved
+
+Even though one violates (the rules regarding) whatever conduct Is to be adopted and whatever is to be rejected by those born every- where in a particular caste, if he worships Me in the manner described above,150 resorting to none else, that is, having (My) worship as the sole purpose, then he is certainly righteous He is certamly pre- eminent among the worshippers of Visnu He must be esteemed, that is, highly honoured The morning is that he is equal to those (men of wisdom) mentioned oerher
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Even if the wildest sinner worships Mc with undivided devotion, he regarded as holy, for he has
+
+Me.
+
+Even if a sinner who has 'transgressed the rules' has started worshipping Me in the aforesaid manner, he should be considered 'righteous'.
+
+Eminent among Vishnu-worshippers he should be deemed 'fit for honour' (manthavyaha).
+</details>
 </details>
 
 कुत एतत्? **सम्यग् व्यवसितो हि सः;** यतो ऽस्य व्यवसायः सुसमीचीनः।  
@@ -200,6 +218,11 @@ is the nature of साधुत्व is to be understood. Bad conduct is ridic
 
 गीता मॊदलाद सुज्ञानवन्नु पदे शिसुव आचार्यनु ; हिंदॆ अज्ञानदिंन सुदुराचारवन्नु माडिदवनिगॆ ईग तन्नन्नाश्रयिसुवहागॆ ज्ञान कॊट्टवनू श्रीमन्नारायणनल्लवे ऎंब आदराति शयदिंद मनगुरुः ऎंब प्रयोगवु. हीगॆल्ला महत्ताद उपकारगळन्नॆल्ला ऎसगिदवनु, मनसुहृत् - अनादिकालदिंदलू लॆस्बि माडलु कूड असाध्य गळागिरुव महापराधगळिद्दरू अवुगळन्नु ईषदपि परिगणिसदॆ, आश्रयिसिदने ऎंब परम वात्सल्ययुक्तनागि ननगॆ परम हितैषियागि तन्नन्नु हॊंदुव मार्ग वन्नु तोरिसुव सिद्धपायनु, साद्योपायगळाद ई भक्ति मार्गवन्नागलि भरन्यासमार्गवन्नागलि तोरिसिद परम बंधुवु, मम परमं भोग्यं - ननगॆ भोग्यनागि परम प्राप्यनागि कॊनॆगॆ ई अल्पास्थिर दुःखमिश्र भोगगळन्नु तप्पिसि परिपूर्ण ब्रह्मानुभववन्नु कॊट्टु नन्न कैरवन्नु परिग्रहिसुवॆनॆंदु सज्जल्पिसिरुव भगवंतनु, इल्लि आदरातिशयवन्नु तोरिसुवदक्कागि मम शब्दवु अनेकसल पठितवु, इति - ऎंब आयं व्यवसायः - इंतह दृढ निश्चय बुद्धियु, इ॰तह दृढसंस्कल्पवु, तेनकृतः - आ दुराचारनिंद माडल्पट्टिदु दागिरुत्तदॆ, हिंदॆ पापियॆंदु. आतनन्नु कै बिट्टेनॆ ऎंब भावदिंद तेन कृतः ऎंब प्रयोगवु. सत्वः दुष्टापः - इदु ऎल्लरिगू सुलभवागि उंटागतक्कद्द इवु ऎंदरॆ “बहूनां जन्मनाम” ऎंदु हेळिरुवहागॆ बहुजन्मगळनंतर ईतनु माडिद सुकृतदिंद प्रीतनाद नाने अंतवनन्नु दिव्यकटाक्षदिंद ईक्षिसिद रेने इवॆल्ला लभिसतक्कद्दॆंब भाववु, हीगॆ दृढमतियु यावाग कृपॆयिंद आतनिगॆ दॊरॆयितो, आग तत्कारं चानन्य प्रयोजनं निरंतर भजनं तस्याप्ति - आ व्यवसायक्कॆ कार्यरूपवाद, इन्नु याव प्रयोजनविल्लदॆ स्वयं प्रयोजनवागिरुव, निरंतरनन्नन्नु भजिसोणवु आतनिगॆ उंटु ; हीगॆ व्यवसायवू अदर फलवाद भजनवू ; उंटु, अतः - आ कारणदि॰द अ॰तह दुरा चारनागिद्दवनू कूड, साधुरेव, बहुमनव्यश्च - नन्न कृपॆगॆ अर्हनू हौदु, सन्मानिसलु योग्यनू हौदु ; यावागलो आतनिगॆ शास्त्र विरुद्धाचर णॆयु प्राप्तवागित्तॆंबुदरिंद, अवनु अनादरणीयनॆंदु भाविसतक्कद्दवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+How is this? Beruse he is nightly resolved that is, because his resolve is exceedingly proper By him is this resolve mede which is difficult to attam by all (others)- namely, "The Lord who consti- tues the only cause of the entire universe, is the Supreme Brahman, is Narayana, is the lord of (all) movable and immovable things, is our master, is my proceptor, and is my friend (He) is to me the supreme object of enjoy ment "161 Its offct, namely, cor stant worship which has no other purpose, is to be found in him Hence (he 18) indel righteous and is to be highly honoured When this resolve and the worship which is its effet and which has been described earlier, re carried out, he is not merely to be treated without disrespect on the ground that his transgression from the code of conduct is a slight deficiency, but he is also to be honoured highly Such is the merning
+</details>
 </details>
 
 तत्-कार्यं चानन्य-प्रयोजनं निरन्तर-भजनं तस्यास्ति; अतः साधुर् एव बहु-मन्तव्यः।
@@ -246,6 +269,11 @@ When this resolve, and unremitting worship which is its effect, are found in a p
 
 स्वल्प न्यूनतॆयिंद ऎंदु भाविसि, नताव तानादरणीयः - अष्टु मात्रदिंदले आतनु अनादरणीयनल्लवु, अपितु - मत्तेनॆंदरॆ, बहुमनव्य एवेत्यर्थ - बहुमानिसल्पडतक्कवने सरि ऎंब तात्पर्यवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Being in the Jnaanis class his resolve is in the right direction, and it is difficult for everyone make it because its only purpose is incessant worship. Such a person is not to be 'belittled' and his violating the rules should be deemed a negligible mistake opposite his excellence.
+</details>
 </details>
 
 > ननु नाविरतो दुश्चरितान्  
@@ -289,6 +317,20 @@ The words गुरुः, सुहृत् indicate that HE is the means (प
 हीगॆ आश्रयिसिदवरॆल्ला ऎंतवरे आगलि ननगॆ ऎल्लरू समरु, अवरॆल्लरू समवागि नन्न अनुग्रहक्कॆ पात्ररु ऎंदु हेळिदुदरिंद आ कल्याण गुणाकरनाद सर्वॆश्वरनु “अनालोचित विशेषाशेष लोकशरण्य” नॆंदु श्री यतिवररु पदे पदे कॊंडाडिरुव अर्थवु ई ऎरडु श्लोकगळिंदलू उपपादितवु. आदुद रिंद सर्वॆश्वरन सौलभ्य, सौशील्य, दया, वात्सल्य, क्षमा, उदारादि गुणगळ माहात्मियु ई श्लोकगळल्लि कॊंडाडल्पट्टवु. आश्रयिसिदवनु हिंदॆ ऎष्टु दुराचारनागिद्दरू आतन साधुवे ऎंदु हेळिरुवदरिंद, कॆलवरिगॆ मोक्षवे इल्लवु, सर्वॆश्वरनिंदले हागॆ नित्य संसारियागि एर्पट्टिरुवरॆंब वादवु ई
 
 सरियल्लवॆंदु तोरिबरुत्तदॆ. हागॆ हेळुवदक्कॆ बदलागि चेत .नने तनगॆ ज्ञानमॊदलादवुगळन्नु कॊट्टिद्दरू आतनन्नु आश्रयिसदेनॆ इद्दु बिट्टु यावागलू नित्य संसारियागिये इद्दरू इरबहुदु ऎंदरॆ ऒप्पतक्क मातागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If it be said that violation of the code of conduct will completely prevent the streaming forth of more and more fresh acts of worship, as declared in Sruti texts like "One who has not ceased from evil conduct, is not tranquilled, is not undistracted, and also not calmed in mind (through self-restramt), cannot attain Him through know- ledge" (Kath Up II 24), He (Sri Krana) replies
+
+**Notes:**  
+462 The quoted text not merely denies the attainment of the Lord to one of evil conduct, but also the rise of knowledge in him (T C)  
+463 TC points out that the affirmation gains an added emphasis in that Sri Krsna, instead of making it Himself, asks Arjuna to do so Verse 34]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He should be shown the highest honour (30).
 </details>
 </details>
 </details>

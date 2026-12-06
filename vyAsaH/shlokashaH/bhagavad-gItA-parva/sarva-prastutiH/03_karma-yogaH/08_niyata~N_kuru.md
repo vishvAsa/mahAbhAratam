@@ -79,6 +79,20 @@ Compared to अकर्म or ज्ञाननिष्ठा, karmayoga is s
 
 भाष्यार्थवु :- ज्यायसीचेत्कर्मण ऎंदु अर्जुननु पूर्वपीठिकॆ यॊंदिगॆ माडिद आक्षेपक्कॆ साक्षात्तागि उत्तरवन्नु हेळुववरागि, ओ अर्जुनने नीनु हेगॆ हेगॆ योचिसिदरू, करयोगक्के न्यायवु कूडुत्तदॆंदु उपदेशिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8. Do you perform work as something necessary and unavoidable Work, indeed, is superior to what is other than work ( e, meditation or
+
+Jñana-yoga) Even the subsistence of the body would become unsucessful with you remaining without doing work
+
+'Necessary and unavoidable' (myatam) means 'invariably con- comitant' (vyaptam) For work is invariably concomitant with that which has contact with prakrta(1 e, with the self)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** you perform your obli- gatory action, for action is superior to inaction. for a person following non- action not even the sustentation of the body is possible
+</details>
 </details>
 
 
@@ -150,6 +164,11 @@ The contact with Prakrti has arisen from beginingless subtle impressions (Vasana
 
 प्रकृतिसंबंध ताने ई चेतननिगॆ हेगॆ ऎंदरॆ हेळुत्तारॆ :-प्रकृति संस्कृत्वं - प्रकृतिसंबंधवु, अनादिवासनया अनादिकालदिंदुंटाद वासनामूलकवागि प्राप्तवादुदु. ऎरडु कारणगळिंद नियत कर्मवन्ने माडतक्कद्दॆंदु तिळिसुत्तारॆ. कर्मणः - कर्मवु, (१) निय तप्पेन - हीगॆ अनादिकालदिंदलू प्रकृति संबंध मूलक नियतवागि प्राप्तवा दुदरिंदलू सुशकत्वात् - सुलभवादुदरिंदलू मत्तु (२) असंभावित प्रमा दाच्च *-* प्रमाद उंटागदे इरुवदरिंदलू, कवकुरु - शास्त्रविहितवाद वर्णाश्रम धर्मगळन्ने माडतक्कद्दु ऎंदरॆ कर्मयोगवन्ने अनुष्ठि सतक्कद्दु. अकर्मणः ऎंदरॆ ज्ञान निष्ठाया असि - कर्मयोगवल्लद्दु ऎंदरॆ केवल ज्ञानयोगक्किंतलू (पंचा), कव - कर्मयोगवे, ज्यायः - श्रेष्ठवु. इल्लि अकर्म शब्दक्कॆ ज्ञाननिष्ठॆ ऎंब अर्थ हेगॆ ? “मातेसंगो कर्मणि” (गी. २. ४७) ऎंबल्लि अकर्म शब्दक्कॆ कर्मवन्नु माडदिरुवदॆंदु हेळि इल्लि ज्ञान निष्ठॆयॆंदु अर्थवन्नु हेळबहुदे ? ऎंबाक्षेप बंदीतॆंदु भाविसि समाधान
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The possession of this contact with prakrti is the result of un- conscious subtle impressions (vāsana) existing from time immemorial. Do work, because of work being easy to do and being unlikely to cause mishaps on account of its being recessary and unavoidable 110
+</details>
 </details>
 
 
@@ -203,6 +222,16 @@ Because of the instruction at the beginning (of this context), 'No man experienc
 
 ज्ञानयोगाधिकारक्कॆ शक्तियिरुववनिगू कूड कर्मयोगवु आवश्यकवागि रुवदरिंद कर्मयोगक्कॆ ज्यायवु. अंतवनिगू ई कर्मयोगद अन्वयवु बेकॆंदु मुंदिनवाक्यदिंद तिळिसुत्तारॆ. करण- कर्मयोगवु, ज्ञाननिष्ठाया न्यायवचनं - ज्ञान निष्ठॆगिंतलू श्रेष्ठवॆंदु हेळुव वचनवु, ज्ञान विषया मधिकारे सत्येव - ज्ञाननिष्ठॆगॆ अधिकारवॆंदरॆ योग्यतॆयिरुवागले उपपद्यते - उंटागुत्तदॆ, कूडुत्तदॆ. मुंदॆ उत्तरार्धक्कॆ भाष्यवन्नु बरॆ युत्तारॆ :- सत्वं कर परित्यज्य - समस्त कर्मवन्नू परित्यागमाडि, केवलं ज्ञान निष्ठाया मधिकरोषि यदि - बरी ज्ञाननिष्ठॆयल्लि मात्र अधिकारवन्नु हॊंदिदवनादरॆ, तर, कर्मणाननिषस - इदु उत्तरार्धदल्लिरुव, अकरण: ते ऎंबुदरर्थवु, आग कर्मगळन्नु बिट्टु ज्ञान निष्ठनाद निनगॆ, ज्ञाननिप कारिणि - ज्ञाननिष्ठॆगॆ सहायभूतवाद, शरीरयात्रापि - शरीर पोषणॆयू कूड, नसेतृति - सिद्दिसुवदिल्लवु; इदर तात्प र्बवन्नु विशदीकरि सुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Work is superior to what is other than work, that is, even to the discipline of jñana Because of (the teaching), "A man (does not) experience a state transcending karma-yoga" (III 4), as the beginning (of this context), the discipline of ñana elone is spoken of by the expression, what is other than work (a-harma) Even in the case of one qualified for the discipline of jana the discipline of karma,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Niyatham' means 'Vyaaptha', that is, 'obligatory' meaning concomitant (accompanying thing): Karma or action is concomitant with Purusha, which is Prakriti (body) - conjoined and has obligatory relationship and the contact with Prakriti is the outcome of vaasanas (subtle impressions) which are beginningless. The text 3.4 stated that 'no one can have freedom from activity' and therefore 'action' is superior to 'non- action' meaning even to the Jnaana- Yogin -'Akarma' i.e. non-action here stands for devotion to Jnaana only (Jnaananishtaa). Even for that one qualified for 'jnaananishtaa', 'karmanishtaa' is better since the former is hard to conduct and may be susceptible to accidents, due to its not being conducted previously and comes not to one naturally. While this will be elaborated later, suffice it here to say since 'knowledge of the self is included in Karma Yoga, this type of Yoga is superior.
+</details>
 </details>
 
 
@@ -227,6 +256,11 @@ Even in the case of one alified for devotion to Jnana, devotion to Karma indeed 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उपायानुष्ठानवन्नु ज्ञानयोगद मूलक नडॆसिदरॆ फलसिद्धियुंटा गुवाग, शरीर यात्रॆ तानॆ एतक्कॆ ? ऎंबा शाविगॆ समाधानवन्नु हेळुत्तारॆ. उपायानुष्ठानवन्नु प्रारंभिसुव मात्रदिंद फलसिद्धियागदु. तुंबा कालद अनुष्ठानदिंद उपायवु संपूर्णवादरेने फलसिद्धियागुवदरिंद, अदुवरॆगू तरीरयात्रॆयु आवश्यकवॆंदु हेळुत्तारॆ : यावत्साधनसमाप्ति - उपायवु समाप्तियागुववरॆगू ऎंदरॆ परमातोपासनर परमात्म साक्षात्कार स्त्री, उंटागुववरॆगू, शरीरधारणं कारम् - शरीरधारणवन्नु मुख्यवागि माड तक्कद्दु, एनो उपायानुष्ठानवन्नु प्रारंभिसिद मूरु नाल्कु दिनगळल्ले उपा सननिष्पत्तियॊंदिगॆ मोक्ष सिद्धियादरॆ शरीर यात्रॆगागि प्रवृत्तियू बेडवॆंदु इरबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+leod is better, bet so the di ciple of pins is difficult to perform and liable to mishap on account of its not having been previously prac- tised and its not being necessary and unavoidable Meditation on the self not being an agent, (to be carried out) while work is being performed and with the help of the (previously acquired) knowledge of the true nature of the self, will be mentioned immediately Therefore, the meaning is that for the reason that knowledge of the self is included m karma-yoga, that (karma-yoga) indeed is superior
 </details>
 </details>
 
@@ -428,6 +462,18 @@ Performing 'great sacrifices' with the help of honestly earned wealth, the body 
 
 न्यायार्जित धनेन धर्मदिंद संपादिस ल्पट्ट धनदिंद, महायज्ञादिकं कृत्वा-नित्यवू अनुष्ठिसबेकाद पंचमहायज्ञ गळन्ननुष्टिसि, तच्चिष्टा शने नआ यज्ञ शेषवाद अन्नदिंदलेने, शरीरधारणं काव्यं - शरीरवन्नु कापाडतक्कद्दु कत्रव्यवु ; एकॆंदरॆ मोक्षसाधन भूतवाद उपासनवु सिद्धिसुवदक्कॆ, उपासनक्कॆ प्रतिबंधकवाद पापगळिल्लदॆ मनस्सु निम्मल वागिरबेकु, मगागबेकादरॆ राजस तामस आहारगळिल्लदॆ, सात्विकवाद आहार सेवनॆयिंदुंटागुत्तदॆंदु मुंदॆ हेळल्पडुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The declaration about the superiority of work to the discipline of jñāna holds good even when there is qualification for the discipline of jñāna If you, giving up all work, qualify yourself for the discipline of jana, alone, then, for you, who are without action and following the discipline of juna, even the sustenance of the body as 18 conductive to the discipline of juana will not be successfully accomplished The support of the body has necessarily to be carried out until the means (for the realisation of the self and then of the Brahman) are fully gone through Great sacrifices '111 and such other things should be per- formed with the help of lawfully acquired wealth and the sustenance of the body should be carried out solely by eating their iemains This
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This aspect of Karma Yoga that it is superior to Jnaana Yoga is applicable only when one is capable of Jnaana Yoga. If, abandoning Karma Yoga one gets abosorbed in 'Jnaananishtaa', it would mean inaction and even lack of energy in the body to perform Jnaana Yoga. The body has to be sustained' till the end of this practice (Yoga). Honestly-earned money should be spent on sacrifices and the 'yajna - sesha', what is left after sacrifices, should be consumed. Chandogya Up. (7-26-2) and Gita itself (3.13) refer to this aspect. Thus, if one with 'Jnaananishtaa' does not perform Karmas, the body itself cannot be sustained.
+
+Foster the gods by this, and the gods will support you. Thus each fostering the other, you will attain the highest good.
+</details>
 </details>
 
 
@@ -471,6 +517,15 @@ This is made clear from scriptural texts like, 'When the food is pure, the Sattv
 यज्ञान निम्म ग्यापि फ्रियमाण शरीरस्य यावत्पाधक
 
 दरॆ शास्त्रवु निरर्थकवॆंदु भाविसुवनु. आदुदरिंद कर्मयोगवु अनिष्टनिवृत्ति मत्तू इष्ट प्राप्तिगागि अत्यावश्यकवु ; हागल्लदॆ ज्ञानयोगमात्रवन्ने अवलं बिसिबिट्टरॆ, ऎल्लरू कर्मयोगवन्नु त्यजिसि, सुलभवागि मोक्षसिद्धिसुवरु ऎंदु भाविसुवरु ऎंब भाववु. “तमेतं वेदानुवचनेन ब्राह्मण विविदिष यजैन दानेन तपसनाशकेन” (६. ४. २२) ऎंब बृहदारण्यक वाक्यवू सह परब्रह्मपासकनिगॆ यज्ञ दान तपस्सुगळु ब्रह्मविद्या॰गवागि आवश्यकवॆंदु हेळुत्तदॆ. आग शरीर यात्रॆयू कूड अनावश्यकवॆंदु तिळियुवरु ऎंब तात्पर्यवु, शरीरधारणवु, न्यायार्जित धनदिंद प्राप्तवाद यज्ञ शिष शनदिंदले माडिदरेने ज्ञान निष्ठॆयु सिद्धिसुत्तदॆ ऎंदु तोरिसुवदक्कागि एव कारवन्नु भाष्यदल्लि उपयोगिसिरुत्तारॆ. शरीर यात्रापि न प्रसि द्वत् ऎंबुव प्रकरणदल्लि आहार शुद्ध सत्व शुद्धिः” ऎंदु श्रुत्तु दाहग इवु इन्नू यावकारणदिंदॆंदरॆ, ई शरीर यात्रॆयु ज्ञानयोग साध्यवाद भक्तियोगानुष्ठानद दॆशॆयल्लियू कूड, अविच्छेदवागि नडॆयबेकादरॆ आहार शुद्धि यू, तन्मूलक सत्वगुणाभिवृद्धियू इल्लदॆ आगुवदिल्लवॆंदु मुंदॆ १६नॆय अध्यायदल्लि हेळल्पडुव अभिप्रायवू सूचितवु, मोक्षार्थियु मुख्यवागि सत्व गुणाभिवृद्धियन्नुंटु माडुव प्रवृत्तिगळन्ने अवलंबिसतक्कद्दॆंबुदू श्रुतियिंद द्योतितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+may be made out from scriptural texts like When the food is pure, the mind (or sattva, the internal organ) is pure when the mind is then remembrance (ie, loving meditation) is firm "(Chh Up VII. 26 2) (Sri Krsna) will (hereafter) teach But the wicked who cook
+
+pure,
+
+only for their own sakes eat sin" (III 13)
 </details>
 </details>
 
@@ -531,6 +586,11 @@ Conseently,even the sustenance of the body will not be possible in the case of o
 
 नित्य नैमित्तिकं - पंचमहायज्ञगळाद
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hence even the sustenance of the body will not be achieved in the case of one who follows, indeed, the discipline of jñāna, and does not do work (Thus) karma-yoga is superior to jana-yoga even in the case of one who is fit for the discipline of jñana, because obligatory and occasional rites 112 like the 'great sacrifices' have to be necessarily carried out even by one who follows the discipline of pñana and who has to keep on (hit keeps on) sustaining his body until the means (for the realisation of the self) are fully gone through, because investigation of the true nature of the self is included in karma-yoga on account of (there being in it) meditation on the self not being the agent, and because also for one having contact with the prakṛti (1 o, an embodied soul in the circuit of samsara) harma-yoga is easy to do and free from liability to mishap, 113 Therefore, do youll perform karma-yoga only This is the purport
+</details>
 </details>
 
 
@@ -580,6 +640,23 @@ All the reasons give earlier are all summarized here clearly. Even for one who i
 कर्मवु, अवश्य: कर्तव्य - मुख्यवागि माडतक्कद्दु ; देहावसानदवरॆगू शास्त्र विधि इरुवदरिंद ई आज्ञारूप कैर्यगळन्नु माडिये तीरबेकॆंब भाववु माडबेबिट्टरॆ स्वामिय निग्रहक्कॆ पात्ररागुवरॆंब तात्पर्यवु. हिंदि सिंदारंभिसि इदुवरॆगू हेळिदभिप्रायवन्नॆल्ला ऒट्टु सेरिसि सुखग्रहणक्कागि मनॆ सहिसि हेळुत्तारॆ:- यतज्ञ - याव कारणदिंद, कर्मयोगेपि - ई नियोगदल्लिन हागॆ कर्मयोगदल्लि कूड, आत्मनः - जीवात्मनाद तन्न, अकत्व भावनया स्वतंत्र कत्वविल्लवॆंब भावनॆयिंद, आश्चयाथात्मा नुसंधानु - जीवात्मन वास्तविक स्वरूपद अनुसंधानवु, अंतर्भूतं - अड गिदॆयो, मत्तु यतज्ञ - याव कारणदिंद प्रकृति संस्कृष्ट - प्रकृति संबंधवन्नु हॊंदिद जीवात्मनाद तनगॆ, कर्मयोगवु, सुशकः - स्वभावतः सुलभवादुदो, मत्तु अप्रमाद - प्रमादविल्लदिरुत्त दो ऎंदरॆ पुनःबंधा दिगळन्नु॰टुमाडदे इरुत्त दो, अतिः - आ कारणगळिंद ज्ञाननिष्मा योग्य स्वापि - ज्ञान निष्ठॆगॆ योग्यनागिरुववनिगू कूड, ज्ञानयोगाश् - ज्ञान योगक्किंतलू, कर्मयोगवु, क्यार्या - श्रेष्ठवादुदु ऎंदरॆ हित वन्नुंटुमाडुवंताद्दु. तस्मात् - आ कारणदिंद, त्वं - ज्ञानयोगक्कू कूड अर्हनागिरुव नीनू अथवा ज्ञानयोगक्कॆ इन्नू अर्हतॆयिल्लदिरुव नीनु ऎंदागलि अर्थमाडबहुदु, कर्मयोगमेव - कर्मयोगवन्नॆ, कुर्डि तणिप्रायः - माडॆंबभिप्रायवु. ई मूरनॆय अध्यायदल्लि ई ऎंटु श्लोकगळिंदलू उपपादिसल्पट्ट अर्थवु ईयतज्ञ ऎंदारंभिसिद वाक्यदिंद सहिसिरुत्तारॆ, आदुदरिंद मुमुक्षवु कर्मयोगवन्नु त्यजिसतक्कदल्लवु, ज्ञानयोगदल्लिरुववनिगू कूड अवश्यकवु ऎंब तात्पर्यवु, नियतं कुरु र ऎंदु इष्टु मात्र हेळिद्दरॆ साकागित्तु. त्वं ऎंदु अर्जुननन्नु विश्लेषिसि नीनु माडतक्कद्दॆंदु हेळिद अभिप्रायवेनॆंदरॆ, ईग प्राप्तवागिरुव दुष्ट निग्रह कर्मवन्नु नीनु माडलेबेकु, इल्लवादरॆ निनगॆ प्रत्यवायवुंटु ऎंब भावदिंद विश्लेषिसि हेळल्पट्टितॆंदु भाविसबहुदु, अथवा नाविब्बरु नरनारायण रागि अवतरिसि धर्मसंस्थापनॆगागियादुदरिंद, नीनु लोक सङ्ग हार्थवागि, नन्न हागॆये विहित कर्मवन्नु अनुष्ठिसले बेकु कर्म भ्रष्टतॆयु ऎंदिगू कूडदॆंदु तिळिसुवदक्कागि कर्म माडु ऎंबल्लि त्वं ऎंब विशेष प्रयोगवु. बाह्मणवागि जनिसिदवरिगू उपासनांगवागि कर्मयोगवु आवश्यकवागिरुवाग लोकहितार्थक्कागि क्षत्रियनागि जनिसिरुव निनगॆ युद्धादि कर्मगळु आज
 
 कैचर्यवादुदरिंदलागलि नीनु माडिये तीरबेकॆंदु हैं ऎंब प्रयो
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+If it is argued that (any) action like the earning of wealt1 rivolves '1-ness', 'mine-ness' and such other feelings agitative of all the senses, and that to tlus person (even if he is an aspirant for salvation) there will arise the bondage brought on by the subtle impressions of karma, He (Sri Krsna) here says
+
+**Notes:**  
+110 That is, invariably concomitant with the embodied self in the sense explained above  
+111 These are the pa cha maha-yaj, as, enjoined as a daily ritual Vide Glossary  
+112 The obligatory and occasional rites are the nitya karmas and the naimittika karmas Vide Glossary  
+113 This verse is interpreted as asking Arjuna to practise karma yoga for three reasons (1) Karma (prescribed duty and ritual) is invariably concomitant with the physical embodiment and hence easier to practise than meditation on the self (11) The discipline of works, by reason of its including within itself the bearing in mind of the idea that the self is not the agent, while work is being carried out, 18 superior to the discipline of meditation on the nature of the self (1) Lafe cannot be lived without work and ritual  
+114 You' here may mean one fit for jñana yoga or one not fit therefor In the former case, the advice is to do karma-yoga as it is superior to jñāna-yoga In the latter case, resort to karma-yoga becomes inevitable (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore since (1) One with Jnaana nishta also has to perform daily (obligatory) rituals and occasional rites as he has to sustain his body until perfection (2) Even in Karma Yoga understanding of the true nature of the self is built in as it involves contemplation on it as non-agent (Akrithratva) (3) Being in line with the nature of Prakriti, Karma Yoga is easier, free from the danger of downfall and therefore for one competent to follow Jnana Yoga, Karma Yoga is superior. Therefore you perform Karma Yoga (8).
 </details>
 </details>
 </details>

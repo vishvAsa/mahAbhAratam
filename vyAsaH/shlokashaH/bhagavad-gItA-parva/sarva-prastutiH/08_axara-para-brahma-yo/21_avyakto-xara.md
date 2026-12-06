@@ -126,6 +126,26 @@ In texts like 'For those who meditate on the imperishable, undefinable, the unma
 
 परमं नियमन स्थानम् सत्कृष्टवाद नियान्य वर्गवु ऎंब तात्पर्यवु. अचित्तु अपरा प्रकृ तियु, अदरॊंदिगॆ सेरिद चित्तु परा प्रकृतियु, अदरिंद बिडल्पट्ट चित्तु परमा प्रकृतियु ऎंदु हेळल्पट्टितु. जिज्ञासुविन प्राप्यवु ई मूरनॆय परमं धाम - सर्वोत्कृष्टवाद नन्न नियाम्य वर्गक्कॆ सेरिद विभूतियु ऎंब भाववु. धातु ऎंदरॆ स्थानवॆंदु हिंदॆ भाष्य बरॆयल्पट्टितु. धाम शब्दवु प्रकाशवाचियादुदरिंद हागू इन्नॊंदु विधवागि अर्थमाडबहुदॆंदु विकल्पिसि हेळुत्तारॆ. अथवा, प्रकाशवाची धानशब्द-धामशब्दवु प्रकाशवन्नु बोधिसुवदागियू भाविसबहुदु, प्रकाशश्चह ज्ञान मभिप्रेतं - इल्लि प्रकाशवादरो ज्ञानवॆंब अभिप्रायवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 There 18, however, another non-manifest entity higher than this non-manifest-(an entity) which is eternal and is not destroyed when all elements are destroyed
+
+21 This has been described as non-manifest and indestructible. This, they say, is the supreme goal This is My supreme dwelling place (which I control from within and) reaching which souls do not return (to birth)
+
+Higher, that is, superior as an object of human pursuit, to this non-maufost entity, which is of the form of the inr nimate prakyti, there is another thing, which is of a different kind from this (prakrti) on account of its being solely of the form of knowledge, and which (also) 18 non-manifest It is non-manifest, because it cannot be made clear by any means of knowledge The meaning is that its nature is unique and that it can be knowa fully only by itself 400 It is eternal, that 18, everlasting, because it is incapable of birth and destruction In passages like "Those, however, who meditate on the indestructible, the indescribable, the non-manifest (self)" (XII.3) and "That which is like something unuform and homogeneou-(namely, the emancipated self) -18 called the indestructible "(XV 16), tlat (entity) has been described as non-manifest and indestructible, which, when all material entities lik, the ether and other elements with their causes and their effects, are destroyed, is not destroyed, even though it is found with every one of them
+
+The knowers of the Vedas speak of it as the supreme goal. The meaning is that this is the indestructible thing, which Las been indicated by the expression, "supreme goal", in "Whoever gives up the body and departs (from life in this manner), he reaches the supreme goal"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (8.21):** That is called Avyaktha (unmanifest) as also Akshara (imperishable); that is called the Supreme goal, which is My Abode, attaining which one never returns to samsaara.
+
+Superior to the above unmanifest (avyaktha), there is another state of
+
+knowledge and is unmanifest- it is the self, the Aatman. It cannot be grasped by any known means of knowledge. Unique in nature, it can be known very vaguely. It is eternal, has no beginning nor is subject to annihilation. Unmanifest, it is also Akshara(imperishable). When all material elements (ether etc) are destroyed, the self despite being found with all the elements is not annihilated.
+</details>
 </details>
 
 **यम्** एवं-भूतं स्वरूपेणावस्थितं **प्राप्य न निवर्तन्ते तन् मम परमं धाम** परमं नियमन-स्थानम्।  
@@ -171,6 +191,16 @@ This self, which abides thus in Its essential nature, by attaining which It does
 
 इल्लवॆंदू हेळल्पट्टितु. इवनन्ने केवलनॆंदू अवन प्राप्तिगॆ कैवल्यवॆंदू हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+(VIII. 13), and which is the self existing in its essential state, devoid of contact with the prakrts. This (self) which exists thus in its essential nature and attaining which they do not return-this is My supreme dwelling place, that is, the highest object of My rule 401 The non-in- telligent prakris is one object of (My) rule. The intelligent prakrts, which is mixed up with this (non-intelligent prakrts), is the second object of (My) rule. The essential nature of the emancipated self which exists in its essential nature, devoid of contact with non-intelli- gent matter, is the highest object of (My) rule Such is the meaning This is also characterised by non-return (to birth)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vedic scholars describe it as the highest goal and imperishable. The highest goal which whoever reaches after quitting the body, which is the 'Dhaama', the Aatman, which is free from Prakriti. I have two objects of control, the inanimate and animate Prakritis. The freed self separated from inanimate Prakriti, is the highest object of My rule.
+</details>
 </details>
 
 अथ वा प्रकाश-वाची धाम-शब्दः, प्रकाशश् चेह ज्ञानम् अभिप्रेतं --  
@@ -205,6 +235,16 @@ Or the term 'dhama' may signify 'luminosity'. And luminosity connotes knowledge.
 
 ई केवलनिगू ई केवलनिगू ज्ञानिगू इब्बरिगू पुनरावृत्तियिल्लवॆंबुदु छांदोग्यद तद्यं इत्थं विदुः ऎंब वाक्यदिंद सुव्यक्तवु : आदरॆ इब्बरिगू एनू व्यत्यासविल्लद मोक्ष प्राप्तिये ऎंदरॆ ई केवलनु ज्ञानिगिंत दर्जॆयल्लि कम्मि ऎंदू, “सरे च्यवन धराणः प्रतिबुद्ध स्तु मोक्षभाक् ” ऎंब प्रमाणरीत्या, इवनू च्यवन धर्मयुक्तनॆंदू हेळिरुवदरिंद, तम्म तु न्यायक्कॆ विरुद्धवागुवदरिंद कॊनॆगॆ पुनरावरि इल्लद मोक्षप्राप्तियू इब्ब रिगू समवादरू फलदल्लि तारतम्यवन्नु कल्पिसबेकागिरुत्तदॆ. मधु विद्यानि सृनू ब्रह्म विद्यानिष्टनादरू मध्यॆ वस्त्रादि लोकप्राप्तियुंटागि अनंतर मो क्षवॆंदु हेळिरुवहागॆ, ई जिज्ञासुविगू परिशुद्ध जीवात्म स्वरूपवु प्राप्यवागि अनंतर मोक्षवॆंदु इल्लि हेळल्पट्टितु. हागॆये जिज्ञासुविगॆ स्वल्प काल बेरॆ लोकप्राप्तियुंटे ऎंब संदर्भदल्लि छांदोग्य श्रुतियु सुम्मनॆ इवनिगू अपुनरावृत्ति रूप मोक्षप्राप्ति ऎंदु इष्टु मात्र हेळिते विना स्थळवन्नागलि ऎष्टु कालवॆंदागलि निर्देशिसि हेळलिल्लवु. इदक्कॆ इन्नू यावस्मृति मॊदलाद प्रमाणगळू इल्लवु. बहुशः ईतनिगॆ आत्मानुभववु अर्चिरादिगतिगॆ मुंचितवागि यागलि, अथवा मध्यदल्लियागलि उंटागबहुदॆंदु भाविसतक्कद्दागिरुत्तदॆ ; आदुदरिंदले ई श्लोकद तद्धाम परममम ऎंबल्लिरुव धाम शब्दक्कॆ जिज्ञासुवु आत्मानुभव माडुव स्थळवॆंदु अर्थ माडदॆ, ऒंदु संदर्भदल्लि नियमनस्थानवॆंदू, इदू अवरिगॆ पूरा रुचिसदॆ, धाम शब्दक्कॆ तेजस्सॆंब समंजसवाद अर्थवन्नु बरॆदिरुत्तारॆंदु तिळियतक्कद्दागिरुत्तदॆ ॥ २१ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Alternatively, the word, 'dhaman', may express 'light'. And light 18 here meant to stand for knowledge. The essential nature of the emancipated self, on account of its being of the form of unbound- ed knowledge, 18 the supreme light, when compared to the self which 18 in contact with the prakrts and which is of the form of limited know- ledge.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'The essential nature of freed self is boundless Knowledge, or Supreme light'- the self when involved in Prakriti has 'shrunken knowledge' (The state with self-luminousity of the self is known as Kaivalya) (21).
+</details>
 </details>
 
 ज्ञानिनः प्राप्यं तु तस्माद् अत्यन्त-विभक्तम् इत्य् आह --
@@ -214,6 +254,14 @@ Or the term 'dhama' may signify 'luminosity'. And luminosity connotes knowledge.
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches that the object of attainment for the Jnanin, is totally different from this:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) now teaches that the object of attainment for the man of wisdom is, however, quite different from this.
+
+**Notes:**  
+401. If dhiman' is taken as ' dwelling place', it follows that, according to Brh. Up. (III. 7), the self and all other things in the universe are places dwelt in as well as ruled by the Brahman (T. C.). Verse 22]
 </details>
 </details>
 </details>

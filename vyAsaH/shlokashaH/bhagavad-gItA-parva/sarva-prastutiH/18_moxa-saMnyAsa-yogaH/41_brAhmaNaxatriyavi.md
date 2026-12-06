@@ -108,6 +108,20 @@ The nature of Brahmanas, Ksatriyas, Vaisyas, and Sudras are due to their respect
 
 भाष्यार्थवु-ई त्रिगुणगळ तारतम्यदिंदले चातुरर्ण्य विभागवू, अवर गुणगळू, अवर प्रवृत्तिगळू, इति काव्यतॆगळू ऎल्लवू ऎंदु हेळलु उपक्रमिसुत्तारॆ. ब्राह्मण क्षत्रिय विशां-ब्राह्मणरू क्षत्रि यरू वैश्यरू इवरुगळ, स्वभाव प्रभवैर्गु ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ-स्वभावः ऎंदरॆ स्वकीयभाववु – अवरवरुगळिगॆ संबंधपट्ट स्वकीयभाववु, अदु यावुदॆंदरॆ, जन्म हेतु भूतं प्राचीन कत्यर्थ:- जन्मक्कॆ कारणवाद प्राचीन करवॆंबर्थवु, तत्पभवा-अंतह प्राचीन कर दिंदुंटाद, सत्वादयोगुणाः-सात्विक राजस तामसगळ तारतम्यदिंदुं टाद गुणगळु ; ई गुणगळु ब्राह्मणादि चातुरण्यदल्लि हेगॆ इरुत्तवॆ ऎंबु दन्नु व्यक्तपडिसुत्तारॆ-ब्राह्मणस्य स्वभाव प्रभवः-ब्राह्मणन प्राचीन करद मूलक प्राप्तवादुदु, रजस्तमोभिभवेन-रजन्नु तमस्सु गुणगळु कम्मियागुवुदर मूलक, उद्भत सृत्वगुणः-तलॆ ऎत्तिद सत्व गुणवु ; क्षत्रि यस्य स्वभाव प्रभवः-क्षत्रियन प्राचीन करदिंदुंटादुदु, तमस्सत्वाभि भवेनोतो रजोगुणः-तवस्सु मत्तु सत्वगुणगळ क्षीणतॆयिंद तलॆ ऎत्तिद रजोगुणवु, वैश्यस्य स्वभाव प्रभव-वैश्यन प्राचीन करदिंदुंटा दुदु, सत्वरजोभिभवेन अल्लोद्रिक्त तमोगुणः-सत्वरजो गुणगळु क्षीणतॆयन्नु हॊंदिदुदरिंद स्वल्प तलॆ ऎत्तिद तमोगुणवु, शूद्रस्य स्वभाव प्रभवस्तु-शूद्रन प्राचीन करदिंदुंटादुदादरो, रजस्सत्वाभि भवेन अत्युद्रिक्त स्तमोगुण-रजस्तमोगुणगळु क्षीणवागुवुदरिंद, हॆच्चागि आधिक्यवन्नु हॊंदिद तमोगुणवु, एभिः स्वभाव प्रभवैर्गु बृह- इंतह प्राचीन करगळिंदुंटाद गुणगळॊंदिगॆ, प्रविभक्तानि कराणि-हीगॆ गुण तार तम्यदिंद भिन्न भिन्न गळाद करगळु, शास्त्रः प्रतिपादितानि शास्त्रगळल्लि प्रतिपादि सल्पट्टिवॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41 The duties of the Brahmins, Kpatriyas and Variyas, as also of the Sudras, are divided, 0 Arjuna (Parantapa), in accordance with the gunas arising (as dominant) from their innate dispositions
+
+The dispositions belonging peculiarly to the Brahmins, Ksatriyas and Vaidyas are their innate dispositions The meaning is that their old karmas constitute the causes for their being born as Brahmins
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The duties of the Braahmanas, kshathriyas, vaishyas and the shoodras have been clearly divided according to
+
+Owing to past Karma and attendant dispositions, the births of Braahmanas, Kshathriyas, Vaishyas and Shoodras are casused, and the Gunas are the result of that Karma.
+</details>
 </details>
 
 तत्-प्रभवाः सत्त्वादयो गुणाः --  
@@ -141,6 +155,18 @@ The Sattva and other Gunas are the result of such Karma. The Sattva-guna is born
 ब्राह्मणादयः-ब्राह्मणरे मॊदलाद नाल्कु वर्णदवरू, एवं गुणका-इंतह गुणगळुळ्ळवरु, तेषां चै तानि कराणि-अवरुगळिगॆ विहित गळाद करगळु इवु ; वृत्तयता इति -अवरुगळ जीवनोपायादि प्रवृत्तिगळु इंतवु, ऎंदल्लवे, विभज्य-विभागिसि, शास्त्राणि शास्त्रगळु, प्रतिपाद शास्त्राणिशास्त्रगळु, य प्रतिपादिसुत्तवॆ. मूलदल्लि प्रविभक्तानि ऎंदिरुवदरिंद, यारिंद विभक्त
 
 गळु ऎंदु हेळल्पडलिल्लवागि शास्त्रि ऎंदु व्याख्यान माडिरुत्तारॆ. ऎल्लि हेळल्पट्टिवॆ ऎंदरॆ ब्राह्म पुराण मॊदलादवुगळल्लि ; अल्लि “ तमश्र रज क ब्राह्मणे सत्वमुत्तमम् ” ऎंदु हेळल्पट्टिरुत्तदॆ. ई श्लोकदल्लि उत्तमं ऎंदरॆ प्राचरवु ऎंबर्थवु. ब्राह्मणे सत्वमुत्तमम्-सत्व गुणद प्राचुरवु. ई उत्तम ऎंबुदन्नु इन्नु ऎरडक्कू अन्वयिस तक्कद्दु. रजःक्षत्र उत्तमव तमः शूद्रॆ उत्तम म हीगीग अन्व यवु. हीगॆये श्री यतिवररु ई श्लोकवन्नु अनुसरिसि भाष्यवन्नु बरॆदिरु तारॆ. वैश्यर विषयवन्नु ई श्लोकदल्लि हेळदिद्दरू वैश्यरिगू शूद्ररिगू तारतम्य हेगॆ ? ऎंदरॆ तमस्सिन प्राचरवु वैश्यरल्लि स्वल्प कम्मियागियू, शूद्ररल्लि प्राचुरवु हॆच्चॆंदू व्याख्यान माडिरुत्तारॆ, “ अल्लोद्रिक *अत्युद्रिक्त” पदगळिंद. हीगॆ उपपादिसि हेळिरुवद, तावल्लवु. शास्त्रगळे ऎल्ला कडॆयल्ल श्रुति स्मृति, इतिहास, पुराण भगवच्छासादिगळल्लॆल्ला आदुद रिंद शास्त्रि प्रतिपादिय ; हागॆये अवरुगळ करॆगळन्नु हीगॆ विभागिसि, शास्त्राणि प्रतिपादय-शास्त्रगळे हेळुत्तवॆंदु भाष्यवन्नु बरॆदिरुत्तारॆ; हीगॆल्ला विभागिसिकॊंडिद्दु ब्राह्मणनल्लवॆंदू, ब्राह्मणनन्नु अन्यायवागि निंदिसुवदू सरियल्लवॆंबुदु इल्लि व्यक्तपडुत्तदॆ; एकॆंदरॆ इंतह विभागगळॆल्ला शास्त्रप्रोक्तवादुदरिंद, कवश्यनादुदरिंदले ई सात्विकादिगळ प्राचुरवू तारतम्यवू, करवॆल्ला उपायानुष्ठानदिंद कळॆदुहोदाग ई गुणगळु याववू इल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+898.' Sattvask' is rendered by Sri Rāmānuja as 'prāns-3mtash' which may be taken as creature born' or na' species or class of creatures' (TC) Verse 49]
+
+and others The sattoo and other gunas arise (as dominant) from those (old karmas) The sattva guna arises (as dominant) from the innate disposition of the Brahmin, having become exalted through prevailing over the rajas and the tamas The rajaguna arises (as dominant) from the innate disposition of the Ksatriya, having become exalted by prevailing over the sattva and the tamas That which arises (as dominant) from the innate disposition of the Vaidya is the tomoguna, having become exalted in a small degree by prevailing over the saltea and the rajas But that which arises (as dominant) from the innate disposition of the Sūdra is the tomoguna, having become greatly exalted by prevailing over the sattva and the rajas.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Predominantly Satthva- guna becomes the nature of Braahmanas, Rajas for Kshathriyas and Thamoguna for Vaishyas and Shoodras.
 </details>
 </details>
 
@@ -178,6 +204,22 @@ The duties and works assigned to them according to the Gunas constituting their 
 परस्पर व्यत्यासवू इल्लवु, शास्त्रवश्यतॆयू बेकिल्लवु. इन्नू विष्णु पुराणदल्लि ३नॆय अंश अष्टमाध्यायदल्लि, महाभारतद तास्ति पर १२नॆय अध्याय दल्लि, हागॆये भागवतदल्लू उपपादितवागिवॆ. ई श्लोकदल्लि ब्राह्मण क्षत्रिय विशां ऎंदु समासपदवू शूद्राणांच ऎंदु बेरॆयागि प्रत्येकिसल्पट्ट पदवू एतक्कागि? ऎंदरॆ मॊदलु मूरु वर्णदवरू द्विजरागि वेदाध्ययनाधिकारवुळ्ळवरॆंदू शूद्ररिगॆ अपशूद्राधिकरणदल्लि हेळिरुव हागॆ वेदाधिकारविल्लवॆंदू तिळिसुवद्दागि ऎंदु भाविसतक्कद्दु. अदू अल्लदॆ ई मूवरू उपासनाधिकारिगळु, शूद्ररादरो शरणागतिगॆ मात्र अधिकारिगळु. ई श्लोक दल्लि काणि प्रविभक्तानि ऎंदु इष्टु मात्रविद्दरू, करगळु कत्रव्यकरगळॆंदू, जीवनोपाय करगळॆंदू ऎरडु विध करगळू बेरॆ बेरॆयागि आवश्यकवादुद रिंद वृत्तयश्च ऎंदु भाष्यदल्लि सेरिसिरुत्तारॆ. हिंदूदेशदल्लि मात्र वेद प्रमाणवन्नु ऒप्पुववरिगॆ हीगॆ सत्वरजस्तमोगुणगळ व्यत्यासदिंद ब्राह्मणादि वर्णगळु हेळल्पट्टवु. इतर कडॆयल्लि इंतह वर्ण प्रभेदगळ हॆसरुगळिल्लदेनॆ सात्विक राजस तामस गुणाधिक्यगळुळ्ळ कुलगळू जनरू इद्दे इरुत्तारॆ. आधिक्यवु पूरै करानुसार प्राप्त देहधरक्कॆ सेरिदुदु. ॥ 10 ॥
 
 न. शमो दन स्तन शौचं कानि रार्जन मेव च ।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The duties assigned to them, long with these gunas arising (an dominant) from the innate disposition, are taught by the sdstras as (thus) apportioned For the fästras teach that the Brahmins and others are of such and such qualities, that these are their duties and these their avocations (dividing duties and avocations in this manner)
+
+**Notes:**  
+899 Sri Sankara interprets arabkicaprabhavan' in three ways (1) by those, born of the prakrts which is the arabhare of lévars', (11) by those from which are born the innate dispositions, and (111) by those born of the innate impressions of the actions of previous births seeking to manifest themselves'  
+900 Aarmans' bere stands for the duties and rituals appropriate to one's caste and stage of life
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Shaastras have slotted the duties and works for each varna and they analyse atrributes of Braahmanas (for e.g):
+
+Braahmana class is characterised by: Sama- controlling sense organs; Dama-control of mind; Tapas- chastising the body / controlling enjoyments as per shaastras; Shaucha fitness to conduct acts as per shaastras; Shaanthi - being composed despite injury from others; Aarjava- straightness of mind/senses/ behaviour; Jnaana - knowledge about the nature of lower / higher truths; Vijnaana - knowledge of special attributes about Supreme Reality; Aasthikya - firm faith about the truth of all things enjoined by Vedas (41).
 </details>
 </details>
 </details>

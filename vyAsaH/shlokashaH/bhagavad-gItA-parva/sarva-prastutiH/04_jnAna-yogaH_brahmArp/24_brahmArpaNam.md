@@ -117,6 +117,24 @@ Parabrahmatmaka having Parabrahman as the Atman or inner-controller, is to be at
 
 भाष्यार्थवु:-ब्रह्मार्पण मिति हनि र्निशेष्यते ब्रह्मार्पणवॆंदु हविश्य ब्रक्कॆ विशेषणवागि प्रयोगिसल्पट्टिरुत्तदॆ; अंते अनेनेत्यक्षणं- इदरिंद हवि * अर्पिसल्पडुवदरिंद अर्पण वॆनिसल्पडुत्तदॆ, अदु यावुदॆंदरॆ सुगादि-हवि समर्पिसुव सौटु मॊदलादवु; तप्प कारत्वात् ब्रह्म-अदु परब्रह्म कार् नादुदरिंद कारणवू कार्यवू ऒंदेयादुदरिंद ब्रह्मवॆंदे हेळिसिकॊळ्ळु इदॆ; ब्रह्म यस्य हविषो अर्पणं तन्नह्माक्षणं - ब्रह्मशब्ददिंद हेळिसि कॊळ्ळुव सुगादिये याव हविस्सिगॆ समर्पणवागि वळ्ळ, तत् - अदु ब्रह्मारणं - ब्रह्मार्पणवॆंदु हेळिसिकॊळ्ळुत्तदॆ ; ब्रह्मार्पणं - परब्रह्म कार्यदल्लि समर्पणवुळ्ळदु ऎंदु समास माडिदरॆ व्यधिकरण बहुवीहियागु तदॆयादुदरिंद सरियल्लवु; मुंदॆ ब्रह्मागि ऎंदिरुवदरिंद पुनरुक्ति दोषवू सह उंटागुत्तदॆ; आदुदरिंद समानाधिकरण बहुवीहि ऎंदु तोरि सिरुत्तारॆ. अर्पणशब्दवु करण वु वृत्तियिंद सुगादि विषयवॆंदु तोरिसिरु त्तारॆ. ई श्लोकदल्लि ब्रह्म शब्दवु आरु सल प्रयोगिसल्पट्टिरुत्तदॆ. अल्लॆल्ला ब्रह्मशब्दक्कॆ ब्रह्म कार्यवॆंदे अर्थ हेळतक्कद्दॆंब भाववु; ब्रह्महविः ऎंदरॆ ब्रह्मार्पणं हविः - परब्रह्मकार्यरूपवाद सुगादिगळुळ्ळ हविस्सु, स्वयं च ब्रह्मभूतं-अदू सह परब्रह्म कार्यवागि, ब्रह्माग ऎंदरॆ ब्रह्मभूते अगौ - परब्रह्म कार्यरूपवाद अग्नियल्लि, ब्रह्मणा ऎंदरॆ का - परब्रह्म कार्यभूतवाद क्षेत्रज्ञनाद काविनिंद, हुतमिति - होम माडल्पट्टितॆंदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 By the Brahman is the oblation of the Brahman which has the Brahman for its instrument offered into the fire of the Brahman By him who meditates on the Brahman as (the soul of) work, the Brahman alone 18 to be obtained
+
+Brahmarpanam' is that oblation of which the instrument is the Brahman. The Brahman 18 the oblation The oblation of which the instrument is the Brahman also forms by itself the Brahman It is offered by the Brahman as the agent into the fire of the Brahman, that is, into the fire which 18 the Brahman He 18 Brahma-karma-samadhi who meditates in this way on all work as being made up of the Brahman on account of its having the Brahman for its soul By him who meditates on the Brahman as (the soul of work), the Brahman alone is to be attained That is, the true nature of the individual self, which is the Brahman on account of its having the Brahman for its self, 18 to be realised.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Brahman is the device to offer with ; Brahman is the oblation; By Brahman is the oblation offered into the fire of Brahman alone is to be reached by him who meditates on Him in his works.
+
+Hither to 'the nature of Karma' of the form of knowledge, emanating from constant 'contemplation on the nature of the self', as different from Prakriti, has been described.
+
+The Lord now says that since such contemplation is on the Supreme Person, who is Supreme Brahman, he has Him 'as his soul'.
+
+'Brahmaarpanam' is an adjectival to 'haviss' (oblation) - Brahman is a device by which the offering is made (e.g. ladle).
+</details>
 </details>
 
 **ब्रह्म हविः** - स्वयं च ब्रह्म-भूतं,  
@@ -156,6 +174,15 @@ The oblation, just like the instrument with which it is offered, is also Brahman
 रुवदरिंद,
 
 यावनु मनस्सिनल्लि भाविसुत्तानो, सः - अवनु, ब्रह्मकल्मसमाधि यु ऎंदु हेळल्पडुवनु, तेन - आ॰तह ब्रह्मकर्म समाधियिंद, ब्रह्मवगंतव्यं ऎंदरॆ ब्रह्मात्मकतया - परब्रह्मकार्यवागि जीवात्मनू आतनिगॆ शरीरवागि ब्रह्मभूतनात्मस्वरूपं - परब्रह्मात्मकवाद जीवात्मस्वरूप वन्नु हॊंदतक्कद्दु. द्दु. इल्लि तेन गंतव्यं ऎंदिरुवदरिंद, पूर्वार्धदल्लि हेळल्पट्टवनु यावनो अवनिंद ऎंबर्थवु तोरिबरुवदरिंद, यः स: ऎंदु व्याख्यानमाडि, तेन ऎंदु अर्थमाडिरुत्तारॆ. कर्मयोगदल्लि प्रवरिसिरुव प्रतियॊब्ब मोक्षार्थिगू तानुमाडुव यज्ञरूप कर्मदल्लि भावनॆयु, सत्ववू ब्रह्मात्मकवॆंदु इरबेकॆंदु बोधिसि, ई विधवाद ज्ञानाकारतॆयु कर्मयोग क्किरबेकॆंदु हेळल्पट्टितु. कर्मयोगदल्लि ज्ञानाकारतॆयु ऎरडु विधवु. (2) तन्न स्वरूपवु देहक्किंत विलक्षणवादुदागि अमोघवादुदॆंब ज्ञानविरबेकु. (२) तानु माडुव सर्व कर्मवू, ब्रह्मात्मकवागि, सर्व कर्मोपकरणगळू तानू सह ब्रह्मकार्यवागि ब्रह्मशरीरवागिरुत्तदॆंदू, आदुदरिंद आ कर्मग ळॆल्ला भगवंतनिगेयादुदरिंद अवुगळ फलगळल्लि तनगॆ अन्वयविल्लवॆंदू, भाविस तक्कद्दु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is called Brahman as it is an effect of Brahman, 'Brahman being the material
+
+cause of the Universe'.
+
+The oblation, just like the device used for offering, is also Brahman.
 </details>
 </details>
 
@@ -218,6 +245,26 @@ So ब्रह्मैवेदं सर्वं, सर्वं खल्�
 ई तात्पर्यगळन्ने मुंदिन वाक्य दिंद तोरिसुत्तारॆ. मुमुक्षुणा - मोक्षार्थियिंद, क्रियमाणं कर माडल्पडुव कर्मवु, परब्रह्मात्मकमेव - परब्रह्म कार्यरूपवादुदे ऎंब अनुसंधान युक्ततया - ऎंब भावनॆयुळ्ळदादुदरिंद, ज्ञानाकारं-ज्ञाना कारवुळ्ळदागि, साक्षादात्मावलोकन साधनं - साक्षात्तागि आत्मावलोकनक्कॆ साधनरूपवादुदागुत्तदॆ; न ज्ञाननिष्ठा व्यवधानेनेत्यरः - ज्ञानयोग निष्ठॆय मूलकवागिये आगबेकॆंब आवश्यकतॆ इल्लवॆंब तात्पर्यवु. कर्म योगद मूलक ज्ञानयोगवन्नवलंबिसिये आत्मावलोकन उंटागबे कॆंब आवश्यकतॆयु इल्लवु. हीगॆ ऎरडु विधवाद ज्ञानाकारतॆयुळ्ळ कर्मयो गवे आत्मावलोकनवन्नुंटुमाडबल्लदॆंदु, ब्रह्मवतेन गंतव्यं ऎंबुद रिंद हेळल्पट्टितु. इल्लि ब्रह्मव तेन गंतव्यं ऎंबल्लि ब्रह्मशब्दक्कॆ परब्रह्म वॆंदु अर्थमाडिरुत्तारॆ. कर्मयोगदिंदागलि ज्ञानयोगदिंदागलि लभिसत कद्दु जीवात्म साक्षात्कारवु. इदु अत्यावलोकनवॆंदू हेळल्पट्टिरुत्तदॆ.
 
 आदुदरिंद प्रकरणानुगुणवागि अर्थ माडुवदु युक्तवे अल्लदॆ, शब्ददिंद मेलॆ मात्र तोरिबरुव अर्थवन्नु मात्र माडुवदु युक्तवल्लवु. व्यासमहर्षियु अभिप्रायगळन्नु गूढवागि इट्टु उपदेशिसुत्तारेविना व्यक्तवागि हेळुवदिल्लवु. पूर्वापर सण्णति, प्रकरण, इवुगळन्नु बिट्टु, मेलॆ तोरुव अर्थगळन्नु हेळि बिट्टरॆ, अनन्वयवागुत्तदॆ, ई श्लोकदल्ले ब्रह्मशब्दवन्नु आरु स्थळदल्लि प्रयोगि सिरुवदरिंद ऒंदॊंदु कडॆयल्लि ऒंदॊंदर्थवन्नु हेळि नानाविधवाद अभिप्राय वन्नु हेळबहुदु. हागॆये मुंदिन श्लोकदल्लि यज्ञं यवो सजह्वति ऎंब स्थळदल्लि यज्ञ शब्दक्कॆ ऎरडु विधवाद अर्थवन्नु हेळुवद रल्लि भिन्नाभिप्रायगळु उंटागुत्तवॆ. आदुदरिंद पूर्वश्लोकक्कू उत्तर श्लोकक्कू समंजसवाद सण्णति मत्तु प्रकरणगळन्नु मनस्सिनल्लिट्ट अर्थमाड बेकादुदु आवश्यकवु. आदुदरिंद ब्रह्मशब्दक्कॆ आरु कडॆयल्ल, ब्रह्मकार्य वादुदरिंद ब्रह्मवॆंदु, अर्थ माडिदरॆ सर्वसामंजस्यवु दॊरकुत्तदॆ; इल्ल दिद्दरॆ इल्लवु. कर्मयोगानुषा नानंतर ज्ञानयोगवन्नवलंबिसुव आवश्यकतॆयिल्लदॆ, ज्ञानयोगदिंदुंटागुव सिद्धियाद आत्मावलोकनवन्नु, ई कर्मयोगानुष्ठानवन्नु ई ऎरडु विध ज्ञानाकारतॆयुळ्ळदॆंदु भाविसि अनु षिसुवदरिंदले हॊंदबहुदॆंदु इल्लि हेळल्पट्टितॆंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+All work that is being done by the aspirant for moksa is of the form of knowledge, because it is associated with meditation on its having the Supreme Brahman for its soul It is direct means for seeing the self, and not through the interposition of the discipline of knowledge Such is the meaning
+
+He (ie., Sri Krona), after explaining how karma has the form of knowledge, proceeds to speak of the varieties of karma-yoga
+
+**Notes:**  
+197. This is here taken as a single compound word, Sri Sankara regards 'Brahma' and' arpanam' as two words in apposition, meaning that the Brahman is the ladle The whole verse is interpreted in the sense that things other than the Brahman are unreal  
+198. This is so because the Brahman is the material cause of the universe.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one who offers (agent) into the fire of Brahman, is Brahman, and all the karmas thereof are 'Brahmaathmaka' and therefore 'Brahmamaya'-the one who contemplates thus he will be known as Brahma - Karma - samaadhi, since the individual soul has Parabrahma as soul as Its self, It has to realise its own nature.
+
+The 'mumukshu', the aspirant, as he desires release, all actions performed by him is 'Jnaanaakaara', meaning of the form of knowledge.
+
+It is a direct means for contemplation of Supreme; Brahman as his self, without practice of Jnaana Yoga (24).
 </details>
 </details>
 </details>

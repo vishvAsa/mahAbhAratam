@@ -80,6 +80,18 @@ title = "51 बुद्ध्या विशुद्धया"
 **धृत्या** इति पूर्वोक्त-सप्रकार-सात्त्विक-धृति-परामर्शम् आह -- **विषय-विमुखीकरणेनेति**।  
 अत्र धृत्या मनो-नियमनं कर्मोक्तम्।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+51 He who 18 endowed with a pure mind, who controls the mind by the will, renouncing sound and other objects of sense, casting ande desire and aversion,
+
+58 Who resorts to solitude, who eats lightly, who has his speech, body and mind well under control, who is ever engaged in the yoga of meditation, who holds fast to detachment
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Endowed with a purified intellect, controlling the mind by steadiness, rejecting sound and other objects of the senses and getting rid of love and hate.
+</details>
 </details>
 
 **शब्दादीन् विषयान् त्यक्त्वा** असन्निहितान् कृत्वा;
@@ -112,6 +124,11 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 **राग-द्वेषौ व्युदस्य** इति वैषयिक-राग-द्वेषयोर् व्युदासस्यापि तादात्विक-विषयत्वाय **वैराग्यं समुपाश्रितः** इत्य् अनेन पुनरुक्ति-परिहाराय चाऽऽह -- **तन्-निमित्ताव्** इति।  
 एतेन विषयासन्निधान-फल-प्रदर्शनम्।  
 यद् वा विप्रकृष्टेष्व् अपि सूक्ष्म-सङ्गो निरोद्धव्य इति भावः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+53 Gwing up egoism, violence, pride, desire, anger and property, who is free from the sense of possessiveness and tranquil he is fit for the state of the brahman
 </details>
 </details>
 
@@ -194,6 +211,11 @@ casting aside love and hate occasioned by them (i.e., the sense objects).
 तत्र सम्यग्-उपाश्रयणं पूर्व-सिद्धस्यापि सम्यग्-अवस्थापनम् इत्य् अभिप्रायेण **विरागतां वर्धयन्न्** इत्य् उक्तम्।  
 एवम् अहङ्कारादि-विमोचने ऽपि द्रष्टव्यम्।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who is endowed with a pure mind, that is, with a mund concerned with the principle of the self as it is in reality, who controls the mind by the will,10 that is, who makes the mind fit for meditation by malang it turn away from the objects of the senses, renouncing sound and other objects of sense, that is, keeping (them) away, and casting aside desire and aversion caused by them, who resorts to solitude, that is, who remains in a lonely place free from all obstacles to meditation, who eats lightly, that is, who is free from eating too much and fasting, who has his speech, body and mind well under restraint, that is, who has the activities of the body, speech and mund turned towards meditation, who is ever engaged in the yoga of meditation, that is, who, having become like this, is engaged in the yoga of meditation, 12 day after day till death, who holds fast to detachment that is, who is fostering the feeling of lack of attachment to everything by thinking upon the imperfections of all things other than the entity which is being meditated upon, giving up egotism or esteeming what is other than the self as the self strength or the strength of impressed tendencies which cause the increase of such (egotism) and the pride, passion, anger and possession of property based on such (strength of impressed tendencies), who is free from the sense of possessiveness, that is, who, in regard to things that do not belong to oneself, is free of the notion that they belong to oneself, who is tranquil, that is, has for his sole delight the experience of the self he who has become thus and carries on the yoga of meditation becomes fit for brahma-bhiya, that is, for the state of the brahman 13 The meaning is that, released from all bonds, he experiences the self as it is in reality
+</details>
 </details>
 
 **अहङ्कारम्** अनात्मन्य् आत्माभिमानं, **बलं** तद्-विवृद्धि-हेतु-भूतं वासना-बलं, तन्-निमित्तं **दर्पं कामं क्रोधं परिग्रहं विमुच्य;**
@@ -242,6 +264,11 @@ Forsaking 'egoism' means abandoning the tendency to consider what is other than 
 इन्द्रिय-व्यापारोपरतिः क्रोधादि-निवृत्तिश् च बाह्य-सुख-निस्स्पृहत्वात्;  
 तच् च प्रभूतात्म-स्व-सुख-लाभाद् इति भावः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Buddhyaa vishuddhayaa' meaning having a perfect under- standing about the self 'as it is in reality'; controlling the mind by steadiness fit for meditation by ignoring external and internal objects; rejecting sound and other sense objects, and getting rid of love and hate (51).
+</details>
 </details>
 
 एवम्-भूतो ध्यान-योगं कुर्वन् **ब्रह्म-भूयाय कल्पते** -- ब्रह्म-भावाय कल्पते, सर्व-बन्ध-विनिर्मुक्तो यथावस्थितम् आत्मानम् अनुभवतीत्य् अर्थः।
@@ -258,6 +285,15 @@ One who has become like this and performs the Yoga of meditation becomes worthy 
 उक्तेषु सर्वेषु ध्यान-योगस्याङ्गित्वम् आह -- **एवम्-भूतो ध्यान-योगं कुर्वन्न्** इति।  
 ध्यानम् एवात्र योगः; ध्यानेन वा योगः।  
 अनन्तर-श्लोकार्थ-परामर्शेन ब्रह्म-शब्दस्यात्र शुद्धात्म-विषयताम् आह -- **सर्व-बन्धेति**।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+910 Sri Sankara renders restraining the aggregate of the borly and the senses  
+911 This is done by practising steady postures, uttering nothing other than the pranara and thinking only of the Lord with auspicious qualitaen (T C)  
+912 Sri Sankar explains dhyana-yogu as meditation on the belf (dhyana) and one-pointed concentration (yoga) thereon'  
+913 Cf. Sri Sankara becomes fit for becoming the Brahman" Madhva explains "becomes fit for resting his mind always in the Brahman" bei
 </details>
 </details>
 </details>

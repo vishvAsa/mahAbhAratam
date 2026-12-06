@@ -68,6 +68,18 @@ The different type of Yogis are described herein: (1) Some with perfect Yoga per
 
 आत्मना - योग परिशुद्धवाद मनस्सिनिंद, ध्यानेन ऎंदरॆ योगेन भक्ति योगाभ्यासदिंद, पठ्य - परमातॊपासनॆ इंदले काणुवरु ऎंदरॆ परि शुद्धात्म स्वरूपवन्नु ग्रहिसुवरु, आत्मावलोकनवन्नु हॊंदुवरु. इल्लि उत्त रोत्तर मॊदलनिगिंत कीळावस्थॆयाद ज्ञानयोग कन्मयोग निष्ठरु हेळल्पट्टि रुवदरिंद, इल्लि ध्यानेन ऎंदरॆ भक्तियोगनिष्ठर उपासनॆयिंदले आर्धमाड तक्कद्दॆंदु भाविसि, मॊदलिन केचित् ऎंबुदक्कॆ निन्न योगाति ऎंदू, अदक्कॆ कीळु अंतस्सिनवरादवरन्नू, अनॆ ऎंबुदक्कॆ अनिन्न योगाति ऎंदू, व्याख्यान माडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+24 Through meditation by the mind, some see the self within the body, others by the yoga called Sankhya, and yet others by karma-yoga
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** anye tv evam ajaananthah shruthvaanyebhya upaasathe the 'pi chaathitharanthy eva mrithyum shruthi-paraayanaah (25)
+
+'kechith' meaning those given to dhyaanayoga perceive the self within them through 'Bhakti yoga abhyaasa'.
+</details>
 </details>
 
 **अन्ये** चानिष्पन्न-योगाः **साङ्ख्येन योगेन** ज्ञान-योगेन योग-योग्यं मनः कृत्वा आत्मानं पश्यन्ति।
@@ -110,6 +122,23 @@ The different type of Yogis are described herein: (1) Some with perfect Yoga per
 इल्लि अपरे ऎंबुदु हिंदॆ हेळिद भक्तियोग मत्तु ज्ञानयोग निष्ठरु गळन्नु व्यावरिसि हेळबेकागिरुवदरिंद, बरी कयोगदिंदले सुकरवागि भक्ति योगदल्लि इळियुववरादुदरिंद नाल्कु विशेषणगळन्नु कॊट्टिरुत्तारॆ. ज्ञान योगानधिकारिणः ऎंबुदरिंद ज्ञानयोगक्कॆ अशक्तरॆंदु हेळिदरु, तवधि कारिणः - करॆयोग बलदिंदले भक्तियोगक्कॆ शक्तियन्नु संपादिसि कॊंडव रॆंदु हेळिदरु, सुकरोपायसकाश - करयोगदिंदले ज्ञान योगवन्नु त्यजिसि, भक्तियोगवन्नवलंबिसुवदु सुकरवॆंदु हि॰दॆ हिंदॆ मूरनॆय अध्या यद ७-८ नॆय श्लोकगळ अर्थवन्नु हेळिदरु, करयोगवे भक्ति योगक्कॆ
 
 श्रेष्टवाद लघुवाद साधनवॆंदु लोक संग्रहार्थवागि जनकादिगळु अवलंबि सिदवरॆंदु (गी ३.१४) तिळिसुवदक्कागि व्यपदेश्याश्च ऎंब भाष्यवु. ई श्लोक दल्लि आत्म शब्दवु मूरु बेरॆ बेरॆ अर्थगळल्लि प्रयोगिसल्पट्टिरुत्तदॆ, आत्मनि, आत्मानं, आत्मनापश्यन्ति ऎंबल्लि मॊदलिन शब्दक्कॆ देहवॆंदू, ऎरडनॆयदु जीवात्मनॆंदू, मूरनॆयदु मनस्सॆंदू अर्थमाडतक्कद्दागिरुत्तदॆ. ई क्षेत्र दल्लि जीवात्मन महत्ताद स्वरूपवन्नु भक्तियोगदल्लि उपासनदल्लिरुवाग आ उपासनॆयिंद परिपक्ववाद मनस्सिनिंद ग्रहिसबहुदु ; मत्तु अल्लिवरॆगू कायुव आवश्यकतॆयु इल्लवु;ज्ञानयोगदल्लिरुवागले, अंतह ज्ञानदिंद योगक्कॆ योग्य वागिरुव मनस्सिनिंदले आत्मस्वरूपवन्नरियबहुदु, मत्तु अल्लिवरॆगू कायुवदू आवश्यकविल्लवु ; ज्ञानयोगवन्नु बयिसदॆ, करयोगदिंदले भक्तियोगवन्नव लंबिसबेकॆंदु योचिसि, इंतह सुकरवाद मार्गवन्नवल॰बिसिदवनू, करॆ योगदल्ले अंतर्गतवाद आत्म याथात्म ज्ञानवन्नु हॊंदुवनु; अ॰तू भक्ति योगार उपायानुष्ठान माडुव मुमुक्षुविगॆ, ई आत्म याथात ज्ञानवु, करयोगदिंदागलि, अथवा ज्ञानयोगदिंदलागलि,, अथवा भक्ति योगदिंदागलि उंटागि, पुनर्जन्म विल्लद हागॆ शरीर विश्लेषक्कू परिपूर्ण ब्रह्मानुभव तत्त्वरगळिगू, हीगॆ अनिष्ट निवृत्ति इष्ट प्राप्तियन्नु हॊंदलु सहकारियागुत्तदॆ. इल्लि मुख्यवागि ग्रहिसतक्कद्देनॆंदरॆ अण्णगळिंद कूडिद भक्तियोगवे साद्योपायवु; मोक्ष प्राप्तिगॆ ई व्याजवु आवश्यकव. इदरिंद प्रीतनाद सिद्धोपायनाद सत्वश्वरने मोक्षरूप फलप्रदनु. ई जीवात स्वरूप ज्ञानवु योगनिष्पत्तिगॆ सहकारियु; ऎंबुदे ई मत्तु हिंदिन श्लोक गळ सारभूतार्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+mind. Others to whom concentration of the mind remains unaccom- plished make the mind fit for concentration by means of the yoga called Sankhya, that is, by the discipline of knowledge, and then see the self (through concentrated meditation) Yet others-those who are not qualified for the discipline of knowledge, those who are qualified for it but are intent on an easier way, and those who are distinguished persons 85-(all these) after making the mund acquire fitness for concentration by means of the karma-yoga which includes within itself knowledge (of the self), see the self
+
+**Notes:**  
+684 Sri Sankara understands by Sankhya' the discrimination of the Itman from the gunas, while Sri Madhva takes it mean the nature of the Lord, as revealed in the Vedas  
+685 Compae III. 20  
+686. Only one class of aspirants is referred to in this verse, according to Sri Sankara.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Anye' meaning others, who have not reached Bhakti Yoga perceive the nature of self through Jnaana Yoga.
+
+Those not qualified to practise Jnaana Yoga and those qualified for it but preferring an easier method perceive the self by Karma Yoga which comprises within itself knowledge (24).
 </details>
 </details>
 </details>

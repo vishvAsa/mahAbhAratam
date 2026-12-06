@@ -83,6 +83,20 @@ Sanjaya said Having spoken thus to Arjuna, the Lord, the son of Vasudeva, reveal
 
 अर्थवॆंदु बोधिसिरुत्तारॆ. (वि. पु. ६. ५. ७९) वसुदेवसूनुः - वसुदेव पुत्रराद श्री कृष्ण भगर्वार वरु, उक्ता हेळि, एनन्नु हेळि ऎंदरॆ हिंदिन श्लोकदल्लि हेळिरुवदन्नु तिळिसि, भूयः - पुनः ऎंदरॆ विश्वरूप दर्शनानंतर इन्नॊंदु सल, स्वकीयमेव - तनगेने असाधारणवाद, चतुर्भुजरूपं - नाल्कु बाहुगळिंदॊप्पुव रूपवन्नु, दर्शयामास - तोरिसिदनु ; मुंदॆ उत्तरार्धद अर्थवन्नु दय पालिसुत्तारॆ मूलदल्लि भीतमेनं ऎंबुदक्कॆ कारणवन्नु तिळिसुत्तारॆ अवरि चित स्वरूप दर्शनेन - तनगॆ परिचयविल्लदिरुव स्वरूपवन्नु विश्वरूपदल्लि कंडदुदरिंद, भीतं एनं - भयपट्ट ई अर्जुननन्नु, पुनरपि - इन्नॊ॰दु सल, परिचित सौम्यवपुर्भूत्वा - अर्जुननिगॆ नोडिद परिचयवुळ्ळ सौम्य वाद मनुष्य रूपवुळ्ळवनागि आगि, महात्मा - महत्ताद सल्पवुळ्ळ ऎंदरॆ सत्य सङ्कल्पराद वसुदेव पुत्ररु, अश्वासयामास - समाधानवन्नु माडिदरु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+SANJAYA SAID
+
+50 Having spoken thus to Arjuna, Sri Krona (I sudera) showed again His own form And He, the Great-souled One resuming again a benign form, comforted him who tras terrified
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna Said: Seeing the human and pleasing form of Yours Janaardhana, have now regained composure of mind and I am restored to my original nature
+
+Sanjaya said: The Lord showed then this four-armed form.
+</details>
 </details>
 
 अपरिचित-स्वरूप-दर्शनेन **भीतम् एनं पुनर्** अपि परिचित-**सौम्य-वपुर् भूत्वाऽऽश्वासयामास च**; **महात्मा** सत्य-सङ्कल्पः।
@@ -105,6 +119,11 @@ And the Mahatman, i.e., one whose resolves are always treu, reassured him who wa
 
 The great Krishna who is of True Will – सत्यसङ्कल्प, reassured Arjuna who was terrified on seeing the unknown form by revealing HIS well known pleasant form.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Mahaatma, that He is, He reassured Arjuna who was awe-struck at the unusual form.
 </details>
 </details>
 
@@ -185,6 +204,30 @@ s is HIS natural form.
 आगलि हीगॆ श्री यतिवर व्याख्यानक्कॆ अर्थमाडलु हेगॆ साध्यवु ? आ अपरिचित स्वरूपदर्शनेन भीतमेनं, परिचितसौम्य वपुर्भूत्वा, आश्वासयामास महात्मा” ऎंदु इदॆयल्ला ? अपरिचित स्वरूप दर्शन ऎंबुदरिंद विश्वरूपवन्नु हेळि, परिचित सौम्यवपुर्भूत्वा ऎंबुदरिंद यावागलू इरुव रूपवु हेळल्पट्टितल्लवे ? ऎंदरॆ सत्यवु. इदु मानुष रूपवु ; मुंदिन अर्जुनवाक्यदिंदलू व्यक्तपडुत्तदॆ. हागादरॆ पररूपवन्नु तोरिसिदरु ऎंबुदन्नु व्याख्यानदल्लि ऎल्लि ग्रहिसुविरि ? ऎंदु केळिदरॆ, इदर हिंदिन वाक्यवाद भूयः स्वकीयमेव चतुर्भुजरूपं दर्शयामास” ऎंबुदरिंद परमपुरुषनिगॆ चतुर्भुजत्ववे स्वकीयरूपवॆंदे स्वारस्यवागि, हेळिरुत्तारॆ. ई चतुर्भुजरूपवे “ परिचित सौम्यवपुः” ऎंदर्थ माडिदरॆ . भ्रमक्कॆ कारणवागुत्तदॆ. संजय वाक्यद पूर्वार्धदिंद चतुर्भुजत्वदिंद कूडिद पररूपवु हेळल्पट्टितॆंदू, उत्तरार्धदिंद सौम्य वपुः ऎंबुदरिंद मानुषरूपवू हेळल्पट्टितॆंदु भाविसिदरॆ सत्व सामंजस्य उंटागुवदरिंद अदे श्री यतिवय्यर अभिप्रायवॆंदु हेळबहुदु. संजयवाक्यद पूर्वार्ध दिंद परमपुरुषन असाधारणवाद चतुर्भुजदिंद ऒप्पुव रूपवू, उत्तरा र्धदिंद अनंतर ताळिद मानुष रूपवू व्याख्यातवॆंदु भाविसतक्कद्दु. अदू
 
 अल्लदॆ, हिंदॆ ४७ नॆय श्लोकदल्लि रूपं परं दर्शितं ऎंदु पर शब्दविरुवद रिंद, अदर मुख्यार्थवु वैकुंठरूपवाद चतुर्भुजवॆंबुदु सिद्धवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord as the son of Vasudeva having spoken thus to the son of Pandu, aga showed the four-handed form which was His own (in His present incarnation) And the Great-souled One, He who wills the truth, comforted him who was terrified at seeing an unfambar form by becoming agam of the familiar benign form To this Lord of all, the Supreme Porson the Supreme Brahman, who has assumed the mortal (human) form for helping the world (to salvation) and has become the son of Vasudeva the tour-handed form alone is His own (in His present incarnation) As a result of the entreaty of Vasudev. who was frightened of Kamse two hands
+
+were withdrawn till the killing of Kamsa, and later revealed agam For this was prayed for "You are born, O Lord, O God of gods. Withdraw this form bearing the conch, the discus and the mace, out of landness Withdraw, O Self of all, this form with four hands "677 (7. P V 3 10 and 12) Even to Sisupala, who hated Him, only the form with four hands of the son of Vasudeva was the object of incessant contemplation, as stated in. "(that form) with four long, well-grown arms and bearing the conch, the discus and the mace (VP IV 15 13) 578 Hence it is stated hore by Arjuna (Partha)
+
+of the same four-handed form " (XI 46)
+
+**Notes:**  
+577 In V 3. 10, the prayer is in Vasudeva, in V. 3. 12 by Devaki. Sri Krypa was born with four hands, dressed, bejewelled and armed. In response to the prayer of His parents, He became like a normal human child  
+578 Later in the verse, it is stated that at all times Sisupala could not think of anything other than this form of the Lord THE BRAGAVAD-GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The pleasant four-armed form is 'proper' to the Lord of all, the Supreme Brahman - He has taken this human form to bless the world as the son of Vasudeva.
+
+Although born with four arms to destroy Kamsa, He withdrew two arms at the behest of Vasudeva.
+
+Sishupaala could only think of His four-armed form - 'Him with four long and strong arms, bearing the conch, discus and the mace' (Vishnupuraana 4.15.10).
+
+Arjuna also wished to see the four-armed form of Krishna (Text 11.46) (50).
 </details>
 </details>
 </details>

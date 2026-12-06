@@ -129,6 +129,20 @@ Rakshasas can take any form such as bird etc. so they are कामरूपs. B
 
 0 परि जीवात्मनु प्रथम प्रवृत्तियल्लि स्वतंत्रनादुदरिंद यावुदो ऒंदु समयदल्लि किंचित्सुकृतवन्नु माडि तन्मूलक विशेष सुकृत भाक्कागि परमात्मा नुग्रहवन्नु एकॆ हॊंद कूडदॆंब प्रश्नॆयु आग निरुत्तरवादुदागुत्तदॆ. ज्ञान वन्नु कामवु आवरिसि याव अनर्थवन्नुंटुमाडुत्तदॆंदरॆ, विषयव्यामोह जननवन्नुंटुमाडुवंथाद्दॆंदु हेळल्पट्टितु. नित्य वैरिणा ऎंदु एतक्कॆ हेळ ल्पट्टितॆंदरॆ आनादिकालदिंदलू प्रकृति संसर्ग उंटाद कालदिंदलू वैरियागि, प्रकृति संबंधविरुवतनक ई वैरत्ववु तप्पिद्दल्लवादुदरिंद हागॆ प्रयोगवु. आदुदरिंदले कामरूपेण ऎंब मूलद प्रयोगक्कॆ विषयव्यामोहजन नेन ऎंब व्याख्यानवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 The knowledge (of the self) of the sentient is enveloped by this eternal enemy, O Arjuna (son of Kunti), which is in the form of desire, is difficult to gratify and is insatiable
+
+The knowledge having the self for its subject of this embodied person whose nature is knowledge, is concealed by this eternal enemy which is in the form of desire, which produces mfatuation for sense- objects which is difficult to gratify, that is, has for its objects things unworthy of attamment, and is insatiable, that is, free from the sense of being completely satisfied (under any circumstances)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The knowledge of the intelligant self stands covered by this constant enemy, O Arjuna, which is, the insatiable. desire, difficult to gratify.
+
+The jiva of the embodied person is of the nature of knowledge having self as its subject and the knowledge is covered by constant enemy, that is, desire 'this brings about attachment to sense objects'.
+</details>
 </details>
 
 **दुष्पूरेण** पूर्त्य्-अनर्ह-विषयेण  
@@ -158,6 +172,11 @@ This desire is difficult to satisfy, i.e., has for its object things unworthy of
 
 आ वैरियाद कामवु ऎंताद्दॆंदरॆ हेळुत्तारॆ. दुष रेण ऎंदरॆ प्राप्तनर्हविषयेण - तनगॆ हॊंदलु अनर्हवागियू साध्य विल्लदॆयू इरुव विषयगळुळ्ळद्दु ; मत्तु अनलेनच ऎंदरॆ पराप्ति रहितेन साकु ऎंब तृप्तियिल्लदिरुवंथाद्दु ; “नजातुकामः कामाना मुपयोगेन शाम्यति । हविषा कृष्णवव भूय एवाभिवरते” (वि. पु. ४. १०. २२.) कामवु इष्टवाद विषयोपभोगगळिंद तृप्ति हॊंदुवदिल्लवु ; हेगॆंदरॆ अग्नियु हविस्सन्नु समर्पिसिदहागॆल्ला पुनः पुनः हेगॆ अभिवृद्धियन्नु हॊंदु तदो हागॆ ऎंब भाववु. मत्तु अदर मुंदिन श्लोकदल्लि “यतृथिव्यां स्नेहि यवं हिरण्यं पशवः प्रियः । एकस्यापि नपराप्तं तस्मात्त प्लां त्यजेत्” ऎष्टादरू आशॆगॆ सालदु ऎंबुदु इल्लि अनुसंधेयवु. हागॆये मनोरथानां न समाप्तिर वर्षायुतेना प्रथवासि लक्ष्मि 1 पूर्णे पु पूर्णेषु पुनर्नाना मुत्तय स्वंति मनोरथानां” (वि. पु. ४. २. ११६). “कृष्णा खनि रगाधेयं दुष्टरा केन पूरते । या महरसि * पूर रेव खन्यते” आशॆयॆंब गणिय आळवन्नु कंडु हिडियुवदु अगाधवु, अदन्नु तुंबलसाध्यवु, अदु यावुदरिंद ताने तुंबल्पडुत्तदॆ ? अदु याव दॊड्ड वस्तुगळिंद तुंबिदरू, अवुगळिंदले इन्नू आळवागि अगॆयल्पडु तदॆ ; आदुदरिंद आशॆयु तनगॆ इन्नू दुर्लभवागियू इरुव विषयदल्लि प्रव रिसुवदरिंद दुष्परा ऎंदु हेळल्पट्टितु. धनाशा जीविताशाच इवुगळिगॆ वृद्धत्ववे इल्लवॆंदु महर्षिय उक्तियु इदॆ. अनल शब्दक्कॆ अग्नि ऎंबदागि अर्थ माडिदरू माडबहुदु; एकॆंदरॆ "नागि पति काष्ठानां” ऎंदु हेळिरुव हागॆ अग्निगॆ ऎष्टु काव्यगळन्नु हाकिदरू हेगॆ तृप्तियिल्लवो हागॆ कामक्कू विषयोपभोगगळिंद तृप्तियिल्लवादुदरिंद अग्नि ऎंदू भाविसबहुदु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Difficult to satisfy, this desire has objects unworthy of attainment and is insatiable (39).
+</details>
 </details>
 
 कैर् उपकरणैर् अयं काम आत्मानम् अधितिष्ठतीत्य् अत्राह --
@@ -174,6 +193,13 @@ Now listen to what constitutes the instruments with which desire subdues the sel
 आग अर्थक्रम हेगॆंदरॆ कामरूपेण कामरूपवाद अनलेन च - बॆंकियिंदलू कूड, आवृतं - आवरिसल्पट्टिरुत्तदॆ. अग्नियु यावुदन्नु आवरिसुत्तदो, आश्र यिसुत्तदो अदन्नु नाशमाडिबिडुवदरिंद आश्रयाशनॆंदु हेळल्पडुत्तदॆ, आदुदरिंद ई कामवॆंब बॆंकियु ईतन ज्ञानवन्नु सुट्टु बिडुत्तदॆंब धैन र्थवू तोरिबरुत्तदॆ ; हीगॆ अनल शब्दक्कॆ योगार्थवल्लदॆ रूढर्थवन्नू हेळ बहुदु. ज्ञानिनः ज्ञा ज्ञानिनः ज्ञानवु आवृतं ऎंदु हेळिदुदरिंद धभूतज्ञानक्कॆ मात्र
 
 सच विकासगळे विना ध स्वरूपक्कॆ इल्लवॆंबुदु व्यक्तवु. ज्ञानवुळ्ळदे ज्ञानियाद आत्मा, आ ज्ञानिगळ ज्ञानवु यद्रूपवॆंदरॆ परमात्मस्व रूप स्वभाव मत्तु जीवात्म स्वरूप स्वभावविषयवादुदरिंद आत्मविषयं ज्ञा नं ऎंदर्थ माडल्पट्टितु. अथवा जीवात्मविषयज्ञान उंटादरॆ इन्नॊंदू ताने सिद्धिसुवदरिंद अदु मात्रवे हेळल्पट्टितॆंदु भाविसबहुदु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Here (Sri Krsna) explains with the help of what instruments this
+
+desire rules over the self
 </details>
 </details>
 </details>

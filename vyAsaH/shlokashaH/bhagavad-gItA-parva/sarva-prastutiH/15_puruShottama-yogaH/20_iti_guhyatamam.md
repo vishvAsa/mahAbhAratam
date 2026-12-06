@@ -129,6 +129,20 @@ Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A dou
 
 अनुष्टिसिदंतॆ आगुवदु ऎंब अभिप्रायवु, इदरिंद मोक्षार्थियु अनुष्ठिस बेकाद परम हितवाद साद्योपायवू कूड आनुष्ठि सल्पड वदु. नीनु ई गुह तम ज्ञानद मूलक साध्यॆपायवाद भक्तियोगवन्नू मुंदॆ अनुष्टि सुवि ऎंदु हेळिद मात्रदिंदले इल्लिगॆ गीतोपदेश व मुगियितु ऎंब कॆलवर अभिप्रायक्कॆ कारणवे इरुवदिल्लवु. इ - ई प्रकारवागि इदु इति ऎंबु दर अर्थवु, मम *-* ननगॆ पुरुषोमत्व प्रतिपादनं - ई हदिनैदनॆय ई अध्यायदल्लि पुरुषोतमतद प्रतिपादनवु, सद्वेषां गुह्या नां - समस्त रहस्यगळल्ल, गुह्य तमं - अत्यंत रहस्यवादुदु, इदं शास्त्रम् - ई यथा र्थवाद शास्त्रवन्नु ऎंदरॆ शास्रोपदेशवनु, त्वं - नीनु, अनघया - नीनु निर्दुष्टनागिरुवदरिंद, योग्यतव इति कृत्या - तुंबा योगतमनॆंदु भाविसि, मया - सात्विकाधिकारिगळिगॆ हितवन्नुंटुमाडबेकॆंदु सदा निरतनागि रुव नन्नि॰द, तव “यद्धितं मम देवेश तदाज्ञापयमाधव” यावुदु ननगॆ हितवो अदन्ने उपदेशिसु ऎंदु हेळुत्तिरुव, नन्नन्ने सर्वविध बंधुवॆंदू सखनॆंदू भाविसिरुव, निनगॆ, उक्तम् - हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 Thus, O sinless one, has this most secret teaching been taught by Me Knowing thes, O Arjuna (Bhārata), one may become possessed of intelligence and a man of fulfilled duties
+
+Thus, this teaching (in Chapter XV) which is the most secret of all the secrets, and which describes My nature as the Highest Person, has been taught to you by Me, considering you to be the fittest to receive it on account of your being sinless. By knowing this, one may become possessed of intelligence and a man of fulfilled duties The meaning is that whatever disposition of mind is desirable for a person who wishes to attain Me, all that disposition becomes acquired by him and that whatever has to be done by him all that gets done
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O sinless One, the most confidential (esoteric) doctrine has thus been imparted (disclosed) by Me. Under- standing this in essence, a man will become truly wise and his mission in life is accomplished.
+
+The Lord now lauds this knowledge about Purushotthama : Arjuna, sinless that you are, I have imparted you this most esoteric/confidential aspect of the Supreme Person.
+</details>
 </details>
 
 **एतद् बुद्ध्वा बुद्धिमान् स्यात् कृत-कृत्यश् च** --  
@@ -176,6 +190,11 @@ By understanding this, a man will become truly wise and will have fulfilled his 
 एतद्दु धा ई रहस्य वन्नु अरितवनादरॆ, बुद्धि र्मा स्यात् - महा प्राज्ञनू आगुवि; कृत कृत्यश्च - माडतक्कद्दन्नु अनुष्ठिसिदवनू सह आगुवि; ऎंदरॆ मां प्रेप्पु ना - नन्नन्नु देहावसानानंतर हॊंदबेकॆंब अभिलाषॆयिरुववनिंद ऎंदरॆ मोक्षार्थि याद निन्नि॰द, उपादेया या बुद्धिः, हॊंदबेकादुदु याव बुद्धियो, सा सा उपात्ता स्यात् - आ ऎल्लवू हॊंदिदंतागुवदु ; मोक्षार्थिगॆ बेकाद सत्वज्ञान हॊंदल्पट्टितॆंदु भाविसतक्कद्दॆंबुदु तात्सरवु. मह ताद रहस्यवादुदरिंद सच्छिष्यनिगॆ मात्रवे उपदेशार्हवॆंबुदू, ई परमार्थ वाद तत्ववे निरतिशय फलक्कॆ परम हेतुवॆंबुदू, इल्लि हेळल्पडुत्तदॆंब भाववु. अनघ ऎंब संबोधनॆगॆ अनघ या योग्यतम इति कृत्वा ऎंदु भाष्यवन्नु बरॆदिरुवदरिंद, अनघ शब्दवु अधिकारिय योग्यतमत्ववन्नु सूचिस तदॆ ऎंब भाववु, मूलद उत्तरार्धदल्लिरुव “भारत संशोधनॆयू कूड, आ भिजात्मदिंदुंटाद अधिकारयोग्यतमत्ववन्नू बोधिसुत्तदॆ. इद मुक्तं मया नघ ऎंबल्लिरुव इदं ऎंब शब्ददिंद ई तत्ववन्नु वक्ता प्रोता च दुर्लभ ऎंदु हेळिरुव हागॆ उपदेशकनू शोता सह दुर्लभवॆंब भाववू, तोरि बरुत्तदॆ. नाने परम पुरुषनागि निन्नल्लिरुव प्रीत्यतिशयदिंद प्रेरितनागि निनगॆ उपदेशिसिदॆ; नीनु भरतवंशोत्पन्ननागिरुव अभिजात्यदिदलू, परम धात्मिकनाद धररायन संसर्गवेन, नन्न सहवासवेनु इवुगळिंद सत्व वृद्धि
 
 युळ्ळ नीनु केळिदॆ ; आदरॆ इंतह सन्निवेशव गुरु शिष्य भावदल्लि दॊरॆ युवदु परम दुर्लभवॆंब भाववु. इदं गुह्यतनं ऎंदु हेळिरुवदरि॰द, शास्त्रगळल्लि रहस्यवादुदू अल्लदॆ सारभूतवादुदु ऎंब भाववु द्योतित वॆंदु ऊहिसबहुदु. ई गीतॆयल्लि हेळिदुदू अल्लदॆ, इतर शास्त्रगळल्लि प्रसिद्ध वागि उत्कृष्टवॆंब भाववु इदं ऎंदु विश्लेषिसि हेळिरुवदरिंद तोरिबरुत्तिदॆ. “कृष्णन तेन यदिह स्वयवे गीतं शास्त्र तस्य सदृशं किविहासि शास्त्रम्” ऎंदु अभियुक्तर वाक्यवुंटॆंदु श्री निगमांत देशिकरु उदाहरि सिरुत्तारॆ. इदु गुह्यम हेगॆ ऎंब अपेक्षॆयल्लि मांप्रेप्पुना ऎंदा रंभिसि हेळिरुत्तारॆ. मोक्षार्थिगॆ प्राप्यवन्नु हॊंदलु मुख्यवाद अनुष्ठानकॆ याव ज्ञानवु हेतुवागुत्तदो अदीग ज्ञानवु, मिक्कवल्लवॆंदु पराशरादिगळू हेळिरुत्तारॆ. विष्णुवुराणद प्रह्लादचरित्रॆयल्लि तर्मयन्न बंधाय सा विद्याया विमुक्तये । आयासा या परं कर विद्याना शिल्प नैपुणव” (वि. वु. १. १९. ४१) ऎंब श्लोकमूलक यावुदु मोक्षक्कॆ साधनवो अदीग विद्यॆये विना, मिक्क अर्थ मॊदलादवन्नु कॊडुव विद्यॆगळाद प्रवृत्ति धर गळॆल्ला निकृष्टवादुवॆंदु हेळल्पट्टितु. हागॆये संज्ञायते येन तदस दोषं शुद्ध॰परं निल मेकरूपम् । संदृश्यते ना प्रधिगम्य ते वा तज्ञान मज्ञान मतो न्य दुम् ॥ (वि. वु. ६. ५. ८७) याव ज्ञानवु, स्वरूप स्वभावगळल्लि विकारविल्लदिरुवदरिंद जडप्रकृति, मत्तु बद्ध मुक्त नित्यरुगळिगिंतलू निस्समाभ्यधिकनागिरुव पुरुषोत्तमनन्नु साक्षात्करिस वदक्कू आतनन्नु हॊंदुवदक्कू हेतुवागुत्तदो, अदीग ज्ञानवे विना मिक्किदु दॆल्ला अज्ञान समानवॆंदु हेळल्पट्टिरुत्तदॆ. आदुदरिंद ई पुरुषोत्तमत्व विषय ज्ञानवु गुह्यतमवॆंदु हेळिसिकॊळ्ळुत्तदॆ. एकॆंदरॆ यच्च तेन कत्रव्यं त॰कृतंस्यात्, मोक्षार्थियु याव उपायानुष्ठानवन्नु माड बेको, अदन्नु अनुष्ठिसुव हागॆ माडुत्तदादुदरिंद.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+By understanding this shaastra (buddhimaansyaath kritakrish yasccha), the one who longs to attain Me, he will acheive all that knowledge that is required; whatever duty or mission has to be fulfilled will have been accomplished (Purushotthama Vidya). ['He gets all the spiritual fulfillment' excepting His direct vision, because the vision is possible only after the residual Karma, operating till the body falls, is fully extinguished] (20).
 </details>
 </details>
 
@@ -229,6 +248,14 @@ Hey Arjuna, by knowing this, you have also become one who has done the required 
 
 ऎंब अर्थ तात्पय्यगळु समाप्तवादवु श्रीमते निगमा महादेशिकायनमः श्रीमते श्रीनिवासमहादेशि काय नमः
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+By this stanza, it is stated that the knowledge relating to the Highest Person, which arises from religious teaching (or bästra) and which has been mentioned immediately before, does all this but not that in the form of direct vision,775
+</details>
+
+
+
 </details>
 </details>
 

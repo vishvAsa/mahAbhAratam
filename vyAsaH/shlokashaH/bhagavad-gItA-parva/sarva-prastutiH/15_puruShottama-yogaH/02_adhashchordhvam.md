@@ -200,6 +200,24 @@ perform a lot of karmas and that is told as अध मूलानि in sloka a
 
 व्यक्तपडिसिरुत्तारॆ. मनुष्य लोके ऎंदु श्लोकांत्यदल्लिरुवदन्नु मनस्सिनल्लिट्टु, करकृत लोकगळन्नु कुरितु हेळुव प्रकरणवॆंदु ऊर्ध्वशाखॆगळु गंधादि रूपेण प्रकृताः ऎंदू, अधश्याखॆगळु मन ई पश्चादिरूपेण प्रकृता8 ऎंदू, व्याख्यानमाडिरुत्तारॆ. ताश्च-आ शाखॆगळादरॆ, गुण प्रवृद्धा ऎंदरॆ गुहै स्सत्वादिभिः प्रवृद्धा- सत्वरजस्तमोगुणगळिंद अभिवृद्धियन्नु हॊंदिदवु. इदर तात्परवेनॆंदरॆ हिंदॆ १४ नॆय अध्यायदल्लि ई गुणगळु हेगॆ बंधक गळॆंदु हेळिरुवहागॆ, आया गुणाभिवृद्धिगनुसारवाद जन्मसंततिगळन्नु॰टु माडि नित्य सृष्टियु नडॆयुवहागॆ माडुवुवु ऎंब अभिप्रायवु. ई गंधत्व यक्षदेवलोकगळन्नू ई मनुष्यलोकदॊंदिगॆ सेरिसि व्याख्यानवु हेगॆ ? ऎंदरॆ इवॆल्लवू करलोकगळेयादुदरिंद मनुष्यलोकदिंद सुकृतियाद वनु गंधर यक्ष देवलोकगळिगॆ होगबहुदॆंदू, अल्लि करपरिपाकवु मुगिद नंतर क्षीणे पुण्यम लोकं विशस्ति ऎंदु हेळिरुव हागॆ, इल्लिगॆ मिक्क कशेषानुभवक्कागि बरुवनु ऎंब उपदेशविकुवदरिंद, ऊर्ध शब्ददिंद आ लोकगळू, अधशब्ददिंद मनुष्यादि कॆळगिन लोकगळू हेळल्पट्टवॆंदु व्याख्यान माडिरुत्तारॆ. वृक्षक्कॆ नीरू गॊब्बरवू सह बेकु, हागॆये इल्लियू त्रिगुणगळन्नु नीरिन स्थानदल्लि करवन्नू गॊब्बरद स्थानदल्लि इट्टु, इवुगळिंद प्रकृताः ऎंदु भाविसबहुदु. इन्नू ऎंतवु ई शाखॆगळॆंदरॆ विषय प्रवा ला ऎंदरॆ शब्दादि विषय पल्लवा - शब्दरस मॊदलाद विषयगळन्ने चिगु रागिवुळ्ळवु; इवुगळन्नु चिगुरु ऎंदु अर्थ माडिरुवदरिंद ई अश्वत्थ मावु मॊद लाद मरगळल्लि चिगुरु हेगॆ मनोहरवागि भोग्यवो, हागॆये विषयानुभव गळन्नु भोग्यन भावनॆ ऎंबुदु सूचितवु ; इल्लि प्रवाळ शब्दक्कॆ हवळ वॆंबर्थवु कूडुवदिल्लवु. आ अश्वत्थ वृक्षद शाखॆगळु मेलक्कू कॆळक्कू हरडिवॆ ऎंदु पूत्वार्धदिंद हेळल्पट्टितु ; उत्तरार्धदिंद अदु हरडिकॊंडिरुव प्रकारवन्नु तिळिसुवदरिंद, कथमित्य ताह - अदु हेगॆ ऎंब संदर्भदल्लि हेळुत्तारॆनॆंदरॆ- ब्रह्मलोकमूलस्य - चतुरुख लोकवे बेरागिरुव मत्तु मनुष्यारस्य - मनुष्यलोकवे तुदियागिरुव, अस्य वृक्षस्य - ई वृक्षद, अथः - कॆळगॆ ऎंदरॆ, मनुष्यलोके - मनुष्य लोकदल्लि, मूलानि अनुसनतानि - आ शाखगळिंदले पुनः बेरुगळु सेरिकॊंडिरुवुवु आगिवॆ ; तानि च - अवुगळादरो, करानुबंधीनि ऎंदरॆ कराव अनुबंधीनि मलानि ई चेतनन संचित प्रारब्द करगळे सेरिकॊंडिरुव बेरुगळु, आधः मनुष्यलोके च - कॆळगॆ मनुष्यलोकदल्लू सह उंटागुत्तवॆ. इदर
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 Above and below are spread the branches nourished by the gunas (of the prakrts) and with sense-objects for their tender shoots, and down- ward indeed to mankind extend the roots that consist of the effects of action which bind
+
+Moreover, other downward branches of that tree having men and such other embodied beings as branches are produced by the effects of the respective actions of each of these beings and again become spread out above as Gandharvas, Yaksas, the gods and such others. These are nourished by the gunas, that is, nourished by the sattva and other gunas They have the sense-objects for their tender shoots, that is, have for their sprouts sound and other objects of the senses.737
+
+He (Sri Krsna) explains how this is 80 The (secondary) roots738 of this tree which has its (principal) roots in the world of Brahma and its crest in men, extend down below, that is, in the world which is mankind. And they are the effects of actions which cause bondage The meaning is that the effects of actions which cause bondage become roots in the world which is mankind For by the effects of actions performed in the human condition there come into existence men, beasts and other beings down below, and gods and others up above
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The tree spreads its branches downward with men etc who are 'products of Karma' and spreading upward it has gandharvas, Yakshas, gods etc. 'They are nourished by the Gunas of sattva etc'. The tender shoots increase through sense - objects.
+
+Explaining further, the Lord says:
+
+While Brahma Loka forms the main roots and it has men at the top and secondary roots beneath in the world of men - they bind them as per their Karmas; that is, the effect of actions done in human state decide the extent of men, beasts etc down below, in also gods etc up above (2).
+</details>
 </details>
 
 मनुष्यत्वावस्थायां कृतैर् हि कर्मभिर् अधो मनुष्य-पश्वादय ऊर्ध्वं च देवादयो भवन्ति।

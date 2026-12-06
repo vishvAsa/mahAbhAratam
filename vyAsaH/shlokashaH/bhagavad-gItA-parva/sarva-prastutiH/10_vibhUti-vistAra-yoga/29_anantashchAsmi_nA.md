@@ -69,6 +69,26 @@ Aatic creatures are known as Yadamsi. Of them I am Varuna.
 यादश्-शब्देन वरुणस्यापि सङग्रहार्थम् आह -- **यादांसि जल-वासिन** इति।  
 यद् वा जल-जन्तु-मात्रं विवक्षितं तेषां पतित्वेन सम्बन्धो वरुणस्य तत्-साजात्याभावाद् ग्राह्यः।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 Among horses, know Me to be Uccaviravas, brought forth through (the churning of the ocean of milk for) nectar Among the great elephants, (lcnow Me to be) Arrüvata, and among men (know Me to be ) the king
+
+28 Among weapons I am the Vayra (of Indra) Among cows I am Kāmadhuk (the wash-yrelding cow ) I am Kandarpa, the progenitor, and among snakes I am Vasuki
+
+29 And among (many-headed) serpents I am Ananta Among aquatic creatures I am Varuna I am Aryama among the manes and Yama among those who restrain and control
+
+Kamadhuk 18 the divine cow (of Indra) I am the god of love who is the cause of birth Sarpas are single-headed (snakes), while nägas are many-headed (snakes) Creatures living in water are known as yādāmss' Among them, I am Varuna. I am Yama, the son of the sun-god, among those who punish
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (10.29):** Among the snakes I am Anantha, of aquatics I am the demi-god Varuna. Of departed ancestors (manes), I am Aryamaa. Of all regulators I am Yama,
+
+Sarpaas are
+
+single-headed snakes, while the naagas are many- headed snakes - I am Anantha among naagas; yaadaamsi means water creatures; of them, I am Varuna.
+</details>
 </details>
 
 दण्डयतां **वैवस्वतो ऽहम्।**
@@ -85,6 +105,18 @@ Of subdures, I am Yama, the son of the sun-god.
 अर्यमा पितृ-राजः।  
 **संयमतां** संयच्छताम् इत्य् अर्थः।  
 तद् आह -- **दण्डयताम्** इति।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+515. That is, sages who are also gods and to whom the mantras of the Vedas have boon revealed (8rt Snakcara).
+
+THE BEAGAVAD-GITA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Among those meting out punishment, I am Yama, the son of Sun - God (27-28 and 29).
 </details>
 </details>
 </details>

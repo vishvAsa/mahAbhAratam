@@ -116,6 +116,25 @@ Causing harm to others is अधर्म and so any act which causes harm to ot
 
 हागॆ निमर्शिसि तिळियलु शक्तियिल्लदवनु इल्लि मूढशब्ददिंद हेळल्पट्टिदुदरिंद अदक्कॆ अविवेकिनः ऎंब व्याख्यानवु. विवेकियु हेगॆ प्रवरिसतक्कद्दॆंबुदु * देशं काल॰ तथात्मानं द्रव्यं द्रव्य प्रयोजन उपपत्तिमवस्थांच ज्ञाताशौचं समाचरेत् ” ऎंबल्लि हेळल्पट्टिरुत्तदॆ. पररिगॆ पीडॆयुंटा गुवदक्कागि यावनु तपस्सन्नु आचरिसुवनो, अवनु अधरियागुवदरिंद आतनिगॆ दुष्ट फलवॆंबुवदु सिद्दवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 That austerity which is performed out of foolish obstinacy with pain to oneself or for the purpose of destroying an enemy is said to be characterised by the quality of tamas
+
+Foolish persons are those who lack the power of disonmination That austerity which is performed out of foolish obstinacy, that is,
+
+from the (indiscriminate) stubborn rosolve formed by foolish persons, with pain to oneself, without estimating such things as one's capacity (and the directions of the fästras), or that which is performed for the sake of destroying an enemy-that is declared to be characterised by the quality of tamas
+
+**Notes:**  
+832 When the donor is reluctant to give, he may keep the valuable elements in the gift himself and give away only what is insuspicious. Moreover, lack of sinserity and farth in the practice of charity spoils its religious vale (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The austerity performed through deluded notions with self- mortification or intended to harm others, has been declared to be Taamasika.
+
+in 'Moodaah' meaning deluded persons who perform austerities with 'deluded notions' like self-torture without regard to one's capaciy for it or done causing harm to others - this is said to be Taamasika (19).
+</details>
 </details>
 </details>
 

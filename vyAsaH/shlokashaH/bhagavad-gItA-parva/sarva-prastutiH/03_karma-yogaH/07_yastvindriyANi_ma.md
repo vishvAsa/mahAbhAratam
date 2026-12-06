@@ -63,6 +63,16 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 
 भाष्यार्थवु : - अतः - आ कारणदिंद ऎंदरॆ कर्मयोगवन्नु त्यजिसि बरी नयोगद लंबिसिदवरु पुनः संसारवन्ने हॊंदि आत्मनष्ट माडिकॊळ्ळु वदरिंद, मुंदॆ इंद्रियाणि मनसानियम्म ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ, पूर्वध्यक्ष विषय सजातिये - मॊदले अभ्यासवागिरुव विषयगळिगागि माडिद कर्मगळिगॆ सजातीयवाद शास्त्रीयवाद करणि, मॊदलु अभ्यासवागि ई वुरु विषयोपभोगगळिगागि लौकिक करवु, अंतू करॆ माडि अभ्यासवागिरु वदरिंद हागॆये आ लौकिक करगळिगॆ सजातीयवाद शास्त्रीय करदल्लि, आत्मा वलोकनक्कागि प्रश्निसिद मनस्सिनिंद, यावाग मनस्सु आत्मावलोकनक्कागि प्रवन्निसितु, आग अदू मत्तु मनस्सिगॆ अधीनगळाद इंद्रियगळु विषयगळल्लि प्रसरिसुवदिल्लवॆंब अभिप्रायवु सूचितवु; इदरिंद करयोगाभ्यासविरुवागले मनस्स इंद्रियगळू विषयगळल्लि एकॆ प्रसरिसकूडदु ऎंबाक्षेपक्कॆ समाधा नवु हेळल्पट्टितु. नियम - निग्रहिसि, तैः - आ, स्वत एव कर प्रवणॆः - सह जवागि तावागिये करदल्लि आसक्तियुळ्ळ इंद्रियगळिंद, 'असण्ण पूर्वकं - फलाभि संधिराहित्य पूरैकवागि, यः - याव मोक्षार्थियु, करयोगवन्नु, आरभते - आरंभिसुत्तानो, सः - अवनु, असंभाव्यमान प्रमादन - यावविध प्रमादवु इल्लदिरुवदरिंद, ज्ञाननिष्ठादसि पुरुषात् - कर्मवन्नु तजिसि केवल ज्ञानयोगवन्नवलंबिसिद मिथ्याचारनाद पुरुषनिगिंतलू, विशि व्यते - श्रेष्ठनॆनिसुत्तानॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 But he, who, having subdued his senses by the mind, Arjuna, begins to practise karma-yoga through the organs of action and who is free from attachment (to the fruits of his work), is higher in worth
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** the senses by the mind, O Arjuna, begins practice of Karma Yoga through the organs of action and who is remaining unattached, he excels.
+</details>
 </details>
 
 ॥3.7॥ अतः पूर्वाभ्यस्त-विषय-सजातीये  
@@ -123,6 +133,11 @@ Conseently, he who, with aspiration to have the vision of the self, directs his 
 
 (२) कनिष्कनु फलासक्तियिल्लदॆ कर वन्नु माडुवरु, केवल ज्ञानयोगियादरो ऐहिक फलसंगवन्न पेक्षिसुवनु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+as his
+</details>
 </details>
 
 तैः स्वत एव **कर्म**-प्रवणैर् **इन्द्रियैः**  
@@ -161,6 +176,16 @@ and who then begins to practise Karma Yoga, after renouncing attachment, with th
 अ-सङ्गस्य कर्म-योगारम्भापेक्षितत्वाद्  
 अ-सक्त-पदस्य +++("यस् त्व् इन्द्रियाणि"→)+++ यद्-वृत्त-वाक्यांशे ऽन्वयम् आह  
 "असङ्ग-पूर्वकम्" इति।  
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore, he who, with the help of a mind striving to see the self, directs his senses to work which is laid down in the sastras and is of the same kind in its scope as what has been practised earlier, and who then begins to practise karma-yoga after giving up attachment and with the help of these senses which are prone to action-he, on account of there being no likelihood of his meeting with mishaps, excels the man following the discipline of jñāna
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Arising out of that, he who aspiring to have the vision of the self leads the senses to action as per scriptures (as practised earlier) followed by Karma Yoga with the senses naturally action-oriented but without attachment, he excels a Jnaana Yogin since there is no fear of plunge or fall in his case (7).
 </details>
 </details>
 

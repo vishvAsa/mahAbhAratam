@@ -144,6 +144,22 @@ Here also Alavandar says सांख्यधीः बुद्ध्या �
 
 ई श्लोकदल्लि, “योग” शब्ददिंद, उच्यते - हेळल्पडुत्तदॆ. आदरॆ आत्मज्ञान विषयवु हेळल्पट्ट नंतर तक्किंतन रूप ज्ञानयोगवु हेळल्पडबेकागित्तु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+39 This, which has been said to you so far, is the altitude of the mand in regard to (attaining knowledge of) the self Lasten to this (other attitude) in regard to yoga, by adopting which you will cast away the bon- dage of harma
+
+'Sankhya' means the intellect. The principle of the self which is ascertainable by the sankhya or the intellect 18 sankhyam'. As the principle of the self has to be known, whatever attitude of mind has to be taught for obtaining knowledge concerning it, even that (attitude) has been taught to you in the passage beginning from "It is not at all that I did not exist "(II 12) and ending with "Therefore, it is not proper for you to feel sorry for all beings" (II-30)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Thus far this knowledge (buddhi) concerning the self (saankhya) has been imparted to you. Now listen to this from the standpoint of Yoga, equipped with which you can free yourself from the bondage of karma
+
+Having fought the real nature of self the Lord now teaches the Yoga of work which with preceding knowledge of self forms the means of liberation :
+
+'Sankhya' means intellect (buddhi) while 'Saankhyam' connotes the truth about "Aathman" determinable by the intellect.
+</details>
 </details>
 
 आत्म-ज्ञान-पूर्वक-मोक्ष-साधन-भूत-कर्मानुष्ठाने यो बुद्धि-योगो वक्तव्यः, स इह योग-शब्देनोच्यते --
@@ -184,6 +200,21 @@ And, साधन is of two types – परंपरया साधन, सा
 
 आदरॆ आ ज्ञान योगवु कयोग दिंद साध्यवाद प्रयुक्तवागि मॊदलु कर्मयोगवन्नु कुरितु हेळि अनंतर (२) “प्रजहाति यदाकार्माण इत्यादियिंद ज्ञानयोगवु हेळल्पडुत्तदॆ. ई योग शब्दाभिप्रायवु ऎल्लि विशदवागि हेळल्पट्टिरुत्तदॆ ऎंदरॆ “दूरेणह्य वरं” ऎंब ४९ नॆय श्लोकदल्लि उपपादिसल्पट्टिरुत्तदॆंदु तिळिसुत्तारॆ, “बुद्धि योगात् - ई निष्काम कर्मवन्नु माडुव बुद्धि योगक्किंतलू, कर - फल कामनॆयिंद माडुव कर्मवु, दूरेण ह्यवरं - अत्यंत निकृष्टवादुदष्टॆ” इति हि - हागॆंदल्लवे वक्ष्यते - मुंदॆ हेळल्पडुत्तदॆ, तत्रयोगे - आ बुद्दि योगदल्लि ऎंदरॆ आत्मज्ञान पूर्वकवाद मोक्षसाधनभूतवाद कर्मानुष्का नक्कॆ बेकाद बुद्धियोगदल्लि, याबुद्धिर्वव्या-याव बुद्धियु प्राधान्यन हेळतक्कद्दू, तामिमानभिधीय मानां - अंतह ई ऒडनॆये मुंदॆ हेळु वदन्नु, शृणु - गमनिसि केळु, यया बुध्या - याव ईग नानु मुंदॆ
 - हेळुव प्रसिद्धवाद बुद्धियिंद, युक्त - कूडिदवनागि, करबंधं - कर्मदिं दुंटाद संसार बंधवन्नु प्रहास्यसि - कळॆदुकॊळ्ळुवियो, अंथा बुद्धियोग वन्नु हेळुवॆनु केळु ऎंदु हिंदक्कॆ अन्वयवु. मूलदल्लिरुव कर्मबंधं ऎंबुदक्कॆ कर्मगळन्ननुष्टिसुव बंधवु ऎंबर्थ बरुव षष्टि तत्पुरुषादिगळु सरियादर्थवल्लवॆंदु हेळुवदक्कागि मुंदॆ कर्म बंध शब्दक्कॆ विग्रहवन्नु बरॆयुत्तारॆ:-करणा बंध-करबंध संसारबंध इत्यर्थः - ईतनु माडुव पुण्यपापरूप कर्मदिंद बंधवु, कर्म बंधवु, ऎंदरॆ संसार बंधवॆंबरवु. अदन्नु कळॆदुकॊळ्ळुत्तीये ऎंब तात्पर्यवु, कर्मयोगानुष्ठानदिंद कर्म बंधवॆंदरॆ कणाबंधवाद संसारबंधवु होगुत्तदॆंदु हेळिदुदरिंद, मोक्षा र्थियाद ज्ञानिगॆ अनुष्ठिसबेकाद शास्त्रगळल्लि हेळल्पट्ट कर्मानुष्ठानवु बेकि ल्लवॆंब वादवु निरस्तवु. सूर्योपरागकालदल्लि कुरुक्षेत्रदल्लि श्रीकृष्ण बल रामरू वसुदेवन महर्षिगळू ऎल्लरू नॆरदिरुव कालदल्लि वसुदेवनु नारद रन्नु कुरितु केळुत्तानॆ :-“करणाकरनिर्हारो यथास्यान्नदुच्यताम् (भाग. कर्मदिंद कर्मवु नाशवागुवदु हेगॆ ऎंबुदन्नु नमगॆ तिळिसबे कॆंदु प्रार्थिसुत्तानॆ. अदक्कॆ, मनॆयल्लि परतत्ववे इरुवाग अल्लि अनादर माडि नन्नन्नु केळुत्तीयल्ला ऎंदु हास्य माडि, “करणा” ऎंदरॆ वर्णाश्रमानुगुण
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever disposition of mind has to be spoken of in regard to the performance of works, which, preceded by a knowledge of the self, forms the means for the attainment of salvation, that (disposition of mind), indeed, is here signified by the word, 'yoga' It will, indeed, be said later on, "Far inferior, indeed, is work to the attitude of mind " (II 49) Whatever attitude of mind has to be spoken of in regard to this yoga, listen to it being said now 64 By practically adopting that attitude of mind, you will get rid of the bondage of karma The bon- dage caused by harma is the bondage of karma and hence it means samsara (the cucut of births and deaths)
+
+He (Sri Krsna) explams the greatness of work associated with the attitude of mind to be explained
+
+**Notes:**  
+64 What is taught may be taken to be the disposition of mind needed for practical accomplishment as distinguished from that necessary for intellectual comprehension Alternatively it may be that which gives rise to knowledge of the modes of practice Thus the karma-yoga taught here has its roots in association with a particular attitude of mind (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever teaching of 'buddhi' about 'the nature of the self' has to be imparted, was done in texts - 2. 12 saying 'It is not that I did not exist ............ and in 2. 30...... grieve not for any being'. The intellect (buddhi) called for for performance of works preceded by knowledge of self leading to final liberation is known as Yoga. Text to follow 2. 49 states 'work done expecting fruits is much inferior to that done with evenness of mind'. Listen now, the frame of mind (buddhi) required to render your act deserving 'the name of Yoga' and with it you can free yourself from bondage of karma, the bondage of samsaara (39).
 </details>
 </details>
 

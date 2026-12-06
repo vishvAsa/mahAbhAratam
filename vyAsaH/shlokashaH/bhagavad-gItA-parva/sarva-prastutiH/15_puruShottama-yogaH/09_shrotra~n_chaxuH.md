@@ -67,6 +67,20 @@ The experience of objects of sound, touch etc has to happen through those respec
 
 कारणवागुत्तवॆ, मत्तु बंधदिंद तप्पिसिकॊळ्ळुव साधनॆयन्नुंटुमाडुवदक्कू कारणवागुत्तवॆ; आदुदरि॰द हीगॆ उपभोगवन्नु हॊंदुववनु सत्येश्वर नल्लवु, शास्त्रज्ञानविल्लद विमूढन दुरवस्थॆयु इल्लि हेळल्पट्टितु. इंद्रिय गळू मनसू सह तन्न विषयोप भोगगळिगॆ ऎंदु भाविसिदवनागि तन्न लकवागि विषयलंपटनागि, परिणामदल्लि महत्ताद दुःखगळिगॆ गुरिमाडुव ई उपभोगगळन्नु अनुभविसुवनु, सत्येश्वरनु तनगॆ कॊट्ट करणगळू कळे बरवू सह तनगॆ करमूलक प्राप्तवागिरुव क्षेत्ररूप कारागृहदिंद तप्पिसि कॊळ्ळुवदक्कागि ऎंब शास्त्रज्ञानविल्लदॆ अज्ञनागिरुवदरिंद तिळियदे इरुत्तानॆं बुदु ईग प्रकरणक्कॆ बेकाद अर्थवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+9 Presuding over the ear, the eye, the sense of touch, the tongu and the nose, as also the mind, it enjoys the objects of the senses
+
+Presiding over these organs of sense, of which the mind is the sixth, that is, rendering them fit to function in regard to their several objects, it is addicted to (upasevate), that is, enjoys (upabkunkte) those objects of senses like sound and others
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** quits to take another body) just as the air carries aromas.
+
+With the five sense organs and the mind under Its control, the Lord of the body pushes the sense organs towards their respective acts and enjoys them (9).
+</details>
 </details>
 </details>
 

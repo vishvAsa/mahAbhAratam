@@ -121,6 +121,26 @@ If you are incapable of practising remembrance in the above manner, then devote 
 
 (गी, ७, १५) ऎंबल्ल मत्तु “यजन्यविधिपूरै कं” (गी. ९. २३.) ऎंबल्ल दुष्कृतिगळॆंदू, तिळियदवरॆंदू, निंदिसिरुत्तारॆ. एकॆंदरॆ आ अन्य देवतॆगळिगॆ मोक्ष कॊडुव शक्तियिल्लदॆ इरुवदरिंद ; “ अन्नवत्तु फलं तेषां” (गी. ७, २३) अवरुगळु कॊडुव फलगळु अल्पास्थिरगळादवु ऎंदु हेळि, मद्द काया, मामपि ऎंदु तन्न भजिसुवरादरो महत्ताद शाश्वतवाद मोक्ष वन्नु ऎंदिगिद्दरू हॊंदतक्कवरॆंदु कॊंडाडिरुत्तारॆ. हीगॆ मत्तर्म परत्वद सुकृतवु ईतनिगॆ अभ्यासयोगवन्नुंटुमाडि चित्र समाधानवन्नु ऒदगिसिकॊडु इदॆंबुदरल्लि संदेहविल्लवॆंब तात्पर्यवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 If you are unequal even to repetition, then become intent on doing works for Me Even doing works for My sake, you will attain
+
+success
+
+If then you are unequal even to repetition of remembrance in the above manner, become intent on doing works for Me My works are such activities as building temples, making gardens (therefor). placing lights (therein), sweeping, sprinkling water over and plastering (the floor), gathering flowers (for decorating My images), undertaking My worship, uttering My names, circumambulating (My temples). praising (Me), prostrating (before Me), etc Perform these, as they are extremely dear Even doing works for Me, finding them to be extremely dear, you will, without delay, get your mind steadily fixed in Me, after practising repetition, and will attain success in the form of attaming Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In case you are not able to do Abhyaasa Yoga as above, devote yourself to do deeds that will please Me - temple construction and service (like lighting of lamps, gathering flowers etc); engage yourself in My worship, chanting My names, singing My praises or bowing athaitadh apy asaktho 'si karthum mad-yogam aashrithaḥ sarva-karma-phala-thyaagam
+
+tathah kuru yathaathmavaan (11)
+
+shreyo hi jnaanam abhyaasaaj jnaanaath dhyaanam vishishyathe dhyaanaath karma-phala-thyaagas tyaagaac chaanthir
+
+anatharam (12)
+</details>
 </details>
 
 अत्यर्थप्रियत्वेन **मदर्थं कर्माणि कुर्वन्न् अपि**  
@@ -170,6 +190,21 @@ Each and every karma told here are most sacred and while performing each one of 
 मुंदॆ उत्तरार्धाभिप्रायवन्नु तिळिसुत्तारॆ. अत्यर्थ प्रियन मदर्थ॰ कराणि कुन्नपि- इष्टॆंदु हेळलु साध्यविल्लदष्टु प्रियवागि ननगागिये नन्न नानाविध आराधन रूपवाद कै र गळन्नु माडिदरू कूड, अचिरात् - शीघ्रवागिये, अभ्यासयोग पूरैक वाद, मयिरां चित्तस्थितिं ला - उपासनॆगॆ बेकाद, नन्नल्लि स्थिरवाद एकांतवाद चित्र स्थितियन्नु हॊंदिदवनागि, ऎंदरॆ मेलॆ हेळल्पट्ट स्थिरवाद चित्र समाधानवन्नु हॊंदिदवनागि, मत्राप्ति रूपं सिद्धिं - नन्न प्राप्ति रूप मोक्षवन्नु, इल्लि सिद्धि शब्दवु मोक्षवल्लदॆ इन्नु याव सिद्धियन्नू बोधिसुव दिल्लवॆंदु तिळिसुवदक्कागि हागॆ व्याख्यानवु. अवाकृसि-हॊंदुवि. ई कर्म गळन्नु तुंबा श्रद्धॆयिंदलू भक्तियिंदलू माडबेकॆंदू, हागॆ माडुवद रिंद सर्वॆश्वरनु सुप्रीतनागि, आतन अनुग्रहवुंटागुवहागॆ माडतक्कद्दॆंदू, मत्कर्म परमः ऎंबुदरिंद व्यक्तवॆंदु तिळिसुवदक्कागि अत्यर्थ प्रियन मदर्थं ऎंब व्याख्यानवु. उपासनद निष्पत्तिगोस्कर चित्र समाधान बेकागि, अदिल्लदुदरिंद अभ्यासयोग बेकागि, अदू कष्टवादुदरिंद भगवत्तैर्य गळन्नु माडबेकागि, हीगॆल्ला साधनोपायगळन्नु हेळिदुदरिंद कालविळंब वागुत्तदॆंदु नीनु भयपडुव कॆलसविल्लवु ऎंदु तिळिसुवदक्कागि “अचिरात्” ऎंब प्रयोगवु. इदु मूलदल्लि ऎल्लि हेळल्पट्टिदॆ ? ऎंदरॆ, कराणि कुर्श्व सिद्धिं अनाकृसि ऎंदु ऒडनॆ सिद्दियु हेळल्पट्टिरुवदरिंद शैष्णवु
 
 ज्योतितवु. ई अभिप्रायवु मॊदले भवामि नचिरात्पार्थ ऎंबल्लियू व्यक्तवु. शीघ्रदल्ले नन्नन्नु हॊंदुवि ऎंदु हेळिरुवदरिंद, हागॆ हॊंदुव दक्कॆ अभ्यासयोग चित्र समाधानगळु योगद आरंभ निष्पत्तिगळिगॆ बेकागिरुवद रि॰द, योगनिष्पत्तियिल्लदॆ भगवत्पाप्तियिल्लदुदरिंदलू, अभ्यासयोगपू कां मयिस्थिरां चित्तस्थितिं लज्ञा ऎंब भाष्यवु. प्रति करवू बहु श्रद्धॆ यिंदलू प्रीतियिंदलू माडल्पडुवदरिंद भगवंतनल्ले स्मृतियुंटागि अभ्यासयोग पूरकवाद चित्र स्वास्थ्यवु दॊरॆयुवदर मूलक सिद्धियुंटागु तदॆंब भाववु कुन्नपि ऎंदु इरुवदरिंदलू, व्याजरूपवाद साद्योपा यद आवश्यकवु उंटु, इवॆल्ला अदक्कॆ सहकारिगळु ऎंदु तोरिसुवदक्कागियू अभ्यासयोग पूरै कां मयिरां स्थितिं लब्बा, ऎंदु हेळिरुत्तारॆ. इदरिंद हीगॆ अनन्य चेतसरागि माडतक्कद्देनादरू उंटो ? ऎंदरॆ, हिंदॆ हेळिद ध्यायन उपानते (६नॆय श्लोक ऎंबल्लि हेळिरुव ध्यानोपासन गळु आवश्यकवु. आ उपायवु कैगूडुवदक्कागि इवॆल्ला साधनगळागि उपदेशि सिरुत्तारॆ. हीगॆल्ला माडिदरेने निष्पन्न योगाधिकारियागुवनु ऎंब तात्प रवु. असाध्यवागिद्द अभ्यासयोगवु हीगॆ मत्तरगळन्नु मतिगागि अनुष्ठिसि दुदरिंद, स्मृतियू नन्नल्लि नॆलगॊंडु ई अभ्यासयोगवू लभिसि चित्र शा युंटागि, उपासनॆयू निष्पन्नवागुत्तदॆंबुदु ई श्लोकद मुख्य तात्सरवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+599 Performing the Lord's works is the sprout of bhakh-yoga That being found impossible, the aspirant is advised to take up barma-yoga which is the sprout of the yoga of self-realisation (T. C). This latter yogs can lead to the disciplines of both the bovala and the bhakt-yogen.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If, however, you are unable to do even this, then subduing your mind and intellect relinquish fruits of your actions.
+
+In case repeated practice (of remembe - ring the Lord) is difficult, engage yourself in cultivating knowledge of self; superior to this is the meditation; still better is renunciation of the fruits of action from which flows peace of mind.
+
+down to Me; with such service to Me you will soon be able to focus your mind on Me and achieve perfection through attaining Me'(10).
 </details>
 </details>
 </details>

@@ -63,6 +63,18 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Thus transmitted in succession, the saintly kings knew this (Karma Yoga). But in course of time, O Arjuna, the Yoga was lost to the World.
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

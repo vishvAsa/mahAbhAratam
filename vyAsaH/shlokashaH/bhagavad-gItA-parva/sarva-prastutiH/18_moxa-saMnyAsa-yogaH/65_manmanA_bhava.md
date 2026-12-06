@@ -87,6 +87,16 @@ title = "65 मन्मना भव"
 
 भाष्यार्थवु-अर्जुननन्नु मुख्यवागि तन्न इतिकर व्यतॆयन्नरितु युद्ध माडलॆंदु प्रोत्साहिसुवदक्कागि, करांगवाद भक्तियोगवन्नॆल्ला निनगॆ उपदे शिसिदॆन: ऎंदु लीलासारथियु ६३नॆय श्लोकदल्लि, ई गीतोपदेशवे शास्त्रदल्लि “गुह्याद्दु तरं” ऎंदु कॊंडाडि, अदरल्लि भक्तियोगवे मोक्षप्राप्तिगॆ अव्यव हित उपायवागि गुह्यतमवादुदु ऎंदु हिंदिन श्लोकदल्लि प्रतिज्ञा वाक्य रूप दल्लि मॊदलु हेळि, ई श्लोकदल्लि अदन्नु अनुष्ठिसुव प्रकारवन्नु तिळिसुत्तारॆ-श्री यतिवररु अदु गुह्यतमवु हेगॆ ऎंदु उपपादिसुवदक्कागि, “वेदेषु पौरुषं सूक्तम् ” ऎंदु सर्वोपनिषत्कारभूतवागि प्रख्याति हॊ॰दिरुव पुरुषसूक्त प्रमाणवन्नु उदाहरिसि, उपासनद मा जात्रॆयन्नु तिळिसुत्तारॆ - वेदानेषु - उपनिषत्तुगळल्लि “वेदाहमेतं” इत्यादिषु - ऎंबिवे
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+65 Be one whose mind is placed on Me Be My devotee Be My worshipper Prostrate before Me You will straightaway attain Me I solemnly assure you that this is true, (as) you are dear to Me
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Always think of Me; be My devotee; be My worshipper; prostrate before Me; doing so you will come to Me alone, I promise you, truly; for, you are exceptionally dear to Me.
+</details>
 </details>
 
 वेदन-ध्यानोपासनादि-शब्द-वाच्यं  
@@ -203,6 +213,18 @@ title = "65 मन्मना भव"
 
 पदवागिद्द पक्षदल्लि, अवुगळॊंदिगॆ ई भक्ति शब्दवन्नु प्रयो गिसदॆ, मुंदिरुव आदि शब्ददिंद ऊहिसुव हागॆ माडिदुदु एतक्कॆ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+What is enjoined in Vedanta texts such as, "I know this great Person of sunlike lustre who is beyond the prakrts He who thus knows Him becomes here like unto a released self there is no other path for the attainment of final release" (Tast Ar III. 12 7), 18 knowledge (vedana) (of the Lord) it can be expressed (more specifically) by the words, meditation' (dhyāna) and 'worship (upāsana) 924 jt 1× of the form of direct vision in it is continued remembrance and it is inexpressibly dear This (knowledge)35 18 enjoined here (when the direct means to final release has to be taught) in "Be one whose mind is placed on Me"
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Vedanta texts declare Him as in '........ Great Person of the brilliance of the sun, beyond this Prakriti. Knowing Him thus, as Sriman Naaraayana, one will be liberated in this life itself ........ there is no other path for moksha'. The statements 'Focus your
+
+mind on Me; Be My devotee' are designated by the terms knowledge (vedana), meditation (dhyaana) and worship (upaasana); direct perception (Darshana) of the character of continuous memory of the one with loving nature to be worshipped ;'since I am the object of superabundant love, meditate on Me'. Yajna is worship (Araadhana) which is complete subordination to the Lord, O says 'prostrate humbly before Me with great love'. who
+</details>
 </details>
 
 **मद्-भक्तः** = अत्यर्थ-मत्प्रियः,  
@@ -267,6 +289,11 @@ Be My worshipper (yaji). Here also the expression, 'Be My devotee' is applicable
 
 धनं परिपूर्ण शेषवृत्ति : ; मां नमस्करु; नमो, नमनं, मय्य ति मात्र प्रभाव मत्यर्थ प्रियं कुत्यर्थः ; एनं वरमा नो * माने वैद्य, एतस्सत्यं ते प्रतिजने - तव प्रतिज्ञां करोमि ; वृत्ति ऎंदरॆ इल्लि किंकरनु स्वामिगॆ माडुव कैरव ; तानु इति कर व्यतार प दल्लि माडुव नित्य नैमित्तिकादिगळॆल्ला, सत्वशेषियाद परम पुरुषन सन्निधियल्लि नडॆसुव आज्ञानुज्ञा कैंकय्यगळॆंदू, तनगागि याववू अल्लवॆंदू, ऎल्ला आतनिगॆ ऎंदू समप्पिसुवदे आराधनॆयु इदरिंद सत्व शेषियु तुंबा प्रीतनागुवनॆंब भाववु. माद्याजी भव ऎंबल्लि, ज्योतिष्टो यादियज्ञगळु हेळल्पडलिल्लवॆंदू अवु स्वर्ग कामिगळिगे विना मॊक्षार्थिगॆ बेकिल्लवॆंदू, अ॰तह यज्ञगळ निरासन क्कागिये मद्याजी ऎंदरॆ मदाराधन परोभव ऎंदु व्याख्यान माडिरुत्तारॆ. इदरल्ले वैश्वदेववु पंचमहायज्ञरूपवादुदरिंद अंतर्गतवॆंदु भाविस बहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Be My devotee The meaning is as one to whom I am inexpres sibly dear, hold Me in continuous remembrance which is surpassingly dear, on account of My being inexpressibly dear (to you) Be My worshipper Here too, "Be My devotee", continues to have appli- cation 'Yajana' is worship (and not the performance of particular sacrifices) Be absorbed in worshiping Me who am inexpressibly dear to you Worship is the behaviour proper to complete subservience to and absolute dependence (on the Lord)
+</details>
 </details>
 
 **मां नमस्कुरु** -- **नमो** नमनं,  
@@ -296,6 +323,13 @@ Prostrate before Me. Prostration means bowing down. The meaning is: Bow down hum
 
 इदक्कॆ प्रपदन, भर समर्पण मॊदलाद हॆसरुगळुंटु. आद दरिंद “भक्ता परमया वासि प्र पतावा महा मते । प्रापोहं नान्य थाप्राप्तः मम कै लिप्पुभिः” ऎंदु शक्षनागियू अधिकारवू इरुववनिगॆ उपासनॆयू अशक्तनागियागलि, अधिकार हीननागियागलि इरुववनिगॆ प्रपत्तिमार्गवू, हीगॆ ऎरडु विधवाव उपायगळु, मां नमस्कुरु ऎंबल्लि देहद प्रज्व भाव मात्रवे उद्देशवल्लवु ; द सभूतनादवनु परव प्राप्य प्राप्तिगागि आतनल्लि सत्वभरवन्नू इट्टु, तानु माडिद अपराधगळ क्षमापणॆयन्नु प्रार्थि सुत्ता इरुव अंतः करणविशेषवन्नु सूचिसुव प्रवृत्तिये नमस्कारवॆंब भाववु, आतिमात्र प्रभावदिंद तानू, तनगॆ सेरिद सत्ववू, “ममनाथ यदसि योहं सकलं तद्दि तव माधव” (आळ, ५३) ऎंबल्लि हेळिरुव हागॆ तन्न नाथनाद परमपुरुषनदे, तन्नदु यावुदू इल्लवु. ऎंब अनुसंधानवन्नु सूचिसुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+"Be
+
+Prostrate before Me Prostration is bowing down in submission (with the mind as well as with the body) The meaning 18 very humble and submissive before Me with inexpressible love "
+</details>
 </details>
 
 एवं वर्तमानो **माम् एवैष्यसी**त्य् एतत्  
@@ -308,6 +342,11 @@ Prostrate before Me. Prostration means bowing down. The meaning is: Bow down hum
 एतेनात्यर्थ-प्रियत्वाद्य्-अनुवाद-मात्रत्वं विवक्षितं;  
 न तद्-व्यतिरेकेण स्वात्माधारत्वम्;  
 अवधारणेनाव्यवधानं विवक्षितम्।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is
 </details>
 </details>
 
@@ -397,6 +436,21 @@ He in whom there is surpassing love for Me, I hold him also as surpassingly dear
 व्यास शुक वाल्मीकि महर्षिगळॆल्ला ऐककंठदिंद लक्ष्मियु यावागलू पति यॊंदिगॆ सेरिये इरुत्ताळॆंब.दु ई मुंदिन प्रमाणगळिंद व्यक्तवु - “निपै षाजगन्माता विष्णरनपायिनी यथासत्वगतो विष्णु स्तथै वेय ०द्वि चोत्तम” रि. पु. १. ८. १७. “अर्थ विष्णु रियं वाणि” वि. पु. राघव भवेता रुक्ष्मिणि कृष्ण जन्मनी । अन्यषुचाव तारेषु विष्ण रेषान सायिनी (वि. पु. १. ८.) मामेक॰च त्रियायुक्तं भक्ति युकॊनरोत्तमः । द्वयेन मन्वरत्नन मत्नियेण भजीत्सदा । अचरात्र सादेन मलोकंच स गच्चति.” (पद्मपुराण) विद्या सहायर्वा देवोविष्टनो हरिःप्रभुः (मोक्षदर) इल्लि विद्या ऎंदरॆ लक्ष्मियु ) “एकाकी विद्ययासार्धं विहरिष्य द्विजोत्तम । ततो भूयो जगतृष्टि॰ करिष्यामिह विद्यया (भार, मोक्षध) अनन्या राघवेणाहं भास्करेण प्रभायथा (रामा सुं. सीतावाक्य) “सहधरच रीतव” (रा बा न्याहि मयासीता भास्करेण प्रभायथा (रा. श्री रामोक्तिः) इत्याद्यनेक प्रमाणगळन्नु विमर्शिसि नोडिदरॆ मामॆ वैष्यसि ऎंब अस्मच्छब्द दल्लि लक्ष्मिय अंतर्गतवॆंदु भाविसतक्कद्दु. ॐ ऎंब प्रणवद उपदेशवू हागॆये, मकार वाच्यनाद जीवनु अकारवाच्यनाद विष्णुविगू उकारवाच्यळाद लक्ष्मिगू शेष भूतनॆंबुदु ; अगतः प्रययरावः सीतमध्यॆसुमध्यमा । कृष्ण तस्तु धनुष्पाणि र्लक्षणो नुजगाम ह ऎंब आर्थगर्भितवाव महर्षिय उक्तियु इल्लि अनुसंधेयवु. आदुदरिंद माव वैत्यसि ऎंबल्लि मां लक्ष्मियुक्तनाद नन्नन्ने एष्यसि - हॊंदुवि ऎंबर्थवू सूचितवु. योग शिष्ट न्यायवन्ननुसरिसिये, स्वामियु, ७ नॆय अध्यायदल्लि तम्म गुण, विभूतै श्वरगळिन्नू हेळिकॊंडाग तनगॆ अविना भूतळाद लक्ष्मि हागॆये ऎंब भाववन्नु उहिसिकॊळ्ळलि ऎंदु पृढक्कागि हेळलिल्लवु. नॆय अध्यायदल्लि तम्म महत्ताद ऐश्वरक्कॆ सेरिदवळॆंदु “ कीरि नारीणां” (३४) ऎंबल्लि अवतार दॆशॆय माहात्मियन्नु विशदीकरिसुत्तारॆ.
 
 तम्म आदरॆ १० राक्ष
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Being thus, you will straight away attain Me I solemnly assure you that this is true That is, I give you the solemn assurance not intended merely to rouse your interest For you are dear to Me It has already been declared, "For I am inexpressibly dear to the man of wisdom and he too is dear to Me" (VII 17) In regard to him whose love for Me 18 very groat, My love for him also becomes very great Therefore, unable to bear separation from him, I cause him to attain Me Hence what has been solemnly assured to the effect.
+
+You will straightaway attain Me", is true indeed 936
+
+**Notes:**  
+936 This verse differs from IX. 34 in the second line only As Prof M Rangacharya has put it, the stanza "differs from that of the ninth chapter 18 shifting the emphasis from the love of devotee to God to the love of God for the devotee" (LG III, p 352)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Giving up your ego, you shall come to Me alone - I solemnly promise this to you, for, you are exceptionally dear to Me - do not take it as flattery. In 7.17 it was said '......... I am inexpressibly dear to the man of knowledge and dear is he to Me'. Unable to bear separation from him, I myself allow him to attain Me - the expression 'You shall come to Me alone' echoes this truth (65).
 </details>
 </details>
 </details>

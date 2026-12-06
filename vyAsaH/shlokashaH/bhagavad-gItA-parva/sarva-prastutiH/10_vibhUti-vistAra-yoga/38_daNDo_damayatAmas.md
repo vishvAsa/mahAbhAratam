@@ -64,6 +64,16 @@ I am the power of punishment of those who punish, if law is transgressed.
 
 दुर्योधन दुश्यासनादिगळन्नु दंडिसदे इरुवदु दोषयुक्तवादुदु. निन्नन्नु प्रेरिसि अवरन्नु हेगादरू माडि दंडिसुववनू नाने ऎंबुदु इल्ले व्यक्तवु आदरॆ अवरॊंदिगॆ संधिगॆ होगिद्दॆयल्ला ऎंदाक्षेप तंदरॆ, अदु लोकविडंब नवु; ऎंदिगादरू संधियागुवहागॆ माडुवॆने ? इन्नु यारादरू होदरॆ ऎल्लि संधियागि आ पापिष्ठरु उळियुत्तारो ऎंब भयदिंद नाने होगि संधि यागदहागॆ माडिरुत्तेनॆ ऎंब भाववु. “गोविंदेति यदाक्रंद तृष्णा मां दूरवासिनम् । ऋणं प्रवृद्ध मिव मे हृदयान्नास सत्पति” ऎंबुदु अनुसंधेयवु. वधिसलु योग्यरादवरु नन्नल्लि शरणा
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 I am the punishment of those that punish Of those that seek victory I am policy I am also silence in relation to (the means for protecting) secrets I am the wisdom of those who are wise
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Among the means of subduing law breakers, I am punishment; I am righteousness among those wanting to conquer; of things to be kept secret, I am reticence; I am the wisdom of the wise.
+</details>
 </details>
 
 
@@ -129,6 +139,20 @@ Of factors associated with secrecy. I am silence.
 
 इल्लि साधारणवागि ज्ञान शब्ददिंद ऎल्ला विध ज्ञानवू नाने ऎंदु एकॆ माडकूडदु ? ऎंदरॆ हिंदॆ भूतानामस्मचेतना ऎंबल्लि ज्ञानस्वरूपनागि ज्ञान गुणकनागिरुव चेतननु प्रशंसिसल्पट्टिरुवदरिंद ज्ञानरूप चैतन्यवु श्लाघिसल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I am the punishment of those who impose punishment in case of transgression of law In relation to those that seek victory, I am the policy which forms the means for achieving victory Among the methods of protection relating to secrets, I am silence I am the wisdom of those who are wise
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+When law is transgressed or violated, the punishment meted out to them is Myself.
+
+Among victory - seekers making victory their policy, I am the means for it.
+
+I am retinence where secrets are concerned.
+</details>
 </details>
 
 
@@ -159,6 +183,11 @@ I am the wisdon of those who are wise.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि तुंबा महिमॆ युळ्ळ ज्ञानद प्रशंसॆये विवक्षितवागिरुवदरिंद मोक्षप्राप्ति हेतुज्ञानवु मात्रवे ज्ञानवॆंदू, मिक्क ज्ञानगळॆल्ला अज्ञानवॆंदू अभिप्रायवु. मिक्क वॆल्ला अज्ञानतुल्यवे ऎंदु श्री पराशररु हेळिरुत्तारॆ. “स ज्ञायते येन तदस्त दोषं शुद्धंपरं निम्मल मेकरूपम् । संदृश्यते वाक्यवगम्य तेवा तज्ञानमज्ञानमतोन्य मुक्तम्” (वि. पु. ६. ५. ८७) याव कारण दिंद भगवत्पाप्तिये तापत्रयविरुव ई संसारक्कॆ भेषजवो, आ कारणदिंद याव आगमोत्थ ज्ञानदिंद आ कृपा परिपूर्णनाद परम पुरुषनु तिळियल्प डुवनो, याव विवेकजन्य ज्ञानदिंद साक्षात्करिसल्पडुवनो मत्तु अंतह दर्शन समानाकारदिंद तैलधारॆयहागॆ अविच्छिन्नवाद स्मृति संतानरूप परम ज्ञानदिंद एकीभविसिरुवहागॆ माडुत्तदॆयो, अदीग ज्ञानवु, अतोन्मत् अज्ञानं-भगवद्वतिरिक्त विषयवाद ऎल्ला ज्ञानवु ज्ञानवॆंदु हेळिसिकॊंडरू अदु अज्ञानवे, एकॆंदरॆ अविद्यारूपवागि बंधक्कॆ हेतुवागुवदरिंद ऎंब भाववु. हीगॆ शास्त्र जन्य ज्ञान, विवेकजन्यज्ञान, भक्ति रूपापन्न ज्ञानगळिंद धैय वस्तुवाद परब्रह्मनु साक्षात्करिसल्पडुवनु. आ तत् ऎंथाद्दॆंदरॆ, अस्त्र दोषं-विकारास्पदादि दोषरहितनु, इदरिंद अचिदैलक्षण्यवु हेळल्पट्टितु, शुद्धं महापरिशुद्धनु, हेयप्रत्यकनु, इदरिंद बद्ध चेतनरिगिंत विलक्षण नॆंदु हेळल्पट्टितु, निरलं ऎंबुदरिंद यावकालदल्लू हेयार्हतॆ इल्लवॆंदु
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am the wisdom of the wise (38).
 </details>
 </details>
 </details>

@@ -102,6 +102,22 @@ Sloka
 
 नियत शब्दविरुवदु, हिंदॆ ' नियत नियत स्यच सन्यासः करणे नोपपद्यते” ऎंदु ७नॆय श्लोकदल्लि हेळिदुदु स्मारवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+agji zuten no da a zameenfeant aa: 11 9 II
+
+9 When works that are invariably concomitant (with one's caste and stage in life) are performed, with the feeling that they ought to be carried out and giving up attachment and the fruits also, that renunciation 18 deemed to be characterised by the quality of sativa
+
+When works like daily and occasional rites and the (five) great sacrifices, which are enjoined in the scripturos according to one's caste and stage of life, are performed with the conviction that, on account of their being the worship of Myself, they ought to be performed, they being an end in themselves, and giving up the sense of possession in the works and the fruits, that renunciation is deemed to be characterised by the quality of sativa 854 It has its roots in the sattva The meaning 18 that it has its roots in the knowledge of the purport of the sästras as it really 18.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** A prescribed act which is performed simply because it has to be done, giving up attachment to its fruits, such abandonment is regarded as saathvika.
+
+Renunciation rooted in Saathvika consists in practising obligatory / occasional rites and sacrifices as per one's varna as worship of Myself and as duty and by not owning them or desiring fruits.
+</details>
 </details>
 
 स सत्त्व-मूलः।  
@@ -123,6 +139,11 @@ It is noted in Sattva. The idea is that it is rooted in the knowledge of the mea
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नित्य नैमित्तिक महायज्ञादि” ऎंब भाष्यवु. सात्विकवॆंबुदर अर्थवन्नु मुंदॆ व्यक्तपडिसुत्तारॆ ;-सः-आ सात्विकत्यागवु, सत्व मूलः-सत्वगुणवन्ने कारणवागि उळ्ळदु; इदर अर्थवेनॆंदरॆ यथावस्थित शास्त्रार्थ ज्ञान मूल-शास्त्रदल्लि यथावत्तागि एनु हेळल्पट्टिदॆयो अंतह शास्त्रजन्य ज्ञान वन्ने मूलवागि हेळिदुदु. हीगॆ व्याख्यानमाडलु कारणवन्नु तिळिसुत्तारॆ. सत्यं हि-सत्ववॆंबुदादरो, यथावस्थित वस्तु ज्ञान मुत्पादयती तुक्तम् हेगिदॆयो अंतह यथार्थज्ञानवन्नुंटुमाडतक्कद्दॆंदु हिंदॆये उपदेशिसल्पट्टिदॆयष्टे, ऎल्लि ? ऎंदरॆ प्रमाणवन्नु उदाहरिसुत्तारॆ- सत्वा तृञायते ज्ञानव ” इति-ऎंबल्लि हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Acts thus performed generate 'knowledge of things as they are' - having meaning of shaastras as it really is.
 </details>
 </details>
 
@@ -174,6 +195,18 @@ What was told as त्यागो हि पुरुषव्याघ्र 
 (n) ne. my, cz. (२) १८, ३०, sae. no]
 
 तनगॆ इन्नु याव विधवाद प्रयोजनक्कागि अल्लवॆंबुदु सिद्दवु. आज्ञा कैरगळाद नित्य नैमित्तिक महा यज्ञादि करगळन्नु भगवदाराधना रूप दल्ले, हीगॆ नियतकरवन्नु माडबेकॆंदु यावाग हेळल्पट्टितो, आग शास्त्रानुमतियिल्लद करवु भगवदाराधना रूपवन्नु हॊंदुवदिल्लवादुद रिंद अंतह करगळन्नु मोक्षार्थियु ऎंदिगू माडबारदॆंबुदु सूचितवु. महा पवित्रवाद गंगानदियल्लि मिंदु पवित्रतॆयन्नु हॊंदबेकॆंदिरुवनु, सूकर, महिषि, गजगळ हागॆ कॆसरुगुंडिगळल्लि मुळुगलु प्रयत्निसुवनो ? इल्लवु. आदुदरिंद इंतह परम पवित्रतॆयन्नुंटुमाडुव नित्य नैमित्तिकादि करगळन्ने कत्व ममताफलगळ त्यागदॊंदिगॆ भगव त्यर्थवागि भगवदाराधनारूपदल्लि अनुष्टिसतक्कद्दे विना, ऎंदिगू बिडतक्क दल्लवु. आदुदरिंद प्राज्ञरु ई नित्य नैमित्तिकादि करारंभदल्लि करवु मुगिद नंतरवू सात्वि कत्याग भावनॆयन्नु मनसा इद्दरू वाचा हेळुत्तारॆ. हेगॆंदरॆ १, ३, ३०नॆय श्लोकद भाष्यवन्नु नोडि. (३४९नॆय पुट)
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For in the passage, "From the sattva knowledge 18 born" (XIV 17), it has been taught that the matteo produces knowledge of things as they really are. And it will be stated (further on) "That judge- ment, O Arjuna (Partha) which discerns (the works prescribed for) the active life and (for) the life of renunciation, what ought to be done (in connection therewith) and what ought not to be done, what causes fear and what assures freedom from fear, and what 18 bondage (in samsara) and what is deliverance (therefrom)- that (judgement) is characterised by the quality of sattva" (XVIII 31)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Text 14.17 stated 'From sattva arises knowledge'.
+
+Later 18.30 will state 'That reason by which it discriminates what ought to be done / not to be done, fear / fearlessness, bondage / release, O Arjuna, is sattvika' (9).
 </details>
 </details>
 </details>

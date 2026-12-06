@@ -58,6 +58,7 @@ title = "23 शक्नोतीहैव यः"
 
 [[२४-तमस्य व्याख्या दृश्या।]]
 </details>
+
 </details>
 
 **शरीर-विमोक्षणात् प्राग् इहैव** साधनानुष्ठान-दशायाम् एवात्मानुभव-प्रीत्या
@@ -110,6 +111,20 @@ Before leaving the current body, here itself – meaning during the time of prac
 equanimity of mind and so becomes eligible for vision of Self.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who is able, even here, before he is liberated from the body, to withstand the strong impulse springing from desire and anger, he is the fit man (for seeing the self), he is the happy man
+
+He who is able to withstand, that is, to check the strong impulse springing from desire and anger through his love of the experience of the self, (he who is able to do this) before he is liberated from the body, even here, that is, even during the stage of practising the means he is the fit man, one suited for the experience of the self He alone, during the time that succeeds his liberation from the body, becomes solely immersed in the bliss of the experience of the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He alone who is able to stand even here, before casting off his body, the urges of lust and anger, he is a yogin (competent for self- realisation); he is a happy man.
+
+Before release from the body, if one is able to put up (sodum) with the desire and anger through his 'longing for the experience of self', he becomes eligible for that experience and with that finds himself immersed in the bliss of the self after death (i.e. when Praarabhdha Karma ends) (it means that when one is still in the body neither jeevan mukthi nor complete liberation is possible.
+</details>
 </details>
 
 शरीर-मोक्षणोत्तर-कालम् आत्मानुभव-सुखः सम्पत्स्यते।
@@ -131,6 +146,11 @@ But he becomes blessed by the experience and gets immersed in the bliss of the s
 
 स एव शरीरविमोक्षोत्तरकालम् आत्मानुभवैक सुखः संपत्स्यते – The implication of प्राक्शरीरविमोक्षणात् is that the fruits are obtained only after the fall of the body. What was told as सुखमक्षयमश्नुते in the 21st sloka is told here as सः सुखी नरः. Bhashya is आत्मानुभवैक सुखः संपत्स्यते.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Embodied jiva can achieve only sthithaprajna - state] (23).
 </details>
 </details>
 </details>

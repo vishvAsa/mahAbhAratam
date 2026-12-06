@@ -86,6 +86,33 @@ Substances that are created are told as सर्गs here. I am their beginning
 
 णवु ऎंदु, हिंदॆये हेळल्पट्टिरुत्तदॆ. आदुदरिंद निमित्तकारणभूतराद अधिकारिगळे उद्देशरॆंदु भाविसतक्कद्दु, जल्प वितंडादि कुरतां इदु प्रवद तां-ऎंबुदर व्याख्यानवु; ऎष्टु बेको अष्टु मात्रवे उपपादनॆयिल्लदॆ, हेतु हेतुमद्दानविल्लद मत्तु दुष्ट हेतुगळिंद कूडिद वादगळे मॊदलादवु गळ मध्यदल्लि, वादोहम् - ऎंदरॆ तत्वनिर्णयक्कागि प्रवृत्तवाद शास्त्र सम्मत वाद उपपादनॆयु, यः - यावुदो, सोहम् , अदू नाने, परमात्म जीवात्म तत्त्वगळ याथात्म, संबंध, प्राप्य प्रापक मॊदलाद भावगळन्नु तिळिसुव सर्करूपवादक्कॆ अतिशयवल्लदॆ मिक्कवादगळॆल्ला निष्पलवादवुगळु, ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38. In relation to creatures I am the beginning and the end, and also the middle, O Arjuna Among sciences, I am the science relating to the soul. 518 In relation to those who argue and discuss, I am fair discussion
+
+cause
+
+Those that are created are creatures. Their beginning 18 their The meaning is that, in relation to all living beings, which are being created at all times, I alone am the creator in the case of everyone of them Similarly, I alone am the end, that is, the destroyer in the case of everyone of those who are being destroyed at all times. Similarly, in the case of the middle, that is, protection The meaning 18 that I alone am the protector of those who are being protected at all times
+
+Among those who indulge in one-sided arguments (jalpa), des- tructive criticism (vrtanda) and other modes of discussion, I am fair discussion which endeavours to determine the truth
+
+**Notes:**  
+518 That is, the individual self as well as the Supreme Self (T 0).  
+519. The quoted text goes on "It is this which, becoming manifest through plosives and spirants, grows abundant and takes many forms"  
+520. "If the first element in a compound word is more important, then we have the aryayibhava If the second is more important, then we have the tat-purupa compound. If both the elements are unimportant and derive their meaning from a word not in the compound, then we have the bahu-orth Finally, in the deandva, each word is equally important. It is for this reason that it is considered the most worthy among the compounds" (L G II, p 289). The deandva compound unites two words which, if uncompounded, would be in the same case and connected by the conjunction,' and'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, I am the beginning and end of all creatures and also the middle. Of sciences, I am the science of self (both individual and Universal); among logicians, I am the conclusive truth.
+
+Creatures being created all the time is My work, for which their beginning is the cause.
+
+I am also their end as all things created undergo destruction.
+
+Similarly there is this middle which is sustentation - I am the sustainer of the sustained.
+</details>
 </details>
 
 श्रेयः-साधन-भूतानां **विद्यानां** मध्ये परम-निःश्रेयस-साधन-भूता **अध्यात्म-विद्याहम्** अस्मि।
@@ -124,6 +151,11 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 यणानुसंध सधरं वेद नेतरः ऎंदु नेतरु ऎंदु हेळिरुव स्थळदल्लि “जल्प वितंडादि वादगळु” हेळल्पट्टवु, इदे प्रवदतां ऎंबुदर अर्थवु. इदरिंद कुवादगळु हेळल्पट्टवु. बाह्य कुदृष्टिगळ वादवु इल्लि निंदिसल्पट्टवु. अयथार्थवादवु सरियल्लवॆंदु तिळिदु स्वामि देशिकरवरु, शतदूषणॆ, न्यायसिद्धांजन परमत भंग इत्यादि ग्रंथगळन्नु रचिसिरुत्तारॆ, असूयॆयिंद दूषिसलिल्लवु. सर्क मूलक वादिसुत्तारॆ. ई पदवि क्रूरवाक्कुगळु अवुगळल्लिरुवदिल्लवु. ज्ञान निधिगळु अवुगळन्नु अवलोकिसि, नादवु सम्मतवागिद्दरॆ अकरिसबहुदु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Among logicians and perverse critics (Vithandaavaadhis) I am the conclusive truth (32).
 </details>
 </details>
 </details>

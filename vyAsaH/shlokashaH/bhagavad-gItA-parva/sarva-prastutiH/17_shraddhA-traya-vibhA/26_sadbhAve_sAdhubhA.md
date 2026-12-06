@@ -118,6 +118,18 @@ Does it not look out of context is the doubt. That is explained as अथ एष
 
 सह, सत्व वस्तुवु-समस्त वस्तु लोकवेदयो ई लोकदल्ल स्मृतिश्रुतिगळल्लि, प्रयुज्यते- सद्भाव सा धु भा व गळल्ल दल्लादुदरिंद, साधुभावे ऎंदरॆ कल्याण भावेच मङ्गळवन्नुंटुमाडु वदरिंद मंगळकरवादुदु ऎंब भावदल्लू गळल्लि, सदि तत्पदं-सत् ऎंबी पदवु, वेदगळल्ल, " अथवा लोकवॆंदरॆ स्मृति, प्रयोगिसल्पट्टिरुत्तदॆ. हीगॆ सत्तॆंब शब्दक्कॆ प्रयोगविरुवदरिंद हागॆये ऎंतह कल्मगळिगॆ प्रयोग उंटॆंबुदन्नु तथा ऎंदु उत्तरार्धदिंद तिळिसुत्तारॆ. सावे ऎंबुदक्कॆ असत्तुगिंतलू विल क्षणवागि सत्यादि विषयदल्लि ऎंदागलि अर्थ हेळबहुदु ; अथवा इरुवदर विषयदल्लि ऎंदादरू अर्थवन्नु हेळबहुदु. साधुभावे ऎंबल्लि साधुशब्दक्कॆ “ साधुकारी साधुर्भवति ” (बृह, ६, ४) ऎंबल्लि हेळिरुव हागॆ पुण्यवॆंदु अर्थवन्नु हेळबहुदु ; आदुदरिंद कल्याणभावेच ऎंब व्याख्यानवु, हिंदॆ तच्छब्दवु “मोक्षकांक्षिभिः” ऎंदु हेळिरुवदरिंद मोक्षा पेक्षॆयुळ्ळवरिगू अवर करगळिगू अन्वयिसतक्कद्दॆंदु हेळिदनंतर, ई सच्चब्बवु तदितरागिरुवरु माडुव प्रशस्तकरणि प्रयोगिसतक्कद्दॆंदु हेळिदंतायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26. This (word) sat' is used in the sense of existence and goodness likewise the word, sat' O Arjuna (Partha), s employed with reference to any action deserving of praise
+
+Both in the usage of the world and in the Vedas, this word, 'at', I used in respect of all things to indicate sad-bhava, oxistence, and sadhu-bhava, auspiciousness Lakowise, in respect of a wordly action which is deserving of praise, that is, suspicious, and which is per- formed by someone, the word. 'aat, is used, that is, applied to indicate "This is a good action
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The appellation 'sath' is employed in the sense of existence and goodness. O Arjuna, the term 'sath' is also used for an auspicious action.
+</details>
 </details>
 
 **तथा** केनचित् पुरुषेणानुष्ठिते लौकिके **प्रशस्ते** कल्याणे कर्मणि  
@@ -155,6 +167,18 @@ aning.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 गळू बहु प्रशस्तवागिद्दरू, हागॆये वैदिक करगळू प्रशस्तवादवुगळागिद्दरू सच्छद्दान्वयवु उंटु ऎंदु हेळुत्तारॆ. इदरिंद बुबुक्षुवु लौकिककरगळन्नू वैदिक करगळन्नू शास्त्ररीतियागि श्रद्धॆयिंद अनुष्ठिसिदरॆ, अंतह करगळिगॆ सच्चल्लवु अन्वयिसुत्तदॆंब भाववु. उत्तरार्धद तथा शब्दाभिप्रायवेनॆंदरॆ- यावाग पूर्वार्धदल्लि हेळिद हागॆ, सद्भाव साधुभावगळन्नु सच्छवु व्यक्त पडिसितो, आवाग आ हेतुविनिंदले प्रशस्तकरणि-उत्तम करदल्ल कूड आ शब्दक्कॆ अन्वय उंटॆंब भाववु. उत्तरार्धद युज्यते ऎंब शब्दवू पूरार्धद प्रयुज्यते ऎंब शब्दवू समानार्थकगळॆंदु तिळिसुवदक्कागि युज्यते ऎंदरॆ प्रयुज्यते ऎंब व्याख्यानवु ; छंदस्सिगागि प्र ऎंब उपसर्गवु त्यजिसल्पट्टितु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+838 The means for realising objectives other than final emancipation are indicated by the word,' eat' (T. C) Kamya-karmas seem to be meant here.  
+839. Tadarthiyari' is explained by Sri Sankara as for the purpose of sacrifices, austerities and gifts, or alternatively sa' for the sake of the Lord'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The terms sadhbhaave', saadhubhaave etc used in Vedic parlance indicate contexts like existence, auspiciousness (mangala); also laudable worldly acts, someone performing auspicious acts, the term 'sath' expresses - this is good karma (act) (26).
 </details>
 </details>
 </details>

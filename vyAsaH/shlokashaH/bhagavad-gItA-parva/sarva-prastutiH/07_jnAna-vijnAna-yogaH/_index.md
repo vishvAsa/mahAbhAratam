@@ -89,6 +89,16 @@ Individual Self, practice of Karma etc are all useful as accessories to that Upa
 
 प्रलयस्तथा” (गी.७.५) ऎंबुदरिंदलू अहं सत्वस्य प्रभवः मत्त स्सर्वं प्रवर्तते” (गी. १०. ८) ऎंबुदरिंदलू व्यक्तवु. इदरिंद चिदचिदात्मकनागि समस्त जगत्तिगू सत्वश्वरनाद ताने उपादान निमित्तादि कारणनॆंब भाववु. कॆलवरु ईतनु निमित्त कारणनु मात्रवे, उपादानकारणवु प्रकृतियॆंदु हेळुवरु ; इदु “ यथोर्णनाभि जतेगृहते च ” परब्रह्मनितवाद यथोर्णनाभिस्सजतेकृष्णत ऒंदु जाडर हुळुविगॆ तानु कट्टिद गूडिगॆ उपादान निमित्त कारणवागिरुव शक्ति इरुवाग परमात्मनिगॆ आ शक्ति इल्लवे ? आदुदरिंद हीगॆ अनेक श्रुति स्मृति मुंतादवुगळिगॆ विरोधवादुदरिंद सत्वकारणने अवनु ; प्रळयदल्लि सूक्ष चिद चिदात्मकनु ; सृष्टि क्रमदल्लि कारभूतनागि स्कूल चिदचिदात्मनागुवनॆंदु तिळिसुवदक्कागि जगदेककारणनॆंदु हेळल्पट्टितु. सरज्ञनॆंदु हिंदॆये तान्यहं वेद सत्वाणि नत्वं नेतृ परं तप ” ऎंबल्लिये हेळल्पट्टिरुत्तदॆ. सत्व भूतस्य, तानु सर्व चिदचिदात्मकनॆंदु (गी. ११. ४०) अनंत वीरा मित विक्रमं सर्वं समापोषि ततोसि सर्व ऎंबुदरिंद व्यक्तवु, हीगॆ चिदचिदात्मकनागिरुवदरिंदले, समस्तवू परब्रह्मवॆंब सामानाधिकरण्यवु सर्वसमंजसवागि नम्म सिद्धानक्कॆ सरिहोगुत्तदे विना, इतर सिद्धानगळिगॆ सरिहोगुवदिल्लवु : इदरिंद “तत्त्वमसि” ऎंब वाक्यक्कू सत्व समंज सार्थवु नम्म सिद्दानद मूलक दॊरॆयुत्तदॆ. इदन्नॆल्ला तिळिसुव अभिप्रायदिंद सत्वभूतस्य ऎंब प्रयोगवु. हागॆये प्राप्यनाद तन्न महात्मयन्नु तिळिसुव संदर्भदल्लियू, “ मया तत मिदं सत्वं” (गी, ९, ४) ऎंदु “तत्त्वा तदेवानु प्राविशत् ” इत्यादि श्रुतिय अर्थवागि सा॰तरामि इवु प्रदर्शिसल्पट्टितु. महा विभूते ऎंब प्रयोगदिंद “भूमिरापः” (गी, ७, ४) ऎंब श्लोकदिंदलू, विभूत्यधायदिंदलू, महाविभूतियु तनगुंटॆंदु हेळल्पट्टिरुत्तदॆ. इष्टु अर्थवू सर्वॆश्वरनिगॆ नारायणनॆंब ऒंदु शब्ददल्लि, अडगिरुवदरिंद नारायणने परतत्ववॆंदु निरूपिसुवदक्कागि श्रीमतो नारायणस्य ऎंब प्रयोगवु. ई नारायणनु सदा तन्नॊंदिगॆ नित्ययोगवन्नु हॊंदिरुव लक्ष्मियॊंदिगॆ सेरि समस्त जगद्वापारगळन्नू नित्य विभूतिय व्यापारगळन्नू नडॆसुत्तानॆंदु तिळिसुवदक्कागियू, “आनीद वातग्॰ स्वधयातदेकं” ऎंब श्रुत्यर्थवन्नु तिळिसुवदक्कागियू, उपाय दशॆयल्लू प्राप्यदशॆयल्लू लक्ष्मियुक्तनागिरुत्तानॆंबुदन्नु तिळिसुवदक्कागियू, श्रीमतो नारायणस्य ऎंब प्रयोगवु. वेददल्लि अनेक कडॆगळल्लि अनेक नामगळिंद हेळल्पट्टिरुवनॆल्ला नारायणने ऎंदु तिळिसुवदक्कागि, पुरुष सूक्तवु, “ सहर्सशीर्ष॰ देवं” ऎंदारंभिसि यच्चकिंचित् जगत्त्व॰ दृश्यते शूयते पिवा । अंतर्बहिश्च तत्सत्वं व्याप्य नारायण स्सितः” ऎंदु मुगिसिरुत्तदॆ. ई परब्रह्मनाद नारायणनु यारॆंब विवेचनॆयल्लि *प्रीते लक्ष्मीश्च प” ऎंदु हेळिरुवदरिंदलू, श्रीमतो नाराय णस्य ऎंदु प्रयोगिसिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In order to teach that which forms the means for the attainment of Narayana, who is the Lord of Sri, who forms the supreme goal of attainment, who is the Supreme Brahman, who is faultless, who is the sole cause of the entire universe, who is omniscient, who has become everything, who wills the truth, and whose donunion is vast, (an order to teach that which forms the means of attainment), namely, His worship--the vision of the real nature of the individual self of the aspirant, which constitutes an element of that worship and which 18 accomplishable by the practice of karma-yoga preceded by knowledge of the self, has been taught in the first group of six chapters, 393
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the first six chapters, the Lord taught the practice of Karma Yoga preceded by an exposition of the knowledge of the individual self (Pratyagaathman). The vision of this individual self forms an intergral part of worship (Upaasana / bhakthi) for attainment of Sriman Naraayana (the consort of Sri Mahalakshmi), who is the Parabrahman (Supreme Brahman) in whom vests both the vibhoothis- Leela vibhoothi, comprising his sports (leelas) as seen here and Nithya Vibhoothi which we all attain after
+</details>
 </details>
 
 इदानीं मध्यमेन षट्केन पर-ब्रह्म-भूत--परम-पुरुष-स्वरूपं, तद्-उपासनं च भक्ति-शब्द-वाच्यम् उच्यते।  
@@ -175,6 +185,22 @@ Now the first aspect is established as -
 (१) गी. १८, ४६ (२) गी, १८, ५३.
 
 वेदनं देहदल्लि आत्मवॆंब अभिमानवु ; बलं-ई अभिमानक्कॆ कारणवाद वासनाबलवु, इवुगळिंदुंटागुवुवु- दर्पवु, दर्पवॆंदरॆ यावुदन्नु अंगीकरिसबेको अदन्नु अंगीकरिसदॆ इरोणवु, कामवु, क्रोधवु, परिग्रहवु इवुगळन्नॆल्ला विमुच्य-बिट्टवनागि, निमः याव वस्तुवू तन्नदल्लदुदरिंद तन्नदु ऎंब बुद्दि इल्लदवनागि, शान्तः-आत्मानुभवरूप सुखवुळ्ळवनागि, ब्रह्मभूयाय कल्पते ऎंदरॆ ब्रह्मभावाय कल्पते ऎंबर्थवु, आत्मन यथावस्थित स्वरूप वन्ननुभविसुवनु ; ब्रह्मभूतः-हीगॆ यथावस्थित आत्मस्वरूपवन्नु तिळिदुद रिंद, तन्न स्वरूपवु ननगॆ (परमात्मनिगॆ) शेषभूतवॆंदु तिळिदवनागि, प्रस नात्मा - केश कर्मादिगळि॰द कलुषितवागद स्वरूपवुळ्ळवनागि, न शोचति ... नानल्लदॆ इन्नु यावुदक्कागियू शोकिसुवदिल्लवु. न कांक्षति मद्वतिरिक्तवाद यावुदन्नू अपेक्षिसुवुदिल्लवु, सद्वेषु भूतेषु-नानल्लदिरुव इतर भूत गळल्लॆल्ला अनादरविरुवनादुदरिंद, समः - अल्पास्थिरवादुवॆंब समबुद्दि युळ्ळवनागि, अदरिंद ऎल्ला ऐहिकवस्तु समूहवॆल्ला तृणदंतॆ भाविसिदव नागि, मद्भक्तिं लभते परां-श्रियःपतियागि हेयप्रत्यनीकनागि कल्याण गुणाकरनागि आश्रयोचित गुणयुक्तनागिरुव नन्नल्लि अत्यर्थ प्रियनादुदर अनुभवरूपवाद परभक्तियन्नु हॊंदुवनु. हीगॆ उपासनवे भक्तिशब्द वाच वॆंदू, श्री भाष्यदल्लि “एवंरूपा ध्रुवास्कृति रेव भक्ति शब्दनाभिधी यते ; उपासनपरायत्याद्भक्ति शब्दस्य” ऎंबुदरिंद तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Now in the middle group of six chapters, the nature of the Supreme Person who constitutes the Supreme Brahman, as also His worship which can be denoted by the word, bhakts' (love and devo- tion) is expounded The same teaching will be summed up later on in the verses beginning with "Man attains perfection by worshipping by his own duty Him from whom is the activity of all beings and by whom all this is pervaded" (XVIII. 46) and ending with "Having given up (egotism), the strength of internal impressions, pride, desire, anger, and possession of property), and being free from the sense of possession and tranquil (in the experience of the self) (and practising meditation), one becomes fitted for the state of the brahman (or the self in its pure state) Having realised the state of the brahman and being tranquil in spirit, he neither grieves nor desires The same to all beings, he attains supreme devotion for Me " (XVIII 53-54).
+
+It is however established in the texts of the Vedantas2s that only the worship which has taken the form of devotion forms the means for attaining the Supreme Being What has been taught as know. ledge (vedana) in "Knowing Him alone, one reaches the state transcending death" (Svet Up III 8), He who thus knows Him becomes immortal here" (Trastt Aran III 12 7), and similar (éruti)
+
+[Chep VII texts has the same meaning as (what is taught in) texts like, "Verily, my dear one, the Self has to be seen has to be meditated upon steadily" (Brk Up II 4 5), 324" Let him worship the Self alone as the object to be attained" (Brh Up. I 4 15); "When the mind 18 pure, then remembrance (te, loving meditation) is firm, when (such memory is obtained, there is the loosening of all knots" (Ch Up VII. 26 2), and When He 18 seen to whom all others are inferior, the knot of the heart is broken, doubts are all shattered, and all his (seer's) karmas perish" Mund Up II 2 8)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+release liberation.
+
+In the succeeding six chapters, 7 to 12, the Lord teaches the nature of Parabrahman and Upaasana denoted by the term 'Bhakthi'. The Lord summarises these expositions later in the 18th chapter (53-54).
 </details>
 </details>
 
@@ -300,6 +326,16 @@ etc.
 
 इवॆ, सत्व संशयाः छिद्यंते - अज्ञानदिंदुंटागुव समस्त संशयगळू तॊलगुत्तवॆ. स्त्रीयंते चास्य कराणि-प्रारब्ध व्यतिरिक्त अनेक जन्मार्जित गळाद संचितवॆंब हॆसरुळ्ळ पापगळॆल्ला क्षयिसि होगुत्तवॆ ऎंदरॆ फलगळन्नु कॊडुव शक्तियन्नु कळॆदुकॊळ्ळुत्तवॆ, इत्यादिभिः-इवे मॊदलाद श्रुति प्रमाण गळिंद, ऎल्लवू ऒंदे अभिप्रायवुळ्ळवुगळादुदरिंद स्मृतिसंतानरूपं दर्शन समानाकारं - अविच्छिन्नवाद स्मृति समूहरूपवाद परमात्म साक्षात्कारवॆ, ध्यानोपासन शब्दवाच्य मित्यवगम्यते-ध्यान मत्तु उपा सन शब्दगळिंद हेळल्पट्टिरुत्तदॆंदु तोरिबरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Because of this,325 it may be made out that it (knowledge) is of the form of a succession of memories, has a character similar to that of direct perception, and can be denoted by the words, medita- tion' (dhyāna) and, worship' (upasana)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vedanthic texts propound that upaasana which is worship / meditation with devotion as being the means for attainment of the Supreme. Svetaasvatara Upanishad (3.8) declares Vedana (knowledge) or knowing Him alone will enable one to pass over death. Other texts also declare with one voice that Upaasana forms the means of liberation-Taitthiriya Aranyaka 3.12.7: Knowing Him alone becomes (makes one) immortal here. By doing Upaasana to Him, he gets liberated (Purusha Sooktha); Brihadaaranyaka Upanishad (2.4.5): "Verily the self should be seen should be meditated upon steadily". Br. Up again (1.4.15): 'When the mind is pure, then dhyaana originates there is release". Mundaka Upanishad
+</details>
 </details>
 
 पुनश् च,
@@ -370,6 +406,26 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 
 * मुंडकवे मॊदलाद प्रमाणगळल्लि परमात्म वरणीयतॆये मोक्ष हेतुवॆंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Again, it is indeed decisively determined that what is denoted by the word, worship', is really the succession of memories which forms the cause of being chosen by the Supreme Self and which itself is inexpressibly dear on account of the object of remembrance being inexpressibly dear This is made out from the qualification (given to the succession of memories) by (the text)," This Self cannot be gained by (reflection which results in) teaching the Vedas, nor by steady meditation, nor by largely hearmg' the scriptures He whom this (Self) chooses, by him He can be gained, and to him this
+
+Self reveals His form" (Kath. Up. 11 23, Mund. Up III 2 3) 326 It is this (srccession of memories) which is called devotion (or bhakts), as may be made out from passages like Continuous meditation attended with love is termed devotion (or bhakts)" (Laungoltara Purana)
+
+Hence (e, the knowledge which secures liberation being of the form of loving devotion), identity of meaning becomes firmly establisbod between these two (texts) "He who thus knows Him becomes immortal here There is no other path for the attainment of final release" (Tast Ar III 12 7), and "Not through the Vedas, nor through the practice of austerities, nor through the giving of gifts nor through the performance of sacrifices, is it possible for Me to be seen as you have seen Me But through exclusive devotion, O Arjuna it is possible really to know, see and enter into Me who am like this, O harasser of foes" (XI 53 54) 327
+
+Here (in the muddle group of six chapters), in the seventh chapter, are taught the real nature of the Supreme Person who is worthy of being worshipped, its obscuration (for worshippers) by (the veil of) the prakṛti, taking trustful refuge in the Lord for its removal, the various types of worshippers and the special excellence (among them) of (the type represented by) the man of wisdom 328
+
+**Notes:**  
+321. By being the Internal Controller of everything and having everything for His body See XI. 40.  
+322. Vide G 82  
+323 The argument that follows is set out at greater length in the Sribhanya (I. 1 1). Vide 8 B. (I. pp. 14-24)  
+324 In this scriptural text, the omitted phrases are has to be heard, (rotarya), has to be reflected upon (manlar ya")" Only the portion dealing with the injunction is quoted hearing and reflection arise from causes other than a scriptural injunction--the former from the felt ned to ascertain clearly the purport of the l'eda by one who has learnt it and found it helpful in attaining desired objectives, and the latter from the wish to think over and retain firmly in the mind what has been taught Seeing and steady medi tation' do not constitute two commandments Both the Chandogya and Mundaka texts quoted afhrm the loosening or breaking of knots--one as a conse quence of meditation and the other as a result of seeing Thus it can be made out that the enjoined meditation is to be intensified so as to attain similarity with direct perception 325 7 C noves four steps here in Sri Ramanuja's reasoning, two explicit and two implicit (1) Worship (upasana) is the means for salvation, not mere knowledge (11) The worship must have attained the form of devotion (111) Such worship 18 the sole means, and not along with works, which are merely helpful to it (iv) The worship must have for its object the Supreme Being The last two steps are implied Verse 1]  
+326 The text quoted denies God-attainment to one who goes through mere hearing, mere reflection and mere meditation Loving meditation is easily seen to be implied There is difference of opinion among the followers of Sri Ramanuja as to whether God chooses only those who love Him or makes His chosen ones love Him In the latter case, the succession of loving memories is the cause of being chosen in the sense that it is evidence of the choice having been made TC takes the former view  
+327 The Lord, that 18, knowledge of Him, is enjoined as the means of emancipation in Tast Ar, while loving devotion is so enjoined in B G The two texts are seen to be in harmony when the knowledge enjoined is taken to be of the form of loving devotion  
+328 Vide G8 11
+</details>
 </details>
 
 तद् एव हि भक्तिर् इत्य् उच्यते, "स्नेह-पूर्वम् अनुध्यानं भक्तिर् इत्य् अभिधीयते" इत्यादिवचनात्।
@@ -398,6 +454,7 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 तद् एव हि भक्तिः इत्युच्यते, 'स्नेहपूर्वमनुध्यानं भक्तिरित्यभिधीयते' (लैङ्ग. उ. खं.) इति वचनात् - Even then how is it possible that Bhakti is the means to मोक्ष or liberation is established here. It is said महनीयविषये प्रीतिरेव हि भक्तिः. For that the प्रमाण is also shown. It is to be understood that महनीयविषये प्रीतिरेव स्नेहपूर्वमनुध्यानम्. If this is not accepted thus, there will be contradiction to shruti and smruti vakyas.
 
 </details>
+
 </details>
 
 अतः
@@ -445,6 +502,17 @@ So one has to meditate on the divine auspicious form of Paaramatman continuously
 
 यथा-ईग नीनु नन्नन्नु हेगॆ साक्षात्तागि नोडिरुत्तीयो, एवं विधः अहं - इंतवनाद नानु, द्रष्टु साक्षात्करिसलु, शक्यः-योग्यनागि आगुवंतवनु, न वेदै वेदगळ प्रवचन अध्यापनगळिंदलू आगुवदिल्लवु, न तपसा - तपस्सु गळिंदलू आगुवदिल्लवु, न दानेन-दानमाडुवदरिंदलू अल्लवु, न चेज्यया - यज्ञ यागादिगळिंदलू अल्लवु, इन्नु यावुदरिंद तानु शक्यनॆंदरॆ हेळु त्तारॆ. हे अर्जुन-ओ अर्जुनने, हे परंतप-ओ शत्रु तापकने, भक्तातनन्य या-बेरॆ इन्नॊंदर संबंधविल्लदिरुव ऎंदरॆ अव्यभिचरित भक्तियिंद मात्रवे, एवं विधः अहं *-* इंतह दिव्य मच्चळविग्रह, कल्याणगुण, विभूत्तैश्वर्य युक्तनाद नानु, तत्वतः ज्ञातुं - शास्त्रज्ञान मूलक हेगिद्दॆनो हागॆ यथार्थवागि तिळियुवदक्कू, तत्वतः द्रष्टु-हेगिद्देनो हागॆ साक्षात्करिसु वदक्कू, तत्वतः प्रवेष्टुं च - अनंतर यथार्थवाद परिपूर्ण ब्रह्मानुभव कैंकर्यगळन्नु हॊंदुवदक्कू सह, शक्यः - साध्यनागुवॆनु” ऎंबुदु तात्प र्यवु, केवल यज्ञ, दान, होम, जप, वेदाध्ययनादिगळॆल्ला सत्येश्वरनल्लि निश्चलवाद भक्तियिल्लद पक्षदल्लि निरर्थकवॆंदू भक्तियुक्तवाद ध्यानदिंदले शास्त्र ज्ञान, परमात्म साक्षात्कार मोक्षपाप्ति सह उंटागुत्तवॆंब भाववु. हीगॆ ई ऎरडनॆय षट्टदल्लि हेळल्पडुवदु, भक्तियोगवु ऎंदरॆ अव्यभिचरितवाद भक्ति यिंद कूडिद स्मृति संतानरूपवाद उपासनवु. इदे भगवंतन प्राप्तिगॆ उचितवाद साद्योपायवॆंदू, इदरिंद प्रीतनाद भगवंतने सिद्दोपाय नागि नॆरवेरिसिकॊडुवनॆंदू, ई मुंदिन आरु अध्यायगळिंद हेळल्पडुत्तवॆंदु तिळिसिरुत्तारॆ. ई मध्यम षट्टदल्लि उपपादितवॆंदु हिंदॆ हेळल्पट्ट नाल्कु प्रतिज्ञा वाक्यगळल्लि ऎरडु हीगॆ कंठोक्तवागि उपापादितवु. मिक्क ऎरडु प्रतिज्ञॆगळू अर्थतः स्थापितवु. हेगॆंदरॆ वेदनवॆंदरॆ उपासनवल्लदॆ बेरे मार्गविल्लवॆंदु निषेधिसिरुवदरिंद, कर्म समुच्चयवू आवश्यकवॆंब यादव प्रकाशमतवु सरियल्लवु ऎंदु हेळिदंतायितु. मुंदिन वाक्यदल्लि ई एळनॆय अध्यायदल्लि एनु हेळल्पडुत्तदॆंबुदन्नु सूचिसुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+CL
+
+.....
+
+all doubts get cleared...... all Karmas perish when He has been perceived ......"
+
+The above and other texts go to show that through knowledge (and memories that follow characterising them as 'direct perception',) is indicated by the terms dhyaana and upaasana (worship).
+</details>
 </details>
 
 तत्र सप्तमे तावद् उपास्य-भूत--परम-पुरुष-याथात्म्यं, प्रकृत्या तत्तिरोधानं, तन्निवृत्तये भगवत्प्रपत्तिः, उपासक-विधा-भेदः, ज्ञानिनश् श्रैष्ठ्यं चोच्यते॥
@@ -481,6 +549,11 @@ All these establish the meanings as summarized by Bhagavad Yamunacharya –
 तत्र सप्तमेतावत्- आ मध्यम षट्नदल्लिरुव एळनॆय अध्यायदल्लादरो, (१) उपास्यभूतनाद परमपुरुषन स्वरूपद याथात्मवू, (२) प्रकृत्या तत्तिरोधानम् - ई जीवात्मनिगिरुव प्रकृति संबंधदिंद आ भगवत्सरूपद याथात्मवु तिळियदॆ मरॆसि होगिरोणवू ; (३) तन्नि वृत्तये - आ याथात्म, तिरो धानवु निवृत्तिसि होगुवदक्कागि, भगवत्पत्तिः - भगवंतनल्लि अज्ज रूप शरणागतियू, इदरिंद भगवत्सरूप तिरोधानक्कॆ कारणभूतवाद पापगळ निवृत्तियुंटागुत्तदॆंब भाववु. इल्लि हेळिरुव प्रपत्तियु स्वतंत्र प्रवृत्ति
 
 यल्लवॆंबुदु इदरिंद व्यक्तवु. (४) उपासक विधाभेदाः - उपासकर विध दल्लिरुव नाल्कु भेदवू ; (५) ज्ञानिनं च - भगवत्सरूप याथा थ्यादिगळन्नु तिळिदु मोक्षार्थिगळागि भगवदुपासकराद ज्ञानिगळ सत्कृष्ट तॆयू सह, उच्यते-हेळल्पडुत्तवॆ. ई ऐदु विषयगळू ई एळनॆय अध्याय दल्लि हेळल्पडुत्तवॆंब भाववु ऎंदु इदरिंद हेळिदंतायितु. आदरॆ आरु अध्यायगळिंदलू कर्मयोगवे मुख्यवागि कॊंडाडल्पट्टि तल्ला ऎंदरॆ हौदु; मुख्यवे, आदरॆ अण्णन मुख्यवु ; अग्नियागि मुख्यवल्लवु. हागादरॆ कर योगवु आवश्यकवे ऎंब चरॆयल्लि वेदनॆ साधनवागि अदु बेकॆंदु श्री यति वररु प्रथमसूत्रद श्री भाष्यदल्लि 'सासू पनिषत्तु मोक्षसाधनतया विहितं वेदन मुपासनमित्युं ऎंदू हेळि, ध्रुवानुस्मृतिरेवभक्ति शब्दनाभिधीयते उपासना पत्यायाक्ति शब्द स्य' ऎंदू हेळि 'एवं रूपाया ध्रुवानुस्मृते साधनानि यज्ञादीनि कराणि' ऎंदु उपदेशि सिरुवदरिंद करवु भक्तिगॆ अण्णवु. ई अभिप्रायवे 'सापेक्षा च यज्ञादि श्रुतेरश्ववत्” ऎंब (शारी. ३. ४. २६) सहकारितै न च” (शारी. ३. ४. २५) ऎंब सूत्रगळल्लू उपपादितवु. नाल्कनॆय प्रतिज्ञॆय प्रकार उपासन परम पुरुषनागिये इरबेके विना अन्य देवतॆयागिरकूडदु. आदरॆ अथर्व शिरस्सु प्रतर्दनादि विद्यॆगळल्लि अन्यदेवतोपासनवु हेळल्पट्टु ब्रह्मविद्यॆगळल्लि सेरिसल्पट्टिवॆयल्ला ऎंदरॆ रुंद्रादिगळिगॆ अंतर्यामियाद नारायणने अल्लियू उपासनॆंदु भाविसतक्कद्दु. अल्लि परब्रह्मवन्नु कुरितु हेळुवाग शिव शंभु इत्यादि शब्दगळू सह हेळल्पट्टिवॆयल्ला ऎंदरॆ व्युत्पत्ति मूलक परिशुद्धनॆंदू, सुखवन्नुंटुमाडुव ऎंदु अर्थ माडि वेददल्लि हेळल्प ट्टिरुव इंतह शब्दगळॆल्ला श्रीमन्नारायणनन्ने बोधिसुत्तवॆ ऎंदु पुरुष सूक्तदल्लि हेळिरुत्तदॆ. उपास्यनाद परम पुरुषनु यारु ऎंब विषयदल्लि “ते लक्ष्मीश्च प” ऎंबुदरिंद लक्ष्मीपति ऎंदु हेळि “ सहस्र शीर्ष॰” ऎंदारंभिसि शिव, शंभु, अच्युत, अक्षर मॊदलाद शब्दगळॆल्ला श्रीमन्नारायणनन्ने हेळुत्तवॆ ऎंदु बोधिसि यज्ञ किंचित्तॆंब वाक्यद मूलक अंतर्बहि तत्सत्वं व्याप्या नारायणस्थितः-ऎंदु मुगिसिरुवदरिंद, श्रीमन्नारायणने उपासने विना अन्यदेवतॆयल्लवु. आदुदरिंद शिव, शंभु, इंद्र मॊदलाद शब्दगळू कूड, साक्षादविरोध जैमिनि ऎंब ब्रह्मसूत्रद प्रकार नारायणनन्ने बोधिसुत्तवॆंदु भाविसतक्कद्दु आदुदरिंद परमात्मने उपास्यनु, अन्यदेवतॆगळल्लवॆंबुदू अर्थात् संगतवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+In the present (seventh) chapter the subjects dealt with are 1) swaroopa Yaathaathmya or the real nature of
 </details>
 </details>
 </details>

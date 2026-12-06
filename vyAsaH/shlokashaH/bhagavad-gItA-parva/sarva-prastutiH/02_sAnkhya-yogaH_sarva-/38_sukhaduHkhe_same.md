@@ -82,6 +82,20 @@ Thus, knowing the self to be eternal, different from the body and untouched by a
 
 कदाचन” ऎंबल्लि हेळिरुवहागॆ इंद्रलोक भोगवे मॊदलाद फलापेक्षॆयिल्ल दवनागि, केवल कारबुद्धा - हीगॆ याव फलापेक्षॆयू इल्लदॆ केवल तानु इदन्नु माडुव इति कर्तव्यतॆयुंटॆंब बुद्धियिंद (इदु युद्धाय ऎंबल्लिरुव तादर्थ्यवन्नु सूचिसुव चतुर्थियिंद व्यक्तवु) युद्ध मारभ - युद्धवन्ना रंभिसु, एवं - सुखदुःखादि द्वंदगळिंद विकार हॊंददॆ फलाभिसंधि रहितनागि इदु नन्न कर्तव्यांशवु ऎंब बुद्धि युक्तनागि हीगॆ, कुराणः - माडतक्कव नादरॆ, न पापमवाप्पसि - मुंदक्कॆ कर्मबंधरूप पापवन्नु ऎंदरॆ संसार बंधवन्नु हॊंदुवदिल्लवु. इल्लि पापशब्दवु भीष्मद्रोणादि गुरुजन वन्नू दुर्योधनादि बंधुगळन्नू वधिसिद पापवन्नु बोधिसुवदिल्लवु. युद्धवु स्वधर्मवॆंदे हेळिद बळिक द्वंद्ववन्नु सहिसतक्कद्दॆंबुपदेशवु निरर्थकवा गुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+38 Therefore, making pleasure and pain, gain and loss, and victory and defeat seem the same, prepare yourself for the battle By doing so, you will not incur misery (lit sin)
+
+Thus, after knowing the self to be eternal, distinct from the body and thoroughly untouched by the (common) characteristics of all bodies, keeping the mind unaffected by the pleasure and pain arising from the unavoidable fall of weapons and the like in war, as well as by gain and loss of wealth and by victory and defeat, being free from attach- ment to Svarga and such other fruits, and holding it merely to be what ought to be done, beging the battle Doing thus, you will mour no sin, you will not be involved in the sin, that is, the circuit of bath and death which is misery 62
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Treating alike pleasure and pain, gain and loss, victory and defeat, get ready for the battle, then; fighting thus you will not attract any sin.
+
+The conduct of oneself in war is explained thus: Knowing the self thus to be i)imperishable ii) different from the body iii) untouched by bodily aspects iv) free from pleasure and pain v) gain and loss of wealth vi) victory and defeat, fight the war, without expecting fruits, regarding it as your duty.
+</details>
 </details>
 
 **एवं** कुर्वाणो **न पापम् अवाप्स्यसि** -- पापं दुःख-रूपं संसारं नावाप्स्यसि।  
@@ -118,6 +132,13 @@ Thus, you will incur no sin. Here sin means transmigratory existence which is mi
 
 इत्यर्थ - ऎंब तात्पर्यवु, इदरिंद हिंदॆ “समदुःखसुखं धीरं सोम्म तत्वाय कल्पते” ऎंदु हिंदॆ हेळिद अर्थवु स्मारितवु. (गी, २. १५.)
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The meaning is that you will be freed
+
+from the bondage of samsara
+</details>
 </details>
 
 एवम् आत्म-याथात्म्य-ज्ञानम् उपदिश्य, तत्-पूर्वकं मोक्ष-साधन-भूतं कर्म-योगं वक्तुम् आरभते --
@@ -127,6 +148,20 @@ Thus, you will incur no sin. Here sin means transmigratory existence which is mi
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, after teaching the knowledge of the real nature of the self, Sri Krsna begins to expound the Yoga of work, which, when preceded by it (i.e., knowledge of the self), constitutes the means for liberation.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, after teaching the knowledge of the real nature of the self, He (S11 Krsna) begins to teach karma yoga (or the discipline of works), which, when preceded by it (a e, knowledge of the nature of the self), forms the means for salvation 63
+
+yar asfufgar ang gfath fear
+
+|
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Not attracting sin, you will be freed from bondage of birth and death (38).
 </details>
 </details>
 </details>

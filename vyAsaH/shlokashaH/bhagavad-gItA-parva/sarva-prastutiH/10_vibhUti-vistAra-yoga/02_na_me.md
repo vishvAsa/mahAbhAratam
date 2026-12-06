@@ -53,6 +53,11 @@ title = "02 न मे"
 
 कूड ऎंब भाववु. मे - नन्न, प्रभवं - प्रभाववन्नु, स्वरूप रूपगुण विभवॆश्वरादिगळ प्रभाववन्नु, नविदुः : तिळियलिल्लवु, अवरुगळू कूड स्वल्प पुण्यभाक्कुगळादरू, कवशात् - परिच्छिन्न ज्ञानवुळ्ळवरादुदरिंद नन्नन्नु चन्नागि तिळियलाररु ऎंब भाववु. ई अभिप्रायवन्ने उत्तरार्धदिंद सम र्थिसि हेळुत्तारॆ. हीगॆ इवरुगळॆल्ला तिळियदे इरुवदक्कॆ कारणवु उत्तरार्ध दिंद हेळल्पडुवदरिंद, अल्लि हि - शब्द प्रयोगवु. हीगॆ सुरगणवू महर्षि गळे नन्नन्नु तिळियलिल्लवॆंदरॆ, इन्नु पामरराद मनुष्यरु सरात्मना तिळिय लाररॆंदु हेळतक्कद्देनिरुत्तदॆ ऎंब भाववू तोरिबरुत्तदॆ. इल्लि प्रभव वॆंदरॆ उत्पत्ति ऎंबर्थवल्लवु ; प्रकर्षणभववॆंदरॆ इरुविकॆ ऎंबर्थवु, आदुद रिंद माहात्म ऎंबर्थवु. इवरु हीगॆ तिळियदिरलु कारणवेनॆंदरॆ देवानां महर्षिणांच मेलॆ हेळिद ई हॆच्चु ज्ञानवुळ्ळ देवतॆगळिगू महर्षिगळिगू सह, सत्वश -ऎल्ला प्रकारदल्लू, अहं आदिर्हि मूलकारणनागि सत्तादायिक नागियू नियामकनागियू नानु इरुवंतवनष्टे ; ऎंदरॆ अवरवर पूत्व का नुगुणवागि करणकळेबरादिगळन्नु नानु उंटुमाडुवनादुदरिंद, अवरुगळ सुकृतगळिगॆ अनुसारवागि देवतॆगळन्नागियू ऋषिगळन्नागियू अवरिगॆ उत्पत्ति यन्नु कल्पिसुत्तेनॆ. यद्यपि सुरगणवू महर्षिगळू अवरुगळ सुकृत परिपाक दिंद स्वल्प ज्ञानाधिकरादरू, अवरिगॆ बद्धदॆशॆयु होगलिल्लवादुदरिंद ऎष्टा दरू परिमितज्ञानवुळ्ळवरे ; आ कारणदिंद अवरू तिळियलाररु. चतुरुख ब्रह्मरुद्ररू कूड सुरगणक्कॆ सेरिदवरे, अवरू कूड परमात्मन महात्म यन्नु तिळियलिल्लवु ऎंबुदक्कॆ “यन्न देवानमुनयो नचाहं नच शंकरः। जानंति परमेशस्य तद्विः परमं पदम् ऎंदु चतुरुखन वाक्यवागि श्री पराशररु विष्णु पुराणदल्लि हेळिरुत्तारॆ. इदू मूलद श्लोकवू ऒंदे अभिप्रायवुळ्ळवु. इवरिगे हीगिरुवाग इन्नु अंतह सुकृतविल्लदवरू, पापि स्थरू तिळियलाररॆंदु हेळतक्कद्देनिरुत्तदॆंब भाववु. सत्वशः ऎंदु हेळिरुव दरिंद, ऎल्ला विषयदल्लि चेतन वरवु. भगवंतनिगॆ अधीनवॆंब अत्यंत पार तंत्रवु प्रदर्शिसल्पट्टितु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+2 Not the multitudes of the gods, nor the great sages know My lordly power Indeed, I am in every way the source of the gods and the great sages
+</details>
 </details>
 
 **सुरगणा महर्षयश्** चातीन्द्रियार्थ-दर्शिनो ऽधिकतर-ज्ञाना अपि **मे प्रभवं** प्रभावं **न विदुः;**  
@@ -100,6 +105,16 @@ However supernatural the vision and however great the knowledge of the host of t
 
 लाररु. प्रभवं ऎंदरॆ प्रभाववॆंदे अद्वित, दैत, विशिष्टा दैत व्याख्यानवु. आदरॆ बेरॆ दैतव्याख्यानदल्लि मात्र जगत्तिन उत्पत्ति ऎंदू अर्थमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The multitudes of the gods and the great sages, even though they can see things beyond the range of the senses and have greater knowledge (than ordinary men), do not krow My special excellence (prabhava), that is, My greatness They do not understand My
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Neither the host of demigods nor the great sages know My origin; indeed I am the prime source of these gods as well as great seers
+</details>
 </details>
 
 यतस् तेषां **देवानां महर्षीणां च सर्वशो** ऽहम् आदिः;  
@@ -130,6 +145,11 @@ Because of the reason that that that I am the cause of those gods and great sage
 
 उत्तराध्रद अर्थवन्नु तिळिसुत्तारॆ. - यतः - याव कारणदिंद, तेषां
 - देवानां महर्षिणांच-आ देवतॆगळिगू महर्षिगळिगू कूड, सत्वशः सत्व प्रकारदल्लू, अहं आदि-नानु मूल कारणनो, मुंदॆ सरशः अह मादिः ऎंबुदर तात्परवन्नु तिळिसुत्तारॆ. तेषां आ देवतॆगळ मत्तु ऋषि गळ, ज्ञानाशक्रादिगळिगू सह. अहमादि- नानु कारणभूतनो ; अदर ऒट्टु तात्सरवन्नु विवरिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As I am the source
 </details>
 </details>
 
@@ -178,6 +198,18 @@ The knowledge that is going to be imparted now is very very difficult to get and
 
 रणनीतनु ऎंदु हेगॆ हेळुवनु ? अदुतानॆ ऎल्लिंद बंतु ? ई विविधवाद सृष्टिगॆ उपादान निमित्त कारणवु यावुदु ? इदन्नु तिळिदवरु देवतॆगळे मनुष्यरे? ऎंदरॆ इवरु यारू शक्यरल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+name, activity, essential nature, qualities, etc in every way of these gods and great sages, that is, as I am the source of their nature and of their knowledge, power, et, and as the know- ledge given to them by Me, in accordance with the effects of the merito- rious deeds that form the cause of their being gods, divine sages, etc, is limited, therefore they are of limited knowledge and do not under- stand My essential nature and characteristics as they are
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The host of gods and wise seers can know and have vision upto as far as their senses stretch..
+
+They cannot understand My power, My name, actions etc., My being their origin and source of their knowledge, power etc. Their knowledge is limited and corresponds to the degree of their good deeds to which they owe their existence (2).
+</details>
 </details>
 
 तद् एतद् देवाद्य्-अचिन्त्य-स्वरूप-याथात्म्य-विषय-ज्ञानं भक्त्य्-उत्पत्ति-विरोधि-पाप-विमोचनोपायम् आह --
@@ -192,6 +224,15 @@ Sri Krsna proceeds to explain that knowledge about His real nature, which is bey
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सृष्टिगॆ मॊदलु अवरु देवतॆ मनुष्यरागिरलिल्ल वु हीगिरुवाग इन्नु यारु तानॆ तिळिदु हेळुवरु इद्दारॆ? हीगॆ प्रत्यक्षानुवा न प्रमाणगळिंद ऊहिसि हेळुववरु ई लोकदल्लि यारिद्दारॆ? आदुदरिंद जग त्कारणनिवनु ऎंबुदु शास्त्रक समधिगम्य विषयवु. हीगॆ प्रत्यक्षवागि तोरुव भूत भौतिक रूप विचित्रविविध सृष्टिगॆ याव उपादान कारणदिंदुंटादुदु अदर स्वरूपवॆंताद्दु ? अदु हेगॆ स्वरूपवन्नु धरिसिरुत्तदॆ ? नित्य विभूतियल्लि रुव याव जगत्तिन स्वामियो आतने तन्न माहात्रॆयन्नु तिळिदिरुवनो ? इल्लवो ? हीगिरुवाग मनुष्यनु सरियागि आतन माहात्मयन्नु तिळियुत्ता नॆंबुदक्कॆ अवकाश ऎल्लियदु ? ऎंबुदु ई वाक्यगळ तात्पर्यवु. ई श्रुत्यर्थवे ई श्लोकद पूर्वार्धदल्लि उपपादितवु. हागॆये विष्णु पुराणवू हेळुत्त दॆंबुदु मूलद अर्थदल्ले प्रदर्शिसल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to this, He (Sri Krsna now) proceeds to enjoin the knowledge about His real nature, surpassing the thought of the gods and others, which is the means for liberation from the suns obstructing the rise of devotion
+
+**Notes:**  
+472 Sri Sankara explains that, since the Lord is the origin of the gods and the sages, He Himself has no origine Sri Madhva takes anads to mean He who prompts all to work and who 18 the source of all"  
+473 Fitness is defined by T C as that which brings about an effect in the presence of the complex of causes and which does not bring it about in their absence Karma and ignorance are the causes along for the association of the soul with matter In their absence, the soul is free
 </details>
 </details>
 </details>

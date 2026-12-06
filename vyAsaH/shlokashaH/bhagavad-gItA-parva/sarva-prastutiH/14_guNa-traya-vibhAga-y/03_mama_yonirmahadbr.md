@@ -90,6 +90,24 @@ indicate dependence but just indicates that the association is as though it cann
 
 एत द्योनीनि भूतानि साणीतुपधारय” ऎंदु हिंदॆये (गी ७-६) हेळि, अन॰तर (गी७.७९)अहं कृत्स्य जगतः प्रभवः प्रलयस्तथा” ऎंबल्लि स्थापि सिरुत्तारॆ, परमात्मनु गर्भवन्निडुवदॆंबुदु असंभववादुदरिंद, इल्लि गर्भ शब्ददिंद जीवात्मनु हेळल्पट्टनॆंदु प्रकरणानुगुणवागि भाविसुवदे युक्तवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+3. The womb (from which the universe is born) is the great brahman (or the prakrts) which belongs to Me In it I cast the seed. The birth of all embodied beings, O Arjuna (Bharata), proceeds from that (asso- oration)
+
+That great brahman which forms the womb (for the whole universe to come out from) and which belongs to Me-in it I cast the seed Here the non-intelligent prakrts, described in the passage, "Earth, water, fire, ether, manas, buddhi (or the principle called mahat), and also ahankara (or the principle of egoity-this prakrtı, thus divided into eight principles, 18 Mine "(VII 4-5), 18 called the great brahman because of its being the cause of modifications like the mahat, the ahankära and others. In the Vedas also, here and there, even the prakrti 18 denoted as 'brahman', as in "He who understands all (in essence) and knows all (in their modes and manifestations) and whose austerity consists of knowledge (ie, the effort of thinking and willing)- from Him proceeds this brahman (or undifferentiated creation), as also anna (or the world or inatter and selves) characterised by name and form" (Mund. Up I. 19.)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The total material substance, called Brahman (Prakrithi) is the womb of all creatures. In that I lay the germ. From that, O Arjuna, is the birth of all beings.
+
+That great 'brahman' forms My womb and I lay the germ in it.
+
+The eight-fold Prakriti explained in the texts 7.4-5 is termed 'brahman here due to the modifications of Mahath, Ahankaara etc, as declared in shruthis.
+
+Mundaka Up (1.1.9)says ".........from Him are this brahman as also food, that is, the Universe of name and form". produced The text 7.5 talked of His higher Prakriti, the life principle, the mass
+</details>
 </details>
 
 > इतस्त्वन्यां प्रकृतिं विद्धि मे पराम्।  
@@ -135,6 +153,13 @@ This अवतारिका is provided by Bhashyakarar in order to remove the
 “एतद्रूनीनि” ऎंब (गी, ७-६) श्लोकदल्लू, ई योनिशब्ददिंद बोधितवा दुवु प्रकृति पुरुषरागि ऎरडु प्रकृतिगळादुदरिंद, ऎरडनॆय पराप्रकृतियु, अपराप्रकृतियाद अचित्तिनॊंदिगॆ सेरिरुव चित्र कृतियन्नु कविचमत्कारदिंद आर्थवागि तोरिबरुवहागॆ महर्षियु प्रयोगिसिरुत्तारॆ. मुंदिन वाक्य दिंद इदन्ने सूचिसुत्तारॆ. “इतः - ई अपरा प्रकृतियाद प्रकृतियाद अंचॆ
 
 - ऎंदु, चेतन पुंजरूपा - चेतन समूह अथवा चेतन वर्गरूपवाद, यापरा प्रकृति र्निद्रिष्टा .याव श्रेष्ठवाद प्रकृतियु निर्दॆ शिसि हेळल्पट्टि तो, सा - आ जीवरूप प्रकृतियु, इह - ई संदर्भदल्लि, सकल प्राणि बीजतया- सकल प्राणिगळ उत्पत्तिगॆ बीजरूपवागि ऎंदरॆ कारण रूपवागि, गर्भशब्दन उच्यते - गर्भशब्ददिंद हेळल्पट्टिरुत्तदॆ. उपाधितः परमात्म नॊब्बने अविद्या गृहीतनागि सत्व प्राणिगळ शरीरदल्लियू इरुवनु ऎंब वादवु सरियल्लवॆंदु तिळिसुवदक्कागि इल्लि परा चेतन पुंजरूपा या परा प्रकृति ऎंब प्रयोगवु ; परा प्रकृतिं ऎंब एकवचनदिंद ऎल्लरल्लू इरुव आत्मा ऎल्ला ऒब्बने ऎंब भ्रम निवारणक्कागि पुंज शब्दवु प्रयोगिसल्पट्टिरुत्तदॆ. इदु “नित्यनित्यानां चेतनश्चतनानां” ऎंब श्रुत्यर्थवन्नु मनस्सिनल्लिट्टु माडिद प्रयोगवागिरुत्तदॆ. योनियल्लि स्त्री पुरुष सूक्षांशगळु सेरि हेगॆ प्रजोत्पत्तियो, हागॆये सूक्ष्मरूपदल्लिरुव प्रकृतियिंद सेरिद आत्मनु बीज रूपदल्लि सेरि वृद्धि हॊंदि बॆळॆदु प्रजोत्पत्तियु ऎंबुदन्नु तिळिसुवदक्कागि सकल प्राणि बीजतया ऎंब प्रयोगवु. बीजदिंदले हेगॆ अंकुरवु, गिड, वृक्षद उत्पत्तिगळो, हागॆये इल्लियू श्रुतियल्लि हेळिरुव हागॆ धूमादि मार्गदिंद होद सूक्ष्म शरीरयुक्तनाद आत्मनु, वर्षद मूलक भत्त, गोधि मॊदलाद धानगळल्लि सेरिकॊंडु पुरुषशरीरवन्नु हॊक्कु रेतस्सिनल्लि सेरि, अल्लिंद योनि यल्लि उत्पत्तियु ऎंब श्रुत्यर्थवु इदरिंद व्यक्तपडिसल्पट्टितु. इदरिंद नास्तिकनु हेळुवहागॆ भूतशक्तिगळ सम्मेळनदिंद चैतन्यवु उत्पन्नवागुत्तदॆंब वादवु बीजतया ऎंब शब्ददिंद निरस्तवु. आदुदरिंद पूरार्धद अभिप्रायवेनॆंबु दन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+of conscient selves.
+
+'Garbha' in this text is the womb from which originate all living beings through the laying of germ in it.
 </details>
 </details>
 
@@ -266,6 +291,24 @@ Meaning of word सर्व in सर्वभूतानाम् is explaine
 आदुदरिंद देहवन्नु नियमिसि कार् करत्वक्कॆ ईतनु हेळुवु. इदरिंद सांख्याभिप्रायवु निरस्तवु. हागॆ प्रकृति मत्तु आत्मरन्नु सेरिसुवदरिंद जगत्तिन समस्त प्रजॆय उत्पत्तियु, चतुरुख मॊदलुगॊंडु क्रिमिकीटगळवरॆगू इरुव प्राणिगळ जन्मवु प्राप्तवागुत्तदॆंदु उत्तरार्धदिंद तिळिसुत्तारॆ ततः - मूलदल्लिरुव ततः ऎंदरॆ तस्मात् - आ कारणदिंद ऎंदरॆ, मत्सकृतात् प्रकृति द्वयसंयोगात् - नन्न सल्प मूलक उंटाद अचेतन चेतन संयोगदिंद, क्षेत्र क्षेत्रज्ञ संयोग दिंद ऎंबर्थवु, चतुरुख ब्रह्मने, मॊदलाद ऎंबुदरिंद देव मनुष्य स्थावर तिरगादिगळु हेळल्पट्टु, आ तिक्कुगळल्लि तुंब सूक्ष्मवाद क्रिमि कीट गळु स॰ब शब्ददिंद हेळल्पट्टवु, हीगॆ समस्त प्राणिवर्गद स॰भवः – जन्मपरं परा मूलक उत्पत्तियु, भवति - उंटागुत्तदॆ ; हीगॆ लीला विभूतियु नडॆ युव क्रमवु, तन्न सङ्कल्प मूलकवे ई जीवात्म वर्गक्कॆल्ला जन्मपरंपरॆगळु ऎंदु उपदेशिसिरुत्तारॆ. हीगीग आ आत्मरुगळिगॆ परंपरया जन्म प्राप्ति,
 
 तन्मूलक बंधक्कॆ कारणवू, करानुसारवागि उपभोगगळू, ज्ञान तिरोधानवू ऎल्लवू प्राप्तवागुत्तवॆंब भाववु सूचितवु. मूलदल्लि सभूतानां संभवः ऎंदिरुवदरिंद भूत शब्दक्कॆ महदादि रूप विकार द्रव्यवॆंबर्थवु समंजसवागुवदिल्लवु. पूरार्धदल्लि हेळल्पट्ट चेतना चेतन संयोगदिंदुं टाद प्राणिवरवॆंदु अर्थ माडुवदे समंजसवु ; आदुदरिंदले ब्रह्मादि संब परन्तानां ऎंदु सभूतानां ऎंबुदक्कॆ भाष्यवु. समस्त क्षेत्र दिंद कूडिद क्षेत्रज्ञ वर्गवू ई भूत शब्ददिंद बोधिसल्पट्टितॆंदु भाविसतक्क द्दागिरुत्तदॆ. ई संदर्भदल्लि विष्णु धम्मद १०४-२३नॆय श्लोकवाद “आ ब्रह्म स॰बपरना जगद वताः । प्राणिनः करजनित संसार वशवरिनः” * चतुरुख मॊदलुगॊंडु क्रिमि कीटगळ पठ्यविरुव समस्त जगतिनल्लिरुव प्राणिगळू, करदिंदुंटाद संसारक्कॆ वशरागिरुववरु” ऎंबुदु अनुसंध यवु. “ब्रह्माद्या सैकलादे वामनुष्याः प श वस्तथा । विष्णु माया महा वर्त मोहांध तमसा वृताः” “चतुम्मुख ब्रह्मने, मॊदलादवरु, इल्लि आदि पददि॰द रुद्रेंद्रादिगळु हेळल्पट्टरु, मनुष्यरू पशुगळू ऎंबुदरि॰द तिर गादिगळु हेळल्पट्टवु ; श्री महाविष्णुविन माया ऎंदरॆ ज्ञानतिरोधानव न्नु॰टुमाडुव, “मायांतु प्रकृतिं विद्याक्” ऎंब श्रुतिय प्रकारवागि, प्रकृतियु ; अंतह प्रकृतियॆंब महत्ताद सुळियु, अदरिंदुंटाद मोहवॆंब अंधतमस्सॆ॰दरॆ गाढांधकारवु, अदरिंद आवृतरागिगिद्दारॆ” (वि, पु ५. ३०. १७) ऎंब प्रमाणगळु अनुसंधेयवु, इंतह अनेक प्रमाणगळन्ननुसरिसि सभूतानां ऎंबल्लि सत्व शब्दद व्याख्यानवागि ब्रह्मादि स्तंब पर न्यानां ऎंबदागि विवरिसिरुत्तारॆ. आदरॆ चतुरु खनु ई जगत्तिगॆल्ला, सृष्टि का ऎंदु हेळुत्तीरल्ला, इल्लि परमात्म सङ्कल्पक्कॆ अधीनवागि समस्त प्राणिवर्गगळिगू जन्म उंटागुत्तदॆ ऎंबुदु हेगॆ ? ऎंदरॆ चतुरुखनु माडुवदु परमात्मन साधीनवागिये ; आदुदरिंद विरोधवेनू इल्लवु. सत्व प्राणि वर्गगळ जन्मवु तन्न सङ्कल्पा धीनवॆंदु उपदेशिसिदरु. ॥ ४ ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That higher prakṛt consisting of the multitude of intelligent selves, which have been described in the passage, "But know that which is other than this lower one and which is life-constituting to be the higher prakrts belonging to Me" (VII 5)-that (higher prakṛts) is here indicated by the word, 'garbha' (foetus or that which impreg nates), as being the seed of all that lives 700 In that great brahman which is non-intelligent and which forms the womb, I cast the seed, consisting of the multitude of (all) selves The meaning 18 that, with the non-intelligent prakrt which consists of the multitude of different kinds of experiencers From that, out of that union between the two prakrts, which is brought about by My will, arises the birth of all embodied beings, from Brahma to a clump of
+
+grass
+
+He (Sri Krana) proceeds to say "The union of the intelligent and non-intelligent prakrts in the condition of effect also is brought about only by Myself."
+
+**Notes:**  
+609 Sri Sankara and Sri Madhva also take mahat brahman' here to mean the prakrts. T C points out that the use of the word, brahman', in this sense is justified because of the prakts being infinite as well as the material cause of the universe. 700.' Garbha' is explained by Sri Sankara as the seed for the birth of Hiranyagarbha.  
+701. Stanzs 3 sets out the control exercised by the Lord over creation after great dissolutions and occasional, partial dissolutions. Now the creative activity going on every day and every moment in the Universe is shown as taking place in accordance with the will of the Lord (T C.).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+From the combination of two Prakritis viz sentient and non-sentient or higher and lower forms of Prakriti, the origin of all entities from Chaturmukha Brahma right down to a blade of grass takes place (3).
 </details>
 </details>
 

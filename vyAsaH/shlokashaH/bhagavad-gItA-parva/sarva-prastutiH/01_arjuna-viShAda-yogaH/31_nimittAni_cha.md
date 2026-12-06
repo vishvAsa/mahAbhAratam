@@ -57,6 +57,18 @@ Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in
 
 [[२८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Krishna, I do not covet victory, empire or pleasures. Of what use the empire , enjoyment or even life to us?
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

@@ -120,6 +120,28 @@ Sloka
 
 योगदिंद उपासनवु कैगूडि मुंदॆ परमात्मसाक्षात्कारवन्नुंटुमाडि पर मातापरोक्षज्ञानवु सिद्धिसुवदरिंद अंतह विवृद्धवादभक्तियु परज्ञानवॆंदु हेळिकॊळ्ळुत्तदॆ. इदु इन्नू बॆळॆदु परमात्मनन्नु ऒंदु क्षणवु अगलिरलार दॆंब परितापवु उंटागुत्तदॆ. इंतह उत्कटेच्छॆयुळ्ळ भक्तियु पराकाष्ठा दरॆयु परमभक्तियॆनिसुत्तदॆ. इदन्नु नोडि करुणासागरनु ईतनिगॆ देह वियोगवन्नुंटुमाडिसि तन्नन्नु बंदु सेरुवहागॆ माडुत्तानॆ. ई अभिप्राय वॆल्ला “येन मां उपयान्विते” ऎंबुदरल्लि अंतर्गतवु. “भजतां प्रीति पूरैकम् ” ऎंबुदरिंद भजिसुत्ता भजिसुत्ता, भगवंतनल्लि तोरिसुव प्रीतियु हीगॆ अभिवृद्धियन्नु हॊंदुत्तदॆंब भाववु सूचितवु. इदु हेगॆ अभिवृद्धि हॊंदि कॊनॆगॆ इल्लिरुव स्थितियु परम दुस्सहवागुत्तदॆंबुदु श्री नम्माळ्वारवर तिरु नाम् मॊळॆयल्लि निपुणतरवागि उपपादितवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 To them who are constantly united (with Me) and who worship Me, I give with love that particular mental condition by which they attorn to Me
+
+To those who are constantly united (with Me), that is, who desire constant union with Me, and who are worshipping Me, I give with love that same mental condition (of bhakt:) which has reached a ripened stage of development and by which they attain to Me
+
+Moreover
+
+**Notes:**  
+490 Prikpurvakam' is applied to worship by Sri Sankara To those who worship the Lord with love, He gives the buddha-yoga.  
+491. In this and the preceding verses the following stages in the development of bhakts seem to be suggested, knowledge of the Lord's auspicious qualities destroys the sins hindering the rise of bhakts, then bhakts rises, it leads to know- ledge of His sovereign power, this destroys the sins obstructing the development of bhakts, then bhakts develops. T. C. suggests that the Lord's grace intervenes at this stage and leads to direct vision and attainment The Southern School would start the entire process with the Lord's grace
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** To those who are constantly united with Me and worship Me with love, I confer yoga of wisdom Buddhi yoga which they come to Me.
+
+Those desiring 'constant union with Me' (sathatha - yukthaanaam) and worshipping Me, I grant Buddhi - Yoga (a mature devotional attitude).
+
+They attain Me by that (10).
+</details>
 </details>
 
 **किं च --**

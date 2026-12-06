@@ -107,6 +107,18 @@ This intense desire, kaama, एतैः through these senses, mind and buddhi, 
 
 ई मूरू, अस्य - ई कामक्कॆ, अधिष्टानम् - आश्रयवु ऎंदरॆ इवु मूरु गळ मूलकवागि आत्मनन्नु कामवु मोहगॊळिसुत्तदॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10 The senses, the manas and the intellect are declared to be its instruments of governance By these it leads astray the embodied soul after concealing his knowledge
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The senses, the mind and the intellect are said to be its sitting places (instruments). By these it overpowers the embodied self after covering Its real knowledge.
+
+Now the Lord describes the instruments of desire which overpower the self.
+</details>
 </details>
 
 **एतैर्** इन्द्रिय-मनो-बुद्धिभिः कामाधिष्ठान-भूतैर् विषय-प्रवणैर्  
@@ -145,6 +157,20 @@ confusing the experience of Self which is most enjoyable as not enjoyable and on
 
 इदन्ने उत्तरार्धदिंद विशदीकरिसुत्तारॆ. एतैः ऎंदरॆ इंद्रिय मनोबुद्धिगळिंद, अवु ऎंतवुगळॆंदरॆ, कामाधिष्ठान भूतैः - कामक्कॆ आश्रय भूतगळाद, वश गळाद, मत्तु विषय प्रवणॆ 8 - विषयगळल्ले ऎंदरॆ विषयोपभोगगळल्ले सक्तगळाद इंतह इंद्रिय मनो बुद्धिगळ मूलकवागि, ज्ञानामृत्य आत्मन धर्मभूत ज्ञानवन्नावरिसि, देहिनं ऎंदरॆ प्रकृति संस्कृष्ट - प्रकृति संबंधवुळ्ळ ई आत्मनन्नु, विमोहयति ऎंदरॆ विविधं मोहयति - नाना विधवागि आतन पूर्वकर्मानुगुणवागि मोहगॊळिसुत्तदॆ. हेगॆ विविधवागि मोहगॊळिसुत्तदॆंदरॆ विवरिसुत्तारॆ :-आत्मज्ञानदल्लि विमुखनन्नागियू, विष यानुभव परं - विषयानुभवगळल्लि आसक्तियुळ्ळवनन्नागियू, करोति - माडुत्तदॆ. ई विविध मोहवॆंताद्दॆंबुदु श्री विष्ण पुराणदल्लि उपपादितव. “ अनात्मन्यात्म बुद्धिय्या अस्वस्वमिति या मतिः । अविद्यातरुसंभूत बीज मेतद्विधास्थितम्” (वि. पु. ६: ७. ११) अविद्यॆ ऎंब वृक्षदिंदुंदुत्पन्नवा दुदु ऎरडु बीजगळुंटु ; देहवे तानु ऎंब बुद्धियु ऒंदु, इन्नॊंदु तन्नदल्लदॆ, देहक्कॆ पोषक धारकगळाद वस्तुगळल्लि तन्नदु ऎंब बुद्धियु, हीगॆ अहं, मनु ऎंब ऎरडु बीजगळु विषयानुभवदल्लि आसक्तियन्नुंटु माडुववु. वास्तववागियू भोग्यवादुदु आत्मसाक्षात्कारवु, अदरल्लि अभोग्य वादुदॆंब भ्रमवन्नुंटुमाडुत्तदॆ. वास्तववागियू अभोग्यवादुदु विष यानुभववु, अदरल्लि भोग्यताभ्रमवन्नू हीगॆ भ्रमवै विध्यवन्नुंटुमाडुत्त दॆंब तात्पर्यवु. हीगॆ आशॆयॆंबुदु इंद्रियमनोज्ञानगळ मूलकवागि आत्मन धर्मभूत ज्ञानवन्नावरिसि आत्मनिगॆ विविध भ्रमॆयन्नुंटु माडि मोह गॊळिसुत्तदॆंदु हेळल्पट्टितु. इल्लि बुद्दि ऎंबुदु पुरुषार्थगळल्लदे इरुवं तवुगळल्लि पुरुषार्थवॆंब निश्चयज्ञानवॆंबर्थदल्लि उपयोगिसिरुत्तदॆ. अथवा कर्मानुसार धर्म भूतज्ञानवन्नु आवरिसि आत्मनन्नु भ्रमॆगॆ ऒळपडिसुत्त दॆंदु अर्थमाडिदरू एनू बाधकविल्लवु, एकॆंदरॆ धर्म भूतज्ञानक्कू मन स्सिगू संबंधविरुवदरिंद. इंद्रियाणि ऎंबुदरिंद गोबली वर्धन्यायप्र कार बाहेंद्रियगळु मात्रवे हेळल्पट्टितॆंदु भाविसतक्कद्दु ; एकॆंदरॆ अंत रिंद्रियवाद मनस्सु पृथक्कागि हेळल्पट्टिरुवदरिंद. प्रकृति संस्कृष्ट' ऎंदु हेळिदुदरिंद बद्धात्मनिगॆ देह संबंधविरुवदरिंद इंद्रिय मनोबुद्धिगळिगॆ वशवागोणवू, तन्मूलक नानाविध आशॆगळिंद बाधितनागि, नानाविधभ्रमॆगळिगॆ आकरनागोणवू तिळिसल्पट्टवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The senses, the manas and the intellect are its instruments of governance, because by means of these this desire rules over the self Through these senes, the manas and the intellect, which have become the instruments of governance for desire and which are devoted to sense-objects,- (this desire), after concealing knowledge, leads astray the embodied self who is m contact with the prakrt The meaning is that it deludes (the self) in various ways, makes (the em- bodied self) disinclined for knowledge of the self, but intent upon the enjoyment. of the sense-objects
+
+**Notes:**  
+139 Viñana may mean such knowledge of particulars about the alman as help to distinguish it from other things-knowledge of its being the knower, the experiencer, the doer, etc (TC)  
+160 That is, because of the difficulty of the performance of Juana yoga. (T C)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The instruments through which the desire 'overpowers the self are the senses, mind and the intellect, which get relegated to being servants by way of attachment to sense objects; the embodied soul enmeshed in Prakriti by covering up its knowledge, is deluded by desire.
+</details>
 </details>
 
 विविधं मोहयत्य् --  
@@ -176,6 +202,11 @@ Here 'deluding' means making the self a victim of manifold illusions, by turning
 विमोहयति ऎंबल्लिरुव “वि” उपसर्गवु नानाविध भ्रमॆगळन्नुंटुमाडुत्तदॆ ऎंब अभिप्रायदिंद हेळल्पट्टि तॆंदु विविधं
 
 मोहयति. आ वैविध्यवु हेगॆ ऎंदरॆ सारवत्ताद ज्ञानदिंद विमुखनन्नागियू, अपारवादुदल्लि सारवादुदॆंब भ्रमॆयन्नुळ्ळवनागि माडुत्तदॆंदु आत्म ज्ञानविमुखं मत्तु विषयानुभवपरं ऎंदु व्याख्यान माडिरुत्तारॆ. हीगॆ भोग्यवादुदल्लि अभोग्यवॆंब भ्रमॆयन्नू अभोग्यवाददल्लि भोग्यवॆंब भमॆयन्नू उंटुमाडुत्तदॆंब भाववु. livoll
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Making self a victim of multiple illusions by waylaying it from the knowledge of Its true nature, It (the self) is caught up in sensual experiences (40).
 </details>
 </details>
 </details>

@@ -76,6 +76,18 @@ Again, the objection is that - if something exists, why it should be again creat
 
 तत्र - तन्नुवु पटवागुव संदर्भदल्लि, तन्नु संस्थान विशेषातिरिक्तण - तन्नुवू अदर रचना विशेष इवुगळल्लदॆ, द्रव्यानरं - बेरॊंदु द्रव्यवू, न प्रतीयते ओ - तोरिबरुवदिल्लवष्टे. कारकव्यापार - काव्यवन्नुंटुमाडुव व्यापारवू, नामान्यर भजन - मृत्तु, घट, तंतु, पट, इत्यादि बेरे हॆसरन्नु हॊंदोणवू, व्यवहार विशेषाणां - नीरन्नु तरुवदु, गोडॆ कट्टुवदु, इवे मॊदलाद व्यवहार विशेषगळॆल्ला, एतावतैव - इष्टु मात्रदिंदले अवस्था बेदवन्नु हॊंदिद सत्कार वादमात्रदिंदले, उप
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+27 For death is, indeed, certain to that which is born, and also birth is certain to that which has met with death Therefore, it does not become you to feel sorry in relation to a thing which is unavoidable.
+
+To whatever is produced, destruction is certain, that is, is seen to be unavoidable Similarly, unavoidable also is birth to whatever has perished How, it may be asked, is this to be accepted by the understanding-that there is birth to that which has perished? For birth can be perceived only in relation to that which is existent, and cannot be perceived in relation to that which is non-existent (The answer is this) Birth, death and such other phenomena are merely particular states of a real substance
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For, one who has taken birth is sure to die and rebirth is certain for the dead; therefore grieve not for what is inevitable.
+</details>
 </details>
 
 
@@ -214,6 +226,11 @@ Now thread etc., do really exist. When arranged in a particular way, they are ca
 हागॆ बेरॆ द्रव्यवॊंदु उत्पन्नवायितॆंदु हेळिदरॆ, “यदि द्रव्यानरं कारं कारणेभो भवेदिह । गुरुत्व मतिरित कातच्चनदृश्यते” ऎंदु मोक्षधरदल्लि हेळिरुव हागॆ, मॊदलु कारण द्रव्यद भारक्किंत हॆच्चु भारवन्नु कारवाद द्रव्यवु हॊंदिरबेकागुत्तदल्ला अदेकॆ हागिल्लवु ऎंदरॆ अदक्कॆ नैया यकनु कारवाद अवयवियल्लिरुव हॆच्चु भारद ज्ञानक्कॆ अयवयवाद कारणद भारद ज्ञानवु प्रतिबंधकवॆंदु हेळुवनु. अपरमार्थवादुदन्नु समर्थिस तॊडगिदरॆ वाददल्लि ऎल्लियादरू ऎडवदॆ मुंदुवरियुवुदु कष्टवु. हागॆ ई मेलॆ हेळिद नैयायिकन वादवु असमंजसवादुदु.
 
 ईग इष्टु दूर हेळिदुदर सारांशवेनॆंबुदन्नु मुंदिन वाक्यदिंद तिळिसु त्तारॆ. अतः - आ कारणदिंद, ऎंदरॆ, बेरॆ द्रव्य उंटायितॆंबुदु काणदे इरुवदरिंदलू, मत्तु कल्पिसलु आवश्यकतॆयिल्लदुदरिंदलू, उत्पत्ति विनाशादि गळु, सतोद्र वस्य - इरुव द्रव्यद, अवस्था विशेषगळु. हागादरॆ उत्पत्ति ऎंदरेनु, विनाशवॆंदरेनु ऎंदु केळिदरॆ हेळुत्तारॆ. उत्पत्ता ब्यां अवस्थां- उत्पत्ति ऎंदु हेळिसिकॊळ्ळुव अवस्थॆयन्नु, उपयातस्य द्रव्यस्य - हॊंदिद द्रव्यक्कॆ, तद्विरोध्य वस्थानर प्राप्तिति - आ अवस्थॆगॆ विरुद्धवाद बेरॆ अवस्थॆ यन्नु हॊंदोणवे, विनाश इत्युच्यते - विनाशवॆंदु हेळिसिकॊळ्ळुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Now, thread and such other things do really exist When subject to particular arrangements, they are called clothes etc What amounts to this is understood even by those who uphold the doctrine 54 that
 </details>
 </details>
 
@@ -405,6 +422,16 @@ Existence can come out of existence and cannot come out of nonexistence. Non-exi
 
 मृत्तु घट ऎरडू ऒंदे पदार्थवादरॆ वृत्तिनिंद नीरु तंदु, घटदिंद गोडॆयन्नु कट्टि नोडोणवॆंदु हेळिद्दनु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+the effect is a non-entity (before the operation of the cause). There (in the above example), no other new substance over and above the particular configuration of threads 18 perceived It is not proper to assume the existence of a new substance, since, in consequence of the process of manufacture (to which the threads are subjected), only the attainment of a new name and a special function are observed and nothing more.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one which has originated undergoes annihilation and what has got annihilated will reoriginate. Only that existing entity can reoriginate and not the one which is non-existent. Thus for an existent entity origination and destruction are particular states only. This is similar to threads assuming the state of a cloth when woven together. It cannot be called a new entity since in the process of weaving, it acquires only a new name and special functions'. There is no new entity.
+</details>
 </details>
 
 
@@ -519,6 +546,16 @@ Another objection – an object which is very nice – say a nice vase or orname
 
 घट प्रध्वंसाभाववॆंदरॆ चूरुगळागि चूर्णवागिरोणवु. आदुदरिंदले “विरोधवस्था परं परैव प्रागभाव प्रध्वंसाभाव' ऎंदु हेळल्पट्टिरुत्तदॆ. हागॆये अत्यन्ता भाव अन्नोन्याभावगळू, भूतलदल्लि घटद अत्यंताभाववॆंदरॆ अदु भूतलवे आगुवदरिंद बेरॆ द्रव्यक्कॆ कारणविल्लदॆ भूतल द्रव्यद अवस्थाविशेषवे. हागॆये अन्नोन्याभाव वाद, घटदल्लि पटविल्ल, पटदल्लि घटविल्लवॆंबल्लि घटाभाववु पटवा गिरुव अवस्थॆये, पटाभाववु घटवागिरुव अवस्थॆये, इवॆल्ला प्रत्यक्षसिद्धवादवु गळे, आदुदरिंद ई संदर्भगळल्लॆल्ला बेरॆ द्रव्य कल्पनॆगॆ अवकाशविल्लवु. विनाश वॆंदरॆ विरुद्धावस्थॆय प्राप्तिये विना बेरॆयल्लवॆंबुदन्नु ऒंदु दृष्टांत मूलक समर्थनॆ माडि हेळुत्तारॆ. मृद्रव्यस्त - मृदव्यक्केने, पिंडत्व, घट, कपालत्व, चूर्णत्वादिगळु हेगो हागॆ, परिणामि द्रव्यस्य - परिणाम हॊंदुव द्रव्यक्कॆ, परिणाम परंपरॆयु, अदर नीया - तप्पिद्दल्लवु. द्रव्यक्केनॆ उत्पत्ति विनाशगळिल्लवॆंदु, द्रव्यक्केनॆ अवस्थॆगळु पूावस्था हानिरूपविनाश, उत्तरावस्त्रा प्राप्तिरूपोत्पत्ति, हीगॆ परंपरा रूपदल्लि उंटागुवदु तप्पिद्दल्लवु. हेगॆंदरॆ, मण्णिगेने, उंडॆ यागिरोणवू, घटवागिरोणवू, कपालरूपदल्लि रोणवू, चूर्णरूपदल्लिरोणवू हेगॆ तप्पिद्दल्लवो हागॆ ऎंब भाववु ई दृष्टांतवन्ने श्री पराशररू अकरिसि ई अभिप्रायवन्ने उपपादिसिरुवद रिंद अदन्ने इल्लि उदाहरिसिरुत्तारॆ. “वहि घटं घटतः कपालिका कषालिका चर रज तोण: 1 जनैः स्वक मितात्म निश्चरालक्ष्यते बहि किमत्र वस्तु ” “मृत्तिनिंद घट भाववू, घट भावदिंद कपालत्ववू, अदरिंद सूक्ष्म वाद चूर्णत्ववू, अदरिंद सूक्ष्मतरवाद धूळियागिरोणवू मत्तु अदरिंद सूक्ष्मतमवाद अणुवू हीगॆ परिणाम परंपरॆगळुंटागुत्तवॆ. तम्म तम्म
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, origination, destruction etc. are particular states of an existent substance In regard to a substance which has entered into the state known as origination, the passage to another condition opposed to it is called destruction To an evolving substance, a succession of evolutionary states is unavoidable, as the state of being a (mud) lump, that of being a pot, that of being a potsherd, that of being powder and such other states are (unavoidable) in the case of the same substance, clay. Therein (a e, among such mutations) destruction is the attainment of a succeeding (new) state by a substance which exists in a preceding state And this itself is birth to it (the substance) in that (new) state
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+While origination and destruction are only particular stages of an existent entity, destruction is only an opposite condition of origination. Destruction could also mean an 'evolutionary stage' as in the case of clay assuming the shape of a pot (and finally powder).
+</details>
 </details>
 
 
@@ -577,6 +614,18 @@ Here, what is called annihilation is the attainment of a succeeding stage by an 
 
 प्राप्ति र्निनाशः, सै नतदवस्थॆ स्यचोत्पत्तिः, एवमुत्पत्ति विनाशाख्य परि णामपरंपरा परिणामिनो द्रवस्या परिहारीति नतत्र शोचितु मरसि करगळिंद प्रतिबद्धवाद आत्मनिश्चयगळन्नु तिळिद जनरिंद, आलक्ष्यते - काणल्पडु तदॆ, ऎंदरॆ अनुभविसल्पडुवदु, आदुदरिंद इल्लि याव सतत परिणामियाद अचिद्वस्तुवन्नु विकाररहितवाद वस्तुवॆंदु हेगॆ हेळलादीतु ?” ऎंबुदु श्लोका भिप्रायवु. तत्र - आ संदर्भदल्लि पूरा वस्थस्य द्रव्यस्य - पूरावस्थॆयल्लिरुव द्रव्यक्कॆ, उत्तरावस्था प्राप्तिः - उत्तरावस्थॆयन्नु हॊंदोणवे, विनाशः - विनाशवॆंदु हेळिसिकॊळ्ळुत्तदॆ. सैव - आ विनाशवे, तदवस्थस्य - आ उत्तरावस्थॆ यन्नु हॊंदिदुदक्कॆ, उत्पत्ति - बेरॆ अवस्थॆय प्राप्तिरूपवाद उत्पत्ति ऎनिसु इदॆ. पूरावस्थॆय विनाशवॆंदरू ऒंदे, उत्तरावस्थॆय प्राप्तियॆंदरू ऒ॰दे घटनाशवॆंदरू ऒंदे कपालोत्पत्ति ऎंदरू ऒंदे, ऒंदर नाशवु इन्नॊंदर उत्पत्तिगॆ कारणवागुत्तदॆ ऎंब भाववु. आदुदरिंद “ध्रुवं जन्म मृतस्य च” ऎंबुदक्कॆ सरियाद अर्थवेनॆंदरॆ ऒंदु वस्तुवु उत्पत्तियागिरुवदक्कॆ विनाशा वस्थॆयुंटागुत्तदॆंदू हागॆ विनाशवादुदक्कॆ पनः इन्नॊंदर उत्पत्तियू, अदक्कॆ पुनः नाशवू हीगॆ परिणाम परंपरॆगळु उंटागुत्तवॆंब भाववु. हेगॆंदरॆ, मृतिंडदिंद कपालत्ववू, आदु नाशवागि घटवू, घट नाशवागि कपाल अथवा चूरुगळू, अवुगळु नाशवागि चूर्णवू, हीगॆ परिणाम परंपरॆगळु उंटागुत्तवॆ. हागॆये श्रीमद्भागवतदल्लि उद्धवरिगॆ श्रीकृष्णरु उपदेशिसुव संदर्भदल्लि ऒंभत्तु परिणामगळु ई देहक्कॆ उंटॆंदु हेळल्पट्टिरुत्तदॆ. *निषेक गर्भजन्मानि बाल्य कौमार यौवनं । वयो मध्यं जरा मृत्यु रित्य वस्था तनोरव !!” (भाग. ११. २२. ४७) ऎंब श्लोकवु अनुसंधेयवु. इल्लि जन्मद प्रागभावगळु हेळल्पडलिल्लवु ; मध्यावस्थॆगळू हेळल्पडलिल्लवु; जन्म मरणगळु मात्र हेळल्पट्टवु. मरणावस्थॆगू मुंदॆ अवस्थॆयुंटु; भूत सूक्ष्मवन्नू सूक्ष्मवाद इंद्रियगळागिरुव अवस्थॆयु ; हागॆये परिणाम परंपरॆगळु, हागॆये तन्न देहक्कॆ परिणाम परंपरॆगळुंटॆंबुदु अनुमान प्रत्यक्षगळिंद सिद्धवु. तन्न पुत्रनिगॆ देहप्राप्ति हेगॆ तन्निंद उंटायितो हागॆ तनगू तन्न पिताविंद जन्मवॆनिसुव देहप्राप्तियुंटागिरबेकॆंदू, तन्न पिताविगॆ हेगॆ मरणवॆंदरॆ देहवियोग हेगॆ उंटायितो, हागॆये तनगू उंटागुत्तदॆंबुदन्नू ऊहिसबहुदु; बाल्क, कौमार, यौवन, जरादि अवस्थॆ गळु तनगे प्रत्यक्षसिद्दवु. आदुदरिंद “जातस्य हि ध्रुवो मृत्युः” ऎंदू, “ध्रुवं जन्म मृतस्य च” ऎंदू हेळल्पट्टितु. एवं - ई प्रकारवागि, उत्पत्ति विनाशाख्य परिणाम परंपरा – उत्पत्ति विनाश शब्दगळिंद हेळिसिकॊळ्ळुव परि काम परंपरॆयु, परिणामिनो द्रव्यस्य - परिणामवन्नु हॊंदुव द्रव्यक्कॆ, अपरिहारेति - तप्पिद्दल्लवादुदागि, तत्र - आ संदर्भदल्लि, न शोचितु मरसि - नीनु दुःखिसलु कारणविल्लवु. मूलदल्लि ध्रुवं जन्म मृतस्य च” ऎंबुवदर अभि
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The successive flow of mutations called birth and destruction being unavoidable in this manner to an evolving substance, it is not proper for you to sorrow thereat
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+O descendant of Bharatha, the self dwelling in the body can never be slain and is eternal; this is so for selves in all the bodies; hence you should not grieve for anyone.
+
+At that point the destruction itself is known as birth. Thus there being only different stages and inevitable at that, it is not becoming of you to grieve (27).
+</details>
 </details>
 
 
@@ -592,6 +641,14 @@ Now Sri Krsna says that not even the slightest grief arising from seeing an enti
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कण्णिगॆ काणुत्तदॆंदु बेरॆ हेळलागुवदिल्लवु. एकॆंदरॆ, असत्कारवादिनापि - मॊदलु इल्लदिरुव ऒंदु हॊस वस्तु काव्यदल्लि उंटायितॆंदु हेळुववरिंदलू कूड, ऎतावदेव . इष्टु मात्रवे ऎंदरॆ तंतुवू मत्तु रचनाविशेषवु इष्टु मात्रवे, उपलभ्यते - काणल्पडुत्तदॆ. कण्णिगॆ काणुव हागॆ याव हॊस द्रव्यवू काणबरुवदिल्लवॆंब भाववु. ई अभिप्रायवन्ने मुंदॆ विशदीकरिसु तारॆ. गौरववादुदन्नु त्यजिसि लघुवादुदन्नु अकरिसोणवे न्यायवादुदु ऎंब भाववन्नु मुंदिन वाक्यदिंद सूचिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (S11 Krsna now) says that even the slight sorrow arising from seeing an existent substance pass from a previously existing condition to another which is opposed to it, is not justified in regard to human and such other bodies (lit beings)
+
+**Notes:**  
+55 The nature that all beings (t.e, bodies) follow is that of mutability TC. elaborately discusses many alternatives and shows that Arjuna ought not to feel sorry, even from the standpoint of the materialist Verse 30]
 </details>
 </details>
 </details>

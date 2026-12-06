@@ -117,6 +117,20 @@ Again, Krishna is removing the अधर्मभ्रम of Arjuna in the war 
 
 21 षा र्थवु :- अ थ - हीगॆ धर्मयु वु कत्रियनिगॆ निरतिशय सुख साधकवॆंदु तिळिदु सतवू क्षत्रियस्य स्वभूतं - (इदु त्वं ऎंब मत्तु धरु ऎ॰ब पददुगळिंद तोरुव अर्थवु क्षयनिगॆ स्वधर्मवागिरुव, इल्लि रं ऎंदरॆ भावनपेतं ऎंदु अर्थमाडलिल्लवु. सामवे धर्मना दुदरिंद, स्वार्थरूप अर्थ बरुवहागॆ इरएव धरः ऎंब वुत्पत्ति मूलक स्वरभूतं ऎंदु व्याख्यान माडिरुत्तारॆ. इदु मारब्धं इमं ऎंदरॆ ई प्रारंभिसिद, सानं - युद्धवन्नु मोहात् - ई धर्मपवादुदन्नु ई अधर्मवॆंदु तिळिद मोहदिंद नकरिष्ठ चॆत् - कत्रियनाद नीनु माडदे नकरिषनिचॆ(त होदरॆ, तपः - आ कारणदिंद ऎंदरॆ, प्रारबस धरसा करणात् प्रारंभिसिद धवन्नु माडु इरुवदरिंद, स्वर फलं - (इदु स्वधरु ऎंबुदरर्थवु). स्वधर्म फलवाद, निरतिशय सुखवन्नू, निरतिरयवाद कीर्तियन्नू, हिता - त्यजिसि, निरतिशयवाद पापवन्नु, अवाप्पसि - हॊंदुवि, इल्लि निरतिशयं ऎंबु दन्नु स्वरं, रिं, तापं, ऎंदु मूरक्कू विशेषणवागि कॊट्टिरुवुदु, युद्धदिंद प्राप्तवागुव फलगळू परित्यागदिंदुंटागुव अनर्थवू सह मह तादुदॆंबुदु सस्य, वेशदिंद अर्थवागि तोरुत्तदॆंब भाववु
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+32 0 Arjuna (Partha,) only fortunate Ksatryas meet with such a war as this, which has accidentally arisen and is an open doorway of entrance into Heaven
+
+It is only the fortunate Ksatriyas, that is, those with a store of religious merit, who meet with such a war as this, which has come unsought, which is the means for the attainment of unsurpassed bliss and which is unobstructed.59
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** O Paartha, happy are the kshathriyas who get such an unsolicited oppo- rtunity for war; it opens the door to heaven.
+
+Only the Kshathriyas with 'Punya', get to fight such a war, which has come to you unsolicited; this is the pathway to heaven and 'upaaya' for getting immeasurable bliss (32).
+</details>
 </details>
 </details>
 

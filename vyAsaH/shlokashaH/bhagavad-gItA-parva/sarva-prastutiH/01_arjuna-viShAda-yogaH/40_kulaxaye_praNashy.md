@@ -62,6 +62,18 @@ When race declines, its eternal canons of righteousness (dharma) also do decline
 
 [[३९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** With the destruction of a dynasty age long family traditions perish and when that happens lawlessness takes hold of the entire clan.
+
+[[४७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

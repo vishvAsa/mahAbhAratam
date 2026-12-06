@@ -137,6 +137,20 @@ HIS knowledge and thus differentiates Paramatman from Muktas (liberated selves) 
 
 सूचिसल्पट्टवु. इल्लि अजत्व मत्तु अव्ययत्व वॆंबऎरडु शब्दग ळिंद सर्वॆश्वरन निर्विकारत्ववु स्थापितवु. जीवात्मनहागॆ सभावगळल्लि विका रवू, प्रकृतियहागॆ स्वरूपदल्लि विकारवू, हीगॆ ऎरडुविध विकारवू परमात्म निगॆ इल्लवॆंब भाववु. आदुदरिंद हेय प्रत्यकनु ऎंब भाववु माया मृगवु सुळिदाग सीतारामरुगळिगॆ सत्वज्ञत्वविल्लदॆ बहळ दुःखगळिगॆ ऒळगाद रॆंदु भाविसतक्कद्दल्लवु. अज्ञरंतॆ विडंबनमात्रवु. “अब्बि न तेरिथ नजिग्यद राक्षसेंद्रं” (अति मानुषस्तव) इन्नू समुद्रतरणविल्ल, रावणनन्नु कॊल्ललिल्ल, आदरू “निस्स॰शय सृपदितस्य पदेभ्यषिंचः” मुंचितवागिये निस्संशयवागि शरणागतनाद विभीषणनिगॆ रावणरस्थानदल्लि लंकाराज्याभिषेकवन्नु माडिस बेकादरॆ अव तारकालदल्लू सत्यसल्पतॆ इत्तॆंबुदु सुप्रसिद्धवु. “राज्यंगा वनवासोवा वनवासो महोदय (रामा. अयोध्यान) ऎंदु हेळुत्ता. राज्य त्याग माडिद श्रीरामनल्लि अवाप्त समस्त कामत्ववु व्यक्तवु. समस्त पारमैश्वर्यवु अवतारकालदल्लू इत्तॆंबुदु वसुदेव देवकियरिगॆ कॊट्ट दिव्य सेवॆयिंदले तिळियबहुदु. “तमदुतं बालक मंबुजेक्षणं” इत्यादि भाग वत श्लोकगळु इल्लि अनुसंधेयवु. मुंदॆयू अर्जुननिगॆ एकादशाध्याय दल्लि तम्म पारमैश्वर्यवन्नॆल्ला प्रकटिसिरुत्तारॆ. दुर्बलनागियू, अज्ञना गि दुःखितनागियू इरुवहागॆ अवतारगळल्लि तोरिबरुवदॆल्ला स्वच्छॆयिं दले हागॆ तोरिसिकॊंड विडंबनवु. भारतोद्योगपर्वदल्लि “ ई शन्नपि महा योगी सत्वस्य जगतो हरिः। कर्माण्यारभते कर्तुनाश इवॆदुरलः” दुर्बलनाद व्यवसायगारनहागॆ ऎंदु हेळल्पट्टिरुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+6 Though I am unborn and inexhaustible in My own nature, though I am the Lord of all beings, yet abiding in My own nature, I am born of My own free will 169
+
+Abiding in My own nature, I am born by My own free will, without in the least giving up any of the special qualities of the Supreme Ruler such as not being born, unperishability, being the Lord of all ete 'Prakrti' means (one's own) natural disposition Abiding in My own natural disposition, with My own form only, 170 I am born by My own free will This is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The following text (6) explains Lord's mode of incarnation / His body reality cause of His birth.
+
+Without forsaking 'ajathva / avyayathva / sarveshvarathva'- (birthlessness / imperishability / Supreme Lordship) and assuming My free will / employing My nature (Prakriti), I manifest in the form of My choice by My own will (Maaya).
+</details>
 </details>
 
 **प्रकृतिः** स्वभावः।  
@@ -333,6 +347,17 @@ We can find in all these shrutis paramatman’s having a unique special place, c
 
 गंध रसगळुळ्ळवनु; सत्वमिद मध्या: - मेलॆ हेळिद समस्यॆ कल्याण समूहवन्नू स्वीकरिसिदवनु मुंदक्कॆ अवाक्यनादरः” ऎंदिरुत्तदॆ, अनाकी वाकः ऎंदरॆ उक्तियु ईतनिगिल्लवु ; एतक्कॆंदरॆ अनादरः अवाप्त समस्तकाम नादुदरिंद यातरल्ल आदरविल्लदवनु; आदुदरिंदले अवाकी - परिपूर्णैश्वर्य वुळ्ळवनादुदरिंद यावुदू बेकॆ॰त केळदवनु; ई जगत्तिन याव पदार्थवन्नू अपेक्षिसदवनु इल्लि “शांत उपासीतॆ ऎंदु उपासनॆयन्नु विधिसि अदन्नु सक्रतुं कुत ऎंदु अनुवादमाडि, अदक्कॆ अण्णवागि हेळिद सत्यगळाद गुण गळल्लि अवुगळॊंदिगॆ दिव्यमच्चळ विग्रहवू सेरिदॆ ऎंबुदु ई श्रुतियल्लि हेळल्पट्टितु. (७) ई पूराश्रुति वाक्यवु हेगॆंदरॆ “तस्यहवा एतस्य पुरुषस्यरूपं यथा माहारजनं वासः यथाषाविकं यथेन्द्रगोपो यथात्मर्चि, र्यथा पुंडरीकं यथासद्विद्युतम् बृहदारण्यक ४. ३. १. रल्लि पर ब्रह्मनिगॆ मूरा मूरवॆंदु ऎरडु विध स्वरूप उंटॆंदु हेळि, ई ४, ३६. नॆय वाक्यदिंद अ॰तह परब्रह्मनिगॆ दिव्य मक्कळ विग्रहवू उंटॆंदू, अदु दिव्य तेजोमयवाद आकार उळ्ळद्दॆंदू, श्रुतियु हेळुत्तदॆ; आ आकारवु हेगॆ शोभिसुत्तदॆंदरॆ हेळुत्तारॆ- कौसंभ वर्णद बट्टॆ ऎंदरॆ पीतांबरदहागू, पांडुर वर्णवॆंदरॆ हळदि बिळपु मिश्रवाद कंबळियहागू, इंद्र गोपवॆंब प्रकाशिसुव हुळदहागू, अग्नि ज्वालॆयहागू, कमलद हागू, यावागलू मिंचुव मिंचिनहागू, देदीप्यमानवाद आकारवॆंब भाववु. इत्यादि श्रतिस्सिद्दं इवे मॊदलाद श्रुतिगळिंद, तनगॆ ऒंदु नित्यवाद दिव्य मण्णळ विग्रह उंटॆंबुदु सिद्धवु. इदु जीवात्मनिगॆ उंटादहागॆ कर्ममूलकवागि बंदुदू अल्लवु, कर्म फलानुभवरूप भोक्तत्वक्कागियू अल्लवु. इवुगळु व्याससूत्रगळिंद व्यक्तवु. द्वासु पर्णा ऎंब श्रुतियू सह अदे अभिप्राय उळ्ळद्दु, हागादरॆ हेगॆ उंटा दवु ऎंदरॆ हेळुत्तारॆ. आत्म मायया ऎंदरॆ आत्मीयया मायया - तन्न संबंधवाद ज्ञानरूप सल्पदिंदले अत्र - इल्लि. माया ऎंब शब्दवु “माया वयुनं ज्ञानं” इति - ऎंब वेद निघंटुविन धर्म वर्गवन्ननु सरिसि, ज्ञानपराय शब्दवु; तथाच - हागॆये, अभियु - पूराचार रुगळिंद, प्रयोग उंटु, ऎल्लि ऎंदरॆ “मायया - तन्न सर्वज्ञतॆयिंदले सततं - यावागलू, प्राणिगळ शुभाशुभगळन्नु, वेत्ति - परब्रह्मनु तिळियु वनु, इति - ऎंबदागि प्रयोगविरुत्तदॆ. आदुदरिंद, आत्ममायया ऎंदरॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+His peculiar nature, indeed, becomes evident from the following and other similar sruti texts Him of sun-like lustre bevond master' (Svet Up III 8), Him who dwells far away from matter (Tart Sam II 2 12 5)," This golden Person within the sun (Chand Up I 6 6)," Within it ( the etherial space of the heart) there is the Person mind-made (e capable of being grasped solely by the purified mind), immortal, golden" (Tartt Up I 61), "All nimeses were born out of the lightning-like person" (Tatt När 1 8), " He who has light for His form, who wills the truth, who is the self of the ether, who 18
+
+all actions, is all desires, is all sweet III 14 2)171 "(whose form is like that (Brh Up 36)
+
+self"
+
+ons is all tastes
+</details>
 </details>
 
 **आत्म-मायया** आत्मीयया मायया।  
@@ -389,6 +414,11 @@ commented upon by other commentators. The meaning given is आत्मीये
 
 स्वकीयवाद ज्ञानदिंद ऎंदरॆ आत्मसजनेत्यर तन्न सल्पदिंदले ऎंबर्थवु. इदरिंद माया शब्दक्कॆ मायांतु प्रकृतिं विद्यात्”ऎंदु हेळिरुवरीत्या त्रिगुणात्मक प्रकृति ऎंदु अर्थ हेळि, अवतार शरी रक्कॆ मिथ्यात्ववन्नु कॆलवरु आरोपिसि हेळुवदु पूरा असंगतवॆंदु तोरिबरुत्तदॆ माया शब्दक्कॆ इंद्रजालवॆंब अरवू अल्लवु. हागॆ अर्थ हेळिदरॆ अनेक श्रुति गळिगू, स्मृति पुराणेतिहास वाक्यगळिगू विरोधवुंटागुत्तदॆ. “नतस्य प्राकृ तामूर्ति8 मांसमेदो संभवा” मत्तु “न भूत संघ संस्थानो देहोस्य पर मात्मनः” ऎंबिवे मॊदलाद कंठक्कॆ प्रमाणगळिगॆ विरुद्धवागि अर्थ हेळबहुदे ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Hence, "by My Therefore, without
+</details>
 </details>
 
 अतो ऽपहत-पाप्मत्वादि-समस्त-कल्याण-गुणात्मकत्वं  
@@ -442,6 +472,11 @@ Hence, without abandoning My essential attributes which belong to Me the Lord of
 (२) समस्त कल्याणगुणात्मको... स्वशक्ति लेशाद्धत भूतसः । इच्छा गृहीता भिमतोरुदेहः संसाधिता शेष जगद्धि तोस् ॥ ऎंबुदु अनुसंधेयवु. इल्लि समस्त कल्याण गुणाकरत्ववू दिव्यमण्णळ विग्रह वन्नु धरिसिदागलू उंटॆंबुदन्नु इट्टा गृहीतोभि .तोरुदे हः - स्वसल्प दिंद स्वीकरिसल्पट्ट तनगॆ अभिमतवाद उत्कृष्ट दॆ हवुळ्ळवनु ऎंदु हेळल्पट्टितु. हीगॆ तन्न ऐश स्वभाव मजहत ईश्वर स्वभाववन्नु बिडदे इरुवदरिंद उत्त ष्टवाद अप्राकृत शरीरवुळ्ळवनॆंदु बोधितवु स्वमेवरूपं ऎंबिवे मॊद लादुदरिंद श्रीपराशरर
 
 (३) “समस्त शक्ति रूपाणि तत्करोति जनेश्वर । देव तिरनुष्याख्या चेष्ट्रावनि स्वलीलया ऎंब वचनवु स्मरिसल्पट्टितु. समस्त शक्तिगळिगू आश्रयवाद आ परब्रह्मनु उपेंद्रादि देवावतारगळ, मत्स कूरादि तिरगवतारगळ, राम कृष्णादि मनुष्यावतारगळ, आदि शब्ददिंद मिश्ररूपवाद नृसिंहावतारद, दिव्य चेष्टॆगॆ ळन्नु हॊंदिद दिव्यमण्णळविग्रहगळन्नू तन्न लीलॆय मूलकवागि माडिकॊळ्ळु तानॆ ऎंबुदु ई श्लोकार्थवु. हीगॆ श्रुतिय ज्ञानाग्रेसरर वाक्यगळू ई दिव्यमच्चळ विग्रहवन्नु प्राकृत इल्लवॆंदु हेळुवदरिंद बेरॆयाद अप्राकृत द्रव्ययुक्तवादुदॆंदु तिळिसुवद क्कागि स्वमेव स्वभावदिष्टाय ऎंदु प्रयोगिसिरुत्तारॆ. श्री भाष्यकाररु ई अभिप्रायवन्नु श्री भाष्यद १. १. २१ सूत्रद भाष्यदल्लि “स्वमेव स्वभाव मास्टाय, न स॰सारि कां स्वभावत र्ध' ऎंदु सूचिसिरुत्तारॆ. मलदल्लि
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+'Atma-māyaya' means "by the may which belongs to My own Here the word, māyā', is synonymous with knowledge' as stated in (the Vedic lexicon) Maya is wisdom, knowledge' 172 So also there is the usage of authoritative writers, as in "He ever knows the good and evil of beings by his māyā (wisdom)"? own knowledge" has the meaning "by My will" giving up all those characteristic attributes which pertain to Lord of all, such as being devoid of sins and such other traits which include within themselves all auspicious qualities, and making My own form of similar configuration with those of gods, men, etc, I am born in the form of gods etc This Sruti text, "He who is not subject to burth is born in various forms" (Tautt Ir 11 12 7), teaches the same thing The purport is that, without making His buth similar to that of other beng, He is born in the form of gods etc by His own free will m the manner described 173
 </details>
 </details>
 
@@ -552,6 +587,23 @@ The answer to the question ‘when do you manifest thus’ asked by Arjuna is gi
 इल्लि इन्नॊंदु मुख्य विषयवु चर्चिसतक्कद्दागिरुत्तदॆ, एनॆंदरॆ- श्री परा शररु विष्णु पुराणदल्लि (१.१०. १४२) “एवं यथा जगत्सा मा देवदेवो जनार्दनः । अवता रं करोषा तदाश्री सहाय” ऎंदरॆ यावाग विष्णुव अवतारवन्नु ऎळ्ळुत्तानो, आग लक्ष्मियू कूड आतनिगॆ सहायकळागि, आतन स्वरूप रूपग णविभवैश्वर्यगळिगॆ अनुरूपवाद स्वरूप रूपगुण विभवै श्वर्ययुक्तळागि अवतारवन्नु ऎत्तुत्ताळॆंदु तम्म शिष्यराद मैत्रेयरिगॆ बहु विस्तरवागि उपदेशिसिरुत्तारॆ. लक्ष्मियु नित्यानपायिनीयादुदरिंद ऎंदिगू विष्णुवन्नु बिट्टु आग लदॆ इरुवळु. हीगॆ अजर् ननिगॆ श्रीकृष्ण भगवा९रवरु तन्न अवतार रहस्यवन्नॆल्ला उपदेशिसुवाग ई विषयवन्नु ई अवतार रहस्यवन्नु बोधिसुव ऐदु श्लोकगळल्लि ऎल्लादरू हेळबेडवे ? इल्लवे मरॆतरॆ ऎंदरॆ पर मात्मनिगॆ विस्मृति: ऎल्लियदु ? प्रसक्तियिल्लवादुदरिंद हेळलिल्लवॆंदरॆ ; अव
 
 तार रहस्यवन्नु हेळलु प्रसक्तियु इद्दरॆ मुख्य विषयवन्नु हेळलु प्रसक्ति इल्ल वे ? आदुदरिंद इल्लिये गोप्यवागि (व्यासोक्तियॆल्ला रहस्यवे) प्रकृतिं स्वा अधिष्ठाय ऎंबल्लिये हेळल्पट्टिरुत्तदॆंदु भाविसतक्कदु. ई अजहत्स स्वभावत्व दल्ले इदू सेरि “राघव भवेतारुणी कृष्ण जन्मनि । आ नेषु चावता रेषु निम्मॊरेषान सायिनी' (वि. पु. १. ११, १४४.) ऎ ब श्री पराशरोक्ति य प्रकार लक्ष्मियॊंदिगेने यावागलू इरुवदू स्वस्वभाववॆ ; तन्न चका युद्ध मॊदलादवुगळन्नु उपयोगिसिकॊळ्ळुवदू स्वस्वभाववे. आदुदरिंद ई अभिप्रायगळॆल्ला ई श्लोकदल्ले अंतर्गतवॆंदु भाविसतक्कद्दु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus there is no consistency between what has been already taught (in the Gita) and what will be taught hereafter, as may be made out from the statements Many births of Mine v passed away, Arjuna, as well as (many of) yours
+
+I know them all' (IV 5), "I then create Myself" (IV 7), and "He who thus knows truly My divine birth and work" (IV 9)
+
+**Notes:**  
+171 This passage is explained at length in Sribhagya (I 2 2)  
+172 Nirukta (III 9) enumerates maya and vayunam among the equivalents of prajná  
+178 Maya' cannot mean nescience here because birth here is not an illusory appearance, He who is seized by Maya cannot be omniscient, and creation cannot be spoken of what is unreal, moreover, what is born of the three gunge cannot be divine. (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Shruthis declare: Purusha sooktha - beyond Rajas (active matter) abiding in paramapada and of sun - colour; saama samhita - abides beyond Rajas; Chandogya - this golden person who is within the sun ; Taitt. Up... immortal and golden; Chandogya Up-whose form is light, whose will is truth....; Brih. Up. - like a clothing of golden colour. 'Maaya' connotes knowledge, which belongs to Him. Yaska lexicon interprets 'maaya' vide ' maaya vayunam Jnaanam' as 'knowledge, wisdom'. The quotations of competent people; 'By maaya He knows the good and bad of his entities', My own knowledge meaning 'by My will'. Creating My own form..... I manifest in the form of gods etc. Again, shruthis declare: Tait. Aranyaka - 'Being unborn, He is born in various forms'. Unlike ordinary beings whose birth is a handiwork of Karma, He is born out of His own Will'. This interpretation does not contradict earlier statements or those to follow (ref: 4.5, 4.7, 4.9) [This elaboration by Ramanuja is meant to set at rest advaithic doctrine of 'mere apparency of incarnations'; Ramanuja 'upholds the absolute reality of incarnations'] (6).
 </details>
 </details>
 </details>

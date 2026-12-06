@@ -57,6 +57,11 @@ Because of the fact that the differences in forms such as Gods, Men etc are all 
 
 भाष्यार्थवु :- हिंदिन श्लोकदल्लि ज्ञानयोगवु विळंबित फलवुळ्ळद्दा गियू दुष्करवादुदागियू इदॆ ऎंदू, कर्मयोगवु शीघ्र फलदायकवा गियू सुकरवागियू इदॆ ऎंदू हेळितु. हीगॆ कर्मयोगवु सुकरवा गियू शीघ्र फलदायकरागियू इरलु कारणवेनॆंबपेक्षॆयल्लि, अदक्कॆ कारण वन्नु हेळुव संदर्भदल्लि आद प्र5:24 हेळ,त्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+i He who is devoted to yoga, who is pure of self, who has his self completely under control, who has overcome the senses and whose self has become the self of all beings, even while being engaged in action, he is not soiled
+</details>
 </details>
 
 कर्म-**योग-युक्तस्** तु शास्त्रीये परम-पुरुषाराधन-रूपे विशुद्धे कर्मणि वर्तमानस् तेन विशुद्ध-मनाः  
@@ -88,6 +93,16 @@ Because of the fact that the differences in forms such as Gods, Men etc are all 
 
 मनस्सुळ्ळवनागि, विजितात्मा ऎंदरॆ, सभ्यस्त करणि - तन्निंद आभ्यास माड ल्पट्ट कर्मदल्लि, व्याकृत मनन पक्कवाद मनस्सुळ्ळवनादुदरिंद, सुखेन बहु सुलभवागि, विजितमन - जयिसल्पट्ट मनस्सुळ्ळवनागि, तत एव -
 - आकारणदिंदले, ऎंदरॆ, हागॆ मनस्सु जितवादुदरिंद, जितेंद्रियः - जयिस ल्पट्ट इंद्रियगळुळ्ळवनागि, करु रात्मनः - कावाद आत्मन, याथात्मा नु संधान नितया यथार्थवाद स रूपद अनुसंधानदल्ले निरतनागिरुवदरिंद, सभूतात्मभूतात्मा ऎंदरॆ सषां देवादिभूतानां - समस्त देवादि क्षेत्रज्ञरिगू, आत्मभूत आत्माय स्वास सत्वभूतात्मभूतात्मा आत्मावागिरुववु गळिगॆ समानवाद आत्मा यारिगो अवनु, ऎंदरॆ ज्ञानॆ काकारत्वदिंद ऎल्लर आत्मा गळन्नू तनगॆ समानवादुदागि उळ्ळवनॆंबर्थवु; ई बनवु तन्न आत्मद यथार्थ स्वरूपानुसंधानदिंद उंटागुवदॆंदु तिळिसुवदक्कागिये इल्लि आत्मनो याथा त्मानुसंधाननिष्ठतया ऎंब प्रयोगवु, ई अभिप्रायवन्ने मुंदिन वाक्य दिंद व्यक्तपडिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But he who 18 devoted to karma-yoga remains engaged in the performance of work which is pure (being free from rajas and tamas) which 18 prescribed by the sastras, and which is of the form of the wor- ship of the Supreme Person By this (means), he becomes purified in mind He has his self completely under control, that is, he has his mind easily subdued on account of his mind being occupied with the work which he has practised 220 Hence he has overcome the senses
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** pralapan visrajan grihnann
 </details>
 </details>
 
@@ -228,6 +243,18 @@ In either case, Nityanaimittika karmas are a must.
 
 हीगॆ ऎल्ला कडॆयल्ल, ज्ञानैकाकारतया - ज्ञान स्वरूपनागियू ज्ञान गुणकनागियू, समानाकार इति - समानवाद स्वरूपादिगळन्नुळ्ळवनॆंदु “निरोषं हि समं ब्रह्म” (गी. ५. १९) आत वस्तुवु, निरोषं- प्रकृति ऎंदरॆ, देह संबंधबिट्टु होगि समवादुदादरॆ ज्ञानैकाकारतया समवागि तोरिबरुत्तदॆंदु, अनन्तर मेववक्षते - ऒडनॆ मुंदॆये, हेळल्पडुत्तदॆ. इल्लि सत्वभूतात्मभूतात्मा ऎंबुदरिंद हेळल्पट्ट ऐक्यवु ऎंथद्दॆंदु विचा रिसतक्कद्दु आवश्यकवु, स्वरूपैक्यवु प्रत्यक्षान मान आगम प्रमाणगळिगॆल्ला विरुद्धवॆंदु श्री भाष्यदल्लि विपुळवागि उपपादिसल्पट्टिरुत्तदॆ. इदॆ ग्र॰थप देशद आदि श्लोकवाद, नवाहं ऎंबुव स्थळदल्लि देहात्म भ्रमयुक्तनागि शरणागतनागिरुव अर्जुननिगॆ आत्म याथातोपदेशसमयदल्लि, अहं त्वं इवे ऎंब प्रयोगविरुवदरिंद, “नित्यो नित्यानां” ऎंब श्रुत्यनुसारवागि चेतनर बहुत्ववन्नु ऒप्पतक्कद्दागिरुत्तदॆ. आदुदरिंद इल्लि ऐक्य हेगॆंदरॆ, अनेकर मनॆयल्लिरुव भत्तवू इदे ऎंदरॆ, हेगॆ ऒंदेजातिय अक्कियन्नु, कोयिमत्तूरु सण्णवॆंदु हेळुत्तेवो हागॆ, ऎंदु भाविसतक्कद्दागिरुत्तदॆ. हागॆये सर्व देहगळल्लू इरुव आत्मन स्वरूपवु ज्ञानैकाकारतॆयिंद ऒंदे ऎंब भाववु. अक्कि काळुगळॆल्ला हेगॆ भिन्नवो हागॆये आत्मरॆल्ला भिन्नरु. आदरॆ स्वरूपवॆल्ला ऒंदे यादुदरिंद आत्मरॆल्ला ऒंदे ऎंब व्यवहारवु कूडुत्तदॆ. आदरॆ सत्वभू तात्मभूतात्मा ऎंबुदरिंद ऎल्ला भूतगळिगू अंतरातावाद परमात्मनॆंदु अर्थ माडुवदु अप्रस्तुतवु, प्रकरणवु जीवात्मविषयवादुदरिंद; केवल कु इपि ऎंदु इरुवदक्कॆ लोकस हक्कागि मात्र कुन्नपि ऎंदु हेगॆ अर्थ माडबहुदो तिळियदु. आदरॆ समानरॆंब न महारवु प्रत्यक्ष विरुव वल्लवो ? एकॆंदरॆ देव मनुष्यनॆंदू, ब्राह्मण क्षत्रियनॆंदू, ब्रह्मचारि गृहस्तनॆंदू, पंडित अपंडितनॆंदू, धनक हरिद्रनॆंदू, मुदुक चाल नॆंदू, हीगॆल्ला व्यत्यासवे प्रत्यक्षसिद्धवागिरुवाग ज्याकाकारतॆयंड इक्क तानॆ हेगॆ कॊडुत्तदॆ ऎंदु आक्षेपिसबहुदागि अदक्कागि देवादि भेदानां ऎंदारंभिसि असंभवात् ऎन्नुववरॆगू समाधानवन्नु हेळिरुत्तारॆ. देवादि भेदरूप शरीरगळ मूलकवागियू अवुगळ परिणाममूलकवागियू, अंतह व्यत्यासगळे विना, अवु आत्ममूलकवाद व्यत्यासगळागुवदिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+His self has become the self of all embodied being: that 19, on account of his being devoted to meditation on the real nature of the self, who is the agent, his self has become the self of all embodied beings like the gods et For to one who meditates on the real nature of the self, the self is of the same form in himself and in the gods and such others The differences among the gods and others cannot be in respect of the form of the self, as these (differences) are based on particular modi- fications of the prakṛti (e, on their bodies) Presently, He (Sri Kṛṣṇa) will teach "For the brahman (or the individual self), when unsullied or free of contact with the prakrt) is the same everywhere" (V 19), which is to the effect that, when separate from the prahit, it (ie, the self) is of the same form everywhere in the bodies of the gods etc, on account of its bemg solely of the form of knowledge One who bas become thus, even while being engaged in action, is not soiled by regarding what is other than the self as the self he is not at all connected therewith Hence he attains the self without any delay Such is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But a Karma Yogin is busy in actions, as per shaastras, aimed at propitiating the Supreme Person and controls his mind easily; senses being subdued 'his self is said to have become the self of all beings' - i.e. his self is similar to that of other beings like gods etc., and differences are due to the particular 'modifications of Prakriti'
+
+Speaking, answering nature-calls, grasping, opening, closing his eyes etc. He should always bear in mind that the senses operate among sense objects and he does nothing.
+</details>
 </details>
 
 प्रकृति-वियुक्तः सर्वत्र देवादि-देहेषु ज्ञानैकाकारतया समानाकार इति  
@@ -266,6 +293,11 @@ In the liberated state the कर्तृत्व, भोक्तृत्व
 ऒंदे विधचैतन्यविरुव गॊंबॆगळिगॆ विधविधवागि बट्टॆ अलंकारगळन्नु तॊडिसुवदरिंद हेगॆ बेरॆ बेरॆयागि तोरुत्तवो हागॆ ऎंब भाववु. ई देवादि भेदगळू कूड असत्यवॆंब भाववल्लवु, अवुगळू सत्यवादुवे. आदरॆ अवु आत्मरुगळ स्वरूप मूलकवाद भेदगळल्लवु, कर्म मूलकवागि धरिसिकॊळ्ळबेकागि बंद
 
 प्रकृतिरूप शरीर मूलकवाद भेदगळॆंदु भाविसतक्कद्दु. हीगॆ आत्मरुगळॆल्ला स्वरूपतः ऒंदे जाति ऎंबुदु मुंदॆ “निरोषं हि समं ब्रह्म” ऎंब श्लोक दल्ल, अदर हिंदिन श्लोकवाद “विद्या विनयसंपन्नॆ” (गी. ५. १९.) ऎंबुद रल्लू चन्नागि उपपादितवु. अल्लॆल्ला साम्य हेळल्पट्टिते विना स्वरूक्यवु हेळ ल्पडलिल्लवु. ई साम्यवु हिंदॆ (गी. ३. ३५) रल्लि उपपादितवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(bodies). Later in the text 5.19 the Lord will teach 'For the Brahman (an individual self) when untainted, is the same everywhere'. Unembodied self is of the same nature all over, being of the form of knowledge - enlightened thus, is untainted and attains the self at the earliest (7).
 </details>
 </details>
 
@@ -311,6 +343,14 @@ As Karma Yoga is superior to Jnana Yoga because it is more easily pursued and is
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई श्लोकवु एतक्कागि उप देशिसल्पट्टितॆंबुदन्नु सूचिसुवदक्कागि अचिरेणात्मानं प्राति ऎंब तात्प र्यवन्नू प्रदर्शिसिरुत्तारॆ. ज्ञानयोगद आवश्यकतॆ इल्लदेनॆ आत्मा आत्मावलोकनवु शीघ्रदल्ले सिद्धिसुत्तदॆ ऎंब भाववु. ॥२।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As karma-yoga is alone better on account of its being easy to do and of its quickness in securing fruts, therefore listen to its requisite
+
+**Notes:**  
+226 Sri Sankara glosses' tatma' as itadeha', one who has conquered his body.
 </details>
 </details>
 </details>

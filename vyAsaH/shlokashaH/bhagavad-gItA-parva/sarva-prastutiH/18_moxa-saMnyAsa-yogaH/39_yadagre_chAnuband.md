@@ -58,6 +58,18 @@ Pleasure of the Tamasika type causes delusion to the self at the beginning and t
 
 इन्द्रिय व्यापार मानव‌ - इंद्रिय व्यापारगळल्लि कॊरतॆयु ; इल्लिय व्यापार माच-हागॆ इंद्रिय व्यापारगळल्लि न्यूनतॆ यावाग उंटा यितो, आग, ज्ञानमांभवि त्येष-ज्ञानदल्लि न्यूनतिय उंटागले बेकु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+39 That pleasure which at the beginning and in us consequences causes delusion to oneself and which springs out of sleep, sloth and heed- lessness-that is declared to be characterised by the tamas
+
+That pleasure which, at the beginning and in its consequences, that is, at the time of experience and when yielding fruits, is deluding, that is, becomes the cause of delusion to oneself (that pleasure is of the quality of tamas) Delusion here means the absence of know- ledge of things as they are
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That pleasure which both at the beginning and end blinds the self through sleep, indolence and obstinate error - has been declared to be Thaamasika.
+</details>
 </details>
 
 **निद्रालस्य-प्रमादोत्थं** निद्रालस्य-प्रमाद-जनितम्;  
@@ -105,6 +117,11 @@ Pleasure springing from sleep, sloth and error are the cause of it. Even at the 
 ज्ञानस्य मान्द्यं चाल्प-विषयत्वम्।  
 तच् च विषयान्तर-प्रकाशाभाव-गर्भम् इति भावः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Thaamasika' type pleasure leads to 'delusion of the self' - 'meaning absence of knowledge about things as they are' and caused by sleep, indolence and obstinate error, these further lead to slow sensory activities and 'dimness of knowledge'.
+</details>
 </details>
 
 प्रमादः कृत्यानवधान-रूप इति तत्रापि ज्ञान-मान्द्यं भवति; ततश् च तयोर् अपि मोह-हेतुत्वम्।  
@@ -148,6 +165,22 @@ Pleasure springing from sleep, sloth and error are the cause of it. Even at the 
 
 हीगॆ निद्रालस्य प्रमादोत्थवागिरु वदरिंदले मोहनवु-मोहाभिप्रायक्कॆ हेतुवु, अदु हेगॆ ऎंबुदन्नु व्यक्त पडिसुत्तारॆ निद्रादयोहि-ई निद्रा आलस्य प्रमादगळादरो, अनुभव वेलायामुपि-कॊनॆगॆ मात्रवे अल्लदॆ अनुभव वेळॆयल्लू कूड, मोह हेतवः-मोह ज्ञानक्कॆ कारणगळष्टे; हि शब्दवु ई विषयदल्लि निस्संदेहत्व वन्नु सूचिसुत्तदॆ; ऒंदॊंदागि अवु हेगॆ मोह हेतुगळॆंबुदन्नु व्यक्त पडिसुत्तारॆ-निद्रायाः मोहहेतुत्वं स्पष्ट-निद्रॆयु मोहज्ञानक्कॆ कारणवॆंबुदु ऎल्लरिगू प्रत्यक्षसिद्धवु; इदन्नु अनुमान प्रमाणदिंदागलि शास्त्र प्रमाणदिंदागलि साधिसबेकादुदिल्लवॆंब भाववु ; इल्लि निद्राशब्द वु शास्त्रविहितवाद ऎरडु यामद देह सुखक्कॆ आवश्यकवाद निद्रॆयु हेळल्पड लिल्लवु, इदु देहायासवन्नु परिहरिसुवदागि आवश्यकवे, “ यामद्वयं शयानस्तु ब्रह्मभूयाय कल्पते” ऎंदू मत्तु “ अकालोति प्रस जाच्च नच निद्रानिषेविता ॥ सुखायुषि पराकुर्यात्काल रात्रिरिवा परा ” ऎंदू हेळल्पट्टिरुत्तदॆ. ई निद्रॆय सुखदिंद यारादरू विच्छेद वन्नु॰टुमाडिदरॆ कोप उंटागुवदरिंद निद्रॆयु सुखरूपवॆंबुदु सिद्धवु, आदुदरिंद ज्ञानमांद्यवन्नुंटुमाडुव निद्रॆयु यावुदॆंदरॆ (१) अकाल निद्रॆयु, मध्यान्न निद्रॆयु, मत्तु परिमितियन्नतिक्रमिसि १०-१२ घंटॆगळ काल निद्रॆयु, हागॆये आलस्यवू सह देहावयव मॊदलादवुगळु उंटादाग आवश्यकवे. आदरॆ इल्लि हेळिरुव आलस्यवु इंद्रिय व्यापार गळ मानवु. मुंदॆ अलस्यदिंद यथार्थ ज्ञानविल्लदॆ मोह ज्ञानवु हेगॆ उंटागुत्तदॆंबुदन्नु स्पष्ट पडिसुत्तारॆ आलस्यं ऎंदरॆ
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This pleasure springs out of sleep, sluth and heedlessness It 18 caused by sleep, sloth and heedlessness It is well known that such states as sleep are the causes of delusion even at the time of experience That sleep is the cause of delusion is clearly soon Sloth is sluggishness in the activity of the senses When the activity of the senses is sluggish, faintness and narrowness of knowledge certainly result Because heedlessness is lack of attention to what ought to bo done, even here there are faintness and narrowness of knowledge And therefore these two also are such as to cause delusion.
+
+Lamas
+
+This pleasure (described above) is declared to be of quality of
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Error, defined as 'not caring for what ought to be done', also leads to delusion.
+
+The pleasure from all this is of the Thaamasika type.
+</details>
 </details>
 
 अतो मुमुक्षुणा रजस्-तमस्य् अभिभूय सत्त्वम् एवोपादेयम् इत्य् उक्तं भवति।
@@ -170,6 +203,16 @@ Therefore what is meant is this: subduing Rajas and Tamas, the Sattva alone shou
 सात्वि राजस, तामस सुखलक्षणगळन्नु इल्लि हेळिरुवदर अभिप्रायवेनॆंबु दन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ, मूलदल्लि इदु व्यक्तवल्लदिद्दरू, ऒंदु सत्वश्रेष्ठवॆंदू इन्नॊंदु अधमवॆंदू, इन्नॊंदु अधमधमवॆंदू, हेळि बिट्टरॆ, सत्व श्रेष्ठवादुदु उपदेयवॆंबुदु व्यक्तवु; अतः-आ कारणदिंद मुमुक्षुणा-मोक्षार्थियिंद, रजस्तमसी अभिभूय-राजस ताम्रस सुखगळन्नु निराकरिसि, सत्वमेव-सात्विक सुखवे, उपादेयं ग्राह्यवु, इतुक्तंभवति ऎंदु हेळिदंतायितु; इत्युक्तंभवति ऎंब प्रयोगवे, मूलदल्लि ई अभिप्रायवु हेळल्प डलिल्लवॆंबुदू तात्सरण तोरिबरुत्तदॆंबुदू सूचितवु. ॥३९॥
 
 हीगॆ
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Therefore what is said amounts to this The sattva alone, over- coming the rayas the tamas, should be preferred by one who seeks final release
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The message is that controlling Rajas and Thamas, Satthva alone should predominantly develop in an aspirant (39).
 </details>
 </details>
 </details>

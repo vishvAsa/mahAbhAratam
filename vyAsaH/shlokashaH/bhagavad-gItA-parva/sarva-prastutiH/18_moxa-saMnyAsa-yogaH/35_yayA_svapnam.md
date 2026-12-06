@@ -76,6 +76,11 @@ Sloka 18.35 18.35
 
 भाष्यार्थवु तामसधृतिय लक्षणवन्नू, अदु उंटुमाडुव विषम फलगळन्नू, तिळिसुत्तारॆ; हागॆ तिळिसुवदरल्लि इदक्कू राजस धृतिगू इरुव व्यत्यासवन्नु तोरडिसि, इंतह नृत्यधिकारियु दुर्व्यत्तनॆंदु हेळुवदक्कागि आतनु संपूर्णवागि अविवेकियु ऎंदु दुर्मधाः ऎंब प्रयोगदिंद प्रकटिसुत्तारॆ-ययानृत्या-याव धृतियिंद, हिडिदु कॆलस माडबेकॆंब उद्देशवे धृति ऎंदु हिंदॆये हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+35 The will by which one of perverse mand refuses to give up sleep, (what causes) fear, (what brings on) grief, (what gives rise to) dejection, and the intoarcation of passion, se characterised, 0 Arjuna (Partha), by the quality of tamas
+</details>
 </details>
 
 **मदं** विषयानुभव-जनितं मदम्,
@@ -129,6 +134,18 @@ That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, 
 आदुदरिंदले धृत्याधारयते ऎंदु हिंदॆ प्रयोगविरुत्तदॆ. धृतिर्धारण धैय्ययोः ऎंदु निघंटु इरुत्तदॆ; धैरवॆंबर्थक्कॆ ई मूरु श्लोकगळल्लि प्रकरणविल्लवादुदरिंद इल्लॆल्ला धारण वॆंब अर्थवे ; याव धृतियिंद, स्वप्न ऎंदरॆ निद्रां-निद्रॆयन्नू, इदु सुषुप्तिगू उपलक्षणवॆंदु भाविसि निद्रा ऎंब भाष्यवु, मदं ऎंदरॆ विषयानुभवजनितवदं-विषयगळ अनुभवदिंदुंटाद मदवन्नू, हीगॆ हेळिदुदर तात्परवेनॆंबुदन्नु उपपादिसुत्तारॆ स्वप्न मदा वुद्दिश्य प्रवृत्ता मनः प्राणादीनां क्रिया-स्वप्न मदफलगळन्नुद्देशिसि प्रव सल्पट्ट मनस्सु, प्राण, इंद्रियगळ व्यापारगळन्नु, दुर्मेधा-अविवेकिया दवनु, नविमुंचति-बिडुवदिल्लवो, ऎंदरॆ धारयति-धरिसुवनो ऎंदरॆ ऒडिदु नडॆसुवनो, साधृतिस्तामसी ऎंदु वाक्य पूरणपु मुंदॆ इरुत्तदॆ. मूल
 
 ल्लिरुव स्वप्नं मदं इवॆरडु परस्पर संबंधविरुव पदगळन्नु मात्र तॆगॆदु कॊंडु वाख्यान माडिदरु. भयं शोकं विषादं ऎंब मूरु पदगळु बिट्टु होदवु. अवुगळ तात्सरवन्नु मुंदॆ तिळिसुत्तारॆ-भय शोक विषाद शब्द गळादरो, भय शोक विपाददायि विषयपरा-भय शोक विषाद गळन्नु कॊडुव वस्तुगळन्नु बोधिसुत्तवॆ, मत्तु तत्साधनभूतात्म-अवुगळिगॆ हेतु भूतवादवुगळन्नू सह बोधिसुत्तवॆ; आदुदरिंद अंतह मनः प्राणादि क्रिया,मनस्सु, प्राण, इंद्रियगळ व्यावारगळन्नु, ययाधारयते- याव धृतियिंद धरिसुवनो, हिडिदु नडॆसुवनो, साधृतिः-अंतह धारणॆयु, तामसीतामसी ऎंदु हेळल्पडुत्तदॆ. इल्लि स्वप्पादिगळॆल्ला ऒट्टिगॆ हेळिरु वाग, स्वप्न मदगळन्नु ऒंदु सलवू, अनंतर शोकादिगळन्नु अनंतर बेरे विधवागियू व्याख्यानिसलु कारणवेनॆंदु केळुवदु न्यायवादुदु तमो गुणाधिक्यवुळ्ळ अधिकारियु निद्रा मदगळ उद्दिश्यवागि मनः प्राणेय व्यापारगळल्लि प्रवृत्तियुळ्ळवनागबहुदु, एकॆंदरॆ, आतनु अवु सुखरूपवॆंदु भाविसि अवुगळल्लि अभिमानवन्निट्टिरुवनु. भय शोक विषादगळ उद्दिश्यवागि प्रवृत्तियिल्लवु ; आदुदरिंद भय शोक विषादगळुंटागुव मनः प्राणेय व्यापारगळल्लि निरतनागुवनादुदरिंद, हागॆ ऎरडागि श्री यतिवय्यरु विंगडिसि कॊंडरॆंदु भाविसबहुदु. निद्रा मदगळु आतनिगॆ इष्टवु, इन्नु मूरु इष्टविल्लवुवु. अंतू आ दुर्मेधा वाद तामसधृत्याधिकारियु माडुव मनः प्राणेन्सिय व्यापारगळॆल्ला ई ऐदु फलगळन्नू उंटुमाडुवुवु. ऎंब भाववु. इदक्कॆ निदर्शनवागि रावणनु सर अपहारगळिगागि पुनः पुनः प्रयत्निसि नडॆसि कॊनॆगॆ सीतापहारक्कू विशेष प्रयत्न माडि, अदु सरि यल्लवॆंदु तन्न सात्विक तम्म मॊदलागि अनेकर बुद्धि वादक्कू गमनिसदे कॆट्टनु. हागॆये दुधननू सह तामसधृतियिंद कॆट्टनु ॥३५॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The will by which one of perverse mind refuses to give up, that Is holds fast to svapna or sleep, and the intoxication of passion, that 18 the intoxication produced by the enjoyment of sense objects, or, in other words, (holds fast to) the work of the mind, the physiological work of life and other such activities directed towards sleep and the intoxication of passion-(that will is characterised by the tamas) And the words, 'fear', 'grief' and 'dejection', relate to the objects causing fear, grief and such other feelings That will by which one sustains the work of the mind, the physiological work of life and such other activities which constitute the means for these (1 e, fear, grief and dejection), 18 characterised by the tamas
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** That Dhrithi by which an evil-minded person refuses to shake off i.e. clings to sleep, fear, grief, anxiety and passion, O Arjuna, is of Thaamasic nature.
+
+That Dhrithi which makes him persist in sleep / sensuous gratification 'through the activities of the mind / vital force etc such Dhrithi is of Thaamasic nature' - it maintains the activities of the mind involving objects which generate fear, grief etc (35).
 </details>
 </details>
 

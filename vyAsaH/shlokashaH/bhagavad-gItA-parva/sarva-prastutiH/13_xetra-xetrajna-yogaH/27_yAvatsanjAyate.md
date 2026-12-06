@@ -98,6 +98,30 @@ Whatever being is born, whether it be movable or stationary, it is born only fro
 
 तारॆ न तु इतरेतर नियुक्त मित्यर्थः-परस्परबिट्टिरुव स्थितियल्लि प्राणिवरवु हुट्टुवदिल्लवु ऎंबर्थवु; क्षेत्रवे बेरॆयागि, क्षेत्रज्ञने बेरॆयागिरलु, साध ऎल्लवॆंब भाववु. इल्लि मूलदल्लिरुव क्षेत्र क्षेत्रज्ञ संयोग ऎंबुदक्कॆ कॆलवरु विजातीयवागि अर्थमाडिरुत्तारॆ. क्षेत्रज्ञने चिदचिदात्मकनु ऎंदु व्याख्यान माडदॆ, स्थावर शब्दक्कॆ अचित्तॆ॰दु अवर व्याख्यानवु, स्थावरगळु बरी अचित्तॆ॰ब अवर अभिप्रायवन्नु निराकरिसुवदक्कागि ऎंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26 Whenever any creature is born, whether it 18 antinate or inanimale. know that this (birth), in each case, 18 on account of the association of the kgetra (the body) and the ketraja (the self), O Arjuna (Bharatar sabha)
+
+To whatever extent creatures are born, consisting of those which are animate and those which are inanimate, they are born only from the mutual association between the keetra and ketraja 687 The meaning is that they are born only from (this) association and not from (their) separation from each other
+
+37 Who so sees the supreme ruler abiding in all embodiments to be (of) the same (nature), nor being destroyed in destructible things, he sees (the self as it is)
+
+Who so sees the self, in all embodiments which consist in what is different (namely, the body) being in association with what is different (namely, the self), as different from the varied forms of gods and others as remaining in each of these in the capacity of the supreme ruler in relation to the body, the senses and the mind, as being of the same nature (in all of them) on account of being the knower, and as not being destroyed, on account of being of a nature incapable of destruction, when those bodies perish-he sees, that is, he sees the self as it really is The intention is to teach that the who sees even the self as being of varied forms on account of the varied forms of gods and others and as associated with birth, death and such other conditions, is indeed endlessly involved in the cycle of births and deaths
+
+88. For, seeing the ruler (i.e., the self) abiding (and exercising autho- rity) everywhere (in all bodies), he does not harm the self by his mind and thereupon reaches the highest goal
+
+The self abides everywhere, in the bodies of gods and others, as the ruler by reason of its being the support and the controller, in virtue of its being the proprietor in every case He who sees the self as devoid of the varied forms of gods and others and as being of the sole form of knowledge, by himself (dimana), that is, by his mind, he does not harm, that is, he protects his own self, frees it from samsara. Thereupon, that is, in consequence of this vision of the sameness of the form (of the self) everywhere as the knower, he reaches the highest gos! What is to be reached by going is the goal He reaches that which is supreme and is to be attained, that is, the self as it really is If he sees the self as varied everywhere on account of its being in association with the forms of gods and others, he harms the self, that is, throws it into the middle of the sea of samsära
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Those who are not conversant in such knowledge, having heard from others, worship accordingly; such persons who are devoted to what they hear, cross the path of birth and death.
+
+'api' indicates different levels as above (25).
+
+(Touching on meditation on the separateness of the self in conjunction with Prakriti, he says that all entities, both moving and non-moving, are products of sentient and non-sentient).
+</details>
 </details>
 
 संयुक्तम् एव जायते, न त्व् इतरेतर-वियुक्तम् इत्य् अर्थः।
@@ -119,6 +143,25 @@ The sense is that it is born only from this combination, i.e., is born as a comp
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ईग हेळबेकाद एवेकानुसंधान संदर्भदल्लि ई श्लोकवु हेगॆ प्रयुक्तवॆंद प्रश्निसबहुदु. हीगॆ परस्पर संक्लिष्टवागिवॆ ऎंबुदु चन्नागि मनस्सिगॆ हिडिदरॆ, देहवु नष्टवादरॆ, आत्मवु नष्टवागुवदिल्लवॆंब विवेक ज्ञानवु तोरिबरुत्त दॆ. शरीरक्कॆ नाशहॊंदुव स्वभाववू, आत्माविगॆ अंतह स्वभावविल्लदॆ अविनाशी ऎंब भाववू उंटागलु सहकारियागुत्तदॆंब भावनॆयि॰द हागॆ हेळल्पट्टितु, ई विषयवु ई विवेकानुसंधानक्कॆ प्रयोजकवादुदरिंद, हि॰दॆ इदु २नॆय अध्या यदल्लि “अन्यवन्न इव देहाः” ऎंब १८ नॆय श्लोकदल्ल, “वासा॰सि जीर्णानि” ऎंब २२नॆय श्लोकदल्लि हेळल्पट्टिद्दरू, अवुगळ परस्पर संयोगदिंदले जन्मादिगळु ऎंबुदु इल्लि व्यक्तवागि तिळिसल्पट्टितु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+agúa « «affo fameronfa adar i
+
+**Notes:**  
+687. Sri Sankara says that the relationship between the kertra and the kpetrajna is governed by adhyasa (or superimposition giving rise to erroneous knowledge).  
+688. Na hinasts' is interpreted by Sri Sankara as does not kill explains that the ignorant man regards his body as his diman and by continuing in samadra goes on killing one diman after another Even the Supreme Atman is killed as it were by andyd while ignorance laste  
+689 TC notices another reading, 'jääääkäraṁ', for ' jānākarash' in the bhagya text.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Any being,
+
+which is born, be it immovable trees and plants or mobile devas or men, does so through combination of Kshetra and Kshetrajna.
+
+That is, it is born never in its separateness but through combination only (26).
 </details>
 </details>
 </details>

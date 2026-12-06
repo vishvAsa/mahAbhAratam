@@ -83,6 +83,18 @@ ME very firmly as his essential nature itself would completely be lost when ther
 
 समग्रं यथाज्ञापि ऎंदु हेळिरुवदु निर्गुणवादक्कॆ अनुकूलविल्लवु. क्षेयवे इल्लवु, परब्रह्मवु ज्ञानमात्रवे ऎंब वादक्कू अनुकूलविल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+THE LORD SAYS
+
+1 With your mind attached to Me, having Me for your support and practising (My) yoga, how you will come to know Me fully and without any doubts, listen to that, O Arjuna (Partha)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** .. The Lord said Arjuna, now listen to Me attentively, and practising Yoga in full, conscious of Me, how can you know Me fully without any shadow of doubt.
+</details>
 </details>
 
 **श्री-भगवान् उवाच** --  
@@ -121,6 +133,11 @@ ME very firmly as his essential nature itself would completely be lost when ther
 भाष्यार्थवु:-हिंदिन अध्यायांत्य श्लोकदल्लि 'मां” ऎंब शब्ददिंद प्रस्तुतवाद भगवंतनाद तन्न उपासनवे सर्वश्रेष्टवादुदरिंद तन्न याथा त्मस्वरूपवन्नु हेळलुपक्रमिसि, ऎंतह ज्ञानदिंद तन्नन्नु यथार्थवागि तिळियबहुदो, अंतह ज्ञानवन्नुपदेशिसुवॆनु, सावधानदिंद केळु ऎंदु श्री भगवानुवाच- श्री कृष्ण भगर्वारवरु हेळुत्तारॆ. मॊदलु मयि आसक्त मना8 ऎंबुदक्कॆ भाष्यवन्नु बरॆयुत्तारॆ. नन्नल्लि आ ऎंदरॆ, आभिमुख्यन - अभिमुख्यवागिरुवदर मूलक, सक्त मनाः – नन्नल्ले संबद्धवाद मनस्सुळ्ळव नाद, ऎंदरॆ, मत्रियत्यातिरेकेण – ननगॆ तुंबा प्रियनागिरुवदर आधिक दिंदलू, मरूपेण - नन्न स्वरूपदिंदलू, गुणै - नन्न कल्याण गुणगळिंदलू, चे तेन नन्न दिव्य चेष्टितगळिंदलू, मत्तु मद्विभूत्या - चे तेन-नन्न नन्न नियाम्य वर्गदि॰दलू, इदरिंद ई लोकद नियाम वर्ग मात्रवे हेळ ल्पडलिल्लवु, ईतनु मुंदॆ अनुभविसुव नित्यविभूतियाद परमपददल्लिरुव नित्य मुक्तादि परिजनादिगळू सूचितवु ; एकॆंदरॆ अल्लीग विश्लेषक्कॆ कारणविल्लवु. विश्लेषेसति मनस्सिगॆ विच्छेद उंटागलागि, तम्मणादेव विशीरमाण स्वभा वतया - ऒडनॆये तानु नष्टनादॆनॆंदु तिळिदुकॊळ्ळुव स्वभाववुळ्ळवनादुद रिंद, अंतह दुस्थितियल्लि तनगॆ एनॊंदु माडलु उत्साहशून्यनागि तनगॆ तुंबा दुर्गति प्राप्तवादहागॆ भाविसुवनॆंब भाववु ; मयि सुगाढं बद्द मना-नन्नल्ले तुंबा स्थिरवागि बंधिसल्पट्ट मनस्सन्नुळ्ळवनागि ; प्रियोहि
 
 ज्ञानिनोऽत्यं अहं (गी. ७. १९) ऎंदु मुंदॆ हेळुव हागॆ, आतनु नाने परम प्रियनु ऎंदु भाविसुवनु, नन्न स्वरूपवन्ने चिंतिसुवनु, नन्न कल्याणगुणगळन्ने कॊंडाडुवनु, नन्न दिव्य चेष्टितगळन्नु केळि संतोषिसु वनु, नन्न नियाम्य वर्गवन्नु कंडु आश्चर्य पडुवनु, हीगॆ मनस्सु यावा गलू इवुगळॊंदिगेनॆ सक्तवागिरुवदु, इदक्केनादरू च्युतियुंटादरॆ तानु आगले नष्टनादवनॆंदु भाविसुवनु; श्रीमदाळ्ळाररु इंतह भोगविल्लदिरुव दिवसवु, पट्टनि नाळे-ऎंदरॆ ऊटविल्लद दिवसवे ऎंदु हेळिकॊंडिरुत्तारॆ; हीगॆ आतन मनस्सु नन्नल्लि यावागलू बंदिसल्पट्टिरुत्तदॆंब भाववु मदाश्रयः- नन्नने आश्रयवागिवुळ्ळवनागि ऎंदरॆ, तथा स्वयंच-हागॆये तानू सह, मया विना विशीरमाणतया-नानु इल्लदिद्दरॆ नष्टवागिहोगुवुदरि॰द, मदाश्रयवॆंदरॆ, मदेकाधार-नन्नॊब्बनन्ने आधारवागि उळ्ळवनागि, मदा श्रयः ऎंबुदक्कॆ मदेकाधार ऎंदु मूलदल्लिल्लद एकशब्द प्रयोगद मूलक अवधारणार्थवु हेगॆ ऎंदरॆ अब्बकः नीरन्नु सेविसुवनु ऎंदरॆ नीरन्नु मात्रवे सेविसुववनु, इतराहारविल्लदवनॆंदु हेगॆ अर्थहेळबेको हागॆंदु भाविसतक्कद्दु; इदरिंद मदाश्रयः ऎंबुदरिंद आतननुभववे मुख्यवाद आश्रयवागिवुळ्ळवनॆंब भाववु तोरिबरुत्तदॆ; मद्योग-नन्नन्नु कुरितु उपासनॆ यन्नु, युंर्ज-ऎंदरॆ योक्तुं प्रवृत्त-अदक्कॆ उपकारकगळाद भजनीय विषयतत्वज्ञानदल्लि प्रवर्तिसिदवनागि, योगविषयभूतं मां-आ उपासनॆगॆ विषयभूतनाद ऎंदरॆ उपास्यनाद नन्नन्नु, असंशयं ऎंदरॆ निस्संशयं- याव संदेहवू इल्लदिरोण हेगो हागॆ, विशेषणविद्दरल्लवॆ संशयवू, तन्नि वृत्तियू; समग्र' ऎंदरॆ सकलं-संपूर्णवागि, यथाज्ञासि ऎंदरॆ, येन ज्ञानेनोक्तन ज्ञास्यसि-याव मुंदॆ हेळल्पडुव ज्ञानदिंद तिळियु यो, तज्ञानं-अंतह ज्ञानवन्नु, ज्ञासि ऎंब क्रियापदद मूलक उपदेशदिंदुंटागुव ज्ञानवु द्योतितवादुदरिंद, येन ज्ञानेन ऎंब व्याख्यानवु, तत् ऎंबुदु यत् ऎंबुदन्न पेक्षिसुत्तदॆ, आदुदरिंद तत् ऎंदरॆ तज्ञानं ऎंदु अर्थमाडि, येन ज्ञानेन ऎंबुदु यथा ऎंबुदरर्थवॆंदु व्यक्त पडिसिरुत्तारॆ ; अवहित मना-सावधानचित्तवुळ्ळवनागि, शृणु-उपदेशिसु वॆनु केळु, भाष्यदल्लि मयासक्त मनाळि ऎंबल्लिरुव अच्छब्द विवरणॆयल्लि मत्सरूपेण गुणैश्च चेष्टितेन विभूत्या ऎंब प्रयोगविरुवुदरिंद, इवॆ ल्लवू हेळल्पडुत्तदॆंबुदू, इवुगळिंद तानु कूडिदवने विना निर्विशेषनल्लवॆंब भाववू बोधितवु; एकॆंदरॆ स्वरूप रूपगुण विभवगळिंद आतनु सर्वदा विशिष्ट नागिये इरुत्तानॆये विना विश्लेषॆ ऎंबुदु आतनिगॆ ऎंदिगू इल्लवॆंब भाववन्नु तम्म भाष्यदिंद प्रदर्शिसिरुत्तारॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the Supreme Person 2) concealment of that 'Bhagavath swaroopa' by Prakriti, 3) sharanaagathi or abject surrender to Him for erasing it 4) Four types of Upaasakas (devotees) and 5) man of knowledge - his superiority to others.
 </details>
 </details>
 
@@ -224,6 +241,20 @@ The teachings which are to be heard by Arjuna now are not taught anywhere else i
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मां ऎंबु दक्कॆ योगविषयभूतं मां ऎंदु व्याख्यान माडिरुवुदरिंद नन्नन्नु उपासनॆ माडुवदक्कॆ मुंचितवागि उपास्यनाद नन्न विषयद स्वरूपादिगळ न्नॆल्ला तत्वतः तिळियतक्कवु उंटु ऎंदु तोरिबरुत्तदॆ. यथा ज्ञाति ऎंदु मुंदॆ इरुवदरिंद इदु व्यक्तवु. यथाज्ञासि ऎंदु हेळिरुवुदरिंद समग्र वागिये ई गीताशास्त्र मात्रदिंदले परब्रह्मविषयिकवाद सकल ज्ञानवन्नू हॊंदबहुदॆंब आशयवु तोरिबरुत्तदॆ. इदु मुंदिन श्लोकदल्लि कंठोक्तवु. इदरिंदले श्रीकृष्ण भगवानरे परब्रह्मवु. ईतनिगिंतलू मेलागि निर्गुण ब्रह्मनॊब्बनिद्दानॆंब वादवु इल्लि कॊडुवदिल्लवु. समग्र॰ ऎंब क्रियाविशेषण बेरॆ इरुवदरिंद परब्रह्मस्वरूपादिगळॆल्ला संपूर्णवागि इल्लिये तानु उपदे शिसुवदागि प्रतिज्ञावाक्यवु. सर्व प्रकार विशिष्टत्ववन्नू उपपादिसि हेळुवहागॆ प्रतिज्ञॆयु. इल्लि यथाज्ञासि ऎंबुदरल्लि परमात्मन यथार्थ स्वरूपादिगळ ज्ञानवु हेळल्पट्टिते विना ई शोतृविन योगतान गुण ज्ञानवु विवक्षितवल्लवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+With the mind attached to Me on account of its being turned towards Me, that is, with the mind very firmly bound to Me on account of (its) being of such a nature as to break, as a result of My being the object of exceeding love, even at the very moment when there 18 separation from My essential nature, qualities, action and glory. having Me for support, that is, on account of his self being of such a nature as, without Me, to break (and thus) having Me for support, depending solely on Me practising My yoga, that is, being engaged in yoga-how you will come to know, that is, by such knowledge as is (to be) taught how you will come to know Me, who am become the object of yoga, without any doubts, having no doubts at all, and fully, in entirety-listen to that knowledge with an attentive mind
+
+**Notes:**  
+329. There seem to be two readings for the original of what has been translated as nature- svabhava' and' svarupa'.  
+330 Vyana 18 taken to be differentiating knowledge, that is, knowledge of the characteristics which differentiate the Lord from all other things what- soever. It is not nedadhyasana or steady meditation which in Advasta is sub- ordinate to the saving knowledge of oneness between the self and the Absolute Sri Sankars glosses vynana as ' knowledge combined with one's own experience'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Listen intently to My words that impart knowledge about Me without an iota of doubt and in its entirety: You are so deeply engaged with Me and bound to Me with the sole object of Yogic contemplation that the entire structure disintegrates the moment it is out of tune with My nature, attributes, deeds and glories - devoid of Me, yourself dependent on Me will break asunder (1).
 </details>
 </details>
 </details>

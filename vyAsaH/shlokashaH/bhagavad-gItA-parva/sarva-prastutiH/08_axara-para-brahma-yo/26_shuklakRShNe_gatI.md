@@ -70,6 +70,16 @@ By the other, he returns again.
 
 भाष्यार्थवु:- श्री कृष्ण भगर्वारवरु तावु हेळिद अभिप्रायवु श्रुति प्र मैयुळ्ळदॆंदु उपदेशिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+26. Indeed, these two paths, the bright and the dark, for the world (of departing selves), are deemed to be eternal. By the one, one attains the state of not returning by the other, one comes back again
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (8.26):** These two paths of the world, archira- adhi (light) and dhumaadhi (smoke) are eternal. Going by the former one reaches a plane of no return, but by the other one returns.
+</details>
 </details>
 
 शुक्ला गतिर् अर्चिर्-आदिका, कृष्णा च धूमादिका।  
@@ -148,6 +158,27 @@ Sloka
 शुक्ल कृष्णग - (द्विवचनवु शुक्ल कृष्ण मार्गगळु ज्ञानि नां - ज्ञानिगळिगू तत्समानराद पंचाग्नि विद्यानिष्करिगू, पंचाग्नि विद्यॆयु परब्रह्मप्रापकवाद ब्रह्मविद्यॆयल्ले ऒंदाद प्रयुक्त जिज्ञासुवन्नु प्रत्येकिसि इल्लि हेळलिल्लवु. मत्तु विविधानां पुण्यकरणां - यज्ञ, दान, तपस्सु ग ळन्नु माडुव मत्तु नाना विधगळाद मनोरथगळिगागि नन्नन्नु आश्रयिसिरुव ऐश्वर्यार्थिगळिगू सह, श्रुत् - श्रुतियल्लि शाश्वते - यथार्थवाद, स्थिरवाद, मते - अभिप्रायवागिदॆ. इल्लि शाश्वत शब्दवु वेदवु तन्निंद बंद शास्त्रवादु दरिंद यथात्मद मूलक वेदानादित्या पौरेषेयत्यादिगळन्नु बोधिसुव ध्वन्यर्थवू सूचितवु. इदक्कॆ प्रमाणवु. “योब्रह्माण॰ विदधातिपूं यो वै वेदांश्च प्रहिति तम्म ” ऎंबुदु, श्रुतियल्लि ऎल्लि हागॆ ऎरडु गतिगळु सुकृतिगळिगॆ हेळिरुत्तदॆ ऎंदरॆ उदाहरिसुत्तारॆ. “तद इत्थं विदुः ” ऎंब ई छांदोग्य वाक्यद अर्थक्कॆ ९८४-५ नॆय पुटवन्नु परांबरिसि ; मत्तु (२) अथ - अनंतरदल्लि ऎंदरॆ ज्ञानिगू पंचाग्नि विद्यानिष्ठनिगू अर्चिरादिगतियु ऎंदु हेळिदनंतर, ये - ऐश्वकामिगळाद पुरुषरु ग्रामॆ - ग्रामदल्ले इरुववरागि, अरण्यक्कॆ होगुव अवश्यकतॆ इवरिगिल्लवॆंब भाववु. इष्टं - यागादियन्नू, दत्तं .. कॊळ, कॆरॆ, कट्टॆगळन्नु कट्टिसुवदन्नु, द॰ - दान वन्नू, इति - ऎंब ऎंदरॆ इवुगळिगॆ सजातीयवादवुगळन्नु, उपासते - उपासनादि तपस्सन्नू, अनुष्ठिसुवरो, ते अवरु, धूमं अभिसंम्भवन्ति धूमादि मार्गवन्नु हॊंदुवरु. अवरु स्वर्गादि भोगगळन्ननुभविसि, अदु मुगिदनंतर ई लोकदल्ले जन्मवॆत्तलु हिंतिरुगि बरुवरु ऎंदु हेळि, अवरु भूमिगॆ बरुव प्रकारवू सह हेळल्पट्टिरुत्तदॆ. मूलदल्लिरुव हि शब्दवु श्रुति प्रसिद्धियन्नु प्रदर्शिसुत्तदॆ. इल्लि हेळिद ऎरडु गतिगळु यारिगॆ ऎंदरॆ श्री यति वररु व्यक्तपडिसि, “ज्ञानिनां विविधानां पुण्यकरणां” ऎंदु हेळिदरु. ई पुण्य कर्मगळन्नु श्रुतियु रमणीय चरणाः - ऒळ्ळॆ कर्मगळन्नु माडुव रॆंदु हेळि अवरिगॆ ई धूमादि मार्गवॆंदु हेळितु. इल्लि शाश्वते ऎंब पददिंद वैदिक प्रमाण्यवु बोधितवु, हीगॆ व्यक्तवागिद्दरू, कॆलवरु अदैतवादवन्नु
 
 (१) छां, ५. १०. १ (२) छां. ५, १०.३.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The bright path is that described by epithets beginning with light And the dark path is that described by epithets beginning with smoke By the bright path, one attains the state of not returning But by the dark path, one comes back again 09 In the Vedas, these two
+
+paths, the bright and the dark, are deemed eternal in relation to the men of wisdom as well as to various kinds of doers of good deeds as may be made out from the texts, "Those who know it (s.e., the indi- vidual self) thus and those who worship in the forest Tapas (or the Brahman) with faith, they go to (the deity ruling over) light" (Ch. Up 101), and "Then, those who, remaining in the village, perform Vedic and secular works of a meritorious nature and the giving of gifts, they go to (the deity prosiding over) smoke" (Ibid. V 10.3)
+
+**Notes:**  
+410 The therefore' refers back to the knowledge of the paths Hence it is out of place here to enjoin regular yoga yoga' here relates only to mere So' 'gana' or meditation And that meditation has to be of the form of reflection on the path under reference (TC)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Time denotes a path being ruled by various deities who preside over time slots.
+
+The Lord declares to Arjuna the nature of paths-path of bright light (in the form of fire, the day, bright fortnight, northern travel of the sun); when a Yogin travels along this path he will never return.
+
+But the one who goes by the dark path (dark night/ dakshinaayana) returns to this world.
+
+(Ch. Upanishad classifies : those who do tapas in the forest go to the light and those performing Vedic acts/giving alms pass to the smoke (23 - 26).
 </details>
 </details>
 </details>

@@ -83,6 +83,22 @@ Abandoning the elements like earth etc., It can exist outside the body. It can e
 
 होगदॆ, मुंदॆ अमानवन इन्नू इतर आतिवाहिकरू ईतनन्नु करॆदु कॊंडु होगलु दिव्य अप्राकृत शरीरवु उंटागुत्तदॆ. अ नंतर ई मुक्त नादवनिगॆ प्राकृत देहवु तॊलगुवदरिंद ई विषयवन्नु तिळिसुवदक्कागि प्रकृति स॰ब॰धवु तॊलगितु ऎंदु भूतानां बहिर्वत्रते ऎंदु हेळल्पट्टितु. तेषा मश्च वर्ततेआ पंच भूतगळ ऒळगू इरुत्तदॆ, हिंदॆ हेळिदुद इदु विरुद्द वागलिल्लवो, अवुगळॊळगू इद्दानॆंबुदर अभिप्रायवेनॆंदरॆ, अवुग ळिंदुंटागुव उपभोगगळन्नू पडॆयलु ईतनिगॆ सङ्गमूलकवागिये सापुर उंटॆंब भाववॆंदु तिळिसुवदक्कागि मुंदॆ श्रुतियन्नु उदाहरिसु तारॆ-“जक्ष र्डरममाण” इत्यादि, इदरर्थक्कॆ हिंदॆये १७३८ नॆय पुटवन्नु नोडि, इत्यादि श्रुतिसिद्द - इवे मॊदलाद श्रुति सिद्धगळाद, स्वच्छंद वृत्तियु - सत्य सङ्कल्पनाद तन्न सङ्कनुगुणनाद प्रवृत्तिगळल्लि, तेषां अनश्च वरते ऎंदु अन्वयवु. इल्लि आदि शब्ददिंद सूचिसल्पट्ट इतर श्रुति वाक्यगळु यावुवॆंदरॆ-(१) “सयदि पितृलोक कामो भवति” (२) “तस्य सष लोकेषु कामचारोभवति” (छां. ७.२५.२) (३) “इमां लोर्का कामा कामरूपनुसंचर्र” (तै. भैगु १०. अनु ५). ई श्रुतिगळु मुक्तनु सत्य सनादुदरिंद, सल्प मात्रदिंदले शरीर परिग्रहवू, लोकसंचारवू उंटॆंदु तिळिसुत्तवॆ. सस्वराद्भवति ऎंदरॆ ई जीवात्मनु कवश्यनल्लदिरुव अवस्थॆयन्नु हॊंतवनादुदरिंद, इवॆल्ला सल्प मात्रदिंदले साध्यवॆंब भाववु. सत्य सनादुदरिंद “सल देव” ऎंदु हिंदॆये उदाहरिसिरुव शारीरक सूत्रानुगुणवागि सल्प दिंदले उपभोगवुंटु. अथवा “एकधाभवति प्रधाभवति” ऎंब श्रुत्य नुगुणवागि शरीरवन्नु हॊंदि, कवश्यनल्लदुदरिंद उपभोगगळन्नु हॊंद बहुदु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15.
+
+Within and without (all) embodiments, unmoving and also moving, it is not distinctly knowable on account of its subtlety It stands far away and (18) also very near
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** It exists outside and inside all beings both animate and inanimate because of It being subtle no one can conprehend It; although far, far away It is also very
+
+gunas
+
+like Sattva/Tamas/Rajas, yet can experience Sattva Chandogya Up. (8.12.3) says "It is laughing, playing, enjoying with partners or with vehicles" that is, it can exist within 'during spontaneous works' and can exist outside giving up pancha bhootas like earth etc. By nature immobile, it moves when it has a body. It cannot be grasped as it is too 'subtle. Although it is within the body,
+</details>
 </details>
 
 **अचरं चरम् एव च** --  
@@ -143,6 +159,18 @@ It is so subtle that none can comprehend It. Although existing in a body, this p
 
 तत्त्ववु, अस्मिगॆ क्षेत्र - ई मनुष्यन देहदल्लि, वरमान मपि - इद्दरू कूड, अतिसूक्ष्म त्यात् , अदर स्वरूपवु अणुवागि अति सूक्ष्मवादुदरि॰द, देहात्मथन - देहक्किंत बेरॆयागि, संसारिभिः-संसारदल्ले मग्नरागिरु ववरिंद, मोक्षार्थिगळल्लद बुभुक्षुगळि॰द, अविज्ञॆयं - तिळियतक्कद्दल्लवु; संसारिभिः - ऎंदु प्रयोगिसिरुवदरिंद, योगाभ्यासनिरतरिगू, शास्त्रज्ञरिगू विजेयवे ऎंब भाववु सूचितवु. कॆलवु सूक्ष्म वस्तुगळन्नु चॆन्नागि विवेकिसि नोडिदरॆ व्यक्तवागुत्तवॆ ; अथवा भूतकन्नडि मॊदलादवुगळि॰दलू तिळिय बहुदु, ई आत्मनु हागल्लदॆ शास्त्रद बॆळकिनिंदले वेद्यनादुदरिंद अतिसूक्ष तया ऎंब प्रयोगवू, मत्तु अविज्ञॆयं ऎंबल्लि वि ऎंब उपसर्ग प्रयो गवू सह. विशेषिसि तिळियलु साधारणवागि साध्यवे इल्लवॆंदु हेळल्पट्टितु. इल्लि देहात्मथन - ऎंब प्रयोगवु एतक्कॆ॰दरॆ ? देहेन्सिय मनः प्राणधीशनन्य साधनः” ऎंबल्लि हेळिरुव हागॆ, जीवनु देहवू अल्लवु, इंद्रियगळू अल्लवु, मनस्सु अल्लवु, प्राणवू अल्लवु, बुद्धियू अल्लवु. इवॆल्लक्किंतलू बेरॆयादुदरिंद देहात्मथन ऎंदु हेळल्पट्टितु. देहवन्नु हेळिदुदु इंद्रिय मनःप्राणदिगळगू उपलक्षणवु ऎंदु उप देशिसल्पट्टितु. मूलदल्लि सुम्मने अविजेयं ऎंदु हेळल्पट्टितु, यारिंद ऎंदु हेळलिल्लवु. शास्त्रज्ञान तत्त्वज्ञान शून्यरागिरुव संसारिग ळिंद अविज्ञॆयं; इन्नु यारिगॆ इदु जेयं ऎंदरॆ मोक्षार्थियागि शास्त्र ज्ञान मूलक अथवा उपदेश मूलक तम्म ज्ञानविरुववरिगॆ ऎंबुदु व्यक्तवु ; ई अभिप्रायवे मुंदॆ उपपादिसल्पडुत्तदॆ इदु तन्न हृदयदल्ले इद्दरू आचा रूपासन, अमानित्यादि गुणगळु आवश्यकवॆंदु हेळल्पट्ट ज्ञानिगादरो ई आत्मतत्ववु हत्तिरवॆंदू, इतररिगादरो दूरवादुदॆंदू, हेळुत्तारॆ- इल्लि अविज्ञॆयम्' ऎंदु हेळिदुदु, अहं अहं ऎंदु तोरुव विषयवु इल्लि मुख्य वल्लवु, इदु अनेकरिगॆ तोरबहुदु; तानु देहक्किंतलू बेरॆ ऎंबुदु, स्वभा वतः सत्वज्ञनु सत्यसङ्कल्पनु, हीगॆ परिशुद्ध स्वरूपनॆंबुदु इदीग अनेकरिगॆ अविधेयवु ; यारिगॆ ऎंदरॆ संसारिगळिगॆ ऎंदु हेळल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Leaving the elements, like the earth and others, it (1 e, the self) remains outside (them), have no body It also remains within them while engaged in activities undertaken in fulfilment of its own own desires and (that there are such activities 18) established in scriptural passages like the following Eating, playing and enjoying either in the company of women or with vehicles" (Ch Up VIII 12 3) 668 It 18 unmoving and also moving, that is, it 18 by nature unmoving, but while in the state of being embodied, it is moving On account of (its) subtlety it is not distinctly knowable This principle of the self which 18 thus possessed of all powers and is omniscient, is not distinctly knowable, because (f its extreme subtlety, as different from the body, although it remains within the body, by those in samsara 669 It stands far away and is also near To men, who do not have freedom from arrogance and the other qualities mentioned above, and whose qualities are the opposite of these, it is very far away, even though it remains in one's own body Similarly, to those having freedom from arrogance and such other qualities, that same (self) is very near
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+(18)
+
+Thus the Kshetra (field of activity, the body), knowledge and the object of knowledge have been briefly described by Me. On knowing this, My devotee becomes fit to attain My state of being.
+</details>
 </details>
 
 **दूरस्थं चान्तिके च तत्;**  
@@ -175,6 +203,11 @@ It is far away and yet It is very near - though present in one's own body, It is
 गुणगळु इल्लदिरुवदु मात्रवे अल्लदॆ, इन्नू
 
 व्यत्यस्तगुणगळुळ्ळ, पुंसां - मनुष्यरिगॆ, स्वदेहे वमान : प्रतिदूरस्थं - तम्म देहदल्ले इद्दरू कूड बहुदूरदल्लिद्दुदॆंदु भाविसतक्कद्दागिरुत्तदॆ ; तथा - हागॆये, अमा नित्यादिगुणो पेतानां - अमानित्यदि गुणगळुळ्ळवरिगॆ, तदेव - आ आत्मवे अनिके वर्तते - समीपवर्तियागिरुत्तदॆ. दूरस्थं, अनिकेच प्रयोगगळु लाक्षणिकार्थवुळ्ळवॆंदु भाविसतक्कद्दु, अमानित्वादि गुणगळुळ्ळव निगॆ ई जेयवु ऎंदरॆ परिशुद्धवाद आत्मतत्त्ववु सुग्रहवु ; अवु इल्लदवनिगॆ इदु दुग्र्रह ऎंबुदु अभिप्रायवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+those who are caught up in samsaara cannot grasp it. Thought it is within one's body it is very distant but very near too; far away to those devoid of modesty and other virtues but the same self is very near to those with modesty (15).
 </details>
 </details>
 </details>

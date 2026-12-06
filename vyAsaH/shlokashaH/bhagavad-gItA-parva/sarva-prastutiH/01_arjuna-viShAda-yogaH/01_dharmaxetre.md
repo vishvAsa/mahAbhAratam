@@ -119,6 +119,22 @@ Sanjaya says – दृष्ट्वा तु - ‘tu’ – the moment he sa
 
 ई अभिप्रायगळन्ने तुंबा विस्तरिसि पुरंजनोपाख्यानवॆंब हॆसरिनिंद ई व्यास महरिये श्रीमद्भागवतदल्लि उपपादिसिरुत्तारॆ. श्री निगमांत देशिक रवरु “सल्प सूय्योदय” वॆंब उत्कृष्ट ग्रंथदल्लि ई विवेकनिगू काम अहंकार ममकारगळिगू परस्पर कलहवन्नु वर्णिसि, विवेकनिगॆ उंटाद जय वन्नू प्रकटिसिरुत्तारॆ. इदक्कॆ संजयरु उत्तरवन्नु १८नॆय अध्यायद कॊनॆयल्लिरुव “यत्र योगेश्वरः कृष्ण यत्र पारॊ धनुद्धरः,” “याव कडॆयल्लि श्री कृष्णनि द्दानो मत्तु याव कडॆयल्लि अर्जुननु धनुर्धारियागिद्दानो, आ कडॆगेनॆ विज यवु' ऎंदु हेळिरुत्तारॆ. आदरू आ वाक्यदल्लि धृतराष्ट्रनिगॆ नंबिकॆयुंटागुवद क्कागि मिक्क नडॆद संगतिगळन्नॆल्ला तिळिसि कडॆगॆ साक्षात्ताद उत्तरवन्नु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+DHRTARASTRA SAID.
+
+1 My people and also the sons of Pandu, who had gathered together on the holy field of Kuruksetra with the wish to fight (among themselves)- what did they do, O Sanjaya?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (1.1):** Dhrutharaashtra said: Sanjaya gathered together on the sacred soil of Kurukshetra eager to what did my people and Paandavas do ?
+
+Duryodhana, studying himself first hand the force guarded by Bhishma, and that by Bheema, was distressed as he felt that their force was adequate enough to conquer his, and his own force as being indequate to conquer theirs and he informed the acharya thus.
+
+(1 - 11)
+</details>
 </details>
 </details>
 

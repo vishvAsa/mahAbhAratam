@@ -116,6 +116,20 @@ They maintain that the universe is 'without truth,' viz., they do not accept tha
 
 जगतेतत् - ई जगत्तु, असत्यं - ऎंदरॆ सत्यशब्द निर्दिष्ट ब्रह काव्य तया ब्रह्मात्मक मितिनाहु8 - सत्य शब्ददिंद श्रुतियल्लि निर्देशिसल्पट्टिरुव परब्रह्मन काव्यरूपवागिरुवदरिंद आ परब्रह्मनन्ने आत्मावागि उळ्ळदॆंदु आ असुर प्रकृतिगळु हेळुवदिल्लवु. श्रुतियल्लि “सदेव सोमॆदनग आसीत् सूक्ष्म चिदचिद्विशिष्ट, परब्रह्मने कारण रूपदल्लि सृष्टिगॆ मॊदलिद्दनु ऎंदु हेळिरु इदॆ. हागॆये सन्मूल सोम्मॆ माः” (छां. ६. ८. ६) ऎंबल्ल सच्छ सच्छब्ब निर्दिष्ट परब्रह्मने जगत्तिगॆ कारणभूतनॆंदु हेळिरुत्तदॆ. स्वरूव शोधक वाक्य वाद 'सत्यं ज्ञानमन॰ब्रह्म” (तै. आ. १. १.) ऎंबल्लू सत्य शब्दवु परमा त्मनन्नु बोधिसुत्तदॆ. इल्लि सत्य पदवु, निरुपाधिक सत्ता योगियु परब्रह्म वॆंदु हेळल्पडुत्तदॆ. मत्तु तस्य ह वा एतस्यब्रह्म नाम सत्य मिति तानि ह वा एतानि नक्षराणि सत् ति यवर इति तद्यदमृतम् अथय तन्मर मथयद्यं तेनोभे यच्छति तत्समान्य महरहर्ना एवं निर्ग॰ लोकमेति ।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 They say: "The universe is unreal, without any foundation and without the Lord What other thing, indeed, can be brought into existence without the mutual union (of the sexes)? for its cause"
+
+It has sexual desire
+
+(They say that the universe 18) unreal 18 That is, they do not say that this universe, by reason of its being the effect of the Brahman,
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** 8) female. What else other than this ?
+</details>
 </details>
 
 **अप्रतिष्ठं** तथा ब्रह्मणि प्रतिष्ठितम् इति न वदन्ति।  
@@ -172,6 +186,16 @@ That is as told in Vishnu Purana, ‘This Prithivi which is supported by the vir
 - स्वर्ग पाताळवे मॊदलाद लोकगळ, सदेवासुरमानुषा॰ – देवतॆगळु असु ररू मनुष्यरे मॊदलादवरुगळिंद सेरिद, मालां - समूहवन्नु, बिभ-
 
 सज्जन परेण ब्रह्मणा सश्वरेण मय्य तन्नि यमित विति च नवि दन्ति ; (२) “ अहं सत्वस्य प्रभवो मतस्सत्वं प्रवरते” इतिह्युक्तम् भरिसुत्तदॆ. इल्लि हॆगलु पल्लक्कियन्नु हॊरुत्तदॆ ऎंदू हेळुवरु. भूमियु ऎल्ल वन्नू धरिसुत्तदॆ ऎंब हेळिकॆयु, आदिशेषरूप शरीरक भगर्वा ऎल्लवन्नु धरिसु तानॆंब भाववु. हीगॆ अर्थ माडदिद्दरॆ आधुनिक ज्योतिश्यास्त्राभिप्रायक्कॆ विरुद्ध वादुदागुत्तदॆ'' इति - ऎंबदागि महर्षिय उक्तियु इदॆ. जगत्तन्नु अवरुगळु अनीश्वरवॆंदु हेळलु कारणवेनॆंदरॆ जगत्तिगॆ ऒंदुकारण उंटॆंदुहेळिदरॆ अदक्कॊंदु कारणवन्नु हेळबेकागुत्तदॆ. अनंतर आ कारणक्कॆ इन्नॊंदु कारण हीगॆये हेळबेकागि बंदु, अनवस्था दोषवु प्राप्तवागुवदरिंद ई जगत्तु अनीश्वर वॆंबुदु अवर अभिप्रायवु. अदु ई श्लोकदल्लि हेळल्पट्टिरुत्तदॆ. “धरा धरिता यदि कश्चि द न स्या परस्तस्य परस, तोन्ः । एवं हि तेषा मनव स्थिति साततो हि भा भुव एव शक्ति” ऎंबदागि, इल्लि कापिल, जैन, बौद्ध चार्वाकादि अभिप्रायगळु सरियल्लवॆंब भाववु सूचितवु. इल्लि सत्य शब्द निर्दिष्ट ब्रह्म ऎंदु एकॆ व्याख्यानवॆंदरॆ उपनिषत्तुगळल्लि सत्य शब्दवु; परब्रह्म वाचकवु. इदक्कॆ उदाहरणॆयागि “सत्यं ज्ञानमनंतं ब्रह्म” (तै. आनंद. १. १) स्वरूप स्वभावगळ विकारवुळ्ळ अचेतनक्किंतलू स्वभाव विकारवुळ्ळ चेतननगिंतलू विलक्षणनागि विकार शून्यनागि, निरुपाधिक सत्ता योगियाद परब्रह्मनॆंब आर्थवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+who is denotable by the word 'reality' (satya),77 has the Brahman for its Self (They say) that it is without any foundation.788 That 18, they do not say that it has the Brahman for its foundation The earth, indeed, which is supported by the Brahman as Ananta, bears all the worlds Accordingly, it has been declared "This earth, supported on the head by that great serpent (Ananta), bears the garland of worlds with the gods and men thereun" ( P II 5 27) (They say) that it 18 without the Lord That is, they do not say that this (universe) is ruled by Mo, who am the Lord of all and the Supreme Brahman and who will the truth It has already been stated "I am the source of everything everything proceeds from Me" (X 8)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Asathyam' connotes a world which is 'abrahmaathmaka' meaning that they do not accept Brahman for its foundation - this is what saankhyas, Bouddhas, Chaarvaakas, etc say and believe.
 </details>
 </details>
 
@@ -262,6 +286,26 @@ Sloka
 
 एकॆंदरॆ असत्यं ऎंबुदरिंदले ई अभिप्रायवु उंटागुत्तदॆ. आदुदरिंद सश्वरन स्वत्तागि, अथवा आतन शरीरवागि आतनिंद मात्रवे नियमिसलु योग्य वॆंदु ईश्वर शब्दार्थवागि भाविसि, अनीश्वरवॆंदरॆ अदिल्लदुदु ऎंदु व्याख्यानमाडि रुत्तारॆ. विष्णवतारियाद श्री कृष्ण भगर्वारवरु ईग उपदेशिसुव संद र्भदल्लि आसुर प्रकृतिगळु जगत्तिगॆ नानु ईश्वरनल्लवॆंदु हेळुवरु ऎंबर्थवु बोधितवागुवदरिंद ब्रह्म रुद्रेंद्रादिगळु ईश्वररॆंदु हेळुव वादवू सह अनीश्वरं ऎंब पददल्ले अंतर्गतवु. अनीश्वर ऎंदु हेळुव संदर्भदल्लि, लोकदल्लि अनेक नियमनगळिगॆ अनेकाधिकारिगळिरुवदरिंद, ऒब्ब ईश्वरनु ऎंता द्दॆंब भावदिंद जगत्तु अनीश्वरवॆंदू हेळबहुदु, आदुदरिंद हागॆये सत्य नियमनत्ववु उंटॆंदु श्रीकृष्ण भगर्वारवरु हिंदॆये उपदेशिसिरुत्तारादुद रिंद ई आसुराभिप्रायवु परम विरुद्धवादुदॆंदु तोरिसुवदक्कागि “अहं सत्व स्म प्रभव' ऎंब प्रमाणवन्नु उदाहरिसिदरु. कर्ताशास्त्रार्थवात् * ऎंदारंभिसि परात्तु तच्चु तेः ऎंदु हेळिद ब्रह्मसूत्रगळिंदलू व्यक्तवु. हीगॆ पूर्वार्धदिंद हेळल्पट्ट असुराभिप्रायवेनॆंदरॆ ई जगत्तिगॆ ऒब्ब सृष्टि करावागि, आतनिंद व्याप्तवागि, आतनिगधीनगळाद सत्ता स्थिति नियमनादिगळन्नु हॊंदिदॆ ऎंदु हेळुवदिल्लवु ऎंबुदु. हागादरॆ आ आसुर स्वभाववुळ्ळवरु जग तन्नु कुरितु हेळुवदेनु ऎंदरॆ उत्तरार्धदिंद तिळिसल्पडुत्तदॆ. वदनि च एवं - अवरु हेळुवदादरो मुंदॆ तिळिसुवहागॆ ऎंदु भाविसतक्कद्दु; अपर स्पर संभूतं किमन्यत् ऎंदरॆ योषित्पुरुषयोः - स्त्रीपुरुषरिब्बर, पर स्पर संबंधेन - परस्पर सेरुवदरिंद, जातमिदं मनुष्य पश्चादिकं उप लभ्यते - उत्पन्नवादुदागि मनुष्य पशु मॊदलादवुगळन्नुळ्ळद्दागि तोरि बरु इदॆ. अनेवं भूतं - हीगल्लदुदु, किमन्यदुपलभ्यते - इन्नु यावुदु तोरिबरुत्तदे ? ऎंदरॆ किंचिदपि नोप लभ्यते इत्यर्थ8 - हागल्लदॆ बेरे इन्नु यावुदू कूड तोरिबरुवदिल्लवु ऎंबुदु तात्पर्यवु, किमन्यत् ऎंबु दक्कॆ आसुर भावक्कॆ इष्टे सालदे ? इन्नु बेरॆ बेकॆ ऎंदु कॆलवरु अर्थमाडिरु त्तारॆ. इदु असारवाद अर्थवु; मुंदिन कामहेतुकव ऎंबुदक्कू इदक्कू आग सरिहोगुवदिल्लवु. आतः - आ कारणदिंद, ऎंदरॆ हीगॆ जगत्तु, अन्वय अथवा व्यतिरेक रूपदल्लि नोडिदरू मिथुनदिंद उत्पत्तियुळ्ळदादुदरिंद, सत्व मिदं - ई समस्त जगत्तू, काम हेतुकम् - स्त्री पुरुषरल्लिरुव अनुराग वन्ने कारणवागि उळ्ळदुदु ऎंदू हेळुत्तारॆ. स्त्री पुरुषव्यक्तिगळ संयोग विल्लदॆ उत्पत्ति इल्लवु. अंतह उत्पत्तिगॆ बेरॆ कारणविल्लवु, हीगॆ अन्वयरूप
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And they also say thus "What other thing can indeed be brought into existence without mutual union? "789 That is, men, beasts and other creatures are known to be born through the mutual union of the male and the female What else is known which is not of such a description? The meaning is that nothing at all (of this kind) is known Hence it is to be concluded that this universe in its entirety has sexual desire for its cause
+
+**Notes:**  
+787 Vide CA Up (VIII 3 4-5)  
+788 According to Sri Sankara, what is denied is that the universe rosta on the foundation of dharma and adharma  
+789 TC notices a reading akinchit' for kamanyat Sri Sankara renders the last question thus "What else can be the cause (of the universe other than lust)" Subba Rao explains that Sri Madhva's view is the reference here in to the philosophy that the world is not produced by things mutually related as cause and effect, that it is quite a different thing, boing neither real nor unreal, and that it is caused by kama in the sense that it has its roots in nescience which 18 the cause of kima  
+790 Sri Sankara reads ahulah' (enomies) for alubhah' here TC explains the inauspiciousness of these men as infecting with evil even those in contact with them 40%
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They do not accept that this world is 'controlled by Me", the Lord of of all, the Supreme Person.
+
+In 10.8 it was affirmed that 'I am the source of all
+
+creation and everything in the world moves because of Me'.
+</details>
 </details>
 
 वदन्ति चैवम् -- **अपरस्पर-सम्भूतं किम् अन्यत्** योषित्-पुरुषयोः परस्पर-सम्बन्धेन जातम् इदं मनुष्य-पश्वादिकम् उपलभ्यते।  
@@ -291,6 +335,13 @@ And they contend thus: 'What else can exist without mutual causation;' i.e., exc
 अनिर्वचनीय शब्दार्थवू इदे. आदुदरिंदले यथावय मनृत प्रायाः तथा सत्वं जगदिति प्राहुः ऎंबुदु अवर व्याख्यानवु. अदू कूड सरियल्लवु. नावुगळु हेगॆ अमृतप्रायरो तिळियदु. इदे गीतॆयल्ले २नॆय अध्यायदल्लि जीवात्मनु नित्यनॆंदू, अच्छेद्यनॆंदू हीगॆल्ला हेळिरुवाग, अनृत प्रायनु हेगो तिळियदु. बहुशः विकारवन्नु हॊंदुवदरमूलकवॆंदु अवर भावविरबहुदु. ई जगत्तु “विष्यभ्याहं मिदं कृतृ मेकांशेन स्थितो जगत ऎंदु हेळिरुवदरिंद परमात्मन विभूतियागि अदन्नु विषभ ऎंदु हेळिरुवदरिंदलू, प्रकृतिं पुरुषंचैव विध्यानदी उभावसि” (गी, १३. १९) ऎंदु इल्लिये हेळिरुवदरिंदले मिथ्यावादक्कू गीतोपदेशक्कू बहळ दूरवु. इदरिंद प्रकृति पुरुषर सम्मेळनविरुव ई जगत्तु स्कूल सूक्ष विकारगळन्नु हॊंदुत्तदे विना मिध्यॆयल्लवु.
 
 व्यतिरेकरूपदिंद नोडिदरू ऎंब अभिप्रायदिंद, अतः ऎंब प्रयोगवु. चार्वाकनिगॆ प्रत्यक्षवे प्रमाणवादुदरिंद अदन्नु व्यक्तवडिसुवदक्कागि, उप लभ्यते ऎंब प्रयोगवु. काम हेतुकवु ऎंदु कारणवन्नु हेळुवदरिं दलू प्रत्यक्षवे आ आसुर प्रकृतिगळे प्रमाणवे विना अन्यथा अल्लवॆंबुदु सूचि तवु. देव मनुष्यर अभिवृद्धियेनो स्त्रीपुरुष संयोगदिंद उंटागुवद रिंद, ईश्वरनॊब्बनिद्दानॆंदू आतन संकल्पक्कू ऒळगादुदॆंदू एकॆ हेळबेकॆं बुदु आसुर प्रकृतिगळाद चााकादिगळ वादवु. आदरॆ श्वेदजादिगळल्लि स्त्री पुं संयोगवु काणुवदिल्लवल्ला ऎंदरॆ हागॆये ऊहिसबहुदॆंबुदु उत्तरवाग बहुदु. आदरॆ अवरिगॆ अनुमानवू प्रमाणवल्लवु. स्थावरगळल्लादरो स्त्री पुं अवयवगळुंटॆंदु शास्त्रज्ञरु स्थापिसिरुत्तारॆ. इवॆल्ला वादवू आसुर प्रकृतिगळु शास्त्रगळन्नु दूरीकरिसि माडिद वादवादुदरिंद कुतर्करूपवादवु. शास्त्रवन्नु अंगीकरिसि तत्सापनरूपवादवु सत्तर्कवु. इदु दैवप्रकृतिगळ वादवु ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+"They believe that apart from the union of the male and female species serving as the cause of this world, nothing else exists or is seen.
+
+So the foundation of the world is sexual lust" (8).
 </details>
 </details>
 </details>

@@ -48,6 +48,15 @@ Desire, hatred, pleasure and pain, being the transformation of the Ksetra, are s
 
 [[६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+The great elements, the ahankara, the buddhi, the avyakta, the ten senses and the one, the five objects of the senses
+
+6 Desire, aversion, pleasure, pain thus, in brief, this ketra. which is a combination (of the elements) and which forms the support of the consciousness (or the intelligent self), has been described with us modifications
+
+The great elements, the ahankara, the buddhi, and the avyahla are subst. nces that produce the letra The great elements ire the
+</details>
 </details>
 
 यद्य् अप्य् इच्छा-द्वेष-सुख-दुःखान्य् आत्म-धर्म-भूतानि;  
@@ -68,6 +77,22 @@ Though desire, hatred, pleasure and pain are the alities of the self, yet they o
 
 तेषां क्षेत्र-विकारत्व-व्यपदेश औपचारिक इत्याशयेन परिहरति -- **तथापी**ति।  
 क्षेत्रासाधारण-कार्यत्वम् उपचार-निमित्तम् इति भावः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+earth, water, fire, air and the other of space. The ahankura 18 (here) the bhutadh 651
+
+The instrument of
+
+The buddhi is the (principle called) makat The avyakta 18 the prakrt: The ten senses and the one and the five objects of the senses are principles finding their support in the ketra. The car, skin, eye' tongue and nose are the five organs of perception speech, hands, feet, the organ of excretion and the organ of reproduc- tion are the five organs of action These (senses and organs of action) are ten. The organ of internal perception (ie, the manas) is one more The objects of the senses are five-sound, touch, form, taste and smell 652
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Also desire, hatred pleasure, distress and the aggregate ( combination) that constitutes the basis of consciousness the individual self ; thus is the kshetra with its evolutes (modifications) briefly stated.
+
+Although desire, hatred, pleasure and pain are the qualities of self, since they result from the relation of self with Kshetra they are known as 'kshetra vikaaraa' or transformation of Kshetra.
 </details>
 </details>
 
@@ -156,6 +181,16 @@ Sri Krsna will state that they are the attributes of the self; 'In the experienc
 
 एतत् सर्वम् अभिप्रेत्य भाषितं -- **तेषां पुरुष-धर्मत्वं** "पुरुषः सुखदुःखानां भोक्तृत्वे हेतुर् उच्यते" \[13।21\] इति वक्ष्यत इति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Desire, aversion, pleasure and pain, being the effects of the ksetra, are spoken of as the modifications of the hşetra Even though desire, aversion, pleasure and pain constitute attributes of the self, yet in regard to the self they result from its association with the Letra, they are thus the effects of the kşetra and hence are said to be the modifications of the setra He (Sri Krsna) will teach that they are the attributes of the purusa thus "In relation to the experience of pleasure and pain, the soul (puruga) is said to be the cause" (XIII 20)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+We shall see later on, that the Lord is stating that they are attributes of the self (13.20).
+</details>
 </details>
 
 **सङ्घातश् चेतनाधृतिः;**  
@@ -186,6 +221,24 @@ The combination of elements serves as the support (Adhrti) of the intelligent se
 अत्रोद्दिष्टार्थ-क्रम-वशाद् व्युत्क्रमेण व्याख्यातम्;  
 आधारत्वस्यात्र भोगायतनत्व-रूपत्वान् नाधेयत्व-रूप-शरीर-लक्षण-विरोध इत्य् अभिप्रेत्याह -- **सुखे**ति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As regards the combination (of elements) which forms the support of the consciousness,"
+
+653 the term 'adhrt', means 'support'. 651
+
+The combination of material elements has been produced as the support of the soul that experiences pleasure and pain and obtains (worldly) enjoyments and the bliss of final beatitude it is made of substances beginning from the (primordial) pakiti and ending with the earth, it forms the support for the senses, it is possessed of the modifications of desire, aversion, pleasure and pain, it consists of a compound of olomeuts, and it serves as the support for the experience of pleasure and pain by the intelligent self this is what is spoken of as the kṣetra This Letra has been described in brief, that is, succmetly with its modifications, that is, with its produced effects
+
+Now those qualities, which, among the produced efforts of the Asetra, are worthy of being acquired on account of their being the means for obtaining the knowledge of the self, are declare
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The elements talked about already (text 5) together form what is known as Adhaara (substratum or support) for the intelligent self.
+
+This substratum for the self accounts for experience of pleasure and pain, and worldly experiences and moksha (release) - this substratum is formed by substance 'commencing from the Prakriti and ending with the earth'.
+</details>
 </details>
 
 प्रकृत्य्-आदि-पृथिव्य्-अन्त-द्रव्यारब्धम् इन्द्रियाश्रय-भूतम्  
@@ -203,6 +256,21 @@ The combination of elements is formed by substances commencing from the Prakrti 
 
 **महाभूतानि** इत्यादेः सुग्रहत्वाय **महाभूतानि** इत्यादेस् "तत् क्षेत्रं यच् च यादृक् च" \[13।4\] इत्यादि-यद्वृत्त-पञ्चकार्थ-विषयतां दर्शयन् पिण्डितार्थम् आह -- **प्रकृत्यादी**ति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+651 The ahankura is of three kinds, raikarika, tajasa and bhutadi The first of these 18 sättika and gives rise to the sense organs The bhutud which is tamasa is the source of the tanmatras The tazasa which helps the other two varieties is rajasu  
+652 The chain of evolution of the material unvorst is thus set out in Sukhy and accopted by the Vedanta From the ayakta prakrts or pradhan which is matter in its primordial, unevolved form arise in order the mahat or buddh (or the great prinuple' in which matter may be regarded as being first made manifest), the ahankara (in which the tendency for individualisation may be regarded as first appearing), the tanmatras (or the subtle and rudimentary ele ments) characterised by sabda, sound, &, arsa, touch, rupa, colour rasa, taste and gandha, smell, the grosser elements of ikasa, the ether of space, rayu air, tejas, light and heat, ap, water, and prthei, the earth, the manas o mind the sonses of srotra, hearing, teak, touch, calous, sight, rasa, taste, and ghrung smoll, and the organs of speaking, seizing (and working), walking, oxerotion and reproduction All those are included in the Leetra  
+653 Sri Sankara construes celanadhrt as two distinct words, chelana (consciousness) and dhrts (fortitude) As this consciousness is a mere semblance of the one undifferentiated consciousness which is the man, it belongs to the province of the Avetra, the not solf  
+654. In the sense of being the basis for the enjoyment of pleasure and pain by the soul The formation, adhṛti, 18 justified in T C on the basis of Pang, 111 39, as derived from the root ädhr. Verso 7]  
+665. Atma-vinigraha' is taken by Sri Sankara as the regulation of the body and the senses.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Being the basis for the senses causing desire, hatred, joy and sorrow; they together form 'bhoota sangaatha' or an association of elements serving as the basis of experience of pleasure and pain by the individual self known as 'Kshetra'.
+</details>
 </details>
 
 **एतत् क्षेत्रं समासेन** सङ्क्षेपेण **सविकारं** सकार्यम् **उदाहृतम्**।
@@ -217,6 +285,13 @@ This Ksetra has been explained briefly with its modifications and effects.
 <details><summary>वेङ्कटनाथः</summary>
 
 **सविकार**-शब्देनेच्छादीनां क्षेत्र-परिणामत्व-शङ्का-व्युदासायाह -- **सकार्यम्** इति।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+This is the brief explanation of Kshetra's effects and modifications.
+
+Now turning to the effects of Kshetra serving as means for obtaining knowledge of self (6)
 </details>
 </details>
 </details>

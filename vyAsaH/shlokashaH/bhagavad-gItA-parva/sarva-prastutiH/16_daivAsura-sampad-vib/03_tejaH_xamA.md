@@ -62,6 +62,11 @@ title = "03 तेजः क्षमा"
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (16.3):** vigour, patience, fortitude, cleanliness, absence of enmity and of self-esteem these all, O Arjuna, belong to him (marks of him) who is born with a divine destiny.
+</details>
 </details>
 
 **क्षमा** पर-निमित्त-पीडानुभवे ऽपि परेषु तं प्रति चित्त-विकार-रहितता।
@@ -92,6 +97,22 @@ title = "03 तेजः क्षमा"
 
 s suffer.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+1 Fearlessness, the utmost purity of mind, firm application to meditation on knowledge (of the self), giving gifts, restraint of the mind, worship, study of the Vedas, practice of austerities, uprightness
+
+2. Freedom from inflicting injury, truthfullness, freedom from anger, renunciation, tranquillity, freedom from calumniating, compassion to all beings, freedom from desire (for sense-enjoyments), gentleness, the sense of shame, freedom from fickle desire:
+
+3. Invincible power, forgiveness, fortitude, cleanliness, freedom from spite, absence of improper pride-these, O Arjuna (Bharata), are his who 18 born for the divine wealth
+
+Fear 18 the painful feeling born of the perception of the cause leading to (future) pain in the form of either dissociation from what 18 desired or attaining what is undesired freedom from this 18 fearless- ness. The utmost purity of mind is the state in which the saliva, that 18, the internal organ of perception,777 18 free from contact with rajas and tamas Firm application to meditation on knowledge is steady abi- dance in distinguishing the essential nature of the self in separation from the prakrti 778 Giving gifte 18 the giving away
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Ahimsa - not hurting others; sathyam - speaking words tempered by certainty which is helpful to others; Aakrodaha - free from mental state that could lead to injury to others; tyaagaha - giving up that which is opposed to one's good; shaantihi - forbidding
 </details>
 </details>
 
@@ -130,6 +151,11 @@ Vibhishana asks for a boon – महदापद्गतस्यापि ध
 धृतिः - महत्याम् अपि आपदि कृत्यकर्तव्य तावधारणम् – There is सात्विक धृति which is going to be told as धृत्या यया धारयते मनः प्राणेन्द्रियक्रियाः । योगेनाव्य भिचारिण्या धृतिः सा पार्थ सात्विकी (18-33). Here योगेनाव्य भिचारिण्या means worshipping Bhagavan as means of attaining liberation and without desiring any other benefit.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+of honestly won wealth to the deserving Restraint of the mind (dama) is the steady practice of withdrawing the mind from being directed to the sense- objects Worship (yaña) is the performance of the five great sacr- fices and other rituals in the form of the worship of the Lord and without attachment to fruits Study of the Vedas is steadily engaging in study of the Vedas with the conviction that all the Vedas teach about the Lord with all those (1 e, the gods) controlled by Him and about the methods of worshipping Him The practice of austerities is the per- formance of expiatory rites, the observance of the chandrayana penance, fasting on the twelfth day of the lunar fortnight779 and doing such other
+</details>
 </details>
 
 **शौचं** बाह्यान्तर-करणानां कृत्य-योग्यता शास्त्रीया।
@@ -159,6 +185,11 @@ Vibhishana asks for a boon – महदापद्गतस्यापि ध
 
 External senses becoming capable of doing their work can also mean the normal functioning of senses when they are in good condition. That is not meant here as it is the cleanliness needed to make the senses eligible to perform duties ordained in shastra.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+the senses 'from propensity towards sense-objects'; apaishunam
 </details>
 </details>
 
@@ -193,6 +224,24 @@ Controlling one’s own activities is needed for yoga and that is said to be tap
 
 What are all to be inculcated was told and now what is to be given up is told.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+things which confer fitness for doing works pleasing to the Lord. Uprightness is the quality of having the activities of the mind, speech and action directed to one and the same thing in regard to others
+
+Freedom from inflicting injury (ahmad) is abstinence from hurting others Truthfulness is speaking what is helpful to beings and is at the same time consonant with things as they are actually perceived Freedom from anger is being free of the agitation of the mind the result of which is hurting others Renunciation is the giving up of those belongings which work against the welfare of the self Transquillity (sants) is the constant practice of restraining the tenses from devoted attachment to the sense-objects Freedom from calumniating is refraining from publishing statements bringing about disaster to others. Compassion (daya) to beings is not being able to remain unmoved by the sufferings of all beings 'Aloluptvam's 'alolupatram' Or the reading is 'alolutvam' 780 The meaning is being free from desire for sense-enjoyments Gentleness is freedom from stiffness (in behaviour' The meaning is that it is fitness for the company of good people The sense of shame is the feeling of shame in doing what ought not to be done Freedom from fickle desire (acapalam)781 18 being unmoved in the prosence of desirable objects
+
+Invincible power (tejas) is the quality of not being overcome by wicked persons Forgiveness is, even while undergoing suffering caused by others, freedom from agitation towards others on account of that (suffering). Fortitude (dhrts) is the determination even amidst great danger that what ought to be done should be done Cleanliness (sauca) is the fitness, as described in the scriptures, of the body and the mind78% for doing what is proper Freedom from spite (adroha) 1s not putting (unwholesome) restraint on others, that is, freedom from hundering the actions of others according to their desires As regards absence of improper pride, pride in a wrong place is improper prido freedom from it is meant here
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+- abstaining from such talk that could cause evil to others; dayaa - inability to tolerate suffering of others; alolupthvam - freedom from coveting sense-objects; maardhavam - being gentle and fit for combining with good persons; hreeh sense of shame w.r.t that which should not be done; achaapalam - despite having
+
+'tejaha'- not getting overpowered by wicked ones; kshama -
+
+forgiving those causing injury and being free from antagonism towards them; dhritihi - despite grave danger resolve to do one's own duty; shaucham - having purity of body and mind in conducting deeds prescribed in shaastra adrohaha - not preventing others from their desired actions; naathi maanitha - absence of over-pride.
 </details>
 </details>
 
@@ -262,6 +311,16 @@ The destiny associated with the divinities is divine. The divinities are those w
 देवसम्बन्धिनी संपत् दैवी; देवा भगवदाज्ञानुवृत्तिशीलाः, तेषां संपत् – daivee sampat is that which is related to pat is that which is related to deva. And devas are those who act in accordance to the commandments of Bhagavan. Their wealth or sampat is daivee sampath – that is they are endowed with all these divine qualities.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+These qualities are his who is born for the divine wealth. Wealth which 18 connected with the gods is divine The gods are those who are intent on obedience to the commands of the Lord Their wealth is meant here It is none other than obedience to the commends of the Lord The meaning is that these are his who is born for this (obedience), that is, born with a disposition inclined therefor, born for carrying it out
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+These virtues are to be found in the one born with 'divine - destiny' - 'divine riches' involving performance of Lord's commandments. The one who is face to face with such a treasure (destiny), he will get all the virtues to perform those duties enjoining him (3).
+</details>
 </details>
 
 ताम् अभिजातस्य -- ताम् अभिमुखी-कृत्य जातस्य, तां निर्वर्तयितुं जातस्य भवन्तीत्य् अर्थः।
@@ -293,6 +352,19 @@ And that is performing acts inline with Bhagavan’s commands. One who is born h
 
 शास्त्रविहितबुद्धय हितबुद्धयः देवाः,:,:, स्वभाव-विहित बुद्धयः असुराः क्षमा - If one has स्वरूपनिष्ठा this can be practiced. If some one is torturing, we should think it is due to our karma only or bhagavat sankalpa, and we should be grateful to them that they are showing our defect so that we can correct them and so on.This is different from अक्रोधः told earlier. We may get angry towards those who do not do wrong to us. Kshama is not having illfeeling towards even those who have injured us.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+776. This follows G. 8. 20, except in omitting reference to conduct, which may however be taken to be included in "all the teachings".  
+777. T. C explains that the internal organ of perception which forms the support of sattva, in here called sattva Sri Sankara also equates sattra with the antal bara na  
+778. Janayoga' is not here understood as the discipline of knowledge T. C. suggests that it refers only to such knowledge derived from the detras as is essential for the practice of the disciplines of jana, karma and bhakts Or it may merely mean meditation which renders clear the knowledge derived from the Jastras. Sri Sankara splite jadnayoga' into ' jana' and' yoga', explaining the former as knowledge learnt from the scriptures and preceptors, and the latter as the realization thereof through conquest of the senses and the practice of concentration  
+779. Fasting is usually observed only on the eleventh day of the lunar fortnight (ebidasi) T C. suggests that the reference is to the fast on the chadari day which is an essential preliminary to the dinner on the next day: or it may refer to some penance to be carried out on the twelfth day Verse 3]  
+780. If the root is lup, lolupa' can be derived from its intensive form, whence' a-lolupa-team. from the root, la', we can similarly get aloluteam', meaning freedom from destructive tendencies (T C)  
+781. Sri Sankara renders' acà palah as refraining from moving hands, legs, etc., aimlessly.  
+782. Laterally, external and internal organs.  
+783. Sri Sankara picturesquely explains dambha daunting the banner of righteousness
 </details>
 </details>
 </details>

@@ -139,6 +139,18 @@ As one gains detachment from sense-objects, one should seek and find out the goa
 
 ऎंदरॆ हागल्लवु ; सुलभवागिये अदन्नु हॊ॰दुव साधन उंटॆंदु “ निर्मानमोहाः” ऎंदु आरंभिसि हेळिद साधनगळ मूलक अदन्नु हॊंदबहुदॆंदु तिळिसुत्तारॆ. आदरॆ अदु ताने लभिसोणवु हेगॆ ? प्रतिबंधकगळाद पूरैकरगळु बलिष्ठवल्लवे ?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Having cut down this asvattha tree which has well grown roots of various kinds, by means of the strong weapon of non-attachment.
+
+4 In consequence thereof, that destination has to be sought for where- from those who go (there) do not again return
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** a man should deligently seek that place from which , having gone, one never returns and there surrender to that Primeval Being from whom this flow of beginningless creation has begun
+</details>
 </details>
 
 कथम् अनादि-काल-प्रवृत्तो गुण-मय-भोग-सङ्गस्  
@@ -156,6 +168,20 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 ननु दृढस्यासङ्ग-शस्त्रस्य लाभे हि तेन च्छिद्येत,  
 तद् एव तु संसारिभिर् दुर्लभतरम् इति शङ्कयोत्तर-ग्रन्थं सङ्गमयति -- **कथम्** इति।  
 निर्मानमोहाः… \[अग्रे 15.5 तमे संवलितम्\]
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Having out down this (tree) which is as described above, which has well grown roots of various kinds, that 18, the roots of which are strong and various, by means of the strong weapon called non-attach- ment to the enjoyable things made up of the gupas, and derived from right knowledge--in consequence thereof, because there is no attach- ment to sense-objects, that destination wherefrom those who go
+
+(there) do not return again742 has to be sought, that is, looked for so that it may be discovered
+
+Ho (Sri Krana) now teaches how attachment to enjoyable things made of the gunas and the perverso knowledge which is its
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The strongly rooted Ashwattha tree is to be felled by the weapon of detachment from sense objects comprising the Three Gunas
 </details>
 </details>
 
@@ -184,6 +210,26 @@ One should seek 'refuge (Prapadyet) in the Primal Person' alone in order to over
 
 पंच द शोध्यायः
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+cause come to an end
+
+One should seek refuge with that Primal Person from whom this ancient process (of attachment to the gunas) emanated
+
+In order that ignorance and such other things (like delusion and attachment) may come to an ord, one should seek refuge (praplyet) with that Primal Porson alone That is, one should sock refuge (prapadyeta)743 with Him who is primal, that 18, who is the beginning of all things, as described in the following and other passages "With Me as the witnessing overlord, the prakrti givos birth to the world with (all its) movable and immovable beings" (IX 10), "I am the source of everything everything procoods from Mo' (X 8), and "(Thus) other than My self, there is nothing what- over which is higher, O Arjuna (Dhananjaya)" (VII 7) and from whom, the Creator of all, bas emanated this ancient procoss,744 continu- ing from the distant past, of attachment to the enjoyable things made up of the gunas This has indeed been stated by Me even earlier "For this maya of Mine, made of the (three) gunas for purposes of play, is difficult to get over Those who take refuge with Me entirely, they cross beyond this māyā" (VII 14)
+
+(for
+
+pra-
+
+Or the readug is 'prapadyeyatah pravrtiḥ padyetyalah pravrth') 745 Having taken refuge with (prapadya),
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+with the help of perfect knowledge. Gaining such detachment, one should seek the land of no return, the goal.
+</details>
 </details>
 
 **यतः** यस्मात् कृत्स्नस्य स्रष्टुर् इयं गुण-मय-भोग-सङ्ग-**प्रवृत्तिः पुराणी** पुरातनी **प्रसृता।**
@@ -198,6 +244,18 @@ From Me, the creator of everything, has streamed forth this ancient activity, co
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 वन्नु हॊंदि, निरुक्त बंधास्संजाता इत्यर्थः - बंधदिंद बिडल्पट्टवरागिद्दारॆ ऎंबुदु तात्परवु. इयतः प्रवृत्तिः ऎंदु एकॆ हेळल्पट्टि तॆंदरॆ शरणागतियु साभीष्ट फलप्रदवु ; यावुदक्कागि शरणागतियन्नु माडिदरू अवॆल्लक्कू साधनभूतवॆंब तात्सरवु. प्रकृतापुराणि ऎंदु हेळिरुवदरिंद हिंदिन महनीयरू ऋषिगळू पूराचाररू ऎल्लरू अनुष्ठिसिद आर्षेय पद्धति यॆंदू अदक्कॆ सत्संप्रदायत्ववू उंटॆंदू हेळिदंतायितु. हागादरॆ ई उपायवन्नु श्रुतियु बोधिसिरुत्तदो ? ऎंदरॆ “तस्मान्नास मेषां तपसा वतिरिक्त माहुः” ऎंदु श्रुतियु ई शरणागति रूप भरन्यासवन्नु स त्कृष्टवॆंदु कॊंडाडि, आ भरन्यासवु यावुदॆंब अपेक्षॆयल्लि, “वसुर” ऎंब मन्मदिंद आरंभिसि, “ओमित्यात्मानं युत” ई आत्मावन्नु परम पुरुषन पाददल्लि समर्पिसु ऎंदु उपदेशिसिरुवदरिंद “न्यास” शब्दक्कॆ इतररु माडिरुव सन्यासादि अर्थवॆल्ला सरियाद अर्थगळल्लवॆंबुदु व्यक्तवु. (तै. नारा चतुर्थप्रश्नॆयु). ईग नानु हेळुवदरल्लि विश्वासवुंटागुवदक्कागि हिंदॆ अनेकरु ई उपायवन्न नुष्ठिसि मुक्तरागिद्दारॆंबुदक्कॆ पुराणेतिहास निदर्शनगळुंटु भागवतदल्लि मेलॆ हेळिद हागॆ मूरु श्लोकगळिंद (भाग. ११) हागॆ मुक्ति हॊंदिद पूरैकर हॆसरुगळन्नॆल्ला कॊट्टिद्दारॆ. ईग तानु उपदेशिसिरुवुदक्कॆ अवरॆल्लरू साक्षीभूतरॆंब तात्सरवु ; आदुदरिंद ई प्रपदन प्रवृत्ति बहु पुरातनवादु दॆंदु पुराणी ऎंबुदरिंद हेळल्पट्टितॆंब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+that is, sought protection from, the Primal Person, the activity has proceeded, which forms the mears for this (syalah), that is, for all such purposes as putting an end to ignorance, and which is ancient, continuing from the distant past
+
+The activity of those who in the distant past yearned for salvation Is ancient. The meaning is "Those in the distant past who yearned for salvation became, indeed, released from all bondage only after seeking protection from Me alone "744
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord answers the query as to how one's attachment to sense objects does cease to exist:
 </details>
 </details>
 
@@ -221,6 +279,11 @@ This has been declared already by Me: 'For this divine Maya of Mine consisting o
 
 हागॆ मुक्ति हॊंदिदवरु यारॆंदरॆ सनकादिगळु, प्रह्लादनु, मनुविन पत्नि शतरूपा स्वायंभुवमनुवु आतन मक्कळु, प्राचीन बर्हि, मुचुकुंदरु, विभीषण, जानश्रु,ति, विश्वामित्र, मांधाता, मॊदलादवरु. ई ऎरडनॆय अर्थवू स्वारस्यवादुदरिंद श्री यति वररिगॆ इदू अभिमतवादुदरिंद अदर अर्थवन्नू सह दयपालिसिरुत्तारॆ.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+One should, for overcoming ignorance, seek refuge in the Primeval Being, the beginning of all entities (Ref: 9.10, 10.8 and 7.7). From Me....... has 'streamed forth' this ancient activity of attachment to sense- objects comprising Gunas and as declared in 7.14, 'This divine Maaya of Mine comprising Gunas is hard to break through those taking refuge in Me shall cross beyond (this Maaya)'. Taking such refuge in the Supreme Person has come down from times immemorial. The refuge - seekers of yore were released from bondage [It could mean that Prapatthi had originated from Bhakti tradition of Sri Vaishnavites dating back to Azhwaars who were followed by Ramanuja many centuries later] (4).
+</details>
 </details>
 
 "प्रपद्य +इयतः प्रवृत्तिः" इति वा पाठः।  
@@ -238,6 +301,18 @@ Or a variant of this stanza is 'prapadya iyatah pravrttih' (in place of 'prapady
 ई प्रसदनवु एतक्कागि उपदेशिसिदरॆंबुवदन्नु नावु विवेकिसि तिळिय तक्कद्दु आवश्यकवादुदरिंद अदन्नु व्यक्त पडिसुवदक्कागि प्रकृतवाद विषय वन्नु, अज्ञाननिवृता दे ऎंदु मॊदलु तिळिसि, ई शरणागतियु ऎल्लक्कू साधनभूतवाद प्रवृत्ति ऎंदु हेळिदुदरिंद अहिरुद्ध वाक्यगळाद “यदेन कामकामेन न्नसाध्यं साधनारैः मुमुक्षुणा यत्सांख्यनयोगेन न च भक्तितः । प्राप्यते परमं धाम यतो नावरते पुनः । तेन ते नाष्यते तत्तन्ना सेनैव महामुने” ऎंबुवुगळ अर्थवन्ने हेळिदंतॆ तोरु इदॆ. इदु प्रकृतक्कॆ बेकागिल्लवादरू प्रासणकवागि हेळुवदक्कागि कृत स्य ऎंब प्रयोगवु. प्रकृतवादुदेयागलि अप्रकृतवादुदेयागलि सत्ववू ई प्रपत्तियिंद सिद्धिसुत्तदॆंब भाववू सूचितवु, प्रपद्य ऎंब शब्दद तात्पर्य वेनॆंदरॆ, ई शब्दवु पदलत् ऎंब धातुविनिंद उत्पन्नवागि, गत्यर्थवु बुद्ध र्थवादुदरि॰द, आतनु रक्षिसदे इरुवदिल्लवु, आतनु ऎंदिगू कैबिडुवदिल्लवु ऎंब महा विश्वास पूरैक बुद्धियिंद अतनन्नु उपायवागि आश्रयिसि ऎंबर्थवु तोरिबरुत्तदॆ. प्र ऎंब उपसर्गदिंदलू कूडिरुवदरिंद महाविश्वा सरूपा
 
 धृवसायवु द्योतितवु. इन्नू हॆच्चु विश्वासवु अर्जुननल्लि उंटु माडुवद क्कागि प्रकृतापुराणी ऎंब प्रयोगवु. ईग उपदेशिसिदुदु भक्तियोगारंभदॆशॆयल्लि प्रतिबंधक पापगळु कळॆदु भक्तियोगदल्लि नैर्भरवुंटागुवदक्कागि ऎंदादनंतर, ऎरडनॆय अध्यायद शरणागतियु एतक्कॆ ऎंदरॆ मोहज्ञान तॊलगुवदक्कागियू यथार्थज्ञान प्राप्तिगागियू “शाधिमां त्वां प्रपन्नं” ऎंदु प्रार्थिसिदनु. आदुदरिंद इदु बेरे प्रकरणवु. ई प्रपत्ति एतक्कॆंबुवदन्नु श्री निगमांत देशिक रवरु “ नैर्भरं भक्तियोग स्यारंभे कोपोविभोस्तथा । प्रायश्चि कृतिश्चतदखिलंफलमकृतम् ” ऎंदु निक्षेप रक्षॆ यल्लि अनुग्रहिसिरुत्तारॆंदु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+742 The verse has nivarianti, the verb being conjugated in parasmar pada As this is grammatically incorrect Sri Ramanuja glosses the word by giving its correct almanepada form, nivariante  
+743 The irregular parasmajpada form, prapadyet, in the veris rendered In the commentary by the correct atmunda form  
+744 According to Sri Sankara, this process resembles the creation of illusions by a magician  
+745 Sri Ramanuja reads prapadyet yata and also gives the alternative, which he seems to prefer, of prapodyeyatah, analysed into prapadya syalah', Sri Sankara and Sri Madhva adopt the latter reading, which they split up into prapadye yalah Sri Sankara explains that the goal has to be sought for by the aspirant thus "I seek refuge with the Primal Person". Prapadye' is thus taken to be in the indicative first person singular, of which it is the regular form Sri Madhva says that prepadye' should be regarded as an irregular form of the potential third person singular, prapadyeta'.  
+746. The tradition of prapatis from the distant past is here mentioned by the Lord (T. C).  
+747 Sri Sankara renders" free from mana (pride) and moka (delusion)".  
+748. The reference is to things having the essential nature of being agrees ble and others having the essential nature of being disagreeable. Freedom from their influence, for the striving aspirant, is putting up with them. When success to him, he is free of all pain.
 </details>
 </details>
 

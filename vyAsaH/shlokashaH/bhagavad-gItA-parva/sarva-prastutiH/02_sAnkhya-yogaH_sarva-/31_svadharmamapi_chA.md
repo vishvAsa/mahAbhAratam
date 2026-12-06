@@ -78,6 +78,13 @@ Further, even though there is killing of life in this war which has begun, it is
 
 हागॆ, स्वं - स्वकीयवाद क्षत्रियधवरु अनेक्ष - गमनिसिदवनागि, नविकम्पितु मरसि - भयदिंद नडगुव आदि कनिल्लवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Further considering also your own duty as kshathriya, you should not waver. For you there is no greater good (or more welcome) than a righteous war.
+
+Apart from this, although the present war leads to killing of life, just like in the 'agneeshomeeyaa' and other sacrifices wherein there is killing, considering your own duty as kshathriya you should not flinch.
+</details>
 </details>
 
 **धर्म्यात्** न्यायतः प्रवृत्तात् **युद्धाद् अन्यन् न हि क्षत्रियस्य श्रेयो विद्यते।**
@@ -101,6 +108,11 @@ To a Ksatriya, there is no greater good than a righteous war, begun for a just c
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 “स्वधर” शब्दक्कॆ, - आदिकविल्लवु. आदकविल्लवु. इदं प्रारब्ध युद्धं - ऎंब तात्पर्यार्थवु, भत्तु दियुद्धात ऎंदु मुंदिरुवदरिंदतोरिबरुत्तदॆ; नविकंपितुं ऎंदिरुवदरिंद कंदनक्कॆ कारणवु युद्धवु प्राणि मारण वादुदरि", प्राणि मरण मसि ऎंब प्रयोगवु. प्राणि मारणवादरू नडुगदे इरुवनक्कॆ ऒंदु निदर्शकरूपदल्लि अग्निष्टोम यादिन ऎंदु हेळिरुत्तारॆ, इंतह यज्ञदल्लि प्रणि मारण रूपनाद पु वधॆयु इद्दरू यदन्नु हेगॆ माडतक्क भवो, हागॆये इल्लियू युद्धवु धरवे ऎंब भाववु. धात् ऎ॰बुदक्कॆ न्यायत: प्रवृत् ऎंदु अर्थ हेळिदरु, न्यायवागि क्रम सिल्पट्टि, यज्ञात् - युद्धक्किंतलू, अन्य- बेरॆ, नहिक्षत्रियस्य श्रेयो विद्यते - क्षत्रियनिगॆ श्रेयोरूनवादुदु इरुव दिल्लवु ऎंदु धयुद्धवीर क्षत्रियनिगॆ परमश्रेयस्करवादुदॆंब भावव, हि शब्दवु मुंदॆ इरुव प्रमाण बलवन्नु सूचिसुत्तदॆ; “चौरं युद्धदल्लि निर्भय वागि प्रवेशिसुव सामर तेजः - शत्रुगळिंद पराजय हॊंददिरोणवु, धृतिः – पारंभिसिद कार्यक्कॆ विघ्नगळॊदगिदरू अवुगळन्नु निराकरिसि कार्य वन्नु पूरैसुव शक्तियु, दाक्ष ९ - समस्त कार्यगळन्नू हिडिदु साधिसुव शक्तियु, युद्धपापलायनं – युद्धदल्लि तनगॆ मरण निश्चय वागिद्दरू बॆंगॊट्टु ओडि होगदिरोणवु, दासं - तन्न धनवन्नु इतरर वशमाडि कॊडो णवु, ईश्वरभाव -इतररन्नु नियमिसुव शक्तिय इवॆल्ला, क्षत्रियस्य स्वभावज करॆ - क्षत्रियनिगॆ आत स्वभावदिंदुत्पन्नवाद करवु, इति हिद ते - हीग इवे मुंदॆ इदे ग्रंथदल्ले हेळल्पडुत्तदॆ. तावु हिंदॆ हेळिद अग्निमा यादि दृष्टानवन्ने उपपादिसि व कृपडिसुत्तारॆ :-अग्निष्टोमियादि इत्यादि- अहो मायादि यज्ञगळल्लियादरो इरुविगॆ एनू हिंसॆयिल्लवु. पशुवन्नु कॊल्लुवाग अदक्कॆ हिंसॆयल्लवो ऎंदाक्षरद समाधानक्कागि कारणदन्नु तिळिसु तारॆ :-निही नतर इत्यादि अति निकृष्टवाद मेकॆये मॊदलाद देहवन्नु बिडु वदरमूलकवागि तुंबा मंगळकरवाद देहप्राप्ति मत्तु स्वर्गादि भोग इवुगळुंटागुत्तवॆ ऎंदु अल्लि संज्ञपन मनॆ श्रुतियु हेळुवदरिंद अदु हिंसॆ यागि भाविसकूडदॆंब भाववु. “संज्ञपन” मंत्रवॆंदरॆ पशुवन्नु कॊल्लुवाग
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+There is no greater good than a righteous war (dharmyaath)for a kshathriya.
 </details>
 </details>
 
@@ -126,6 +138,11 @@ It will be declared in the Gita: 'Valour, non-defeat (by the enemies), fortitude
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (१) गी, १८.४३. (२) यजु. ४. ६. ९. ४६.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It will be declared in 18.43 that 'valour .......... fortitude ..... not fleeing from battle etc are the duties of a kshathriya born of his nature' !
 </details>
 </details>
 
@@ -180,6 +197,22 @@ In Agnisomiya etc., no injury is caused to the animal to be immolated; for, acco
 
 हेळुव मंत्रवु. आ रतियु हेळुत्त देनंदरॆ :-“ओ पशुवे, त्वं - नीनु, एतत् - इदु क्रिया विशेषणवु, ई संज्ञपन व्यापारदिंद, नपाउ प्रियसे - सरथा सायुवदिल्लवु, आ कारणदिंदले नरिष्यसि - नीनु नाशवागुवदू इल्लवु; मत्तेनॆंदु, सुगोभि - सुखवागि होगलु योग्यवाद, सथिभिः - मार्गगळिंद देवां इदेषि - देवतॆगळन्ने हॊंदुत्तीयॆ. र्य - याव उत्तमलोक दल्लि, सकृतः - पुण्यवंतरिगॆ सत्तुक्कुळु, यन्नि - होगुत्तारॆयो, दुष्कृत पापिगळु, नापियन्नि होगुवदिल्लवो, तत्र अ॰तह उत्तम लोकदल्लि, सविता – जगत्कारणनाद, देवः - लीलाशक्तियुळ्ळ भगवंतनु, त्वा दधातु - निन्नन्नु स्थापिसलि, हागॆये ऐतरेय ब्राह्मणवल्ल, “हिरण्य शरीर ऊरः स्वर लोकमेति” हिरण्मय शरीरकनागि स्वर्गलोकवन्नु कूड हॊंदुत्तानॆ. आत्मनु ऎंदु हेळिरुत्तदॆ, इहच - ई गीतॆयल्लू कूड, युद्ध मृतानां - युद्धदल्लि मृतपट्टवरिगॆ, कल्याणतर देहादि प्राप्तिरुक्ता - दिव्यवाद देह मॊद लादवुगळ प्राप्तियु हेळल्पट्टिरुत्तदॆ. ऎल्लि ऎंदरॆ हेळुत्तारॆ :-“नासांसि जीर्णानि” ऎंब इदे अध्यायद २२ नॆय श्लोक मॊदलादुदरल्लि, अतः - आ कारणदिंद, चिकित्सक रागि- वैद्यनु शस्त्रगळे मॊदलादवुगळन्नु पयो गिसुव कर्मवु, आतुरस्य - रोगपीडितनिगॆ रक्तारूप कर्मवु हेगो, हागॆये, अस्य - ई पशुविगॆ, अग्नि सोमायादि यागगळल्लि, संज्ञपनं - पशुवधॆय कूड, रक्षणमेन - रक्षणरू सराद, हिंसॆयु अदर साधकवादुदरिंद हादुदे, याव प्राणहिंसॆयन्नू माडकूडदॆंदु निषेधिसि, “नहिंग्यात्' ऎंदु सामा स्वतः शास्त्रवु हेळितु. आदरॆ अदक्कॆ विरोधवागि विशेष शास्त्रवु, “अग्निष्टो मायं पशु मालभेत” ऎंदु हेळिरुवदरिंद इल्लि पशुवनॆयु हिंसॆयल्लवॆंब भिप्रायवु. आदरॆ कॆलवरु इदू कूड पशुविगॆ हिंसॆये आगिरुवाग प्रत्यक्ष पशुव ॆ कूडदॆंदु भाविसि पिन्न पशवन्नु उपयोगिसुत्तारॆ. ई आचरणॆयल्लि आ पशुविगॆ उत्तम शरीर, उत्त म लोक प्राप्तिगळुंटॆंदु हेळुव श्रुतिगॆ वैयर्थवुंटागुत्तदॆ, यज्ञगळल्लि पिष्ट पशुगळन्नु कृतयुगदल्लि उपयोगि सुत्तिद्दरॆंदु हेळल्पट्टिरुत्तदॆ. भारत शांति परदल्लि (१७५-२२) “पशुयति कथं हिंर्मातो यष्टुमप्पति" ऎंदु पशुवनॆयु निंदितवादुदरिंद प्रपन्ननिगॆ यज्ञादिगळु बेकिल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+sacrificial killing 18. "(O sacrificial victim) by this (death as a sacrificial victim), you never die at all, you are not killed) You will go through blissful paths to the gods, where the virtuous only reach and not the inful. And there, may Savitri (the sun-god) establish you!" (Tastt Br III 7.2)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even in Agneeshomeeyaa', the sacrifice of a he-goat brings to the goat a beautiful body at heaven after abandoning the inferior body.
+
+Yajurveda declares "O animal, you will never die, so you will not be destroyed.
+
+Passing through happy paths leading to gods, you will reach the place which the virtuous ones attain.
+
+May god Savithaa offer you a suitable place.
+</details>
 </details>
 
 इह च युद्धे मृतानां कल्याणतर-देहादि-प्राप्तिर् उक्ता "वासांसि जीर्णानि" (गीता 2।22) इत्यादिना।
@@ -195,6 +228,16 @@ Likewise the attainment of more beautiful bodies by those who die here in this w
 
 अस्त्व् अग्नीषोमीयादौ श्रुति-बलाद् अहिंसात्वम्, इह तु कथम् इत्य् अत्राह -- **इह चे**ति।  
 अयम् अप्य् अर्थः श्रुति-स्मृति-सिद्ध इति भावः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly, the attainment of more auspicious bodies by those who die here in (this) war has been declared in (the verse beginning with) "As a man discards worr-out clothes and puts on others that are new " (II 22) Hence, just as lancing and such other operations of a surgeon are for (the protection of) a suffering patient, the killing (of the sacrificial victim) in Agnişomiya and such other sacrifices 18 only for its protection
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Text 2. 22 also has declared: 'Just as a man casts of old garments and puts on new one...,............
 </details>
 </details>
 
@@ -239,6 +282,11 @@ Hence, just as lancing and such other operations of a surgeon are for curing a p
 आ कालदल्लि परनिगॆ हिंसॆयादरू अदक्कॆ उत्तमदेह उत्तमलोक प्राप्तिगळिरुवदरिंद वास्तववागि संज्ञपनवु रक्षणा
 
 रूपवादुदॆंदु भाविसतक्कद्दे विना हिंसारूपवॆंदु भाविसतक्कद्दल्लवु. आदुदरिं दले मनुवु (स्मृति ५. ३९) “तस्माद्यजै वधोवधः” ऎंदु यज्ञदल्लि पशु वधॆयु वधॆयागुवदिल्लवॆंदु हेळिरुत्तारॆ. अदक्कॆ दृष्टांतवागि रोगपीडितनागि वैद्यन शल्यादि चिकित्सॆयु तत्कालदल्लि स्वल्प नोवन्नुंटुमाडिदरू कॊनॆगॆ सुखदायकवादुदरिंद हिंसॆयॆंदु भाविसतक्कद्दल्लवु ऎंब तात्पर्यवु. आ काल दल्लि हिंसॆयागि तोरि दुःखवन्नुंटुमाडिदरू चेतन रक्षार्थवागि आ हिंसा रूप व्यापारवु नडॆदरॆ अदु हिंसॆये अल्लवॆंब भाववु. आदुदरिंद अनर्थव न्नुंटुमाडुव व्यापारवीग हिंसॆ यु; रक्षणरूप हिंसॆयु हिंसॆयल्लवु ऎंब भाववु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'and 'similar to a surgeon curing a patient by surgery, the immolation of the animal in 'Agneeshomeeyaa' is for its good only' (31).
 </details>
 </details>
 </details>

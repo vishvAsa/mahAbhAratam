@@ -160,6 +160,22 @@ The meaning of त्राणं here is अनिष्टनिवर्त�
 
 यिसुव प्रवृतियुळ्ळवरु, मन्नाम करस्वरूपाणां नाजनसागोचर तया - उपासनॆयन्नु बिट्ट कालदल्लि नन्न नाम, दिव्यचेतस्वरूपगळु वाक्किगू मनस्सिगू अगोचरवादुदरिंद, मद्दर्शनाना-ईग नानु अवतारवन्नु ऎत्ति रुवदरिंद नन्नन्नु प्रतिक्षिसि नोडदिद्दरॆ, स्वात्मधारण पोषणादिकं - तम्म शरीर धारणॆ पोषणवे मॊदलादवुगळन्नु स्थितियन्नु, अलभमानाः - हॊंददॆ इरुववरु ; म ष्टान्न, हालु, चिरोटि, मुंतादवुगळु आवरिगॆ धारण पोषण भोग्यगळागुवदिल्लवु, नन्न समागम, अवलोकन, आलापादिगळे अवरु गळिगॆ धारण पोषण भोग्यगळॆंब भाववु ; हीगॆ आ साधुगळिगॆ नाने ऎल्लवू ऎंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+8 For the protection of the good, and also for the destruction of the evil-doers, for the firm establishment of dharma, I am born from age to age
+
+The good are those who are devoted to dharma, as defined above They are the foremost among the Vaisnavas, and are bent on taking refuge with Me While My name, work and form lie beyond the range of speech and mind, they do not gain support, sustenance etc for themselves without seeing Me,174 and consider even a moment of time (spent away from Me) as a thousand kalpas As they will become weak and unnerved in every limb (on account of separation from Me) I am born from age to age in the forms of gods, men etc, for protecting them by giving them opportunities of seeing, talking about and doing similar things in regard to My body and My activities (I am born) also for the destruction of those who are the opposite of these 175 and for the firm establishment, when in decline, of the Vedic dharma, which is of the nature of worship of Myself, by showing My form which Is adorable.176 The meaning is that there is no specific restriction of (the purport of) yugas' to Krta, Treată, etc
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** For the protection of the virtuous and extirpation of the wicked and for establishing Dharma, I am born from age to age.
+
+The Lord talks about the purpose of His birth - 'Saadhavaha' means those who follow dharma as described above.
+
+The foremost Vaishnavas have taken refuge in Me. They cannot sustain themselves without perceiving Me, although My name / acts / form are 'inaccessible' to speech and thought. They cannot tolerate a moment's separation from Me and therefore I take birth for protecting them and giving them the opportunity to see My form / acts and 'converse with Me'.
+</details>
 </details>
 
 > अणु-मात्र-कालम् अपि कल्प-सहस्रं मन्वानाः
@@ -343,6 +359,11 @@ I am born also for the destruction of those who are opposed to such devotees and
 धनु श्री महाविष्णुवु ऎंदु वेदगळल्लि हेळिरुव अभिप्रायक्कॆ लोकदल्लि न्यूनतॆयुंटागि अधर्मवु तलॆ ऎत्तित्तु, ईग ई कर्मगळिंद, यज्ञवै विष्णुः ऎंदु हेळिरुवहागॆ श्रीमहाविष्णुवे आराधिसल्पडुवनॆंबुदन्नु तोरिसि कॊडुवदक्कागियू अवतरिसुवनॆंब तात्पर्यवु. धर्मद संस्थापन वॆंदरॆ सम्य क् स्थापनवु, सर्वधर्मगळिंदलू हीगॆ श्री महा विष्णुवे आराध्यनॆंब भाव उंटागुवहागॆ माडुवदे संस्थापनवु. इदरिंद धर्मरायन राजसू य यागदल्लि शिशुपालादिगळु आराध्यरल्लदॆ श्री कृष्णने आराधिसल्पट्टनु. ई आ वतारगळिगॆ कालप्रवेनू इल्लवॆंबभिप्रायदिंदले युगेयुगे संभवामि ऎंबुदक्कॆ युगविषय नियमोपिनास्ति ऎंदु व्याख्यानमाडिरुत्तारॆ. आदरॆ युगेयुगे ऎंदरॆ प्रतियुगदल्लू ऎंदल्लवे अर्थवु ? श्रीरामनागि त्रेता युगदल्लू श्रीकृष्णनागि द्वापरयुगदल्लि हीगल्लवे अभिप्रायवु ? ऎंदरॆ हागल्ल वॆंदु मुंदॆ व्याख्यान माडिरुत्तारॆ:- कृततादि गुणविशेष नियमोपिना त्यर्थ- धर्मवू संपूर्णवागिरुव कृतयुगवेनु, मुक्कालुपालु धर्मविरुव त्रेतायुगवेनु, इंत विशेषगुणविरुव युगदल्लि अवतारवॆंब नियमवू कूड इल्लवॆंब भाववु. हीगॆ व्याख्यान माडलु मूलदल्लि अवकाशवॆल्लियदु ? हिंदिन श्लोकदल्लि आवतारक्कॆ कालवु “यदा यदाहि धरस ग्लानिर्भवति भारत” ऎंदु विशेषिसि हेळिरुवदरिंद, युगेयुगे ऎंदरॆ, यावयाव युगगळल्लि ई मेलिन कारणगळु ऎंदरॆ धर्मक्कॆ विशेष ग्लानियू, अधर्मक्कॆ विशेष एळिगॆयू, उंटागु तवो, आ आ युगगळल्लि अवतरिसुत्तेनॆंब भाववु. धर्मसंस्थापनॆयन्नादरो श्री पराशर, व्यास, शुक, शौनकादिगळिगॆ “ददामि बुद्धि योगं” ऎंदु हेळिरुवहागॆ अवरिगॆ बुद्धि योगवन्नु दयपालिसि नडॆसबहुदु. आदरॆ भक्तरुगळिगॆ तन्न आराध्य रूप दिव्य मच्चळ विग्रह प्रदर्शन माडि, अदन्नु साक्षाद्दर्शन माडबेकॆंब उत्कटे कैयन्नु॰टुमाडि, अंतह अवर मनोरथवन्नु पूर्ण माडुवदक्कागिये तानु अवतरिसुवदु. सुसमयदल्लि अ॰तह भक्तरिगेनॆ भक्तियन्नु ई अवतार मुखेन इन्नू हॆच्चिसि अवरुगळिगॆ धर्मोपदेश माडिदरॆ इन्नू लोकक्कॆ हॆच्चाद उपका रवु. आदुदरिंदले ईग निनगॆ ई गीतोपदेशवन्नू माडुत्तिरुवदु ऎंब अर्थवू इल्लि गर्भितवु. अदू अल्लदॆ नानु माडिद ई अमोघो पदेशवन्ननुसरिसि ई साधु गळू सह धर्मप्रवर्तकरागुवरु. इदक्कॆ भीष्म संजयादिगळे निदर्शनग ळॆंदु हेळिदंतायितु. श्री भीष्मर शांतिपदल्लिरुव उपदेशवॆल्ला अत्यद्भुतवा दवु; श्रीकृष्ण भगर्वारवरु इल्लि सण्णहवागि सारभूतवागि हेळिरुव उपदेशद विवरणवे, श्री भीष्मरु शरतल्पदल्लि मुंदॆ माडुव उपदेशवु. आदुदरिंद श्लोकद मुख्य तात्पर्यवेनायितॆंदरॆ:- ईग नानु श्रीकृष्णनागि अवतरिसिरुवदु हिंदॆ खुषिगळागिद्दु ईग गोपिकास्त्रीयरागि जनिसिरुव नन्न अत्यर्थप्रियभक्तरिगू, इतर भक्तराद निनगू, अर उद्धव संजयादिगळिगू नन्न दर्शनाल: पालिंग नादिगळिंदलू, नन्न दिव्य चेष्टितगळ दर्शन श्रवणगळिंदलू, नन्न पारमैश्वर्य वन्नवलोकिसुवदरिंदलू, अवरिगॆ परमानंदवन्नु कॊडुवदक्कागिये ऎंदु
 
 नीनु भाविसतक्कद्दु ; अदरॊंदिगॆ यादृच्छिकवागि अवरुगळिगॆल्ला तॊंदरॆयन्नु कॊडुत्तिरुव नन्न भक्तर द्वेषिगळाद कंस शिशुपाल जरासंध दुर्योधनादि गळ विनाशवन्नू, हागॆये धर्मसंस्थापनॆयन्नू, माडुवॆनु ऎंबुदु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Born also for extirpation of those opposed to My devotees and restoring Vedic Dharma comprising My worship, although this is secondary - the main purpose is to reveal His adorable form to enable all to worship Him. Yugas like Kritha, Thretha etc do not restrict the Divine incarnations (8).
 </details>
 </details>
 

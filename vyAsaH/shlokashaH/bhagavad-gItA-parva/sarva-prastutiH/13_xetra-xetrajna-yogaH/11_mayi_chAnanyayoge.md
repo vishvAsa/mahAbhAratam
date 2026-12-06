@@ -64,6 +64,18 @@ title = "11 मयि चानन्ययोगेन"
 
 भाष्यार्थवु :- क्षॆत्रज्ञशब्दक्कॆ अनागि भक्तियोग निष्ठनिगॆ इरबेकाद तैल धारॆय हागॆ विच्छित्तियिल्लद अन्यदेवता "क्कागलि, इतर ऐहिकगळल्लि अनुराग वागलि, इल्लदॆ ऐकांत्यवु, हेळल्पडुत्तदॆ मयि ऎंदरॆ सरेश्वरनाद नन्नल्लि, अभीष्टवन्नु सल्लिसलु बेकाद कृपौदारगुणगळिंद सत्व शक्तित्वविरुवदु तनगॆ मात्रवे विना इतररिगॆ इल्लवॆंदु सूचिसुवदक्कागि सत्वश्वरे ऎंब व्याख्यानवु, च शब्दवु, हि॰दॆ हेळिद गुणगणगळल्लदॆ समुच्चयदिंद इदू मुख्यवागिरतक्क द्दॆंबुदन्नु सूचिसुत्तदॆ ; ऐकाव्य योगेन - मनस्सु अंतह सश्वेश्वरनल्ले सक्तवागिरुव योगदिंद स्थिराभक्तिः - निंचलवाद भक्तियु, परमात्मनल्लिट्ट रुव प्रीति विश्वासादिगळु इन्नू यावुदरिंदलू कदलदे इरुव स्थितियु इद रिंद बोधितवु, इल्लि अव्यभिचारिणि ऎंदु मूलदल्लिरुवदक्कॆ स्थिरा ऎंदु व्याख्यान माडिरुत्तारॆ, “आन वत्तु फलं तेषां तद्भवत्यल्प मेधसां” (गी. ७. २३) ऎ॰दु हेळिरुवहागॆ अन्यदेवतॆगळिगॆ मोक्षवन्नु कॊडुव शक्ति यिल्लवॆंब दृढवाद ज्ञानविरुवदरिंद, अन्य देवताभजनरल्लि मनस्सु होगदे इरुवदरिंद परमात्मनल्लि भक्तियु स्थिरा ऎंदु व्याख्यानमाडल्पट्टितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+10. Devotion to Me with underrating attention and associated with no other object, resorting to lonely places, distaste for (the company of)
+
+crowds
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Constant and unalloyed devotion to Me alone , aspiring in solitary and holy places and detachment from general mass of people
+</details>
 </details>
 
 जन-वर्जित-देश-वासित्वं, जन-संसदि चाप्रीतिः।
@@ -94,6 +106,20 @@ title = "11 मयि चानन्ययोगेन"
 इंतह भक्तियु परमात्मनन्नु बिट्टु बेरेकडॆगॆ प्रसरिसुव शीलवु सत्वथा इल्लदिरुवद रिंद भक्तिरव्यभिचारिणि ऎंब प्रयोगवु, जनवरित देशवासित्वं – जनरिल्ल दिरुव देशदल्लि वासवागिरोणवू आवश्यकवु ; मत्तु जनसंसदि चा प्रीतिः - जनसमूहदल्लि प्रीतियिल्लदिरोणवू : इल्लि जनशब्ददिंद साधुजनवल्लदॆ शास्त्रद यथार्थज्ञानविल्लद कुमतिगळु अभिप्रेतवु, अंतवर सण्णवु प्रपन्ननिगॆ ऎंदिगू योग्यवादुदल्लवॆंब भावदिंद अरतिर्जन संसदि ऎंदु हेळल्पट्टितु ; अ॰तवनु ऎंदिगू सिनिमा, नाटक, संगीत कचेरि, ईर्षासूयॆगळिंद प्रेरित गळाद सभॆगळु इवे मॊदलादवुगळल्लि प्रीतिसुवदे इल्लवु, इदरिंद
 
 निरस्तगळल्लवु; आदुदरिंद जन शब्ददिंद सत्तोत्तरत ररु हेळल्पट्टरॆंदु भाविसतक्कद्दु. ॥ १० ॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Firm devotion, associated exclusively with one object towards Me, who am the Lord of all, rosiding in places devoid of men and having no liking for crowds 657
+
+**Notes:**  
+657. That is, crowds of rude, uncultured and undisciplined persons (Sri Sankara)  
+658 The last word of the first line of the verse is read as Sri Ramanuja and as darsanam by Sri Sankara 'cintanam' by
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Mayi - meaning, The Lord that I am, having constant devotion in Me as the single goal; choosing to live in places 'free from people' and detachment from 'crowds of people' (10).
 </details>
 </details>
 </details>

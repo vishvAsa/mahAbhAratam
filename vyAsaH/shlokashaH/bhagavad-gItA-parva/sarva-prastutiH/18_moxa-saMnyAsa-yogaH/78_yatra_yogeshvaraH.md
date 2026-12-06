@@ -118,6 +118,24 @@ Wherever there is Sri Krsna, the son of Vasudeva, the 'Yogesvara' who is the rul
 
 तत्पकृष्ट सुः पुत्रः- आतनिगॆ अत्तॆय मगनाद अर्जुननु, तत्पदद्वंद्व काश्रयः- आतन चरणयुगळवन्नु आश्रयिसिदवनागिद्दानो इदु धनुर्धरः ऎंबुदरिंद उंटागुव अर्थवु आत्मावन्नु शरवन्नागि माडिकॊंडु, प्रणववन्नु धनुस्सागि माडिकॊंडु, परम पुरुषनन्नु लक्षवन्नागि भाविसि, अंतह शरवाद आत्मवन्नु परमात्मनल्लिगॆ कळुहिसुत्तानो, ऎंदरॆ आत्मसम र्पणरूप शरणागतियन्नु अनुष्ठिसुत्तानो ऎंब भाववन्नु श्री यतिवय्यरु इल्लि विशदवागि सूचिसि उपनिषदर्थवन्नु प्रकटिसिरुत्तारॆ. तत्रआ कडॆयल्ले, श्री-राज्यादि भोग्य समृद्धिय, विजयः-शत्रुनाशवू, भूतिः-ऐश्वरवू, ऎंदरॆ ऎल्ला आडळितवन्नू नित्वहिसुव शक्तियू, अथवा, उंटाद ऐश्वरवु उत्तरोत्तर अभिवृद्धियन्नु हॊंदोणवू, नीति:- अर्थशास्त्रदिंदुंटाद इति कर व्यतॆयु अथवा अंतह शास्त्रदिंद तोरिबरुव अधविल्लद प्रवृत्तियू सह, ध्रुवा ऎंदरॆ, निश्चला शाश्वतवादुदु, इति ऎंबुदागि, मतिर्मम-नन्न अभिप्रायवु, इति-ऎंबदागि संजयरु धृतराष्ट्रनिगॆ हेळिदरु. हिंदॆ ७५ नॆय श्लोकदल्लिरुव योगेश्वर शब्दक्कॆ ज्ञानबलॆश्वर वीर शक्ति तेजसां निधिः ऎंदू, इल्लि कृष्ण ज्ञावच रूपेणावस्थितस्य चेतना चेतनस्य च वस्तुनो येये स्वभावयोगा, तेषां सद्वेषां योगानां ईश्वरः ऎंदू भिन्न व्याख्यानगळु हेगॆ ? ऎंदरॆ आया प्रकरणक्कॆ युक्तवाद तात्सरगळन्नु ऒळगॊंड व्याख्यानवु युक्तवे ; अथवा कल्याणगुणयोगनिधियॆंदु अर्थमाडिरुवदु रूपविभवैश्वर्य योगक्कू उपलक्षणवॆंदु भाविसि ऎरडु व्याख्यानगळू समानार्थकगळॆंदू भाविसबहुदु. योगानां ईश्वरः ऎंब व्याख्यानवु परमात्मनु सविशेषनॆंदे उपपादिसिद हागायितु ; निशेषनॆंब अभिप्रायक्कॆ अनुकूल विल्लवु ईश्वरः ऎंब प्रयोगवु नियमन शक्तियुळ्ळवनन्नु बोधिसुवदरिंद नियाम्यवर्गवु उंटे उंटु ऎंबुदु स्थापितवु. आदुदरिंद परमात्म नॊब्बने सत्यवु, मिक्कवॆल्ला मिध्यॆयु ऎंब वादवु शास्त्र सम्मतवादुदल्लवु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+78. Wherever there is Sri Krana, who rules over integrations (of all things with their qualities), and Arjuna, wielding his bow, there, it is my conviction, are present enduring prosperity, victory, ever-increasing wealth, and righteous statesmanship
+
+Wherever there is Sri Krapa the son of Vasudeva, who is yoges- vara, that is, who rules over all those integrations which integrations with their qualities are of all things, animate and inanmate, remaining high and low (in varied conditions); and on whose will are dependent the differences in regard to the essential nature, continued existence and varied activities of all things other than Himself and wherever there is Arjuna (Partha)-who is His paternal aunts' son and who has found refuge at His two feet-wielding the bow, there, it is my con- viction, are present prosperity, victory, ever-increasing wealth and righteous statesmanship, (all) enduring Such is the meaning
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Wherever there is Sri Krishna, the Lord of Yoga and wherever there is Arjuna, the supreme archer , there are ever fortune, and unfailing righteousness Such is my firm conviction.
+
+What is the point in talking more about this?
+
+Wherever there is Yogeshwara-Sri Krishna- the son of Vaasudeva, who is -
+
+1) the ruler of various manifestations of nature comprising sentient and non-sentient entities having high and low forms, and 2) on whose 'will' depend i) the difference 'in the essential natures and ii) activities of all things, other than Himself; and wherever there is Arjuna, the archer, who is His paternal aunt's son who surrendered at His feet - in those places, there will always be present fortune, victory, opulence and unfailing righteousness.
+</details>
 </details>
 
 
@@ -190,6 +208,12 @@ and wherever there is Arjuna, the archer, who is his paternal aunt's son and who
 
 ई १८ नॆ अध्यायवु नानाविध नामकरणवन्नु हॊंदिरुत्तदॆ. इद रिंद अध्यायक्कॆ कॊट्टिरुव हॆसरुगळु श्री व्यासरवरु कॊट्टिद्दल्लवॆंदु तोरि बरुत्तदॆ; एकॆंदरॆ अनेक कोशगळल्लि भिन्न भिन्नवागिरुत्तदॆ. कॆलवरु श्रद्धा त्रययोगोनामवॆंब हॆसरन्नु कॊट्टिरुत्तारॆ. शास्त्र सारार्थवु उपपादित वागिरुवदु बिट्टु होगि ऎल्लो ऒंदु विषय मात्र सूचितवागुवदरिंद ई हॆसरु युक्तवागि तोरुवदिल्लवु. इन्नु कॆलवरु सन्यासयोगवॆंब हॆस रन्नू, इन्नु कॆलवरु करसन्यासवॆंब हॆसरन्नू कॊट्टिरुत्तारॆ. करस्वरूप सन्यासवॆंबुदु अर्थवादरॆ अपार्थवागुत्तदॆ; एकॆंदरॆ “ यदान तपव न त्याज्य कारमेवत ” ऎंब उपदेशक्कॆ विरोधवु ; कर सन्यासवॆंदरॆ करत्वफल ममता त्याग पूत्विक विहित कल्मानुष्ठानवॆंदरॆ इदु हिंदॆ ऐदनॆय अध्यायदल्लि हेळल्पट्टिरुवदरिंद आ अध्यायक्कॆ ई हॆसरन्नु कॊट्टिरुवदरि॰द इल्लि पुनः आ हॆसरन्ने कॊडुवदु युक्तवल्लवु ; मत्तु ई अ॰श मात्रवे ई अध्यायदल्लि हेळल्पडलिल्लवु, अदु प्रधान विषयवू अल्लवु. ई अध्यायवु मोक्ष प्राप्तियन्नु उपदेशिसुवदरिंद मोपाययोगवॆंदु हेळिदरॆ, ९ नॆय अध्यायवू मोकोपायवन्नु हेळुवदरिंद अदक्कू ई हॆसरु सल्लुत्तदॆ आदुदरिंद ई दॊड्ड अध्यायक्कॆ सकलशास्त्रार्थ कथन मोक्षपदेशयोग ” वॆंब हॆसरु उचितवागियू सार्थवत्तागियू इरुत्तदॆ. एकॆंदरॆ हिंदिन १७ अध्यायगळिंदलू उपपादिसि हेळिदुदन्नॆल्ला सण्णहवागि अनुवादमाडि हेळि शास्त्रदल्लि सारतमवागि गुह्य तमवादुवु मोक्षेपायगळादुदरिंद, इदरल्लि सकल शास्त्रार्थवू उंटु;
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+950 (i) This stanza tells Dhrtarletra as plainly as courtesy permits that his sons' defeat in certain Note that Arjuna has now taken up the bow which he threw away in I. 47 (in) Darwen's regarded as qualifying only' nia' by Sri Sankara.
+</details>
 </details>
 
 
@@ -254,6 +278,11 @@ Such is my firm conviction.
 यावुदु ऎंदरॆ 1. ६५ नॆय श्लोकदल्लि हेळिरुव अधिकारविरुव उपासनॆयू, २. हागॆ शक्तरल्लद
 
 वर्णिकरिगू शक्तरिगू वर्णिकरिगू स्त्री शूद्रादि ऎंबुदु. सर्वरिगू अधिकारविरुव ६६ नॆय श्लोकदल्लि हेळिरुव शरणागतियू
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such is my firm conviction (78).
 </details>
 </details>
 </details>

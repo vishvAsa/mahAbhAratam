@@ -104,6 +104,24 @@ Sanjaya said Thus, in this way have I been hearing, this wondrous and thrilling 
 
 १ श्रुतवानहम् - केळि तिळिदॆनु ; यारिंद केळि तिळिदॆनॆंबुदु मुंदिन श्लोकदल्लि व्यक्तवु. पार्थनु महात्मनु ऎंदु हेळल्पडलु कारणवेनॆंबुदन्नु व्यक्त पडिसुवदक्कागि, परमात्मन पादकमलद्वंद्ववन्नु आश्रयिसुवदर माहात्म वन्नरितवनादुदरि॰द आतनु महाप्राज्ञनॆंदु हेळल्पट्टितॆंदु तप्पाद द्व॰द्व माश्रितस्य-ऎ॰ब व्याख्यानवु, हीगॆ अनेकावरि आश्रयिसिरुत्तानॆ. युद्धक्कॆ एनॊंदु साक्षात्तागि सहायविल्लदिद्दरू स्वामि श्री कृष्ण भगवा९रवर सान्निध वन्नु बयसुवाग आ पादद्वंद्ववन्नु आश्रयिसिदनु. सरियाद ज्ञानविल्लवे ऎंदु शोकिसि “ शाधिमां ” (गी २.७८) ऎंदु हेळि आश्रयिसिदनु, पुनः विश्वरूप प्रदर्शन पूरैक तन्न विभवद महिमॆयन्नु श्री कृष्णनु तोरिदाग, साधारणनाद बंधुवॆंदु भाविसि नाना विधासचारगळिगॆ गुरियादॆने ऎंब परितापदिंद क्षमापणॆयन्नु केळि कॊळ्ळुव संदर्भदल्लि मत्तु विश्वरूप दर्शन मात्रदिंद संतुष्टनागदॆ प्राप्यवाद वासुदेव रूपवन्नु प्रदर्शिसु ऎंदू पादद्वंद्ववन्नु आश्रयिसिदवनु हीगॆये इन्नू कॆलवु संदर्भगळल्लू आश्रयिसिरुत्तानॆ. अर्जुननू हागॆये इतर पांडवरू सह ई “ कृष्णाश्रयाति कृष्ण बलाः कृष्णनाथाश्च पांडवा” कृष्णनन्ने आश्रयवागिवुळ्ळवरॆंदू, कृष्णनन्ने नाथनागिवुळ्ळवरॆंदू, महाभारतदल्लि हेळट्टिरुत्तदॆ यथोक्त मषं ऎंबुदरिंद अवरिब्बर संवाददिंद यथार्थाभिप्रायगळु प्रश्न प्रत्युत्तरदिंद हेगॆ व्यक्तवो हागॆये यथार्थाभि प्रायवु नन्निंद केळल्पट्ट तॆंब अभिप्रायवु ; अथवा, उपायानुष्ठानक्कॆ बेकाद सत्यांशवू हेग नन्नि॰द यथारवागि ग्रहिसल्पट्टि तो अदन्ने निनगॆ उ पदेशिसिरुत्तेनॆंदागलि आग बहुदु : अथवा ईग निनगॆ हेगॆ तिळिसिरुत्तेनॆयो, हागॆये नानू केळि तिळि दुदू सह ; आदुदरिंद ईग निनगॆ हेळिरुवदरल्लि एनॊंदू व्यत्यास विल्लवॆंब भाववु ; नीनु संपूर्णवागि नन्न हेळिकॆयल्लि नंबिकॆयन्निडबहुदॆंब भाववु ; एतक्कॆ॰दरॆ तनगॆ उपदेष्टा साधारणदवरल्लवु, सत्वज्ञरागि “व्यासाय विष्णु रूपाय व्यासरूपाय विष्णवे ” ऎंदु तुंबा प्रसिद्धराद पारा शररु, पराशरपुत्ररु ऎंदु मुंदिन श्लोकदल्लि तिळिसुत्तारॆ ॥ ७४ ॥
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+SANJAYA SAID
+
+74 Thus have I heard this wonderful and thrilling dialogue between Sri Krṣṇa (Väsudeva) and the high-minded Arjuna (Pärtha)
+
+Thus, in this way, did I hear, that is, have I been hearing, this wonderful and thrilling dialogue, even as it was spoken, between Vasudeva, the son of Vasudeva, and His paternal aunt's son, Arjuna (Partha), who is a mahātman, that is, high-minded, and who has sought refuge with the pair of His feet
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Sanjaya said: Thus have I heard wondrous and conversation thrilling between Vaasudeva and the high-souled Arjuna, which makes my hair stand on end.
+
+Sanjaya now responds to Dhritharaashtra's question as to what his sons and the Pandavas were doing in the battle.
+
+I have thus been hearing the 'wondrous and thrilling' dialogue as it took place between Vaasudeva (son of Vasudeva) and His paternal aunt's son Arjuna, a Mahaathman with great intelligence and taken refuge at Sri Krishna's feet (74).
+</details>
 </details>
 </details>
 

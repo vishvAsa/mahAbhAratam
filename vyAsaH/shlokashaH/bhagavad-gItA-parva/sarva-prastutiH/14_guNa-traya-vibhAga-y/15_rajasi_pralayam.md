@@ -87,6 +87,20 @@ oatoses an die
 
 भाष्यार्थवु- रजिसिप्रवृद्धॆ - इल्लि प्रवृद्ध ऎंबुदु हिंदिन श्लोक दल्लिरुव सत्व निवृद्ध ऎंब प्रयोगवन्नु अनुसरिसिद व्याख्यानवु, रजोगु णवु अभिवृद्धियन्नु हॊंदलागि, मरणंप्राप्य - इदु प्रलयंगत्ता ऎंबु दर व्याख्यानवु, मरणवन्नु हॊंदि, फलार्थं कर कुश्व तां कुलेषु - इदु करसजणां ऎंबुदर व्याख्यानवु, मोक्षेतर फलगळिगागि करगळन्ननष्टिसु वरुगळ कुलदल्लि अथवा समूहद मध्यॆ, जायते - हुट्टुत्तानॆ ; हीगॆ हुट्टि दुदरिंद अंतह रजोगुण वृद्धियुळ्ळवनिगॆ उंटागुव फलवेनॆंबुदन्नु व्यक्त पडिसुत्तारॆ-तत्रजनित्वा - अल्लि जन्मवन्नॆत्ति, स्वरादि फलसाधनकरसु- स्वरवे मॊदलाद, फलगळन्नु साधन माडिकॊडुव करगळल्लि इल्लि आदिपददिंद ऐहिक भोगरूप फलगळू हेळल्पट्टवु, अधिकरोतीत्यर्थ- अधिकारवुळ्ळवनागुवनॆंब भाववु, ई श्लोकवन्नारंभिसि ऐदु श्लोकगळिगॆ तात्प चन्निकॆयु सिक्कलिल्ल ऎंदु हेळुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 Meeting with dissolution during (the dominance of) the rajas, one 18 born among those attached to work
+
+Meeting with death when the rajas 18 dominant, one is born in tho familios of those who perform work for the sake of its fruits The moaning is that, being born in such families, he becomes qualified for the performance of works which are the means for achieving Starga and such other fruits
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Similarly with Rajas prevailing, if one meets with dissolution he is born among those attached to action; the one who is subject to dissolution during the dominance of Tamas, goes into the wombs lacking in intelligence
+
+With Rajas predominating if death occurs one is reborn in families interested in acts ensuring fruits for themselves.
+</details>
 </details>
 
 **तथा तमसि** प्रवृद्धे मृतो **मूढ-योनिषु** श्व-सूकरादि-योनिषु **जायते**;  
@@ -107,6 +121,20 @@ oatoses an die
 
 सकलपुरुषार्थारम्भानर्हो जायते – In births such as that of tiryaks, say dog, pig and so on, there be no possibility of performing karmas to attain any of the purusharthas dharma, artha, kaama or moksha. That also means one should put effort to avoid being born in such births with increased tamas. Having been born as human due to some great good deeds, one should put all efforts to make the best use of it. So one should put efforts to increase the quality of satva and acquire knowledge and perform means to liberation is the teaching in these slokas.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15.. Likewise, one who has met with dissolution during (the dom- nance of) the tamas, 18 born in the wombs of creatures deficient in intelligence
+
+Likewise, one who has died when the tamas is dominant is born in the wombs of creatures deficient in intelligence, that is, in the wombe of dogs, pigs etc The meaning is that he is born as one unfit for striving for all the onds of human life
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+He will be qualified to undertake good acts (karmaas) leading one to the path for heaven.
+
+Similarly with Tamas predominating, he will on death, enter wombs lacking in intelligence like those of dogs, pigs etc., that is, he will be incapable of achieving any human end (purushaartha) (15).
 </details>
 </details>
 </details>

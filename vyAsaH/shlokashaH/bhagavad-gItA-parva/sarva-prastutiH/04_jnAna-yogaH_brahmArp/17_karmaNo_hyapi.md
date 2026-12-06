@@ -116,6 +116,24 @@ word गतिः is to be taken to mean बोद्धव्य प्रक�
 
 भाषार्थवु-यस्मात् - याव कारणदिंद, इदु “हि” शब्दार्थवु, मोक्षसाधन भूते - मोक्षक्कॆ साधनवाद, कस्वरूपे - कर्मयोगद स्व रूपदल्लि, बोद्ध व्यवस्ति - हिंदॆ मूरनॆय अध्यायदल्लॆल्ला विशदवागि हेळिदुद रिंद निनगॆ मॊदले व्यक्तवागि तिळिद मत्तु तिळियतक्क विषयगळिवॆयो, हागॆये, निकरणि च-द्धव्य मस्ति ऎंदु इट्टु कॊळ्ळतक्कद्दु, विकर्मदल्लू कूड तिळियतक्क अंशविदॆयो, विकर्मवॆंदरेनु? ऎंबुदन्नु तिळिसुत्तारॆ. नित्य नैमित्तिक काम्य रूप दिंदलू, मत्तु तत्साधन द्रव्यार्जनाद्या कारेण च नित्य नैमित्तिकादिगळन्नु साधिसिकॊडुव द्रव्यार्जनादि रूपदिंदलू, विविधता मातन्नं - नानाविधवा गिरुविकॆयन्नु हॊंदिद कर्मवॆल्ला विकर्मवॆनिसुत्तदॆ; मत्तु याव कारणदिंद अकरणि ऎंदरॆ ज्ञानदल्लि कूड, बोद्ध मस्ति - तिळियुव अंशविदॆयो, तस्मात् - आकारणदॆशॆयिंद, मुदुको8 - मोक्षार्थिय, ऎंदरॆ अवनिंद तिळियबेकाद, करणॆगतिः - कर्मयोगद तिळुवळिकॆय मार्गवु, गहना ऎंदरॆ दुज्ञान - तिळियुवदु कष्टतरवादुदु. गहन शब्दक्कॆ प्रवेशिसुवदु कष्टवॆंबर्थवु, एतरिंद प्रवेशवॆंदरॆ ज्ञानमूलक प्रवेशवॆंब भाववु; आदुद रिंदले गहना ऎंदरॆ दुर्विज्ञाना ऎंदु व्याख्यानमाडिरुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+17 For there is in action an element which has to be understood, as also an element to be known in varied action And there is what ought to be known in non-action Inexplicable is the way of action
+
+There is an element wluch ought to be known in action which constitutes the means for the attamment of mokşa So also in varied action (mkarma) That action is varied action which has attamed diver- sity by (getting divided into) the obligatory, occasional and optional kids and by (assuming) the forms of gathering the materials requisite therefore and such activities In non-action, that is, m knowledge also there is what ought to be known Hence inexplicable, difficult to know, is the way of action of the seeker after mok sa 189
+
+What ought to be known with reference to varied action is that the diversity created by distinctions of fruits in respect of obligators Occasional and optional rituals, gathering materials for them and simular activities, should be given up, and the sustras regarded as having a singleness of purpose m aiming at the sole frut of mohga Since this (teaching) has been given in connection with the statement, "That disposition of nund which is characterised by determination is single' (II 41), it has not been explained here at length
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** What to be known in action and sameway what ought to be known in multi-form action and what ought to be understood in non action. Myterious is the way of action.
+
+The Lord now answers as to why it is so difficult to know this Karma : Something which should be known about action (karma) forming
+
+the tool of release and the multi- form, 'vikarma' or varied forms of action comprising obligatory, occasional and desire - oriented actions calling for various requisites. About non-action i. e. knowledge of the self, there is also something to be learnt. Hence the way of action to be pursued by the 'mokshaarthee' is difficult to grasp.
+</details>
 </details>
 
 विकर्मणि च बोद्धव्यं नित्य-नैमित्तिक-काम्य-द्रव्यार्जनादौ कर्मणि फल-भेद-कृतं वैविध्यं परित्यज्य मोक्षैक-फलतया एक-शास्त्रार्थत्वानुसन्धानं; तद् एतद् "व्यवसायात्मिका बुद्धिर् एका" (गीता 2।41) इत्य् अत्रैव उक्तम् इति नेह प्रपञ्च्यते।
@@ -140,6 +158,11 @@ What should be known as regards multi-form or variegated forms of Karma is that 
 
 सायात्मिका” ऎंदु हेळुव संदर्भदल्ले, उक्त मिति - हेळल्पट्टिरुवदरिंद, नेह प्रपंच्यते - इल्लि विस्तरिसि हेळुवदिल्लवु. ई श्लोकदल्लि विकर अकर शब्दगळिगॆ अर्थमाडुवदक्कॆ कॆलवरु तुंबा क्षेश पट्टिरुत्तारॆ. श्री वेदव्यासर प्रयोगगळॆल्ला गुरुमुखेन शास्त्रार्थवु उपदेश रूपवागिरलि, ऎंब आशयदिंद गूढवाद अर्थवुळ्ळवुगळु. अवुगळ अर्थवन्नु प्रकरणानुगुणवागि अन्वयिसबेकेविना बरी वु त्पत्तिय मूलक तोरिबरुव अर्थगळन्नु हेळिबिट्टरॆ सामंजस्यक्कॆ विरोधवु. कुरु करॆव - कर्मयोग वन्ने माडु ऎंदु हेळि कर्मयोगद स्वरूपवन्नु हेळुव संदर्भदल्लि अवु करयोगक्कॆ सेरिदुदागि अल्लि हेळबेके विना, विकरवॆंदरॆ विरुद्ध करवॆंदू, अकरवॆंदरॆ कराभाववॆंदू अल्ल माडिदरॆ, अप्रस्तुत विषयवागुवदिल्लवे ? गहना करणगतिः ऎंदु उपसंहारमाडि हेळुव संदर्भदल्लि विरुद्ध कर्म मत्तु कराभावगळ विषयगळु तिळियदे इरुवदु कयोगस्वरूपज्ञानक्कॆ हेगॆ दुर्ज्ञानतॆयन्नुंटुमाडीतु ? गहना करणगतिः ऎंदु मुगिसिरुवद रिंद, विकर अकरगळॆरडू करयोगक्कॆ सेरिदवॆंबुदू, अवुगळ विषयवन्नू चन्नागि तिळियुवदू आवश्यकवु ऎंबुदू सुव्यक्तवु.
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Since as per shaastras only one result is looked for, what requires to be known w.r.t. variegated forms of Karma is to renounce (i) attribution of difference of fruits in obligatory/occasional/desire- oriented rites and (ii) acquisition of things required for their performance. The text 2. 4 teaches this - The resolute mind is single - pointed' and no eleboration done here (17).
+</details>
 </details>
 
 कर्माकर्मणोर् बोद्धव्यम् आह --
@@ -154,6 +177,11 @@ Sri Krsna explains what must be known in regard to action and non-action.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 गहना कणो गतिः ऎंबल्लि गतिशब्दवु हिंदॆ हेळिद बोधं ऎंब शब्ददल्लि तोरुव अवन्ने बोधिसुत्तदॆ. ॥१७॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krsna now) mentions what ought to be known in res- pect of action and non-action
 </details>
 </details>
 </details>

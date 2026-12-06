@@ -1026,6 +1026,771 @@ W. A. n. 2. 98. दया शतक, (0) D. 2. n. 9. N. (३) रामा. य�
 कॊनॆय आरु अध्यायगळिंद सेरिद षट्टदल्लि हेळल्पडुवदन्नु सहिसु त्तारॆ. प्रधान कारणावस्थॆयल्लिरुव अचिद्दव्यवु, पुरुष - प्रकृतियिंद सेरिद, मत्तु सेरदिरुव जीवात्मनु (जात्येकवचनवु इदरिंद बद्ध स्थितियल्लि मुक्तस्थिति यल्लिरुव जीवात्मरु हेळल्पट्टरु, व्यक्त - महदादिगळिंद सेरिद देवतिरनु व्यादि रूपदल्लिरुव कार्य समूहवू, सन्वेश्वरनू - इवरुगळ, विवेचनं - पर स्पर - वैलक्षण्यवू, करधीर्भक्ति - कर्मयोग ज्ञानयोगयुक्तवाद भक्ति योगवू, इति - ऎंबुदन्ने, आदिः - मॊदलागि उळ्ळ, पू शेषः मॊदलु हेळि दुदरल्लि मिक्किदुदु, अनि मोदितः - कॊनॆय पट्टदल्लि हेळल्पट्टितु. ई श्लोक तात्पर्यार्थवन्नु श्री भाष्यकाररु १३नॆय अध्यायद अवतारिकॆयल्लि विशदीकरिसिरु त्तारॆ. पुनः १६नॆय अध्यायद अवतारिकॆयल्लि ई षट्टवन्नु ऎरडु त्रिकगळागि विभागिसि मूरु मूरु अध्यायगळ सह तात्पर्यवन्नू अनुग्रहिसिरुत्तारॆ. अवुगळन्नु परांबरिसबहुदु. हिंदिन ऎरडु पट्टगळल्लि प्रकृति पुरुषरेनु, अवुगळ सम्मेळनदिंदुंटाद प्रपंचवेनु, ईश्वरनेनु, हीगॆ तत्वत्रयगळ याथा त्मस्वरूपवू, कर्मयोग ज्ञानयोग भक्तियोगगळ स्वरूपवू, अवुगळन्नु स्वीकरिसुव प्रकारवू शोधनमाडल्पडुत्तदॆ. शोधनॆ माडल्पडुत्तदॆंदु हेळि रुवदरि॰द पुनरुक्ति दोषविल्लवॆंब भाववु. इवुगळल्लि मूरु तत्वगळ शोधनवु मॊदलिन मूरु अध्यायगळल्लू, कॊनॆय मूरु अध्यायगळल्लि ई मूरु योग गळ अनुष्ठानवू विशोधिसल्पडुत्तवॆंब तात्पर्यवु. हीगॆ मूरु षट्टगळल्लि उपपादितार्थगळन्नु संग्रहश्लोकगळिंद तिळिसि, अनंतर १८ श्लोकगळिंद १८ अध्यायद अर्थगळन्नु संग्रहिसि हेळुत्तारॆ. अवुग ळल्लि मॊदलनॆय श्लोकवु प्रथमाध्यायार्थवन्नु सूचिसुवंथाद्दागि उपो द्घातवागिरुत्तदॆ. प्रथमाध्यायद अर्थ मात्रवे अल्लदॆ द्वितीयाध्यायद पूर्वभागदर्थवन्नू ई ऐदनॆय श्लोकवु ऒळगॊंडिरुत्तदॆ. आदुदरिंदले ई श्लोकदल्लि प्रथमाध्यायद संग्रहाभिप्रायवॆंदु हेळलिल्लवु. मिक्क मुंदिन १७ श्लोकगळल्लू आयाया अध्यायदभिप्रायवॆंदु हेळल्पट्टिरुत्तदॆ.
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः) - उपोद्घातः</summary>
+
+Source: M. R. Sampatkumaran, *The Gītābhāṣya of Rāmānuja* (1985), Google Drive OCR
+
+**Translator's Introduction**
+
+Sri Ramanuja 18 believed to have written nine works. These are (1) Vedartha-sangraha, a concise statement of the philosophical doctrines of the Vedas, with special reference to important passages in the Upanisads; (11) Vedanta-sära, a very brief commentary on the Vedanta-Sutras, (111) Vedanta-dipa ('lamp of the Vedanta ') a longer commentary, but still brief, on the Vedānta-Sutras; (iv) Śribhāṣya ('the beautiful commentary'), a fairly comprehensive commentary on the Vedanta-Sutras which systematically refutes all schools of thought, heterodox as well as orthodox, other than Vissfädvaita, and forms the locus classicus on this particular branch of Vedanta, (v) Saranāgatı-gadya, a prayer in poetic prose, based on unbounded faith in the Lord's grace and describing complete surrender to His will; (vi) Sriranga-gadya, another prayer in poetic prose, describing the famous shrine at Sriranga and the gracious presence of the Lord there as an icon; (vi) Sri-vankuntha-gadya, yet another prose poem, describing the glories of Heaven and the beatitude of salvation, (vi) Gita-bhasya, a commentary on the Bhagavad-gitä; and (ix) Nitya, a manual of everyday worship and devotion.
+
+The order of composition of these works is not known. But one or two facts concerning this matter stand out distinctly. Bri Ramanuja specifically refers to the Vedartha-sangraha more than once in the course of the Sribhasya. That makes the latter work posterior in point of time to the former. And what is more important for us here, we find that the greater part of the commentary on the Gitā (x. 2), identical with a passage in the Sribhāṣya (I. i. 1) It is of some interest to see whether we can get a hint as to which is the earlier of the two
+
+Our impression is that the passage which forms an integral part of a complicated series of arguments in the Sribhāṣya 18 likely to have been taken over from there to the Gita-bhasya. The discussion about the true purport of several Śruts passages while not entirely out of place in the commentary on the Gita, is certainly more relevant to the context in the Sribhagya, where the significance of the famone Chandogya text, Tattvam as' (That thou art), is under consideration. Moreover, two minor considerations seem to bear this out. Towards the end of the argument and before deprecating the length of the discussion, the Sribhagya uses an analogy from the commandments
+
+relating to new and full moon sacrifices from the karmakanda of the Vedas. This might well have been omitted in the commentary on the Gita as being too technical. Secondly, it is significant that one passage from a later chapter of the Git which is quoted in the passage has its purport explained. This may be quite essential in a discussion of the Brahma-sütras, but it is unnecessary in a commentary on the Gita where the stanza will be explained in due course. This appears. to be almost the only place in the Gita where a stanza from a later chapter 18 explained in advance
+
+Dr J. A van Buitenen in his Introduction to his Rāmānuja an the Bhagavadgitä' has arrived at the same conclusion, arguing on different grounds He points out that, while quoting the Vedanta- sutras in the commentary on the Gita, Sri Ramanuja seldom seeks tb define or establish their purport. "it 18 apriori improbable that Ramanuja would have referred to the Sutras in corroboration of his Gitä interpretations, if he had had no reason to consider these vital texts to be sufficiently known to his fellow-philosophers, only after composing the bhasya on the Sutras he could refrain, as he does from commenting in detail on the Sutras to which he refers'
+
+"This Is supported by "the amplified interpretations of the Gita-bhāṣya where the interpretations of the Sribhasya are enlarged upon, the implicit references to the Sribhashya when Sutras are quoted in direct corroboration of his Gita commentary, and the a prior probability that the Sribhagya as an epochmaking commentary on a vital Vedanta text, preceded the Gitä-bhashya in which moreover the most important véstadvarta views, set forth in the Sribhasya, are taken for granted."
+
+To Sri Ramanuja, as to other great acāryas, the Gitā is an authoritative scripture, laying down tenets of faith and teaching ways of life and realisation He interprets it of course from the standpoint of the philosophy of Visistädvasta, the non-dualism whose Supreme Principle is endowed with modes and attributes The Lord, the individual selves and inert matter constitute a kind of complex, organic triune unity. Both individual souls and matter are the body of the Lord, who is the soul of all Roughly, Visistädvarta may be said to accept the position set out in the well-known couplet of Pope :
+
+All are but parts of one Tremendous Whole, Whose body Nature is and God the soul.
+
+Such being the case, the world is real and experience is not illusory, The Lord is free of the slightest trace of evil and is full of auspicious qualities like love, glory, power, beauty, etc. The sorrows and sufferings of the individual souls in the world are due to their own past karmas Salvation is the state of freedom from all association with matter. It is a beatific state in which the soul enjoys unalloyed and never-ending happiness in the presence of the Lord, acquinng many of His divine qushties like omniscience, etc
+
+The means of salvation, as taught in Sri Ramanuja's commentaries on the Vedanta-sutras and the Gitä, 18 primarily bhakti or loving devotion Prapatti or self-surrender is also hinted at, and what this has meant for the later development of Vségadvaita, we shall see presently
+
+This system of thought came down to Sri Ramanuja from hoary tradition In the Sribhasya and Vedärtha-sangraha, he refers to earlier thinkers of his school like Bodhayana, Sanka, Dramida and others More particularly, he learnt his lessons in philosophy and religion from the disciples of Sri Yamuna, who in turn had been inspired by the disciples of his grandfather, Nathamuni.
+
+So far as the commentary on the Gita is concerned Sri Ramanuja 18 indebted to Sri Yamuna's Gitärtha-sangraha, which is given in an appendix to this volume This 18 a short metrical treatise in 32 stanzas which analyses the Gitä chapter by chapter as well in groups of six chapters and as a whole Sri Vedanta Desika in his commentary on the Sangraha declares that Sri Yamuna was taught by Ramamıéra his grandfather's views on the Gita. In view of the detailed analysis offered in the Sangraha which presupposes a settled interpretation of every stanza of the Gitä, this seems plausible. Moreover, Nathamuni was, according to tradition, an adept in yoga; and both the Sribhāṣya and the commentary on the Gita treat the discipline of devotion as essentially a kind of yoga It is to be noted that, according to the same tradition, the secret of his yoga could not be taught to his grandson through a mischance.
+
+Sri Ramanuja takes up the scheme of the Sangraha and fills up the outline with competent consistency His commentary starts with a stanza praising Sri Yamuna, and he proceeds to quote extensively the stanzas, words and phrases of the authoritative summary There 18 nothing in his commentary which departs from the Sangraha, so far as can be seen Any speculation that he varies the emphasis
+
+here and there must remain pure guessing and nothing more. No doubt, some of the stanzas of the Sangraha may seem obscure without the basis of Sri Ramanuja's commentary and the explanations of Sri Vedanta Deáka in the Gutärtha-sangraha-raksa The latter 18 based on Sri Ramanuja's commentary and to some extent on oral tradition.
+
+The Sangraha on which Sri Ramanuja's commentary is based puts forward views differing from many extant interpretations of the Gita. Sri Sankara himself refers to many commentaries explaining the sacred text word by word and sentence by sentence and examining critically its import. In particular, the views of a Vrittikara on the Gitä he controverts here and there Sri Vedanta Desika refers by name to Pisacha, Rantideva, Gupta, Sankara, Yadavaprākāśa, Bhaskara, Narayanarya and Yajnasvamin as authors of commentaries on the Gitä. Evidently, Sri Ramanuja's work had to make its way among these. But he has chosen to be expository rather than polemical in his bhasya, and that means that he has not referred to the views of previous writers except by implication Sri Yamuna is the only writer whose views on the Gita are specifically quoted by Sri Ramanuja
+
+Writers on Vistadvasta often try to review philosophical systems by an analysis of five topics, artha-pañcaka These are the nature of God, the nature of the individual soul, the state of final emancipation and beatitude, that which prevents the souls from attaining this and the proper way of attainment and realisation The teachings of the Gita, as understood by Sri Ramanuja, are now briefly summed up under each of these heads
+
+According to Sri Ramanuja, the Gitā teaches a loving, personal God, full of all kinds of auspicious attributes. Unlike the Upanisads, some important texts of which have been understood by Sri Sankara as declaring the Brahman to be without attributes, the Gitä hardly refers to an Absolute standing outside the sphere of all relations One argument advanced by the followers of Vistadvaita is that God 18 spoken of in the Gita in all the seven or eight cases known to Sanskrit grammar. Here are a few examples of the nominative, accusative and other cases in order. The Lord, dwelling in the heart, causes each being, mounted on the machine of the body, to move through the workings of the gunas of the prakrti (XVIII. 61). To
+
+cross beyond the māyā, one has to seek Him as refuge (VII. 14); when liberated from the bonds of karma, one atteins Him (IX 28). By Him the world is pervaded (IX 4). Because Arjuna is dear to Krsna, the latter speaks for his good (XVIII 65) There 18 nove higher than Him (VII. 7) Many births of His has passed away, all of which He knows (IV. 5) One will live in Him alone, if one's attention is fixed on Him and one's will directed to Him (XII 8). These statements illustrating a somewhat scholastic argument are taken to indicate that God, according to the Gita, is involved in all kinds of intimate relations with the world
+
+The central teaching of the Gita about God, according to Sri Ramanuja, is that He is the soul of the universe "I am the self, O Arjuna (Guḍākesa)," says Sri Krsna, "seated at the hearts of all creatures" (X 20) Earlier (VII 7), He has declared that the whole universe 18 strung on Him like gems in a necklace This is made very clear by the statement that He has two prahrtss, a higher and a lower The latter consists of the material universe, while the souls which sustain the material universe, constitute the higher prakrt of the Lord (VII. 4-5) Further support to this characteristic vissstädvantic conception of the unity of the universe is found in Arjuna's description of the universal form of the Lord in XI 40. "You pervade all, therefore You are all."
+
+In his commentary, Sri Ramanuja is never tried of calling attention to the auspicious qualities of the Lord. His beauty and His grace, His love and His mercy are stressed again and again. Commenting on the statement in VII. 18 that the man of wisdom among the four types of devotees 18, in the Lord's own opinion. His soul, Sri Ramanuja explains that this means that the Lord cannot sustain Himself without such a devotee Since what sustains one is one's soul, the devotee is the soul of the Lord. Differing from other commentators, he interprets X 10 in such a way as to bring out the affection with which the Lord bestows devotion on those who worship Him with a view to attain constant union with Him Thus, Sri Ramanuja's commentary 18 throughout rich with the suggestion that the Lord is continually striving to win the struggling souls to salvation.
+
+The stress laid on the Lord as the antaryamın or internal controller of all is, in Vistadvasta, the basis for a wise toleration in religion and philosophy. In his commentaries on VII 21 and IX 23 and 25, Sri Ramanuja points out that the worship of every god or ghost or
+
+goblin is ultimately the worship of the one God and that all modes of worship ultimately reach unto Him.
+
+That the Lord has a form of His own is one of the important tenets of Visstädvarla Sr. Ramanuja has frequently found occasion to describe aspects of this form in the course of his commentary Of the form in the supreme heaven, there are hints in phrases like aditya-varnam tamasah parastat, Him who is of sunlike lustre and beyond darkness (VIII 9) The universal form described in Chapter XI 18 regarded as one peculiar to the Lord A human form 18 associated with Him in His incarnation as Sri Krsna, though it is described in the commentary on XI 50 as endowed with four arms We have to presume that, in spite of this indication, fools mistook Him to be a mere man (IX 11) The noteworthy feature about the forms assumed in incarnations is that they do not in any way detract from the greatness and glory of the Lord They are, however, indicative at the same time of His abounding grace. In his introduction to the Gita and again in his comments on IV. 8-9, Sri Ramanuja makes it clear that the Lord incarnates particularly with a view to show Himself to His devotees and also to win new devotees, if possible, by revealing His ravishing form and winsome qualities The measureless charity which lies behind this divine mission can be understood in a way, if we reflect on the manner in which, for instance, the Lord whose unique and ineffable form 18 beyond mortal vision, made Himself visible to the eyes of all as a man among men in His incarnation as Krana. Not only this He showed Himself publicly as the menial charioteer of Arjuna! Sri Ramanuja is profoundly moved by the contemplation of this manifestation of divine grace.
+
+The individuals souls, according to Sri Ramanuja, are real and many. He argues that this is supported by the stanza with which, in bis view, the teaching of the Gitä opens-II. 12. There Sri Krsna refers to 'I', 'you', 'these' and 'all of us' Were it the Lord's intention to teach unqualified monism, it 18 argued. He would not have set about teaching an illusion to Arjuna. The plural 18 similarly used when talking of those who have attained final emancipation For example, in XIV 2 we have "Those who resorting to this knowledge attain the possession of qualities that characterise Me, are not born even at the time of creation, nor hurt at the time of dissolution". Another instance 18 XV 4, where it 18 declared that those who are constant in the contemplation of the self go to that INTRODUCTION
+
+τίχ
+
+Immutable destination The argument may appear too slender to bear the weight of a conclusive inference about the status of the individual self But it helps, along with other arguments of more importance. Moreover, Sri Ramanuja was under an obligation to reply to Sri Sankara's explanation that the use of the plural in II. 12 18 "with reference to distinction among bodies" and "not because of the opinion that the Self is more than one".
+
+Each individual self is regarded by Sri Ramanuja as an atomic quantum of knowledge and consciousness. This 18 dharms-bhūta- jñāna, consciousness as a substance. Consciousness also functions as an attribute of the soul, as dharma-bhūta-jñāna, and in this role it is liable to expansion and contraction The awareness of the soul increases or decreases according to the predominant quality of the matter with which it is in contact, and this in turn is largely the fruit of past karmas This is indicated in the comments on various verses, particularly V 16 and those in Chapter XIV
+
+The soul stands in a relation of superionty to the prahrts on material Nature, and of inferiority to the Lord It 18 described in VII. 5 as the higher prakrts of the Lord, by which the lower prakrti of matter is sustained. Sri Ramanuja misses no occasion to point out that, just as the body obeys the soul, so both souls and matter obey the Lord. It is an amsa or part of the Lord in the sense that it 18 His inseparable attribute and an attribute is part of the qualified whole.
+
+The soul is generally described to be of the nature of knowledge and bliss Sri Ramanuja has no quarrel with this position, but be would go deeper into the matter and find the essential nature of the soul in its sesatva, its dependent existence for the sake and delight of the Lord. Describing the man of wisdom among the four types of devotees mentioned in VII 16, he writes that tais devotee knows the nature of the self to be such as to have its sole delight in subservience to the Lord, as stated in the teaching that it forms the higher pralerts of the Lord (VII. 5) Or, explaining brahma-bhuta in XVIII 54, he observes that it refers to one to whom the realisation has come that the soul has for its essential nature complete subservience to the Lord and for its form unlimited knowledge
+
+In the state of samsara, the soul does not realise its essential nature. Its attributive knowledge (dharma-bhūta-jñāna) 18 shrunk, on account of the effects of karma The bondage of karma, conceived
+
+H
+
+of as without a known beginning, is capable of being brought to an end through various methods prescribed in the bästras.
+
+When this happens, the soul attains emancipation. In the state of salvation, it enjoys limitless knowledge and bliss. Sri Ramanuja, however, makes it clear that the soul does not merge into or become one with the Lord in this state of ultimate freedom In XIV. 2, Sri Krsna describes the emancipated souls as having attained community of characteristics with Himself This bears a close resemblance to the teaching of Mundaka Upangad (III. 1 3) that the freed soul, devoid of all stain, attains the state of highest similarity or equality with the Lord. Sri Ramanuja quotes this scriptural text in the commentary on VI. 30 and other places In view of the stress laid on the essential nature of the soul being one of subservience to the Lord, it may be gathered that even bliss in the state of salvation connotes little more than service to the Lord
+
+Just as different schools of thought in India have entertained different views about the summum bonum, similarly they have looked to varied disciplines for its attainment. The Gita is largely concerned with these Sri Ramanuja seeks to show in his commentary here as in that on the Brahma-sutras, that bhakts-yoga, the discipline of devotion to God, is the way of salvation. Under II. 10, it is declared that the entire teachings of Sri Krens from II. 12 to XVIII. 66 are meant to establish the truth about the individual soul and the Lord and the way of realising it through the path of devotion, as supplemented by those of works and knowledge. The introduction to Chapter III tries to show that Sri Krsna's main purpose is to teach, as the means of attaining the Lord, the way of devotion, which is variously described as knowing, worshipping and meditating It is extolled in many places in the text as well as the commentary in various ways-for instance, under IX. 1-2, XI 54, XII. 2, 6-7 and 20 and XVIII. 65. It is described as loving and uninterrupted meditation on God and service to Him in many ways under IX. 34 and XVIII. 65. Worship is defined in both these places as paripurna sepa-vytti, the activity arising from complete dependence.
+
+It may be added that Sri Ramanuja has included worship in temples as part of the way of devotion taught by Sri Krapa. Vide comments under IX. 34 and XII. 19. The offerings of leaves, flowers and water mentioned in IX. 26 suggest this mode of worship.
+
+The way of devotion taught in the Gita is regarded as a late stage in spiritual progress. The aspirant is required to start with the karma-yoga described in Chapter II. This may be briefly described as the performance of the obligatory and occasional rites prescribed in the sastras for various varnas and aéramas with the knowledge derived from the sastras that the self 18 different from the body. The fruits of the works are to be given up Even rituals intended for the satisfaction of desires are to be undertaken according to one's resources but the fruits are to be given up and the rites performed for the sake of salvation A course of karma-yoga of this kind 18 potent in destroying the effects of the sins that obstruct one in pursuing the way of knowledge or jñina-yoga. The objective of the latter 18 to realise the nature of the individual self as made up of knowledge and bliss. This requires constant reflection over the essential nature of the self which can be understood only when it is contemplated as it will be in a state of separation from the body
+
+Constant contemplation of this kind leads to the state of steady wisdom described in Chapter II. Four stages in the progress of the sage are set out in II. 55-8 The Tatparyachandrika sums up the description of the accomplished jñana-yogin as one whose delight 18 in self-realisation, who speaks only about the self, whose sitting is intended only for meditation and who moves about only in order to subserve self-realisation.
+
+18
+
+In the concluding stanza of the second chapter, what is called brahmi sthat is mentioned Sri Ramanuja explains: "This state of performing work unattached which is based on the knowledge of the eternal self and which aims at the (state of) steady understanding, 18 the brahmi state which brings about the attainment of the brahman (1e, the self)" All this brings out the Sangraha's definition of jñāna-yoga as "the abidance (through ceaseless meditation) in the pure self by those who have controlled their minds "
+
+8" (23)
+
+It is to be noted that the performance of prescribed rituals and duties is not to be given up, except during periods of mystical rapture known by the name of samadh Even when the realisation has been attained and the gain in spiritual insight, one is bidden to carry on the performance of duties. This will prevent a relapse.
+
+In Chapters III to V, a different type of karma-yoga is taught. It is capable of leading to self-realisation directly and without the intervention of jääna-yoga. It involves a fuller knowledge of the
+
+nature of the soul and includes the practice of meditation on the self not being the agent of actions. Here too we have the performance of duties without the desire for the fruits thereof The difference between jääna-yoga and this kind of karma-yoga which includes within itself a knowledge of the self appears to be that in the former the performance of works is minimal and meditation is started too soon and without proper training
+
+In Sri Ramanuja's view, the Gita teaches this karma-yoga for all and issues warnings about the dangers and pitfalls of jñana-yoga Even those who may feel qualified for the practice of jñana-yoga should practise karma-yoga in order that they may not set a wrong example before the people (IV. 20-21) No less than 13 varieties of this karma-yoga are taught, according to Sri Ramanuja, in IV 25-29. It is worthy of note that those aspirants who are called yoga-yajñāh (IV 28) are described as resorting to sacred rivers and tanks and holy places This bears a close relationship to the gloss on 'inat-karma' in XII 10 that it refers to the construction and maintenance of and service and worship in temples
+
+The discipline of concentrated meditation actually leading to self-realisation is described at some longth in Chapter VI It resembles the astanga-yoga of Patanjali, but is at the same time slightly different in some details therefrom Four stages of final realisation are des- cribed in verses 29-32 of that chapter, according to Sri Rāmānuja These are (1) the realisation that all souls are similar to one another on account of their being of the nature of knowledge, (11) the realisa- tion that the individual souls, when purified of the effects of both virtuous and sinful actions, attain many of the attributes of the Lord and reveal His powers and glories, (1) the realisation even outside the trance of samādhs that all individual souls are similar to one another un being the inseparable modes of the Lord, and (iv) the realisation that all souls are similar in having nothing to do with relationships based on the bodies they dwell in It is to be noted that the karma- yogin, starting with a theoretical knowledge of the self, progresses to direct experience of the nature of the self.
+
+Two paths, it is suggested, open out before those who succeed in self-realisation They may desire to realise God and attain to eternal union with Him Or they may consider as their summum bonum a state of the soul in which it is freed of all association with the prakrt and reveals in its innate knowledge and bliss This latter
+
+goal is known as kasvalya ('aloneness') in Visstädvarta. It has to be carefully distinguished from the kasvalya which is the final state of release of the Sankhyas, and that which constitutes the mokṣa of the Advantins
+
+In the school of Vedanta represented by Sri Ramanuja kasvalya 18 a kind of moksa, in that there is no return to samsara for a soul attaining it The difference between the moksa characterised by full experience of God and kawalya is succinctly set down in his commentary on the Gita under VIII 22 and in the Sribhāṣya (IV 3 14) In the case of moksa the primary experience 18 about God who has the soul for His attribute in the case of kaivalya, the experience is about the individual soul, though God comes into the picture secondarily as the soul of the soul There is difference of opinion between the two sects into which the followers of Sri Rāmānuja are divided, about whether or not the state of kaivalya 18 final, though both agree that it 18 inferior to the full experience of God in the freedom of moksa Those who follow the lead of Sri Lokacarya take the view that kawalya cannot lead to anything else Sri Vedanta Desika, on the other hand, argues that kasvalya is a halfway house to salvation, whence progress to the highest moksa is possible and indeed inevitable
+
+The self-realisation of those who desire eternal union with God necessarily leads them to the discipline known as bhakti-yoga or the way of devotion If the true nature of the soul is sesatva, existence dependent on God, then surely devotion to God will spring up. And devotion will lead to ceaseless meditation on Him
+
+In the introduction to Chapter VII, bhakts 18 summed up as a mode of worship which consists of unceasing and loving remembrance of God He equates it with the saving knowledge which, according to many passages in the Upanisads, enfranchises the soul from samsara This 18 one of the central doctrines of Visstädvanta, and the exposition here may be compared to that in the reply given to the small objection (Laghu-pürvapaksha) at the outset of the Sribhāṣya The point is that mere knowledge of the scriptures cannot lead to final release Devotion, meditation and worship are essential
+
+In the last stanza of Chapter IX, Sri Krapa teaches "Be one whose mind is placed on Me Be My devotee Be My worshipper Prostrate before Me" This is repeated in XVIII 65
+
+God 18 to
+
+be thought of as the Ruler of rulers, the opposite of everything that is evil and the sole seat of auspiciousness. His enchanting form and His mercy, parental solicitude and magnanimity as well as majesty are to be thought about Meditation on the Lord has to be with devotion God must be felt as exceedingly dear In this spirit worship also has to be conducted. "Worship, indeed, means the course of conduct of one who is completely subservient Worship 18 well known to consist of presenting all objects of enjoyment, such as those offered in ceremonial acts of homage (like lights and incense), those which com into close contact with the body (such as sandal paste and garlands of flowers) and those meant to be eaten What 1s said amounts to this Become one whose mind is placed on Me in such a manner that you will got engaged in My worship brought about by love the excellence of which is unbounded and which springs from an experience of Myself." In addition, one has also to bow down in exceeding humility towards the Lord The Sangraha sums up bhakti-yoga as 'abidance in such things as one-pointed devotion to the Supreme Being'
+
+It is further pointed out there that the man of wisdom among the devotees has no joy and sorrow other than union with and separation from the Lord He feels that he has gained his self only through meditation on the Lord, vision of Him through such meditation, teaching about Hun, bowing down before Him, praising His auspicious qualities and reciting His namos
+
+The activities of his senses, will, intellect and vital energies are concentrated on Him. He should perform all things from his own duties to the practice of devotion prompted solely by the love of God God must be regarded as the only means for salvation, and not anything else
+
+Bhakti-yoga, as described above, cannot be practised all at once. Sri Krapa hints at stages in the development of bhakts in the Gitä, and these hints are explained by Sri Ramanuja. A vague feeling of reverence or friendliness towards God may be called bhakts; so too, the ardour of the devotee to whom separation from God for even a moment is unbearable. Sri Krapa refers to the initial state of devotion as well as its culmination In XI. 54 He declares that only through exclusive devotion it is possible to know, see and enter into Him. It 18 obvious that the devotion required for knowing, seeing and entering into Him cannot all be of the same stage. In XVIII (54-55), again, such stages are referred to.
+
+Tradition has defined at least three such stages in the progress of bhakts. Elsewhere-in Sri Ramanuja's prose hymns--these are called para-bhakts, para jñāna and parama-bhakts Under XI. 53-54 T.C. explains that devotion in the initial stage is a merely favourable disposition towards God, it has its roots in the effects of good deeds done in earlier births, it arises from conversation with the good and pious, and it is helpful in giving one knowledge of God as taught in the sastras Then comes an intense desire to see God; para-bhakts where this is found is the means for a direct vision of God. After the vision arises the ardour for the complete experience of God in all its fulness which marks parama-bhakt Thus it is this parama-bhakts which constitutes the inmediate means for final release
+
+In the Sribhasya, bhakts-yoga is associated with various forms of meditation on the Brahman known as the brahma-vidyas. These are not specifically referred to by Sri Krsna Sri Ramanuja shows (under VIII 3 and 21) that the seeker after kawalya practises the vidya of the five fires. It is to be presumed that any other brahma- vidya may be practised by the bhakti-yogin seeking the salvation of God-attainment
+
+The Gita 18 content to point out, like S B (III 3 44), that Narayana is the object of meditation in all the vidvās
+
+Bhakti in forms which cannot be included in the bhakts-yoga associated with the vidyas, is also mentioned by Sri Krsna In XII 10, according to Sri Ramanuja, there is a reference to the cons- truction of temples, their maintenance, worshipping the Lord there, uttering His names and such other things, all carried out with love This 14 suggested to be the sprout of bhakti Again, in XI 24, it is declared that those who find refuge in Sri Krsna, whatever their caste or sex, even though they may be of sinful birth, will reach the supreme goal. It is obvious that the bhakts taught here is open to all without reference to caste or sex Similarly, in XVIII. 44-45, the Sudra is assured of supreme beatitude, even like members of the other three castes It is clear that a kind of bhakti-not to speak of prapatis-is open to him
+
+An essential preliminary to the practice of bhakt-yoga is self- realisation In the commentary on XVIII 66, it 18 suggested that countless sins of commission and omission stand in the way of our
+
+taking up bhakts-yoga, the grand way of salvation. The practice of karma-yoga and perhaps also jana-yoga till the attainment of self- realisation will mean the wiping away of these sins They may also be wiped away wholly or in part by the performance of expiatory rites.
+
+Prapatts or complete reliance on God's grace and self-surrender to Him is pointed out as a substitute for these expiatory rites in this context Here, as under the Vedanta-sutras (particularly under III 2 34), Sri Ramanuja hints at a teaching, implicit in most of his writings and made explicit in his Saranagati-gadya. The later history of Vissgladvasta shows emphasis on prapatti to the exclusion not merely of karma and jñāna, but also of bhakti It is of some interest to enquire why Sri Ramanuja chose in what may be called official and canonical works to teach bhakti, while practising prapatti and celebrating it lyrically
+
+Prapaths as a way of salvation relies purely on God's grace After all, every path to final beatitude derives its value ultimately from God's approval His grace therefore can work outside the limits of the way of works or that of knowledge or that of devotion Only those are saved really on whom the saving grace of God falls, though redemption often is traced to some prescribed way of salvation or other
+
+There is scriptural authority available for prapatti as for other paths A passage found both in the Katha and Mundaka Upanisads declares that God reveals Himself only to those whom He chooses In the Svetasvatara Upanisad, Revelation teaches by example "Being desirous of winning salvation, I seek refuge." What 18 briefly taught in texts like these is elaborated in the epics and the purānas In the Ramayana, the episode of Rama's acceptance of Vibhisana is taken to be one such elaboration The Gita of course 18 taken to teach it in XVIII 66 The Tamil mystics known as the āzhvārs, whose poems have been raised to a position of authority and described as the Tamil Veda, have also taught prapatti They have clearly referred to the Gita as recommending prapatti (as in Tiruväymozhi VII. 5. 10). Sri Yamuna, who was the acknowledged preceptor of Vésstädvasta, before the rise of Sri Ramanuja, has also taught prapatts in his well-known devotional poem, Stotra-ratna
+
+Sri Ramanuja thus had a long tradition behind him in his teaching about prapath. The diffidence of one putting forward a new teaching
+
+need not have affected him in this case That still he should have stressed bhakt rather than prapatti in his commentaries on the Vedanta- Sutras and the Gitä may perhaps be accounted for by the audience to whom these works were addressed. Sri Ramanuja's polemical works on the Vedanta were probably intended to persuade to his way of thinking those wedded to the ways of jñāna, jñāna-karma- sam uccaya and karma If they could be converted to faith in bhakts, Sri Ramanuja's purpose would be nearly achieved. And he might have felt that bhakti, linked or identified with the upasand of the Upanisads, was nearer their way of thinking than prapatti
+
+The
+
+The claim of the Gita to teach the way of redemption to all, irrespective of caste or sex, also strengthens the case for prapatt being regarded as the essence of Sri Krapa's instruction traditional bhakti-yoga is allowed only to those entitled to study the Veda The Gita specifically reaches out to tho-e lacking qualifications prescribed for bhakti-yoga As we have seen Śr Krena also teaches a bhakts different from bhakti-yoga, and it may be closely related to prapatti
+
+Śri Rāmānuja's commentary on the Gita and the Vedānta-Sûtras do not contradict the stress laid on prapatts In the Śribhāṣya (III 2 34), he writes that "it is appropriate for the Supreme Person who is the object of attainment, to be Himself the means of attaining Him" and that "the scripture deolares that none else can be the means (of attaining Him than He Himself)" The idea of the Lord being the means 18 mentioned in the Gitu more than once The Sangraha also concludes with the recommendation that the Lord must be seen to be the means
+
+Be that as it may, prapatte has always been the orthodox doctrine among the followers of Sri Ramanuja And the Gita 18 generally interpreted by them as teaching prapatti It is pointed out that Arjuna seeks protection through prapaths, when at the commencement of the Gitä, he entreats Sri Krepa to teach him (II 3) Sri Krsna Himself refers to prapatts off and on in the course of His teachings For example, He declares that those alone can cross māyā who have resorted to prapatts (VII 14) Again, prapatti is also taught in XV. 4 and XVIII 62 And finally, it is claimed, the teaching of prapatti 18 specially given in XVIII. 66 After noting Arjuna's overwhelming diffidence in the face of the difficulties presented by the paths of karma, jana and bhakts Sri Krsna advises him not to lose heart,
+
+but to surrender himself entirely to divine grace. In this way, the Gita is regarded as saying its last words commending prapatti
+
+The method adopted by Sri Ramanuja is based on certain assumptions common to Indian teachers expounding sacred works They believe that the revealed scriptures are self-consistent Any apparent contradictions or inconsistencies can be reconciled by one who diligently seeks for principles of harmony and consistency It 18 further assumed that the Gita as a work of secondary authority reinforces and elaborates the teachings of the Upanisads Sri Ramanuja's method of dealing with the śruti texts and their parallels in the Gitä 18 found well illustrated under XIII. 2 A Svet. Up text provides the authority for the plurality of selves Sri Rāmānuja finds it taught in II 12. Similarly, X. 20 18 supported by the famous Antaryāms-brāhmana of the Brh. Up The venu Purana is an important smrt on which Sri Ramanuja frequently relies to support or clarify the teachings of the Gitä
+
+Śri Rāmānuja assumes not merely harmony between the Gitā and the Upanisads he also finds the Gita itself coherent and cogent Modern scholarship delights in finding anomalies and contradictions in ancient works It is a large assumption that the writers of the past were incapable of writing consistently. This assumption 18 frequently made with reference to the Gita by those who have no patience to study the work in the light of its own synthesis and unity Sri Ramanuja gives an effective demonstration of interpreting the Gita in the light of the Gitä itself
+
+He remembers that the Gita 18 a dialogue between a sincere teacher and an eager and questioning student The progress of thought therein is determined by the method of question and answer The answer again has to expound fundamental principles and de- monstrate their application This means that frequently we shall meet with brief statements followed by detailed expo. itions or long discourses ending in summary conclusions Onoe this natural tech- nique of oral teaching is seen to underlie the Gita, its obscurities and inconsistencies can be resolved by references to other places earlier or later in the text. As Professor M. Rangacharya points out, "The fact that the conversational method adopted in the Gita necessitates the development of its theme in a manner markedly different from INTRODUCTION
+
+Στίχ
+
+what 18 in vogue in modern essays and dissertations does not imply that the Gitä 18 verbose, disconnected, illogical or incoherent ".
+
+In illustration of Sri Ramanuja's method of explaining the Gita in the light of its use of the technique of oral teaching, let us take a few passages where the explanations given may appear strange or far-fetched to those not familiar with the context. In II 17, it is taught "None can bring about the destruction of this (self) wluch 18 indestructible". What 18 summarily mentioned as 'none' here is described in detail a few verses later "Weapons do not cut this (self). fire does not burn it and water does not wet it nor does the wind dry (it)" (23) Keeping this clarification in mind, Sri Ramanuja explains 'none' in verse 17 as 'destroying agents like weapons, water, air, fire etc' To take another instance In II 47, Arjuna is told "Do not become the cause of work and (its) fruits " This is interpreted to mean that Arjuna 18 asked to meditate on his not being the agent and not having any right to the fruits. The commentary here is based on what is taught in the Gita later on in III. 27, 28 and 30 and XVIII 14-15
+
+"
+
+As another example, we may take up IV 17, where the expres sions, akarma' and 'vikarma', occur These are explained res- pectively as knowledge of the self and varied action The authority for this interpretation is seen in the immediately succeeding verses, where we find expounded the role played by the knowledge of the self in karma-yoga in ascending order of clarity The Tatparya- chandrika explains by way of introduction to IV 21 that the pro- position set out in stanza 18 18 explained in the next sloka, elaborated in 20 and critically examined in 21-23. A similar kind of elaboration may be seen in the way in which the janin among the bhaktas 19 praised in VII 17-19
+
+18
+
+The identification with kama of that which is called superior to buddhs in III 42 has been criticised as far-fetched But if the context is looked into, the reasonableness of Sri Ramanuja's view becomes immediately apparent Stanzas 39 to 41 deal with kama. There 18 nothing to indicate that a new topic is introduced in stanza 42, Again, stanza 43 mentions kama. By all canons of interpretation the pronoun, sah', in 42 can only refer to kama. Moreover, it is not as if Sri Ramanuja had been actuated by some special perversity Jayatirtha in his gloss on Sri Madhva's commentary refers to Bhaskara having adopted this view. It may be presumed that Bhaskara might
+
+"
+
+have followed some earlier writers So the identification of sah' with 'kama' seems to be hallowed by tradition as well as demanded by the context It may also be noted that the splitting up of 'anadı- matparam' in XIIIJ 12 as 'anada' and 'matparam' is at least older than Sri Sankara, as he tries to controvert it
+
+Arjuna's questions and statements are also used by Sri Ramanuja to clarify the purport of Sri Krsna's teaching At the outset of Chapter IV, it may appear that Sri Krsna's teaching about divine incarnations does not arise naturally as an answer to Arjuna's ques- tions. But questions can be understood in the light of the answers given to them, provided the person who answers 18 reasonably intelli- gent and the person asking the questions is satisfied That is how Śri Rāmānuja takes Arjuna's question to refer to the ontological status of the incarnation Similarly in Chapter XVII, Arjuna's question has to be understood in the light of Sri Krsna's answer
+
+Though Arjuna's mistaken notions have to be corrected, he is sometimes partly and sometimes wholly right Even as S1 Krapa does not hesitate to correct Arjuna when he is wrong, He accepts his views when they agree with His own and are right In VI 34, for example, Arjuna definitely declares that the yoga under discussion 18 concerned with samya (or equality)---equality, that 18, between the selves and the Brahman and among the selves "I consider all this to be true, O Kesava, which You tell me," he asserts in X 14 Seeing the universal form of the Lord, he affirms "You pervade all and therefore You are all" (XI 40)
+
+Sri Ramanuja's endeavour to understand the Gita in the light of its own structure has been briefly indicated It may be added that he has taken considerable pains to indicate the course of develop- ment of the discussion, pointing out carefully the transitions from stanza to stanza and from topic to topic
+
+In addition to the Srutt and the Smrti, Sri Ramanuja makes use of the Vedanta-Sutras also in interpreting the Gita. It is his View that Sri Krsna refers to the Sutras in XIII. 4 Leaving aside the problem posed by possible references to the Gita in the Sutras, we may note that Sri Ramanuja finds nothing but harmony between the teachings of Sri Krsna and those of the Sutras Of course, while covering much common ground, each of them has special fields of its own. For instance, the theory of divine incarnations gets adequate treatment only in the Gita. Image-worship finds some
+
+XXX1
+
+support in the Gitä. Various problems concerning the relations between the self and the world and those dealing with the Brahman as the cause of the world are examples of topics treated at length in the Sribhāṣya
+
+It is possible that the tradition which Sri Ramaruja tried to serve in writing his commentary on the Gita was influenced also by the hymns of the azhvārs In Acarya-hrdaya (The Heart of the Master'), a work of the Southern School which seeks to penetrate into the depths of the mysticism of sata kopa, noted among the azhvārs for the range and intensity of his experience of God, an interesting parallelism is shown between his Tiruväymozhi and the Gita Śri Ramanuja's description of the essential nature of the self as sesatva rests no doubt on notable śruti texts like those of the Antaryams- brahmana but the stress laid on it may owe something to a famous passage in Tiruvaymozhi (VIII 8 2) It is also possible that the distinction between karvalya and the salvation of God-attainment may have been clarified for Sr: Ramanuja by the Tamil mystics The reduction of the four classes of devotees to three may also have been in part inspired or supported by the works of the azhvārs
+
+The spirit in which Sri Ramanuja seeks to expound the Gitā Is far removed from that of polemics of controversy It is only in two specific passages-under II 12 and XIII 2-that Sri Ramanuja enters into a debate with the Advartins and the followers of Bhaskara and Yadavaprakasa Except for these digressions, his commentary proceeds throughout to explain the teachings of Sri Krsna in such a way as to inspire selflessness, service to fellow-men and devotion to God His own character stands revealed as a mystic, a devotee of God and a preceptor eager and competent to transform disciples by his teaching
+
+There is an old Sanskrit verse which sums up what a bhāṣya 18 expected to achieve, and Sri Ramanuja's bhashya may be credited with having fulfilled these objectives Said to be quoted by Bharata, the author of a brief commentary on Lingadssangraha, it runs as follows
+
+Süträrtho varnyate yatra vakyass sūtrānukārıbhsh
+
+Svapadani cha varnyante Bhashyam bhāshyavido viduh
+
+The definition is primarily concerned with commentaries on sutras but it can apply also to those on works consisting of stanzas The point is that the bhasya must explain the purport of the original
+
+work in sentences that follow the words of the original: it should also explain further its own words, whenever necessary. No one who goes through Sri Ramanuja's commentary on the Gitä will fail to notice that it seeks to explain prastically every word of evey stanza and that this is attempted so as to be in consonance with the stanza as a whole and with the context in which the stanza occurs
+
+The merits of Sri Ramanuja's commentary are obvious It is clear, cogent, consistent and coherent It seeks to understand every stanza in the light of the Gita as a whole Its defect from the point of view of philological or historical scholarship is that it looks upon the Gita as a livrig scripture offering guidance and instruction to the sincere seeker in all ages That this corviction 18 not fanciful is proved by the way in which eminent Indians even in the twentieth century have turned to the Gita for enlightenment and inspiration Even outside India, choice spirits like Emerson and Thoreau have made this approach to the Gita Warren Hastings predicted, when founding the British empire in India, that the Gita would outlast that empire, and the continued interest in the Gita today in India shows him to have been a true prophet So long as the Gita is able to serve this purpose, studies like those of Sri Ramanuja furnish valuable insights to the student who seeks for inspiration as well as information.
+
+The Tatparyachandrika of Sri Vedanta Deśika (1268-1368) 15 invaluable for a study of the Rāmānuja-bhasya on the Gita It brings out the full force of the bhasya, sentence by sentence and often word by word Clear and lucid in style, except where some technical discussions become inevitable, it elucidates the comments of the bhasya The implications are made explicit Often it 18 pointed out why Sri Ramanuja differs from some other commentator or commentators on a particular point or issue Variant readings are also noticed Additional verses commented on by Yadavaprakāśa or Narayparya are also given Occasionally, there are long passages devoted to logical debate with other schools of thought or with the point of view represented by Sri Lokacharya On the whole, however, the Tatparyachandrika is elucidatory and not polemical It reflects and reveals the spirit of Sri Ramanuja's teachings as handed down in unbroken oral tradition It is as indispensable for the study of the Gitabhasya as the Srutaprakasskā of Sudarsana is for the under- standing of the Sribhāṣya.
+
+**Rāmānuja's Introduction**
+
+यत्पदाम्भोरुहध्यान विध्वस्ताशेषकल्मष । वस्तुतामुपयातोऽह यामुनेय नमामि तम् ॥
+
+I bow to that well-known Yamunacharya -I all of whose sins without exception were destroyed by meditation over his lotuslike feet, and who was (thus) led (even) to realise the state of being spiritually alive 1
+
+The Lord of Lakshmi, He who is the opposite of everything that Is evil and the sole seat of all auspiciousness who is (as described above) distinguished from all things other than Him who is infinite, and is solely of the nature of knowledge as bliss who is the vast ocean of countless auspicious qualities, each unbounded and unsurpassed, such as knowledge, strength, sovereignty, valour, power and glory that are of His own nature whose divine form is the treasure-house
+
+of infinite qualities, agreeable to and worthy of Him and each unsur- passed, such as brilliancy, grace, fragrance, tender softness, beauty and youthfulness, which are unchangeable, unthinkable, supernatural, miraculous, everlasting and faultless who is adorned with countless divine ornaments of various kinds, appropriate to Him, variegated, infinitely wonderful, eternal and free from mperfections who possesses countless divine weapons which are worthy of Him, are of unthinkable prowess and are eternal, faultless and unsurpassably auspicious who is the beloved consort of Lakshmi the multitude of whose unlimited, unsurpassed and numerable auspicions qualities such as sovereignty and graciousness and who e nat tre, form and (it) excellences and whose glory are dear to and worthy of Him and are eternal and fault- less the pair of whose feet is incessantly extolled by countless eter- nally free souls whose nature, existence and activity in all their varieties depend on His will, whose essential characteristic is sole delight in complete subservience (to the Lord), who are eternal (ie, ever manifest in their essential nature), who are faultless, and who possess multitudes of infinite qualities such as unsurpassed knowledge, (de- votional) activity and supreme power etc whose essential nature and characteristics cannot be measured by speech and mind whose abode is the Supreme Heaven--which abounds in many kids each varie- gated, of innumerable objects of enjoyments as well as the means and places of enjoyment, all appropriate to Him, which is full of infinite wonder, which is full of measureless transcendent glory, and which is of infinite extent and is eternal, faultless and immutable whose sport it is to create, sustam and dissolve the whole univere completely filled with diverse, wonderful and countless objects of enjoyment and orders of beings that enjoy (them) who is the Supreme Brahman, the Highest Person and Narayana 5
+
+(He), after having created the entire universe, beginning with Brahma (the four-fated creator) and ending with immovable objects,
+
+while remaining in His own form, was inaccessible through meditation, worship and such other (devotional) acts, to the gods headed by Brahma (the four-faced creator) and to men being the vast ocean of boundless mercy, affability, affection and generosity, He made His own form in conformity with the nature of the configuration of each one of the several species of beings, without giving up His own essential nature and thus descending agau. and again into each one of (their) regions, and being worshipped by (the respective beings of) each one of them, He bestowed upon them fruits known as righteousness, wealth, enjoyments and the salvation of soul-emancipation conformably to the wish of each
+
+And under the pretext of removing the burden of the earth, (but really) for the purpose of becoming the object of refuge even to (unworthy) people like us, He descended to the earth and made Himself visible to the eyes of all men having done such divine acts as ravished the minds and eyes of all men (both) high and low (1 e, the saintly and the vulgar) having killed Pūtana, Sakata, the twin arjuna trees, Arista, Pralamba, Dhenuka, Kāliya, Keś, Kuvalaya- pida, Canura, Mustika, Tosala, Kamsa and such others having refreshed the entire universe with the nectar of His looks and words, pregnant with boundles, compassion, friendliness and love having made Akrūra, the garland-maker (mäläkāra) and such others the greatest of the godly through the manifestation of (His) surpassing beauty, affability and such other qualities 7
+
+Under the pretext of encouraging the son of Pandu to fight, He promulgated the way of realising God through love (bhakti yoga), which is fostered by (the ways of) knowledge and works (namely, juana-yoga and karma-yoga), which has Himself for its object and which is declared in the Vedanta as the means for the attainment of the emancipation of the soul, the highest of human ends
+
+With this m view, when that war between the sons of Pandu and the descendants of Kuru commenced, He, the gracious Lord, the Supreme Person, the Master of all the gods, (He) who assumed
+
+a mortal form for helping the world (to salvation ) 8, who is over-powered. by His affection for those who seek refuge with Him, made Pṛtha's son (Arjuna) the knight in the chariot and Himself the charioteer, as witnessed by the whole world.
+
+Even though knowing the matters to be thus, Dhṛtarastra, who was blind in every way, wished to learn of the victory of Suyodhana (more familiarly known as Duryodhana ) and asked of Sañjaya (as follows)
+
+**Notes:**
+
+1 The word, rastuta, meaning substantiality or reality', has been rendered as the state of being spiritually alive Compare Tatt Up (1161) 44 Whoever knows the Brahman as non existe it, he becomes non existent indeed Whoever knows the Brahman as existent him, therefore, they know as existing " (7 (')
+
+2 Nri or Lakshmi is the goddess of fortune, beauty and mercy, and as the wife of the Lord she is the Divine Mother Later, her characteristics are des- cribed She is the mediatrix whose grace helps to win salvation for the individual soul from the Lord Opinions differ among the followers of Sri Ramanuja as to her status and essential nature But they agree that Narayana, as shown by His relationship to her, is distinguished from all minor gods
+
+3 The six qualities mentioned here are regarded as primary, V P (VI 579) mentions them as implied by the Lord being called Bhagavat ' T'explains them thus Knowledge means the direct perception of all things at all times, strength is giving support to all things thus seen, through sovereignty they are ruled even as they are being supported, valour is tireless energy, power is the ability to do impossible things and glory is seen in there being no need for any assistance from anyone or anything
+
+4 Individual souls are of three kinds -those involved in samsara, those emancipated therefrom and those who have never been subject to bondage These last are the eternally free souls, who serve the Lord in the Highest Heaven TC quotes about them S (III 18 2 4)
+
+5 The three names of the Lord are from the scriptures The first two of them are found also in BG (X 12, XV 18) "The purport of the three words is that the Lord being the same as all things (Brahman) and also being different from all things (Purusottama) becomes appropriate through His being (Narayana) the Internal Rulor of all" (TC)
+
+6 For these adventures of Sri Krsus boyhood, vide VP (1) and BP (x) Brief notes are given in the Index
+
+7 Incarnation is primarily for this beneficent purpose on B G (IV 8)
+
+Aide commentary
+
+8 The phrase 1s from VP (V 30 80 )
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः) - गीतार्थसङ्ग्रहः</summary>
+
+श्रीमद्यामुनमुनये नम
+
+of
+
+Sri Yamunacharya
+
+स्वधर्मज्ञानवैराग्यसाध्यभक्त्येकगोचर ।
+
+नारायण परब्रह्म गीताशास्त्रे समीरितः ॥ १ ॥
+
+1 In the authoritative religious treatise known as the Gita, Nārāyāna who 18 the Supreme Brahman, 18 declared as attainable only through the help of devotion, which is to be developed by the performance of one's dutses and rituals, knowledge (of the true nature of the Lord and the self) and lack of attachment (to all things other than the Lord)
+
+Here Śri Yamuna sums up the teachings of the (fītā, Śri Rāmānuja elaborates the implications of this stanza in the introduction to his Commentary on the Gita, See pages 1-4 above
+
+ज्ञानकर्मात्मिके निष्ठे योगलक्ष्ये सुसस्कृते । आत्मानुभूतिसिध्यर्थे पूर्वषट्केन चोदिते ।। २ ।।
+
+2 In the first group of six chapters are enjoined, for the sake of su cess in realising the experience of the self, the disciplines of karma and jñāna, which have the msion of the self for their objective and which are well refined
+
+The view here is set forth that the experience of the self may be gained either by karma-yoga, followed by jana-yoga, as taught in Chapter II, or by karma-yoga, containing within itself an element of Jana-yoga, as taught in Chapters III to VI The refinement refers to the feelings of dependence on God, lack of attachments to fruits other than attaining Him and such others.
+
+मध्यमे भगवत्तत्वयाथात्म्यावाप्तिसिद्धये ।
+
+ज्ञानकर्मानिनिर्वत्यों भक्तियोगः प्रकीर्तितः ॥ ३ ॥
+
+3 In the middle group (of six chapters) 18 well expounded the draos- phane of devotion which requires (the performance of) works with (the) knowledge (of the self), for the sake of success in the perfect experience of the entity known as the Lord as He is in realty (ie, as He is in His own distinctive form and attributes)
+
+See the introduction to Chapter VII (p 175)
+
+प्रधानपुरुषव्यक्तसर्वेश्वरविवेचनम् । कर्मषीर्भक्तिरित्यादि पूर्वशेषोऽन्तिमोदित ॥ ४ ॥
+
+4 What se stated in the last (group of our chapters) 18 the distinction among matter in its primordial state, the self, matter in is evolved states and the Lord of all, as well as such things as (the discipline of) works, (the discipline of) knowledge (relating to the self) and (the discipline of) devotion, (all these being dealt with) by way of supplementing and complet ing that which has been taught earher
+
+See the introduction to Chapter XIII (p 319)
+
+अस्थानस्नेहकारुण्यधर्माधर्मधियाकुलम् ।
+
+पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरण कृतम् ।। ५ ।।
+
+5 The introduction to the bästra was made for the sake of Partha (Arjuna), who had sought refuge (with Sri Krana for instruction), and who, out of love and pity in an inopportune situation, had become troubled with the notion that what was righteous was unrighteous
+
+See p 18 as also Note 25 therein
+
+नित्यात्मासङ्गकर्महागोचरा साङ्खघयोगधी ।
+
+द्वितीये स्थितषीलक्षा प्रोक्ता तन्मोहशान्तये ॥ ६ ॥
+
+6 The dispositions of mind in regard to the self and works, which comprehend within their scope (respectwe) (knowledge of) the eternal self and the performance of works without attachment, and which have for their objective the state of steady understanding, are taught in the second (chapter) for the purpose of removing his (Arjuna's) delusion
+
+See p 64 and Note 95 therein See also p 53
+
+The teaching of the second chapter is understood as requiring the practice of barma-yoga based on some knowledge of the nature of
+
+the self in order to achieve jñana-yoga, which in turn leads to the vision of the self
+
+असक्त्या लोकरक्षार्य गुणेष्वारोप्य कर्तृताम् । सर्वेश्वरे वा न्यस्योक्ता तृतीये कर्मकार्यता ।। ७ ।।
+
+7 In the third (chapter) is taught the necessity for the performance of works, through non-attachment (to results other than the pleasure and satisfaction of the Lord, attributing the agency to the gunas (of the prakrts) and placing (st) in the Lord of all
+
+It is to be noted that Sri Ramanuja does not understand 'vā in the stanza in the sense of a disjunctive particle Introducing II 30, he writes "Now is taught the necessity for the performance of work, after ascribing the agency due to the gunas to the Supreme Person who constitutes the Soul of all, by showing that the character of the indi vidual selves, on account of their constituting the body of the Supreme Person, is that of subservience to Him (p 98) He holds that the Lord, through the gunas, causes the activities of the self in samsara
+
+"
+
+प्रसङ्गात्स्वस्वभावोक्ति कर्मणोऽकर्मतास्य च ।
+
+भेदा ज्ञानस्य माहात्म्य चतुर्थाध्याय उच्यते ॥ ८ ॥
+
+8 Incidentally, there 18 mention of His own nature, (then) in regard to karma (e, karma-yoga), (118) being other than karma (e, as of the nature of jñāna), its varieties and the importance of (the element of) jñāna (in karma-yoga) are taught in the fourth chapter
+
+See Note 164 on p 100
+
+कर्मयोगस्य सौकर्यं शैघ्य काश्चन तद्विषा । ब्रह्मज्ञानप्रकारच पन्चमाध्याय उच्यते ।। ९ ॥
+
+9 In the fifth chapter are taught the case of karma-yoga, (sis) quick ness (in yielding results), some of us elements and the ways in which the knowledge of the brahman (ie, the self) may be achieved
+
+"
+
+Vidhah' refers to 'elements', such as the manner of meditating on the self as not an agent The brakman is the self in its pure state of similarity with the Supreme Brahman The plāna relating to the self is that which culminates in a realisation of the equality of all selves (Rakra) See the introduction to Chapter V (p 129)
+
+योगाभ्यासविधियोंगी चतुर्षा योगसाधनम् । योगसिवियोगस्य पारम्यं षष्ठ उच्यते ॥ १० ॥
+
+10. The process of practising the yoga of meditation and mental concentration, the four varieties of (successful) yogins, the means for (success in the practice of) yoga, (the certainty of) success in yoga and the supremacy of the yoga relating to Himself are taught in the sixth (chapter)
+
+The means for success in yoga are such things as practice and dis- passion Yogasiddh' refers to such statements as are found in verses 40-45, assuring success even to those who give up yoga without completing it (Rakṣā)
+
+स्वयाथात्म्यं प्रकृत्यास्य तिरोधिश्शरणागतिः ।
+
+भक्तभेदः प्रबुद्धस्य श्रेष्ठयं सप्तम उच्यते ।। ११ ।
+
+11 In the seventh (chapter) are taught the truth about Himself, His obstruction by the prakrt, trustful refuge in God as the means for dearing this obscuration, the varieties of devotees and the superiority of the man of wisdom among them
+
+201
+
+See the introductions to Chapters VII and VIII, page 175 and
+
+ऐश्वर्याक्षरयाचा त्म्य भगवच्चरणार्थिनाम् । वेद्योपावेयभावानामष्टमे भेद उच्यते ।। १२ ।
+
+12 The varieties relating to the things that are to be known and those that have to be adopted (severally) by the seekers after supramundane sovereignty, the true nature of the indestructible (self in its pure state), and the feet of God are mentioned in the eighth (chapter)
+
+Avarya' stands for power and enjoyment exceeding that of Indra, Brahma and others. The things that are to be known are mentioned in verses 3 to 5. The things to be adopted are the medi- tation on the Lord, deathbed meditation, and meditation on the path of the soul after death these have to be in accordance with the objec- tives of the different classes of devotees.
+
+स्वमाहात्म्य मनुष्यत्वे परत्वं च महात्मनाम् ।
+
+विशेषो नवमे योगो भक्तिरूपः प्रकीर्तितः ॥ १३ ॥ THE GITARTHASANGRAHA
+
+13. In the ninth (chapter) are well expounded His own (unique) greatness, (Hrs) undiminished divinity in (His) incarnations as man, the high worth of great souls (who seek only God-attainment) and the discipline which consists of devotion (to God).
+
+See the introduction to Chapter IX, p 223
+
+स्वकल्याणगुणानन्त्यकृत्स्नस्वाधीनतामति । wagenfafaqqaf facettori agrafear 11 38 11
+
+14 What is dealt with extensively in the tenth (chapter), in order to instil and develop devotion (to the Lord), se the knowledge relating to His own auspicious qualities being infinite and all things being under His
+
+control
+
+See the introductions to Chapters X and XI, p 250 and p 276
+
+एकादशे स्वयाथात्म्यसाक्षात्कारावलोकनम् ।
+
+दत्तमुक्त विदिप्राप्त्योर्भक्त्येकोपायता तथा ।। १५ ।।
+
+15 In the eleventh (chapter) the eye which can see a direct vision of Him as He 18 in Himself is given (to Arjuna) and accordingly, it is taught that the only means of knowing and attaining (Him) is devotion
+
+•
+
+See the introduction to Chapter XII, p 306 Avalokanaṁ' 18 explained by the Raksa 'as the instrument of seeing', that is, the divine eye mentioned in stanza 8Uktam' in the second line is the usual South Indian reading, and it presents some difficulties. Per- haps it needs to be emended to 'ukta' Bhakti is stated to be the means for knowledge and attainment, it is implied that it is also the means for direct vision, as taught in XI 54
+
+भक्तेश्श्रेष्ठयमुपायोक्तिरशक्तस्यात्मनिष्ठता । तत्प्रकारास्त्वतिप्रीतिर्भक्ते द्वादश उच्यते ।। १६ ॥
+
+16 The superiority of devotion, the means for its adoption, the practice of meditation on the self by one proving unequil (to devotion), the details regarding the qualities to be acquired by him and the exceeding Love (of the Lord) for the devotee are taught in the twelth (chapter)
+
+See the introduction to Chapter XII, p. 306
+
+देहस्वरूपमात्माप्तिहेतुरात्मविशोधनम् ।
+
+बन्धहेतुविवेक त्रयोदश उदीर्यते ।। १७ ।।
+
+17 The essentral nature of the body, the means for self realhaat.n examination of the nature of the self, the cause of bondage and discrimi natory knowledge (relating to the self and the body) are (all) expounded in the thirteenth (chapter)
+
+See the introduction to Chapter XIII, p 319
+
+गुणबन्धविधा तेषा कर्तृत्व तनिवर्तनम् । गतित्रयस्वमूलत्व चतुर्दश उदीर्यते ।। १८ ।।
+
+18 In the fourteenth (chapter) are expounded the various ways in which the gunas (of the pralerts) brnd (the self), threr responsibility for all activities, escape from them and Himself being the foundation for all the three goals (of supramundane sovereignty the self in its pure state and God-attainment)
+
+See the introductions to Chapters XIV and XV, p 358 and
+
+P 377
+
+अचिन्मिश्राद्विशुद्धाच्च चेतनात्पुरुषोत्तम । व्यापनाद्भरणात्स्वाम्यादन्य पञ्चदशोदित ॥ १९ ॥
+
+19 The Highest Person 15 declared in the fifteenth (chapter) to be other than the self when in its state of pristine purity and when in asso rvation twith the prakrth, because of His pervading, rataining and rsling anver (them)
+
+See the introduction to Chapter XV. p 377
+
+देवासुरविभागोक्तिपूर्विका शास्त्रवश्यता । तस्वानुष्ठानविज्ञानस्थेग्ने षोडश उच्यते ॥ २० ॥
+
+30 With the object of firmly establishing the discriminatory know ledge relating to truth and to conduct, submission to the bästras is taught in the sixteenth (chapter) after making known the distinction between the divine and demonaoal (creat soms )
+
+See the introduction to Chapter XVI, p 395
+
+अशास्त्रमासुर कृत्स्न शास्त्रीय गुणत. पृथक् ।
+
+लक्षण शास्त्रसिद्धस्य त्रिधा सप्तदशोदितम् ।। २१ ।।
+
+21 All that is not ordained by the sastras is demoniacal what enjoined in the Sastras 18 varied, according to the gunas, and the charac terisation of what 18 established in the sastras is threefold (as being con- nected with the three words, Om tat sat') (all) this 18 dealt with in the seventeenth (chapter)
+
+See the introduction to Chapter XVII. p 410
+
+ईश्वरे कर्तृता बुद्धिस्सत्त्वोपादेयतान्तिमे । स्वकर्मपरिणाम शास्त्रसारार्थ उच्यते ॥ २२ ॥
+
+22 In the last (chapter) are taught the state of mind attributing the agency (of one's actions) to the Lord, the desirability of adopting the sattra-guna, the culminating result of the performance of one's duties (being God-attainment) and the essence of the bästras (namely, bhakti yuga)
+
+See the introduction to Chapter XVIII, p 427
+
+In the ten verses that remain, Sri Yamuna deals with the charac teristics of the three yogas, their interrelations and such miscellaneous matters He concludes with again drawing attention to the essence of the sastras
+
+कर्मयोगस्तपस्तीर्यदानयज्ञादिसेवनम् ।
+
+ज्ञानयोगो जितस्वान्तैः परिशुद्धात्मनि स्थितिः ॥ २३ ॥
+
+23 Karma-yoga is resorting to penance, sacred rivers, almsgiving, performance of sacrifices and such other things Jana-yoga is the abn dance (through ceaseless meditation) in the pure self by those who have controlled their minds
+
+भक्तियोग. परकान्तप्रीत्या घ्यानादिषु स्थिति. ।
+
+24 Bhakts-yoga 18 abidance in such things as meditation with on- pointed devotion to the Supreme Being
+
+The one-pointed devotion extends up to exclusion of devotion to all the other (minor) gods (Rakṣā)
+
+त्रयाणामपि योगाना त्रिभिरन्योन्यसङ्गमः || २४ ॥
+
+24 There is association with one another, so far as the three yogas are concerned
+
+नित्यनैमित्तिकानां च पराराधनरूपिणाम् । आत्मदृष्टेस्त्रयोऽप्येते योगद्वारेण साधका. ।। २५ ।।
+
+25 There is also association of these three (yogas) with obligatory and occasional works, taking the form of the worship of the Supreme Being All these (yogas) serve as the means for the vision of the self through yoga.
+
+In any one of the three yogas the elements of the other two are present For instance, in karma-yoga, meditation on the self and loving devotion to God are included, its name derives from the pre-dominant component The Raksa cites the example of a mixture of milk and sugar, which can be called syrup or milk according as the one or the other 18 the principal ingredient
+
+The yoga by which the direct vision of the self is gained 18 one- pointed concentration of the mind This vision is mentioned in con- nection with the devotee also, because devotion has several stages No doubt, there are some who practise bhakti-yoga after gaining a VISION of the self But others have devotion which manifests itself in such forms as praising the Lord, hearing His glories and bowing down before Him in temples These have yet to gain the vision of the self
+
+निरस्तनिखिलाशानो दृष्ट्वात्मान परानुगम् ।
+
+प्रतिलभ्य परा भक्ति तयैवाप्नोति तत्पदम् ॥ २६ ॥
+
+26 One whose ignorance has been completely removed, after seeing the self directly as subservient to the Supreme Being, gets eminent devotion (through His grace) and attains His feet.
+
+The three yogas bring about, through the vision of the self, the supreme devotion which is the direct means for the attainment of God. See XVIII 51-56 The Raked explains that para-bhakts (eminent devotion) gets transformed into parama-bhakts (supreme devotion) and then secures God-attainment. 'Tat-padam', rendered as 'His feet,' may also mean 'His Heaven' or 'His essential nature'.
+
+भक्तियोगस्तदर्थी चेत्समत्रैश्वर्यसाधकः ।
+
+आत्मार्थी वेत्त्रयोऽप्येते तत्कैवल्यस्य साधकाः
+
+27 Bhakis-yoga is the means for all-comprehending sovereignty, f one desires it If one desires the self, all these three yogan serve as the means for attaining its experience in self-sufficient isolation
+
+The different results of the discipline of devotion according to the objectives of the different classes of devotees, mentioned in Chapter VII, are here pointed out Note that the paths of karma and jñāna can lead to the attainment of kawalya, but Gol-attainment is possible only through bhakts-yoga
+
+ऐकान्त्य भगवत्येषा समानमधिकारिणाम् । यावत्प्राप्ति परार्थी चेत्तदेवात्यन्तमश्नुते ।। २८ ॥
+
+28 Exclusiveness in regard to the Lord (as the object of worship) 18 common to all these qualified aspirants But if one desires (the attain- ment of) the Supreme Being till (such) attainment (without longing for other things), he will enjoy (Him) without end
+
+The distinction of the devotee who has no objective other than God is mentioned here By way of giving further particulars about such a devotee, Sri Yamuna shows in the concluding four stanzas that the Gita is essentially an authoritative religious treatise teaching the way to salvation
+
+ज्ञानी तु परमैकान्ती तदायत्तात्मजीवन । तत्सश्लेषवियोगकसुखदुःखस्तदेकषी ।। २९ ।।
+
+29 The man of wisdom (among the devotees) is indeed foremost among those exclusively devoted (to the Lord) The life of his self dependent on Him. He has no joy and sorrow other than union with and Reparation from Him His thought rests in Him alone.
+
+The union and separation mentioned respectively refer to engag ing in worship, meditation and such other activities enjoined by the scriptures, and being not so engaged.
+
+भगवद्ध्यानयोगोक्तिवन्दनस्तुतिकीर्तनः ।
+
+लब्धात्मा तद्गतप्राणमनोबुद्धीन्द्रियक्रियः ॥ ३० ॥
+
+30 He feels that he has gained his self (only) through meditation on the Lord, direct vision (of Him through such medstation), teaching (about Him), bowing down (before Him in temples etc), prassing (His auspronous qualities) and reciting (Hrs) names. The activities of his senses, will, intellect and vital energies are concentrated on Him
+
+1
+
+'Yoga' may also mean pilgrimage to holy places or worship of the Lord, Uktt' is literally 'speech', but rendered as 'teaching' 'Manobuddh' may also be taken as the mind functioning as the will The devotee becomes labdhātmā, one who gains his self, in the sense that otherwise he considers himself lost (Raksa)
+
+निजकर्मादि भक्त्यन्त कुर्यात्प्रीत्यैव कारित । उपायता परित्यज्य न्यस्येद्देवेतु तामभी ।। ३१ ।।
+
+31 He should perform all things from his own duties to the practice of devotion, getting them done solely through love (for God) Gwing up (the view of finding in them) the character of being the means (for final release), he must place it (ie, being the means) in God, and be rid of all fear
+
+The duties onjoined by the sastras are carried out by him out of love and devotion, and not because they have been enjoined in com- mandments The Raksa points out that God is called 'deva' here in order to remind us about S'eet Up (VI 18) where prapatts 18 taught
+
+Placing 'upayata' in the Lord can be taken to indicate prapatis also
+
+एकान्तात्यन्तदास्यैक रतिस्तत्पदमाप्नुयात् ।
+
+तत्प्रधानमिद शास्त्रमिति गीतार्थसङ्ग्रह ॥ ३२ ॥
+
+38. He finds his sole delight in exclusive and never-ending service (to God) He attains His feet This authoritative religious work 18 concerned principally with such a devotee (and his goal of final release) Such is a summary of the purport of the Gitä
+
+The Raksha explains that Sri Yamuna must be here regarded as claiming that the summary given above has the authority of both truth and tradition behind it For he himself was taught the Gita by Ramamura, obeying the behests of Nathamuni.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः) - उपोद्घातः</summary>
+
+Source: K. R. Krishnaswami, *A Condensed Rendering of Sri Ramanuja's Gita Bhashya* (2003), Google Drive OCR
+
+**Preface**
+
+This is my seventh publication in the 'subject familiarisation series', and the third and final book in the Prasthaana Traya, the other two being:
+
+1. An Introduction To Brahma Sutras and Sri Ramanuja Sri
+
+Bhashya, and
+
+2. An Introduction To Upanishads with a special chapter 'Sri
+
+Ramanuja on Upanishads'
+
+"Prasathaana Traya" means the three foundational (or basic) texts on our Vedanta Darshana or spiritual wisdom. The present book 'Sri Ramanuja's Geethaa Bhashya' is as the name suggests, a commentary on the lofty yet easy-looking Sri Bhagavad Geethaa which came down to this earth through the very lips of the Lord, while the Vedas were routed through Chaturmukha Brahma. The Geethaa when read in conjunction with the Bhashya, opens up a vast treasure-house of the Lord's thoughts on diverse subjects and gives us a glimpse of His intense love and compassion for the vast humanity at large.
+
+Rather intriguing that such an important work by Ramanuja has not seen many versions in other languages: does this again point to the proverbial apathy of the Srivaishnavas towards the treasures left behind by their Poorvacharyas? We should have had dozens of books aimed at 'Prachaaram' of Sri Ramanuja's views on such an important subject, but it is sad that just one hand is enough to take a count of the treatises that have been published say, for e.g., in a language like Kannada.
+
+In my book I have provided the original Geethaa text transliterated into English and alongside each text (sloka), I have given its meaning- the meaning has been arrived at after study of a number of books on Geethaa, a common denominator hopefully reflecting the meaning intended by the Lord! Given/ below each text with meaning, is the Ramanuja Bhashya for each in the same serial order.
+
+I want to reassure my readers that all though a close watch was kept on the size of the book, no effort has been spared to retain the content and nuances of the original bhashya. This has been rendered possible by shortening the elaboration but keeping intact the interlinks like quotations from Upanishads, references to slokas in earlier chapters etc., as in the original bhashya. Included are some key sanskrit words and phrases from the originals (Geethaa as also bhashya) for the purpose highlighting the meanings as in the commentary. I do hope that this effort of a condensed version of Geethaa Bhashya in English will be welcomed and that it will kindle interest amongst young readers to seek and get hold of the original text with full commentary in the language of their choice-sanskrit, Kannada
+
+etc.
+
+of
+
+I am happy to see that the Ramanuja daasas living in the Middle East and the USA are evincing interest in such publications and voluntarily coming forward to sponsor them. It was indeed a pleasant surprise that a young bachelor called from nearabout Los Angeles to say that he would like to sponsor whatever book I was writing presently. What more can
+
+me up
+
+a writer ask for?
+
+It is my experience that abridging a classic like Geethaa Bhashya into a size such as this in English language is some effort and I bow to Sri Geethaa Chaarya, the Lord, for bestowing me the necessary confidence and courage to undertake this
+
+kainkaryam.
+
+- K. R. Krishnaswami
+
+**Introduction**
+
+The Lord, Sri Krishna that He is, bequeathed a unique treasure with the sole purpose of providing a panacea for all the ills we are facing in this world. Sri Bhagavad Geethaa is verily 'the factual position of the living entities'- man has no doubt specialised in satisfying his material senses, but precious little does he do in fulfilling the simple demands of the Lord to strive for perfection in life.
+
+It is not intended here 'to introduce as it were' the Bhagavad Geethaa since most of us would have read about it or heard lectures on it some time or the other. Bhagavad Geethaa appears as an episode in Mahabharatha, Bhishma Parva. Mahabharatha itself is called Panchama Veda preceded by Rik, Yajus, Saama and Atharvan Vedas. The Geethaa by common consent is the noblest of works in the world, 'the greatest philosophical and religious dialogues known to man'. As it often happens in our country, its greatness becomes clearer when foreign. scholars (like Schopenhaner, Max Mueller and a host of others) laud and admire it. Thoreau said he bathed his intellect every morning in the Bhagavad Geetha. Emerson expressed ....... it was as if an empire spoke to us'.
+
+While Vedas descended from Brahma, the Geethaa has the added holiness of having flowed from the Lord's very lotus-like lips; the holiest poetic symphony as it were, a symphony of diverse Upanishadic messages. In Varaaha Puraana, the Lord says: 'I take my stand on the Geethaa; the Geetha is My Supreme Abode. I maintain the three worlds on the strength of the wisdom contained in the Geethaa'.
+
+Sri Ramanuja, the acharya that he is, has written bhashyas 'formally' on The Brahma Sutras and Bhagavad Geethaa. In regard to Upanishads his gloss Vedartha Sangraha, and his masterly commentary on Upanishadic texts in Sri ix
+
+Bhashya and Geethaa Bhashya more than, according to scholars, make for a 'formal' bhashya on Upanishads. However The Gita Bhashya is relatively simpler compared to the scholastic treatise on Brahma Sutras viz. Sri Bhashya. On the face of it, the slokas appear to be simple to understand but if they are read along with a Bhashya such as Sri Ramanuja's, the whole gamut of Lord's teachings open up to our amazement and we get the full import of
+
+the texts.
+
+In regard to the language and style of Geethaa Bhashya by Ramanuja it is worth quoting Swami Tapasyananda who observed: "The excellence of the language in which his Bhashya is written deserves special praise Ramanuja's Sanskrit style which is noted for its melodious sweetness (with) sentences that are music to ear... The apostle of Bhakti that he is, uses the word magic to thrill the hearts of the hear................. unfurl (ing) before us a panchromatic banner of adjectives...".
+
+Ramanuja confines as usual to the straight-forward interpretation of the text and does not get into any 'polemics', meaning controversies. There are, however, two places in Geethaa Bhashya, where for clarifying and establishing the precise import of the original, he has necessarily and deliberately trodden on what might be termed 'polemic issues'.
+
+Ramanuja is said to have had inspiration from his predecessor Yaamunaachaarya who wrote a small work on Geethaa known as Geetaartha Sangraha - it has 32 slokas. The first sloka itself is so meaningful, that it
+
+summarises the entire Geethaa:
+
+........(in) Bhagavad Geethaa, (Sriman) Naarayana, the Supreme Brahman is declared. He is attained by bhakti alone, bhakti which is the result of one's own Dharma, 'acquisition of knowledge and renunciation of attachment'.
+
+PREPARING ONESELF
+
+TO STUDY THE BHASHYA
+
+1 The Scene
+
+THE SCENE is set: The Lord becomes the saarathy for the Mahaarathi, Arjuna, driving 'the fabled bow -man's Chariot'. The two armies, of Paandavas and Kauravas, are arrayed, ready to fight, ready to combat. A close look at the array, Arjuna is distraught at the thought of slaughtering his kith and kin, his acharyas. 'The Geetha, the discourse in poetic style', starts with Lord's exhortation to Arjuna to do his duty. Despite knowing that Krishna, the Lord that He is, was on Paandava's side which meant a certain victory, Dhritharaashtra hopes against hope that his sons will come out victorious and win the war - he anxiously enquires from his 'Man - Friday' Sanjaya : 'What did they do?' So starts the Geethaa.
+
+2 Composition of the Geethaa
+
+Upanishads are at the base of our Vedaantic concepts (Sarvopanishadho gaavah......). The Geetha also propounds the Upanishadic meanings in the 700 texts (slokas) divided into 18 chapters - it, however, appears that in the pre-Shankara period there were 745 texts in the Geethaa; the figure of 700 has been accepted by Poorvachaaryas including Shankara. Each chapter has had a title with reference to teaching of the main message.
+
+3 Vedantic Terms / Glossary
+
+The Geethaa, termed Geethaa shaastra (Bhaarathe Bhagavadgeethaa dharma shaastreshu maanavam !.......) is divided into three six-chaptered sets known as Shatkas (hexads). Yaamuna has summarised the three Shatkas in three slokas in his Geethaartha Sangraha which we shall see in the Shatka- wise summary of the Bhashya later.
+
+The Philosophic terms requiring some elaboration are dealt with overleaf for a better appreciation of the bhaashya.
+
+i) Isvara: The Vedantic term for God, the Controller of all beings. The term 'Brahman' is also used for It, as also for Aathman, Prakriti in the bhaashya and these will be pointed out as such, as and when they appear.
+
+ii) Jeeva: Known as individual self, is different from Isvara, but an inseparable attribute of Isvara. It is of the form of Knowledge (Jnaana Swaroopa). In association with the body, it is dominated by the I-sense or ego. In a man's body it is human ego, in a dog's body it is dog's ego, etc. etc.
+
+iii) Prakriti: It is the non-conscious or non-sentient matter but becomes 'dynamic' through Isvara's 'sankalpa' (will) - the dynamism comprises Shristi (origination) and Pralaya (dissolution). These two aspects form Isvara's sport besides the sustentation. The sentient jeeva is benefited by this sport, as it helps It to erase Its Karma, also referred as ajnaana.
+
+iv) Samsaara: The jeeva being caught up in the cyclic process of Prakriti known as Samsaara subject to innumerable births and deaths punctuated by doses of joy (happiness) and pain (suffering).
+
+v) Hita: Hita is the way of achieving release and goes under the name of Yogas (ways of communion) - they are the well-known Karma Yoga, Jnaana Yoga and Bhakti Yoga. For average folks, which most of us are, thanks to Ramanuja system there is a much easier path known as Prapatthi Yoga defined as 'abject surrender' to the Lord seeking His grace to cancel the entire burden of Karma from beginningless time. vi) Moksha : When and what is the natural end to jeeva caught in the web of samsaara? When the Jeeva realizes its inherent nature and its relative disposition or relationship with God, it will achieve release from samsaara - it is moksha which is realised when the physical body falls. vii) Sesha-Seshi relation: This is the relationship between the finite jeeva and the infinite svamin; or the servant-master relationship. Sesha is dependent or subservient to seshin the Supreme Lord; Jeeva is a sesha to the master Sriman Narayana, the seshin; Sesha forms an inseperable attribute of seshin.
+
+viii) Karma: the result on the self from previous births.
+
+ix) Mahavaakya : The Supreme Upanishadic text dealing with Brahma
+
+Jnaana.
+
+x) avidya: an inner obscuring something which conceals the self-identity
+
+of Brahman (Advaita).
+
+xi) bhaktiroopaapannajnaana : intellectual intuition or love of God : Jnaana
+
+turned into bhakti.
+
+xii) Jnaana-Karma samuccchaya: Co-ordination of knowledge and action. xiii) Maaya: Cosmic illusion or nescience.
+
+xiv) ahankaara: spurious ego of matter
+
+-
+
+xv) 'Sentient' (conscient/chetanas) is living; non-sentient (non-conscient) a stage of Prakriti in its evolution. is non-living.
+
+xvi) Prakaarin - substance which has modes or forms; prakaara- modes.
+
+SHATKA (HEXAD) - WISE SUMMARY OF GEETHAA BHASHYA
+
+4.1. THE FIRST SHATKA
+
+The first shatka starts with a detailed description of Sriman Naaraayana and His coming down as Sri Krishna on the earth and being at the battle-field, Kurukshetra, 'for all to see'. The commentary takes off with the Lord's advice to Arjuna to undertake his duty as a Kshathriya who has just expressed his unwillingness to fight for the fear of killing his kith and kin. The Lord talks of Arjuna's false belief that the entity known as man is 'just body'. It calls for knowledge to drive home the truth that one is essentially 'Aathman' which is also referred to as Brahman (to be distinguished from Super Brahman, the Lord of both non-sentient, Prakrithi and the sentient, Aathman or the individual soul) - In fact terms such as 'Akshara' and 'Kootastha' are used to refer to Aathman (in liberated or released state).
+
+Arjuna is told that the weapons cannot cut Aathunan, nor can fire burn it, etc., that is, it is unaffected by assuming various body forms. Unaware of this, Arjuna wanted to abandon his duty in order that he may be saved from the sin of slaughtering, as he believed.
+
+There is not much commentary by Sri Ramanuja in the first chapter besides his description of the advent of the Geethaa. In Chapter 2, Text 12, Ramanuja controverts the theory of limiting adjunct (advancing evil, error etc to Braluman) of Bhaskara and the Avidya (nescience) of Advaitin amounting to non-difference between the Lord and the Jivas (the Lord asserting in this text that Aathmans, the jivas are different from Himself and there are a multitude of Aathmans). Yet another point where Ramanuja controverts Advaitins is that relating to Kshetra and Kshetrajna (13th Ch. text 2; we shall see that later).
+
+Stressing on Svadharma, the Lord stresses that if he (Arjuna) veered from that path, which is decided by one's status and station in life, it will lead to infamy here and ruin hereafter. The paths of work and knowledge viz., Karma Yoga and Jnaana Yoga are adduced at this stage and Arjuna is told that they are not different but mutually linked; Jnaana Yoga involving
+
+development of a mental disposition fixed on Aathman is supplemented by the practice of Karma Yoga. Further Jnana Yoga as such is not easy or 'theoretically possible' as it is susceptible to a break or fall due to the 'vaasanas' disrupting the mind similar to a boat caught in the high seas and blown by strong winds.
+
+In contrast, Karma Yoga is an easy avenue for aspirants comprising works, as per Vedas, which are of three types - the daily duties, occasional rites and those meant to realise desires, the last one being optional. One should perform works without expecting fruits and have 'Aathman at the core', not the body, which aspect only is connected with Jnaana Yoga.
+
+Due to the possibility of fall in Jnaana Yoga even the competent aspirants are advised by the Lord to practise Karma Yoga.
+
+4.2 THE SECOND SHATKA
+
+In the second or middle shatka, Bhakti Yoga that results frosm Karma and Jnaana is dealt with for achieving the correct knowledge about the Lord, the Supreme Person. In this second set of six chapters while teaching Bhakti Yoga, the important aspect of bhakti is dealt with in detail besides, describing the Supreme Being's glories with jivas / jagath forming His body. The body-soul relationship (i.e. shareera - shareeribhaava), treatment of the Mahaavaakya "Tat tvam asi', His Grace, His cosmic form, definition of Kaivalya opposite Moksha, etc., are all described vividly in this Shatka.
+
+Bhakti built on the edifice of Jnaana and the 'understanding' that one is Aathman (not merely physical body coupled with thinking mind) leads to memory of Isvara and the relationsip of being a sesha (subservient) to Him. Such a realisation leads one to develop deep devotion which when 'unobstructed' like 'thaila dhaare' - continuous flow of oil through a wick - results in bhakti of the highest form. Such bhakti, it is to be noted, can be practised by all aspirants at all stages'. This will get a further boost with devotional worship of idols in temples, pilgrimages to holy places, His naama sankirthana, developing contact with holy men (satsangh).
+
+Having talked about the highest form of Bhakthi (Para or Parama bhakthi) it should be noted that it calls for a foundation
+
+of Jnaana, while the independent Prapatthi (surrender to god) is 'a direct route' to God'.
+
+The Glories of The Supreme Being
+
+The Supreme Being, The Lord, is origin/sustainer / dissolving ground of this Universe. He remains totally unaffected by all this. His two Prakritis comprise sentient nature (jiva) and non - sentient nature (Jagath) together forming His body, the cosmos. Ramanuja has employed the body-soul or shareera-shareeri relationship between Isvara and the two aforesaid Prakritis to advantage for interpreting 'Tath Tvam Asi', the famous Mahaavaakya (which appears nine times in The Chandogya Upanishad). Literally translated it means 'That Thou art'. Shankara, Ramanuja and Madhva have given different interpretations to this Mahavaakya fitting into their Vedantic systems. "That thou art' is interpreted by some as that (Supreme Being) and Thou (jiva) as having identity. The question is 'how can a little jiva be identical with the Supreme Being, Isvara? Indirect derivation (Lakshana) is used by Advaitins to find a relation resting in a common substratum.
+
+Without elabrating this too much, let us confine to Ramanuja's interpretation as he does not agree with others' derivation of this Mahaavaakya's meaning. While Advaitic interpretation rests on a'bare identity', according to Ramanuja his doctrine of Body-Soul relationship between Isvara and cosmos as a whole as also between Isvara and jivas (individually) can interpret the identity 'without losing individualities' - as in the case of say a blue lotus wherein the individualities of 'blueness' and 'lotus' nature' are retained. The Almighty cannot be put on par with either the cosmos or the jivas in whom He indwells. "Tat Tvam Asi' according to Ramanuja allows itself to be interpreted thus : 'Tat' refers to Isvara as indweller in cosmic body and 'Tvam' again the same Isvara indwelling in the jiva. Thus cosmos and jivas, forming His body are 'held together' in one and the same Isvara in a relationship known as Aprathak-Siddhi; inseparable 'Visheshanas' with distinct existence. 'Tat Tvam Asi' which refers to one-ness of Isvara, is interpreted in short thus: You (the soul) are the body of God.
+
+His shareera-shareeri bond with jivas and jagath as His shareera is also described by Prakaara-Prakaari relationship - God is the
+
+Prakaarin and His Prakaaras or modes being jiva and Jagath. To illustrate in the Ocean with waves, the Ocean is God and the waves are the modes (Prakaaras: jiva and Jagath). Waves cannot be separated from the Ocean water and have no separate existence, and 'indivisible from it'. Such existence is there during both causal (Pralaya) condition as well as the effect (shrushti) conditions.
+
+The whole universe moves because of His sankalpa (will) and He is the one agent' but the 'freedom of will' for the jivas is 'not denied'. Each jiva's Karma dictates it to work in a particular manner; to meet their natural fulfillment (karma's end), God's will comes into play.
+
+The Divine Mystery
+
+In Chapter 9, The Lord says 'All this world is pervaded by Me ....(am the) source and support of all things yet not abiding in them (meaning not restricted by them)-behold My Mysterious Power'. We shall be beholding it in a number of texts in this Shatka.
+
+Manifesting in sentient (living) and non-sentient (non- living) entities he abides in them as their soul; they do not contain Him, He contains them. Only one without being affected by Karma, He subjects to its law, all beings including Brahma. Even in dissolution and re-evolution of the Universe He remains unaffected.
+
+This Shatka also refers to His Vibhoothis (meaning glorious manifestations) and as to how He grants the Knowledge of understanding of Himself for a Jiva or Chetanas so that they deserve returning to Him once and for all.
+
+He is Naaraayana, Vaasudeva
+
+At more than one place, the Lord emphasizes any type of worship or that to any God finally reaches Him only. Be it a flower, a leaf, a fruit or water, whichever is used to worship Him, He accepts it provided it is offered with devotion. Naaraayana, the Supreme Lord that He is, grants their fruits despite some devotees having faith in different deities. For, it is He, Naaraayana who abides in all.
+
+Being primarily God of love His grace reaches one and all, sinners, low-born etc. The Lord says soon even sinners will become righteous - no devotee will be allowed to perish.
+
+Vaasudeva as Naaraayana is the goal or end of man (Paratattava) and He also is the means to attain Him. After revealing His
+
+Cosmic form to Arjuna the Lord says....... whoever looks upon Me as the goal and whoever is My devotee free from attachments and from antagonism to anyone, such a man shall enter into Me'. He also says that later seeking refuge in the Lord is the 'more direct and easier path - the Lord becomes the redeemer'.
+
+Kaivalya and Moksha
+
+In Kaivalya, conveying aloofness, the liberated jiva enjoys bliss- consciousness. Some feel it is a temporary and inferior state compared to the full-fledged moksha involving experience of becoming a Sesha to the Lord and realisation that it is the body of the Lord: moksha is said to ensure eternal service to the Lord at His Nitya Vibhoothi. Thus the easier course, Prapatthi, also ensures Seshathva or liegehood of being a servant to the Lord without having to go through the difficultly-achievable Aathman-consciousness talked about in the three Yogas.
+
+Saulabhya of the Lord
+
+Srivaishnava savants find the soulabhya quality of the Lord (text. 8.14) very dear to their hearts and this quality meaning approachability / accessibility is extremely significant in His role as redeemer of all jivas. This is His 'redemptive love' demonstrated by Him through His many ‘avataaras'. It is just as though a huge elephant bends down to pick up and get them (Jivas) upon it.
+
+While emphasizing Saulabhya, Ramanuja's commentary also lauds His 'Paratva' which shows the Supreme adorning Vaikunta and not easily accessible to even gods like Brahma. This whole Universe is the work of a very tiny aspect of His being. Yaamuna in his Geethaartha Sangraha, sloka 3, sums up the second Shatka thus: Bhakti Yoga which can be achieved by Karma and Jnaana is dealt with for obtainig the exact knowledge about the Lord, the Supreme Being that He is.
+
+4.3 THE THIRD SHATKA
+
+"In the last last 6 chapters, forming the second shatka, the disciplines of Work, Knowledge and Devotion were taught. The third shatka discusses two important aspects; 1) the effect of the Gunas of the Prakriti on human life and 2) the considerations of Bhakti and Prapatthi.
+
+The three Gunas of Prakriti which bind the Aathman are the Satthva, Rajas and Tamas. Further Prakriti is shown as the object seen by the Seer (the Purusha). It is also known as the Kshetra (or the Field) and its knower, as Kshetrajna respectively - the body-mind aspect.
+
+The three gates, as they are known, leading the soul to Naraka when Tamas is domineering, are stated as sexuality, anger and greed. The functioning of the three Gunas influence life in terms of knowledge / its objects, works, agent, intellect, character types etc. In fact the four Varnas are stated to be the result of the three Gunas - Thus there is insistence to develop and nourish Satthva Guna in preference to the other two. The Lord has dealt with the three Gunas at great length.
+
+Bhakti which is extreme devotion and love to God comprises various 'positive aids' to attain Him as different from Prapatthi which is expressing one's utter helplessness and surrendering to Him to be redeemed by Him - He will become both the means and the end in regard to Prapatthi and this is open to all. Bhakti (Yoga) on the other hand, which Ramanuja deals with at length, is available to only those eligible for Upaasana as described in Upanishads. Bhakti Yoga will become the end-result of the two practices viz. Karma Yoga becoming a support for Jnaana Yoga, and when the latter is practised, Karma Yoga assumes the form of detached work. Here the study of Vedas / Upanishads is required and Bhakti also involves recourse to Vedic studies. Only a limited section of the prople are qualified for it.
+
+Prapatthi which is abject surrender to the Lord is compared to what is known as Markata-Kishora nyaaya comprising analogy of a young monkey clinging to its mother (the 'Upaaya' theory having the shastraaic support) for protection - i.e., mumukshu surrendering at the feet of the Lord for refuge. It is well recognised that Yaamuna passed on the legacy inherited from Azhwaars viz Prapatthi, a special doctrine, to Ramanuja.
+
+Yaamunaachaarya summarises the Third shatka in his Geethaartha Sangraha, sloka 4, thus:... disciplines concerning Work, Knowledge and Devotion are again dealt with in a manner of addition and giving a touch of completion to that already taught'.
+
+**Rāmānuja's Maṅgala & Bhāṣya Introduction**
+
+Ramanuja's salutation to Yaamunachaarya
+
+yathpaadhaambhoruha-dhyaana vidvasthaasheshakalmashaḥ | vastuthaamupayaathoḥ aham yaamuneyam namaami tham
+
+By meditation of whose holy Feet, I have all my blemishes erased and achieved the status of existence, to that Yaamunaachaarya I offer my salutation.
+
+The Bhashya's Arrival
+
+[Well-known for his auspicious beginning of all his works, Sri Ramanuja pictures the Bhagavaan in his mind before starting this work also. It may be mentioned that his monumental work Sri Bhashya started with the letter 'a' which is the zenith of holiness being the first letter of 'om', the pranava.]
+
+1 Bhagavaan's Auspicious Qualities (Kalyaana Gunas)
+
+Sriman Naaraayana, the consort of Sri Mahalkshmi, is wholly auspicious and inimical to all that is evil; characterised by knowledge, bliss and infiniteness. He is known for His superiority to all other beings. He is the, mahodhadhi, the ocean of innumerable auspicious. attributes, like, knowledge, power, Lordship, energy, potency and splendour.
+
+2 His Divine Form
+
+He is unimaginably divine, eternal, flawless and a rich storehouse of perfections such as radiance, beauty, redolence, tenderness, youthfulness etc. He is bedecked with divine jewelry, appropriate to Him and numerous, wondrous, flawless and divine. divine weaponry are innumerable, eternal, endowed with wondrous powers and exceedingly auspicious.
+
+3 His Consort
+
+His
+
+He is Sri Mahalakshmi's Beloved - Her eternal and faultless nature, Her attributes / glory / supremacy / traits which are countless and agreeagle, are all worthy of Him. GITA Text & Meaning
+
+4 His Holy Feet
+
+His charana yugala - Holy Feet are continually praised by a large host of nitya sooris (perfected devotees), whose nature activities are in perfect consonance with His will and their qualities of knowledge / action / glory all faultless, eternal, unmatched and working gleefully, being totally subordinate to Him.
+
+5 His Abode
+
+The Supreme and imperishable Heaven where He abides are full of wondrous objects and places of enjoyment. It is an abode worthy of Him with infinite glory.
+
+6 His Sport
+
+·
+
+His job description (!) reads
+
+origination, sustenance and dissolution of the entire universe which abounds in various countless 'objects and subjects of mundane
+
+existence'.
+
+Very briefly, the foregoing describes the Supreme Brahman, 'Sriman Naaraayana, the Supreme Lord that He
+
+is'.
+
+7 His Governance
+
+After creating the Universe comprising Chaturmukha Brahma down to immobile entities, He was not accessible in his supernatural / transcendent form for worship by beings created by Him, but owing to His qualities of compassion, generosity and paternal affection, He shaped His own 'figure resembling various types of creatures keeping in tact His Supreme nature. His incarnations responded to worship and granted "life's fulfillment" in the form of Dharma, Artha, Kaama and Moksha in keeping with their desire.
+
+Incarnation as Sri Krishna
+
+i) With the object of relieving the burden of evil elements and allow Himself to be taken as refuge by men, He incarnated Himself as Sri Krishna. Becoming
+
+an easily visible form he won countless hearts with His (leelas) divine sports; and demolished demons such as Poothanan, Shakata, twin Arjuna trees, Arishta, Kaaliya, Keshi, Kuvalayaapeeda, Chanoora, Kamsa etc. With His friendliness and compassion. He brought about soothing happiness to the entire world. Bewitched by His beauty and compassion, Akroora and Maalaakaara became His ardent devotees.
+
+ii) Just as though He was instilling in Paandu's sons the fighting spirit, He let us have the citadel of the Yoga of Bhakti tempered by jnaana and Karma promoted as the pathway for liberation by Vedaanta. iii) Assuming a mortal form and becoming a charioteer to Arjuna during the Kurukshetra war, He enabled one. and all to see Him. Dhrutharaashtra being blind in all respects, wished to hear from Sanjaya the victory of His son (Dhuryodhana) and queries him about it (page 4).
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 **दोष-समीक्षा॥**  

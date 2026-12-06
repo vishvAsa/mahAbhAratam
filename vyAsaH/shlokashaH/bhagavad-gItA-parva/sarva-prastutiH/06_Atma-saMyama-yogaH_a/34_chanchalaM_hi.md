@@ -62,6 +62,7 @@ title = "34 चञ्चलं हि"
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>
+
 </details>
 
 तथा ह्य् अनवरताभ्यस्त-विषयेष्व् अपि स्वत एव **चञ्चलं**  
@@ -87,6 +88,20 @@ For the mind, which is found to be fickle even in matters incessantly practised,
 बलवच्-छब्दः प्रमथन-क्रिया-विशेषणं वा, बलवत्त्वात् प्रमाथीति हेतु-परो वेत्य् अभिप्रायेण **बलात् प्रमथ्ये**त्य् उक्तम्।  
 वैपरीत्ये दार्ढ्यम् इत्याह -- **दृढम् अन्यत्रे**ति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+33 This Yoga as (the vision of) equality (among the selves and between the selves and the Brahman), which has been taught by You, O Krsna (Madhusudana) -I do not see (the possibility of) its steady con- tinuance because of (the) fickleness (of the mind)
+
+34 For the mind, O Krsna, is fickle, liable to agitation, powerful and (perverselu) stubborn I consider that is subjugation is very difficult like (that) of the wind
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.34):** Arjuna said: O Madhusoodhana, this Yoga of equality, which you have just spoken of, I do not perceive that it can be steady due to the restlessness of the mind,
+
+Due to differences amongst devas, men etc and those between jeevaathmas and the Supreme, and that all the selves are of the same form of knowledge/and the released selves and the Supreme are free from Karma, and hence this Yoga, as explained by You, comprises in maintaining equality among all those mentioned, but I do not see as to how one can steadily establish this Yoga in the mind which is fickle (33)." Mind which is fickle in matters of sense-objects incessantly practised, cannot be firmly fixed at one place; it agitates forcibly and flies away obstinately elsewhere.
+</details>
 </details>
 
 **तस्य** स्वाभ्यस्त-विषयेष्व् अपि चञ्चल-स्वभावस्य मनसस्  
@@ -107,6 +122,21 @@ Regarding such a mind, which by nature is fickle even in matters practised, I re
 **स्थापयितुं** स्थापनार्थम्।  
 दार्ष्टान्तिके मनसि प्रदर्शितस्य चञ्चलत्वादेर् दृष्टान्ते विवक्षितत्व-प्रदर्शनाय **प्रतिकूले**त्यादिकम् उक्तम्।  
 मनो-निग्रहोपाय-दुर्बलत्व-ज्ञापनाय वायोर् मन्दैर् निग्रहासम्भावनार्थं च **व्यजनादिनेवे**त्य् उक्तम्।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+That yoga which has been taught by You as the vision of equality everywhere among all the selves which till now have been (always) experienced as fundamentally different (as if in kind) by reason of the differences among men, gods etc, and also of the differences between the individual selves and the Lord, (a vision of equality) which arises from their similarity to one another on account of their being solely of the form of knowledge and of their similarity to the Lord on account of their freedom (in essence) from bondage to karma303-in regard to this yoga I do not see (the possibility of) steady continuance on account of the fickleness of the mind
+
+For, indeed, the mind which by itself is fickle even in regard to objects incessantly cherished (lit. practised) by it and which cannot be firmly established by a person in any one place, agitates that person violently and wanders away elsewhere stubbornly. In respect of this mind, which is by nature fickle even towards objects cherished by it, I consider that its subjugation with a view to establishing it in the self which is of a character totally opposite to it, is very difficult like (the subjugation) of a strong contrary wind with such things as fans. What 18 meant is that the means for the subjugation of the mind should be described
+
+**Notes:**  
+304. The auspicious qualities include, according to T C, being eternal self-luminousness, bliss, freedom from control by barma, purity and the like Verse 39]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Moving in matters usually practised, to hold it and fix it in the self, which is quite opposite in nature, is as difficult as a powerful gale in the direction opposite to a fragile fan, etc. Therefore, explain about the means for controlling the mind (34).
 </details>
 </details>
 

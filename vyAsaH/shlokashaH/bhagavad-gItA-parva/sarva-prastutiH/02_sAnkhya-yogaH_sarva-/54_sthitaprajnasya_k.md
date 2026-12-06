@@ -115,6 +115,26 @@ There are two words – का भाषा and किं प्रभाषे�
 
 भाष्यार्थवु :- समाधिस्थस्य, निश्चलवाद मनस्सिनिंद इरुव, स्थित प्रज्ञस्य - अदरिंद स्थित प्रज्ञनॆंदु हेळल्पडुववन, काभाषा ऎंदरॆ कोवाचक शब्दः - अवन अवस्थॆयन्नु तिळिसुव शब्दवु यावुदु ? स्थितप्रज्ञनॆंबुदरिं दले आतनु हेळल्पट्टिरुवाग पुनः काभाषा ऎंब प्रश्नॆयु हेगॆ समंजसवॆंदरॆ ? अदक्कॆ समाधान हेळुत्तारॆ:- तस्य स्वरूपं कीदृश मित्यरः - आतन स्वरूपवॆं थाद्दु ऎंबभिप्रायवु. इन्नु यावुदादरू व्यवहारानर उंटो ऎंब भाववु. हागॆ केळुवदरल्लि अर्जुनन आशयवु आतन स्वरूपवन्नु चन्नागि तिळिय बेकॆंबुदु. अथवा स्थितप्रज्ञस्य काभाषा ऎंबुदक्कॆ इन्नॊंदु विधवागियू श्री कृष्ण भगर्वारवरु हेळिरुव मुंदिन श्लोकक्कनुगुणवागियू अन्वयिसबहुदु हेगॆंदरॆ, स्थितप्रज्ञ स्व-स्थित प्रज्ञनॆंब, काभाषा-व्यवहारवु यावुदु ? उक्तिगॆ कारणवु यावुदु ? स्थितप्रज्ञनॆंदु अवनन्नु कुरित उक्तियु हेगॆ ? याव कारणदिंद ऎंब तात्पर्यवु. अवस्था भेदगळिंदलू अवरुगळ मनोवाक्काय वृत्ति भेदगळिंदलू नाल्कु विधावस्थॆयुळ्ळवरॆंदु श्रीकृष्णनु मुंदॆ हेळुवद रिंद अदक्कनुगुणवागि इल्लि अर्थ हेळबेकागिदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+ARJUNA SAID
+
+54 What, O Krsna (Kesava), is the language about him who 28 of steady understanding and is established in control over his mind? What will he of steady understanding speak? How will he sit (se, medstate), and how will he move (and do things)?
+
+What is the speech about the man of steady understanding whc is established in control over his mind? What is the descriptive phrase? The moaning is of what kind is his nature? How does the man of steady understanding speak etc?80
+
+The particular way of behaviour (of the man of steady under- standing) is described, because through a description of (has) particular way of behaviour, his essential nature also gets described
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna said: Krishna, what is the mark of one with firm wisdom, who is established in the control of mind? what will he speak ? How does he sit? How does he move.
+
+Arjuna, who was taught the foregoing, questions about the nature of firm wisdom' attainable through Karma Yoga comprising work with detachment, and also as to how a man with 'firm wisdom' behaves.
+
+What is speech (kaa bhaasha) of a man having 'firm wisdom' with mind under control?
+</details>
 </details>
 
 स्थितप्रज्ञः किं च भाषणादिकं करोति?  
@@ -146,6 +166,12 @@ The word किं is to be taken as क्रियाविशेषण and so
 
 हागल्लदॆ, काभाषा ऎंदरॆ आतन भाषॆ यावुदु ? ऎंदु अर्थ हेळिदरॆ, “किं प्रभाषेत” ऎंबुदक्कॆ याव अर्थ हेळलू साध्यविल्लवु. मुंदिन उत्तरक्कनुगुणवागि स्वरूपवॆंथाद्दॆंदु अर्थ माडिरुत्तारॆ, स्थित प्रज्ञः - ई ज्ञान निष्ठनु, किंच भाषणादिकं करोति- याव भाषण मॊदलादवुगळन्नु माडुत्तानॆ? वागादि वृत्ति ऎंथाद्दॆंब भाववु. मूलद पूर्वार्धदल्लि स्थितप्रज्ञनिगिंतलू स्थितधीः ऎंब प्रयोगवु अधिका रंतरवन्नु बोधिसुत्तदॆ ऎंब भ्रम निवारणक्कागि, उत्तरार्धद स्थितधीति ऎंबु दक्कू स्थितप्रज्ञनॆंदे व्याख्यान माडि, स्थितप्रज्ञः किंच भाषणादिकं करोति?
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+81 Sri Ramanuja takes verses 15-58 as describing in descending order four stages in the development of the sage of steady wisdom TC connects these with the stages of the inferior var igya or non attachment known to the practice of yoga, according to Patanjali Yoga S (I 15) defines the inferior non attachment as that of a person who has turned away from things seen (e, objects of sense) and things revealed (such as Svarga and other fruits of religious rites) It is called va ikura, the conquering This is the highest stage of the inferior vairagya (The earlier stages are taken to be implied in this aphorism)
+</details>
 </details>
 
 वृत्ति-विशेष-कथनेन स्वरूपम् अप्य् उक्तं भवतीति वृत्ति-विशेष उच्यते --  
@@ -160,6 +186,13 @@ His specific conduct is now described as his nature can be inferred therefrom.
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎंदु अन्वयिसिरुत्तारॆ. भाषणादिकं ऎंबल्लि आदि पददिंद किमासीत ? व्रजे तकिं ऎंबॆरडु प्रश्नॆगळ अर्थगळु गर्भीकरिसल्पट्टवु. भाषणवु वाकृवृत्तिया दुदरिंद किमासीत ऎंबुदन्नु मानस प्रवृत्ति विषयवादुदॆंदू व्रजेतकिं ऎंबुदु कायिक प्रवृत्ति विषयवादुदॆंदू भाविसबहुदु. आदुदरिंद उत्तरा र्धद मूरु प्रश्नॆगळिंदलू आतन वाचिक मानसिक कायिक व्यापारगळु हेगॆ विल क्षणगळादवु ऎंब भाववु तोरिबरुत्तदॆ, इदीग अर्जुनन आशयवु. ॥५४॥
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+How can one describe 'his state' and what is his nature (swaroopa)?
+
+This is the interpretation of 'How does a man of 'firm wisdom speak etc?' (54).
 </details>
 </details>
 </details>

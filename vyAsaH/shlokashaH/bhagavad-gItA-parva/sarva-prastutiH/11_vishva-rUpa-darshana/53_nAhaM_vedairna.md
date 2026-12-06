@@ -109,6 +109,20 @@ AM.
 
 तोरिसलारॆवॆंब भाववु. ऒब्ब भक्तनु तनगॆ इष्टवाद रूप दल्लि ऒंदु शिलाविग्रहवन्नु माडिसि, भगवच्छास्त्र रीत्या प्रतिष्ठॆयन्नु माडिसिदरॆ, सर्वॆश्वरनु आ बिंबाकृतिगनुगुणवागि दिव्यमण्णळ विग्रहवन्नॆत्तिदवनागि अदन्नु प्रवेश माडुवनॆंदु भगवच्छास्त्रदल्लि हेळिरुत्तदॆ. अंतह आकृतियु तन्न यथा वस्थितरूपवु हेगॆ अल्लवो, हागॆये ई मानुषरूपवू ऎंदु भाविसतक्कद्दु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+53 Not through the Vedas, nor through the practice of austerities nor through the giving of gifts, nor through the performance of sacrifices 18 it possible for Me to be seen as you have seen Me
+
+54 But through exclusive devotion, O fun it is possible really to know to see and to enter into Me, who am like this O harasser of foes!
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (11.53):** Neither by study of Vedas nor by penance, nor by gifts (charity) nor by sacrifice, can in this form (with four arms) as you have seen Me
+
+Why so? Sri Krishna explains
+</details>
 </details>
 
 **अनन्यया तु भक्त्या** तत्त्वतः शास्त्रैर् **ज्ञातुं, तत्त्वतः साक्षात्कर्तुं**, तत्त्वतः **प्रवेष्टुं च शक्यः।**
@@ -211,6 +225,18 @@ Bhagavan to choose one is Bhakti only.
 
 ॐ तत्सदिति श्रीमद्भगवद्गीतासूपनिषत्तु ब्रह्मविद्यायां योगशास्त्र श्रीकृष्णार्जुन संवादे विश्वरूपादि दर्शनयोगोनाम एकादशोध्यायः श्री कृष्णाय परब्रह्मणेनमः,
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Through the Iedas which have become the objects of teaching exposition, study, hearing, and meditation with muttered prayers (japa) and through sacrifices, the giving of gifts making sacrificial offerings and religious austerities, carried out by themselves without devotion to Me,580 it is not possible to see Me as I am in reality 581 But through exclusive devotion,582 it is possible to know Me accurately by means of the sustras, to see Me directly according to the truth and to enter into Me fully Accordingly, there is the Srut text
+
+RAMANI JA-BHASHYA
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Whatever one does to Me without Bhakti, viz., study or teaching, pravachana, listening or japa based on Vedas; or sacrifices or charities or austerities or penance, cannot enable one to realise Me. Through single-minded devotion to see Me by deep earnestness and intensity alone one can know Me through shaastras, to see Me directly and enter Me in reality. Katha (2.2.23) and Mundaka (3.2.3) Upanishads say; by instruction or intellect the self cannot be obtained. That one whom He chooses, by Him alone He is realised.
+</details>
 </details>
 
 **तथा च श्रुतिः --**  
@@ -242,6 +268,20 @@ So describes a Sruti passage: 'This Self cannot be obtained by instruction, nor 
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नेज्या” ऎंदु मेलॆ उदाहरिसिरुव श्लोकदल्लि उपदेशिसिरुत्तारॆंदु हेळल्पट्टि रुत्तदॆ. श्रीयःपतियु इवु यावुगळिंदलू प्रीतनागदिद्दरॆ इन्नु यावुदरिंद प्रीतनागुवनु ऎंदरॆ आमलया भा - विषयगळल्लू अन्यदेवतॆगळल्लू सक्तवागिरुव भक्तियु मलयुक्तवादुदु, अमलवागबेकादरॆ अदु अनन्यवागि रुव भक्तियिंदले विना अन्यथा अल्लवु. हागादरॆ अवुगळन्नॆल्ला अनुष्ठिसुव देनु ? ऎंदरॆ अन्यद्विडंबनं – मिक्किद्दॆल्लवू बरी नटनॆयु आदुदरिंद भक्तिं कुरुत - श्री हरियल्लि शरणागतियुक्त भक्ति योगवन्नागलि माडि, अथवा ऐकां तिक भक्तियिंद शरणागतियन्नागलि माडि, ऎंबदागि, साद्योपायानष्ठानवन्नु शरणागतियुक्तवागि माडि ऎंब अमोघोपदेशवु. हीगॆ उपासन भरन्यसन गळे उपायगळु मिक्कवॆल्ला इवुगळिगॆ सहायगळे विना उपायगळल्लवु. ई साद्योपायगळु आवश्यकवादरू, जडगळाद ई अनुष्टानगळु फलवन्नु कॊडलारवु; इवुगळू व्याज मात्र गळे. करदिंदुत्पन्नवाद अपूत्ववु फ ल व न्नु कॊडु त द ०ब वाद वु इ द रि॰ द निरस्तवु. इदरि॰द फलप्रदनु निरस्तवु. यारॆंदरॆ ई व्याजगळाद साद्योपायगळिंद सुप्रीतनाद सिद्योपायनाद श्रीयःपतिये विना, इन्नु यारू अल्लवॆंबुदु ई श्लोकगळ सारभूतार्थवु. इल्लि प्रवेष्टु' ऎंब पदवु स्वरूपैक्यार्थवन्नु बोधिसलारदु. श्रीमच्चंकरा चाररवरु प्रवेष्टुंच ऎंबुदक्कॆ मोक्षंचगन्नु' ऎंदु व्याख्यान माडिरु त्तारॆ. मुंदिन श्लोकदल्लि ई प्रवेष्टु' ऎंब पदवन्नु मामेति ऎंदरॆ नन्नन्नु बंदु सेरि प्राप्यवागि हॊंदुवनु ऎंदु वाख्यान माडल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+This Self is not reached by reflection, nor by steady meditation nor by extensive hearing (of the scriptures) Whomsoever He (the Self) chooses, by him alone is He reached To him alone this Self reveals His own form "(hath Up II 23 and Mund t'p III 2 3) 8
+
+**Notes:**  
+585 By ignorance meant ignorance, mistaken knowledge and such things as the effects of karina which cause these' (T C)  
+586 This experience is that of the released self in moka
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+To such an one He reveals His own form. (53-54).
 </details>
 </details>
 </details>

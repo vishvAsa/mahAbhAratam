@@ -98,6 +98,22 @@ Whatever use, a thirsty person has for a reservoir, which is flooded with water 
 
 यथा- हेगॆ सार्थपरिकल्पिते - सर्वविध प्रयोजनगळिगागियू कूड अथवा याव याव अधिकारिगॆ स्नानस्थानगळे मॊदलाद यावयाव कार्यक्कागि बेको अंतह प्रयोजनक्कागि एर्पडिसल्पट्ट, निर्मिसल्पट्ट, स, तस्संपु तोदके - सुत्तलू परिपूर्णवागिरुव उदकवुळ्ळ, उदपाने - तटाकदल्लि, पिपासो - नीरडिकॆयागिरुववनिगॆ, यावानर्थ ऎंदरॆ यावदेव प्रयोजनं - ऎष्टु मट्टिगॆ मात्र प्रयोजनवो, तानदेव अष्टु मात्रवे, तेन - आ दाहपीडित निंद, उपादीयते - परिग्रहिसल्पडुत्तॆ, न सत्वम् - समस्त जलवू ग्राह्य वागुवदिल्लवु, आतनिगॆ बेकागिल्लवु. इल्लि मूलदल्लिल्लद पिपासु वन्नु कुरितु हेळिदुदु ऒब्ब अधिकारिय मत्तु आतनिगॆ बेकाद प्रयोजनद दृष्टांतक्कागि ऎंदु भाविसतक्कद्दु. हीगॆ दृष्टांतवन्नु पपादिसि मुंदॆ दाष्टा॰तिकवन्नु विशदी करिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+46 As much use as there is ( to a thirsty person) in a reservoir, which is filled with water everywhere, (so much only is the use) in all the Vedas to a learned aspirant after salvation
+
+sons
+
+All that is taught in the Vedas is not fit to be utilised by all per-
+
+Just as, in regard to a reservoir of water which has been cons tructed for fulfilling all kinds of purposes and is filled with water everywhere, whatever use, that is, whatever advantage there is to a thirsty person, only to that extent will it be used by him and not all (of it)-in that manner, whatever in all the Vedas constitutes the means for salvation to a discerning Brahmana, that is, to one who is well versed in the Vedas and is desirous of salvation, that same alone is to be taken by him and nothing else 72
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Just as a thirsty person has as much need to quench his thirst standing at the brink of water overflowing on all sides as with that served by a small well , so also a braahmana who knows, has the same use for all the Vedas.
+</details>
 </details>
 
 एवं **सर्वेषु वेदेषु ब्राह्मणस्य विजानतः** वैदिकस्य मुमुक्षोर् यद् एव मोक्ष-साधनं, तद् एवोपादेयं नान्यत्।
@@ -149,6 +165,22 @@ Likewise, whatever in all the Vedas from the means for release to a knowing Brah
 प्राप्तवाद अभिप्रायवन्नु सहिसि हेळुत्तारॆ. वेदोदितं सत्वं-आदुदरिंद वेददल्लि हेळल्पट्ट वॆल्लवू, सत्वस्य - ऎल्लरिगू, नोपादेयं - ग्राह्यवल्लवु. मुंदॆ ई श्लोकदल्लि हेळिद दृष्टांतवु व्याख्यान माडल्पडुत्तदॆ. एवं - अदेमेरिगॆ ऎंदरॆ ऎल्ला जलवु नीरडिकॆयागिरुववनिगॆ हेगॆ बेकिल्लवो मत्तु अदर इतर प्रयोजनगळॆल्ला आतनिगॆ हेगॆ अनावश्यकवो हागॆये, सर्वॆषु च वेदेषु - समस्तवाद अपारवाद वेदगळल्ल, ब्राह्म ऐस्य विजानतः ऎंदरॆ वैदिकस्य मुमुकॊ - वेदाधिकारियाद विशिष्ट ज्ञान वंतनाद मोक्षार्थिगॆ, विजानतः ऎंबुदरिंद विशेषज्ञानवुळ्ळवनॆंबुदु सूचि सल्पट्टितु, मोक्षसाधनक्कॆ बेकाद ऎल्ला शास्त्रज्ञानवुळ्ळवनिगॆ ऎंब भाववु यदेवमोक्षसाधनं - वेदद यावभागवु मोक्षक्कॆ साधन भूतवो, तदेव अष्टु मात्रवे, उपादेयं - ग्राह्यवु, नान्यत् - मिक्कवॆल्ला ग्राह्यवागुवदि अवु, ब्राह्मणस्य विजानतः - ऎंबल्लि श्रीमच्छंकराचाररु ब्राह्मण शब्द सन्यासि ऎंबर्थवन्नु हेळिरुत्तारॆ ; प्रकृत अर्जुननन्नु कुरितु हेळिरुव प्रक रणवादुदरिंद क्षत्रियनिगू अन्वयसुव हागॆ ब्राह्मण शब्दक्कॆ अर्थमाडुवदे उचितवु. जातिमात्रदिंद ब्राह्मणनन्नु कुरितु इल्लि हेळलिल्लवु; सन्यासियन्नु कुरि तू हेळलिल्लवु; ब्रह्म अणति ऎंब वुत्पत्तियिंद त्रिवर्णदवरिगू अन्वयिसुत्तदॆ इल्लि ब्रह्मवॆंब शब्दक्कॆ प्रकरणानुगुणवागि वेदवॆंबर्थवु, आदुदरिंद, वैदिकस्य ऎंबर्थवु समंजसवागिरुत्तदॆ. इल्लि ब्राह्मणनॆंदरॆ ब्राह्मणयोनियल्लि हुट्टि दवनॆंबर्थवल्लवु; तार्वा अष्टु मात्रवे ऎंदरॆ ऎष्टु मात्र मोक्षसादनवॊ
 
 अष्टु मात्रवे मोक्षार्थिगॆ ग्राह्यवु. मिक्क ऎल्ला वेदभागगळो ऎंदरॆ, नान्यत्- मिक्कवॆल्ला अवनिगॆ ग्राह्यवल्लवॆंदु व्याख्यान माडल्पट्टितु. वेददल्लि इवर अन कारिगळिगू नानावर्णदवरे मॊदलादवरिगॆल्ला बेकादवॆल्ला इवॆ. कारिगॆ ऎष्टु मात्र आवश्यकवो अष्टु मात्रवे ग्राह्यवु. हागॆये मोक्षाधिका रिगू ऎंब भाववु. ॥४६॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Next He (Sri Krsna) points out that this much alone is required by a person who is desirous of salvation and is well established in
+
+sattva.
+
+་
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Braahmanasya Vijhaanathaha' means only that much in Vedas propounding liberation is fit to be utilised by an aspirant.
+
+Just as a huge over-full reservoir flooding on all sides offers only as much water as a small well can offer to a thirsty person (yaavaan arthaha) so also for a Braahmana or mokshyaarthi only that much is acceptable which offers him moksha (release) and 'not anything else' (46).
 </details>
 </details>
 </details>

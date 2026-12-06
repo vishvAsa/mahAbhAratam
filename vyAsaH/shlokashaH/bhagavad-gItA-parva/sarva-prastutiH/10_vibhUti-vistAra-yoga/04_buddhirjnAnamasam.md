@@ -104,6 +104,22 @@ Intellect – capability of the mind to determine, knowledge – firm understand
 
 रिंदलू अनर्थविषयेभ्यः ऎंदु हेळल्पट्टितु. देवस्थानदल्लि बिंब दर्शनवे मॊदलागि जि. कीत्रय केशवं मुरं रिपुं चेतो भजश्री धरं पाणि र्है॰द सम‌या च्युतकथा त्रय त्वं श्रुणु ” इत्यादिगळल्लि हीळि रुवहागॆ श्रेयस्सुंटाग व बाह्यंद्रिय प्रवृत्तियु बेकेबेकॆंबुदू बोधित वायितु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+4 Intelligence, discriminatory knowledge, freedom from illusion, forbearance, truthfulness, restraint of the senses, internal self-control, pleasure, misery, exaltation, depression, fear and similarly freedom from fear
+
+5 Refraining from injuring others, the attitude of equality, joyous goodwill, practice of austerities, philanthropy, fame, bad reputation- these various mental states of beings arise from Me alone
+
+Intelligence is the power of the mind to investigate and ascertai Discriminatory knowledge is the settled conviction about the difference between the (two) substances, inanimate matter and the individual self Freedom from illusion 18 refraining from perceiving the mother- of-pearl and such other things, which are different in kund from silver
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (10.4):** Reason, understanding forbearance, truth, self- control, joy and sorrow, and ) depression, fear and fearlessness-
+
+Definitions thus: Reason - mind's power to determine; knowledge - ability to identify mother-of-pearl as not being silver; forbearance - state of undisturbed mind; truth- statement on things as seen, for the good of all things; restraint - preventing external organs from mind similarly; joy and sorrow - agreeable and adverse generating evil; self-control - restraining the
+</details>
 </details>
 
 **असम्मोहः** पूर्व-गृहीताद् रजतादेर् विसजातीये शुक्तिकादि-वस्तुनि सजातीयता-बुद्धि-निवृत्तिः।
@@ -227,6 +243,11 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 
 दमः - बाह्य करणानाम् बाह्य करणानाम् अनर्थविषयेभ्यो नियमनम् । शमः - अन्तःकरणस्य तथा नियमनम् – दमः is r: is restraint of external senses from their tendencies to move towards sense objects which cause harm. शमः is: is Control Controlling the int ing the internal sense organ which is the mind in the same way. ernal sense organ which is the mind in the same way.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+and such other objects previously noticed, to be of the same kind (as the silver, etc, previously perceived) 478 Forbearance is the state of being undisturbed in mind, even when there is cause for disturbance of the mind Truthfulness 18 speech which has for its subject things as they are actually seen, and which is meant for the welfare of all beings Here the functioning of the mind which 18 in accordance with this, is meant, because the context deals with the functioning of the mind Restraint of the senses is the withholding of the external organs (of sense) from objects producing evil Self-control is the check exercised on the organ of internal perception (or mind) in the same manner 479 Pleasure is the experience of what is favourable and agreeable to one's self The experience of what is unpleasant and adverse is misery Exaltation is an exultant state, the exultant state of the mind caused by agreeable experiences The hopelessness of mind, ansing out of disagreeable experiences, 1 depresion 480 The miserable feeling which arises from perceiving the source of a future misery constitutes fear Freedom from such a feeling 18 fearlessness
 </details>
 </details>
 
@@ -454,6 +475,31 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 <details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नम्मन्नु द्वेषिसुववनिगॆ ऒळ्ळॆ पदवियुंटादरॆ असूयॆ पडबारदु, आत निगॆ दुःख प्राप्तवादरॆ संतोष पडबारदॆंबुदू सूचितवु. १६. तुष्टिः ऎंदरॆ सरेष्णात्मसुदृष्टेषु तोष स्वभावत्त्वम् - नम्म दृष्टि पथक्कॆ बिद्द ऎल्ला आत्मर विषयदल्लू संतोषवागिरुव स्वभाववन्नु हॊंदिरोणवु, नमगॆ विरो धिगळागिद्दरू अंतवरन्नू कूड द्वेषिसदॆ संतोषचित्तरागिरोणवु, इदु समता यिंद हुट्टुव मनस्सिन भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Reframing from injuring others is not to become the cause of misery to others The attitude of equality is being equable in mind in relation to one's self, friends and enemies," 481 and in relation to both what is good and what is disastrous (as affecting them) The natural disposition which feels happy at all the selves when they are seen, is Joyous goodwill 482 The practice of austerities is the discipliring of the body through reducing the enjoyments, as prescribed by the sustras Philanthropy is the presenting of the objects of one's enjoyment
+
+to another Fame is the reputation arising from the possession of good qualities Bad reputation is the reputation arising from the lack of good qualities. The peculiar functionings of the mund which are in consonance with fame and had reputation must be understood here, because it ( e., the functioning of the mind) is the subject-matter of the context It is the same in the case of the practice of austerities and philanthropy
+
+These and such other mental states of all beings- those activities of the mind giving rise to energetic work and renunciation are from Me alone That is, they are such as rest on My will
+
+He (Sri Krsna now) states "Those also who carry out the creation and maintenance of all beings have their activities rosting on My will "
+
+**Notes:**  
+478 There is illusion when the mother of pearl is mistaken for silver This illustrates the rise of illusion by the superimposition of the memory of thing formerly seen on a thing now perceived  
+479 Sri Ramanuja's explanations of bama and dama do not differ from those of Sri Sankara Sri Madhva quotes the Bhagavata to show that dama is restraint of the senses and sama contemplation of the Lord  
+480 Bhita, according to Sri Sankara, 18 birth, and abhāta its opposite TC refers to a commentator who takes bhava to mean bhavyata (excellence) and bhava to mean opinion or intention'  
+481 As T C points out, Sri Ramanuja here has in mind the description of the 'senu bhakta (the devotee of the Lord) in VP (III 7 20) as sama matur-itma-suhrd-vipaksa pakse (even minded with reference to the sides of one s friends and enemies)  
+482 Sri Sankara and Sr Madhva interpret tusf as contentment  
+483 Both Sri Ramanuja and Sri Sankara refer to the great re headed by Bhrgu The prajapatis entrusted with the work of creation are evidently meant In Manu, I 34, ten such are said to have been created by Svayambhuva Manu-Marica, Atri, Angirs, Pulastya, Pulaha, Kratu, Pracetas, Vasistha, Bhrgu and Narada The Vienu purina (17) mentions nine in the following order Bhrgu, Pulastya, Pulaha Kratu, Angirasa, Marici Dakra, Atri and Vasistha Often the number of the mahargis is limited to seven Sri Madhva takes those to be Marici, Atri, Angiras, Pulastya, Pulaha, kratu and Vasistha  
+484 Sri Sankara says that the four Manus are the Savarnas The Savarnikas or the Savarnas are evidently the four Manus bearing the names of Brahma Savarna, Rudra-savarna, Dharma såvarpā and Daksa savarna Apparently they are mentioned, as they are the children of Savarna, a daughter of Daksa Such is the suggestion of T C Sri Madhva takes the view that the reference 18 to vayambhuva, Rocisa, Raivata and Uttama
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+experiences; exaltation - elation caused by agreeable experiences; depression - effect of disagreeable experiences; fear - misery caused by perceiving future sufferings, and fearlessness - its absence; non-violence - avoiding sorrow to others; equanimity (samatha) - being even tempered with respect to oneself, friends and enemies ; cheerfulness- state of being pleased with everything seen; austerity - chatising the body as per the scriptures; charity - giving one that which gives him joy; Fame - being renowned and infamy is being notorious with bad qualities (state of mind in both cases); all these mental activities or otherwise are from Me alone - due to My volition (4 & 5).
 </details>
 </details>
 

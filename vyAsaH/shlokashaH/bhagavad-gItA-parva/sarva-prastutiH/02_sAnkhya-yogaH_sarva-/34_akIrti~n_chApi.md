@@ -54,6 +54,11 @@ title = "34 अकीर्तिञ् चापि"
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+34 Moreover, even all beings will speak of your everlasting disgrace and to a man of honour, disgrace is worse than death
+</details>
 </details>
 
 न केवलं निरतिशय-सुख-कीर्ति-हानि-मात्रम्।  
@@ -106,6 +111,18 @@ The दृष्ट-अदृष्टरूपफलहानि and अदृ�
 It cannot be as हेय also – then it would become opposed to this प्रकरण as it is told here to reject अकीर्ति and welcome even मरण in this धर्मयुद्ध. एवंविधाया अकीर्तेः मरणमेव तव श्रेय इत्यर्थः - This kind of अकीर्ति – that means जीवन् भद्राणि पश्यति is not for you, who are the वीरक्षत्रिय son of a क्षत्रिया. And this अकीर्ति is not small by which it may be better than death. If it is just small infamy, he may live with it. But this अकीर्ति is सर्वदेशकालव्यापिनी – bhashya says – it will also lead to नरक. It is told so in स्मृतिs. In Uttara Ramayana, ‘अकिर्तिर्यस्य गीयेत लोके भूतस्य कस्यचित् । पतत्येवाधमान् लोकान् यावच्छब्दस्स कीर्त्यते ॥‘ – as long as ones infamy is being talked about, one will not get सद्गति but will be lying in अधमलोकs only. While death in a war such as this will immediately get one स्वर्गलोक.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To you there will be not merely the loss of unsurpassed happiness and glory, but also all beings, the competent and even the incompetent. will speak of your everlasting disgrace, extending over all times and places by saying "When the battle began, Arjuna (Partha) ran away" Suppose it were asked what if it be so ? To a man who 1- honoured by all for courage, heroic prowess, valour and such other virtues, the disgrace arising from (the attribution to him of) the reverse of these (qualities) would be worse than (lit surpass) death That 14 for you death itself would become preferable to this kind of disgrace 61
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+You will not just lose happiness and honour but will become the butt of disrespect by all types of people.
+
+They will ridicule you saying that you fled from the battle as soon as it began.
+</details>
 </details>
 
 ततः किम् इति चेत् --  
@@ -140,6 +157,11 @@ It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by al
 
 युद्धे मरणं तु तत एव स्वर्गाय स्याद् इति भावः।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If the response to this is 'so what?', the reply would be "To the one having honour and courage, the opposite of these attributes would amount to dishonour which is worse than death" (34).
+</details>
 </details>
 
 बन्धु-स्नेहात् कारुण्याच् च युद्धान् निवृत्तस्य शूरस्य ममाकीर्तिः कथम् आगमिष्यतीत्य् अत्राह --
@@ -149,6 +171,13 @@ It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by al
 <details><summary>आदिदेवानन्दः</summary>
 
 If it is said, 'How could dishonour accrue to me, who am a hero, but have withdrawn from the battle only out of love and compassion for my relatives;' the reply is as follows:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To the question (of Arjuna),
+
+"How could disgrace fall on me, who am heroic, but have retired from the battle only out of mercy and love for my relatives ?"-He (Sri Krsna) here replies
 </details>
 </details>
 </details>

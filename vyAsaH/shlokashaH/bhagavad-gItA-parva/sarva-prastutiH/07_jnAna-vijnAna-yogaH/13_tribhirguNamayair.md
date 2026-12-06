@@ -82,6 +82,22 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 
 हेळल्पट्टिदॆ ऎंदाक्षेपिसिदरॆ, मत्तः परतरं नास्ति ऎंबल्लि ऎल्ला विधदल्लू उत्क ष्टनागिये इरबेकु ऎंदादनंतर स्वरूप, रूप, गुण, विभव, ऐश्वर्यादि समस्तगळल्लू परतरने आगिरबेकॆंबुदु स्पुटवु, एवंभूतंमां-हीगल्लवे हिंदॆ तन्न यथात्म स्वरूपवन्नु उपदेशिसिदुदु. ई प्राणिवर्गक्किंत विलक्षण नागि, समस्त दुःख प्रत्यनिक स्वरूपवुळ्ळवनॆंदू निरतिशयानंद स्वरूपनॆंदू, सदा एकरूपनागि निम्मनॆंदू हेळल्पट्टि तॆंब भाववु.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+13 The whole of this world is deluded by these three kinds of existent things characterised by the qunas (of sattva, rajas and tamas), and does not recognise Me as the Unchangeable (Being) who is above them
+
+Now, in this manner, the whole universe which consists of animate and animate things, and which belongs to Me, proceeds from time to time from Me only and is (in due course) absorbed in Me It abides in Me alone It forms My body and has Me for its Self Thus, both in the causal state and in the condition as effect, it is I who have all things for My modes on account of all things constituting My body Therefore, I alone with all the modes am superior (to all other things) by being the cause (of all things), by being the proprietor, and by reason of a mulitude of countless au picious qualities like knowledge etc Other than Myself there is non superior by reason of any crowding together of auspicious qualities
+
+Being thus 42 I am superior to the three kinds of things made up of the qualities as sätt vika, rājasa and tamasa-superior through My uncommon auspicious qualities having for their modes the enjoy- ableness of the various things (animate and inanimate, natural and supernatural) 243
+
+I am the highest, and unchangeable, that is, ever the same in form Even though I am so, this world (of experiencing selves) which is in the form of gods, animals, men and manmate
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Deluded by these three modes emanating from Prakriti, the whole. world does not know Me, standing apart from these and immutable.
+</details>
 </details>
 
 अतः कारणत्वेन शेषित्वेन च  
@@ -156,6 +172,18 @@ Such being the case, I am superior to these entities composed of the alities of 
 
 राजस तामसगुणयुक्तगळाद पूर्वकर्मानुगुण प्राप्तवागिरुव देहेंद्रिय गळिंद सेरिरुवदरिंद अदर सहजज्ञानवु तिरोहितवागिरुवदरिंद अरियलारदु ऎंब भाववु. सृष्टिगॆ मुंदॆ कर्मवॆल्लियदु ? ऎंब संशयवु कॆलवरिगुंटु ; *प्रकृतिं वुरुष॰चैव विद्यनादी उभाव” (गी. १३.१९) ऎंदु मुंदॆये हेळल्पडुवदरिंद, यावाग इवॆरडू अनादियो अवरिंदुंटागुव कमवू अनादिये ऎंदु भाविसतक्कदु. हीगॆ ऒप्पदिद्दरॆ परमात्मनिगॆ वैषम्य नैर्तृण्य दोषगळन्नु कल्पिसबेकागुत्तदॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+things, is deluded by those same three kinds of things which are made of the gunas, are inferior, perish in a moment and are in the form of bodies, senses and objects of enjoyment in accordance with previous karmas-(this world) does not know Me to be so
+
+How does the
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Thus all animate (chetana) and inanimate (achetana) objects evolve from Me and abide in Me - they constitute My Prakaaras (modes) as they all form My body and 'I remain as the Highest Being'- being superior (param) to them which are characterised by the three Gunas, Satthva, Rajas and Tamas and also because of My attributes.
+</details>
 </details>
 
 तैर् एव **त्रिभिर् गुणमयैः** निहीनतरैः क्षण-विध्वंसिभिः  
@@ -219,6 +247,23 @@ generate desire for one who is unintelligent and does not know. Same way, this w
 एवं मेलॆ उपदेशिसल्पट्ट रीतियल्लि, चेतनाचेत नात्मकं चेतनाचेतनरूपवाद, मदीयं नन्न शरीरवागि, नन्न स्वत्तागि, आदुदरिंद ननगॆ शेषभूतवागिरुव, कृष्ण जगत्-समस्त जगत्तू, काले कालेननगॆ उचितवॆंदु तोरिद आ आ कालगळल्लि, मत्त एवोत्पद्यते-सर्व कारणभूतनाद नन्निंदले उत्पत्तियन्नु हॊंदुत्तदॆ.
 
 इल्लि भोग्य वस्तुवु त्रिगुणात्मकवागि सत्व गुणवू इरुवाग मोहवेतक्कॆ उंटागबेकु ऎंब शब्दा उंटागबहुदु. अदू अल्लदॆ तन्न सत्वगुणवू सह रजस्तमोगुणगळॊंदिगॆ सेरिरुवदरिंद, तानु भोग्य वस्तुविगॆ वशवागकूडदु, परमात्मनन्नु स्मरिसतक्कद्दु ऎंदु एकॆ ज्ञान उंटागुवदिल्लवु ? ऎंदु प्रश्निसबहुदु. अन्नवु विषसंपक्तवागिरबहुदु ; अदु मधुविनिंद सेरल्पट्टिद्दरॆ ई मधुविन रुचिगॆ मरुळागि अ॰तह दोषयुक्तवाद अन्नवन्नू कूड, अज्ञानदिंद सेविसिबिडुवरु. हागॆये अवरवर कर्मा गुणवागि दोषयुक्तवाद ऐहिक विषयगळल्लि भोग्यरूप बुद्धियु उत्पन्नवागि मोहक्कॆ वशवागुवरु. मूलद इदं जगत् ऎंबुदक्कॆ, देवतिर्यगाद्या त्मनावस्थितं ऎंदु व्याख्यानद अभिप्रायवु, देवतॆगळल्लि मुख्याधिकारिगळाद चतुर्मुखरुद्रेंद्रादिगळू कूड नम्म हागॆ जीवकोटिगॆ सेरिदवराद प्रयुक्त अवरू कूड अनेक संदर्भगळल्लि मोहक्कॆ ऒळपट्टवरागि तॊंदरॆगळन्ननुभवि सिरुत्तारॆंबुदु इतिहासपुराणादिगळल्लि सुप्रसिद्दवॆंदु तिळिसुमक्कागि ऎंदु भाविसतक्कद्दु, मूलदल्लि इदं जगत् ऎंदु इरुवदरिंद प्रत्यक्षक्केने ई मोहवैचित्रतॆयु गोचरवॆंब भाववु तोरिबरुत्तदॆ. “ब्रह्माद्यास कला देवा मनुष्यापशवस्तथा । विष्णु माया महावर्तमोहांधतमसा वृताः” (वि. पु. ५. ३०. १८) ऎंब श्लोकवु ई संदर्भदल्लनुसंधेयवॆंदु श्री देशिकरवरु उदाहरिसिरुत्तारॆ. चतुर्मुखब्रह्मने मॊदलाद सकल देवतॆगळू मनुष्यरू, पशुगळू, तथा ऎंबुदरिंद सकल प्राणिगळू, विष्णुविन प्रकृति रूपवाद देहवॆंबुदे ऒंदु दॊड्ड सुळियु, अदरल्लि मोहवॆंब गाढांध कारदिंद आवरिसल्पट्टिरुवरु ; सुळियिंद तप्पिसिकॊळ्ळुव मार्ग तिळियद हागॆ गाढांधकारदिंद आवरिसल्पट्टिरुववरु ऎंदु हेळल्पट्टिरुत्तदॆ. आदुदरिंद नानु इवुगळिगिंत परं ऎंदू अव्यय नॆंदू इंतह जनरु तिळियलाररु ऎंदु उपदेशवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He (Sri Krapa) here answers the question entire set of experiencers (ie, the selves) consider as enjoyable things which are exceedingly inferior, made up of the qunas and impermanent, while You exist--You who are in Yourself unbounded excellence in bliss, who are eternal, of one unchangeable form and the highest by reason of those (qualities) which have for modes the enjoyableness of wordly objects?"
+
+**Notes:**  
+342 What is other than the Lord is mixed up with misery, liable to destruo- tion and capable of being surpassed In contrast, He (in His nature and form) is the opposite of all that is evil, is unsurpassed bliss, and is eternal By being the cause He is the father and desirous of promoting the welfare of all, being the proprietor, He regards the redemption of those who are His property as a gain unto Himself, being omniscient and omnipotent He depends on none for attaining what is desirable or keeping out what is undesirable (7' (')  
+343 The enjoyableness of all things is included in the Lord as the depression made by a hoof 18 included in the sea The Lord is supreme by reason of the multitude of His qualities like knowledge and power, by reason of the super- natural elements and qualities making up His form which are different from the mundane counterparts and by reason of the mundane sound and such things denoting the Lord ultimately and hence capable of being regarded as almost supernatural In each case, the enjoyableness becomes boundless and unsurpassed to Him (T(')  
+344 Dawi' is here derived from the root, din', to play, through deva taken as one who plays'  
+345 Duratynya has to be explained because it may also mean difficult to destroy' (TC)  
+346 The reference 18 to Prahlada, the pious boy, whose impious father, Hiranyakasipu, tried to kill him for being devoted to God Once Huanyakapu sent Sambara to kill Prahlada with his mayas or wonderful weapons The Lord's divine discus destroyed the weapons of Sambara Later, Hiranyakasipu himself was killed by the Lord, incarnating as Narasimha or the man hon Verse 14]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The world made up of devas, men, animals and immovables, and deluded by the aforesaid Gunas of Prakriti are inferior, transient - they are as per their Karmas and being deluded 'no one in the World knows Me' (13).
 </details>
 </details>
 </details>

@@ -60,6 +60,11 @@ title = "42 अथवा बहुनैतेन"
 
 भावार्थवु:- हिंदॆ प्राधान्यतः विभूति विस्तरवु हेळल्पट्टितु. अवुगळिंद ग्रहिसतक्क मुख्य सारांशवन्नु तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+42 But what is the use to you from this extensive knowledge, O Arjuna?
+</details>
 </details>
 
 
@@ -149,6 +154,24 @@ Bhagavan does धारणे without any साङ्कर्य. He is only t
 
 नंतर स्थलदॆरॆयन्नु हॊंदि, नामरूपगळन्नु वहिसुत्तवॆ. हीगॆ इवुगळॊंदिगॆ तानू सेरि ऒंदु, इंतह एकत्ववन्ने श्रुतिगळु उपपादिसुत्तवॆ. * आनीत वाद‌० स्वधया तदेकं” “तमसागूढमग्रे प्रकेतं” अग्रे-सृष्टे प्राक्-सृष्टिगॆ मॊदलु, तमसा चिदचित्तुगळ सम्मेळनवागि तमश्यब्द वाच्यवाद प्रकृतियॊंदिगॆ, सूक्ष्मवागि नामरूपानर्हवाद अवस्थॆयल्लित्तु ऎंबर्थवु. ई अर्थवे “सदेवसोमैदना आसीत् ” ऎ॰बल्ल “सत्” ऎंबुदरिंद चिद चित्रुगळ सम्मेळनवु हेळल्पट्टितु. हीगॆ एकत्ववन्नु श्रुतिगळु विशिष्टतॆयिंद बोधिसुवदरिंद ऐक्यश्रुतिय सामंजस्यवू, “द्वा सुपर्णा” “द्वावजा वीश नीश” इत्यादि द्वित्व बोधक श्रुतिगळ परमात्म जीवात्म भेददिंद सामंज स्यवू उंटागुत्तदॆ. विशिष्टतॆयिंद ऐक्यवादुदरिंद निर्गुणब्रह्मवादवन्नू जगन्मथ्यावादवन्नू तरबेकाद अवश्य कतॆयु इरुवदिल्लवु. हीगॆ ऎल्लक्कू आत्मा आदुदरिंद तानु आधारनु जगत्तु आधेयवॆंबुदू, तानु नियामकनु जगत्तु नियाम्यवॆंबुदू, तानु शेषियु जगत्तु शेषभूतवादुदु, तानु रक्षकनू सत्व प्राणिवर्गवू रक्षवू ऎंबी सकल भावगळू कूडुवुवु ; ई भाववु मन सिगॆ हिडिदरॆ, पारमार्थिक सत्य, अपारमार्थिक सत्यवॆंदु, इल्लदिरुव ऎरडु बगॆयसत्य उंटॆंदु हेळुव अवश्यकतॆयू, दूरीकृतवागुवदु. सुळ्ळाद सत्य वॆ॰ब प्रयोगवे अवगाहनॆगॆ बरुवदु कष्टवु. मूलदल्लि एकांशेन स्थितः ऎंदिरुवदक्कॆ अयुतायुता॰शन अवस्थितः ऎंदु भाष्यवन्नु बरॆदरु. हिंदॆ मम तेजो॰श संभवं ऎंदु हेळिरुवदरिंद, तेजस्से महिमॆयुळ्ळदुद रिंदलू, अ॰श शब्दवु तुंबा अल्पवन्नु सूचिसुवदरिंदलू, मम महिम्म अयुतायुतांशन ऎंबदागि भाष्यवु. हागॆ बरॆयलु तमगॆ प्रमाण बलवुंटॆ ? ऎंदरॆ उंटॆंदु श्री पराशरोक्तियन्नु उदाहरिसुत्तारॆ.
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+I stand controlling and regulating all this universe with but a fraction (of My power)
+
+What use 18 there from this extensive knowledge 528 which 18 being taught?
+
+I stand with the ten-thousandth part of a ten-thou- sandth part of My power (to rule), regulating and controlling all this universe, consisting of intelligent souls and non-intelligent matter, both in the condition of effect and in the condition of cause, both when gross and when subtle (regulating and controlling this universe) in such a way that it does not transgress My will in preserving its essential nature, in continued existence and in varied activities.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** But, Arjuna, what will you gain from all this extensive knowledge? Suffice it to say that I hold and sustain this whole universe with a fraction of My power.
+
+What is the use of further extensive knowledge?
+
+With a minute fraction of My power I sustain this Universe comprising living and inanimate entities irrespective of their state (effect or causal, gross or subtle) in a way not violating My will.
+</details>
 </details>
 
 
@@ -191,6 +214,18 @@ As said by Bhagavan Parasara: 'On an infinitesimal fraction of this energy, this
 ई अध्यायक्कॆ अनेक कोशगळल्लि बेरॆ बेरॆ हॆसरुगळु कॊडल्पट्टिवॆ- कॆलवरु सांख्ययोगवॆंदू, इन्नु कॆलवरु अक्षर परब्रह्मयोगवॆंदू, इन्नु कॆलवरु विभूतियॆंदू, विभूति विस्तरयोगवॆंदू हीगॆल्ला अध्याय तात्परगळन्नु तिळिसिरुत्तारॆ. इवॆल्ला हॆसरुगळू उपपन्नगळे ; भक्तियोग निष्पत्तिगागि परब्रह्मन कल्याणगुणगळ अनंत्यवू, विभूतिय योगवू, हेळि रुवदरिंद सांख्ययोगवॆंदु हेळलु अभ्यंतरविल्लवु. हागॆये अक्षर परब्रह्म योगाध्यायवॆंदू हेळबहुदु. आदरॆ मुख्यवागि धैयवस्तुविन माहात्म यु चॆन्नागि नॆलॆगॊळ्ळुवदक्कागि विभूतिय माहात्मियू अदर विस्तरवू हेळ ल्पट्टितॆंदु भाविसि विभूति विस्तरयोगोनाम दशमोध्याय ऎंदु हेळु वदे युक्तवागि तोरुत्तदॆ. ॥४२॥
 
 ऎंब अर्थ तात्परगळू संपूर्णवु. श्रीमते निगमान्य महादेशिकाय नमः श्रीमते श्रीनिवासमहादेशिकाय नमः
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+As declared by the venerable Parasara "On a fraction of the ten- thousandth part of a ten-thousandth part of whom this energy, which 18 the universe, rests" (V PI 9 53)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Bhagavaan Paraashara
+
+said in Vishnu Puraana (1.9.53) 'this universe rests on a minute fraction of this energy' (42).
 </details>
 </details>
 </details>

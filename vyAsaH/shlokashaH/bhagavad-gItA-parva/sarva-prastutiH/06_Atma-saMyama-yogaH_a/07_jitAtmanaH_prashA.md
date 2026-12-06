@@ -100,6 +100,20 @@ After teaching about the state where Yoga is well established and the means to c
 That is because cessation of the disturbances of the mind is already told and so here external sense organs are meant.
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+7 In the case of him whose mind is conquered and who is very calm, the soul is well collected in heat and cold and happiness and misery, as also in honour and dishonour
+
+In heat and cold and happiness and misery, and in honour and dishonour, greatly is the soul composed, that is, (it is) exceedingly well collected (so as to be fit for meditation), in the case of him whose atman is conquered, that is, whose mid 18 conquered, whose mind is tro from agitation and who is very calm (having his senses under control)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** sama
+
+The Lord now covers details of the right conditions for starting of Yoga: For one with self/mind (meaning Pratyagaathman here) conquered, the mind is serene and the 'great self' becomes well secured opposite heat and cold, pleasure and pain, and honour and dishonour. [aathmaa param samaahitah - the self, is secured greatly: the other interpretation] (7).
+</details>
 </details>
 
 स्वरूपेणावस्थितः प्रत्यग्-आत्मात्र परमात्मेत्य् उच्यते, तस्यैव प्रकृतत्वात्, तस्यापि पूर्व-पूर्वावस्थापेक्षया परमात्मत्वात्।
@@ -124,6 +138,11 @@ Here the individual self (Pratyagatman) is called 'the great self' (Paramatman),
 
 परमात्मा समाहितः सम्यगाहितः – The mind becomes capable of experiencing the vivid perception of the Self is the meaning of समाहितः. स् वरूपेण अवस्थितः प्रत्यगात्मा अत्र परमात्मा इत्युच्यते, तस्य एव प्रकृतत्वात्, तस्य अपि पूर्वपूर्वावस्थापेक्षया परमात्मत्वात् - In the context of Individual Self, the word परमात्मा is explained as स्वरूपेण अवस्थितः प्रत्यगात्मा अत्र परमात्मा इत्युच्यते. The word अत्र indicates the contextual significance. Even then if one gets a doubt how can Jivatma can be called Paramatma, it is clarified as पूर्वपूर्वावस्थापेक्षया – he keeps attaining improved states progressively and so he can be called so. Also, he has similarity to Paramatman in the aspects essential nature which is pure consciousness and also in the state of liberation when he gets rid of the bondage of karmas.
 
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is the individual soul (pratyagätman) which is here called the supreme soul (paramātman), because only it (a e, the individual soul) is required by the context, and because even in regard to it there is the state of being the supreme soul relatively to earlier states successively Alternatively, the construing may be as follows Atmā param samā- hetah. (The soul is exceedingly well collected),277
 </details>
 </details>
 
