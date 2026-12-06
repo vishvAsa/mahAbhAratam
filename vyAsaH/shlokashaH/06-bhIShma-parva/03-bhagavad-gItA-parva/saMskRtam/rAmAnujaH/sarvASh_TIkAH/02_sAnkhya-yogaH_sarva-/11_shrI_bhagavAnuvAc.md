@@ -137,7 +137,7 @@ The implied meaning is this: This self, verily, is not dependent on the body for
 </details>
 </details>
 
-प्रथमं तावद् आत्मनां स्वभावं श्रृणु --
+प्रथमं तावद् आत्मनां स्वभावं शृणु --
 
 <details><summary>सर्वाष् टीकाः</summary>
 

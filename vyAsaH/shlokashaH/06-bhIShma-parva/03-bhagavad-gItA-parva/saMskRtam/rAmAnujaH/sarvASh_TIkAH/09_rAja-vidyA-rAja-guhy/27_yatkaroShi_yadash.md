@@ -88,7 +88,7 @@ The import is this: The divinities etc., who are the objects of sacrificial wors
 </details>
 
 तव मन्-नियाम्यता-पूर्वक-मच्-छेषतैक-रसताम्  
-आराध्यादेश् चैतत्-स्वभावक-गर्भताम्  
+आराध्यादेश् चैतत्-स्वभाव-गर्भताम्  
 अत्यर्थ-प्रीति-युक्तो ऽनुसन्धत्स्वेति।
 
 <details><summary>सर्वाष् टीकाः</summary>

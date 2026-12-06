@@ -45,7 +45,7 @@ Among innumerable beings, someone, who by great austerity has got rid of sins an
 </details>
 </details>
 
-तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **श्रृणोति**,
+तथा-विधः कश्चित् परस्मै **वदति**, एवं कश्चिद् एव **शृणोति**,
 
 <details><summary>सर्वाष् टीकाः</summary>
 

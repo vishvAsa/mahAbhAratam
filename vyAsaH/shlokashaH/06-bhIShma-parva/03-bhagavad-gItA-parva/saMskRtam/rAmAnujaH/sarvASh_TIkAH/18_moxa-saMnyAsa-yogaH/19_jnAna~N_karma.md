@@ -38,7 +38,7 @@ The knowledge of action which ought to be done, the act to be performed, and the
 </details>
 </details>
 
-**यथावत् श्रृणु तान्य् अपि** -- तानि गुणतो भिन्नानि ज्ञानादीनि यथावत् श्रृणु।
+**यथावत् शृणु तान्य् अपि** -- तानि गुणतो भिन्नानि ज्ञानादीनि यथावत् शृणु।
 
 <details><summary>सर्वाष् टीकाः</summary>
 

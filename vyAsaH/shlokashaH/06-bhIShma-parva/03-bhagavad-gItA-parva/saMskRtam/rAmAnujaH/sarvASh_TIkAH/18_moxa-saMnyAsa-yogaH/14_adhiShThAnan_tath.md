@@ -315,7 +315,7 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 उक्तं हि --
 
 > सर्वस्य चाहं हृदि सन्निविष्टो  
-> मत्तः स्मृतिर् विज्ञानम् अपोहनं च। (गीता 15।15)
+> मत्तः स्मृतिर् ज्ञानम् अपोहनं च। (गीता 15।15)
 
 इति। वक्ष्यति च --
 
