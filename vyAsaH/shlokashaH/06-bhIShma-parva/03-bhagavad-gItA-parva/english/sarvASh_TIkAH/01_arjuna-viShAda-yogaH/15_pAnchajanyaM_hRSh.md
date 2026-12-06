@@ -9,14 +9,12 @@ title = "15 पाञ्चजन्यं हृषीकेशो"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.15 Hrsikesa (Krsna) (blew the conch) Pancajanya; Dhananjaya (Arjuna)
-(the conch) Devadatta; and Vrkodara (Bhima) of terrible deeds blew the great conch Paundra;
+1.15 Hrsikesa (Krsna) (blew the conch) Pancajanya; Dhananjaya (Arjuna) (the conch) Devadatta; and Vrkodara (Bhima) of terrible deeds blew the great conch Paundra;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.15 Lord Shri Krishna blew his Panchajanya and Arjuna his Devadatta,
-brave Bheema his renowned shell, Poundra.
+1.15 Lord Shri Krishna blew his Panchajanya and Arjuna his Devadatta, brave Bheema his renowned shell, Poundra.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -31,9 +29,7 @@ brave Bheema his renowned shell, Poundra.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ
-blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः
-(having the belly of a wolf) Bhima.No Commentary.
+1.15 पाञ्चजन्यम् (the conch named) Panchajanya; हृषीकेशः (the Lord of the senses) Krishna; देवदत्तम् (the conch named) Devadatta; धनञ्जयः (the victor of wealth) Arjuna; पौण्ड्रम् (the conch named) Poundra; दध्मौ blew; महाशङ्खम् great conch; भीमकर्मा doer of terrible dees; वृकोदरः (having the belly of a wolf) Bhima.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

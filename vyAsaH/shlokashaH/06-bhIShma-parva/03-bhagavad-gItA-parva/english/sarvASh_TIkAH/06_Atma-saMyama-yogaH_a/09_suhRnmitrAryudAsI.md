@@ -9,8 +9,7 @@ title = "09 सुहृन्मित्रार्युदासीनम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.9 He excels who has sameness of view with regard to a benefactor, a friend, a foe \[Ari (foe) is one who does harm behind one's back.\], a neutral, an arbiter, the hateful, \[Dvesyah is one who openly hateful.\]
-a relative, good people and even sinners.
+6.9 He excels who has sameness of view with regard to a benefactor, a friend, a foe \[Ari (foe) is one who does harm behind one's back.\], a neutral, an arbiter, the hateful, \[Dvesyah is one who openly hateful.\] a relative, good people and even sinners.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -20,14 +19,12 @@ a relative, good people and even sinners.
 
 <details><summary>शङ्करनारायणः</summary>
 
-6.9. He whose mind is eal in the case of the friend, companion, enemy,
-the indifferent one, the one who remains in the middle, the foe, the relative, the righteous and also the sinful-he excells \[all\].
+6.9. He whose mind is eal in the case of the friend, companion, enemy, the indifferent one, the one who remains in the middle, the foe, the relative, the righteous and also the sinful-he excells \[all\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-6.9 He who is of the same mind to the good-hearted, friends, enemies,
-the indifferent, the neutral, the hateful, the relatives, the righteous and the unrighteous, excels.
+6.9 He who is of the same mind to the good-hearted, friends, enemies, the indifferent, the neutral, the hateful, the relatives, the righteous and the unrighteous, excels.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>

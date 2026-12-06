@@ -9,8 +9,7 @@ title = "04 अत्र शूरा"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.4 Here are the heroes wielding great bows, who in battle are compeers of Bhima and Arjuna: Yuyudhana (Satyaki) and Virata, and the maharatha
-(great chariot-rider) Drupada;
+1.4 Here are the heroes wielding great bows, who in battle are compeers of Bhima and Arjuna: Yuyudhana (Satyaki) and Virata, and the maharatha (great chariot-rider) Drupada;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -25,15 +24,12 @@ title = "04 अत्र शूरा"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.4. Here are heroes, mighty archers, eal in battle to Bhima and Arjuna,
-Yoyudhana (Satyaki), Virata and Drupada, of the great car (mighty warriors).
+1.4. Here are heroes, mighty archers, eal in battle to Bhima and Arjuna, Yoyudhana (Satyaki), Virata and Drupada, of the great car (mighty warriors).
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.4 अत्र here; शूराः heroes; महेष्वासाः mighty archers; भीमार्जुनसमाः
-eal to Bhima and Arjuna; युधि in battle; युयुधानः Yuyudhana; विराटः
-Virata; च and; द्रुपदः Drupada; च and; महारथः of the great car.Commentary Technically; maharatha means a warrior who is proficient in the science of war and who is able to fight alone with ten thousand archers.
+1.4 अत्र here; शूराः heroes; महेष्वासाः mighty archers; भीमार्जुनसमाः eal to Bhima and Arjuna; युधि in battle; युयुधानः Yuyudhana; विराटः Virata; च and; द्रुपदः Drupada; च and; महारथः of the great car.Commentary Technically; maharatha means a warrior who is proficient in the science of war and who is able to fight alone with ten thousand archers.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

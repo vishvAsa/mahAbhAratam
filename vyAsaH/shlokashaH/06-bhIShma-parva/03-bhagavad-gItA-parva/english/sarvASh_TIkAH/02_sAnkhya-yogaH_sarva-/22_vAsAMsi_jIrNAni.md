@@ -9,8 +9,7 @@ title = "22 वासांसि जीर्णानि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-2.22 As after rejecting wornout clothes a man takes up other new ones,
-likewise after rejecting wornout bodies the embodied one unites with other new ones.
+2.22 As after rejecting wornout clothes a man takes up other new ones, likewise after rejecting wornout bodies the embodied one unites with other new ones.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -20,8 +19,7 @@ likewise after rejecting wornout bodies the embodied one unites with other new o
 
 <details><summary>शङ्करनारायणः</summary>
 
-2.22. Just as rejecting the tattered garments, a man takes other new ones, in the same way, rejecting the decayed bodies, the embodied (Self)
-rightly proceeds to other new ones.
+2.22. Just as rejecting the tattered garments, a man takes other new ones, in the same way, rejecting the decayed bodies, the embodied (Self) rightly proceeds to other new ones.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,10 +29,7 @@ rightly proceeds to other new ones.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away;
-नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि
-bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति
-enters; नवानि new; देही the embodied (one).No commentary.
+2.22 वासांसि clothes; जीर्णानि worn out; यथा as; विहाय having cast away; नवानि new; गृह्णाति takes; नरः man; अपराणि others; तथा so; शरीराणि bodies; विहाय having cast away; जीर्णानि wornout; अन्यानि others; संयाति enters; नवानि new; देही the embodied (one).No commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

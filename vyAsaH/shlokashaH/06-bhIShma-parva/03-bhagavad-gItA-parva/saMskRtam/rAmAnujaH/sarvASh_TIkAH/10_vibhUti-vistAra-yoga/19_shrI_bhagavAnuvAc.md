@@ -91,8 +91,7 @@ I shall declare to you those that are prominent in the world. For it would not b
 
 <details><summary>आदिदेवानन्दः</summary>
 
-To be a Vibhuti, the manifestation referred to should be under the control of the Lord; because it is stated: 'He who in truth knows this supernal manifestation and the seat of auspicious attributes' (10.7), after listing the various kinds of mental dispositions like intelligence etc.,
-of all beings. Similarly it has been stated there that 'being the creator etc.,' is meant by the term Yoga, and that their 'being actuated,' meant by the term Vibhuti.
+To be a Vibhuti, the manifestation referred to should be under the control of the Lord; because it is stated: 'He who in truth knows this supernal manifestation and the seat of auspicious attributes' (10.7), after listing the various kinds of mental dispositions like intelligence etc., of all beings. Similarly it has been stated there that 'being the creator etc.,' is meant by the term Yoga, and that their 'being actuated,' meant by the term Vibhuti.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

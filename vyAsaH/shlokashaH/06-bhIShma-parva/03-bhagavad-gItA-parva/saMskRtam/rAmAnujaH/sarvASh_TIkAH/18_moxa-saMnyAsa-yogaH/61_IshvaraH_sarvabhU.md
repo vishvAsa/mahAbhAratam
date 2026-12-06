@@ -124,8 +124,7 @@ He exists enabling, by His Maya (power), 'all beings who are mounted, as it were
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It was already expressed in 'And I am seated in the hearts of all. From Me are memory, knowledge and their removal also'
-(15.15) and in 'From Me proceed everything' (10.8). The Srutis also proclaim 'He who, dwelling in the self' (Br. U. Madh., 3.7.22).
+It was already expressed in 'And I am seated in the hearts of all. From Me are memory, knowledge and their removal also' (15.15) and in 'From Me proceed everything' (10.8). The Srutis also proclaim 'He who, dwelling in the self' (Br. U. Madh., 3.7.22).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

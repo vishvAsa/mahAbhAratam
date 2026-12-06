@@ -74,8 +74,7 @@ Your arms are infinite, i.e., they are countless. This is also for illustration,
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The sun and moon are Your eyes; all Your eyes are like the moon and the sun, beaming with grace and power. The grace is directed towards the devotees like the gods who offer salutations etc., and power is directed against Asuras, Raksasas etc., who are opposed to these. For it will be said later on:
-'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36).
+The sun and moon are Your eyes; all Your eyes are like the moon and the sun, beaming with grace and power. The grace is directed towards the devotees like the gods who offer salutations etc., and power is directed against Asuras, Raksasas etc., who are opposed to these. For it will be said later on: 'The Raksasas flee on all sides in fear, and all the hosts of Siddhas bow down to You' (11.36).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -110,8 +109,7 @@ Your mouth is emitting fire, namely, the fire appropriate for destroying all thi
 
 <details><summary>आदिदेवानन्दः</summary>
 
-With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others.
-I behold You warming (or governing) the universe with Your own radiance.
+With Your own radiance You are warming the universe. By radiance (Tejas) is meant the poweer to vanish others. I behold You warming (or governing) the universe with Your own radiance.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -271,9 +269,9 @@ having mouth like raging fire इदं विश्वं स्वतेजस
 वन्ति सर्वे  
 सर्वे  
 नमस्यन्ति  
-नमस्यन्ति च सिद्धसंघाः।।  
-सिद्धसंघाः।।  
-सिद्धसंघाः।।' (11  
+नमस्यन्ति च सिद्धसंघाः॥  
+सिद्धसंघाः॥  
+सिद्धसंघाः॥' (11  
 
 ' (11 ' (11-36)
 
@@ -515,9 +513,9 @@ opposed to Gods. 'रक्षांसि
 सर्वे  
 सर्वे नमस्यन्ति  
 नमस्यन्ति  
-नमस्यन्ति च सिद्धसंघाः।।  
-सिद्धसंघाः।।  
-सिद्धसंघाः।।' (11  
+नमस्यन्ति च सिद्धसंघाः॥  
+सिद्धसंघाः॥  
+सिद्धसंघाः॥' (11  
 
 ' (11 ' (11-36)
 

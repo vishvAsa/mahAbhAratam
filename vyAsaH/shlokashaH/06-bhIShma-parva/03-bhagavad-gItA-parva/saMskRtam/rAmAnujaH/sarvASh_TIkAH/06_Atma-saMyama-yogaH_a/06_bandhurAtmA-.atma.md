@@ -193,11 +193,11 @@ Page 10 of 78
 
 ' (वि  
 वि  
-वि0  
+वि॰  
 
 0
 
-0 पुपुपुपु0 6  
+0 पु॰ 6  
 
 0 6
 
@@ -236,7 +236,7 @@ The words शत्रुत्वे शत्रुवत् are commented as 
 is nothing but being opposed to attainment of liberation.
 
 यथोक्तं भगवता पराशरेण अपि - 'मन एव मनुष्याणां कारणां बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः  
-।।' (वि0 पु0 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it  
+॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it  
 
 away from sense experiences, the reference from Vishnu Purana is given. Page 11 of 78
 </details>

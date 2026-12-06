@@ -9,8 +9,7 @@ title = "36 अथ केन"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-3.36 Arjuna said Now then, O scion of the Vrsni dynasty (Krsna),
-impelled by what does this man commit sin even against his wish, being constrained by force, as it were;
+3.36 Arjuna said Now then, O scion of the Vrsni dynasty (Krsna), impelled by what does this man commit sin even against his wish, being constrained by force, as it were;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -30,9 +29,7 @@ impelled by what does this man commit sin even against his wish, being constrain
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.36 अथ now; केन by which; प्रयुक्तः impelled; अयम् this; पापम् sin;
-चरति does; पूरुषः man; अनिच्छन् not wishing; अपि even; वार्ष्णेय O Varshneya; बलात् by force; इव as it were; नियोजितः
-constrained.Commentary Varshneya is one born in the family of the Vrishnis; a name of Krishna.
+3.36 अथ now; केन by which; प्रयुक्तः impelled; अयम् this; पापम् sin; चरति does; पूरुषः man; अनिच्छन् not wishing; अपि even; वार्ष्णेय O Varshneya; बलात् by force; इव as it were; नियोजितः constrained.Commentary Varshneya is one born in the family of the Vrishnis; a name of Krishna.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -42,8 +39,7 @@ Arjuna said: Prompted by what, does a man commit sin, even though unwilling, O V
 
 <details><summary>Telang</summary>
 
-Arguna said:
-But by whom, O descendant of Vrishni! is man impelled, even though unwilling, and, as it were, constrained by force, to commit sin?
+Arguna said: But by whom, O descendant of Vrishni! is man impelled, even though unwilling, and, as it were, constrained by force, to commit sin?
 
 The Deity said:
 </details>

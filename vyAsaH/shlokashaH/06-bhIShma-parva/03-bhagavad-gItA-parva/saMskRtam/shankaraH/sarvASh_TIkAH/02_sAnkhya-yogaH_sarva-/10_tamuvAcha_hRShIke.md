@@ -540,8 +540,8 @@ Thus, the two kinds of steadfastness that based on the conviction about the natu
 </details>
 
   
-यथा एतद् विभाग-वचनम् तथैव दर्शितं शात-पथीये ब्राह्मणे एतम् एव प्रव्राजिनो लोकमिच्छन्तो ब्राह्मणाः प्रव्रजन्ति (बृ0 4.4.22) इति सर्व-कर्म-संन्यासं विधाय  
-तच्-छेषेण किं प्रजया करिष्यामो येषां नो ऽयमात्मायं लोकः (बृ0 4.4.22) इति।
+यथा एतद् विभाग-वचनम् तथैव दर्शितं शात-पथीये ब्राह्मणे एतम् एव प्रव्राजिनो लोकमिच्छन्तो ब्राह्मणाः प्रव्रजन्ति (बृ॰ 4.4.22) इति सर्व-कर्म-संन्यासं विधाय  
+तच्-छेषेण किं प्रजया करिष्यामो येषां नो ऽयमात्मायं लोकः (बृ॰ 4.4.22) इति।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -569,7 +569,7 @@ As is this teaching about the distinction (of the two adherences), just so has i
   
 तत्र एव च प्राक् दार-परिग्रहात् पुरुषः आत्मा  
 प्राकृतो धर्म-जिज्ञासोत्तर-कालं लोक-त्रय-साधनम् पुत्रम् द्वि-प्रकारं च वित्तं मानुषं दैवं च तत्र मानुषं कर्म-रूपं पितृ-लोक-प्राप्ति-साधनं विद्यां च दैवं वित्तं  
-देव-लोक-प्राप्ति-साधनम् सो ऽकामयत (बृ0 1.4.17) इति अविद्या-कामवत एव सर्वाणि कर्माणि श्रौतादीनि दर्शितानि।
+देव-लोक-प्राप्ति-साधनम् सो ऽकामयत (बृ॰ 1.4.17) इति अविद्या-कामवत एव सर्वाणि कर्माणि श्रौतादीनि दर्शितानि।
 
 <details><summary>सर्वाष् टीकाः</summary>
 
@@ -603,7 +603,7 @@ And (then) after his eniries into rites and duties, \[The Brahmacarin first stud
 </details>
 
   
-तेभ्यः व्युत्थाय प्रव्रजन्ति (बृ0 4.4.22) इति व्युत्थानम्  
+तेभ्यः व्युत्थाय प्रव्रजन्ति (बृ॰ 4.4.22) इति व्युत्थानम्  
 आत्मानम् एव लोकम् इच्छतो ऽकामस्य विहितम्।
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -671,7 +671,7 @@ Now, if the intention of the Lord were the combination of Knowledge with Vedic r
 
 <details><summary>गम्भीरानन्दः</summary>
 
-Nor would Arjuna's estion, 'If it be Your opinion that wisdom (Knowledge) is superior to action (rites and duties)…,' etc. (3.1) be proper. If the Lord had not spoken earlier of the impossibility of the pursuit of Knowledge and rites and duties by the same person (at the same time), then how could Arjuna falsely impute to the Lord by saying, 'If it be your opinion that wisdom is superior to action৷৷৷৷' (of having spoken) what was not heard by him, viz the higher status of Knolwedge over rites and duties; Morevoer, if it be that the combination of Knowledge with rites and duties was spoken of for all, then it stands enjoined, ipso facto, on Arjuna as well. Therefore, if instruction had been given for practising both, then how could the estion about 'either of the two' arise as in, 'Tell me for certain one of these (action and renunciation) by which I may attain the highest Good' (3.2); Indeed, when a physician tells a patient who has come for a cure of his biliousness that he should take things which are sweet and soothing, there can arise no such reest as, 'Tell me which one of these two is to be taken as a means to cure biliousness'! Again, if it be imagined that Arjuna put the estion because of his noncomprehension of the distinct meaning of what the Lord had said, even then the Lord ought to have answered in accordance with the estion: 'The combination of Knowledge with rites and duties was spoken of by Me. Why are you confused thus;' On the other hand, it was not proper to have answered, 'Two kinds of steadfastness were spoken of by Me it the days of yore,' in a way that was inconsistent and at variance with the estion.
+Nor would Arjuna's estion, 'If it be Your opinion that wisdom (Knowledge) is superior to action (rites and duties)…,' etc. (3.1) be proper. If the Lord had not spoken earlier of the impossibility of the pursuit of Knowledge and rites and duties by the same person (at the same time), then how could Arjuna falsely impute to the Lord by saying, 'If it be your opinion that wisdom is superior to action…' (of having spoken) what was not heard by him, viz the higher status of Knolwedge over rites and duties; Morevoer, if it be that the combination of Knowledge with rites and duties was spoken of for all, then it stands enjoined, ipso facto, on Arjuna as well. Therefore, if instruction had been given for practising both, then how could the estion about 'either of the two' arise as in, 'Tell me for certain one of these (action and renunciation) by which I may attain the highest Good' (3.2); Indeed, when a physician tells a patient who has come for a cure of his biliousness that he should take things which are sweet and soothing, there can arise no such reest as, 'Tell me which one of these two is to be taken as a means to cure biliousness'! Again, if it be imagined that Arjuna put the estion because of his noncomprehension of the distinct meaning of what the Lord had said, even then the Lord ought to have answered in accordance with the estion: 'The combination of Knowledge with rites and duties was spoken of by Me. Why are you confused thus;' On the other hand, it was not proper to have answered, 'Two kinds of steadfastness were spoken of by Me it the days of yore,' in a way that was inconsistent and at variance with the estion.
 
 </details>
 
@@ -980,8 +980,8 @@ Objection: How so; Vedantin: As to that, if Janaka and others of old remained en
 
 <details><summary>हरिकृष्णदासः</summary>
 
-पू₀ वह किस प्रकार समझें  
-उ₀ यदि वे पूर्वमें होनेवाले जनकादि तत्त्ववेत्ता होकर भी लोकसंग्रहके लिये कर्मोंमें प्रवृत्त थे तब तो यह अर्थ समझना चाहिये कि गुण ही गुणोंमें बरत रहे हैं इस ज्ञानसे ही वे परम सिद्धिको प्राप्त हुए अर्थात् कर्मसंन्यासकी योग्यता प्राप्त होनेपर भी कर्मोंका त्याग नहीं किया कर्म करतेकरते ही परम सिद्धिको प्राप्त हो गये।
+पू॰ वह किस प्रकार समझें  
+उ॰ यदि वे पूर्वमें होनेवाले जनकादि तत्त्ववेत्ता होकर भी लोकसंग्रहके लिये कर्मोंमें प्रवृत्त थे तब तो यह अर्थ समझना चाहिये कि गुण ही गुणोंमें बरत रहे हैं इस ज्ञानसे ही वे परम सिद्धिको प्राप्त हुए अर्थात् कर्मसंन्यासकी योग्यता प्राप्त होनेपर भी कर्मोंका त्याग नहीं किया कर्म करतेकरते ही परम सिद्धिको प्राप्त हो गये।
 
 </details>
 
@@ -1062,46 +1062,25 @@ This very idea \[The idea that rites and duties become the cause of Knowledge th
 <details><summary>नीलकण्ठः</summary>
 
 ॥2.10॥**तम् इति।** मूढोऽप्ययममूढवद् वदतीति प्रहसन्निव।  
-इदं
-वक्ष्यमाणम्।
+इदं वक्ष्यमाणम्।
 </details>
 
 <details><summary>धनपतिः</summary>
 
-॥2.10॥ एतद् अनन्तरं भगवान् किं कृतवानित्यत आह **तम् इति।** तं
-सेनयोर् उभयोर् मध्ये विषीद्-अन्तं शोक-मोहावङ्गीकुर्वन्तं अर्जुनं हृषीकेशो
-भगवान् वासुदेवः प्रहसन्निव मदाज्ञावशवर्तिनि त्वय्यहं प्रसन्नो ऽस्मीति
-प्रकटयन्निवेदं वक्ष्यमाणं वचो वचनम् उवाच।  
-अनुचिताचरण-प्रकाशनेन लज्जाम्बुधौ
-मज्जयन्निवेति केचित्।  
+॥2.10॥ एतद् अनन्तरं भगवान् किं कृतवानित्यत आह **तम् इति।** तं सेनयोर् उभयोर् मध्ये विषीद्-अन्तं शोक-मोहावङ्गीकुर्वन्तं अर्जुनं हृषीकेशो भगवान् वासुदेवः प्रहसन्निव मदाज्ञावशवर्तिनि त्वय्यहं प्रसन्नो ऽस्मीति प्रकटयन्निवेदं वक्ष्यमाणं वचो वचनम् उवाच।  
+अनुचिताचरण-प्रकाशनेन लज्जाम्बुधौ मज्जयन्निवेति केचित्।  
 मूढोऽप्ययममूढवद् वदतीति प्रहसन्निवेत्य् अन्ये।  
-त्वम् अपि
-भरतवंशोद्भवत्वाद् भगवद्-वाक्यं  
-सावधानतया श्रोतुमर्हसीति द्योतयन्संजयः
-प्रज्ञा-चक्षुषं धृतराष्ट्रं संबोधयति भारतेति तद् आश्वासार्थं
-भारतान्वयेत्येवं संबोध्य भगवांस्तमुवाचेत्य् एके।
+त्वम् अपि भरतवंशोद्भवत्वाद् भगवद्-वाक्यं  
+सावधानतया श्रोतुमर्हसीति द्योतयन्संजयः प्रज्ञा-चक्षुषं धृतराष्ट्रं संबोधयति भारतेति तद् आश्वासार्थं भारतान्वयेत्येवं संबोध्य भगवांस्तमुवाचेत्य् एके।
 </details>
 
 <details><summary>मधुसूदन-सरस्वती</summary>
 
-॥2.10॥ एवं युद्धम् उपेक्षितवत्य् अप्य् अर्जुने भगवान्नोपेक्षितवान् इति
-धृतराष्ट्र-दुराशानिरासायाह सेनयोर् उभयोर् मध्ये युद्धोद्यमेनागत्य
-तद्धिरोधिनं विषादं मोहं प्राप्नुवन्तं तमर्जुनं प्रहसन्निव
-अनुचिताचरण-प्रकाशनेन लज्जाम्बुधौ मज्जयन्निव हृषीकेशः सर्वान्तर्यामी
-भगवान् इदं वक्ष्यमाणमशोच्यान् इत्यादि वचः
-परमगम्भीरार्थमनुचिताचरण-प्रकाशकमुक्तवान्नतूपेक्षितवानित्यर्थः।
-अनुचिताचरण-प्रकाशनेन लज्जोत्पादनं प्रहासः।  
-लज्जा च दुःखात्मिकेति
-द्वेष-विषय एव मुख्यः।  
-अर्जुनस्य तु भगवत्-कृपा-विषयत्वाद् अनुचिताचरण-प्रकाशनस्य
-च विवेकोत्पत्ति-हेतुत्वाद् एक-दलाभावेन गौण एवायं प्रहास इति कथयितुम् इव-शब्दः।
-लज्जामुत्पादयितुम् इव विवेकमुत्पादयितुमर्जुनस्यानुचिताचरणं भगवता
-प्रकाश्यते लज्जोत्पत्तिस् तु नान्तरीयकतयास् तु मास्तु वेति न विवक्षितेति
-भावः।  
-यदि युद्धारम्भात् प्राग् एव गृहे स्थितो युद्धम् उपेक्षेत तदा नानुचितं
-कुर्यात् महता संरम्भेण तु युद्धभूमावागत्य  
-तद् उपेक्षणम् अतीवानुचितम् इति
-कथयितुं सेनयोर् इत्यादि-विशेषणम्।  
+॥2.10॥ एवं युद्धम् उपेक्षितवत्य् अप्य् अर्जुने भगवान्नोपेक्षितवान् इति धृतराष्ट्र-दुराशानिरासायाह सेनयोर् उभयोर् मध्ये युद्धोद्यमेनागत्य तद्धिरोधिनं विषादं मोहं प्राप्नुवन्तं तमर्जुनं प्रहसन्निव अनुचिताचरण-प्रकाशनेन लज्जाम्बुधौ मज्जयन्निव हृषीकेशः सर्वान्तर्यामी भगवान् इदं वक्ष्यमाणमशोच्यान् इत्यादि वचः परमगम्भीरार्थमनुचिताचरण-प्रकाशकमुक्तवान्नतूपेक्षितवानित्यर्थः। अनुचिताचरण-प्रकाशनेन लज्जोत्पादनं प्रहासः।  
+लज्जा च दुःखात्मिकेति द्वेष-विषय एव मुख्यः।  
+अर्जुनस्य तु भगवत्-कृपा-विषयत्वाद् अनुचिताचरण-प्रकाशनस्य च विवेकोत्पत्ति-हेतुत्वाद् एक-दलाभावेन गौण एवायं प्रहास इति कथयितुम् इव-शब्दः। लज्जामुत्पादयितुम् इव विवेकमुत्पादयितुमर्जुनस्यानुचिताचरणं भगवता प्रकाश्यते लज्जोत्पत्तिस् तु नान्तरीयकतयास् तु मास्तु वेति न विवक्षितेति भावः।  
+यदि युद्धारम्भात् प्राग् एव गृहे स्थितो युद्धम् उपेक्षेत तदा नानुचितं कुर्यात् महता संरम्भेण तु युद्धभूमावागत्य  
+तद् उपेक्षणम् अतीवानुचितम् इति कथयितुं सेनयोर् इत्यादि-विशेषणम्।  
 एतच्चाशोच्यान् इत्यादौ स्पष्टं भविष्यति।
 </details>
 
@@ -1338,7 +1317,7 @@ To him who was grieving in the midst of the two armies, O descendant of Bharata,
 तदुक्तम्—
 
 > तान्समीक्ष्य स कौन्तेयः सर्वान् बन्धूनवस्थितान्।  
-> कृपया परयाऽऽविष्टो विषीदन्निदम् अब्रवीत्॥ ( गी० १।२७) इति।
+> कृपया परयाऽऽविष्टो विषीदन्निदम् अब्रवीत्॥ ( गी॰ १।२७) इति।
 
 इदं 'दृष्ट्वेमं स्वजनं कृष्ण' (१।२८) इत्यादि वक्ष्यमाणम्।  
 अयमाशयः—कृपा हि दयापर-पर्याया पर-दुःख-प्रहाणेच्छा-रूपा।  
@@ -2012,7 +1991,7 @@ To him who was grieving in the midst of the two armies, O descendant of Bharata,
 उपदेश्यश् च विनय-शीलोऽर्जुनः।  
 विनय-शीलता च 'शिष्यस् तेऽहम्' इति स्वोक्त्याऽत्रैवार्जुनेन प्रकाशिता।  
 तथा च यद्यपि 'त्यक्त्वोत्तिष्ठ' इति भगवद्-उक्तम् अर्जुन-स्थानभिमतं तथाऽपि साऽत्रासंमतिः पर्यायेणार्जुनेन विज्ञापनीया भवति।  
-तादृशी 'कथं भीष्मम् अहं संख्ये ० पूजार्हौ' इत्य्-अनेन विज्ञापिता च।  
+तादृशी 'कथं भीष्मम् अहं संख्ये॰ पूजार्हौ' इत्य्-अनेन विज्ञापिता च।  
 तावतैवालं नत्वग्रे 'न योत्स्ये' इति स्पष्ट उपसंहारो योग्यः।  
 अनया स्पष्ट-निषेधोक्त्याऽऽज्ञाभङ्ग इव प्रतीयते।  
 औद्धत्य-दोषश् चार्जुने प्रतीयते" इति।

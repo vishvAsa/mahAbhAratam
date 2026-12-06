@@ -19,8 +19,7 @@ title = "30 गाण्डीवं स्रंसते"
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.30. I also do not foresee any good by killing my own kinsmen in the battle. O Krsna! I wish niether victory, nor kingdom, nor the pleasures
-\[thereof\].
+1.30. I also do not foresee any good by killing my own kinsmen in the battle. O Krsna! I wish niether victory, nor kingdom, nor the pleasures \[thereof\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,10 +29,7 @@ title = "30 गाण्डीवं स्रंसते"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.30 गाण्डीवम् Gandiva; स्रंसते slips; हस्तात् from (my) hand; त्वक्
-(my) skin; च and; एव also; परिदह्यते burns all over; न not; च and;
-शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च
-and; मे my; मनः mind.No Commentary.
+1.30 गाण्डीवम् Gandiva; स्रंसते slips; हस्तात् from (my) hand; त्वक् (my) skin; च and; एव also; परिदह्यते burns all over; न not; च and; शक्नोमि (I) am able; अवस्थातुम्; to stand; भ्रमति इव seems whirling; च and; मे my; मनः mind.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

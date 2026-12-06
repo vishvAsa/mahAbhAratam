@@ -333,8 +333,7 @@ Sri Krsna himself will declare: 'The sinful ones who cook food for their own sak
 
 
 अतो ज्ञान-निष्ठस्यापि कर्माकुर्वतो  
-देह-यात्रा न सेत्स्यति। 
-यतो ज्ञान-निष्ठस्यापि ध्रियमाण-शरीरस्य  
+देह-यात्रा न सेत्स्यति। यतो ज्ञान-निष्ठस्यापि ध्रियमाण-शरीरस्य  
 यावत्-साधन-समाप्ति महा-यज्ञादि-नित्य-नैमित्तिकं कर्मावश्यं कार्यम्।  
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -629,11 +628,11 @@ Page 25 of 110
 
 ' (छा  
 छा  
-छा0  
+छा॰  
 
 0
 
-0 उ0 7  
+0 उ॰ 7  
 
 0 7
 
@@ -855,7 +854,7 @@ will simply deteriorate is indicated by the word शरीर itself as वि�
 
 Page 28 of 110
 
-[[P29]] 'आहारशुद्धौ सत्त्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः ।' (छा0 उ0 7।26।2) इत्यादिश्रुतेः – This particular shruti quoted  
+[[P29]] 'आहारशुद्धौ सत्त्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः ।' (छा॰ उ॰ 7।26।2) इत्यादिश्रुतेः – This particular shruti quoted  
 shows that even during भक्तियोग (ध्रुवास्मृति:) which is achieved through ज्ञानयोग, शरीरधारण is to be  
 
 done this way only.

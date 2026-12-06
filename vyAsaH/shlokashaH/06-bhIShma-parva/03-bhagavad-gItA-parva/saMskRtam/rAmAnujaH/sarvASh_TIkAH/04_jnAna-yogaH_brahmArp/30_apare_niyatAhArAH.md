@@ -49,8 +49,7 @@ The clause, restricting of diet, applies to all the three types of persons devot
 
 <details><summary>आदिदेवानन्दः</summary>
 
-All these, according to their liking and capacity are engaged in performing the various kinds of Karma Yoga beginning from the sacrifice of material objects to the control of breath. They know and are devoted to sacrifices comprising obligatory and occasional rituals preceded by the performance of 'the great sacrifices'
-(Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
+All these, according to their liking and capacity are engaged in performing the various kinds of Karma Yoga beginning from the sacrifice of material objects to the control of breath. They know and are devoted to sacrifices comprising obligatory and occasional rituals preceded by the performance of 'the great sacrifices' (Panca-Maha-Yajna), as alluded to in 'Creating men along with the sacrifices' (3.10). Because of this only, their sins are done away with.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

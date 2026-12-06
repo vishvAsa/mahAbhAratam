@@ -24,16 +24,12 @@ title = "02 एवम् परम्पराप्राप्तमिमम�
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-4.2 This, handed down thus in regular succession, the royal sages knew.
-This Yoga, by long lapse of time, has been lost here, O Parantapa
-(burner of the foes).
+4.2 This, handed down thus in regular succession, the royal sages knew. This Yoga, by long lapse of time, has been lost here, O Parantapa (burner of the foes).
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.2 एवम् thus; परम्पराप्राप्तम् handed down in regular succession; इमम्
-this; राजर्षयः the royal sages; विदुः knew; सः this; कालेन by lapse of time; इह here; महता by long; योगः Yoga; नष्टः destroyed; परन्तप O Parantapa.Commentary The royal sages Men who were kings and at the same time sages also; learnt this Yoga.Arjuna could burn or harass his foes;
-like the sun; by the heat of his valour and power. Hence the name Parantapa.
+4.2 एवम् thus; परम्पराप्राप्तम् handed down in regular succession; इमम् this; राजर्षयः the royal sages; विदुः knew; सः this; कालेन by lapse of time; इह here; महता by long; योगः Yoga; नष्टः destroyed; परन्तप O Parantapa.Commentary The royal sages Men who were kings and at the same time sages also; learnt this Yoga.Arjuna could burn or harass his foes; like the sun; by the heat of his valour and power. Hence the name Parantapa.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

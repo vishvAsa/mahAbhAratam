@@ -14,14 +14,12 @@ title = "27 स्पर्शान्कृत्वा"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-5.27 Excluding external objects, his gaze fixed between the eyebrows,
-the inward and outward breathings passing equally through his nostrils;
+5.27 Excluding external objects, his gaze fixed between the eyebrows, the inward and outward breathings passing equally through his nostrils;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-5.27. The sage, who has controlled his sense-organs, mind and intellect;
-whose chief aim is emancipation; and from whom desire, fear and wrath have departed-he remains just free always.
+5.27. The sage, who has controlled his sense-organs, mind and intellect; whose chief aim is emancipation; and from whom desire, fear and wrath have departed-he remains just free always.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,12 +29,7 @@ whose chief aim is emancipation; and from whom desire, fear and wrath have depar
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-5.27 स्पर्शान् contacts; कृत्वा बहिः shutting out; बाह्यान् external;
-चक्षुः eye (gaze); च and; एव even; अन्तरे in the middle; भ्रुवोः of the
-(two) eyrows; प्राणापानौ the outgoing and incoming breaths; समौ eal;
-कृत्वा having made; नासाभ्यन्तरचारिणौ moving inside the nostrils.Commentary The verses 27 and 28 deal with the Yoga of meditation (Dhyana). External objects or contacts are the sound and the other senseobjects. If the mind does not think of the external objects they are shut out from the mind. The senses are the doors or avenues through which sound and the other senseobjects enter the mind.If you fix the gaze between the eyrows the eyalls remain fixed and steady.
-Rhythmical breathing is described here. You will have to make the breath rhythmical. The mind becomes steady when the breath becomes rhythmical.
-When the breath becomes rhythmical there is perfect harmony in the mind and the whole system. (Cf.VI.10;14VIII.10)
+5.27 स्पर्शान् contacts; कृत्वा बहिः shutting out; बाह्यान् external; चक्षुः eye (gaze); च and; एव even; अन्तरे in the middle; भ्रुवोः of the (two) eyrows; प्राणापानौ the outgoing and incoming breaths; समौ eal; कृत्वा having made; नासाभ्यन्तरचारिणौ moving inside the nostrils.Commentary The verses 27 and 28 deal with the Yoga of meditation (Dhyana). External objects or contacts are the sound and the other senseobjects. If the mind does not think of the external objects they are shut out from the mind. The senses are the doors or avenues through which sound and the other senseobjects enter the mind.If you fix the gaze between the eyrows the eyalls remain fixed and steady. Rhythmical breathing is described here. You will have to make the breath rhythmical. The mind becomes steady when the breath becomes rhythmical. When the breath becomes rhythmical there is perfect harmony in the mind and the whole system. (Cf.VI.10;14VIII.10)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

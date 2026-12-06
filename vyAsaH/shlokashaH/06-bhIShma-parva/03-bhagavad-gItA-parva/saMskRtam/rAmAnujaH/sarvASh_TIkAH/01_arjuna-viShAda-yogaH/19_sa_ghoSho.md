@@ -256,41 +256,41 @@ of Duryodhana being filled with grief is justified as per Bhashya,
 Slokas 12-19
 
 तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।  
-सिहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ।। 12 ॥  
+सिहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥ 12 ॥  
 
 For him (Tasya), in order to cause happiness (harsham sanjanayan) the valiant leader (prataapavaan) the elder among Kurus (kuru vruddhah) the Pitaamaha Bheeshma (pitaamahah) powerfully (ucchaih) roaring like a lion (simha naadam vinadya) blew his conch (shankham dadhmuh).
 
 ततः शङ्खाश्च  
 भेर्यश्च पणवानकगोमुखाः ।  
-सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ।। 13 ॥  
+सहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥ 13 ॥  
 
 Thereafter (Tatah), conches (shankhaah), drums, small drums and kettle drums, (bheryah), small instruments and horns (panavaanaka gomukhaah) were sounded (abhya hanyanta), immediately and simultaneously (sahasaa eva); that sound (sa shabdah) created a tumultuous atmosphere there (tumulo abhavat).
 
 ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ।  
 माधवः पाण्डवश्चै  
 व दिव्य  
-ौ शङ्खौ प्रदध्मतुः ।। 14 ॥  
+ौ शङ्खौ प्रदध्मतुः ॥ 14 ॥  
 
 Page 9 of 26 [[P10]] Then (Tatah), the great chariot (mahati syandane), which was yoked by white horses (shvetaih hayaih yukte), situated there (sthitou), Krishna and Arjuna (maadhavah paandavah cha eva), blew their conches powerfully (divyou shankhou pradadhmatuh).
 
 पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।  
-पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ।। 15 ॥  
+पौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥ 15 ॥  
 
 Krishna (Hrusheekeshah) blew the conch Paanchajanya (paanchajanyam), Arjuna (dhananjayah) blew the Devadatta (devadattam), the one who was known for fearful acts (bheema karmaa) Bheema (vrukodarah) blew the Paundra (paundram), the huge conch (mahaa shankham).
 
 अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।  
 नकुलः सहदेवश्च  
-सुघोषमणिपुष्पकौ ।। 16 ॥  
+सुघोषमणिपुष्पकौ ॥ 16 ॥  
 काश्यश्च  
 परमेष्वासः शिखण्डी च महारथः ।  
 धृष्टद्युम्न  
 ो विराटश्च  
 सात्यकिश्च  
-ापराजितः ।। 17 ॥ द्रु  
+ापराजितः ॥ 17 ॥ द्रु  
 पदो द्रौपदेयाश्च  
 सर्वशः पृथिवीपते ।  
 सौभद्रश्च  
-महाबाहुः शङ्खान्दध्मुः पृथक् पृथक् ।। 18 ॥  
+महाबाहुः शङ्खान्दध्मुः पृथक् पृथक् ॥ 18 ॥  
 
 Kunti's son (Kuntee putrah) King Yudhishthira (raajaa yudhishtirah) blew the conch Ananta Vijaya (no end to its victories) (Ananta vijayam), Nakula and Sahadeva (nakulah sahadevah cha) blew the Sughosha and Manipushpaka respectively (sughosha manipushpakou). Kaashi king with the great bow (Kaashyah cha parameshvaasah), Mahaaratha Shikhandi (mahaarathaah shikhandi cha), Drushtadyumna (drushtadyumno), Viraata (viraatah cha), Saatyaki, who can never be defeated (saatyaki cha aparaajitah), Drupada (drupadah), sons of Draupadi (droupadeyaah cha), son of Subhadra, Abhimanyu, the valiant one (mahaa baahuh soubhadrah), blew their conches (shankhaan dadhmuh) one after the other (pruthak pruthak). Page 10 of 26
 
@@ -298,7 +298,7 @@ Kunti's son (Kuntee putrah) King Yudhishthira (raajaa yudhishtirah) blew the con
 दारयत् ।  
 नभश्च  
 पृथिवीं चैव तुमुलो व्य  
-नुनादयन् ।। 19 ॥  
+नुनादयन् ॥ 19 ॥  
 
 All the sounds (Sa ghoshah) sounded one after another, pierced through (vyadaarayat) the hearts (hrudayaani) of the sons of Dhritaraashtra (dhaartaraashtraanaam). These sounds (tumulo) booming and echoing filled (vyanunaadayan) the entire sky and earth (nabhah cha pruthiveem cha eva).
 
@@ -366,19 +366,19 @@ Slokas 20-23
 
 अथ  
 वस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः ।  
-प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ।। 20 ॥  
+प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ॥ 20 ॥  
 हृषीकेशं तदा वाक्यमिदमाह महीपते ।  
 
 Then (Atha) O King (maheepathe), seeing (drushtvaa) the sons of Dhrutaraashtra (dhaartaraashtraan) positioned in various vyooha formations (vyavastitaan), Kapi dhvaja (kapi dhvaja) Arjuna (paandavah), when the war was about to start (shastra sampaate pravrutte tadaa), lifted his bow high (dhanuh udyamya) told these words (idam vaakyam aaha) to Hrusheekesha (hrusheekesham) -
 
 अर्जुन उवाच  
-सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ।। 21 ॥  
+सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥ 21 ॥  
 यावदेतान् निरीक्षेऽहं योद्धुकामानवस्थितान् ।  
 कैर्मया सह योद्धव्य  
-मस्मिन्रणसमुद्यमे ।। 22 ॥  
+मस्मिन्रणसमुद्यमे ॥ 22 ॥  
 योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ।  
 धार्तराष्ट्रस्  
-य दुर्बुद्धेः युद्धे प्रियचिकीर्षवः ।। 23 ॥  
+य दुर्बुद्धेः युद्धे प्रियचिकीर्षवः ॥ 23 ॥  
 
 Arjuna said - O Achyuta (Achyuta), those who are desirous of fighting and assembled here (yoddhu kaamaan avasthitaan), as long as I see all of them (etaan yaavat aham nireekshe), position my chariot (ratham sthaapaya) between the two armies (ubhayoh senayoh madhye). Page 13 of 26 [[P14]] Arranged here in this battlefield (asmin rama samudyame) with whom I have to fight on this occasion of war (kaih sah mayaa yoddhavyam). Those who are wanting to fight (yotsyamaanaan) and assembled here (ya ete atra samaagataah) those who have come to please in this war (yuddhe priya chikeershavah) to the evil minded Duryodhana (durbuddheh dhaartaraashtrasya), I want to know them (taan aham avekshe).
 
@@ -451,9 +451,9 @@ Page 15 of 26
 SriKrishna who is सर्वप्रशासिता as said ‘प्रशासितारं सर्वेषां अणीयांसम् अणीयसाम्’ became a नियोज्य.  
 सञ्जय उवाच  
 एवमुक्तो हृषीकेशो गुडाकेशेन भारत ।  
-सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ।। 24 ॥  
+सेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥ 24 ॥  
 भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।  
-उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ।। 25 ॥  
+उवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥ 25 ॥  
 
 Sanjaya said - O King, having been told thus by Arjuna (gudaakeshena evam uktah) Hrusheekesha (hrusheekeshah) positioned the great chariot (rathottamam sthaapayitvaa) in between the two armies (senayoh ubhayoh madhye) in a proper place where he can see (sarveshaam cha maheekshitaam) all the kings there, including Bheeshma, Drona, etc. (bheeshma drona pramukhatah) and said (uvaacha) - O Arjuna (paartha), see (pashya) these (etaan) the assembled Kurus (samavetaan kuroon).
 
@@ -490,25 +490,25 @@ pierced (हृदयविदारण) etc. That is indicated in Bhashya as �
 Sanjaya also does not want to directly give his opinion to the King but says indirectly ‘this is the state of your sons with respect to winning’ – hinting that they have already lost the war. Slokas 26 to 47
 
 तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।  
-आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ।। 26 ॥  
+आचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥ 26 ॥  
 श्वशुरान्सुहृदश्चै  
 व सेनयोरुभयोरपि ।  
-तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ।। 27 ॥  
+तान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥ 27 ॥  
 कृपया परयाविष्टो विषीदन्निदमब्रवीत् ।  
 
 Page 17 of 26 [[P18]] There (tatra) Arjuna saw (paarthah apashyat) stationed in both the armies (senayoh ubhayoh api sthitaan) fathers and grand fathers (pitrun atha pitaa mahaan), teachers (aachaaryaan), uncles and brothers (maatulaan bhraatrun), sons and grandsons (putraan poutraan) and friends (tathaa sakheen), fathers-in-law (shvashuraan) and well wishers (suhradah cha eva). Having seen (sameekshya) all the relations assembled there (avasthitaan taan sarvaan bandhoon), being completely filled with deep compassion (parayaa krupayaa aavishtah), Arjuna (sah kounteyah) with deep despair (visheedan) started to say (abraveet).
 
 अर्जुन उवाच  
-दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ।। 28 ॥  
+दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥ 28 ॥  
 सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।  
 वेपथुश्च  
-शरीरे मे रोमहर्षश्च जायते ।। 29 ॥  
+शरीरे मे रोमहर्षश्च जायते ॥ 29 ॥  
 
 Arjuna said - O Krishna (krishna), after seeing my kinsmen (iyam sva janam drushtvaa), who have come eager for fighting (yuyutsum), my limbs are weakened (mama gaatraani seedanti). My mouth (mukham) is completely dried, parched (cha parishushyati). My body (me shareere) trembles (vepathuh cha jaayate), my hairs stand horripilated (romaharshah cha jaayate).
 
 गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्य  
 ते ।  
-न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ।। 30 ॥  
+न च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥ 30 ॥  
 
 The famous Gaandeeva bow (Gaandeevam) slips (sramsate) from my hand (hastaat). My skin (Tvak) is also (cha eva) burning (paridahyate). I am not able (na shaknomi) to stand anymore (avasthaatum). My mind (Me manah) is reeling, confused (bhramateeva cha).
 
@@ -516,19 +516,19 @@ The famous Gaandeeva bow (Gaandeevam) slips (sramsate) from my hand (hastaat). M
 
 Page 18 of 26
 
-[[P19]] न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।। 31 ॥  
+[[P19]] न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥ 31 ॥  
 
 O Krishna (Keshava), and I am seeing (cha pashyaami) inauspicious omens (vipareetaani nimittaani). In this war (Aahave), by killing these kinsmen (svajanam hatvaa) I don't see any good (shreyah na anupashyaami).
 
 न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च । िं  
-क नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ।। 32 ॥  
+क नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥ 32 ॥  
 
 O Krishna, (krishna), I don't desire (na kaankshe) any victory (vijayam). I don't want the empire (na cha raajyam) nor any pleasure (sukhaani cha). O Govinda (Govinda), what do we do with all this kingdom (nah raajyena kim)? What do we do with these pleasures (bhogaih) or with living itself (jeevitena vaa kim)?
 
 येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ।  
-त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ।। 33 ॥  
+त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥ 33 ॥  
 आचार्याः पितरः पुत्रास्तथैव च पितामहाः ।  
-मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ।। 34 ॥  
+मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ॥ 34 ॥  
 
 Those who say they desire (Yeshaam nah kaankshitam) the wealth (arthe), the empire (raajyam), pleasures (bhogaah sukhaani), are assembled in this war (yuddhe avasthitaah); these teachers (ta ima aachaaryaah), fathers (pitarah), sons (putraah), and grand fathers (tathaa cha pitaamahaah), and uncles (cha maatulaah), fathers-in-law (shvashuraah), grandsons (poutraah), brothers-in-law (shyaalaah), and other kinsmen (tathaa sambandhinah) - ready to give up their praanaas (praanaan tyaktvaa) and money (dhanaani cha).
 
@@ -536,41 +536,41 @@ Those who say they desire (Yeshaam nah kaankshitam) the wealth (arthe), the empi
 
 Page 19 of 26
 
-[[P20]] अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ।। 35 ॥  
+[[P20]] अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ॥ 35 ॥  
 
 O Krishna, (Madhusoodhana), even if I get killed (ghnato api), I do not desire to kill them (etaan hantum na icchaami), even for the sake (hetoh api) of the three worlds (trai lokya raajyasya). What to say of (kim nu) ordinary earth (maheem krute).
 
 निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ।  
-पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ।। 36 ॥  
+पापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥ 36 ॥  
 
 O Krishna, (Janaardana), if we kill all Dhritaraashtra's sons (nihatya dhaartaraashtraan), what joy will we get (nah kaa preetih syaat)? Killing these (etaan hatvaa) who are fit for killing (aatataayinah), we will accrue (asmaan aashrayet) only a lot of sin (paapam eva).
 
 तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् । स्  
-वजनं हि कथं हत्वा सुखिनः स्याम माधव ।। 37 ॥  
+वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥ 37 ॥  
 
 Therefore, (Tasmaat), we don't deserve to kill them (hantum vayam na arhaah), our own kin (sva baandhavaan), the sons of Dhritaraashtra (dhaartaraashtraan). O Krishna, (Maadhava), killing our own people (svajanam hatvaa), how can we be happy (katham sukhinah syaamah)?
 
 यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।  
 कुलक्षयकृतं दोषं मित्रद्र  
-ोहे च पातकम् ।। 38 ॥  
+ोहे च पातकम् ॥ 38 ॥  
 कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।  
-कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ।। 39 ॥  
+कुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥ 39 ॥  
 
 O Krishna, (Janaardana), if they, our opponents (yadi api ete), all overpowered by greed (lobha upahata chetasah), do not see (na pashyanti) the big sins like (paatakam), destruction of a clan Page 20 of 26 [[P21]] (kula kshaya krutam dosham) and treachery to friends (mitra drohe cha); how can we (asmaabhih), who see the dosha (prapashyadbhih) from this sin (asmaat paapaat) of destroying a clan (kula kshaya krutam dosham) not know to return away (nivartitum katham na jnyeyam)?
 
 कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।  
-धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ।। 40 ॥  
+धर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥ 40 ॥  
 
 If the clan gets destroyed (kula kshaye), the ancient traditions of the clan (sanaatanaah kula dharmaah) will get completely ruined (pranashyanti). If the dharma gets destroyed (dharme nashte), lawlessness sets (adharmah abhibhavatyuta) into the entire clan (krutsnam kulam).
 
 अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।  
-स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ।। 41 ॥  
+स्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥ 41 ॥  
 
 O Krishna, (krishna), when lawlessness sets in (adharma abhibhavaat), the women of the clan (kula striyah) become corrupt (pradushyanti). O Krishna, (Vaarshneya), with women becoming corrupt (streeshu dushtaashu), there will be (jaayate) an admixture of classes (varna sankarah).
 
 सङ्करो नरकायैव कुलᲩानां कुलस्य च ।  
 पतन्ति पितरो ह्ये  
-षां लुप्तपिण्डोदकक्रियाः ।। 42 ॥  
+षां लुप्तपिण्डोदकक्रियाः ॥ 42 ॥  
 
 Once there is varna saankarya (sankarah) the clan (kula) and those who destroy the clan (kulaghnaanaam cha) will only get naraka (narakaaya eva). Their forefathers (eshaam pitarah) will not get (lupta) ritual offerings like food and water (pinda udaka kriyaah), and will also fall, degraded (patanti hi).
 
@@ -578,23 +578,23 @@ Once there is varna saankarya (sankarah) the clan (kula) and those who destroy t
 
 Page 21 of 26
 
-[[P22]] उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ।। 43 ॥  
+[[P22]] उत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥ 43 ॥  
 
 With such sins of admixture of classes (varna sankara kaarakaih) committed by the destroyers of the clan (kulaghnaanaam etaih), the eternal (shaashvataah) jaati dharmaas (jaati dharmaah) and the ancient traditions of the clan (kula dharmaah cha) will get destroyed (utsaadyante).
 
 उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।  
-नरकेऽनियतं वासो भवतीत्यनुशुश्रुम ।। 44 ॥  
+नरकेऽनियतं वासो भवतीत्यनुशुश्रुम ॥ 44 ॥  
 
 O Krishna (Janaardana), when the laws of the clan (kula dharmaanaam) are destroyed (utsanna), for the humans (manushyaanaam), they will forever reside (niyatam vaasah bhavati) in naraka (narake); this is what we have heard (iti anushushruma).
 
 अहो बत महत्पापं कर्तुं व्य  
 वसिता वयम् ।  
-यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ।। 45 ॥  
+यद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥ 45 ॥  
 
 What a great calamity, alas! (Aho bata). We are about to commit (kartum vyavasitaah) a great sin (mahat paapam), because of the greed (yat lobhena) for royal happiness and sovereignity (raajya sukha); we are about to kill (hantum udyataah) our own kinsmen (sva janam).
 
 यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।  
-धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ।। 46 ॥  
+धार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥ 46 ॥  
 
 I am not going to offer any resistance (aprateekaaram), I am unarmed (ashastram), if (yadi) the sons of Dhrutaraashtra (dhaartaraashtraah), with arms in their hands (shastra paanayah), kill me in the war (rane maam hanyuh), that itself I think is better for me (tat me kshemataram bhavet).
 
@@ -602,7 +602,7 @@ Page 22 of 26
 
 [[P23]] सञ्जय उवाच  
 एवमुक्त्वार्जुनः संख्ये रथोपस्थ उपाविशत् ।  
-विसृज्य सशरं चापं शोकसंविग्नमानसः ।। 47 ॥  
+विसृज्य सशरं चापं शोकसंविग्नमानसः ॥ 47 ॥  
 
 Sanjaya said - Telling all this (evam uktvaa) completely moved by grief (shoka samvigna maanasah) Arjuna (arjunah) in the war (sankhye), threw aside his bows and arrows (sa sharam chaapam visrujya), sat (upaavishat) below his seat in the chariot (rathopastha).
 

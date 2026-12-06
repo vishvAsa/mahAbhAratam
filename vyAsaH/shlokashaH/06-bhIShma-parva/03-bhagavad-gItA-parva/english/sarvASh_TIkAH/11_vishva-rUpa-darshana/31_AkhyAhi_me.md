@@ -29,10 +29,7 @@ title = "31 आख्याहि मे"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद
-have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम्
-the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy;
-प्रवृत्तिम् doing.No Commentary.
+11.31 आख्याहि tell; मे me; कः who (art); भवान् Thou; उग्ररूपः fierce in form; नमः salutation; अस्तु be; ते to Thee; देववर O God Supreme; प्रसीद have mercy; विज्ञातुम् to know; इच्छामि (I) wish; भवन्तम् Thee; आद्यम् the original Being; न not; हि indeed; प्रजानामि (I) know; तव Thy; प्रवृत्तिम् doing.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -52,6 +49,5 @@ Tell me who you are in this fierce form. Salutations be to thee, O chief of the 
 
 [^telang_11_p4_n4]: By reason of the ruggedness and distortion of face.
 
-The Deity said:
-I am death, the destroyer of the worlds, fully developed, and I am now active about the overthrow of the worlds.
+The Deity said: I am death, the destroyer of the worlds, fully developed, and I am now active about the overthrow of the worlds.
 </details>

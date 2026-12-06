@@ -14,8 +14,7 @@ title = "23 रूपम् महत्ते"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.23 Seeing Thy stupendous Form, O Most Mighty, with its myriad faces,
-its innumerable eyes and limbs and terrible jaws, I myself and all the worlds are overwhelmed with awe.
+11.23 Seeing Thy stupendous Form, O Most Mighty, with its myriad faces, its innumerable eyes and limbs and terrible jaws, I myself and all the worlds are overwhelmed with awe.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -30,8 +29,7 @@ its innumerable eyes and limbs and terrible jaws, I myself and all the worlds ar
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.23 रूपम् form; महत् immeasurable; ते Thy; बहुवक्त्रनेत्रम् with many mouths and eyes; महाबाहो O,mightyarmed; बहुबाहूरुपादम् with many arms;
-thighs and feet; बहूदरम् with many stomachs. बहुदंष्ट्राकरालम् fearful with many teeth; दृष्ट्वा having seen; लोकाः the worlds; प्रव्यथिताः are terrified; तथा also; अहम् I.Commentary Lokah The worlds -- all living beings in the world. Here is the cause of my fear. Arjuna describes below the nature of the Cosmic Form which has caused terror in his heart.
+11.23 रूपम् form; महत् immeasurable; ते Thy; बहुवक्त्रनेत्रम् with many mouths and eyes; महाबाहो O,mightyarmed; बहुबाहूरुपादम् with many arms; thighs and feet; बहूदरम् with many stomachs. बहुदंष्ट्राकरालम् fearful with many teeth; दृष्ट्वा having seen; लोकाः the worlds; प्रव्यथिताः are terrified; तथा also; अहम् I.Commentary Lokah The worlds -- all living beings in the world. Here is the cause of my fear. Arjuna describes below the nature of the Cosmic Form which has caused terror in his heart.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

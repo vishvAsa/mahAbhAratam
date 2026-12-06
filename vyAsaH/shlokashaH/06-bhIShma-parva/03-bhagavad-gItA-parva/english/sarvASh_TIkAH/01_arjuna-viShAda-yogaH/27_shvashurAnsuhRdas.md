@@ -9,8 +9,7 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.27 The son of Kunti (Ajuna), seeing all those rlatives arrayed
-(there), became overwhelmed by supreme compassion and said this sorrowfully:
+1.27 The son of Kunti (Ajuna), seeing all those rlatives arrayed (there), became overwhelmed by supreme compassion and said this sorrowfully:
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -25,16 +24,12 @@ title = "27 श्वशुरान्सुहृदश्चैव"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.27. (He saw) fathers-in-law and friends also in both the armies. The son of Kunti, Arjuna, seeing all those kinsmen thus standing arrayed,
-spoke this, sorrowfully filled with deep pity.
+1.27. (He saw) fathers-in-law and friends also in both the armies. The son of Kunti, Arjuna, seeing all those kinsmen thus standing arrayed, spoke this, sorrowfully filled with deep pity.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.27 श्वशुरान् fathersinlaw; सुहृदः friends; च and; एव also; सेनयोः in armies; उभयोः (in) both; अपि also; तान् those; समीक्ष्य having seen; सः
-he; कौन्तेयः Kaunteya; सर्वान् all; बन्धून् relatives; अवस्थितान्
-standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन्
-sorrowfully; इदम् this; अब्रवीत् said.No Commentary.
+1.27 श्वशुरान् fathersinlaw; सुहृदः friends; च and; एव also; सेनयोः in armies; उभयोः (in) both; अपि also; तान् those; समीक्ष्य having seen; सः he; कौन्तेयः Kaunteya; सर्वान् all; बन्धून् relatives; अवस्थितान् standing (arrayed); कृपया by pity; परया deep; आविष्टः filled; विषीदन् sorrowfully; इदम् this; अब्रवीत् said.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -9,8 +9,7 @@ title = "16 अनेकबाहूदरवक्त्रनेत्रम�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.16 I see You as possessed of numerous arms, bellies, mouths and eyes;
-as having infinite forms all around. O Lord of the Universe, O Cosmic Person, I see not Your limit nor the middle, nor again the beginning!
+11.16 I see You as possessed of numerous arms, bellies, mouths and eyes; as having infinite forms all around. O Lord of the Universe, O Cosmic Person, I see not Your limit nor the middle, nor again the beginning!
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -25,15 +24,12 @@ as having infinite forms all around. O Lord of the Universe, O Cosmic Person, I 
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.16 I see Thee of boundless form on every side with many arms,
-stomachs, mouths and eyes: neither the end nor the middle nor also the beginning do I see, O Lord of the universe, O Cosmic Form.
+11.16 I see Thee of boundless form on every side with many arms, stomachs, mouths and eyes: neither the end nor the middle nor also the beginning do I see, O Lord of the universe, O Cosmic Form.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.16 अनेकबाहूदरवक्त्रनेत्रम् with manifold arms; stomachs; mouths and eyes; पश्यामि (I) see; त्वाम् Thee; सर्वतः on every side; अनन्तरूपम् of boundless form; न not; अनत्म् end; न not; मध्यम् middle; न not;
-पुनः,again; तव Thy; आदिम् origin; पश्यामि (I) see; विश्वेश्वर O Lord of the universe; विश्वरूप O Cosmic Form.Commentary A thing that is limited by space and time has a begining; a middle and an end; but the Lord is omnipresent and eternal. He exists in the three periods of time -- past;
-present and future; but is not limited by time and space. Therefore He has neither a beginning nor middle nor end.Arjuna could have this divine vision only with the help of the divine eye bestowed upon him by the Lord. He who has supreme devotion to the Lord and on whom the Lord showers His grace can enjoy this wondrous vision.
+11.16 अनेकबाहूदरवक्त्रनेत्रम् with manifold arms; stomachs; mouths and eyes; पश्यामि (I) see; त्वाम् Thee; सर्वतः on every side; अनन्तरूपम् of boundless form; न not; अनत्म् end; न not; मध्यम् middle; न not; पुनः,again; तव Thy; आदिम् origin; पश्यामि (I) see; विश्वेश्वर O Lord of the universe; विश्वरूप O Cosmic Form.Commentary A thing that is limited by space and time has a begining; a middle and an end; but the Lord is omnipresent and eternal. He exists in the three periods of time -- past; present and future; but is not limited by time and space. Therefore He has neither a beginning nor middle nor end.Arjuna could have this divine vision only with the help of the divine eye bestowed upon him by the Lord. He who has supreme devotion to the Lord and on whom the Lord showers His grace can enjoy this wondrous vision.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

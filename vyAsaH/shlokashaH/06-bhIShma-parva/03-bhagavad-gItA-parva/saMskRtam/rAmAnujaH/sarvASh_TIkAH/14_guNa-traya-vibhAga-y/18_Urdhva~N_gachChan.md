@@ -24,8 +24,7 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the
-'middle'. This is mostly suffering, as it is characterised by rirths.
+Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the 'middle'. This is mostly suffering, as it is characterised by rirths.
 </details>
 </details>
 

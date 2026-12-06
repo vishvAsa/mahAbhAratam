@@ -29,9 +29,7 @@ title = "29 सीदन्ति मम"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.29 सीदन्ति fail; मम my; गात्राणि limbs; मुखम् mouth; च and; परिशुष्यति
-is parching; वेपथुः shivering; च and; शरीरे in body; मे my; रोमहर्षः
-horripilation; च and; जायते arises.No Commentary.
+1.29 सीदन्ति fail; मम my; गात्राणि limbs; मुखम् mouth; च and; परिशुष्यति is parching; वेपथुः shivering; च and; शरीरे in body; मे my; रोमहर्षः horripilation; च and; जायते arises.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -43,6 +41,5 @@ My body quivers, and there is horripilation; the Gāndīva (Arjuna’s bow) slip
 
 <details><summary>Telang</summary>
 
-Arguna said:
-Seeing these kinsmen, O Krishna! standing (here) desirous to engage in battle, my limbs droop down; my mouth is quite dried up; a tremor comes on my body; and my hairs stand on end; the Gândîva (bow) slips from my hand; my skin burns intensely.
+Arguna said: Seeing these kinsmen, O Krishna! standing (here) desirous to engage in battle, my limbs droop down; my mouth is quite dried up; a tremor comes on my body; and my hairs stand on end; the Gândîva (bow) slips from my hand; my skin burns intensely.
 </details>

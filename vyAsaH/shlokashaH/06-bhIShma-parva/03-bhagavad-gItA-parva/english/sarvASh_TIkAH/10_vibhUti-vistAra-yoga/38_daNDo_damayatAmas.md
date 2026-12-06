@@ -9,7 +9,7 @@ title = "38 दण्डो दमयतामस्मि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.38 Of the punishers I am the rod; I am the righteous policy of those who desire to coner. And of things secret, I am verily silence; I am knowledge of the men of knowledge৷৷
+10.38 Of the punishers I am the rod; I am the righteous policy of those who desire to coner. And of things secret, I am verily silence; I am knowledge of the men of knowledge.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -24,16 +24,12 @@ title = "38 दण्डो दमयतामस्मि"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.38 Of those who punish, I am the sceptre; among those who seek victory, I am statesmanship; and also among secrets, I am silence;
-knowledge among knowers I am.
+10.38 Of those who punish, I am the sceptre; among those who seek victory, I am statesmanship; and also among secrets, I am silence; knowledge among knowers I am.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.38 दण्डः the sceptre; दमयताम् among punishers; अस्मि (I) am; नीतिः
-statesmanship; अस्मि (I) am; जिगीषताम् among thoese who seek victory;
-मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets;
-ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
+10.38 दण्डः the sceptre; दमयताम् among punishers; अस्मि (I) am; नीतिः statesmanship; अस्मि (I) am; जिगीषताम् among thoese who seek victory; मौनम् silence; च and; एव also; अस्मि (I) am; गुह्यानाम् among secrets; ज्ञानम् the knowledge; ज्ञानवताम् among the knowers; अहम् I.Commentary Niti Diplomacy; polity.Maunam The silence produced by constant meditation on Brahman or the Self.Jnanam Knowledge of the Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

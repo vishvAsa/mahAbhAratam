@@ -1101,7 +1101,7 @@ in such places – अंशो नाना व्य
 पदेशात् – there also read it as अंश इव says Shankaracharya.  
 आत्ममायया न तु परमार्थत: )  
 Veda says यो जा॒त ए॒व प्र॑थ॒मो मन॑स्वान् दे॒वो दे॒वान् क्रतु॑ना प॒र्यभू॑षत् । यस्य॒ शुष्मा॒द्रोद॑सी॒ अभ्य॑सेतां नृ॒म्णस्य॑ म॒ह्ना स  
-ज॑नास॒ इन्द्रः॑ ।। yaj.sam. 1.1.7.13.2  
+ज॑नास॒ इन्द्रः॑ ॥ yaj.sam. 1.1.7.13.2  
 
 Avyayaatmaa – For us sukha dukha all are there. For HIM none of these are present. HE comes in HIS complete form. Why is HE not seen thus? By HIS own WILL.
 

@@ -603,7 +603,7 @@ says धर्मो विश्वस्य जगत: प्रतिष्�
 as dissociated from prakruti. आधारत्व includes नियमनत्व. So he is the निर्वाहक etc. ब्र  
 ह्मणा अनन्तेन धृता हि पृथिवी, सर्वान् लोकान् बिभर्ति – HE supports all worlds – through svarupa and  
 through karya also. There are many views on who supports the worlds. Shastra says 'तेनेयं  
-नागवर्येण शिरसा विधृता मही । बिभर्ति मालां लोकानां सदेवासुरमानुषाम् ।।' (वि0 पु0 2।5।27) इति – that the  
+नागवर्येण शिरसा विधृता मही । बिभर्ति मालां लोकानां सदेवासुरमानुषाम् ॥' (वि॰ पु॰ 2।5।27) इति – that the  
 world is supported by आदिकूर्म, शेष, दिङ्नाग etc. But they do not accept it. They say if world is  
 
 supported by another, then that has to be supported by another and so on thus leading to infinite regress. Some say the world revolves due to the power of winds and so on. They do not accept that the worlds are supported by ME says Bhagavan directly here.

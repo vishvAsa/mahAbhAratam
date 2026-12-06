@@ -19,8 +19,7 @@ title = "01 धर्मक्षेत्रे"
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.1. Dhrtarastra said O Sanjaya ! What did my men and the sons of Pandu do in the Kuruksetra, the field of righteousness, where the entire warring class has assembled ; or O Sanjaya ! What did the selfish intentions and the intentions born of wisdom do in the human body which is the field-of-duties, the repository of the senseorgans and in which all the murderous ones (passions and asceticism etc.) are confronting
-\[each other\].
+1.1. Dhrtarastra said O Sanjaya ! What did my men and the sons of Pandu do in the Kuruksetra, the field of righteousness, where the entire warring class has assembled ; or O Sanjaya ! What did the selfish intentions and the intentions born of wisdom do in the human body which is the field-of-duties, the repository of the senseorgans and in which all the murderous ones (passions and asceticism etc.) are confronting \[each other\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,10 +29,7 @@ title = "01 धर्मक्षेत्रे"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.1 धर्मक्षेत्रे on the holy plain; कुरुक्षेत्रे in Kurukshetra; समवेताः
-assembled together; युयुत्सवः desirous to fight; मामकाः my people;
-पाण्डवाः the sons of Pandu; च and; एव also; किम् what; अकुर्वत did do;
-सञ्जय O Sanjaya.  
+1.1 धर्मक्षेत्रे on the holy plain; कुरुक्षेत्रे in Kurukshetra; समवेताः assembled together; युयुत्सवः desirous to fight; मामकाः my people; पाण्डवाः the sons of Pandu; च and; एव also; किम् what; अकुर्वत did do; सञ्जय O Sanjaya.  
   
 Commentary Dharmakshetra -- that place which protects Dharma is Dharmakshetra. Because it was in the land of the Kurus; it was called Kurukshetra.  
   
@@ -47,6 +43,5 @@ Dhritarāshtra said : Gathered on the holy plain of Kurukshetra, O Sanjaya, what
 
 <details><summary>Telang</summary>
 
-Dhritarâshtra said:
-What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
+Dhritarâshtra said: What did my (people) and the Pândavas do, O Sañgaya! when they assembled together on the holy field of Kurukshetra, desirous to do battle?
 </details>

@@ -83,8 +83,7 @@ To whatever one's predilection is directed, there faith is born in respect of it
 
 <details><summary>आदिदेवानन्दः</summary>
 
-For
-'faith' is zeal or eagerness about any means in the belief that it is the way of action to achieve one's own desired object.
+For 'faith' is zeal or eagerness about any means in the belief that it is the way of action to achieve one's own desired object.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

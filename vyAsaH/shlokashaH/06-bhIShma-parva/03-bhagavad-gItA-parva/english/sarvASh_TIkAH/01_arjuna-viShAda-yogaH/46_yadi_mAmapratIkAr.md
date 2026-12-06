@@ -4,8 +4,7 @@ title = "46 यदि मामप्रतीकारमशस्त्रम�
 
 <details><summary>आदिदेवानन्दः</summary>
 
-1.46 If the well-armed sons of Dhrtarastra should slay me in battle,
-unresisting and unarmed, that will be better for me.
+1.46 If the well-armed sons of Dhrtarastra should slay me in battle, unresisting and unarmed, that will be better for me.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -30,9 +29,7 @@ unresisting and unarmed, that will be better for me.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.46 यदि if; माम् me; अप्रतीकारम् unresisting; अशस्त्रम् unarmed;
-शस्त्रपाणयः with weapons in hand; धार्तराष्ट्राः the sons of Dhritarashtra; रणे in the battle हन्युः should slay; तत् that; मे of me;
-क्षेमतरम् better; भवेत् would be.No Commentary.
+1.46 यदि if; माम् me; अप्रतीकारम् unresisting; अशस्त्रम् unarmed; शस्त्रपाणयः with weapons in hand; धार्तराष्ट्राः the sons of Dhritarashtra; रणे in the battle हन्युः should slay; तत् that; मे of me; क्षेमतरम् better; भवेत् would be.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

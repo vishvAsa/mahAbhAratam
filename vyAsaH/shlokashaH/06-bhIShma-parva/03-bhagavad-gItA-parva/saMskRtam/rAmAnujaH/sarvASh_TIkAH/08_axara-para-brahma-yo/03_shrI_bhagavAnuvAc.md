@@ -95,8 +95,7 @@ Both these (the Aksara and the Adhyatma) should be known by the aspirants for li
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Karma is that force which produces the origination of mundane beings. 'Beings' here means beings such as the human beings. The creative force which produces their origination is contact with woman. It has been described in the Sruti passage thus:
-'The waters sacrificed in the fifth oblations become those who are named Purusas' (Cha. U., 5.3.3). That creative force is called Karma.
+Karma is that force which produces the origination of mundane beings. 'Beings' here means beings such as the human beings. The creative force which produces their origination is contact with woman. It has been described in the Sruti passage thus: 'The waters sacrificed in the fifth oblations become those who are named Purusas' (Cha. U., 5.3.3). That creative force is called Karma.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

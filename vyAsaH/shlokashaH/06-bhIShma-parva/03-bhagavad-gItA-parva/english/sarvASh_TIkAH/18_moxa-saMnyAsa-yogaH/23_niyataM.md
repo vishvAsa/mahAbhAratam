@@ -9,8 +9,7 @@ title = "23 नियतं"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-18.23 The daily obligatory action which is performed without attachment and without likes or dislikes by one who does not hanker for rewards,
-that is said to be born of sattva.
+18.23 The daily obligatory action which is performed without attachment and without likes or dislikes by one who does not hanker for rewards, that is said to be born of sattva.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -20,8 +19,7 @@ that is said to be born of sattva.
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.23. The object that has been acired with determination, without attachment and without desire or hatred, by one who does not crave to reap the fruit \[of his action\] - that is declared to be of the Sattva
-(Strand).
+18.23. The object that has been acired with determination, without attachment and without desire or hatred, by one who does not crave to reap the fruit \[of his action\] - that is declared to be of the Sattva (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,9 +29,7 @@ that is said to be born of sattva.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.23 नियतम् ordained; सङ्गरहितम् free from attachment; अरागद्वेषतः
-without love or hatred; कृतम् done; अफलप्रेप्सुना by one not desirous of the fruit; कर्म action; यत् which; तत् that; सात्त्विकम् Sattvic (pure);
-ुच्यते is declared.Commentary Niyatam Ordained Obligatory. One is not excited to perform an obligatory action through love or hatred.This is a pure act. The performer of such pure action experiences great joy. He does his duty or any other work wholeheartedly not caring for the reward but offering it willingly at the feet of the Lord. He works in accordancw with the dictates of the scriptures. Now I will explain to thee; O Arjuna; the nature of action which is Rajasic or passionate. Do thou listen to Me with rapt attention.
+18.23 नियतम् ordained; सङ्गरहितम् free from attachment; अरागद्वेषतः without love or hatred; कृतम् done; अफलप्रेप्सुना by one not desirous of the fruit; कर्म action; यत् which; तत् that; सात्त्विकम् Sattvic (pure); ुच्यते is declared.Commentary Niyatam Ordained Obligatory. One is not excited to perform an obligatory action through love or hatred.This is a pure act. The performer of such pure action experiences great joy. He does his duty or any other work wholeheartedly not caring for the reward but offering it willingly at the feet of the Lord. He works in accordancw with the dictates of the scriptures. Now I will explain to thee; O Arjuna; the nature of action which is Rajasic or passionate. Do thou listen to Me with rapt attention.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

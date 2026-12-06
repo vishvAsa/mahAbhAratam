@@ -9,8 +9,7 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.10 Having many faces and eyes, possessing many wonderful sights,
-adorned with numerous celestial ornaments, holding many uplifted heavenly weapons;
+11.10 Having many faces and eyes, possessing many wonderful sights, adorned with numerous celestial ornaments, holding many uplifted heavenly weapons;
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -25,15 +24,12 @@ adorned with numerous celestial ornaments, holding many uplifted heavenly weapon
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.10 With numerous mouths and eyes, with numerous wonderful sights,
-with numerous divine ornaments, with numerous divine weapons uplifted
-(such a form He showed).
+11.10 With numerous mouths and eyes, with numerous wonderful sights, with numerous divine ornaments, with numerous divine weapons uplifted (such a form He showed).
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.10 अनेकवक्त्रनयनम् with numerous mouthsand eyes; अनेकाद्भुतदर्शनम्
-with numerous wonderful sights; अनेकदिव्याभरणम् with numerous divine ornaments; दिव्यानेकोद्यतायुधम् with numerous divine weapons uplifted.Commentary Countless faces appeared there. Arjuna looked at this Cosmic Form in all its magnificence. He saw the Lord everywhere and in everything. The whole manifestation appeared as one gigantic body of the Lord. He saw the Lord as the allinall.
+11.10 अनेकवक्त्रनयनम् with numerous mouthsand eyes; अनेकाद्भुतदर्शनम् with numerous wonderful sights; अनेकदिव्याभरणम् with numerous divine ornaments; दिव्यानेकोद्यतायुधम् with numerous divine weapons uplifted.Commentary Countless faces appeared there. Arjuna looked at this Cosmic Form in all its magnificence. He saw the Lord everywhere and in everything. The whole manifestation appeared as one gigantic body of the Lord. He saw the Lord as the allinall.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -43,6 +39,5 @@ Having many mouths and eyes, and containing many a wonderful sight, with many he
 
 <details><summary>Telang</summary>
 
-Sañgaya said:
-Having spoken thus, O king! Hari, the great lord of the possessors of mystic power, then showed to the son of Prithâ. his supreme divine form, having many mouths and eyes, having (within it) many wonderful sights, having many celestial ornaments, having many celestial weapons held erect, wearing celestial flowers and vestments, having an anointment of celestial perfumes, full of every wonder, the infinite deity with faces in all directions.
+Sañgaya said: Having spoken thus, O king! Hari, the great lord of the possessors of mystic power, then showed to the son of Prithâ. his supreme divine form, having many mouths and eyes, having (within it) many wonderful sights, having many celestial ornaments, having many celestial weapons held erect, wearing celestial flowers and vestments, having an anointment of celestial perfumes, full of every wonder, the infinite deity with faces in all directions.
 </details>

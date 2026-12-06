@@ -110,8 +110,7 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-So describes a Sruti passage:
-'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U., 3.2.3).
+So describes a Sruti passage: 'This Self cannot be obtained by instruction, nor by intellect nor by much hearing. Whomsoever He chooses, by him alone is He obtained. To such a one He reveals His own form' (Ka. U., 2.2.23) and (Mun. U., 3.2.3).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

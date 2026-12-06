@@ -45,8 +45,7 @@ The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The bodies of the embodied self, which are made of conglomerated elements, serve the purpose of experiencing the effects of Karmas, as stated in Brh. U. IV. 4.5,
-'Auspicious embodiments are got through good actions.' Such bodies perish when Karmas are exhausted.
+The bodies of the embodied self, which are made of conglomerated elements, serve the purpose of experiencing the effects of Karmas, as stated in Brh. U. IV. 4.5, 'Auspicious embodiments are got through good actions.' Such bodies perish when Karmas are exhausted.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

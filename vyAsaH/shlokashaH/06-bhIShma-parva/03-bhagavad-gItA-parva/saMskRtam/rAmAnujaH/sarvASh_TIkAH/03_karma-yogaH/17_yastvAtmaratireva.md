@@ -120,7 +120,7 @@ such a सन्यासि (a saint) is performing the ordained duties of the 
 
 of all karmas.
 
-(Mahabharata – गृहस्थो ब्रह्मचारी च वानप्रस्थोऽथ वा पुन: । य इच्छेन्मोक्षमास्थातुम् उत्तमां वृत्तिमाश्रयेत् ।। अभयं  
+(Mahabharata – गृहस्थो ब्रह्मचारी च वानप्रस्थोऽथ वा पुन: । य इच्छेन्मोक्षमास्थातुम् उत्तमां वृत्तिमाश्रयेत् ॥ अभयं  
 सर्वभूतेभ्यो दत्वा नैष्कर्म्यमाचरेत् । सर्वभूतसुखो मैत्र: सर्वेन्द्रिययतो मुनि: ॥)  
 मुक्तस्य – the meaning of this word is one who does not have any name and form such as वर्ण and  
 आश्रम. A mukta is not called a गृहस्थ or सन्यासि or anything like that. Those names and forms are  

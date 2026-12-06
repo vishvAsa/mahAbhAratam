@@ -24,16 +24,12 @@ title = "17 कर्मणो ह्यपि"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-4.17 For verily (the true nature) of action (enjoined by the scriptures)
-should be known, also (that) of forbidden (or unlawful) action, and of inaction; hard to understand is the nature (path) of action.
+4.17 For verily (the true nature) of action (enjoined by the scriptures) should be known, also (that) of forbidden (or unlawful) action, and of inaction; hard to understand is the nature (path) of action.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.17 कर्मणः of action; हि for; अपि also; बोद्धव्यम् should be known;
-बोद्धव्यम् should be known; च and; विकर्मणः of the forbidden action;
-अकर्मणः of inaction; च and; बोद्धव्यम् should be known; गहना deep;
-कर्मणः of action; गतिः the path.No Commentary.
+4.17 कर्मणः of action; हि for; अपि also; बोद्धव्यम् should be known; बोद्धव्यम् should be known; च and; विकर्मणः of the forbidden action; अकर्मणः of inaction; च and; बोद्धव्यम् should be known; गहना deep; कर्मणः of action; गतिः the path.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

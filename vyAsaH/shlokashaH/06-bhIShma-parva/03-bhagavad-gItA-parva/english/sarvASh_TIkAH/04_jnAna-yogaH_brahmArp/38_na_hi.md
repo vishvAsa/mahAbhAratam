@@ -9,8 +9,7 @@ title = "38 न हि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-4.38 Indeed, there is nothing purifying here comparable to Knowledge.
-One who has become perfected after a (long) time through yoga, realizes That by himself in his own heart.
+4.38 Indeed, there is nothing purifying here comparable to Knowledge. One who has become perfected after a (long) time through yoga, realizes That by himself in his own heart.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -20,8 +19,7 @@ One who has become perfected after a (long) time through yoga, realizes That by 
 
 <details><summary>शङ्करनारायणः</summary>
 
-4.38. In this world there exists no purifier comparabel to knowledge.
-One who becomes perfect in Yoga finds this, on his own accord, in his Self in course of time.
+4.38. In this world there exists no purifier comparabel to knowledge. One who becomes perfect in Yoga finds this, on his own accord, in his Self in course of time.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,11 +29,7 @@ One who becomes perfect in Yoga finds this, on his own accord, in his Self in co
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.38 न not; हि verily; ज्ञानेन to wisdom; सदृशम् like; पवित्रम् pure; इह
-here (in this world); विद्यते is; तत् that; स्वयम् oneself; योगसंसिद्धः
-perfected in Yoga; कालेन in time; आत्मनि in the Self; विन्दति
-finds.Commentary There exists no purifier eal to knowledge of the Self.
-He who has attained perfection by the constant practice of Karma Yoga and Dhyana Yoga (the Yoga of meditation) will; after a time; find the knowledge of the Self in himself.
+4.38 न not; हि verily; ज्ञानेन to wisdom; सदृशम् like; पवित्रम् pure; इह here (in this world); विद्यते is; तत् that; स्वयम् oneself; योगसंसिद्धः perfected in Yoga; कालेन in time; आत्मनि in the Self; विन्दति finds.Commentary There exists no purifier eal to knowledge of the Self. He who has attained perfection by the constant practice of Karma Yoga and Dhyana Yoga (the Yoga of meditation) will; after a time; find the knowledge of the Self in himself.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

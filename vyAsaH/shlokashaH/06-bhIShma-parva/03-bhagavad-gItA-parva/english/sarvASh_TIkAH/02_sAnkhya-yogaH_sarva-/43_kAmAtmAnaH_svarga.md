@@ -4,8 +4,7 @@ title = "43 कामात्मानः स्वर्गपरा"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-2.42 - 2.44 O! Partha, the unwise, who rejoice in the letter of the Vedas, say, 'There is nothing else.' They are full only of wordly desires and they hanker for heaven. They speak flowery words which offer rirth as the fruit of work. They look upon the Vedas as consisting entirely of varied rites for the attainment of pleasure and power. Those who cling so to pleasure and power are attracted by that speech
-(offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.
+2.42 - 2.44 O! Partha, the unwise, who rejoice in the letter of the Vedas, say, 'There is nothing else.' They are full only of wordly desires and they hanker for heaven. They speak flowery words which offer rirth as the fruit of work. They look upon the Vedas as consisting entirely of varied rites for the attainment of pleasure and power. Those who cling so to pleasure and power are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -15,8 +14,7 @@ title = "43 कामात्मानः स्वर्गपरा"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-2.43 Consulting only their own desires, they construct their own heaven,
-devising arduous and complex rites to secure their own pleasure and their own power; and the only result is rebirth.
+2.43 Consulting only their own desires, they construct their own heaven, devising arduous and complex rites to secure their own pleasure and their own power; and the only result is rebirth.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -31,6 +29,5 @@ devising arduous and complex rites to secure their own pleasure and their own po
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.43 कामात्मानः full of desires; स्वर्गपराः with heaven as their highest goal; जन्मकर्मफलप्रदाम् leading to (new) births as the result of their works; क्रियाविशेषबहुलाम् exuberant with various specifi actions;
-भोगैश्वर्यगतिम् प्रति for the attainment of pleasure and lordship.No commentary.
+2.43 कामात्मानः full of desires; स्वर्गपराः with heaven as their highest goal; जन्मकर्मफलप्रदाम् leading to (new) births as the result of their works; क्रियाविशेषबहुलाम् exuberant with various specifi actions; भोगैश्वर्यगतिम् प्रति for the attainment of pleasure and lordship.No commentary.
 </details>

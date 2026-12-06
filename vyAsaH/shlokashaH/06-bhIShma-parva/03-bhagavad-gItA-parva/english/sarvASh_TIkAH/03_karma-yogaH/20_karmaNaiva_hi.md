@@ -4,8 +4,7 @@ title = "20 कर्मणैव हि"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-3.20 Indeed by Karma Yoga alone did Janaka and others reach perfection.
-Even recognising its necessity for the guidance of the world, you must perform action.
+3.20 Indeed by Karma Yoga alone did Janaka and others reach perfection. Even recognising its necessity for the guidance of the world, you must perform action.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -15,8 +14,7 @@ Even recognising its necessity for the guidance of the world, you must perform a
 
 <details><summary>पुरोहितस्वामी</summary>
 
-3.20 King Janaka and others attained perfection through action alone.
-Even for the sake of enlightening the world, it is thy duty to act;
+3.20 King Janaka and others attained perfection through action alone. Even for the sake of enlightening the world, it is thy duty to act;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -31,9 +29,7 @@ Even for the sake of enlightening the world, it is thy duty to act;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.20 कर्मणा by action; एव only; हि verily; संसिद्धिम् perfection;
-आस्थिताः attained; जनकादयः Janaka and others; लोकसंग्रहम् protection of the masses; एवापि only; संपश्यन् having in view; कर्तुम् to perform;
-अर्हसि thou shouldst.Commentary Samsiddhi is Moksha (perfection or liberation). Janaka; (Asvapati) and others had perfect knowledge of the Self; and yet they performed actions in order to set an example to the masses. They worked for the guidance of men.
+3.20 कर्मणा by action; एव only; हि verily; संसिद्धिम् perfection; आस्थिताः attained; जनकादयः Janaka and others; लोकसंग्रहम् protection of the masses; एवापि only; संपश्यन् having in view; कर्तुम् to perform; अर्हसि thou shouldst.Commentary Samsiddhi is Moksha (perfection or liberation). Janaka; (Asvapati) and others had perfect knowledge of the Self; and yet they performed actions in order to set an example to the masses. They worked for the guidance of men.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -44,8 +44,7 @@ The meaning of 'cattle breeding' is the protection and rearing of cattle.
 
 <details><summary>आदिदेवानन्दः</summary>
 
-'Trade' is the activity causing the amassing of wealth through buying and selling.
-This is the duty of Vaisya born of his inherent nature.
+'Trade' is the activity causing the amassing of wealth through buying and selling. This is the duty of Vaisya born of his inherent nature.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -98,8 +97,7 @@ All these have been described to stress that the occupational activities of the 
 > इत्यादयो धर्मा विधीयन्ते?  
 तत् कथम् इह तत्-कर्मणाम् इयत्ता-निर्देशः? 
 
-इत्यत्राऽऽह
--- तदेतदिति।  
+इत्यत्राऽऽह -- तदेतदिति।  
 </details>
 </details>
 
@@ -188,8 +186,7 @@ The occupation of a Brahmana is officiating as priest in sacrifices, teaching th
 
 <details><summary>वेङ्कटनाथः</summary>
 
-उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं 
-विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
+उक्तानां वृत्तीनां प्रदर्शनार्थत्वाय चतुर्णां वृत्त्यंशं विविच्य विविनक्ति ब्राह्मणस्य तु वृत्तिर् इत्यादिना। 
 </details>
 </details>
 

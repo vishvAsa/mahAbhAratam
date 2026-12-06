@@ -109,8 +109,7 @@ This should not be taken to mean that Arjuna does not know the son of Vasudeva, 
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice of Yudhisthira, 'Krsna alone is the cause of creation and submergence of all the worlds. This universe, consisting of things both animate and inanimate, was created for the sake of Krsna' (Ma. Bha., 2.38.23) 'The entire universe is subservient to Krsna' is the meaning of
-'For the sake of Krnsa'.
+Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice of Yudhisthira, 'Krsna alone is the cause of creation and submergence of all the worlds. This universe, consisting of things both animate and inanimate, was created for the sake of Krsna' (Ma. Bha., 2.38.23) 'The entire universe is subservient to Krsna' is the meaning of 'For the sake of Krnsa'.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -173,8 +172,7 @@ This apparent contradiction may be explained as follows: Arjuna surely knows the
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Can the birth of the Lord of all, who is antagonistic to all that is evil and wholly auspicious, omniscient, whose will is always true and whose desires are fulfilled - can the birth of such a Person be of the same nature as that of the gods, men etc., who are subject to Karma; Or can it be false like the illusions of a magical show; Or could it be real; In other words, is the birth of the Supreme Being as the incarnate a real fact or a mere illusory phenomenon produced by a magician's art; If His birth is real, what is the mode of His birth;
-What is the nature of His body; What is the manner of His birth; What is the nature of this body of His; What is the casue of His birth; To what end is He born;
+Can the birth of the Lord of all, who is antagonistic to all that is evil and wholly auspicious, omniscient, whose will is always true and whose desires are fulfilled - can the birth of such a Person be of the same nature as that of the gods, men etc., who are subject to Karma; Or can it be false like the illusions of a magical show; Or could it be real; In other words, is the birth of the Supreme Being as the incarnate a real fact or a mere illusory phenomenon produced by a magician's art; If His birth is real, what is the mode of His birth; What is the nature of His body; What is the manner of His birth; What is the nature of this body of His; What is the casue of His birth; To what end is He born;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

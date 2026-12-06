@@ -4,15 +4,12 @@ title = "41 सखेति मत्वा"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.41 Unaware of this majesty of Yours, and either from negligence or love, or considering You to be a friend, whatever I have rudely said as
-'O Krsna, O Yadava, O Comrade.'
+11.41 Unaware of this majesty of Yours, and either from negligence or love, or considering You to be a friend, whatever I have rudely said as 'O Krsna, O Yadava, O Comrade.'
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.41 Without knowing this greatness of Yours, whatever was said by me
-(to You) rashly, through inadvertence or even out of intimacy, thinking
-(You to be) a friend, addressing (You) as 'O krsna,' 'O Yadava,' 'O friend,' etc.-.
+11.41 Without knowing this greatness of Yours, whatever was said by me (to You) rashly, through inadvertence or even out of intimacy, thinking (You to be) a friend, addressing (You) as 'O krsna,' 'O Yadava,' 'O friend,' etc.-.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -27,16 +24,12 @@ title = "41 सखेति मत्वा"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.41 Whatever I have presumptuously said from carelessness or love,
-addressing Thee as O Krishna! O Yadava! O Friend! regarding Thee merely as a friend, unknowing of this, Thy greatness.
+11.41 Whatever I have presumptuously said from carelessness or love, addressing Thee as O Krishna! O Yadava! O Friend! regarding Thee merely as a friend, unknowing of this, Thy greatness.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.41 सखा friend; इति as; मत्वा regarding; प्रसभम् presumptuously; यत्
-whatever; उक्तम् said; हे कृष्ण O Krishna; हे यादव O Yadava; हे सखा O friend; इति thus; अजानता unknowing; महिमानम् greatness; तव Thy; इदम्
-this; मया by me; प्रमादात् from carelessness; प्रणयेन due to love; वा
-or; अपि even.No Commentary.
+11.41 सखा friend; इति as; मत्वा regarding; प्रसभम् presumptuously; यत् whatever; उक्तम् said; हे कृष्ण O Krishna; हे यादव O Yadava; हे सखा O friend; इति thus; अजानता unknowing; महिमानम् greatness; तव Thy; इदम् this; मया by me; प्रमादात् from carelessness; प्रणयेन due to love; वा or; अपि even.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

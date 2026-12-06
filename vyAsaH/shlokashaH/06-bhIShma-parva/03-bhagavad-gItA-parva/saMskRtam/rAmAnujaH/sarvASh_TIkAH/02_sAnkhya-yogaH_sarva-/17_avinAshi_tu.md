@@ -155,8 +155,7 @@ Even hammers and such other instruments rouse wind through violent contact with 
 <details><summary>विश्वास-टिप्पनी</summary>
 
 आधुनिक-भूत-शास्त्र-दृष्ट्या,  
-वायु-शब्देनात्रोपलक्षणया electron-कणान् अपि गृहीतुम् उचितम्। 
-वेङ्कटनाथार्येणेतोपि परिष्-क्रियते। 
+वायु-शब्देनात्रोपलक्षणया electron-कणान् अपि गृहीतुम् उचितम्। वेङ्कटनाथार्येणेतोपि परिष्-क्रियते। 
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

@@ -24,15 +24,12 @@ title = "10 तमुवाच हृषीकेशः"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-2.10 To him who was despondent in the midst of the two armies, Krishna,
-as if smiling, O Bharata, spoke these words.
+2.10 To him who was despondent in the midst of the two armies, Krishna, as if smiling, O Bharata, spoke these words.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव
-as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये
-in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
+2.10 तम् to him; उवाच spoke; हृषीकेशः Hrishikesha; प्रहसन् smiling; इव as it were; भारत O Bharata; सेनयोः of the armies; उभयोः (of) both; मध्ये in the middle; विषीदन्तम् despondent; इदम् this; वचः word.No commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

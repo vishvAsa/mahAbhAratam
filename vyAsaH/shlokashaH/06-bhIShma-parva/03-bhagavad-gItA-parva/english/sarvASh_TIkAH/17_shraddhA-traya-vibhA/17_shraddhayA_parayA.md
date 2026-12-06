@@ -19,8 +19,7 @@ title = "17 श्रद्धया परया"
 
 <details><summary>शङ्करनारायणः</summary>
 
-17.17. This three-fold austerity, undertaken (observed) with best faith,
-by men who are maters of Yoga and have no desire for its fruits-they call it to be of the Sattva.
+17.17. This three-fold austerity, undertaken (observed) with best faith, by men who are maters of Yoga and have no desire for its fruits-they call it to be of the Sattva.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,10 +29,7 @@ by men who are maters of Yoga and have no desire for its fruits-they call it to 
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-17.17 श्रद्धया with faith; परया highest; तप्तम् practised; तपः
-austerity; तत् that; त्रिविधम् threefold; नरैः by men; अफलाकाङ्क्षिभिः
-desiring no fruit; युक्तैः steadfast; सात्त्विकम् Sattvic; परिचक्षते
-(they) declare.Commentary Trividham Threefold -- physical; vocal and mental.Yuktaih Steadfast Balanced in mind; unaffected in success and failure.Sraddhaya With faith With belief in the existence of God; in the words of the preceptor; in the teachings of the scriptures and in ones own Self.
+17.17 श्रद्धया with faith; परया highest; तप्तम् practised; तपः austerity; तत् that; त्रिविधम् threefold; नरैः by men; अफलाकाङ्क्षिभिः desiring no fruit; युक्तैः steadfast; सात्त्विकम् Sattvic; परिचक्षते (they) declare.Commentary Trividham Threefold -- physical; vocal and mental.Yuktaih Steadfast Balanced in mind; unaffected in success and failure.Sraddhaya With faith With belief in the existence of God; in the words of the preceptor; in the teachings of the scriptures and in ones own Self.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

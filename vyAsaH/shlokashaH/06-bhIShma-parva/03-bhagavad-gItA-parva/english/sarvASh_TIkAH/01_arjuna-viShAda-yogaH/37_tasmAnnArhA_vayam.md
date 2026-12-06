@@ -14,8 +14,7 @@ title = "37 तस्मान्नार्हा वयम्"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.37 We are worthy of a nobler feat than to slaughter our relatives -
-the sons of Dhritarashtra; for, my Lord, how can we be happy of we kill our kinsmen;
+1.37 We are worthy of a nobler feat than to slaughter our relatives - the sons of Dhritarashtra; for, my Lord, how can we be happy of we kill our kinsmen;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -25,15 +24,12 @@ the sons of Dhritarashtra; for, my Lord, how can we be happy of we kill our kins
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.37. Therefore, we should not kill the sons of Dhritarashtra, our relatives; for how can we be happy by killing our own people, O Madhava
-(Krishna);
+1.37. Therefore, we should not kill the sons of Dhritarashtra, our relatives; for how can we be happy by killing our own people, O Madhava (Krishna);
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम्
-to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed;
-सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
+1.37 तस्मात् therefore; न (are) not; अर्हाः justified; वयम् we; हन्तुम् to kill; धार्तराष्ट्रान् the sons of Dhritarashtra; स्वबान्धवान् our relatives; स्वजनम् kinsmen; हि indeed; कथम् how; हत्वा having killed; सुखिनः happy; स्याम may (we) be; माधव O Madhava.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

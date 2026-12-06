@@ -109,8 +109,7 @@ When one self is visualised, all selves become visulaised, because of the simila
 
 <details><summary>आदिदेवानन्दः</summary>
 
-This is supported by the statements: 'He sees sameness everywhere' (6.29). The same is again referred to in, 'This Yoga of eality which has been declared by you'
-(6.33), and the statement 'The Brahman when uncontaminated is the same everywhere' (5.19).
+This is supported by the statements: 'He sees sameness everywhere' (6.29). The same is again referred to in, 'This Yoga of eality which has been declared by you' (6.33), and the statement 'The Brahman when uncontaminated is the same everywhere' (5.19).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

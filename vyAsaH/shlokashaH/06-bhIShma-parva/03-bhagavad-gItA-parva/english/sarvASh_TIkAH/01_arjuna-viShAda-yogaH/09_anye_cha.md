@@ -9,8 +9,7 @@ title = "09 अन्ये च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.9 There are many heroes who have dedicated their lives for my sake,
-who possess various kinds of weapons and missiles, (and) all of whom are skilled in battle.
+1.9 There are many heroes who have dedicated their lives for my sake, who possess various kinds of weapons and missiles, (and) all of whom are skilled in battle.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -30,10 +29,7 @@ who possess various kinds of weapons and missiles, (and) all of whom are skilled
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake;
-त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः
-armed with various weapons and missiles; सर्वे all; युद्धविशारदाः
-wellskilled in battle.No Commentary.
+1.9 अन्ये others; च and; बहवः many; शूराः heroes; मदर्थे for my sake; त्यक्तजीविताः who are ready to give up their lives; नानाशस्त्रप्रहरणाः armed with various weapons and missiles; सर्वे all; युद्धविशारदाः wellskilled in battle.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

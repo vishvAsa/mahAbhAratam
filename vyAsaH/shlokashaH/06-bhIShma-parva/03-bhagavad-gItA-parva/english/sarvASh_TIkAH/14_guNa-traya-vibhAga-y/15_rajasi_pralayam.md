@@ -9,8 +9,7 @@ title = "15 रजसि प्रलयम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-14.15 When one dies while rajas predominates, he is born among people attached to activity. Similarly, when one dies while tamas predominates,
-he takes birth among the stupid species.
+14.15 When one dies while rajas predominates, he is born among people attached to activity. Similarly, when one dies while tamas predominates, he takes birth among the stupid species.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -30,8 +29,7 @@ he takes birth among the stupid species.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.15 रजसि in Rajas; प्रलयम् death; गत्वा meeting; कर्मसङ्गिषु among those attached to action; जायते (he) is born; तथा so; प्रलीनः dying;
-तमसि in inertia; मूढयोनिषु in the wombs of the senseless; जायते (he) is born.Commentary Meeting with death in Rajas If he dies when Rajas is predominant in him; he is born among men who are attached to action. If he dies when Tamas is fully predominant in him; he takes birth in ignorant species such as cattle; birds; beasts or insects.He may take his birth amongst the dull and the stupid or the lowest grades of human beings. He need not take the body of an animal. This is the view of some persons.
+14.15 रजसि in Rajas; प्रलयम् death; गत्वा meeting; कर्मसङ्गिषु among those attached to action; जायते (he) is born; तथा so; प्रलीनः dying; तमसि in inertia; मूढयोनिषु in the wombs of the senseless; जायते (he) is born.Commentary Meeting with death in Rajas If he dies when Rajas is predominant in him; he is born among men who are attached to action. If he dies when Tamas is fully predominant in him; he takes birth in ignorant species such as cattle; birds; beasts or insects.He may take his birth amongst the dull and the stupid or the lowest grades of human beings. He need not take the body of an animal. This is the view of some persons.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

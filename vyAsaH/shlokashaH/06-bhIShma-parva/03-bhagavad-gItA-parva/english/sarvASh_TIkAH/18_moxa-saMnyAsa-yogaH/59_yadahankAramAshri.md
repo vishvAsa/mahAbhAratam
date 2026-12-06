@@ -19,8 +19,7 @@ title = "59 यदहङ्कारमाश्रित्य न"
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.59. In case, holding fast to the sense of ego, you think (decide) 'I shall not fight', that resolve of yours will be just useless. \[For\]
-your own natural condition will incite you \[to fight\].
+18.59. In case, holding fast to the sense of ego, you think (decide) 'I shall not fight', that resolve of yours will be just useless. \[For\] your own natural condition will incite you \[to fight\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,10 +29,7 @@ your own natural condition will incite you \[to fight\].
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.59 यत् if; अहङ्कारम् egoism; आश्रित्य having taken refuge in; न not;
-योत्स्ये (I) will fight; इति thus; मन्यसे (thou) thinkest; मिथ्या vain;
-एषः this; व्यवसायः resolve; ते thy; प्रकृतिः nature; त्वाम् thee;
-नियोक्ष्यति will compel.Commentary This strong determination of thy mind will be rendered utterly futile by thy inner nature thy nature will constrain thee thy nature as a warrior will compel thee to fight. It is a mere illusion to say that thou art Arjuna; that these are thy relatives and that to kill them will be a sin.
+18.59 यत् if; अहङ्कारम् egoism; आश्रित्य having taken refuge in; न not; योत्स्ये (I) will fight; इति thus; मन्यसे (thou) thinkest; मिथ्या vain; एषः this; व्यवसायः resolve; ते thy; प्रकृतिः nature; त्वाम् thee; नियोक्ष्यति will compel.Commentary This strong determination of thy mind will be rendered utterly futile by thy inner nature thy nature will constrain thee thy nature as a warrior will compel thee to fight. It is a mere illusion to say that thou art Arjuna; that these are thy relatives and that to kill them will be a sin.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

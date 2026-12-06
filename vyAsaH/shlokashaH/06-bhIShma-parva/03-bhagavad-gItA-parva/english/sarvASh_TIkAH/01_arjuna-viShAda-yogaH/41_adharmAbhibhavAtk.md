@@ -14,8 +14,7 @@ title = "41 अधर्माभिभवात्कृष्ण"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.41 When irreligion spreads, the women of the house begin to stray;
-when they lose their purity, adulteration of the stock follows.
+1.41 When irreligion spreads, the women of the house begin to stray; when they lose their purity, adulteration of the stock follows.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -30,10 +29,7 @@ when they lose their purity, adulteration of the stock follows.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.41 अधर्माभिभवात् from the prevalence of impiety; कृष्ण O Krishna;
-प्रदुष्यन्ति become corrupt; कुलस्त्रियः the women of the family;
-स्त्रीषु in women; दुष्टासु (being) corrupt; वार्ष्णेय O Varshneya;
-जायते arises; वर्णसङ्करः casteadmixture.No Commentary.
+1.41 अधर्माभिभवात् from the prevalence of impiety; कृष्ण O Krishna; प्रदुष्यन्ति become corrupt; कुलस्त्रियः the women of the family; स्त्रीषु in women; दुष्टासु (being) corrupt; वार्ष्णेय O Varshneya; जायते arises; वर्णसङ्करः casteadmixture.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

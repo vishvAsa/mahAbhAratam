@@ -131,9 +131,7 @@ This has been declared already by Me: 'For this divine Maya of Mine consisting o
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Or a variant of this stanza is
-'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih').
-This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past.
+Or a variant of this stanza is 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih'). This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past.
 </details>
 </details>
 

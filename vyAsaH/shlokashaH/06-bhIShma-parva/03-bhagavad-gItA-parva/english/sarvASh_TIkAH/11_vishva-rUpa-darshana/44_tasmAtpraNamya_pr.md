@@ -9,8 +9,7 @@ title = "44 तस्मात्प्रणम्य प्रणिधाय"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.44 Therefore, by bowing down and prostrating the body, I seek to propitate You who are God and are adorable. O Lord, You should \[The elision of a (in arhasi of priyayarhasi) is a metrical licence.\]
-forgive (my faults) as would a father (the faults) of a son, as a friend, of a friend, and as a lover of a beloved.
+11.44 Therefore, by bowing down and prostrating the body, I seek to propitate You who are God and are adorable. O Lord, You should \[The elision of a (in arhasi of priyayarhasi) is a metrical licence.\] forgive (my faults) as would a father (the faults) of a son, as a friend, of a friend, and as a lover of a beloved.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -25,17 +24,12 @@ forgive (my faults) as would a father (the faults) of a son, as a friend, of a f
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.44 Therefore, bowing down, prostrating my body, I crave Thy forgiveness, O adorable Lord. As a father forgives his son, a friend his
-(dear) friend, a lover his beloved, even so shouldst Thou forgive me, O God.
+11.44 Therefore, bowing down, prostrating my body, I crave Thy forgiveness, O adorable Lord. As a father forgives his son, a friend his (dear) friend, a lover his beloved, even so shouldst Thou forgive me, O God.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.44 तस्मात् therefore; प्रणम्य saluting; प्रणिधाय having bent; कायम्
-body; प्रसादये crave forgiveness; त्वाम् Thee; अहम् I; ईशम् the Lord;
-ईड्यम् adorable; पिता father; प्रियः beloved; प्रियायाः to the beloved;
-अर्हसि (Thou) shouldst; देव O God; सोढुम् to bear.Commentary O Lord;
-take me to Thy bosom as a mother does her child. Forgive me for all tht I have hitherto spoken or done. Forgive my faults. Please overlook my past mistakes. I have done this through ignorance. Now I have come to Thee in submission. I beg Your pardon now.
+11.44 तस्मात् therefore; प्रणम्य saluting; प्रणिधाय having bent; कायम् body; प्रसादये crave forgiveness; त्वाम् Thee; अहम् I; ईशम् the Lord; ईड्यम् adorable; पिता father; प्रियः beloved; प्रियायाः to the beloved; अर्हसि (Thou) shouldst; देव O God; सोढुम् to bear.Commentary O Lord; take me to Thy bosom as a mother does her child. Forgive me for all tht I have hitherto spoken or done. Forgive my faults. Please overlook my past mistakes. I have done this through ignorance. Now I have come to Thee in submission. I beg Your pardon now.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

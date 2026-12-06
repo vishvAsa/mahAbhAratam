@@ -21,8 +21,7 @@ title = "05 अहिंसा समता"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-'Intelligence' is the power of the mind to determine.
-'Knowledge' is the power of determining the difference between the two entities - non-sentient matter and the individual self.
+'Intelligence' is the power of the mind to determine. 'Knowledge' is the power of determining the difference between the two entities - non-sentient matter and the individual self.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -277,8 +276,7 @@ title = "05 अहिंसा समता"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-'Fame' is the renown of possessing good alities.
-'Infamy' is notoriety of possessing bad alities.
+'Fame' is the renown of possessing good alities. 'Infamy' is notoriety of possessing bad alities.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

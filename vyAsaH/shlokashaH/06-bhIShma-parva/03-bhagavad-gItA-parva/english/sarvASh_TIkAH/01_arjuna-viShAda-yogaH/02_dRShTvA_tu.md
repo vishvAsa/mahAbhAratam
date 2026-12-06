@@ -19,8 +19,7 @@ title = "02 दृष्ट्वा तु"
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.2. Sanjaya said Seeing the army of the sons of Pandu, marshalled in the military array, the prince Duryodhana approached the teacher (Drona)
-and spoke at that time, these words:
+1.2. Sanjaya said Seeing the army of the sons of Pandu, marshalled in the military array, the prince Duryodhana approached the teacher (Drona) and spoke at that time, these words:
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,9 +29,7 @@ and spoke at that time, these words:
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.2 दृष्ट्वा having seen; तु indeed; पाण्डवानीकम् the army of the Pandavas; व्यूढम् drawn up in battlearray; दुर्योधनः Duryodhana; तदा
-then; आचार्यम् the teacher; उपसङ्गम्य having approached; राजा the king;
-वचनम् speech; अब्रवीत् said.No Commentary.
+1.2 दृष्ट्वा having seen; तु indeed; पाण्डवानीकम् the army of the Pandavas; व्यूढम् drawn up in battlearray; दुर्योधनः Duryodhana; तदा then; आचार्यम् the teacher; उपसङ्गम्य having approached; राजा the king; वचनम् speech; अब्रवीत् said.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -42,6 +39,5 @@ Sanjaya said: Having seen the army of the sons of Pāndu arrayed, King Duryodhan
 
 <details><summary>Telang</summary>
 
-Sañgaya said:
-Seeing the army of the Pândavas drawn up in battle-array, the prince Duryodhana approached the preceptor, and spoke (these) words: 'O preceptor! observe this grand army of the sons of Pându, drawn up in battle-array by your talented pupil, the son of Drupada.
+Sañgaya said: Seeing the army of the Pândavas drawn up in battle-array, the prince Duryodhana approached the preceptor, and spoke (these) words: 'O preceptor! observe this grand army of the sons of Pându, drawn up in battle-array by your talented pupil, the son of Drupada.
 </details>

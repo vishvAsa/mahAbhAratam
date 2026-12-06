@@ -87,8 +87,7 @@ The Smrti is called Loka by reason of its leading to the meaning of the Vedas. T
 
 <details><summary>आदिदेवानन्दः</summary>
 
-In the Sruti for instance; 'Reaching the Supreme Light, it appears in its own nature. He is the Supreme Person'
-(Cha. U., 8.12.3).
+In the Sruti for instance; 'Reaching the Supreme Light, it appears in its own nature. He is the Supreme Person' (Cha. U., 8.12.3).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -110,8 +109,7 @@ In the Sruti for instance; 'Reaching the Supreme Light, it appears in its own na
 
 <details><summary>आदिदेवानन्दः</summary>
 
-In the Smrti we have texts like 'I will approach Him
-(Sri Krsna), the Supreme Person who is the incarnation of a portion of Visnu, who is without beginning, middle or end' (V. P., 5.17.33).
+In the Smrti we have texts like 'I will approach Him (Sri Krsna), the Supreme Person who is the incarnation of a portion of Visnu, who is without beginning, middle or end' (V. P., 5.17.33).
 </details>
 
 <details><summary>वेङ्कटनाथः - पुरुषोत्तम-शब्द-साधुत्वम्</summary>

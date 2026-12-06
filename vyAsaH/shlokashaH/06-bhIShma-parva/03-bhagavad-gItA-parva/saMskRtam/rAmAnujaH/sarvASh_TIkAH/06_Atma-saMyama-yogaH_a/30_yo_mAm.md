@@ -185,11 +185,11 @@ unseeable. स च मे न प्रणश्यति
 
 ' (' (
 
-' (मुमुमुमु0  
+' (मु॰  
 
 0
 
-0 उ0 3  
+0 उ॰ 3  
 
 0 3
 
@@ -310,7 +310,7 @@ Jivatman gets rid of the defects of the form of पुण्य and पाप wh
 
 such as deva, manushya etc. is taught. This is a more advanced state compared to the previous one.
 
-ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु0 उ0 3।1।3) इत्युच्यमानं सर्वस्य  
+ततो विपाकदशापन्नो मम साधर्म्यम् उपागतः 'निऱञ्जनः परमं साम्यमुपैति' (मु॰ उ॰ 3।1।3) इत्युच्यमानं सर्वस्य  
 आत्मवस्तुनो विधूतपुण्यपापस्य स्वरूपेण अवस्थितस्य – The meaning of उपागत: is contemplating with his  
 intellect. That is because he is still not liberated. The Mundaka shruti says ‘तदा विद्वान् पुण्यपापे  
 विधूय निरञ्जन: परमं साम्यमुपैति’ (मु. 3-1-3) – telling about the similarity with Paramatman attained by  

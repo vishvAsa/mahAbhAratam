@@ -12,8 +12,7 @@ title = "17 कथं विद्यामहम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and
-'constantly meditating on You' with devotion, namely, embarked on meditation on You, - how am I to know You, the object of meditation, as possessing a multitude of auspicious attributes like sovereignty etc.;
+I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and 'constantly meditating on You' with devotion, namely, embarked on meditation on You, - how am I to know You, the object of meditation, as possessing a multitude of auspicious attributes like sovereignty etc.;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

@@ -97,7 +97,7 @@ they die in the middle of such enjoyments and fall into foul Naraka \[Naraka is 
 पतन्ति  
 पतन्ति नरकेऽशुचौ  
 नरकेऽशुचौ  
-नरकेऽशुचौ ।। 16 ॥  
+नरकेऽशुचौ ॥ 16 ॥  
 । 16 ॥  
 अनेक चित्त विभ्रान्ता: Having many kinds of mental delusion, मोहजाल समन्विता: being associated with  
 the host of sensual desires called delusion or moha कामभोगेषु प्रसक्ता: deeply addicted to sensual  

@@ -4,8 +4,7 @@ title = "26 श्रोत्रादीनीन्द्रियाण्�
 
 <details><summary>आदिदेवानन्दः</summary>
 
-4.26 Others offer as oblations hearing and other senses in the fires of restraint. Some others offer as oblations the objects of the senses,
-such as sound and the rest, into the fires of their senses.
+4.26 Others offer as oblations hearing and other senses in the fires of restraint. Some others offer as oblations the objects of the senses, such as sound and the rest, into the fires of their senses.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -15,8 +14,7 @@ such as sound and the rest, into the fires of their senses.
 
 <details><summary>पुरोहितस्वामी</summary>
 
-4.26 Some sacrifice their physical senses in the fire of self-control;
-others offer up their contact with external objects in the sacrificial fire of their senses.
+4.26 Some sacrifice their physical senses in the fire of self-control; others offer up their contact with external objects in the sacrificial fire of their senses.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -31,10 +29,7 @@ others offer up their contact with external objects in the sacrificial fire of t
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-4.26 श्रोत्रादीनि इन्द्रियाणि organ of hearing and other senses; अन्ये
-others; संयमाग्निषु in the fire of restraint; जुह्वति sacrifice;
-शब्दादीन् विषयान् senseobjects such as sound; etc.; अन्ये others;
-इन्द्रियाग्निषु in the fire of the senses; जुह्वति sacrifice.Commentary Some Yogis are constantly engaged in restraining the senses. They gather their senses under the guidance of the Self and do not allow them to come in contact with the sensual objects. This is also an act of sacficie. Others direct their senses only to the pure and unforbidden objects of the senses. This is also a kind of sacrifice.
+4.26 श्रोत्रादीनि इन्द्रियाणि organ of hearing and other senses; अन्ये others; संयमाग्निषु in the fire of restraint; जुह्वति sacrifice; शब्दादीन् विषयान् senseobjects such as sound; etc.; अन्ये others; इन्द्रियाग्निषु in the fire of the senses; जुह्वति sacrifice.Commentary Some Yogis are constantly engaged in restraining the senses. They gather their senses under the guidance of the Self and do not allow them to come in contact with the sensual objects. This is also an act of sacficie. Others direct their senses only to the pure and unforbidden objects of the senses. This is also a kind of sacrifice.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -19,8 +19,7 @@ title = "03 पश्यैताम्"
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.3. O teacher ! Behold this mighty army of the sons of Pandu,
-marshalled in a military array by Drupada's son, your intelligent pupil.
+1.3. O teacher ! Behold this mighty army of the sons of Pandu, marshalled in a military array by Drupada's son, your intelligent pupil.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,9 +29,7 @@ marshalled in a military array by Drupada's son, your intelligent pupil.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.3 पश्य behold; एताम् this; पाण्डुपुत्राणाम् of the sons of Pandu;
-आचार्य O Teacher; महतीम् great; चमूम् army; व्यूढाम् arrayed;
-द्रुपदपुत्रेण son of Drupada; तव शिष्येण by your disciple; धीमता wise.No Commentary.
+1.3 पश्य behold; एताम् this; पाण्डुपुत्राणाम् of the sons of Pandu; आचार्य O Teacher; महतीम् great; चमूम् army; व्यूढाम् arrayed; द्रुपदपुत्रेण son of Drupada; तव शिष्येण by your disciple; धीमता wise.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

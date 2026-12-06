@@ -60,8 +60,7 @@ Perform these with eanimity as regards success and failure resulting from victor
 
 <details><summary>आदिदेवानन्दः</summary>
 
-This eanimity with regard to success and failure is called here by the term Yoga, in the expression
-'established in Yoga.'
+This eanimity with regard to success and failure is called here by the term Yoga, in the expression 'established in Yoga.'
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

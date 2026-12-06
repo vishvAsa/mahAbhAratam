@@ -4,8 +4,7 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-2.63 From anger there comes delusion; from delusion, the loss of memory;
-from the loss of memory, the destruction of discrimination; and with the destruction of discrimination, he is lost.
+2.63 From anger there comes delusion; from delusion, the loss of memory; from the loss of memory, the destruction of discrimination; and with the destruction of discrimination, he is lost.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>

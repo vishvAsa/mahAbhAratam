@@ -453,7 +453,7 @@ incarnations and thus HIS सौलभ्य.
 In Vishnu Purana it is said:
 
 यज्ञेशाच्युत गोविन्द माधवानन्त केशव ।  
-कृष्ण विष्णो हृषीकेश वासुदेव नमोऽस्तु ते ।।  
+कृष्ण विष्णो हृषीकेश वासुदेव नमोऽस्तु ते ॥  
 इति राजाह भरतो हरेर्नामानि केवलम् ॥ (वि.पु. 2-13-9)  
 पुलकाञ्चितसर्वाङ्गाः, हर्षगद्गदकण्ठाः नारायण-कृष्ण-वासुदेव-इत्येवमादीनि सततं कीर्तयन्तः – The word सततम्  
 indicates that even when one is alone, in एकान्त or in a crowd, a true devotee should chant HIS  

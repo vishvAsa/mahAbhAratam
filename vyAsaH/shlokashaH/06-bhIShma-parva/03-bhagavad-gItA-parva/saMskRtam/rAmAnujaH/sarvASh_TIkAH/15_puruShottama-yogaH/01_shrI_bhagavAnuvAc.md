@@ -101,9 +101,7 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It has its roots above since it has its roots in Brahma (the Creator otherwise known as Hiranyagarbha) who is seated above the seven worlds. It has
-'branches below' ending with denizens like men, animals, beasts, worms,
-insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment.
+It has its roots above since it has its roots in Brahma (the Creator otherwise known as Hiranyagarbha) who is seated above the seven worlds. It has 'branches below' ending with denizens like men, animals, beasts, worms, insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment.
 </details>
 </details>
 

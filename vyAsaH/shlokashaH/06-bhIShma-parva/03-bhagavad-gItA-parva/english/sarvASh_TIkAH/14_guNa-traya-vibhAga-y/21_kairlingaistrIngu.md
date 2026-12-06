@@ -19,9 +19,7 @@ title = "21 कैर्लिङ्गैस्त्रीन्गुणा�
 
 <details><summary>शङ्करनारायणः</summary>
 
-14.21. Arjuna said O Master ! with what characteristic marks does he,
-who has transcended these three Strands, exist ; Of what behaviour is he
-; And, how does he pass beyond these three Strands ;
+14.21. Arjuna said O Master ! with what characteristic marks does he, who has transcended these three Strands, exist ; Of what behaviour is he ; And, how does he pass beyond these three Strands ;
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,10 +29,7 @@ who has transcended these three Strands, exist ; Of what behaviour is he
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-14.21 कैः by what; लिंगैः by marks; त्रीन् three; गुणान् Gunas; एतान्
-these; अतीतः crossed; भवति becomes; प्रभो O Lord; किमाचारः what (is his)
-conduct; कथम् how; च and; एतान् these; त्रीन् three; गुणान् Gunas;
-अतिवर्तते goes beyond.Commentary Arjuna said O Lord; by what characteristics may a man be recognised as having gone beyond the three alities What is the behaviour of that Trigunatita sage (one who has gone beyond the three alities) and how does he go beyond the world and is above the Gunas Tell me that.These are the characteristics of the sage who has gone beyond the Gunas others should cultivate them.Just as a king is able to remove the grievances and sorrows of his servants; so also the Lord is able to remove the sorrows of His devotees. That is the reason why Arjuna addresses Sri Krishna as Lord and uses the term Prabhu. By using this word; Arjuna hinted to the Lord that He alone was capable of relieving his sorrows and pains. (Cf.II.54)
+14.21 कैः by what; लिंगैः by marks; त्रीन् three; गुणान् Gunas; एतान् these; अतीतः crossed; भवति becomes; प्रभो O Lord; किमाचारः what (is his) conduct; कथम् how; च and; एतान् these; त्रीन् three; गुणान् Gunas; अतिवर्तते goes beyond.Commentary Arjuna said O Lord; by what characteristics may a man be recognised as having gone beyond the three alities What is the behaviour of that Trigunatita sage (one who has gone beyond the three alities) and how does he go beyond the world and is above the Gunas Tell me that.These are the characteristics of the sage who has gone beyond the Gunas others should cultivate them.Just as a king is able to remove the grievances and sorrows of his servants; so also the Lord is able to remove the sorrows of His devotees. That is the reason why Arjuna addresses Sri Krishna as Lord and uses the term Prabhu. By using this word; Arjuna hinted to the Lord that He alone was capable of relieving his sorrows and pains. (Cf.II.54)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -44,6 +39,5 @@ By what characteristics, O Lord, is one who has transcended these three Gunas kn
 
 <details><summary>Telang</summary>
 
-Arguna said:
-What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
+Arguna said: What are the characteristics, O lord! of one who has transcended these three qualities? What is his conduct, and how does he transcend these three qualities?
 </details>

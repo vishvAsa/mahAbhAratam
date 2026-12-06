@@ -14,8 +14,7 @@ title = "45 अदृष्टपूर्वं हृषितोऽस्म�
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.45 I rejoice that I have seen what never man saw before; yet, O Lord!
-I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lord! thou Who are the Home of the whole universe.
+11.45 I rejoice that I have seen what never man saw before; yet, O Lord! I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lord! thou Who are the Home of the whole universe.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -25,16 +24,12 @@ I am overwhelmed with fear. Please take again the Form I know. Be merciful, O Lo
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-11.45 I am delighted, having seen what has never been seen before; and yet my mind is distressed with fear. Show me that (previous) form only,
-O God; have mercy, O God of gods, O Abode of the universe.
+11.45 I am delighted, having seen what has never been seen before; and yet my mind is distressed with fear. Show me that (previous) form only, O God; have mercy, O God of gods, O Abode of the universe.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.45 अदृष्टपूर्वम् what was never seen before; हृषितः delighted; अस्मि
-(I) am; दृष्ट्वा having seen; भयेन with fear; च and; प्रव्यथितम् is distressed; मनः mind; मे my; तत् that; एव only; मे to me; दर्शय show;
-देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods;
-जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
+11.45 अदृष्टपूर्वम् what was never seen before; हृषितः delighted; अस्मि (I) am; दृष्ट्वा having seen; भयेन with fear; च and; प्रव्यथितम् is distressed; मनः mind; मे my; तत् that; एव only; मे to me; दर्शय show; देव O God; रूपम् form; प्रसीद have mercy; देवेश O Lord of the gods; जगन्निवास O Aboe of the universe.Commentary For an ordinary man the Cosmic Form (Vision) is overwhelming and terrifying but for a Yogi it is encouraging; strengthening and soulelevating.Arjuna says The Cosmic Form was never before seen by me. Show me only that form which Thou wearest as my friend.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

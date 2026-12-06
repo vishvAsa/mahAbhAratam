@@ -19,8 +19,7 @@ title = "45 अहो बत"
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.45. Alas! What a great sinful act have we resolved to undertake ! For,
-out of greed for the joy of kingdom, we are striving to slay our own kinsfolk !
+1.45. Alas! What a great sinful act have we resolved to undertake ! For, out of greed for the joy of kingdom, we are striving to slay our own kinsfolk !
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,8 +29,7 @@ out of greed for the joy of kingdom, we are striving to slay our own kinsfolk !
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः
-prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
+1.45 अहो बत alas; महत् great; पापम् sin; कर्तुम् to do; व्यवसिताः prepared; वयम् we; यत् that; राज्यसुखलोभेन by the greed of pleasure of kingdom; हन्तुम् to kill; स्वजनम् kinsmen; उद्यताः prepared.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

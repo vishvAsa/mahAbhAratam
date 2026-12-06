@@ -38,9 +38,7 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 
 <details><summary>आदिदेवानन्दः</summary>
 
-This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared:
-'For by You alone are pervaded the interspace of heaven and earth …'
-(11.20).
+This can be understood as implied in the statement that 'the form touches the Supreme Heaven.' It expresses the idea that it is the foundation of all - of the principle of the Prakrti with its conditions, and of the individual selves in all states. It has also been initially declared: 'For by You alone are pervaded the interspace of heaven and earth …' (11.20).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

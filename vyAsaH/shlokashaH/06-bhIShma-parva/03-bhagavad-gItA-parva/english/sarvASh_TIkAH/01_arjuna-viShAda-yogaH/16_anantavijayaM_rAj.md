@@ -14,8 +14,7 @@ title = "16 अनन्तविजयं राजा"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.16 The King Dharmaraja, the son of Kunti, blew the Anantavijaya,
-Nakalu and Sahadeo, the Sugosh and Manipushpaka, respectively.
+1.16 The King Dharmaraja, the son of Kunti, blew the Anantavijaya, Nakalu and Sahadeo, the Sugosh and Manipushpaka, respectively.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -25,15 +24,12 @@ Nakalu and Sahadeo, the Sugosh and Manipushpaka, respectively.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.16. The king Yodhishthira, the son of Kunti, blew the Anantavijaya;
-Nakula and Sahadeva blew the Sughosha and the Manipushpaka.
+1.16. The king Yodhishthira, the son of Kunti, blew the Anantavijaya; Nakula and Sahadeva blew the Sughosha and the Manipushpaka.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.16 अनन्तविजयम् (the conch named) Anantavijayam; राजा the king;
-कुन्तीपुत्रः son of Kunti; युधिष्ठिरः Yudhishthira; नकुलः Nakula; सहदेवः
-Sahadeva; च and; सुघोषमणिपुष्पकौ (the conches named) Sughosha and Manipushpaka.No Commentary.
+1.16 अनन्तविजयम् (the conch named) Anantavijayam; राजा the king; कुन्तीपुत्रः son of Kunti; युधिष्ठिरः Yudhishthira; नकुलः Nakula; सहदेवः Sahadeva; च and; सुघोषमणिपुष्पकौ (the conches named) Sughosha and Manipushpaka.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

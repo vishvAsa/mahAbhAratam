@@ -27,8 +27,7 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 
 <details><summary>आदिदेवानन्दः</summary>
 
-which is 'Asrstanna' viz., which uses offerings
-(materials) not sanctioned by the Sastras;
+which is 'Asrstanna' viz., which uses offerings (materials) not sanctioned by the Sastras;
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

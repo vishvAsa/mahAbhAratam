@@ -19,8 +19,7 @@ title = "28 तत्त्ववित्तु महाबाहो"
 
 <details><summary>शङ्करनारायणः</summary>
 
-3.28. But, O mighty-armed one, the knower of the real nature of the divisions of the Strands and of their \[respective\] divisions of work,
-realises : 'The Strands are at their \[respective\] purposes' And hence he is not attached.
+3.28. But, O mighty-armed one, the knower of the real nature of the divisions of the Strands and of their \[respective\] divisions of work, realises : 'The Strands are at their \[respective\] purposes' And hence he is not attached.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,10 +29,7 @@ realises : 'The Strands are at their \[respective\] purposes' And hence he is no
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-3.28 तत्त्ववित् the knower of the Truth; तु but; महाबाहो O mightyarmed;
-गुणकर्मविभागयोः of the divisions of alities and functions; गुणाः the alities (in the shape of senses); गुणेषु amidst the alities (in the shape of objects); वर्तन्ते remain; इति thus; मत्वा knowing; न not;
-सज्जते is attached.Commentary He who knows the truth that the Self is entirely distinct from the three Gunas and actions does not become attached to the actions. He who knows the truth about the classification of the Gunas and their respective functions understands that the alities as senseorgans move amidst the alities as senseobjects. Therefore he is not attached to the actions. He knows; I am Akarta -- I am not the doer.
-(Cf.XIV.23).
+3.28 तत्त्ववित् the knower of the Truth; तु but; महाबाहो O mightyarmed; गुणकर्मविभागयोः of the divisions of alities and functions; गुणाः the alities (in the shape of senses); गुणेषु amidst the alities (in the shape of objects); वर्तन्ते remain; इति thus; मत्वा knowing; न not; सज्जते is attached.Commentary He who knows the truth that the Self is entirely distinct from the three Gunas and actions does not become attached to the actions. He who knows the truth about the classification of the Gunas and their respective functions understands that the alities as senseorgans move amidst the alities as senseobjects. Therefore he is not attached to the actions. He knows; I am Akarta -- I am not the doer. (Cf.XIV.23).
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

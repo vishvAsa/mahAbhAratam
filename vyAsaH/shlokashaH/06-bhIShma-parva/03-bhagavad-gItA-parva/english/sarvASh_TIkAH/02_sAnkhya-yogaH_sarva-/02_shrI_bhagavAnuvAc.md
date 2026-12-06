@@ -24,15 +24,12 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-2.2 The Blessed Lord said Whence is this perilous strait come upon thee,
-this dejection which is unworthy of you, disgraceful, and which will close the gates of heaven upon you, O Arjuna;
+2.2 The Blessed Lord said Whence is this perilous strait come upon thee, this dejection which is unworthy of you, disgraceful, and which will close the gates of heaven upon you, O Arjuna;
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy
-(unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful;
-अर्जुन O Arjuna.No commentary.
+2.2 कुतः whence; त्वा upon thee; कश्मलम् dejection; इदम् this; विषमे in perilous strait; समुपस्थितम् comes; अनार्यजुष्टम् unworthy (unaryanlike); अस्वर्ग्यम् heavenexcluding; अकीर्तिकरम् disgraceful; अर्जुन O Arjuna.No commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
@@ -42,6 +39,5 @@ The Blessed Lord said: Whence, O Arjuna, has this weakness, not entertained by h
 
 <details><summary>Telang</summary>
 
-The Deity said:
-How (comes it that) this delusion, O Arguna! which is discarded by the good, which excludes from heaven, and occasions infamy, has overtaken you in this (place of) peril? Be not effeminate, O son of Prithâ! it is not worthy of you.
+The Deity said: How (comes it that) this delusion, O Arguna! which is discarded by the good, which excludes from heaven, and occasions infamy, has overtaken you in this (place of) peril? Be not effeminate, O son of Prithâ! it is not worthy of you.
 </details>

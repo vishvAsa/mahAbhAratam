@@ -9,7 +9,7 @@ title = "07 योगयुक्तो विशुद्धात्मा"
 
 <details><summary>शङ्करनारायणः</summary>
 
-5৷৷7 See Comment under 5.11
+5.7 See Comment under 5.11
 </details>
 
 <details><summary>रामकण्ठः (सर्वतोभद्रः)</summary>

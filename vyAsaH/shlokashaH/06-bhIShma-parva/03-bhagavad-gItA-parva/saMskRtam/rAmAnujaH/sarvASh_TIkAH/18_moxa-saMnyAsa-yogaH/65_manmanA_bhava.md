@@ -237,9 +237,7 @@ Prostrate before Me. Prostration means bowing down. The meaning is: Bow down hum
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Renouncing thus all ego-centredness, you shall come to Me. I make this solemn promise to you. Do not take it as a mere flattery. For you are dear to Me. It has been already stated,
-'For I am inexpressibly dear to the man of knowledge and dear is he to
-Me' (7.17).
+Renouncing thus all ego-centredness, you shall come to Me. I make this solemn promise to you. Do not take it as a mere flattery. For you are dear to Me. It has been already stated, 'For I am inexpressibly dear to the man of knowledge and dear is he to Me' (7.17).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

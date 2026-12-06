@@ -98,8 +98,7 @@ In the body, It is said to be the 'supreme self' in relation to the body, the se
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The supremacy of the self has been described in the text beginning with 'It is the beginningless brahman having Me for the Highest'
-(13.12). It is true that the self (in Its emancipated state) has limitless power knowledge. But It becomes the great lord and the supreme self only in relation to the body. Such lordship and supremacy is the result of attachment to the Gunas arising from the beginningless conjunction with Prakrti.
+The supremacy of the self has been described in the text beginning with 'It is the beginningless brahman having Me for the Highest' (13.12). It is true that the self (in Its emancipated state) has limitless power knowledge. But It becomes the great lord and the supreme self only in relation to the body. Such lordship and supremacy is the result of attachment to the Gunas arising from the beginningless conjunction with Prakrti.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

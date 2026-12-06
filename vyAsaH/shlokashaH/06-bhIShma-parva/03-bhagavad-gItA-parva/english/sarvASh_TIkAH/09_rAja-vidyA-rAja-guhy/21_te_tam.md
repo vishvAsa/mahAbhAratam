@@ -14,9 +14,7 @@ title = "21 ते तम्"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-9.21 Yet although they enjoy the spacious glories of Paradise,
-nevertheless, when their merit is exhausted, they are born again into this world of mortals. They have followed the letter of the scriptures,
-yet because they have sought but to fulfill their own desires, they must depart and return again and again.
+9.21 Yet although they enjoy the spacious glories of Paradise, nevertheless, when their merit is exhausted, they are born again into this world of mortals. They have followed the letter of the scriptures, yet because they have sought but to fulfill their own desires, they must depart and return again and again.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -26,17 +24,12 @@ yet because they have sought but to fulfill their own desires, they must depart 
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-9.21 They, having enjoyed the vast heaven, enter the world of mortals when their merit is exhausted; thus abiding by the injunctions of the
-ï1threeï1 (Vedas) and desiring (objects of) desires, they attain to the state of going and returning.
+9.21 They, having enjoyed the vast heaven, enter the world of mortals when their merit is exhausted; thus abiding by the injunctions of the ï1threeï1 (Vedas) and desiring (objects of) desires, they attain to the state of going and returning.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-9.21 ते they; तम् that; भुक्त्वा having enjoyed; स्वर्गलोकम्
-heavenworld; विशालम् vast; क्षीणे at the exhaustion of; पुण्ये merit;
-मर्त्यलोकम् the world of mortals; विशन्ति enter; एवम् thus; त्रयीधर्मम्
-of the three Vedas; अनुप्रपन्नाः abiding by; गतागतम् the state of goind and returning; कामकामाः desiring desires; लभन्ते attain.Commentary When the accumulated merit (the cause of heavenly pleasures) is exhausted;
-they descend to this world. They come and go. They have no independence.The Dharma of the three Mere Vedic ritual; enjoined by the three Vedas. KamaKamah The people whose minds are filled with Vasanas or worldly tendencies.
+9.21 ते they; तम् that; भुक्त्वा having enjoyed; स्वर्गलोकम् heavenworld; विशालम् vast; क्षीणे at the exhaustion of; पुण्ये merit; मर्त्यलोकम् the world of mortals; विशन्ति enter; एवम् thus; त्रयीधर्मम् of the three Vedas; अनुप्रपन्नाः abiding by; गतागतम् the state of goind and returning; कामकामाः desiring desires; लभन्ते attain.Commentary When the accumulated merit (the cause of heavenly pleasures) is exhausted; they descend to this world. They come and go. They have no independence.The Dharma of the three Mere Vedic ritual; enjoined by the three Vedas. KamaKamah The people whose minds are filled with Vasanas or worldly tendencies.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

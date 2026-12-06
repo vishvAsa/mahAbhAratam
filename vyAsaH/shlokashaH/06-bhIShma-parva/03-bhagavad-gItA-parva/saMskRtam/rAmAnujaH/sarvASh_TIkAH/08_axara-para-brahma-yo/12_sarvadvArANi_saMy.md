@@ -763,7 +763,7 @@ Several such pramanas clearly say that ओङ्कार is भगवद्व�
 that pranava one has to contemplate on Bhagavan.
 
 आत्मनः प्राणं मू᳕र्याधाय देहं त्यजन् यः प्रयाति; स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं  
-प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ।। अव्य  
+प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ अव्य  
 क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8।20,21) इति  
 अनन्तरम् एव वक्ष्यते – A seeker after realization of Self attains आत्मन् only. That is told as परमां गतिम्  
 here. Because of that it indicates it is अपुनरावृत्तिलक्षण. So it is about the pure Self dissociated  

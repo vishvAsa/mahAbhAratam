@@ -57,8 +57,7 @@ Whatever host of beings are said to exist, they do not exist without Me as their
 
 <details><summary>आदिदेवानन्दः</summary>
 
-In the statement,
-'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20).
+In the statement, 'Nothing that moves or does not move exists without Me', it is taught that the Lord exists as the Self, as said in the beginning: 'I am the Self, seated in the hearts of all beings' (10.20).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

@@ -60,8 +60,7 @@ It means that those who are devoted to what they hear only, even they, intent on
 
 <details><summary>आदिदेवानन्दः</summary>
 
-By the term 'too'
-(api), the difference in levels is made out.
+By the term 'too' (api), the difference in levels is made out.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

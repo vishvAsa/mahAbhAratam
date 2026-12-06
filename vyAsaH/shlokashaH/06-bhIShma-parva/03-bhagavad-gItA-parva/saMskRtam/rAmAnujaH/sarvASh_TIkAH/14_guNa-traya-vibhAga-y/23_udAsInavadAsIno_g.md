@@ -43,8 +43,7 @@ and is not therefore disturbed by the Gunas through hatred and longing
 
 <details><summary>आदिदेवानन्दः</summary>
 
-and who remains iet, reflecting:
-'The Gunas function in their effects like illumination etc.,
+and who remains iet, reflecting: 'The Gunas function in their effects like illumination etc.,
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -64,8 +63,7 @@ and who remains iet, reflecting:
 
 <details><summary>आदिदेवानन्दः</summary>
 
-and so
-'rests unshaken,' i.e, does not act in accordance with the effects of the Gunas.
+and so 'rests unshaken,' i.e, does not act in accordance with the effects of the Gunas.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

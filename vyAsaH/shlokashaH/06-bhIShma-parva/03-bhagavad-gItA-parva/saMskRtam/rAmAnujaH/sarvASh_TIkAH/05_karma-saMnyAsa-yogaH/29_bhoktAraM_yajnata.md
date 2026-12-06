@@ -202,11 +202,11 @@ ME thus a Yogi or meditator gets peace.
 
 ' (श्वे  
 श्वेश्वे  
-श्वे0  
+श्वे॰  
 
 0
 
-0 उ0 6  
+0 उ॰ 6  
 
 0 6
 
@@ -275,7 +275,7 @@ is to attain self realization. This word also does not mean the end result of Ka
 it is more appropriate to tell about the suppression of distress of the mind (मन:क्लेश). So what  
 was earlier told as सुखं बन्धात् प्रमुच्यते (5-3) – सुख of the form of suppression of distress of mind is  
 only meant here by शान्ति also.  
-सर्वलोकमहेश्वरं - सर्वेषां लोकेश्वराणाम् अपि ईश्वरम्; 'तमीश्वराणां परमं महेश्वरम्' (श्वे0 उ0 6।7) इति हि श्रूयते –  
+सर्वलोकमहेश्वरं - सर्वेषां लोकेश्वराणाम् अपि ईश्वरम्; 'तमीश्वराणां परमं महेश्वरम्' (श्वे॰ उ॰ 6।7) इति हि श्रूयते –  
 ‘सर्वेषां लोकानां महान्तम् ईश्वरम्’ is the समासार्थ. Here the word महेश्वर is not to be taken in रूढ्यर्थ which  
 is rudra because it has सामानाधिकरण्य with माम् who is the Lord. It is also related to all worlds and  
 Vishnu dharma says सर्वेश्वरेश्वर: कृष्ण: (वि.ध. 74-44). So it is Paramatman only.  

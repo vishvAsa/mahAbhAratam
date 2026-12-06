@@ -19,8 +19,7 @@ title = "39 यदग्रे चानुबन्धे"
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.39. The happiness which, \[both\] at the beginning and subseently, is of the nature of deluding the Self; and which results from sleep,
-indolence and heedleness-that is stated to be of the Tamas (Strand).
+18.39. The happiness which, \[both\] at the beginning and subseently, is of the nature of deluding the Self; and which results from sleep, indolence and heedleness-that is stated to be of the Tamas (Strand).
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -30,11 +29,7 @@ indolence and heedleness-that is stated to be of the Tamas (Strand).
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.39 यत् which; अग्रे at first; च and; अनुबन्धे in the seel; च and;
-सुखम् pleasure; मोहनम् delusive; आत्मनः of the self;
-निद्रालस्यप्रमादोत्थम् arising from sleep; indolence and heedlessness;
-तत् that; तामसम् Tamasic; उदाहृतम् is declared.Commentary Anubandhe In the conseence after the termination. The pleasure that is begotten by evil habits like drinking liors and eating worthless things is delusive of the self. The man becomes oblivious of the path he ought to tread.
-Such pleasure is verily of the nature of darkness.
+18.39 यत् which; अग्रे at first; च and; अनुबन्धे in the seel; च and; सुखम् pleasure; मोहनम् delusive; आत्मनः of the self; निद्रालस्यप्रमादोत्थम् arising from sleep; indolence and heedlessness; तत् that; तामसम् Tamasic; उदाहृतम् is declared.Commentary Anubandhe In the conseence after the termination. The pleasure that is begotten by evil habits like drinking liors and eating worthless things is delusive of the self. The man becomes oblivious of the path he ought to tread. Such pleasure is verily of the nature of darkness.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

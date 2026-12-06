@@ -4,8 +4,7 @@ title = "19 स घोषो"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-1.19 And that tumultuous uproar, resounding through heaven and earth,
-rent the hearts of Dhrtarastra's sons.
+1.19 And that tumultuous uproar, resounding through heaven and earth, rent the hearts of Dhrtarastra's sons.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -25,15 +24,12 @@ rent the hearts of Dhrtarastra's sons.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.19. That tumultuous sound rent the hearts of (the members of)
-Dhritarashtra's party, making both the heaven and the earth resound.
+1.19. That tumultuous sound rent the hearts of (the members of) Dhritarashtra's party, making both the heaven and the earth resound.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party;
-हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and;
-एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
+1.19 सः that; घोषः uproar; धार्तराष्ट्राणाम् of Dhritarashtras party; हृदयानि hearts; व्यदारयत् rent; नभः sky; च and; पृथिवीम् earth; च and; एव also; तुमुलः tumultuous; व्यनुनादयन् resounding.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

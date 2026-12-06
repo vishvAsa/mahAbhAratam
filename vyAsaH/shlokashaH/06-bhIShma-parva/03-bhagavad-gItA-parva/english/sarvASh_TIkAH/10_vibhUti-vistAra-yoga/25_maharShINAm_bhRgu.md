@@ -9,9 +9,7 @@ title = "25 महर्षीणाम् भृगुरहम्"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.25 Among the great sages I am Bhrgu; of words I am the single syllable (Om) \[Om is the best because it is the name as well as the symbol of Brahman.\]. Among rituals I am the ritual of Japa \[Japa,
-muttering prayers-repeating passages from the Vedas, silently repeating names of deities, etc. Rituals often involve killing of animals. But Japa is free from such injury, and hence the best.\] of the immovables,
-the Himalaya.
+10.25 Among the great sages I am Bhrgu; of words I am the single syllable (Om) \[Om is the best because it is the name as well as the symbol of Brahman.\]. Among rituals I am the ritual of Japa \[Japa, muttering prayers-repeating passages from the Vedas, silently repeating names of deities, etc. Rituals often involve killing of animals. But Japa is free from such injury, and hence the best.\] of the immovables, the Himalaya.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -26,17 +24,12 @@ the Himalaya.
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.25 Among the great sages I am Bhrigu; among words I am the one syllable (Om); among sacrifices I am the sacrifice of silent repetition;
-among the immovable things I am the Himalayas.
+10.25 Among the great sages I am Bhrigu; among words I am the one syllable (Om); among sacrifices I am the sacrifice of silent repetition; among the immovable things I am the Himalayas.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.25 महर्षीणाम् among the great Rishis; भृगुः Bhrigu; अहम् I; गिराम्
-among words; अस्मि (I) am; ऐकम् the one; अक्षरम् syllable; यज्ञानाम्
-among sacrifices; जपयज्ञः the sacrifice of silent repetition; अस्मि (I)
-am; स्थावराणाम् among immovable things; हिमालयः Himalayas.Commentary Manu has said Whatever else the Brahmana may or may not do; he attains salvation by Japa (silent repetition of a Mantra) alone.Bhrigu is one of the mindborn of the Creator.Himalaya The highest mountain range in the world.Japayajna There is neither injury nor loss in this Yajna.
-Therefore; it is regarded as the best of all Yajnas.
+10.25 महर्षीणाम् among the great Rishis; भृगुः Bhrigu; अहम् I; गिराम् among words; अस्मि (I) am; ऐकम् the one; अक्षरम् syllable; यज्ञानाम् among sacrifices; जपयज्ञः the sacrifice of silent repetition; अस्मि (I) am; स्थावराणाम् among immovable things; हिमालयः Himalayas.Commentary Manu has said Whatever else the Brahmana may or may not do; he attains salvation by Japa (silent repetition of a Mantra) alone.Bhrigu is one of the mindborn of the Creator.Himalaya The highest mountain range in the world.Japayajna There is neither injury nor loss in this Yajna. Therefore; it is regarded as the best of all Yajnas.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

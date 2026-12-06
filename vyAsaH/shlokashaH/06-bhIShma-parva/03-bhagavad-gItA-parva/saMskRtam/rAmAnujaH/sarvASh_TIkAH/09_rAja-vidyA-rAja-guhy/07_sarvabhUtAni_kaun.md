@@ -519,11 +519,11 @@ are the son of Kunti through the word of आप्तs, in the same way know fro
 
 creation of the entire world from my body.
 
-यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु0 1।5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु0 1।8) इति । श्रुतिरपि -  
+यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु॰ 1।5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु॰ 1।8) इति । श्रुतिरपि -  
 'यस्याव्य  
-क्तं शरीरम्' (सु0 उ0 7) इत्यादिका, 'अव्य  
-क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु0 उ0  
-2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ0 सं0 8।7।17।3) इति च ।  
+क्तं शरीरम्' (सु॰ उ॰ 7) इत्यादिका, 'अव्य  
+क्तमक्षरे लीयते अक्षरं तमसि लीयते, तमः परे देवे एकीभवति' (सु॰ उ॰  
+2) 'तम आसीत्तमसा गूढमग्रेऽप्रकेतम्' (ऋ॰ सं0 8।7।17।3) इति च ।  
 Bhashyakarar quotes from मनुधर्मशास्त्र the slokas which explain the fact of everything existing as  
 
 the body of Paramatman, being called as Tamas at the time of Pralaya. The slokas are quoted here:

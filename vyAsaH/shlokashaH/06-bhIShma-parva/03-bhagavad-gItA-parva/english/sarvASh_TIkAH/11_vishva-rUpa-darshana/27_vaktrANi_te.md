@@ -4,14 +4,12 @@ title = "27 वक्त्राणि ते"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.27 Hasten to enter Your fearful mouths with terrible fangs. Some,
-caught between the teeth are seen with their heads crushed to powder.
+11.27 Hasten to enter Your fearful mouths with terrible fangs. Some, caught between the teeth are seen with their heads crushed to powder.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.27 They rapidly enter into Your terrible mouths with cruel teeths!
-Some are seen sticking in the gaps between the teeth, with their heads crushed!
+11.27 They rapidly enter into Your terrible mouths with cruel teeths! Some are seen sticking in the gaps between the teeth, with their heads crushed!
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -31,11 +29,7 @@ Some are seen sticking in the gaps between the teeth, with their heads crushed!
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.27 वक्त्राणि mouths; ते Thy; त्वरमाणाः hurrying; विशन्ति enter;
-दंष्ट्राकरालानि terribletoothed; भयानकानि fearful to behold; केचित्
-some; विलग्नाः sticking; दशनान्तरेषु in the gaps between the teeth;
-संदृश्यन्ते are found; चूर्णितैः crushed to powder; उत्तमाङ्गैः with
-(their) heads.Commentary How do they enter into the mouth Arjuna continues
+11.27 वक्त्राणि mouths; ते Thy; त्वरमाणाः hurrying; विशन्ति enter; दंष्ट्राकरालानि terribletoothed; भयानकानि fearful to behold; केचित् some; विलग्नाः sticking; दशनान्तरेषु in the gaps between the teeth; संदृश्यन्ते are found; चूर्णितैः crushed to powder; उत्तमाङ्गैः with (their) heads.Commentary How do they enter into the mouth Arjuna continues
 </details>
 
 <details><summary>Telang</summary>

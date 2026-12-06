@@ -112,7 +112,7 @@ Sri Krsna further elucidates that it is the nature of one's last thought that le
 संशयः  
 संशयः ।।।।।।।। 5 ।  
 5 ।  
-5 ।।  
+5 ॥  
 अन्तकाले च At the time of death मामेव स्मरन् thinking of ME only कलेवरं मुक्त्वा य: प्रयाति one who goes  
 leaving the body स: such a one मद्भावं याति attains the nature similar to MINE. अत्र संशय: नास्ति In  
 

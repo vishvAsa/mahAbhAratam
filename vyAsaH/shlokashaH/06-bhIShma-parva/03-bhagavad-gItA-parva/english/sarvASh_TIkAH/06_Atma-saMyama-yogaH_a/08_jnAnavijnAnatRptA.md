@@ -4,14 +4,12 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-6.8 The Yogin whose mind is content with knowledge of the self and also of knowledge of the difference of the self from Prakrti, who is established in the self, whose senses are subdued and to whom earth,
-stone and gold seem all alike, is called integrated.
+6.8 The Yogin whose mind is content with knowledge of the self and also of knowledge of the difference of the self from Prakrti, who is established in the self, whose senses are subdued and to whom earth, stone and gold seem all alike, is called integrated.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
 
-6.8 One whose mind is satisfied with knowledge and realization, who is unmoved, who has his organs under control, is sadi to be Self-absorbed.
-The yogi treats eally a lump of earth, a stone and gold.
+6.8 One whose mind is satisfied with knowledge and realization, who is unmoved, who has his organs under control, is sadi to be Self-absorbed. The yogi treats eally a lump of earth, a stone and gold.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>

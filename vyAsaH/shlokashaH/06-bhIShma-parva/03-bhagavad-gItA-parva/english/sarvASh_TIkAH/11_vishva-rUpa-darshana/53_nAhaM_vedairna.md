@@ -4,8 +4,7 @@ title = "53 नाहं वेदैर्न"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-11.53 Sri Krsna says Not by the Vedas, nor by austerities, nor by gifts,
-nor by sacirifce, can I seen in such a form as You have seen Me.
+11.53 Sri Krsna says Not by the Vedas, nor by austerities, nor by gifts, nor by sacirifce, can I seen in such a form as You have seen Me.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -30,12 +29,7 @@ nor by sacirifce, can I seen in such a form as You have seen Me.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.53 न not; अहम् I; वेदैः by the Vedas; न not; तपसा by austerity; न
-not; दानेन by gift; न not; च and; इज्यया by sacrifice; शक्यः (am)
-possible; एवंविधः like this; द्रष्टुम् to be seen; दृष्टवानसि (thou)
-hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou hast seen so easily cannot be obtained either by the study of the Vedas and the six modes of philosophy; nor by the practice of manifold austerities
-(penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him.
-(Cf.XI.48)
+11.53 न not; अहम् I; वेदैः by the Vedas; न not; तपसा by austerity; न not; दानेन by gift; न not; च and; इज्यया by sacrifice; शक्यः (am) possible; एवंविधः like this; द्रष्टुम् to be seen; दृष्टवानसि (thou) hast seen; माम् Me; यथा as.Commentary This Cosmic Form which thou hast seen so easily cannot be obtained either by the study of the Vedas and the six modes of philosophy; nor by the practice of manifold austerities (penances); nor by charity; nor by sacrifices of various kinds.Arjuna was indeed very fortunate in seeing the Cosmic Form.How can the Lord be seen Listen The heart must be overflowing with true devotion to Him. (Cf.XI.48)
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

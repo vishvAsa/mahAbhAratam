@@ -9,20 +9,17 @@ title = "14 ततः स"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-11.14 Then, filled with wonder, with hairs standing on end, he,
-Dhananjaya, (Arjuna), bowing down with his head to the Lord, said with folded hands:
+11.14 Then, filled with wonder, with hairs standing on end, he, Dhananjaya, (Arjuna), bowing down with his head to the Lord, said with folded hands:
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-11.14 Thereupon Arjuna, dumb with awe, his hair on end, his head bowed,
-his hands clasped in salutation, addressed the Lord thus:
+11.14 Thereupon Arjuna, dumb with awe, his hair on end, his head bowed, his hands clasped in salutation, addressed the Lord thus:
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-11.14. Then, possessed by amazement and with his bodily hair thrilled,
-Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \[to Him\].
+11.14. Then, possessed by amazement and with his bodily hair thrilled, Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \[to Him\].
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -32,9 +29,7 @@ Dhananjaya (Arjuna) with his head bowed to the God and with folded palms spoke \
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-11.14 ततः then; सः he; विस्मयाविष्टः filled with wonder; हृष्टरोमा with hair standing on end; धनञ्जयः Arjuna; प्रणम्य having prostrated; शिरसा
-with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत
-spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
+11.14 ततः then; सः he; विस्मयाविष्टः filled with wonder; हृष्टरोमा with hair standing on end; धनञ्जयः Arjuna; प्रणम्य having prostrated; शिरसा with (his) head; देवम् the God; कृताञ्जलिः with joined palms; अभाषत spoke.Commentary Tatah Then; having seen the Cosmic Form.Arjuna joined his palms in order to do prostration to the Cosmic Form. The great hero had attained true humility which the bowed head and joined palms represented; and which is the essential ingredient of devotion.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

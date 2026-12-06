@@ -33,9 +33,7 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mixed' is sons, cows, food etc., which are combined with some undesirable results. Those who have not renounced, namely, those who are devoid of renunciation of agency, possessiveness and fruits - they meet with threefold conseences after death. The meaning of 'after death'
-(Pretya) may be understood as subseent to the performance of actions.
-But 'to those who have renounced, none whatsoever,' viz., to those who have relinished the sense of agency etc., no such results antagonistic to release accrue.
+The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mixed' is sons, cows, food etc., which are combined with some undesirable results. Those who have not renounced, namely, those who are devoid of renunciation of agency, possessiveness and fruits - they meet with threefold conseences after death. The meaning of 'after death' (Pretya) may be understood as subseent to the performance of actions. But 'to those who have renounced, none whatsoever,' viz., to those who have relinished the sense of agency etc., no such results antagonistic to release accrue.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

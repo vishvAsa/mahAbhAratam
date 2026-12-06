@@ -868,13 +868,13 @@ those elements, he does not get destroyed when they perish. So it is not like th
 
 सः अव्य  
 क्तः अक्षर इति उक्तः - 'ये त्वक्षरमनिर्देश्यमव्य  
-क्तं पर्युपासते ।' (12।3) 'कूटस्थोऽक्षर उच्यते ।।' (15।16) इत्यादिषु;  
+क्तं पर्युपासते ।' (12।3) 'कूटस्थोऽक्षर उच्यते ॥' (15।16) इत्यादिषु;  
 तं वेदविदः परमां गतिम् आहुः – In both these pramanas shows here the word अक्षर is about Jiva. It is  
 further made clear as उत्तम: पुरुषस्त्वन्य: by differentiating Paramatman from baddhas and muktas.  
 Because of that even in this chapter, the word अक्षर in अक्षरं ब्रह्मपरमम् and अव्य  
 क्तोऽक्षर इत्युक्त: is  
 taken to mean परिशुद्धजीव only.  
-अयम् एव 'यः प्रयाति त्यजन् देहं स याति परमां गतिम् ।। (8-13)' इत्यत्र परमगतिशब्दनिर्दिष्टः अक्षरः । प्रकृति संसर्ग  
+अयम् एव 'यः प्रयाति त्यजन् देहं स याति परमां गतिम् ॥ (8-13)' इत्यत्र परमगतिशब्दनिर्दिष्टः अक्षरः । प्रकृति संसर्ग  
 वियुक्त स्वरूपेण अवस्थित आत्मा इत्यर्थः – Jivatma is told as परमगति meaning he is eligible to be called  
 
 as superior goal.

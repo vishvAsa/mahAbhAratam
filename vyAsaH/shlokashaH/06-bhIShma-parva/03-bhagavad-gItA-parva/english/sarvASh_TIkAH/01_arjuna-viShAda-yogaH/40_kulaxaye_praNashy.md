@@ -9,8 +9,7 @@ title = "40 कुलक्षये प्रणश्यन्ति"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.40 From the ruin of the family are totally destroyed the traditional rites and duties of the family. When rites and duties are destroyed,
-vice overpowers the entire family also.
+1.40 From the ruin of the family are totally destroyed the traditional rites and duties of the family. When rites and duties are destroyed, vice overpowers the entire family also.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -20,22 +19,17 @@ vice overpowers the entire family also.
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.40. When a family ruins, the etnernal duties of the family perish;
-when the duties perish, impiety inevitably dominates the entire family.
+1.40. When a family ruins, the etnernal duties of the family perish; when the duties perish, impiety inevitably dominates the entire family.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.40. In the destruction of a family, the immemorial religious rites of that family perish; on the destruction of spirituality, impiety, indeed,
-overcomes the whole family.
+1.40. In the destruction of a family, the immemorial religious rites of that family perish; on the destruction of spirituality, impiety, indeed, overcomes the whole family.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.40 कुलक्षये in the destruction of a family; प्रणश्यन्ति perish;
-कुलधर्माः family religious rites; सनातनाः immemorial; धर्मे
-spirituality; नष्टे being destroyed; कुलम् कृत्स्नम् the whole family;
-अधर्मः impiety; अभिभवति overcomes; उत indeed.  
+1.40 कुलक्षये in the destruction of a family; प्रणश्यन्ति perish; कुलधर्माः family religious rites; सनातनाः immemorial; धर्मे spirituality; नष्टे being destroyed; कुलम् कृत्स्नम् the whole family; अधर्मः impiety; अभिभवति overcomes; उत indeed.  
   
 Commentary Dharma -- the duties and ceremonies practised by the family in accordance with the injunctions of the scriptures.
 </details>

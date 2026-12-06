@@ -60,8 +60,7 @@ Between the two kinds of actions, the one with eanimity and the other with attac
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Thus when an act is being done, take refuge in Buddhi
-(evenness of mind).
+Thus when an act is being done, take refuge in Buddhi (evenness of mind).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

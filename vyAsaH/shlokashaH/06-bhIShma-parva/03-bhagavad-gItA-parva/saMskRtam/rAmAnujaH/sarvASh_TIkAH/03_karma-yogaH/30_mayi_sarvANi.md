@@ -499,11 +499,11 @@ Gist: Offer all the actions, their fruits and ownership to the ME, the Lord who 
 
 ' (' (
 
-' (तैतैतैतै0  
+' (तै॰  
 
 0
 
-0 आ0 3  
+0 आ॰ 3  
 
 0 3
 
@@ -534,7 +534,7 @@ Gist: Offer all the actions, their fruits and ownership to the ME, the Lord who 
 
 ' (' (
 
-' (बृबृबृबृ0 5  
+' (बृ॰ 5  
 
 0 5
 
@@ -576,7 +576,7 @@ Page 77 of 110
 
 [[P78]] (मनु  
 मनु  
-मनु0 12  
+मनु॰ 12  
 
 0 12
 
@@ -808,13 +808,13 @@ Page 77 of 110
 
 ' (' (
 
-' (म0  
+' (म॰  
 
 0
 
 0 ना  
 ना  
-ना0 3  
+ना॰ 3  
 
 0 3
 
@@ -831,7 +831,7 @@ Page 77 of 110
 
 ' (श्वेता  
 श्वेता  
-श्वेता0 6  
+श्वेता॰ 6  
 
 0 6
 
@@ -864,9 +864,9 @@ Page 77 of 110
 समास:. So it is split as आत्मनि यत् चेत: तत् अध्यात्मचेत:, आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थ:. The  
 meaning of word चेत: is explained as ज्ञानगोचरत्व which is तत्वानुसन्धानरूप and is established in  
 hundreds of Shruti vakyas – श्रुतिशतसिद्धेन. That is explained in Bhashya as आत्मस्वरूपविषयेण.  
-'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा...अन्तः प्रविष्टं कर्तारमेतम्' (तै0 आ0 3।11) 'य आत्मनि तिष्ठन्न  
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा...अन्तः प्रविष्टं कर्तारमेतम्' (तै॰ आ॰ 3।11) 'य आत्मनि तिष्ठन्न  
 ात्मनोऽन्तरो  
-यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (बृ0 5।7 मा0 दि0) इत्येवमाद्याः  
+यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (बृ॰ 5।7 मा॰ दि॰) इत्येवमाद्याः  
 श्रुतयः परमपुरुषप्रवर्त्यं तच्छरीरभूतम् एनम् आत्मानं परमपुरुषं च प्रवर्तयितारम् आचक्षते - The pramanas for  
 telling that it is established in hundreds of Shrutis is also given as अन्त: प्रविष्ट: etc. By the aspects  
 of अन्त:प्रविष्टत्व and शासितृत्व it is established that it is different from what is done by गगन and नृप  
@@ -882,10 +882,10 @@ That is told in Bhashya as प्रेरयितारम् – promoter or 
 Page 78 of 110
 
 [[P79]] स्मृतयश्च  
-'प्रशासितारं सर्वेषाम्' (मनु0 12।122) इत्याद्याः - The meanings of the Shruti vakys shown as  
+'प्रशासितारं सर्वेषाम्' (मनु॰ 12।122) इत्याद्याः - The meanings of the Shruti vakys shown as  
 example are further justified using words of Manu and others found in the स्मृतिs.  
 'सर्वस्य चाहं हृदि सन्निविष्टः' (गीता 15।15) 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि  
-मायया ।।' (गीता 18।61) इति वक्ष्यते – Even in this Shastra, the aspect of repetition (अभ्यास) which is a  
+मायया ॥' (गीता 18।61) इति वक्ष्यते – Even in this Shastra, the aspect of repetition (अभ्यास) which is a  
 mark of the subject matter (तात्पर्यलिङ्ग) of a shastra is using the aspects of सर्वान्तरात्मत्व, नियन्तृत्व  
 through अन्त:प्रवेश etc. Here सर्वस्य चाहम् and ईश्वर: सर्वभूतानाम् etc show that Parthasarathy, Krishna  
 who is addressed as मयि, अहम् etc and ईश्वर: also are all pertaining to One only.  
@@ -943,8 +943,8 @@ aspects of शास्त्रवश्यत्व, तत्फलभोक�
 इति अनुसन्धाय कर्मसु ममतारहितः प्राचीनेन अनादिकालप्रवृत्तानन्तपापसञ्चयेन 'कथम् अहं भविष्यामि' इत्येवं  
 भूतान्तर्ज्वरविनिर्मुक्तः 'परमपुरुष एव कर्मभिः आराधितो बन्धात् मोचयिष्यति' इति सुखेन कर्मयोगम् एवकुरुष्व इत्यर्थः –  
 The significance of विगतज्वर: which is told in this prakarana is explained here. -  
-'तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् ।' (श्वेता3।7) 'पति विश्वस्य' (म0 ना0 3।1) 'पति पतीनाम्'  
-(श्वेता0 6।7) इत्यादिश्रुतिसिद्धं हि सर्वेश्वरत्वं सर्वशेषित्वं च । ईश्वरत्वं नियन्तृत्वम्, शेषित्वम् पतित्वम् – The नियन्तृत्व  
+'तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम् ।' (श्वेता3।7) 'पति विश्वस्य' (म॰ ना॰ 3।1) 'पति पतीनाम्'  
+(श्वेता॰ 6।7) इत्यादिश्रुतिसिद्धं हि सर्वेश्वरत्वं सर्वशेषित्वं च । ईश्वरत्वं नियन्तृत्वम्, शेषित्वम् पतित्वम् – The नियन्तृत्व  
 
 Page 80 of 110
 

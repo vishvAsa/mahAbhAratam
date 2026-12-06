@@ -4,8 +4,7 @@ title = "36 सुखन् त्विदानीम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.36 Now hear from Me, O Arjuna, the threefold division of pleasure…
-that in which a man rejoices by long practice and in which he comes to the end of pain;
+18.36 Now hear from Me, O Arjuna, the threefold division of pleasure… that in which a man rejoices by long practice and in which he comes to the end of pain;
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -30,9 +29,7 @@ that in which a man rejoices by long practice and in which he comes to the end o
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.36 सुखम् pleasure; तु indeed; इदानीम् now; त्रिविधम् threefold;
-श्रृणु hear; मे of Me; भरतर्षभ O lord of the Bharatas; अभ्यासात् from practice; रमते rejoices; यत्र in which; दुःखान्तम् the end of pain; च
-and; निगच्छति (he) attains to.Commentary A little of this pleasure experienced by the Self must result in the cessation of pain. This pleasure is threefold in its nature and I will describe its aspects in turn; O Arjuna. (Cf.VI.20;30).
+18.36 सुखम् pleasure; तु indeed; इदानीम् now; त्रिविधम् threefold; श्रृणु hear; मे of Me; भरतर्षभ O lord of the Bharatas; अभ्यासात् from practice; रमते rejoices; यत्र in which; दुःखान्तम् the end of pain; च and; निगच्छति (he) attains to.Commentary A little of this pleasure experienced by the Self must result in the cessation of pain. This pleasure is threefold in its nature and I will describe its aspects in turn; O Arjuna. (Cf.VI.20;30).
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

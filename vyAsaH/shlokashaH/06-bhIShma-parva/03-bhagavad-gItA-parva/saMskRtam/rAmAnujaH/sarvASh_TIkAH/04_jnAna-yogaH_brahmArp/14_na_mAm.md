@@ -391,11 +391,11 @@ they are only interested and there is no interest for me.
 
 ' (' (
 
-' (ब्रब्रब्रब्र0  
+' (ब्र॰  
 
 0
 
-0 सूसूसूसू0 2  
+0 सू॰ 2  
 
 0 2
 
@@ -420,9 +420,9 @@ they are only interested and there is no interest for me.
 प्रधानकारणीभूता  
 प्रधानकारणीभूता यतो  
 यतो  
-यतो वैवैवैवै सृज्यशक्तयः।।निमित्तमात्रं  
-सृज्यशक्तयः।।निमित्तमात्रं  
-सृज्यशक्तयः।।निमित्तमात्रं मुक्त्वेदं  
+यतो वैवैवैवै सृज्यशक्तयः॥निमित्तमात्रं  
+सृज्यशक्तयः॥निमित्तमात्रं  
+सृज्यशक्तयः॥निमित्तमात्रं मुक्त्वेदं  
 मुक्त्वेदं  
 मुक्त्वेदं नान्यत्किञ्चिदपेक्षते  
 नान्यत्किञ्चिदपेक्षते  
@@ -444,11 +444,11 @@ they are only interested and there is no interest for me.
 
 ' (वि  
 वि  
-वि0  
+वि॰  
 
 0
 
-0 पुपुपुपु0 1  
+0 पु॰ 1  
 
 0 1
 
@@ -531,11 +531,11 @@ they are only interested and there is no interest for me.
 
 ' (' (
 
-' (ब्रब्रब्रब्र0  
+' (ब्र॰  
 
 0
 
-0 सूसूसूसू0 2  
+0 सू॰ 2  
 
 0 2
 
@@ -564,8 +564,8 @@ Sutrakara – ‘for Ishvara there is no bias or cruelty in creation because the
 प्रधानकारणीभूता  
 प्रधानकारणीभूता यतो  
 तो  
-तो वैवैवैवै सृज्यशक्तयः।।निमित्तमात्रं  
-सृज्यशक्तयः।।निमित्तमात्रं  
+तो वैवैवैवै सृज्यशक्तयः॥निमित्तमात्रं  
+सृज्यशक्तयः॥निमित्तमात्रं  
 मुक्त्वेदं  
 मुक्त्वेदं नान्यत्किञ्चिदपेक्षते  
 नान्यत्किञ्चिदपेक्षते  
@@ -585,11 +585,11 @@ Sutrakara – ‘for Ishvara there is no bias or cruelty in creation because the
 
 ' (वि  
 वि  
-वि0  
+वि॰  
 
 0
 
-0 पुपुपुपु0 1  
+0 पु॰ 1  
 
 0 1
 
@@ -762,12 +762,12 @@ karmaphalas of the individual selves. So all these are summarized in the sloka a
 
 Page 47 of 105
 
-[[P48]] तथाऽह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र0 सू0 2।1।34) इति – Bhashyakarar here cites the sutra of  
+[[P48]] तथाऽह सूत्रकारः - 'वैषम्यनैर्घृण्ये न सापेक्षत्वात्' (ब्र॰ सू॰ 2।1।34) इति – Bhashyakarar here cites the sutra of  
 
 Krishnadvaipayana or vyasa who is the author of Brahma Sutras as well as Gitopanishat in Mahabharata. The sutra states that Bhagavan does not have the defects of the nature of bias or cruelty in creation as creation is according to the karmas of individual selves.
 
 तथा च भगवान् पराशरः - 'निमित्तमात्रमेवासौ सृज्यानां सर्गकर्मणि । प्रधानकारणीभूता यतो वै सृज्यशक्तयः। निमित्तमात्रं  
-मुक्त्वेदं नान्यत्किञ्चिदपेक्षते । नीयते तपतां श्रेष्ठ स्वशक्त्या वस्तु वस्तुताम् ।।' (वि0 पु0 1।4।51-52) इति – Next  
+मुक्त्वेदं नान्यत्किञ्चिदपेक्षते । नीयते तपतां श्रेष्ठ स्वशक्त्या वस्तु वस्तुताम् ॥' (वि॰ पु॰ 1।4।51-52) इति – Next  
 Bhashyakarar cites the pramana of Vyasa’s father, Sri Parashara who had देवतापारमार्थ्यज्ञान and  
 
 also explains it in detail.

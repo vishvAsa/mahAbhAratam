@@ -38,8 +38,7 @@ title = "31 क्षिप्रम् भवति"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It is this kind of worship which was alluded to by the term. Dharma at the commencement of this chapter thus:
-'Asraddhadanah purusa dharmasy'asya' etc., (9.3).
+It is this kind of worship which was alluded to by the term. Dharma at the commencement of this chapter thus: 'Asraddhadanah purusa dharmasy'asya' etc., (9.3).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

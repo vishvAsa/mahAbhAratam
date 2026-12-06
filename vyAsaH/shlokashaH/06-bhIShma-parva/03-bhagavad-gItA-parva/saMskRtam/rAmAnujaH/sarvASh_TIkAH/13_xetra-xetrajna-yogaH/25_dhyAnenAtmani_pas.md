@@ -20,8 +20,7 @@ title = "25 ध्यानेनात्मनि पश्यन्ति"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The different type of Yogis are described herein: (1) Some with perfect Yoga perceive the self (Atmanam) in the body with the mind
-(Atmana) by meditation.
+The different type of Yogis are described herein: (1) Some with perfect Yoga perceive the self (Atmanam) in the body with the mind (Atmana) by meditation.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -37,8 +36,7 @@ The different type of Yogis are described herein: (1) Some with perfect Yoga per
 
 <details><summary>आदिदेवानन्दः</summary>
 
-(2) Others with imperfect Yoga see the self,
-with mind rendered fit for Yoga, by Sankhya Yoga, namely, Jnana Yoga,
+(2) Others with imperfect Yoga see the self, with mind rendered fit for Yoga, by Sankhya Yoga, namely, Jnana Yoga,
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

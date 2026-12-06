@@ -70,9 +70,7 @@ What is called 'Self' is in every way the supporter, controller and the principa
 
 <details><summary>आदिदेवानन्दः</summary>
 
-It is further declared: 'And I am seated in the hearts of all; from Me are memory, knowledge and their removal'
-(15.15), and 'The Lord dwells, O Arjuna in the heart of every being causing them to spin round and round by His power, as if set on a wheel'
-(18.61).
+It is further declared: 'And I am seated in the hearts of all; from Me are memory, knowledge and their removal' (15.15), and 'The Lord dwells, O Arjuna in the heart of every being causing them to spin round and round by His power, as if set on a wheel' (18.61).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -126,8 +124,7 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 
 <details><summary>आदिदेवानन्दः</summary>
 
-The Srutis also declare: 'He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Inner Controller,
-immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the self, whom the self does not know, whose body the self is, and who controls the self from within, He is your Inner Controller and Immortal Self' (Sata. Br., 14.5.30).
+The Srutis also declare: 'He who, dwelling in all beings, is within all beings, whom all beings do not know, whose body all beings are, who controls all beings from within, is your Inner Controller, immortal Self (Br. U., 3.7.15); and 'He who, dwelling in the self is within the self, whom the self does not know, whose body the self is, and who controls the self from within, He is your Inner Controller and Immortal Self' (Sata. Br., 14.5.30).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -182,9 +179,7 @@ Thus, having explained that the Lord's immanence in all beings, which are His ma
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as
-'grammatical co-ordination.' It is a context in which a number of words,
-usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as 'grammatical co-ordination.' It is a context in which a number of words, usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
 </details>
 </details>
 </details>

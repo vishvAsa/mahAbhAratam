@@ -9,8 +9,7 @@ title = "30 प्रह्लादश्चास्मि"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-10.30 Among demons I am Prahlada, and I am Time among reckoners of time.
-And among animals I am the loin, and among birds I am Garuda.
+10.30 Among demons I am Prahlada, and I am Time among reckoners of time. And among animals I am the loin, and among birds I am Garuda.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -30,10 +29,7 @@ And among animals I am the loin, and among birds I am Garuda.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-10.30 प्रह्लादः Prahlada; च and; अस्मि (I) am; दैत्यानाम् among demons;
-कालः time; कलयताम् among reckoners; अहम् I; मृगाणाम् among beasts; च
-and; मृगेन्द्रः lion; अहम् I; वैनतेयः son of Vinata (Garuda); च and;
-पक्षिणाम् among birds.Commentary Prahlada; though he was the son of a demon (Hiranyakasipu); was a great devotee of the Lord.
+10.30 प्रह्लादः Prahlada; च and; अस्मि (I) am; दैत्यानाम् among demons; कालः time; कलयताम् among reckoners; अहम् I; मृगाणाम् among beasts; च and; मृगेन्द्रः lion; अहम् I; वैनतेयः son of Vinata (Garuda); च and; पक्षिणाम् among birds.Commentary Prahlada; though he was the son of a demon (Hiranyakasipu); was a great devotee of the Lord.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

@@ -4,8 +4,7 @@ title = "02 न मे"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-10.2 Neither the host of the gods nor the great seers know My power.
-Indeed, I am the only source of the gods and of the great seers.
+10.2 Neither the host of the gods nor the great seers know My power. Indeed, I am the only source of the gods and of the great seers.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -20,14 +19,12 @@ Indeed, I am the only source of the gods and of the great seers.
 
 <details><summary>शङ्करनारायणः</summary>
 
-10.2. Neither the hosts of gods, nor the great seers know My origin.
-For, I am the first, in every respect, among the gods and great seers.
+10.2. Neither the hosts of gods, nor the great seers know My origin. For, I am the first, in every respect, among the gods and great seers.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-10.2 Neither the hosts of the gods nor the great sages know My origin;
-for in every way I am the source of all the gods and the great sages.
+10.2 Neither the hosts of the gods nor the great sages know My origin; for in every way I am the source of all the gods and the great sages.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>

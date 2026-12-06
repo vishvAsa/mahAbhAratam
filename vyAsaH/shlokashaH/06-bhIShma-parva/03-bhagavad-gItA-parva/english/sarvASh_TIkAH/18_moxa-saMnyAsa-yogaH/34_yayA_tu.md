@@ -4,8 +4,7 @@ title = "34 यया तु"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-18.34 That Dhrti, O Arjuna, by which one, who is desirous of fruits,
-longs for them with intense attachment, and holds fast to duty, desire and wealth - that Dhrti is Rajasika.
+18.34 That Dhrti, O Arjuna, by which one, who is desirous of fruits, longs for them with intense attachment, and holds fast to duty, desire and wealth - that Dhrti is Rajasika.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -15,14 +14,12 @@ longs for them with intense attachment, and holds fast to duty, desire and wealt
 
 <details><summary>पुरोहितस्वामी</summary>
 
-18.34 The conviction which always holds fast to rituals, to self-interest and wealth, for the sake of what they may bring forth -
-that comes from Passion.
+18.34 The conviction which always holds fast to rituals, to self-interest and wealth, for the sake of what they may bring forth - that comes from Passion.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-18.34. O Arjuna ! The content by which one restrains one's bounden duty,
-pleasure and wealth, and conseently desiring the fruits \[of action\]-that content is of the Rajas (Strand), O son of Prtha !
+18.34. O Arjuna ! The content by which one restrains one's bounden duty, pleasure and wealth, and conseently desiring the fruits \[of action\]-that content is of the Rajas (Strand), O son of Prtha !
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -32,9 +29,7 @@ pleasure and wealth, and conseently desiring the fruits \[of action\]-that conte
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-18.34 यया (by) which; तु but; धर्मकामार्थान् Dharma (duty); desire and wealth; धृत्या by firmness; धारयते holds; अर्जुन O Arjuna; प्रसङ्गेन on account of attachment; फलाकाङ्क्षी desirous of the fruit of action;
-धृतिः firmness; सा that; पार्थ O Arjuna; राजसी Rajasic
-(passionate).Commentary The man of Rajasic firmness imagines that he will achieve the threefold aim of life and clings to it passionately. He is desirous of getting the rewards of his actions. He endeavours to attain Dharma; wealth and pleasure. The firmness of such a person is Rajasic or passionate.Now listen; O Arjuna; to the third kind of firmness -- the Tamasic type.
+18.34 यया (by) which; तु but; धर्मकामार्थान् Dharma (duty); desire and wealth; धृत्या by firmness; धारयते holds; अर्जुन O Arjuna; प्रसङ्गेन on account of attachment; फलाकाङ्क्षी desirous of the fruit of action; धृतिः firmness; सा that; पार्थ O Arjuna; राजसी Rajasic (passionate).Commentary The man of Rajasic firmness imagines that he will achieve the threefold aim of life and clings to it passionately. He is desirous of getting the rewards of his actions. He endeavours to attain Dharma; wealth and pleasure. The firmness of such a person is Rajasic or passionate.Now listen; O Arjuna; to the third kind of firmness -- the Tamasic type.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

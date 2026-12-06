@@ -14,8 +14,7 @@ title = "11 अयनेषु च"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.11 Therefore in the rank and file, let stand firm in their posts,
-according to battalions; and all you generals about Bheeshma.
+1.11 Therefore in the rank and file, let stand firm in their posts, according to battalions; and all you generals about Bheeshma.
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -30,9 +29,7 @@ according to battalions; and all you generals about Bheeshma.
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.11 अयनेषु in the arrays (of the army); च and; सर्वेषु in all; यथाभागम्
-according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव
-alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.No Commentary.
+1.11 अयनेषु in the arrays (of the army); च and; सर्वेषु in all; यथाभागम् according to division; अवस्थिताः being stationed; भीष्मम् Bhishma; एव alone; अभिरक्षन्तु protect; भवन्तः ye; सर्वे all; एव even; हि indeed.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

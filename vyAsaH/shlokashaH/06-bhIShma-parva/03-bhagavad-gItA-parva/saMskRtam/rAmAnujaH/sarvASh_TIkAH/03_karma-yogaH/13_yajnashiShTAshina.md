@@ -507,7 +507,7 @@ The offering made in Agni according to the Shastras reaches the Sun. From that S
 
 ' (' (
 
-' (मुमुमुमु0  
+' (मु॰  
 
 0
 
@@ -792,7 +792,7 @@ Though from wordly point of view, it is not possible to show that everything is 
 beings live on food and food is obtained from rains which are the effect of clouds.
 
 यज्ञात् पर्जन्य इति च शास्त्रेण अवगम्यते - 'अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते । आदित्याज्जायतेवृष्टिर्वृष्टेरन्नं ततः  
-प्रजाः ।।' (ब्र. पु.29-4, मनु) इत्यादिना – But the clouds which give rains are formed from sacrifices is  
+प्रजाः ॥' (ब्र. पु.29-4, मनु) इत्यादिना – But the clouds which give rains are formed from sacrifices is  
 
 know only from shastras. The offering made in Agni reaches Aditya (Sun) properly. From Sun, rains are caused and from that food and from food people – as told in manu smruti. The fact of food being grown from rains and from food people are living is also well known and hence not specifically mentioned in Bhashya.
 
@@ -826,7 +826,7 @@ may mean in the primary sense Paramatman, here according to context it should be
 
 having a body and the word अक्षर indicates the Individual Self, the body which is the effect of  
 matter is the meaning of the word ब्रह्म here.  
-'तस्मादेतद् ब्रह्म नाम रूपमन्नं च जायते' (मु0 1।1।9) इति हि ब्रह्मशब्देन प्रकृतिः निर्दिष्टा – Since the word Brahma  
+'तस्मादेतद् ब्रह्म नाम रूपमन्नं च जायते' (मु॰ 1।1।9) इति हि ब्रह्मशब्देन प्रकृतिः निर्दिष्टा – Since the word Brahma  
 is given the meaning of body which is the effect of matter (प्रकृति), it would be a dravya – object.  
 So the relevant pramana is selected here. The meaning of this shruti vakya is that this ब्रह्म  
 called प्रधान or matter is transformed as an effect (कार्य) as the object of enjoyment for Individual  

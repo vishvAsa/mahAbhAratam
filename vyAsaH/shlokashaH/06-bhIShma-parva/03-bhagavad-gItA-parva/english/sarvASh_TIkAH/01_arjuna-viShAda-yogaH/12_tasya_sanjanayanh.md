@@ -4,8 +4,7 @@ title = "12 तस्य सञ्जनयन्हर्षम्"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-1.12 Then the valiant grandsire Bhisma, seniormost of the Kuru clan,
-roaring like a lion, blew his conch with a view to cheer up Duryodhana.
+1.12 Then the valiant grandsire Bhisma, seniormost of the Kuru clan, roaring like a lion, blew his conch with a view to cheer up Duryodhana.
 </details>
 
 <details><summary>गम्भीरानन्दः</summary>
@@ -20,8 +19,7 @@ roaring like a lion, blew his conch with a view to cheer up Duryodhana.
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.12. Generating joy in him, the powerful paternal grandfather (Bhisma),
-the seniormost among the Kurus, roared highly a lion-roar and blew his conchshell.
+1.12. Generating joy in him, the powerful paternal grandfather (Bhisma), the seniormost among the Kurus, roared highly a lion-roar and blew his conchshell.
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,9 +29,7 @@ the seniormost among the Kurus, roared highly a lion-roar and blew his conchshel
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.12 तस्य his (Duryodhanas); संजयन् causing; हर्षम् joy; कुरुवृद्धः
-oldest of the Kurus; पितामहः grandfather; सिंहनादम् lions roar; विनद्य
-having sounded; उच्चैः loudly; शङ्खम् conch; दध्मौ blew; प्रतापवान् the glorious.No Commentary.
+1.12 तस्य his (Duryodhanas); संजयन् causing; हर्षम् joy; कुरुवृद्धः oldest of the Kurus; पितामहः grandfather; सिंहनादम् lions roar; विनद्य having sounded; उच्चैः loudly; शङ्खम् conch; दध्मौ blew; प्रतापवान् the glorious.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

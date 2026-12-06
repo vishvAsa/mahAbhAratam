@@ -758,7 +758,7 @@ Dhṛitarāshṭra asked:—"O Sañjaya! what did my people and the Pāṇḍav�
 धृतराष्ट्र उवाच  
 धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।  
 मामकाः पाण्डवाश्चै  
-व किमकुर्वत सञ्जय ।। 1 ॥  
+व किमकुर्वत सञ्जय ॥ 1 ॥  
 
 O Sanjaya (Sanjaya), in the place of dharma (dharma kshetre) called Kurukshetra (kurukshetre), those who have congregated (samavetaah) with the intention of waging a war (yuyutsavah), my people (maamakaah) and the Paandavaas (paandavaah) - what did they do (kim akurvata)?
 
@@ -767,51 +767,51 @@ Page 2 of 26
 [[P3]] सञ्जय उवाच  
 दृष्ट्वा तु पाण्डवानीकं व्यू  
 ढं दुर्योधनस्तदा ।  
-आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ।। 2 ॥  
+आचार्यमुपसङ्गम्य राजा वचनमब्रवीत् ॥ 2 ॥  
 
 Sanjaya said: Then (Tadaa), King Duryodhana (raajaa duryodhanah), having seen (drushtvaa tu) the formation (vyoodham) of the Paandava army in the form of a vyooha (paandavaaneekam), having approached (upasangamya) Aachaarya Drona (aachaaryam), said so (vachanam abraveet)
 
 पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् । व्यू  
-ढां द्रुपदपुत्रेण तव शिष्येण धीमता ।। 3 ॥  
+ढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥ 3 ॥  
 
 (Duryodhana said:) O Aachaarya (Aachaarya), see (pashya) this mighty army (etaam mahateem chamoom) of the Paandavaas (paandu putraanaam), which is arranged (vyoodhaam) by Drishtadyumna, the son of Drupada (drupada putrena), who is your disciple (tava shishyena), who is very intelligent (dheemataa).
 
 अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।  
 युयुधानो विराटश्च  
 द्रुपदश्च  
-महारथः ।। 4 ॥  
+महारथः ॥ 4 ॥  
 धृष्टकेतुश्चे  
 कितानः काशिराजश्च  
 वीर्यवान् ।  
 पुरुजित्कुन्तिभोजश्च  
 शैब्यश्च  
-नरपुङ्गवः ।। 5 ॥  
+नरपुङ्गवः ॥ 5 ॥  
 युधामन्युश्च  
 विक्रान्त उत्तमौजाश्च  
 वीर्यवान् ।  
 सौभद्रो द्रौपदेयाश्च  
-सर्व एव महारथाः ।। 6 ॥  
+सर्व एव महारथाः ॥ 6 ॥  
 
 In this army (Atra), the great warriors (shooraah), who have held large bows (maheshvaasaah), equivalent to Bheema and Arjuna (bheema arjuna samaah) in the art of waging war (yudhi) - Yuyudhaana (Saatyaki) (yuyudhaanah), King Viraata (viraatah cha), Mahaaratha Drupada (drupadah cha mahaarathah), Drushtaketu (drushtaketuh), Chekitaana (chekitaanah), the Page 3 of 26 [[P4]] valiant Kaashi raaja (kaashi raajah cha veeryavaan), Purujit (purujit), Kuntibhoja (kunti bhojah cha), the superior among men Shaibya (shaibyah cha narapungavah), the valiant Yudhaamanyu (yudhaamanyuh cha vikraantah), the valiant Uttamoujas (uttamoujas cha veeryavaan), the son of Subhadra - Abhimanyu (soubhadrah), the sons of Draupadi (droupadeyaah), are all there. They are all (sarva eva) mahaarathaas (mahaarathaah).
 
 अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।  
-नायका मम सैन्यस्य सञ्ज्ञार्थं तान् ब्रवीमि ते ।। 7 ॥  
+नायका मम सैन्यस्य सञ्ज्ञार्थं तान् ब्रवीमि ते ॥ 7 ॥  
 भवान्भीष्मश्च  
 कर्णश्च कृपश्च  
 समितिञ्जयः ।  
-अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ।। 8 ॥  
+अश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥ 8 ॥  
 अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।  
-नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ।। 9 ॥  
+नानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥ 9 ॥  
 
 O superior one among Brahmins (Dvijottama), know about (taan nibodha) the special ones (vishishtaah ye) and leaders (naayakaah) among our army (asmaakam tu sainyasya). I will tell you for your knowing (Te sanjnyaartham braveemi). You (Bhavaan), Bheeshma (bheeshmah), Karna (karnah cha), the victorious Krupa (krupah cha samitinjayah), Ashwatthaama (ashwatthaama), Vikarna (vikarnah cha), and Somadatti (tathaa eva somadattih), and similarly, his son Bhoorishravas. And then (anye cha), many more valiant warriors (bahavah shooraah), who are willing to lay down their lives (tyakta jeevitaah) for my sake (mat arthe). They hold different types of weapons (naanaa shastra praharanaah), and all of them (sarve) are proficient in war (yuddha vishaaradaah).
 
 अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।  
-पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ।। 10 ॥  
+पर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥ 10 ॥  
 
 Page 4 of 26 [[P5]] Therefore (Tat), our army (asmaakam balam), which is protected by Bheeshma (bheeshma abhirakshitam) is not enough to defeat the enemy (aparyaaptam). That army of the Paandavaas (eteshaam idam tu balam), which is protected by Bheema (bheema abhirakshitam) is enough to win the war (paryaaptam).
 
 अयनेषु च सर्वेषु यथाभागमवस्थिताः ।  
-भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ।। 11 ॥  
+भीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥ 11 ॥  
 
 All of you (bhavantah sarva eva), in all the paths taken by the armies (sarveshu ayaneshu cha), being divided into subdivisions as originally done (yathaa bhaagam avasthitaah)
 

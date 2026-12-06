@@ -158,7 +158,7 @@ apavarga (moksha) was told. Now the usage of words, tat and sat, in moksha saadh
 क्रियन्ते  
 क्रियन्ते मोक्षकाङ्क्षिभिः  
 मोक्षकाङ्क्षिभिः  
-मोक्षकाङ्क्षिभिः ।। 25 ॥  
+मोक्षकाङ्क्षिभिः ॥ 25 ॥  
 मोक्षकांक्षिभि: By those desiring moksha यज्ञ तप: क्रिया: the kriyas in the form of Yajna and Tapas  
 विविधा: दान क्रियाश्च  
 and different types of kriyas of the form of daana, फलम् अनभिसन्धाय are  

@@ -66,8 +66,7 @@ title = "11 देवान्भावयतानेन ते"
 
 <details><summary>आदिदेवानन्दः</summary>
 
-For Sri Krsna will say later on:
-'For I am the only enjoyer and the only Lord of Sacrifices' (9.24).
+For Sri Krsna will say later on: 'For I am the only enjoyer and the only Lord of Sacrifices' (9.24).
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

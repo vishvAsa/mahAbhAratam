@@ -14,14 +14,12 @@ title = "08 भवान्भीष्मश्च कर्णश्च"
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.8 You come first; then Bheeshma, Karna, Kripa, great soldiers;
-Ashwaththama, Vikarna and the son of Somadhatta;
+1.8 You come first; then Bheeshma, Karna, Kripa, great soldiers; Ashwaththama, Vikarna and the son of Somadhatta;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
 
-1.8. Your goodself, and Bhisma, and Karna, krpa, Salya, Jayadratha,
-Asvatthaman, and Vikarna, and Somadatta's son, the valourous;
+1.8. Your goodself, and Bhisma, and Karna, krpa, Salya, Jayadratha, Asvatthaman, and Vikarna, and Somadatta's son, the valourous;
 </details>
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
@@ -31,8 +29,7 @@ Asvatthaman, and Vikarna, and Somadatta's son, the valourous;
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः
-Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.No Commentary.
+1.8 भवान् yourself; भीष्मः Bhishma; च and; कर्णः Karna; च and; कृपः Kripa; च and; समितिञ्जयः victorious in war; अश्वत्थामा Asvatthama; the son of Dronacharya; विकर्णः Vikarna; च and; सौमदत्तिः the son of Somadatta; तथा thus; एव even; च and.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>

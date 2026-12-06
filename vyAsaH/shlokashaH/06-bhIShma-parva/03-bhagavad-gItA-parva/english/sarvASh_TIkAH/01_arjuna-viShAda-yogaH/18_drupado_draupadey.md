@@ -9,8 +9,7 @@ title = "18 द्रुपदो द्रौपदेयाश्च"
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.18 Drupada and the sons of Draupadi, and the son of Subhadra,
-(Abhimanyu) the mighty-armed all (of them) together, O king, blew their respective conchs.
+1.18 Drupada and the sons of Draupadi, and the son of Subhadra, (Abhimanyu) the mighty-armed all (of them) together, O king, blew their respective conchs.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
@@ -30,10 +29,7 @@ title = "18 द्रुपदो द्रौपदेयाश्च"
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.18 द्रुपदः Drupada; द्रौपदेयाः the sons of Draupadi; च and; सर्वशः
-all; पृथिवीपते O Lord of the earth; सौभद्रः the son of Subhadra
-(Abhimanyu); च and महाबाहुः the mightyarmed; शङ्खान् conches; दध्मुः
-blew; पृथक् पृथक् separately.Commentary This blowing of conches announced the commencement of the battle.
+1.18 द्रुपदः Drupada; द्रौपदेयाः the sons of Draupadi; च and; सर्वशः all; पृथिवीपते O Lord of the earth; सौभद्रः the son of Subhadra (Abhimanyu); च and महाबाहुः the mightyarmed; शङ्खान् conches; दध्मुः blew; पृथक् पृथक् separately.Commentary This blowing of conches announced the commencement of the battle.
 </details>
 
 <details><summary>Telang</summary>

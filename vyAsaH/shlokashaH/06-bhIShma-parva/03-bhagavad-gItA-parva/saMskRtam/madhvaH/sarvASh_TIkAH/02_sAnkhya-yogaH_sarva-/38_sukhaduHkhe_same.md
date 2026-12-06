@@ -9,7 +9,7 @@ title = "38 सुखदुःखे समे"
 
 <details><summary>जयतीर्थः</summary>
 
-॥2.38॥ Sri Jayatirtha did not comment on this sloka৷৷
+॥2.38॥ Sri Jayatirtha did not comment on this sloka.
 </details>
 
 <details><summary>Subba Rau</summary>

@@ -48,8 +48,7 @@ Whatever host of beings has 'power', namely the capacity and means to rule over;
 
 <details><summary>आदिदेवानन्दः</summary>
 
-Power
-(Tejas) is the capacity to overcome opposition. The meaning is, know them as arising from a fraction of My inconceivable power of subduing.
+Power (Tejas) is the capacity to overcome opposition. The meaning is, know them as arising from a fraction of My inconceivable power of subduing.
 </details>
 
 <details><summary>वेङ्कटनाथः</summary>

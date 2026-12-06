@@ -9,15 +9,12 @@ title = "26 तत्रापश्यत्स्थितान्पार�
 
 <details><summary>गम्भीरानन्दः</summary>
 
-1.26 Then Partha (Arjuna) saw, marshalled among both the armies, (his)
-uncles as also grandfathers, teachers, maternal uncles, brothers (and
-(cousins), sons, grandsons, as well as comrades and fathers-in-law and friends.
+1.26 Then Partha (Arjuna) saw, marshalled among both the armies, (his) uncles as also grandfathers, teachers, maternal uncles, brothers (and (cousins), sons, grandsons, as well as comrades and fathers-in-law and friends.
 </details>
 
 <details><summary>पुरोहितस्वामी</summary>
 
-1.26 There Arjuna noticed fathers, grandfathers, uncles, cousins, sons,
-grandsons, teachers, friends;
+1.26 There Arjuna noticed fathers, grandfathers, uncles, cousins, sons, grandsons, teachers, friends;
 </details>
 
 <details><summary>शङ्करनारायणः</summary>
@@ -27,18 +24,14 @@ grandsons, teachers, friends;
 
 <details><summary>शिवानन्दः - अनुवादः</summary>
 
-1.26. Then, Arjuna (son of Pritha) saw there (in the armies) stationed,
-fathers and grandfathers, teachers, maternal uncles, brothers, sons,
-grandsons and friends too.
+1.26. Then, Arjuna (son of Pritha) saw there (in the armies) stationed, fathers and grandfathers, teachers, maternal uncles, brothers, sons, grandsons and friends too.
 </details>
 
 <details><summary>शिवानन्दः - टीका</summary>
 
-1.26 तत्र there; अपश्यत् saw; स्थितान् stationed; पार्थः Partha; पितॄन्
-fathers; अथ also; पितामहान्  
+1.26 तत्र there; अपश्यत् saw; स्थितान् stationed; पार्थः Partha; पितॄन् fathers; अथ also; पितामहान्  
   
-grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन्
-brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.No Commentary.
+grandfathers; आचार्यान् teachers; मातुलान् maternal uncles; भ्रातॄन् brothers; पुत्रान् sons; पौत्रान् grandsons; सखीन् friends; तथा too.No Commentary.
 </details>
 
 <details><summary>Vireswarananda (Śrīdhara)</summary>
