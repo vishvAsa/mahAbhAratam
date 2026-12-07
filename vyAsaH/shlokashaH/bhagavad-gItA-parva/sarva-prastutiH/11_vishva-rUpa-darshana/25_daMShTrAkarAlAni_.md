@@ -133,6 +133,11 @@ O Abode of all the worlds, O Lord of all the Devas, namely, O Overlord of even g
 किम् अर्जुने भगवतः क्रोधः, येन प्रसादः प्रार्थ्यते इत्यत्र प्रसाद-फलम् आह -- **यथाहम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तऩ् तिरुमेऩियिल् उलगॆल्लाम् काट्टुम् पिराऩ् पयङ्गरमाऩ प्रळय नॆरुप्पुप् पोऩ्ऱ पल वाय्गळैयुम् काण्बित्त पोदु अञ्जिऩाऩ् अर्जूऩऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 जगतां निवास, देवेश - ब्रह्मादीनाम्ब्र ह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर मां प्रति प्रसन्नो भव – O Lord who is the abode to all the worlds, O Lord of Devas – means Supreme Lord of even चतुर्मुखब्रह्म and others who are Rulers, be gracious unto me.
@@ -180,6 +185,11 @@ Arjuna sees the Lord's from touching the Heavens, which connotes that it is at t
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्वाऱु अवऩ् काण्बित्तदु, मेले तुर्योदनादिगळाऩ पगैवर्गळैयुम् पडैगळैयुम् ताऩ् अऴित्तु वरुवदै इवऩ् काणुम्बडियाक्क मुऩ् वन्दे। आगैयाल् अव्वाऱु काट्टक् कण्डु वियन्दु विण्णप्पम् सॆय्गिऱाऩ्। 254
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

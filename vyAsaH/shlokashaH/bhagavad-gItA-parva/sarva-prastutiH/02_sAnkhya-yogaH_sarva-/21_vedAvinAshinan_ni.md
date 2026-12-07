@@ -126,6 +126,11 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 तद्-उत्पादक-प्रकार-प्रतिषेधायैव ह्य् अत्र **कथं**-शब्द इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्मा नित्यमाऩबडियाल् अदै अऴिक्क नाऩो पिऱरो तूण्डु वदागवुम्, अऴिक्कुम् सॆयलिल् ऎवरैयुम् कर्त्तावागवुम् निऩैक्क लागादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कथं नाशयति कथं वा तत्प्रयोजको भवति इत्यर्थः – There is no पुनरुक्ति in words घातयति and हन्ति. That is shown by नाशयति meaning how will he be even प्रयोजक in the act of killing? एतान् आत्मनो घातयामि हन्मि इति अनुशोचनम् आत्मस्वरूपयाथात्म्याज्ञानमूलम् एव इत्यभिप्रायः - It is not that for one who is aware, there is हन्तृत्वनिषेध but even those who are not aware of नित्यत्व of आत्म cannot kill directly or through someone else. This is because Atma svarupa is eternal. So feeling sad or getting grief on such account can only be due to not knowing the real nature of आत्मस्वरूप. So in this sloka not only हन्तृत्व etc is negated but also any अनुशोचन on account of that. The word कथं shows it is not possible to get even grief on account of killing because atman cannot be killed.

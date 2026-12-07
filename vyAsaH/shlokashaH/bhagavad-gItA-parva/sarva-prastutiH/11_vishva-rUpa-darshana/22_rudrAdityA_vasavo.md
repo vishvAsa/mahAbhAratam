@@ -48,6 +48,11 @@ Usmapa means manes, because the Sruti declares: 'Verily the manes receive the ho
 ॥11.22॥ देव-जाति-भेद-समभिव्याहारानुगुणम् ऊष्मप-शब्दार्थम् आह -- **पितर** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+किऩ्ऱऩर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 रुद्रादित्याः Eleven Rudras and Twelve Adityas, वसवः eight Vasus, साध्याः the sadhyas, विश्वेऽश्विनौ Vishve devatas and Ashwini devatas, मरुतश्च the groups of Maruts, ऊष्मपाश्च Pitrus, गन्धर्व यक्षासुर सिद्धसङ्घाः groups of Gandharvas, Yakshas, Asuras and Siddhas, ये च सर्वे all of them विस्मिताश्चै व being wonderstruck त्वां वीक्षन्ते behold you.

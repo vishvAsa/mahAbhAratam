@@ -81,6 +81,11 @@ Whosoever performs all acts like the study of the Vedas described above, conside
 कीर्तनादीनि तु प्राग् उक्तानि भक्त्य्-अन्तर्गतत्वान् मद्भक्त-शब्दे ऽनुप्रवेशम् अर्हन्तीत्य् अभिप्रायेणाह -- **वेदाध्ययने**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+परज्ञाऩ परमबक्तिगळ् मुक्कियमल्ल।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मत्कर्मकृत् – In order to show that there is no contradiction between नाहं वेदैः न तपसा (गी. 11-53) told earlier and the shruti vakya वेदानुवचनेन ब्राह्मणा विविदिषन्ति (बृ. 4-4-22), it is established here that वेदानुवचन and others are accessories to Bhakti. The cause of attainment which is told as प्रवेष्टुम् is a specific state of Bhakti is also explained here.
@@ -114,6 +119,11 @@ He who 'looks upon Me as the highest,' namely, one to whom I alone am the highes
 कर्म-प्रसङ्गात् तत्-साध्यतया बुद्धिस्थं फलम् इह मत्परम-शब्देनोच्यत इत्याह -- **सर्वेषाम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+परबक्ति मुक्कियम्। अदु नीण्डगालम् अऩुष्टिक्कप्पडुम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 मत्परमः- ऎन्दरॆ सर्वेषाम् आरम्भाणाम् - समस्तगळाद प्रारम्भिसल्पट्ट कार्यगळिगॆ, अहमेव - नाने, परमोद्देश्यो यस्य स - नाने उद्देश्यनॆम्बुदु यारिगो अवनु, ऎन्दरॆ सर्व कर्मारम्भगळल्लि नाने उद्देश्यनु ऎम्ब भाववु, भगवत्यर्थं भगवर रूपं करकरिष्य ऎन्दे सर्व कर्मा रम्भगळल्लि सल्पवु. इतर अर्थगळिगिन्त करानुष्ठान सन्दर्भदल्ल ई अर्थवे कर्मगळ विषयदल्लि हेगॆ ऎन्दरॆ तरुष्ट मदर्पणं ऎन्दु (गी. ९-२७) हिन्दॆये हेळल्पट्टिरुत्तदॆ. आदुदरिन्द कर्म गळल्लि कत्व, ममता, फलादिगळन्नु त्याग माडि, भगवदर्पण बुद्धियिन्द माडतक्कद्दॆन्दु हिन्दॆ हेळिदुदु स्मारितवु. मद्भक्त ऎम्बुदरिन्द उपदेशि सल्पट्ट अर्थवन्नु बोधिसुत्तारॆ. भक्तिय पराकाष्ठादशॆयल्लि प्रवृत्ति ऎन्था द्दॆन्दु तिळिसुत्तारॆ.
@@ -133,6 +143,11 @@ He who is 'devoted to me,' i.e., is greatly devoted to me and hence unable to su
 <details><summary>वेङ्कटनाथः</summary>
 
 लौकिकानाम् अन्न-पानादि-स्थाने ऽस्य कीर्तनादिकम् इत्य् अभिप्रायेणाह -- **आत्म-धारणम् अलभमान** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदु इडैयूऱिऩ्ऱि वळर्वदऱ्कु सास्त्रत्तिल् विदित्त सॆयल्गळॆल्लाम् वेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -209,6 +224,11 @@ He who is without hatred towards any being, is one who fulfils all the following
 आत्मन इव परेषाम् अपि विश्वरूप-भगवद्-रूपत्वानुसन्धाने कथं वैरावकाश इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऱ्ऱैच् चॆय्युम् पोदुम् वेऱु पॊऴुदिलुम् वेऱॊऩ्ऱिल् पऱ्ऱो पगैयो ऒऩ्ऱुम् तगादु। पगवाऩुक्कॆऩ्ऱु अर्प्पणम् सॆय्दु ऎल्लाम् नडुत्तुगिऩ्ऱवऩ् ऎऩ्ऩैयडैगिऱाऩ्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वभूतानां परमपुरुष-परतन्त्रत्वानुसंधानात् च सर्वभूतेषु वैरनिमित्ताभावात् तेषु निर्वैरः – and having the understanding that all beings are subservient to Paramapurusha, has no reason to have enmity urusha, has no reason to have enmity with all beings is निर्वैरः सर्वभूतेषु. यः एवंभूतः स माम् एति - मां यथावत् अवस्थितं प्राप्नोति । निरस्त-अविद्यादि-अशेषदोषगन्धो मदेकानुभवो भवति इत्यर्थः
@@ -262,6 +282,11 @@ Such an one satisfies all these conditions: Union with or separation from Me pro
 
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायाम् एकादशो ऽध्यायः॥11॥
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऱु पक्तियोगत्तै ऒरुवाऱु मुडित्तरुळिऩार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

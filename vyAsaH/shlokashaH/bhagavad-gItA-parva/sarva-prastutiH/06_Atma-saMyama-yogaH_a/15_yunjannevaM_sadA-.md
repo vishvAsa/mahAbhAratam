@@ -80,6 +80,11 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 तत्रात्म-शब्दः प्रकृतानुवाद-परतया मनो-विषयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऩत्तै पगवाऩिऩ् तिव्यमङ्गळ विक्रहत्तिल् निऱुत्तिऩाल् अदु सुबाच्रयमागैयाले मऩत्तिऱ्कुळ्ळ सञ्जलत्तैप् पोक्कुम्, ऒऩ्ऱिप् पदियवैक्कुम्,सान्दियै यळिक्कुम्, सान्दियावदु ऊर्मिषट्कमिऩ्मै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नियतमानसः – निश्च लमानसः निश्च लमानसः, मामेव चिन्तयन् मत्स्पर्शपवित्रीकृतमानसतया निश्च लमानसः निश्च लमानसः, having his mind steadfast on ME and thinking about ME only and having such an unshakable mind which becomes pure on coming into contact with ME
@@ -145,6 +150,11 @@ comes to the peace which abides in Me, which is of the highest degree of beatitu
 परमात्मनि संस्थिता च शान्तिर् अशनायादि-षडूर्मि-राहित्य-रूपा।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आऱु ऊर्मिगळावऩ- काल् कऴुगु। इवैयिल्लामै ऎऩक्कु ऎप्पोदुम्। इन्द ऎऩ् निलै इवऩुक्कुमाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मत्संस्थां निर्वाणपरमां शान्तिम्अधिगच्छति - निर्वाणकाष्ठारूपां मत्संस्थां मयि संस्थितां शान्तिम् अधिगच्छति – The word निर्वाणपरमाम् is explained as निर्वाणस्य परमाम्. The word परमा shows the ultimate state. The शान्ति or calm that is existing in Paramatman is being without अशनाया and other ऊर्मिषट्कs which are अशनाया, पिपासा, शोक, मोह, जरा, and मृत्यु.
@@ -174,6 +184,11 @@ For the person who commences Yoga of the self, Sri Krsna, after thus teaching ho
 <details><summary>वेङ्कटनाथः</summary>
 
 यद्वा **मयि संस्थितां शान्तिम्** इत्य् एतद् एव **शुभाश्रये स्थितिम्** इत्य् अन्तेन विवृतम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवऱ्ऱिऩ् वादैयिऩ्ऱि आत्मत्याऩम् निऱैवेऱुमॆऩ्ऱबडि। आत्मावैक् कण्डबिऱगु सॆय्युम् पगवत्तियाऩमावदु पगवाऩिऩ् तिव्यात्मस्व रूबत्तिऩ् त्याऩम्। आत्मत्याऩत्तिऱ्कु मुऩ्ऩाऩ इन्द पगवत्याऩम् अवऩदु तिरुमेऩियिऩ् त्याऩमे।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

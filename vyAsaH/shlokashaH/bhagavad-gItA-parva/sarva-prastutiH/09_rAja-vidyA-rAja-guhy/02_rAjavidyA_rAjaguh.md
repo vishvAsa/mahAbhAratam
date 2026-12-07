@@ -39,6 +39,11 @@ title = "02 राजविद्या राजगुह्यम्"
 उपायान्तरेभ्यो ऽस्योपायस्यातिशयं दर्शयति -- **राज-विद्ये**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वुबायम् सिऱन्ददॆऩ अऱिविक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.2 9.2
@@ -103,6 +108,13 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 
 [[उपायविशेषिनिवर्तकभ्यषच्छेदेन|उपाय-विशेष-निवर्तक-व्यवच्छेदेन]]  [[प्राप्तिविरोधिभिवर्तकत्वं|प्राप्ति-विरोधि-निवर्तकत्वं]], [[प्राप्तिविरोधिषु कतिपयामिवर्तकत्वबच्छेद समपदसहितपवित्रपद विवक्षितम्|प्राप्ति-विरोधिषु कतिपय-निवर्तकत्व-व्यवच्छेदश् चोत्तमा-पद-सहित-पवित्र-पदेन विवक्षितम्]] ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वदिल् उत्तममाऩदु अणा-ऎऩ्ऱुम् अऴियाददु।
+
+मऱ्ऱ अऱिवुगळो सॆयल्गळो इव्वळवु उयर्न्दऩवागा। इव्वळवु इरहस्यमागक् काक्कप्पडुवदुमिल्लै। इदऩैप् पोल् पाबङ्गळैप् पोक्का।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -177,6 +189,11 @@ It is realised by 'direct perception'. Avagama' is that which is apprehended - t
 **तदानीम् एवे**त्य् आसक्ति-वशाद् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु अरसरैप् पोल् ऎळिदिल् विषयत्तै यऱिविक्कामल्, ऎल्लोरुक्कुम् नऩ्मैयैत् तेडुम् मऩम् उडैयरिडम् उळ्ळ महारहस्यम्। निऩैत्तविडत्तिल् प्रत्यक्षमागक् कूडिय वस्तुवैप् पऱ्ऱियदुमाम्। इदु मऱ्ऱ तेवदैयिऩ् उबासऩम् पोले मुऱै तवऱुमागादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्रत्यक्षावगम – meaning of अवगमः is: is विषयः - that which is known. From which knowledge the object is directly perceivable, that knowledge is told as प्रत्यक्षावगम. भक्तिरूपेण उपासनेन उपास्यमानः अहं तदानीम् एव उपासितुः प्रत्यक्षताम् उपागतो भवामि इत्यर्थः – That means I, who is the objec That means I, who is the object of meditation t of meditation in भक्तिरूप-उपासना – am directly perceived by such meditator.
@@ -232,6 +249,11 @@ Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is calle
 इति नैघण्टुक-पाठाच् च **निरतिशये**त्यादिकम् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उबायमाय् सास्त्र सम्मदमा यिरुन्दु कॊण्डे अऩ्बे वडिवाऩबडियाल् विडामल् अऩायास माय्च् चॆय्यप्पडुवदुमागुम्। यागादिगळाऩ उबायङ्गळ् पोले अऴिवदुमऩ्ऱु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथापि धर्म्यं - धर्माद् अनपेतं, धर्मत्वं हि निःश्रेयससाधनत्वम् – Even being so, it never deviates from dharma. Being a means to attain मोक्ष or परब्रह्मप्राप्ति is its धर्मत्व. स् वस्वरूपेण एव अत्यर्थप्रियत्वेन तदानीम् एव मद्दर्शनापादनतया च स्वयं निःश्रेयसरूपम् अपि निरतिशय-निःश्रेयसरूपात्यन्तिक-मत्प्राप्तिसाधनम् इत्यर्थः – By very nature it is most loving and it reveals ME (Bhagavan Krishna says) at the time of practice itself or during meditation itelf and because of ng meditation itelf and because of that though it by itself is of the form of नि निःश्रेयस् (ultimate benefit which is liberation), it is also the means to incomparable नि निःश्रेयस् which is attaining ME completely.
@@ -268,6 +290,11 @@ Because of this, it is 'pleasurable' to practise; its adoption is a matter of su
 स्वरूपतो विषयतश् चात्यर्थानुकूलत्वात् सुखेनानुष्ठेयम् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वीडु पॆऱ्ऱ पिऱगुम् पक्ति तॊडर्न्देयिरुक्कुमे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अत एव सुसुखं कर्तुं – सुसुखोपादानम् । अत्यर्थप्रियत्वेन उपादेयम् – For that reason only it is most enjoyable to perform.
@@ -297,6 +324,11 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 
 तद् विवृणोति -- **मत्-प्राप्तिम्** इति।  
 तर्हि किम् अन्यद् अधिकं साध्यम् इति शङ्कायाम् अभिप्रेतम् आह -- **एवं-रूपम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ळि ऎऩ्बदऱ्कु सिऱन्द वित्यै यॆऩ्ऱुम् पॊरुळाम्। अरसर्गळ् पोऩ्ऱवराय् आऴमाऩ पॆरुमऩम् उडैयारिडम् तङ्गुम् वित्यै ऎऩवुम् पॊरुळाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

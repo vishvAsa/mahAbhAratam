@@ -67,6 +67,13 @@ If you say, 'After beginning the war, if we withdraw from the battle, the sons o
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कार्प्पण्यम् ऎऩ्गिऱ तोषम् तऩक्कुत् तलैयेऱि इरुक्किऱदु ऎऩ्बदै विळक्कुगिऱाऩ्-
+
+इङ्गु ई रारि ऎऩ्ऱु अऱिविऩ्मै ऎऩ्ऱ कार्प्पण्यमुम् ऎऩ्ऱु उबायमिल्लामै ऎऩ्ऱ कार्प्पण्यमुम् कुऱिक्कप् पॆऱ्ऱऩ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 I am not seeing any means (na hi prapashyaami) which will drive away (yat apanudyaat) my grief (mama shokam); this is drying up all my senses (indriyaanaam ucchoshanam). On this earth (bhoomou) even if I am a earth (bhoomou) even if I am able to enjoy (avaapya api) the kingdom (raajyam), without any ble to enjoy (avaapya api) the kingdom (raajyam), without any rivals (asapatnam), which is prosperous (ruddham), or also supremacy over the gods (suraanaam aadhipatyam), (these will not drive away my deep grief). Shloka 9:

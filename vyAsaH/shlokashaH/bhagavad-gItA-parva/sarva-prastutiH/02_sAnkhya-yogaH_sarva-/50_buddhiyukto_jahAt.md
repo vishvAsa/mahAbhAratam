@@ -69,6 +69,15 @@ He, who is established in evenness of mind in the performance of actions, relini
 इत्यादिभिः प्रतिपादितम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पुत्तियोगमिल्लैयागिल् संसारियावरॆऩ्ऱार्। पुत्तियोगमुळ्ळऩुक्कु सर्वबन्दमुम् पोमॆऩ्गिऱार्-
+
+माय्प् पॆऱुवदाम्।
+
+पलऩुक्कागवे ऎदैयुम् सॆय्युम् पऴक्कमुळ्ळवर्गळुक्कु इन्द पुत्तियोगम् ऒव्वॊरु कर्माविलुम् विडामल् वरवेण्डुमॆऩ्बदु मिक्क सामर्त्तियत्तिऩालावदु, इदु विडामलिरुप्पिऩ्, संसार पन्दम् विडप्पडुम्, पुण्यमुम् पाबम् पोल् वैराक्यमुळ्ळवऩ् ऒऴिक्क वेण्डियदाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 बुद्धियुक्तः One who is having such बुद्धियोग told above इह he will, in this birth itself, सुकृतदुष्कृते उभे जहाति gets rid of both punya and papa. तस्मात् For that reason, योगाय युज्यस्व for that बुद्धियोग, do the required things. कर्मसु In the कर्मs that are done, योगः कौशलम् this type of बुद्धियोग can be achieved by great capability.

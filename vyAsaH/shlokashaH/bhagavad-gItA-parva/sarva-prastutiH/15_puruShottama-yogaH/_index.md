@@ -37,6 +37,11 @@ title = "+१५ पुरुषोत्तम-योगः"
 प्रकृताभ्यां बद्ध-मुक्ताभ्यां विभूतिमत्त्वम् इह वर्ण्यत इत्य् अपि प्रकृताध्याय-द्वय-सङ्गतिर् अभिप्रेता।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+संसारबन्दम् अऩादि ऎऩ्ऱु कीऴे कूऱिऩार्। इऩि संसारत्तै ऒरु मरमाग वर्णित्तु अदऩै वॆट्टियॆऱियाद पत्तरॆऩ्ऱ क्षर जीवर्गळुक्कुम्, वॆट्टि विलगिऩ अक्षररॆऩ्ऱ मुक्तर्गळुक्कुम मेम्बट्टवऩ् सर्वेच्वरऩाऩ पुरुषोत्तमऩॆऩ्गिऱार्। अदऩाल् इदु पुरुषोत्तमात्तियायम् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 A summary of the 13 th thth chapter is given first in the avataarikaa of this chapter. In the thirteenth chapter known as क्षेत्राध्याय, the differences in the nature of prakruti and purusha told as क्षेत्र and क्षेत्रज्ञ was told with good amount analysis

@@ -49,6 +49,11 @@ He, endowed with that faith without obstacles, performs the worship of Indra and
 यद् वा फलितोक्तिर् इयं -- **राधनम्** इत्य् एव पदच्छेदः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩै आरादिप्पदाग अवऩवऩ् निऩैक्काविडिऩुम् अदऱ्काग ताऩ् उबेक्षिक्कामल् पलऩै यळिप्पदाल् अवऩवऩ् पलऩैप् पॆऱु किऱाऩऩ्ऱो।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तया श्रद्धया युक्तः Having such faith, सः तस्य आराधनम् ईहते he wishes to worship that other deity. ततः For that reason only मयैव विहितान् being given by ME only तान् कामान् लभते च he gets those desired benefits also.
@@ -102,6 +107,11 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् अन्द आरादऩत्तिलेये अवऩवऩ् इऴिगिऱाऩ्। नाऩ् अळिक्कामलिरुन्दाल् अन्द आरादऩमुम् निऩ्ऱुविडुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ततः मत्तनुभूतेन्द्रादि-देवताराधनात् तान् एव हि स्वाभिलषितान् कामान् मया एव विहितान् लभते - ततः means by: means by that worship of deities such as Indra and others who are MY body, gets all those desires being bestowed by ME only.
@@ -138,6 +148,11 @@ Although he does not know at the time of worship that divinities like Indra, who
 > इष्टापूर्तं बहुधा जातं जायमानं विश्वं बिभर्ति भुवनस्य नाभिः (म.ना.1।6)
 
 इति च श्रुतिः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नाऩ् अव्वाऱु निऱुत्तुवदिल्लै। उडलुक्कुच् चॆय्वदॆल्लाम् उळ्ळिरुक् कुम् आत्मावुक्कु आगिऱबडियाल् अवर्गळ् ऎऩक्कु उडलागैयाल् अवर्गळुक्कुच् चॆय्युम् पूजै ऎऩदु पूजैयाग ऎऩ्ऩाल् कॊळ्ळप् पडुमे। (FRळमॆऩ्ऱ विडत्तिल्
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

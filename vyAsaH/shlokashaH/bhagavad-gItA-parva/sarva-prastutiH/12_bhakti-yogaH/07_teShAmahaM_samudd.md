@@ -82,6 +82,11 @@ To these, most speedily do I become the Mighty Deliverer from the ocean of death
 
 [[६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[६-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

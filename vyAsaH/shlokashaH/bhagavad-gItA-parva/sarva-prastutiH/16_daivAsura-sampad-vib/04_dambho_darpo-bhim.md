@@ -103,6 +103,11 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 एतेनाचार्य-भगवत्-सन्दर्शनादि-निमित्त-हर्ष-व्यवच्छेदः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पिक्क तर्माबिऩयम् सॆय्दल् - सॆय्य वेण्डुवदैत् तॆळि यादवाऱु पोगत्तिऩाल् वन्द मदम् ई ऎऩ्बदऱ्कु सॆल्वमॆऩ्ऱे पॊरुळल्ल।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 दर्पः - कृत्याविवेककरो विषयानुभवनिमित्तो हर्षः – Arrogance is the elation caused on account of experience of sense pleasures which results in inability to discriminate what ought to be done t ought to be done and what should not to be done.
@@ -237,6 +242,11 @@ Dambhaha - practising dharma to get a mere name as being righteous ; darpaha - t
 ईदृशाज्ञान-मूलम् आगमान्तरेषु परावर-तत्त्व-व्यत्यय-कल्पनं; वेद-विरुद्धाचार-परिग्रहश् च।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इल्लामल् पुदिदाग नेरुमदॆल्लाम् सम्बत् ऎऩ्बदऩ् पॊरुळाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अज्ञानं – परावरतत्त्व-कृत्याविवेकः – Not able to discriminate between the lower and higher realities as well as between what ough gh ght to be done and what should not be done.
@@ -285,6 +295,11 @@ These are the alities that are found in one born for a demoniac destiny. Asuras 
 
 इति।  
 अत्र सम्पच्-छब्दो भगवद्-आज्ञातिलङ्घन-रुचीनाम् अभिप्रायेणोपलम्भाभिप्रायेण वा सम्पद्यत इत्य् एतावन्-मात्र-विवक्षया वा ज्ञातव्यः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्विरु वगुप्पिऩ् कुणागुणम् कूऱप्पडुगिऱदु
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

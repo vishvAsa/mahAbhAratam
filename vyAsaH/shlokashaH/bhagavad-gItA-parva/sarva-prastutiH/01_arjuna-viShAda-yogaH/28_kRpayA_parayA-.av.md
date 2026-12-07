@@ -87,6 +87,11 @@ Arjuna was overwhelmed with great compassion and sorrowfully told Bhagavaan Sri-
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+किरुबैयावदु पिऱर् तुक्कम् पोक्क वेण्डुमॆऩ्ऱ नोक्कु। विषादमावदु अदै निऩैत्तुत् ताऩुम् तुक्कप्पडुगै।
+</details>
 </details>
 
 </div>

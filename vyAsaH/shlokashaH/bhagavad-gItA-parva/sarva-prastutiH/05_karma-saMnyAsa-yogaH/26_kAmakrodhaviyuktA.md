@@ -49,6 +49,11 @@ title = "26 कामक्रोधवियुक्तानां"
 **उक्त-लक्षणानाम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सॆय्यवे नोक्कुडऩ् आक्म सुगाऩुबवम् पॆऱ्ऱ निलैयैक् कूऱिऩार्। अदु विरैविल् पॆऱप्पडुमॆऩ्बदऱ्काऩ निलैयैक् कुऱिक्किऱार्-
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यावतारिकॆय अर्थवु:- उक्त लक्षणानां - ईग हिन्दॆ हेळल्पट्ट लक्षणगळुळ्ळ कर्म योगिगळिगॆ, ब्रह्माप्ति सुलभं ऎल्ला आत्मर गळू सम वॆम्ब आत्म स्वरूप साक्षात्कारवु, अत्यन्न सुलभवु, इता ह - ऎन्दु मुन्दिन श्लोकदल्लि हेळुत्तारॆ. आ उक्क लक्षणगळु यावुवॆन्दरॆ.(१) २०नॆय श्लोक दल्लि हेळिरुव हागॆ प्रियाप्तियिन्द हिग्गदॆ अप्रियप्राप्तियिन्द शोकिसदे इरोणवु. (२) आक चिन्तकनागि विषयचिन्तॆ इल्लदिरोणवु २१नॆय कवु. श्लोकवु.
@@ -111,6 +116,11 @@ After teaching the mode of practice to achive समदर्शित्व, in
 
 **यतीनाम्** इत्यत्र रूढेरयुक्तत्वात् प्रकृति-प्रत्ययार्थ-वैशद्याय **यतन-शीलानाम्** इत्युक्तम्।  
 तेन "न प्रहृष्येत्" इति श्लोक-द्वयार्थोऽनूदितः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऩत्तै वॆऩ्ऱु आत्माविल् सॆलुत्तियवर्गळुक्कु आत्म साक्षात्कारम् विरैविल् उण्डागुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -186,6 +196,11 @@ to such persons the beatitude of the Brahman is close at hand. The beatitude of 
 हस्त-स्थं न तु हस्तोद्धृत-दण्डादि-ग्राह्य-फलादिवद् व्यवहित-लाभम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎरः ऎऩ्ऱ सॊल्लाल् अरुगिलिरुप्पदैग कुऱिप्पदाल् मुऩ् निलैक्कुम् इदऱ्कुम् वेऱुबाडु तॆळिवाम्। पॆऱुगिऱार्गळॆऩ्ऱार् मुऩ्ऩे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कामोकार्षीत् मन्युरकार्षीत् – one should control them, आत्मा means मनस् here, Brahma is Jivatma, अभितः - परितः, सर्वतः - close by all around and so on – bhashya is हस्तस्थम् - पाणावामलकं यथा – one has full control on it
@@ -221,6 +236,11 @@ The Lord teaches those having similar characteristics as to how easy it is to at
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna concludes the examination of Karma Yoga already stated, as reaching the highest point in the practice of mental concentration (Yoga) having for its object the vision of the self:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अरुगिलिरुप्पदाल् विरै विल् पॆऱुवार्गळॆऩ्ऱार् इङ्गु
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

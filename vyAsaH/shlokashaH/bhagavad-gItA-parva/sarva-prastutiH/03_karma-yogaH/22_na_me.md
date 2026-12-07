@@ -114,6 +114,11 @@ Starting from this sloka, in three slokas (22, 23, 24) Krishna is making it clea
 इत्याशयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सास्त्रङ्गळॆल्लाम् ऎऩदु आज्ञै। अवऱ्ऱिऱ्कु नाऩ् उट्पड वेण्डुवदिल्लै। कर्मवच्यर्गळ् विषयत्तिल् मट्टुम् अव् आज्ञै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न मे – The word मे shows that it is referring to the Lord who is well established and distinct and different from other sentient beings who are all bound by karma. So Bhashya is giving all the necessary adjectives such as सर्वेश्वरस्य, आप्तकामस्य etc. thereby establishing his distinctness, eternally established sovereignty and the greatness of His qualities.
@@ -211,6 +216,11 @@ For Me, who is the Lord of all, who has all desires fulfilled, who is omniscient
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्वाऱिऩ्ऱि, यदेच्चमाग ऎङ्गुम् ऎप्पोदुम् अवदरित्तु वरुम् ऎऩक्कु ऒरु विदियुमिल्लै। सॆय्दु पॆऱ वेण्डुवदुमिल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यदि ज्ञाननिष्ठायाम् अधिकरोषि ततः त्वदाचारानुवर्तिनः अकृत्स्नविदः शिष्टाः च मुमुक्षवः स्वाधिकारम् अजानन्तः कर्मनिष्ठायाम् नाधिकुर्वन्तो विनश्येयुः – If Arjuna is arguing that ‘One should follow dharma – what is ordained and Jnanayoga is a great dharma. So if one follows that and others take that lead and follow that too, would it not lead to utmost good for them? For such a doubt the answer is, स् वाधिकारम् अजानन्तः - those who are not eligible for jnanayoga may also start engaging in that and they would lose in both ways – not following karmayoga for which only they are eligible and following what is not possible thereby enging up in harm.
@@ -280,6 +290,11 @@ Gist is: One who is aware of the clear distinction between the qualities such as
 अपेक्षित-हेतु-परतया व्याख्याति — यत इति।  
 उत्तर-श्लोक-पर्यालोचन-सिद्धं प्रयोजनम् आह —  
 "अथापि लोक-रक्षायै" इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आऩुलुम् अवदारमागत् तोऩ्ऱिऩ जादि वर्णङ्गळुक्कीडाग तर्माऩुष्टाऩत्तै विडामल् सॆय्दु वरुगिऱेऩ्.(इप्पडि यिरुक्क कर्मवच्यऩाय् ऎऩदु आज्ञैक्कु उट्पट्टवऩ् कर्मावै विडलागुमो?) नाऩ् एऩ् सॆय्गिऱेऩॆऩिल् -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

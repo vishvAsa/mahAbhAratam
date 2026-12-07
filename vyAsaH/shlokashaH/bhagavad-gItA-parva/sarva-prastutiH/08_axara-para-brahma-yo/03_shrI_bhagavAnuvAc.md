@@ -63,6 +63,11 @@ title = "03 श्री भगवानुवाच"
 **परमम् अक्षरम्** इत्य् अत्र विशेषणाभिप्रेतम् आह -- **प्रकृति-विनिर्मुक्तम् आत्म-स्वरूपम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वासनादिगळ् ताम् इङ्गु। पिरक्रुदिक्कु स्वरूबत्तिल् माऱुदल् उण्डु। अदिल्लै यागैयाल् जीवात्मा अक्षरमागुम्। अदु संसारत्तिल् स्वरूब विगारमऱ्ऱ ताऩालुम् तर्मविगारम् अदावदु तऩ् ञाऩत्तिल् सङ्गोसम् मुदलियऩ पॆऱ्ऱु वरुगिऱदु। अव्वाऱिऩ्ऱि सुत्तमाऩ पोदु परम माम्। अत्तगैय आत्मावै यऱिय वेण्डुमॆऩ्बदऱ्काग प्रह्म ऎऩ्ऱदु। अप्पोदु परप्रह्मत्तिऱ्कु ईडागुमे अदु। अप्पडि यिरुक्क वेण्डुम् आत्मा अऩादि कालमाय् तुर्वासऩादिगळुडऩ् सेर्न्दे यिरुक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् ब्रह्मब्र ह्म इति निर्दिष्टं परमम् अक्षरं न क्षरति इति अक्षरं, क्षेत्रज्ञ समष्टिरूपम् । तथा च श्रुतिः'अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते अक्षरं तमसि लीयते' (सु.2) इत्यादिका - What was told as तत् ब्रह्मब्र ह्म – that Brahma is superior akshara. That which does not undergo any change, is imperishable is akshara. That is the collectivit is akshara. That is the collectivity of y of Individual selves. The pramana for that is in Subala Upanishat – avyakta unites with akshara, akshara, akshara unites with tamas and tamas stays united with Paramatman and so on.
@@ -130,6 +135,11 @@ One's own material nature (the body) is spoken of as Adhyatma or that which dwel
 > "तद् य इत्थं विदुः" \[छां.उ.5।10।1\]  
 
 इत्य् अप्छब्दोपलक्षित-पञ्च-भूत-सूक्ष्म-वेद्यत्वं ह्य् उक्तम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎळिदिल् विडुवदऩ्ऱु। अदु अत्यात्मम् ऎऩ्बदऩ् पॊरुळ्। अदऩ् मूलम् मेलुलगम् सॆल्वदु कीऴ् इऱङ्गुवदु स्त्री यिऩ् सरीरत्तिल् सेर्वदु पोऩ्ऱदु विसर्गमॆऩप्पडुम्। अदु पिराणि यागप् पिऱप्पुक्कुक् कारणमागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -231,6 +241,11 @@ Karma is that force which produces the origination of mundane beings. 'Beings' h
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पञ्जाक्ऩि वित्यै ऎऩ्ऱ कट्टत् तिल् उबनिषत्तुक्कळिल् जीवात्मा इव्वुलगिल् पुण्यङ्गळैच् चॆय्दु सूक्ष्म सरीरत्तुडऩ् मेलुलगम् सॆऩ्ऱु पलऩै यऩुबवित्तु मीण्डुम् मऴै वायिलाग मण्णिल् विऴुन्दु पयिर् मुदलाऩ वऱ्ऱुडऩ् कलन्दु ऊणिऱ् सेर्न्दु पुरुषऩाल् उट्कॊळ्ळप्पट्टु स्त्री सरीरत्तिल् कर्प्पत्तिल् पुरुषऩ् मूलम् पुगुगिऱाऩ् ऎऩ्ऱु कूऱ मुऩ् वन्दु जीवात्मा सेरुमिडङ्गळाऩ मेलुलगम्, मेगम्, मण्, पुरुषऩ्, पॆण्डिर् ऎऩ्ऱ ऐन्दै ऐन्दु अक्ऩिगळागक् कऱ्पऩै सॆय्दिरुप्पदु काण्ग, नॆरुप्पिल् वीऴ्वदऱ्कु ईडाग इवऱ्ऱिल् वरुन्द वेण्डुमॆऩ्ऱु अदऩ् करुत्तु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विसर्ग or release of रेतस् which causes creation of such beings and which is well established in shruti (Chandogya) as ‘ shruti (Chandogya) as ‘पञ्चम्यावाहुतावापः पुरुषवचसो भवन्ति’ ’ ’ ’ – in the fifth oblation, अप् gets to be called पुरुष. That happens through union of man with woman and it is called. That happens through union of man with woman and it is called कर्म. All these are to. All these are to be known along with everything associated with it by a मुमुक्षु as to be rejected because it causes
@@ -283,6 +298,11 @@ All the acts associated with that should be considered by aspirants after releas
 
 पञ्चाग्नि-विद्यायाम् उदित-सर्वावस्थानुयायित्व--दुस्त्यजत्व--जन्मादि-दुःख-करत्वादेः फलितत्वाज् जुगुप्सनीयता-रूपा भयावहत्व-रूपा चोद्वेजनीयता युक्ता।  
 **परिहरणीयता** तु कुतः सिद्ध्येत्? इत्य् अत्राह -- **परिहरणीयता चेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि मेऩ्मेल्, कीऴुम् मेलुम् ओडिप् पडुम् तुयरम् नीङ्ग। इव्वाऱु पॆऱुम् पल तेहङ्गळैविडत् तऩ्ऩै वेऱाग वॆगु सुत्तमाऩ परप्रह्मत्तिऱ्कु सममाऩ वस्तुवाग उणर्न्दु उण्मै निलैयै उबासिक्क वेण्डुम्। इवऱ्ऱैयॆल्लाम् मुदलिल् तॆळिय वेण्डुमॆऩ्ऱबडि।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

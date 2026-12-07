@@ -85,6 +85,11 @@ And that which has its appropriate Divine garments, unguents, garlands, ornament
 
 [[१०-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

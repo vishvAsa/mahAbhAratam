@@ -93,6 +93,11 @@ All the mobile and immobile entities enter into My Prakrti at the end of a cycle
 तदाह -- **मत्-सङ्कल्पाद् यान्तीति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे प्रळयत्तिऱ्कुप् पिऱगु स्रुष्टियैच् चॊल्लियिरुप्पदाले स्रुष्टियुम् प्रळयमुम् पल ऎऩ्बदु तेऱुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सकलेतरनिरपेक्षस्य भगवतः संकल्पात् सर्वेषां स्थितिः प्रवृत्तिः च उक्ता । तथा तत्संकल्पाद्एव सर्वेषाम् उत्पत्तिप्रलयौ अपि, इति आह –
@@ -215,6 +220,11 @@ Manu declares accordingly: 'This universe became Tamas … by an act of will. He
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवै माऱि माऱि ऎण्णऱ्ऱु वरुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथा आह मनुः - 'आसीदिदं तमोभूतम्' (मनु. 1-5) 'सोऽभिध्याय शरीरात् स्वात्' (मनु. 1-8) इति – Manu hs told thus – ‘This world existed in the form of Tamas’, ‘he willied and from the mixture of sentient and non-sentients existing as HIS body in the state of unmanifest’.
@@ -273,6 +283,11 @@ The Srutis also declare thus: 'He whose body is Avyakta' (Su. U., 7); 'The Avyak
 <details><summary>वेङ्कटनाथः</summary>
 
 कारणावस्थस्याप्य् अचिद्-द्रव्यस्य परमात्म-शरीरतया ऽत्यन्त-भिन्नत्वे तमश्-शब्द-वाच्यत्वादौ च मनोर् उपबृंहणीयां श्रुतिं दर्शयति -- **श्रुतिर् अपीति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎप्पोदुम् ऎल्ला विदमाऩ प्राणि स्रुष्टियुम् उण्डॆऩ्बदै यऱिविप्पदु मेल् च्लोगम्-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

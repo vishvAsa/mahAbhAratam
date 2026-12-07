@@ -119,6 +119,11 @@ Of women (i.e., of goddesses who are the powers of the Lord) I am prosperity (Sr
 अन्यत्र तु तत्-तद्-अभिमान-विशेषात् तत्-तच्-छब्दः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीर्त्ति मुदलाऩवर्गळ् श्रीदेवियैप् पोल् पगवाऩिऩ् सक्ति याऩ स्त्रीगळ्; पुगऴ् मुदलाऩवऱ्ऱिऩ् अबिमाऩिगळागैयाले अव्वाऱु पेर् पॆऱुगिऩ्ऱऩर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वप्राणहरः मृत्युः च अहम् – Mrutyu is a specific purusha who is responsible to take away the life of beings as per the orders of Yama. About Yama who punishes according to Karmas it has

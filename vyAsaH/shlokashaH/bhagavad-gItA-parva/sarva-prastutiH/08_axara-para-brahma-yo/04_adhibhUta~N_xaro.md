@@ -59,6 +59,13 @@ title = "04 अधिभूतङ् क्षरो"
 एवंविधं च वैलक्षण्यं स्वासाधारण-भक्ति-योग-प्रसन्न-परमात्म-सङ्कल्प-विशेष-प्रसूत-भोग-रूपत्वात्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि, मेल् केळ्विगळुक्कु मऱुमॊऴि -
+
+पञ्जबूदङ्गळाल् एऱ्पडुम् वस्तुक्कळे ऐच्वर्यमॆऩप्पडुम् विष यङ्गळ्। इवै अदिबूदमॆऩप्पडुम्। अदिदैवमावदु इव्वैच्वर्याऩुबवत्तिऱ्कुत् तगुमाऱु उरुक्कॊण्डिरुक्कुम् जीवऩे। पुरुषसप्तम् उरुवुडऩ् सेर्न्द जीवऩैक् कूऱुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 देहभृतां वर Hey Superior among the embodied ones अधिभूतं what is addressed by the word adhibhuta क्षरो भावः is the special modification that exists in substances. अधिदैवतं च one who is known by the word adhidaivata पुरुषः is the Atman or Self who is different from the groups of enjoyables of the deities. अत्र Here अहमेव I am only अधियज्ञः addressed by the word adhiyajna due to being the object of worship of all yajnas.
@@ -109,6 +116,11 @@ Sound, touch, form, taste and smell on this kind, which are manifold and rooted 
 प्राप्याप्राप्यत्वाद् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऩुक्कु अदिदैवमॆऩ्ऱ पॆयर् एऩ् ऎऩ्ऩिल्, ऎऩ्ऩै ऐच्वर्यत्तिऱ्काग उबासिप्पवऩ् वेऱु तेवदैगळै आरादित्तुप् पॆऱुमळवुक्कु मेलाऩ ऐच्वर्यमुम् पॆऱु किऱवऩॆऩ्ऱु उणर्त्तुवदऱ्काग अप्पॆयर् वैत्तदॆऩ्ग।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 विलक्षणाः साश्रयाः शब्दस्पर्शरूपरसगन्धा - हीगॆ विलक्षणगळागि पञ्चभूत गळन्ने आश्रयवागिरुव शब्द स्पर रूप रसगन्धगळाद विषयगळु, ऐश्वर्यार्थिभिः - ऐश्वरवन्नु अपेक्षिसुव भक्तरुगळिन्द अनुसन्धेया-अनुसन्धान माडतक्कवु गळागिवॆ.
@@ -148,6 +160,11 @@ Adhidaivata connotes Purusa. The Purusa is superior to divinities like Indra, Pr
 
 अधियज्ञ-शब्दवत् अधिभूतादि-शब्दो ऽपि [[नान्ययम्|नाव्ययम्]] ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒरे पलऩ् कूड वेऱु तेवदैगळ् अळिप्पदैविड नाऩ् अळिप्पदु सिऱन्ददागुमागैयाल् इप् पुरुषऩ् अत्तैवऩ्। इऩि अदि यज्ञऩैच् चॊल्लवेण्डुम्। नी निऩैक्किऱबडि इन्द्रादिगळ् ऎऩक्कु तेहमागिऱबडियाल्, एगान्दिगळाऩ ऎऩदु पक्तर्गळ्, यज्ञङ् गळाल् अवर्गळै आरादिप्पदिल्लैयागैयाल् तेवर्गळ् अदि यज्ञ राग माट्टिलर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -192,6 +209,11 @@ The condition of being such an enjoyer is to be contemplated upon by the seekers
 ननु पुरुषान्तरम् इहाविवक्षितं स्वात्म-स्वरूप-पुरुषानुसन्धानम् अधिकार्य्-अन्तरस्यापि समानं, ततो ऽत्र को विशेष इत्य् अत्राह -- **सा चे**ति।  
 न परिशुद्ध-स्वरूपम् इहानुसन्धेयं, न चाशुद्धे ऽपि हेयत्वम् इह भाव्यम्।  
 पुरुष-शब्द-निर्देशश् चात्र भाव-प्रधान इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नाऩे अदियज्ञऩ्। (आऩाल् अदियज्ञऩुडऩ् सेर्न्द ऎऩ्ऩै यऱियवेण्डुमॆऩ्ऱु सॊऩ्ऩेऩे।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -244,6 +266,11 @@ I alone am connoted by the term Adhiyajna (sacrifice). Adhiyajna denotes one who
 "**देह-भृतां वर**" इत्य् अनेनाध्यात्म-चिन्तानुगुण-सत्त्वोत्तर-देहेन्द्रियादिमत्त्वं, स्वस्यालौकिकेन्द्रादि-देहवत्त्वे निदर्शनं चाभिप्रेतम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩ् करुत् तॆऩ्ऩवॆऩिल्, अन्दन्द तेवदैयिऩ् अन्दर्यामियाऩवऩागवुम् यज्ञङ्गळैच् चॆय्युम्बोदु अऱिय वेण्डुम्। अत्तुडऩ् ऎऩ्ऩै उबासिक्कुम् वगैयिलुम् अऱियवेण्डुमॆऩ्ऱु इरु निलैगळै यऱि विक्क ऎऩ्ऱु तॆळिग।)
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अधियज्ञः अहम् एव - अधियज्ञशब्दनिर्दिष्टः अहम् एव । अधियज्ञः - यज्ञैः आराध्यतया वर्तमानः । अत्र इन्द्रादौ मम देहभूते आत्मतया अवस्थितः अहम् एव यज्ञैः आराध्य इति महायज्ञादि नित्य-नैमित्तिकानुष्ठानवेलायां त्रयाणाम्त्र याणाम् अधिकारिणाम् अनुसन्धेयम् एतत् – The one addressed by the word अधियज्ञ is I only. अधियज्ञः means one who is the: means one who is the object of worship in the Yajnas. All three categories of seekers have to contemplate during the performance of daily and occasional duties such as महायज्ञs that I who is presen s that I who is present as the Self in t as the Self in Indra and other deities who are my body is the one who is worshipped by all Yajnas.
@@ -290,6 +317,11 @@ I dwell as their Self and I alone am the object of worship by sacrifice. In this
 
 एवंविधाधियज्ञ-विज्ञानम् अनुष्ठानानुप्रविष्टं, न तु तद्-उपकारक-मात्रं, न चैश्वर्यार्थि-मात्र-विषयम् इति दर्शयति -- **इति महा-यज्ञे**ति।  
 अकरण-निमित्तानर्हतादि-परिहाराय त्रयाणाम् अवश्य-कर्तव्यता-द्योतनाय नित्य-नैमित्तिकोक्तिः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कैवल्यार्त्ति, ऐच्वर्यार्त्ति, मोक्षार्त्ति ऎऩ्ऱ मूवरुम् अदियज्ञऩै यऱिन्दाग वेण्डुम्। इदु पोल् मेल् सॊल्लप् पोवदुम्-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

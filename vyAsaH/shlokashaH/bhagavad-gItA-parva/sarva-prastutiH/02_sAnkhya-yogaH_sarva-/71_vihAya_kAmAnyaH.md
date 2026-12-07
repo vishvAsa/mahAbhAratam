@@ -48,6 +48,11 @@ title = "71 विहाय कामान्यः"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तामाग वन्द विषयङ्गळाल् विगारम् पॆऱामलिरुक्क वेण्डु मॆऩ्ऱार्। विषयङ्गळै विट्टिरुप्पदे मुक्कियमॆऩ्ऱु मॊऴिगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः पुमान् That person who सर्वान् कामान् विहाय having abandoned completely all the sense objects निस्पृहः having no desire in them निर्ममः having no selfish feeling निरहङ्कारः not having the idea of self in the body चरति does all acts सः शान्तिम् अधिगच्छति such a person gets peace.

@@ -43,6 +43,11 @@ title = "37 हतो वा"
 **श्रेयस** इत्य् अनेन यथेच्छं स्वर्ग-राज्यादि-सुखापवर्गान् सङ्गृह्णाति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मरणत्तै विरुम्बुगिऩ्ऱ नी पोर् ऒऴुङ्गागच् चॆय्दु पिऱर् कॊल्ल, माण्डाल्दाऩ् नलम्। अप्पोदु अवर्गळ् ऎऩ्ऩैक् कॊल्ल वागादे ऎऩ्ऩिल्, आगिल् वॆऱ्ऱि पॆऱ्ऱु पुवियै अन्द समयत्तिल् उऩ् निलैक्कुत् तक्कवाऱु वैराक्यम् अऱ्ऱो उऱ्ऱो अऩुबविप्पदु तगुम्। मऱ्ऱ वगै सरियल्लवॆऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः शूरस्य आत्मना परेषां हननम् आत्मनो वा परैः हननम् उभयम् अपि श्रेयसे भवतिइति आह
@@ -119,6 +124,11 @@ If you are slain in a righteous war by enemies, you shall thery attain supreme b
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उत्तरार्त्तम् पोर् सॆय्यामल् कॊल्लप्पडुवदु मिक्क केडु ऎऩ्बदऱ्काग, सऱ्पु ऎऩ्ऱ सॊल् मोक्षत्तैक् कूऱुमागैयाल् अर् जुऩऩ् सुवर्गम् वेण्डादवऩाऩालुम् कुऱैयिल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 परान् वा हत्वा – स्It is told in mula sloka ‘जित्वा’ and in Bhashya हत्वा. Swamy
@@ -179,6 +189,11 @@ Therefore, arise, assured that engagement in war (here the duty) is the means fo
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पलत्तिल् नोक् किऩ्ऱि उबदेसप्पडि पोर् पुरिन्दु इडैयिल् माण्डालुम् इट्ट 44 पडै कऱ्पडैयागैयाल् इदु मोक्षत्तिऱ्कावदु तिण्णम्। मोक्षमुम् स्वर्गमे। इळऩ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कुन्तीपुत्रस्य तव एतद् एव युक्तम् इत्यभिप्रायः – You are सिहीसुत the son of a lioness and should not behave like हरिणीकुमार - born of a she-deer. You are born in a noble clan and should not move away from the path of धर्म.
@@ -228,6 +243,11 @@ Therefore assuring yourself that the duty of fighting war leads to moksha, the s
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna then explains to the aspirant for liberation how to conduct oneself in war.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+जनगादिगळुक्कुप्पोले आगुम् इन्द पोगम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

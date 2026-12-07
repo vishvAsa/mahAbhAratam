@@ -52,6 +52,11 @@ I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain durin
 "अहं क्रतुः" \[9।16\] इत्य् उपक्रम्य एतावताधियज्ञाधिप्रजाधिवेदाध्यात्माधिदैवत-विवक्षेति केचित्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒरुवऩुक्कुक् कदि मुदलाऩवैयाग वस्तुक्कळ् अमैवदु नाऩ् अङ्गङ्गु अन्दर्यामियायिरुप्पदालॆऩ्ग। अदिदैवमाग इरुक्कुमवऱ्ऱै उदाहरिक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 9.19 9.19
@@ -153,6 +158,11 @@ Why say more; I am 'the being and the non-being.' Being is that which exists in 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वाऱु नाऩ्गु सलोगङ्गळाल् विरित्तबडि वॆगु विदमा यिरुप्पवऩ् नाऩॊरुवऩ् ऎऩ्ऱ इदु पोऩ्ऱ अऱिवे ज्ञाऩ यज्ञमागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 किम् अत्र बहुना ना उक्तेन? सद् असत् च अहम् एव – What more to say? I am only all that exists now and all that does not exist now.
@@ -224,6 +234,11 @@ Sentient and non- sentient entities constitute My body.
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, after depiciting the character of the noble-minded, whose enjoyment consists of only the experience of the Lord, and in order to bring into bolder relief their greatness, He describes the behaviour of ignorant men who covet the objects of desire.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩैक् कॊण्डु ऎऩ्ऩै उबासिप्पर् ऎऩ्ऱु कीऴुडऩ् कूट्टुग।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

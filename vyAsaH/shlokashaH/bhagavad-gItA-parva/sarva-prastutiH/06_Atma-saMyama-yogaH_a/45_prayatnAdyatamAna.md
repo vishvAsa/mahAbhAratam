@@ -39,6 +39,11 @@ title = "45 प्रयत्नाद्यतमानस्तु योग�
 ॥6.45॥ तद् एवं योग-भ्रष्टस्य पुनः संसिद्धौ यत्न-पर्यन्तम् उक्तम्; अथ तत एव तस्यात्म-प्राप्ति-लक्षण-परम-पुरुषार्थ-योगो ऽभिधीयते -- "**प्रयत्नात्**" इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+योगप्रष्टऩ् नऩ्गु मुयऱ्सि पॆऱुगिऩ्ऱाऩ् ऎऩ्ऱार् कीम्.अवऩुक्कु मेले वरुम् नऩ्मैयैच् चॊल्लुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ततः Because of that प्रयत्नात् यतमानस्तु योगी a Yogi who is putting effort and practicing it अनेक जन्मसंसिद्धः will get the benefits after several births संशुद्धकिल्बिषः and becomes purified having got rid of all sins परां गति याति and attains the vision of the Self. यत एवं योगमाहात्म्यम्; ततः –अनेक-जन्मार्जित-पुण्यसञ्चयैः संशुद्धकिल्बिषः, संसिद्धः संजातः प्रयत्नाद् यतमानः तु योगी चलितोऽपि पुनः परां गति याति एव ।
@@ -73,6 +78,11 @@ Because of such excellence of Yoga, through accumulation of merit collected in m
 **तु**-शब्द-द्योतितं पूर्वोक्तं व्यञ्जयितुं **चलितो ऽपी**त्य् उक्तम्।  
 **चलितो ऽपि पुनर्** इति वा **ततः**-शब्द-व्याख्या।  
 **परां गतिम्** इति -- योग एव वा तत्-साध्यात्म-प्राप्त्यादिर् वोच्यते।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पवत्तै योगप्रष्टऩ् पल जऩ्मङ्गळिल् योग योक्यऩाय् ऎल्लाम् पूर्त्ति सॆय्वाऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -110,6 +120,11 @@ aspect of Despite having gone astray once, owing to the remarkable a Yoga, with 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now speaks of the superiority of the Yogin above all others because of his being devoted to the supreme goal of human existence.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इडैयिऱ् पल पिऱविगळ् कऴिन्दालुम् पऴैय योक्यदै पोवदिल्लै।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

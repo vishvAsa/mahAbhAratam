@@ -69,6 +69,11 @@ title = "28 अयुक्तः प्राकृतः"
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि ञाऩम्। कर्म,कर्त्ता ऎऩ्ऱ मूऩ्ऱिल् सात्विगादि पेदम् तॊडङ्गियदु सॊल्लियायिऱ्ऱु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.28 18.28
@@ -144,6 +149,11 @@ who is 'depraved' means one who has the taste for black magic etc;
 
 गूढ-विप्रिय-कृत्त्वं शठत्वं, तच् च प्रकरणाच् छास्त्रोदित-तामस-कर्म-द्वारेत्याह -- **अभिचारादि-कर्म-रुचिर्** इति।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इडैयिल् ऎऩ्ऱु पू कूऱप्पॆऱ्ऱदे अदिलुम् अदऱ्कु मूलमाऩ निच्चयमाम् पुत्तियिलुम् सात्विगादि पेदत्तै मेले सॊल्लुगिऱार्।
+</details>
 </details>
 
 **नैकृतिकः** वञ्चन-परः;
@@ -218,6 +228,11 @@ who is 'despondent' is one given to excessive despondency;
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩ् मेल् इदऱ्कॆल्लाम् मुडिवाऩ पलऩ् सुगमागैयाल् अदिलुळ्ळ सात् विगादिबेदत्तैयुम् अऱिविप्पार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विषादी - अतिमात्रावसादशीलः, - undergoes severe depressions,
@@ -241,6 +256,11 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 "सूत्र सूत्रेण (वेष्टने)" \[धा.पा.10375\] इति धातुः;  
 सूत्रणं चिन्तनं ताच्छील्यार्थ-प्रत्ययः दीर्घ-सूत्रणाद् दीर्घ-सूत्री।  
 निरपराध-शकुन्तादि-ग्रहणार्थ-दीर्घ-सूत्र-कर्तृ-समानतया दीर्घ-सूत्रीत्य् औपचारिक-ग्रहणं तु मन्दम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+निच्चयमावदु ऐयप्पाडऱ्ऱ अऱिवु। कीऴे ज्ञाऩमॆऩ्ऱु कूऱियदु वेऱु। इदु वेऱु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -269,6 +289,11 @@ The doer who is Ayukhtha - unqualified as per shaastras and doing acts against s
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदु आत्मा वैप् पऱ्ऱिय अऱिवु : इदु मोक्षत्तिऱ्कुम् मऱ्ऱ पलऩुक्कुम् एऱ्ऱ वाऱु सास्त्रत्तिल् विदिक्कप्पट्ट कर्मावैप् पऱ्ऱि सास्त्र मूल मागप् पॆऱ्ऱ तॆळिवु। इत् तॆळिवुम् यदार्त्तमायुमिरुक्कलाम्, माऱु पट्टुमिरुक्कलामॆऩ्बदु मेले तॆळियप् पॆऱुम्-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

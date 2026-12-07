@@ -42,6 +42,11 @@ title = "28 अश्रद्धया हुतम्"
 शास्त्रीयस्यापि श्रद्धा-रहितस्यासत्त्वम् उच्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ई ऎऩ्ऱ पदत्ताल् सॊल्वदु एऩॆऩिल्, अच्रत्तैयागच् चॆय्वदु वैदिगमाऩालुम् वीणाय् असत् ऎऩ्ऩप्पडुमॆऩ्बदऱ्काग ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Arjuna, अश्रद्धया without faith यत् हुतं कृतं whatever was offered as aahuti in Yajnas दत्तं whatever was given as daana तपः तप्तं whatever tapas was performed तत् असत् इत्युच्यते that is said to be asat or inferior karma. तत् प्रेत्य न That will be of no use after death. इह न And will be of no use even in this world.
@@ -71,6 +76,11 @@ Offerings etc., when performed without faith, are Asat (i.e., unreal, bereft of 
 कृत-शब्दस्य हुत-दत्तयोर् अन्वयः।  
 "**तप्तम्**" इत्य् अनेन तपसः कृतत्व-सिद्धेर् हुत-दत्त-शब्दाव् अत्र भावार्थौ।  
 एवं कृत-शब्दस्य विशेषणतयाऽन्वये ऽपेक्षिते सामान्य-विषय-परोपकारादि-विषयत्व-कॢप्तिर् अयुक्तेति च भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+च्रत्तैयोडु सॆय्दाल् कूड आसुरच् चॆयलुक्कु पलऩ् इल्लै। वीण् वरुत्तमे यॆऩ्ऱार् कीऴ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -147,6 +157,11 @@ Why so; Because it is naught here or hereafter; it will not lead to release nor 
 [[लौकिकवचापेक्षया|लौकिक-वधापेक्षया ??]] पाप-न्यूनतया सद् वा, कल्याणत्वाभावाद् असद् वा ।  
 [[प्रशस्तः प्रविशेषणादसत्वमेव|प्रशस्तेति प्र-विशेषणाद् असत्त्वम् एव]] युक्तम् ।  
 श्रीः ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पोदु वैदिग कर्मावुम् च्रत्तै यिराद पोदु असत् ऎऩ्ऱार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

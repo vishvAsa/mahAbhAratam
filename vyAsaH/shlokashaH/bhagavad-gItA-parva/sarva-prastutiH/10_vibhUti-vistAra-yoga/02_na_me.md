@@ -39,6 +39,11 @@ title = "02 न मे"
 ॥10.2॥ वक्ष्यमाणस्य ज्ञानस्याति-दुर्लभत्वम् आदरणीयतरत्वायोच्यते -- **न मे विदुः** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उऩक्कु ऎऩ्ऩिडम् उळ्ळ प्रीदियै नाऩ् अऱिन्दाऱ् पोल् मऱ्ऱ पेर् अऱियार्। अदऩाल् पिऱर्क्कु ऎऩ्ऩैप् पोल् अऩ्बु उऩ्ऩिडम् इरादु। अदऩाल् ऎऩ्ऩिडमे केट्पदु तगुम्। इदु निऱ्क.ऎऩ् कुणमुम् विबूदियुम् पूर्णमाग अऱिन्दवर्दाम् यार् उण्डु। अदऩालुम् ऎऩ्ऩिडमे केळ् ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 महर्षयः Great sages, सुरगणाः groups of demi-gods, मे प्रभवं नविदुः do not know my greatness. देवानां महर्षीणां च For all great sages and demi-gods, सर्वशः in every way अहम् आदिः हि I am the primeval cause.
@@ -84,6 +89,11 @@ However supernatural the vision and however great the knowledge of the host of t
 प्रभावं विविच्याह -- **मम नामेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तेवदैगळुम् महर्षिगळुम् ऎऩ् मेऩ्मैयै नऩ्गऱियारॆऩ् पदु निच्चयम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सुरगणाः महर्षयः च अतीन्द्रियार्थदर्शिनः अधिकतरज्ञाना अपि मे प्रभवं - प्रभावं न विदुः - मम नाम-कर्म-स्वरूपस्वभावादिकं न जानन्ति - Though the groups of gods and great sages who are capable of supersensory perception and thus have much greater knowledge compared to others, they do not comprehend my greatness. Means they do not comprehend my name, acts, nature and others.
@@ -124,6 +134,11 @@ for the reason that I am the source in every way of these gods and great seers. 
 
 **सर्वशः** इति न देवानां कात्स्न्र्य-मात्रं विवक्षितम्, तस्य बहुवचनासङ्कोचाद् अपि सिद्धेः;  
 अतस् तद्-अभिप्रेतं व्यञ्जयति -- **तेषां स्वरूपस्येत्यादिना**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नाऩ् ताऩे अवर्गळिऩ् उऱ्पत्ति, अऱिवु, सक्ति ऎल्ला वऱ्ऱिऱ्कुम कारणमाऩवऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -175,6 +190,11 @@ The knowledge given to them by Me according to their meritorious deeds constitut
 इत्यादि-स्मृतिश् च द्रष्टव्या।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩामे मीण्डुम् कळळ् ऎऩ्ऱदु, अवर्गळ् तेव महर्षिगळागैक्कु ऎऩ्ऩ वेण्डुमो अव्वळवुम् नाऩ्दाऩे अळित्तिरुक्किऱेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तेषां देवत्व-देवऋषित्वादिहेतुभूत-पुण्यानुगुणं मया दत्तं ज्ञानं परिमितम्, अतः ते परिमितज्ञानाः मत्स्वरूपकादिकं यथावत् न जानन्ति - The knowledge which I have bestowed upon them as per their meritorious deeds according to whcih they have attained the position of god, maharshi etc., that knowledge is ned the position of god, maharshi etc., that knowledge is limited. So they are all of limited knowledge and they do not know my nature and others as it exists.
@@ -208,6 +228,11 @@ They cannot understand My power, My name, actions etc., My being their origin an
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to explain that knowledge about His real nature, which is beyond the grasp of gods etc., and which is the means for release from the evil that stands in the way of the rise of devotion.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आगैयाल् अवर्गळ् ऎऩ् विषयम मुऴुमैयुम् अऱियार् ऎऩ्ऱु उणर्त्तवाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

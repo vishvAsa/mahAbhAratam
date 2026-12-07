@@ -98,6 +98,13 @@ When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if 
 [[व साधने अलमस्वरूपविवेश ने इदं यह फलमिति|??]] [[अक्ष|अस्य]] प्रघट्टे उक्तं भवति ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒव्वॊरु पिऱवियिलुम् नडुनडुवे इरुक्कुम् निलैगळिल् इक्कुणङ्गळ् कारणमागिऩ्ऱमैयैक् कूऱिऩार्। इऩि अन्दिमगालत्तिल् कुणत्तिऩ् ऎऴुच्चिक्केऱ्प मऱ्ऱॊरु पिऱवियिलुम् वेऱुबाडु उण्डॆऩ्गिऱार् -
+
+सत्तुवगुणमाऩदु नल्लऱिवु मूलमागत्ताऩ् उयर्न्द लोगङ् गळिल् वाऴ्क्कैयळिक्कुम्। मरणगालत्तिल् सत्तुव कुणत्तिऩ् ऎऴुच्चियाऩदु अव्वऱिवुण्डागुमिडत्तिल् पिऱविक्कुक् कारणमा किऩ्ऱदु। अप्पिऱवियिल् अऱिवु पॆऱ्ऱ पिऱगु मेलुलगम् पॆऱलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यदा When सत्वे प्रवृद्धे तु the quality of satva is pronounced देहभृत् this embodied soul - kshetrajna प्रलयं याति if he dies, तदा then अमलान् those who are pure, उत्तमविदां those who have realized the knowledge of paramatman-jivatman लोकान् प्रतिपद्यते he attains the group of such exalted souls. यदा यदा सत्त्वं प्रवृद्धं, तदा सत्त्वे प्रवृद्धे देहभृत् प्रलयं - मरणं याति चेत्, उत्तमविदाम् – उत्तमतत्त्वविदाम्, आत्मयाथात्म्यविदां, लोकान् - समूहान् अमलान् – मलरहितान्, अज्ञानरहितान् प्रतिपद्यते - प्राप्नोति । सत्त्वे प्रवृद्धे तु मृतः आत्मविदां कुलेषु जनित्वा, आत्मयाथात्म्यज्ञानसाधनेषु पुण्यकर्मसु अधिकरोति इति उक्तं भवति ।  
@@ -137,6 +144,11 @@ When the quality of satva is high (means suppressing rajas and tamas),
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे लोगन् ऎऩ्बदऱ्कु मेलुलगङ्गळ् ऎऩ्ऱ पॆरुळल्ल। मेल् सलोगङ्गळै नोक्कि अदऱ्कु इणङ्गवुम् उरैप्पदाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

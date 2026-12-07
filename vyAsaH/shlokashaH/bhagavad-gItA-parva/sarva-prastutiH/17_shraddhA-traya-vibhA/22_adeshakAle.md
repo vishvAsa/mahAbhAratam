@@ -51,6 +51,11 @@ That gift which is given to unworthy recipients at wrong place and time, without
 देशादि-सम्पत्ताव् अप्य् असत्कृतत्वादि परिहर्तव्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+लौगिगमाऩ आहारत्तैप् पोले सास्त्रम् विदित्त यज्ञम् तवम् ताऩम् ऎऩ्बवऱ्ऱैयुम् सात्तुविग राजस तामसङ्गळागप् पिरित्तुत् तॆळिवित्तार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.22 17.22
@@ -99,6 +104,11 @@ Sloka
 <details><summary>आदिदेवानन्दः</summary>
 
 So far, the divisions due to differences of Gunas in respect of sacrifices, austerities and gifts as enjoined by the Vedas have been portrayed. Now is given the definition of Vedic sacrifices etc., according to their association with Pranava (i.e., the syllable Om), and as signified by the terms Tat and Sat.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि इन्द यज्ञादिगळ् वैदिगङ्गळॆऩ् पदऱ्कु अऱिगुऱियागच् चॊल्ल वेण्डुम् सॊऱ्कळैक् काट्टुगिऱार्। वेदम् ओदाद कार्यङ्गळिल् वेदबाह्यर्गळ् सॆय्युमवऱ्ऱिल् इवै सेरा
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

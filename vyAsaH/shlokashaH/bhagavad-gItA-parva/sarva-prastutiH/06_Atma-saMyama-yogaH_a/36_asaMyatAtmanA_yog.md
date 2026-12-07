@@ -75,6 +75,11 @@ Yoga is hard to attain even in spite of great efforts by one of unrestrained sel
 इति भावः।  
 **मे मतिः** इत्य् अनेन निस्-सन्देहत्वं विवक्षितम् इत्याह -- **दुष्प्राप एवे**ति।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कूऱियवाऱु मऩम् सञ्जलमायिरुप्पदाल्दाऩ् कर्मयोगमे सॆय् ऎऩ्गिऱेऩ्।
+</details>
 </details>
 
 **उपायतस्** तु **वश्यात्मना** पूर्वोक्तेन मद्-आराधन-रूपेणान्तर्गत-ज्ञानेन कर्मणा जित-मनसा यतमानेनायम् एव सम-दर्शन-रूपो योगो **ऽवाप्तुं शक्यः।**
@@ -94,6 +99,11 @@ But the same Yoga which is of the form of sameness of vision can be attained by 
 **यतमानेन** योगम् अभ्यस्यतेत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदुमूलम् मऩत्तुक्कु सत्वगुणत्तै वरुत्ति सॆय्यादवऩुक्कु समदर्सऩयोगम् वारादु।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** It is my view that Yoga is difficult for achievement by a person.c of unrestrained mind, however, it can be attained through proper means by him, who ceaselessly strives for it and has the mind under control.
@@ -108,6 +118,11 @@ But the same Yoga which is of the form of sameness of vision can be attained by 
 <details><summary>आदिदेवानन्दः</summary>
 
 Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is, which he has already heard about at the beginning of the teaching, 'Here there is no loss of effort' (2.40). There the greatness of Karma Yoga as inclusive of knowledge of the self with Yoga as its culmination was taught. This alone is the real greatness of Yoga.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴ्क्कूऱिय उबायत् ताल् मऩम् सुत्तमाऩाल् अप्यास वैराक्यङ्गळ् इडम् पॆऱुम्। योगम् ऎळिदिल् सित्तिक्कुम्।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

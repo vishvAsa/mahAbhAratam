@@ -45,6 +45,11 @@ title = "06 यं यम्"
 ॥8.6॥ न केवलम् ईश्वर-विषयान्तिम-प्रत्यय-स्वभावो ऽयम् इति मन्तव्यं, किन्तु सर्व-साधारणम् इदम् अत्राप्य् उक्तम् इति प्रयोजकाकारो "**यं यम्**" इति श्लोकेनोच्यत इत्याह -- **स्मर्तुर्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेल्वरुम् पिऱविक्कु सूसगमाऩ निऩैवे ऎवरुक्कुम् कडैसि यिल् वरुम्बडि ऎऩदु सङ्गल्प्पमागैयाल् वेऱु निऩैविल् विऴाद पडिक्कु ऎऩ्ऩै निऩैक्कवेण्डुमॆऩ्ऱ करुत्तिऩाले मेले यरुळिच् चॆय्गिऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.6 8.6 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
@@ -80,6 +85,11 @@ It is not that the nature of final thought is such with respect to Bhagavan. It 
 भाव-शब्दस्यात्र पदार्थ-परत्वे प्रस्तुत-भाव-शब्द-वैरूप्यं, "**तं तम् एती**"ति साजात्य-लक्षणा च।  
 **तं तम् एवैती**त्य् अत्र यत्र क्वचन जन्मनि सर्व-साधारण-तज्-जाति-योग-मात्र-व्युदासायोक्तं -- **मरणानन्तरम्** इति।  
 न ह्य् आदि-भरत-मृगत्वे जन्मान्तर-व्यवधानम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎवऩुम् मरणगालत्तिल् ऎदै निऩैत्तुक् कॊण्डे मरणम् अडैगिऱाऩो, अदऩैये यडैगिऱाऩ्। अप्पोदु अदै निऩैप्प तऱ्कुक् कारणम् अवऩ् तऩ् वाऴ्नाळिल् अडिक्कडि अदैये सिन्दित्तु अन्द वासऩै येऱियवऩाऩमैये। अदैयडैवदावदु- अदैप् पोऩ्ऱ तऩ्मैयैप् पॆऱुगै।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -128,6 +138,11 @@ The final thought arises only with reference to objects pervioulsy ruminated upo
 तस्मिन् भावो भावितो येनेति वा तद्-भाव-भावितः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(जडबरदर् ऎप्पोदुम् तऩ् माऩैये सिन्दित्तदाल् मुडिविल् माऩै निऩैत्तदऱ्केऱ्प ऒरु माऩागवे पिऱन्दार्। ऐच्वर्यम् निऱैन्द पगवाऩैये निऩैत्ताल् अवऩैप्पोल् ऐच्वर्यम् पॆऱुवाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सदा तद्भावभावितः - This explains the cause of अन्तिमस्मृति. It means तद्भावना वासितः - तस्मिन् भावो भावितो येन इति वा तद्भावभावितः. This shows the importance of अन्तिमस्मृति and Bhashyakarar was very concerned about all chetanas how they will get the right kind of smruti in the end and how will they uplift themselves and then found varaha charama sloka where Bhagavan says अहं स्मरामि मद्भक्तम् – a prapanna need not worry as Bhagavan himself will remember such a one and take him to uttama gati. Sloka
@@ -152,6 +167,11 @@ Clarifying further, Sri Krishna says that it is 'the nature of one's thought tha
 <details><summary>आदिदेवानन्दः</summary>
 
 As the final thought results only about an object previously contemplated upon,
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्माऩुबव सम्रुत्तियुळ्ळ पगवाऩैये निऩैत्ताल् अवऩैप् पोल् आत्माऩुबवम् पॆऱुगिऱाऩ्। मोक्षाऩन्दम् निऱैन्दवऩैये निऩैत्ताल् अवऩदु सायुज्यम् पॆऱुगिऱाऩ्।)
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

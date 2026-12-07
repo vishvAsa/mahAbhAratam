@@ -126,6 +126,11 @@ Therefore Karma Yoga is better than Jnana Yoga. For, it forms one's own duty, si
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+'ज्ञाऩयोगम् सॆय्यत् तॊडङ्गिऩाल् अदे जऩ्मत्तिल् आत् मावैक् काणलाम्; कर्मयोगत्तैच् चॆय्दु वन्दाल् ञाऩयोगम् तॊडङ्गुवदऱ्कु मुऩ्बे मरणम् नेर्न्दुविट्टाल् पलऩ् पॆऱत् तामदमागुमे' ऎऩ्ऩ वेण्डा।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः सुशकतया स्वधर्मभूतः कर्मयोगो – Here the specialty of our Bhashya is explained by Swamy Deshika in detail. The meanings of स्वधर्म and परधर्म is very special in our Bhashya as कर्मयोग and
@@ -197,6 +202,11 @@ For a person who lives practising Karma Yoga - which is his duty because he is a
 अनन्तरे ततो ऽनन्तरे वा फलं तावत् सिद्धम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तगाद ञाऩयोगत्तैत् तॊडङ् गिऩाल् ऒऩ्ऱुमे सॆय्ददागादु। कर्मयोगम सॆय्द वरैयिल् वीणा कामल्, मरणम् नेरिट्टालुम् उडऩे मऱु पिऱवियिल् काक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्तरायहततया अनन्तरजन्मनि अपि अव्याकुलकर्मयोगारम्भसंभवात् – अन्तराय means calamities. As it is without any calamities, even in another birth it can lead one to continue Karmayoga to completion. Because the experience of sense objects for the senses is happening for a long time. So making them experience similar objects (सजातीयविषय) would not lead to complete discontinuation of the very nature of Karmayoga at any time. The meaning of अव्याकुल here is अविकल – that is without any shortcoming. With continued practice, one would be able to take karmayoga to completion without any shortcoming is the gist. All these were told briefly earlier also in the sloka नेहाभिक्रमनाशोस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्’ etc. This will also be explained further in ‘पार्थ नैवेह नामुत्र’ etc in sixth chapter. The word सम्भवात् means possible – as it cannot be said decidedly that in the very next birth itself karmayoga can be taken to completion. So it is said there is a possibility. The end fruits are definitely achieved – it can be in the next or some birth after that, is the meaning.
@@ -256,6 +266,11 @@ Jnana Yoga is fraught with fear because of the possibility of errors for anyone 
 "यदि विगुणस्य कर्म-योगस्य जन्मान्तरस्थं फलम् अभिप्रेत्य श्रेयस्त्वम् उच्यते, तर्हि ज्ञान-योगस्यापि तथा किं न स्यात्?" इत्य् अत्र चतुर्थं पादं व्याख्याति -- **प्रकृती**ति।  
 जन्मान्तरस्थं फलं न सम्भवतीत्य् अभिप्रायेण **भयावह** इत्य् उच्यते।  
 स्वरूपेण विच्छिन्नस्य कथं जन्मान्तरे ऽपि फलम्? अविच्छिन्नस्य विगुणस्य फलं विलम्बितम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(इन्द च्लोगत्तिऱ्कु - तऩ् वर्णाच्रमदर्मत्तै विट्टुप् पिऱवर्णा च्रमदर्मत्तैच् चॆय्वदु अच्चत्तिऱ्कु इडमागुमॆऩ्ऱ पॊरुळ् सन्दर्बत्तिऱ्कुच् चेरादु। 18म् अत्यायत्तिलुम्
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

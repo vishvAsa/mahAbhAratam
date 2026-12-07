@@ -40,6 +40,11 @@ title = "36 अवाच्यवादांश्च बहून्"
 पुनर् आगामिनाप्य् अपकारेणास्थान-स्नेहत्वं द्रढयतीत्य् अभिप्रायेणाह -- **किञ्चेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विरोदिगळाऩ महारदर्गळुम् मऱ्ऱवरुम् सॊल्लप् पोवदै युम् नी अऩुमाऩम् पण्णवेण्डुमॆऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तव अहिताः Your enemies तव सामर्थ्यं निन्दन्तः ridiculing your ability बहून् अवाच्यवादांश्च वदिष्यन्ति will talk many things which are not worthy of talking towards a person such as you ततः दुःखतरं किं नु what greater calamity can there be than that?
@@ -76,6 +81,11 @@ Moreover, your enemies, the sons of Dhrtarastra, will make many remarks unuttera
 अहित-शब्दो ऽत्रावाच्यवाद-हेतु-पर इत्य् अभिप्रायेणाह -- **शत्रवो धार्तराष्ट्रा** इति।  
 यदि च भीष्म-द्रोण-कृप-शल्यादयः किञ्चिद् वदेयुः, तदा शौर्य-गौरवादिना सह्येतापि;  
 कथं पुनर् अशूरैः शूराभिमानिभिर् महापकारिभिः कृतान् बहून् अवाच्य-वादान् सहेथा इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मावदु आयुदङ्गळाल् निरायुदबाणियाऩ ऎऩ्ऩैक् कॊऩ्ऱाल्गूड नऩ्मैयॆऩ्ऱाय्। एऩ् कॊल्लुवार्गळ्!
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -145,6 +155,11 @@ Can there be anything more painful to you than this; You yourself will understan
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नम् ऎदिरिल् अर्जुऩऩ् ऎम्मट्टुमॆऩ्ऱु मिगमिगत् तगाद सॊऱ्कळै उऩ् सॆविबड सॊल्लि उऩ्ऩैत् तुऩ्बप्पडुत्तवऩ्ऱो अवर्गळ् निऩैप्पदु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 – It is better to die than listen to this kind of bad words which are not deserving of a person of your stature. It is as though Krishna is telling Arjuna that later during the wat you will think of killing even Dharmaraja in one situation. Krishna is reminding Arjuna what is his true nature. Arjuna had a pratijna – if someone talks ill of my Gaandheeva, I will kill them, if not, I will do agnipravesha (jump into a fire and die). One day bhishma told duryodhana that he will capture dharmaraja and fought fierecely and caused much grief to him. Arjuna had a tough time getting him out. Then dharmaraja says ‘what is the use of keeping this gandheeva, burn it’. Then Arjuna has to kill him but cannot kill his elder brother and so he said he will do agnipravesha. This is going to happen later during the war and it is as though Krishna is telling him ‘you are such a person’. So such a person you are who could not tolerate if someone talks ill of even gandheeva and now if your enemies who have given so much trouble to you, if they talk ill of you only, how will you tolerate.
@@ -178,6 +193,11 @@ What could be more distressing than this?..
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now says that for a hero, enemies being slain by oneself and oneself being slain by enemies are both conducive to supreme bliss.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अहिदमाऩवर् हिदम् तेडुवरो।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

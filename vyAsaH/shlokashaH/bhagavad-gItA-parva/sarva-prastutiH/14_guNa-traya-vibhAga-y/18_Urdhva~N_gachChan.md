@@ -68,6 +68,11 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 [[शिष्टमद्वादशे|शिष्टम् अष्टादशे]] ॥
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि पडिप्पडियाग ओङ्ग, मुडिवाऩ पलऩैक् कूऱुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सत्त्वस्थाः Those established in satva guna ऊर्ध्वं गच्छन्ति will move upwards and get liberated from samsara. राजसाः Those having excess of rajasa guna मध्ये तिष्ठन्ति will stay in the middle of samara only. जघन्यगुणवृत्तिस्थाः Those in very lowly quality and lowly activities तामसाः who are established in the quality of tamas अधोगच्छन्ति go downwards. एवम् उक्तेन प्रकारेण सत्त्वस्था ऊर्ध्वं गच्छन्ति - क्रमेण संसारबन्धात् मोक्षं गच्छन्ति । रजसः स्वर्गादिफललोभकरत्वाद् राजसाः फलसाधनभूतं कर्म अनुष्ठाय तत्फलम् अनुभूय पुनः अपि जनित्वा तदेव कर्म अनुतिष्ठन्ति इति मध्ये तिष्ठन्ति ।  
@@ -110,6 +115,11 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the 'middle'. This is mostly suffering, as it is characterised by rirths.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(मोक्षलोगम् मेले ऒऩ्ऱु उळदॆऩ्बदै इसैयादवर् इन्द च्लोगत्तिल् सत्तुव कुणच्चिऱप्पुक्कुप् पलऩाग उयर्न्द तेवलोग वाऴ्वैये कूऱुवर्। सत्तुवगुणम् सिऱन्दाल् आत्म ज्ञाऩमे वरुवदाल् अदऩ् पलऩाग मोक्षत्तैक् कूऱुवदे तगुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 रजसः स्वर्गादिफललोभकरत्वाद् राजसाः फलसाधनभूतं कर्म अनुष्ठाय – The effect of the quality of rajas is to generate desire for experience of pleasures in heavens and others and so those who have excess rajas perform karmas which are means to attaining such fruits,
@@ -144,6 +154,13 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 <details><summary>आदिदेवानन्दः</summary>
 
 Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever worse in them. They go 'downwards' i.e., to the lowest state among human beings, then to the condition of animals; then to that of worms; insects etc., then of immovable things, and even to the condition of shrubs and creepers, and ultimately to the condition of stones, wood, clod of earth, straw etc.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मोक्ष लोगमाग वैगुण्डमाम् नित्य विबूदियुम् उळदे। ऎऩवे विसिष्टात् वैद सित्तान्दत्तिल् कीऴ्क् कूऱुयवाऱु पदवुरैयाम्)
+
+ऎऩ्बदऩ् विरिवाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -182,6 +199,11 @@ Those caught in Tamas slide to lower levels with Tamas increasing - they touch l
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches about the manner of those in whom the Sattva has gradually increased by adopting special holy food and performance of special disinterested deeds, and who thus rise upward by transcending the Gunas.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कुणङ्गळिऩ् सॆयल्गळैक् कूऱिय पिऱगु अन्द कुणङ्गळिल् अगप्पडामल् आत्मावैक् काक्क वऴि कूऱ वेण्डुमे-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

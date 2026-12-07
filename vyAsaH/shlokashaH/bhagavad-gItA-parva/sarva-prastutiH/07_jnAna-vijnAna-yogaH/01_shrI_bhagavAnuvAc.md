@@ -100,6 +100,11 @@ ME very firmly as his essential nature itself would completely be lost when ther
 तेन चात्र मनो विशेष्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ् अऩुबवमिऩ्ऱि TR र -अन्दप् पडियैक् केळ्। सत्तै पॆऱादवऩाय् उण्मैयऱियादबोदु मऩत्तिऱ्कु ऎऩ्ऩिडम् पऱ्ऱु वारादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मत्प्रियत्वातिरेकेण – One for whom I am the object of Loving worship is मत्प्रिय. Being like that is मत्प्रियत्व. That is due to excessive love towards Paramatman. मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या – The word विभूति or glory indicates HIS retinue, followers, divine weapons etc which are unique to HIM.
@@ -143,6 +148,11 @@ the Supreme Person 2) concealment of that 'Bhagavath swaroopa' by Prakriti, 3) s
 
 अनुभव एव धारको यस्येति [[बहुबीहिः|बहुव्रीहिः]], "मदाश्रय" [[इत्यमेव|इत्य् एतद् एव]] ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ् अऩुबवमिऩ्ऱि इरुप्पुक्कॊळ्ळाद निलैयुण्डागादु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -209,6 +219,11 @@ The Lord said Listen attentively to My words imparting knowledge to you, by whic
 "**तच् छृणु**" इति प्रतिनिर्देश-वशाद् उत्तर-श्लोकालोचनया उक्ति-श्रवणयोर् एक-विषयत्व-सिद्धेश् चात्र **यथा** इति शब्दो ज्ञान-पर इत्य् अभिप्रायेण **येन ज्ञानेनोक्तेन ज्ञास्यसी**त्य् उक्तम्।  
 उक्तेन वक्ष्यमाण-वाक्य-प्रतिपाद्येनेत्य् अर्थः।  
 श्रूयमाण-विषयस्यादृष्ट-चरत्वाच् छ्रोतुरवधान-करणं प्रथम-श्लोक-प्रयोजनम् इति दर्शयति -- **अवहित-मना** इति॥
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव् वाऱागि योगत्तिलिऴिवदऱ्कु अऱियवेण्डुमळवुक्कुक् कुऱैवऱ ऎल् लाम् कवऩत्तुडऩ् केट्टुत् तॆळिवायाग।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

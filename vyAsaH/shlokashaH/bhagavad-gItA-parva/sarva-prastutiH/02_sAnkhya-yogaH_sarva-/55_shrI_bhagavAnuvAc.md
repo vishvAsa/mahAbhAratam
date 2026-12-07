@@ -94,6 +94,13 @@ The Lord said When a person is satisfied in himself with himself, i.e. when his 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+स्त्तिददी ऎऩ्ऱु सॊल्लप्पडुवाऩ्।
+
+अवऩ् मऩत्तिलिरुन्द आसैयॆल्लाम् मीण्डुम् ऎऴादवाऱु ऒऴिय वेण्डुम्। आत्म विषयत्तिले पूरण क्रुप्ति वेण्डुम्। नडै वीडै पावऩै यॆल्लाम् आत्मावैप् पऱ्ऱियेयाम्। इवऩ् सरियाऩ स्त्तिदप्रज्ञऩ् - इन्द निलैक्कु कळि ऎऩ्ऱु योग सास्तिरत् तिल् पॆयर् ऎऩ्बर् तात्पर्य सन्द्रिगैयिल्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 वृत्तिविशेषकथनेन स्वरूपम् अपि उक्तं भवति इति वृत्तिविशेष उच्यते
@@ -165,6 +172,11 @@ This is the highest form of devotion of knowledge.
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, the lower state, not far below it, of one established in firm wisdom, is described:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेले मूऩ्ऱु निलैगळुक् कुम् तऩित् तऩिप् पॆयर् उण्डॆऩ्ऱु कुऱिप्पर्। इदऩिऩ्ऱु नाऩ्गु विदमाऩ पॆयरुम् कूऱिऩदागुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -50,6 +50,11 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 सत्त्वस्य तु विशेषतो मुमुक्षोर् अपेक्षितत्वात् तद्-अनन्तरोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आहारत्तिल् सात्विगमाऩवैगळैक् कुऱिक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.8 17.8

@@ -77,6 +77,11 @@ I am the Self dwelling in the heart of all beings who constitute My body.
 आत्म-गुण-द्वय-मध्ये विग्रह-गुण-निवेशनस्यानुचितत्वाच् च ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+यागिऱेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्र सर्वभूतानां प्रवर्तनरूपं नियमनम् आत्मतया अवस्थाय इति इमम् अर्थं योगशब्दनिर्दिष्टं सर्वस्य स्रष्टृत्वं पालयितृत्वं संहर्तृत्वं च इति सुस्पष्टम् आह -
@@ -119,6 +124,11 @@ What is called 'Self' is in every way the supporter, controller and the principa
 तत्र त्व् एवं विवेकः -- यस्य चैतन्य-विशिष्टस्य यद् द्रव्यं सर्वात्मना स्वार्थे नियन्तुं धारयितुं च शक्यम् इत्यादि शरीर-लक्षण-वाक्यम् अपि भाव्यम्।  
 शरीर-लक्षणान्तराणि च तत्र तत्र विस्तरेण प्रतिक्षिप्तानि।  
 चैतन्य-विशिष्टं प्रत्य् अपृथक्-सिद्ध-विशेषण-भूत-द्रव्यं शरीरम् इति भाष्याभिप्रेतो ऽस्माकं निष्कर्षः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उलगम् ऎऩक्कु विबूदियागैयावदु - अदऩुडैय उऱ्पत्तियुम् इरुप्पुम्, अऴिवुम् ऎऩक्कु अदीऩमागै ऎऩ्ऱु 7-वदु च्लोगत्तिल् पाष्यत्तिले अरुळिऩार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -200,6 +210,11 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 एतत्-[[पूर्वोतरार्धाभ्यां|पूर्वोत्तरार्धाभ्यां]] [[कचिनिर्धारणधष्ठी|क्वचिन् निर्धारण-षष्ठी]] [[कविरन्यथाऽपीति|क्वचिद् अन्यथा ऽपीति]] [[विधामेदो|विधा-भेदो]] [[हाप्यते|ज्ञाप्यते]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे अवऩुक्कु सरीरमागै विबूदियॆऩ्ऱुम् स्रुष्टि मुदलाऩवऱ्ऱिऱ्कुक् कारणमागै योगमॆऩ्ऱुम् कूऱप् पडुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा वक्ष्यते - 'सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च' (15 ' (15-15) 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।  
@@ -277,6 +292,11 @@ The Srutis also declare: 'He who, dwelling in all beings, is within all beings, 
 चिद्-अंशं प्रति शरीरित्वं प्रपञ्चयद् वाक्यम् उपादत्ते -- **य आत्मनी**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अङ्गे योगमावदु अमलऩाय् तोषमॊऩ्ऱुमिऩ्ऱि कल्याण कुणम् उडैमै ऎऩ्ऩप्पट्टदु। इव् इरण्डु इडमुम् ऒऩ्ऱोडु ऒऩ्ऱु मुरण्बडुम् पोलुमॆऩ्ऩिल् - इङ्ङऩम् करुत्तुक्कॊळ्ग- ऒव्वॊरु वस्तुविऩ् उऱ्पत्ति विषयमागवुम् इरुप्पु विषयमागवुम् प्रव्रुत्ति विषयमागवुमुळ्ळ नियमऩम् विबूदियॆऩ्ऱु कीऴे कूऱियदु अव्वाऱे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तैत्तिरीय – तत्सृष्ट्वा, तदेवानुप्राविशत्, तदनुप्रविश्य, सच्चत्यच्चाभवत्, निरुक्तं चानिरुक्तं च, निलयनं चानिलयनं च, विज्ञानं चाविज्ञानंच, सत्यं चानृतं च सत्यमभवत् महानारायणोपनिषत् – योऽहमस्मि ब्रह्माहमस्मि, अणोरणीयान् महतो महीयान् आत्मा गुहायां निहितोऽस्य जन्तोः, अतश्च विश्वा ओषधयो रसाश्च येनैष भूतस्तिष्ठत्यन्तरात्मा, य आविवेश भुवनानि विश्वा, पति विश्वस्यात्मेश्वरम्, विश्वमेवेदं पुरुषः, यच्च किञ्चित् जगत्यस्मिन् दृश्यते श्रूयतेऽपि वा, अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः श्वेताश्वतरोपनिषत् – सर्वाजीवे सर्वसंस्थे बृहन्ते तस्मिन् हंसो भ्राम्यते ब्रह्म चक्रे, (भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया), एतत् ज्ञेयं नित्यमेवात्मसंस्थं नातः परं वेदितव्यं हि किञ्चित्, (Brahman is dwelling eternally in the Jivatman as the inner self), भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्ममेतत् – everything is summarized here.
@@ -321,6 +341,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 **एवम् आत्मतयावस्थितो ऽहम्** इत्य् अनेन निर्विकारस्य स्वस्यैवोपादानत्व-स्थापनम्।  
 देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तोषमिऩ्ऱि कल्याणगुणम् उडैयऩागै योग मॆऩ्बदुम् अव्वाऱे।
+</details>
 </details>
 
 
@@ -334,6 +359,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे 'आदिच्च मत्यञ्ज अन्द एव स' ऎऩ्ऱु कूऱिय स्रष्ट्रुत्वम्, पालयित्रुत्वम् सम्हर्त्रुत्वम् ऎऩ्बऩ ऎऩ्ऩ ऎऩ्ऩिल्-ऎम्बॆरुमाऩ् उऱ्पत्तिस्त्तिदिलयङ्गळिऩ् नियमऩम् सॆय्युम्बोदु ऎऩ्ऩविदमाऩ सामक्रियोडु सेर्न्दिरुक्किऱाऩो, ऎदॆदु इल्लैयागिल् अन्दन्द नियमऩम् इडम् पॆऱादो, अदैक् कॊण्डु आदि मत्यान्दमागैयाम्। इदु नियमऩत्तिऩुम् वेऱु। योगत्तिऱ् सेर्न्ददु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -383,6 +413,11 @@ To amplify, god, man, bird, tree etc while connoting physical forms end up in 's
 <details><summary>आदिदेवानन्दः</summary>
 
 Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as 'grammatical co-ordination.' It is a context in which a number of words, usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अददऩ् उळ्ळे पुगुन्दिरुन्दु अददऱ्कु नियमऩम् सॆय्युम् पोदुम् अदऩाल् तोषम् तऩ्ऩिडम् तट्टादबडि तऩ्ऩै वैत्तुक् कॊळ्ळुगिऱाऩ्। आग सक्तिगारुण्यवात्सल्य स्वामित्वादिगळाऩ स्रुष्ट्रुत्वादिगळुम् निर्दोष कल्याण कुणागरत्वमॆ वेमॆण्डु योगमागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -72,6 +72,11 @@ title = "06 ये तु"
 But those who, with a mind 'focused on Me,' the Supreme Self, and 'intent upon Me,' namely, holding Me as their sole object, dedicating to Me all their actions - i.e., including all worldly actions like eating which are meant for supporting the body, as also Vedic rites like sacrifices, gifts, fire-offerings, austerities etc., generally done by worldly-minded people for other purposes -
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+जीवात्मावैक् काण वेण्डुमॆऩ्ऱ कवलैयुम् इवर्गळुक्कु नीङ्गिविट्ट पडियाल् ऎऩ्ऩैये कुऱित्तु ऎदैयुम् सॆय्वर्। कैवल् यत्तिले नोक्कु उळ्ळ सिल जीवयोगिगळुक्कु-रऩा एऩ्। ऎऩ् ऎऩ्ऱु प्रक्रुदियै कर्त्तावाग निऩैप्पवरुक्कु - ऎऩक्के ऎल्लाम् अर्प् पणम् सॆय्वदॆऩ्बदु इल्लामऱ् पोम्। पक्तर्गळुक्कु अव्वाऱिल्लै। इवर्गळुक्कु ऎऩ्ऩैप् पॆऱुदऱ्काऩ ऎऩदु अऩुबवम् विरैविलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भगवन्तम् उपसीनानां युक्ततमत्वं सुव्य क्तम् सुव्य क्तम् आह –
@@ -126,6 +131,11 @@ worship Me and meditate on Me with exclusive devotion, namely, with devotion wit
 **स्वयम् एवेति** -- न तु फलापेक्षयेत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि पॊदुवागक् कूऱि अर्जूऩऩै इदिल् एवुगिऱार् - इदु ऎदऱ्काग ऎऩ्ऩिल्-जीवयोगबरमात्म योगङ्गळ् सॊल्लप् पॆऱ्ऱऩवे। अवऱ्ऱै अऩुष्टिप्पदऱ्कु सक्ति असक्तिगळै आय्न्दु पडिप्पडियागच् चॆय्युम् मुऱैयै उबदेसिक्क करुदि, अन्द वरिसैयै नऩ्गु अऱिय अवऩुक्कु आवल् उण्डावदऱ्काग मुडिवाऩ पक्ति योगत्तैये अर्जुऩा नी अऩुष्ट्टि ऎऩ्गिऱार्। 'अदैक् केट्ट वुडऩे मुडियविल्लैये ऎऩ्ऱु तिगैप्पाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मां ध्यायन्तः उपासते - ध्यानार्चनप्रणामस्तुतिकीर्तनादीनि स्वयम् एव अत्यर्थप्रियाणि प्राप्यसमानि कुर्वन्तो माम् उपासते इत्यर्थः - मां ध्यायन्तः उपासते – means involve in contemplation, worship, prostratin means involve in contemplation, worship, prostrating, chanting my g, chanting my names and other such acts with the idea that they are equal to the object of attainment as they by themselves are most dear to them, and thus they meditate on ME is the meaning.
@@ -154,6 +164,13 @@ to these I become soon their saviour from the sea of Samsara which, on account o
 **मत्-प्राप्ति-विरोधितयेति** मृत्युत्वोपचार-निमित्तम्।  
 सत्यां हि भगवत्-प्राप्ताव् अमृतत्वम्।  
 "न" इत्यस्य व्यस्ततया क्रियान्वय-भ्रम-व्युदासाय -- **अचिरेणैव कालेन समुद्धर्ते**त्य् अन्वय उक्तः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उडऩे पडिगळैक् काट्ट वेण्डुम्' ऎऩ्ऱ करुत्तिऩाल्।
+
+जीवयोगपरमात्मयोगविषये सोपानक्रमः इत उपदेष्टव्यः इत्यालोच्य तदर्थं तस्योत्तमपर्वारोहा- शक्तिज्ञानं परीक्षितुं भगवद्भक्तिरेव त्वया कर्तव्येत्युपदिशति ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

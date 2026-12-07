@@ -17,6 +17,11 @@ title = "+०३ कर्म-योगः"
 इति-कर्तव्यतात्वं प्रथयति तद् एवम् इति। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऱ्कु मेल् नाऩ्गु अत्यायङ्गळाल् इरण्डाम् अत्यायत् तिऱ् सॊऩ्ऩ कर्मयोग ज्ञाऩयोग लक्ष्य योगङ्गळै विरित् तुरैक्किऱार्। अदऩाल् अर्जुऩऩ् तऩक्कुक् कर्मयोगमे तगुमॆऩ मुडिवु सॆय्वदाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 The सङ्गति is being told here for the adhyaya. First there could be doubt that the second chapter is talking about the जीवात्म only. This shastra being मोक्षशास्त्र, it should talk about परमात्मन्. Why is the nature of Jivatman told and how is this relevant in मोक्षप्रधानशास्त्र? This doubt is cleared here by detailing that the knowledge of the Jivatman is accessory to upasana and the same is established with shruti pramanas.

@@ -48,6 +48,11 @@ Between these verses the Vulgate reads the 10th verse of Ch. VI of the present e
 इति प्राग्-उक्तं व्यनक्ति **विद्या-विनय** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्म साक्षात्कारमावदु मऱ्ऱ आत्माक्कळुक्कुम् तऩक्कुम् उळ्ळ सममाऩ निलैयुडऩ् आदमावैक् काणल् ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विद्याविनयसंपन्ने Towards one who is learned and has humility, ब्राह्मणे towards a mere Brahmin, गवि a cow, हस्तिनि an elephant शुनिचैव and a dog श्वपाकेच and one who eats the flesh of a dog पण्डिताः समदर्शिनः the wise that is those who have realized the real nature of the Self perceive all of them as equal.
@@ -78,6 +83,11 @@ The wise, that is those who have realized the real nature of the Self, perceive 
 
 सात्त्विक-राजस-तामसरूपानेकोदाहरणाभिप्रेतम् आह -- **अत्यन्त-विषमेति**।  
 **आत्मस्व्** इति शरीराणाम् अन्योन्य-वैषम्य-निषेधो दुश्शक इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नीसऩिडमुम् कूड सममागवे वासियऩ्ऱिये यिरुप्पदागक् काण्बर्।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
@@ -116,6 +126,11 @@ The sages are those who know the real nature of the self in all beings. They see
 यत् [[स्वरूपभाविर्भूतञ्चव शिरोमनेत्|स्वरूपाविर्भूतं च भवेत्]], तत्-स्वरूपानुभव-मात्रं तु भवतीति तात्पर्येणैवम् उक्तम् ।  
 [[मनिवर्त्यवस्थ स्वरूपमन्ती|अनिवर्त्यावस्थं स्वरूपम् इति]] । क्रम-25
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तऩ् आत्मावैक् काण्बवर्, 'ऎल्ला आत्माक्कळुम् इदु पोल वे इरुक्किऩ्ऱऩ। उडल् मुदलाऩवऱ्ऱिल् पोल् आत्म स्वरूबत्तिल् वॆव्वेऱु निलैयिल्लै' ऎऩ्ऱु उणर्वर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

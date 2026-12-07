@@ -99,6 +99,11 @@ Thus, this Sastra, the most mysterious of all mysteries and which teaches My asp
 तत्र 'ये ते' इति, 'किम् इवास्ति' इति च पाठः ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द पुरुक्षोत्तमत्वज्ञाऩमे ऎल्ला ञाऩमुम् उबायाऩुष्ट्टाऩमुमॆऩ्ऱार् कीऴ्। इन्द सास्त्रार्त्त ज्ञाऩमे अडिप् पडै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इति एतत् पुरुषोत्तमत्ववेदनं पूजयति –
@@ -161,6 +166,11 @@ By understanding this, a man will become truly wise and will have fulfilled his 
 इत्य् अभिप्रायेणाह -- **यच् च तेन कर्तव्यम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्दत् तत्तुव ज्ञाऩ मूलम् उबाय ज्ञाऩम् उबाया नुष्ट्टाऩमुम् उण्डामागैयाले अवै यॆल्लाम् इदुवे ऎऩ्बदु तगुमॆऩ्ऱु इदऩै कौरवित्तुक् कूऱिऩबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एतद् बुद्ध्वा बुद्धिमान् स्यात् कृतकृत्यः च - मां प्रेप्सुना उपादेया या बुद्धिः सा सर्वा उपात्ता स्यात् – Knowing this all the intellect that is needed one who wants to attain ME would be acquired.
@@ -208,6 +218,11 @@ He gets all spiritual fulfilment by this knowledge, except the direct vision of 
 
 इति कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां पञ्चदशोऽध्यायः॥15॥
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि उबाय ज्ञानानुष्ट्टाऩत्तिऱ्काऩ विरिवु मेल् अत्तियायङ्गळिलाम्। अदऱ्कु इदु कुऱिप्पागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

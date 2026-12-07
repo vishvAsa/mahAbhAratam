@@ -54,6 +54,15 @@ title = "15 पश्यामि देवांस्तव"
 Arjuna said O Lord! I behold in Your body all gods and all classes of living beings as also Brahma, the four-faced ruler of the cosmic egg.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अञ्जुळवु अर्जुऩऩ् सॊऩ्ऩदावदु-
+
+पार्क्किऱेऩ्।
+
+ऒरु तेवदै, ऒरु पिराणि, ओर् रिषि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 देव O Lord, तव देहे in your body देवान् all the gods तथा and in the same way सर्वान् भूतविशेषसंघान् the entire gamut of beings ब्रह्माणं and Chaturmukha Brahma कमलासनस्थम् ईशं and Ishvara who abides by Brahma’s wishes सर्वान् ऋषींश्च and all sages दिव्यान् उरगांश्च and divine serpents पश्यामि I behold.
@@ -93,6 +102,11 @@ O Lord! I am seeing all the gods in your body.
 <details><summary>आदिदेवानन्दः</summary>
 
 So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva abides by the directions of Brahma.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒरु नागम् विडामल् मेल् नडु कीऴ् उलगङ्गळिलुळ्ळ ऎल्लावऱ्ऱैयुम् ऎल्लाम् पडैक्कुम् पिरमऩैयुम्, अवऩुक्कु अडङ्गि निऱ्कुम् सर्व सम्हारियाऩ परम सिवऩैयुम् उमदु विराट्रूबत्तिल् पार्क्किऱेऩ्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

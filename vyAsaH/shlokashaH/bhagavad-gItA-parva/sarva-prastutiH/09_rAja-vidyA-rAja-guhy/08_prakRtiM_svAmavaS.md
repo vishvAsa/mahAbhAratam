@@ -96,6 +96,11 @@ Operating My Prakrti, with its wonderfully variegated potency, I develop it eigh
 **विसृजामि** -- विविधं सृजामि; विचित्र-नाम-रूप-देश-काल-भोगादि-युक्तं करोमीत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+स्रुष्टिस्त्तिप्रव्रुत्तिगळ् तऩक्कु अदीऩमॆऩ्ऱार्। आऩाल् पडैक्कप्पडुम् पिराणिगळिऩ् सुगदुक्कङ्गळिलुळ्ळ वासिक्कुम् नीरे कारणमागि उमक्कु तयैयिल्लादवऩ् पक्षबादि ऎऩ्ऱ कुऱ्ऱङ्गळ् उण्डामे ऎऩ्ऩ, अव्वाऱिल्लैयॆऩ्ऱु माऩ्मियत्तै निलैनाट्टुगिऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अवष्टभ्य अष्टधा परिणमय्य – The creator taking the material for creation as the locus is अधिष्ठान. That is making that material to attain a different state as per the wish of the creator. That is told as the meaning of अवष्टभ्य - अष्टधा परिणमय्य. That is told earlier ass भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।  
@@ -136,6 +141,11 @@ I develop my prakriti eight-fold by virtue of 'variegated potency' and send fort
 <details><summary>आदिदेवानन्दः</summary>
 
 If this is so, it may be urged, inealities of creation can be said to affect the Lord with cruelty, partiality etc. To this, the Lord answers:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+रिगळिऩ् A । M4}29-12-63/70
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

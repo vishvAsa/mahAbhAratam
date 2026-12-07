@@ -49,6 +49,11 @@ title = "12 श्रेयो हि"
 उक्तम् उपपादयति -- **श्रेयो हि** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि, कुऱित्त जीवात्म योगत्तिऱ्कुम् निष्काम कर्माऩुष्ट्टाऩत्तिऱ्कुम् नडुविलुळ्ळ पडिगळैयुम् काट्टि, मेलाऩबडियिल् एऱमाट्टादवऩुक्कुक् कीऴ्प्पडियिल् निलैत्तिरुप्पैक् कात्तुक् कॊळ्वदे नलम्; अदु तवऱिऩाल् मेलेऱवागादु; अदु निलैत्ताल् विरैविल् मेलेऱलामॆऩ्ऱु तॆळिविक्किऩ्ऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अभ्यासात् Compared to the practice of repeated remembrance of Bhagavan without love ज्ञानं श्रेयः हि is not the knowledge of the form of realization of Self better? ज्ञानात् Compared to the knowledge of the realization of Self that is not yet fructified ध्यानं विशिष्यते contemplation of the nature of the Individual Self is better. ध्यानात् Compared to such contemplation on the nature of the Self which is not perfected कर्मफलत्यागः karmas performed with the renouncing of fruits is better. त्यागात् अनन्तरं शान्तिः After performance of karmas done with fruits renounced only peace of mind is achieved.
@@ -92,6 +97,11 @@ More than the practice of remembrance (of the Lord), which is difficult in the a
 "श्रेयः" इत्य् अस्य "**विशिष्यते**" इत्य् अस्य च समानार्थत्व-ज्ञापनाय  
 **हितत्वे विशिष्यत** इत्य् उक्तम्।  
 व्यवहितोपायस्यापि सौकर्यातिशय-लक्षणम् अत्र हितत्वं, न तु मुख्यत्वादि-रूपम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴ्प्पडियिल् सरियाग ऊऩ्ऱिऩवऩ्दाऩ् मेऱ्पडि एऱ मुडियुम्। मेल् वगुप्पिल् पडिक्कवागादवऩैक् कीऴ्प्पडियिल् निऱुत्तुवदऱ्काग, कीऴ् वगुप्पे सिऱन्ददॆऩ्ऱु सॊल्लुङ् गणक्किले इङ्गे कूऱुगिऱार्- ऒरुवऩ् निष्काम कर्माऩुष्टाऩम सॆय्दु कॊण्डे वन्दाल् मऩम् सुत्तमागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -160,6 +170,11 @@ Better than the imperfect knowledge of the self, is perfect meditation on the se
 **अनिष्पन्न-रूपाद्** इत्य् अस्यापि पूर्ववद् अभिप्रायः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सत्व कुणमे मेलिडुम्। अन्द अऩुष्टाऩददिऩ् मुदिर्च्चिये कर्मयोगम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 अनिष्पन्नरूपात् - इन्नू निष्प नवागद, आत्मापरोक्ष्यज्ञानाद् - प्रत्यगात्म साक्षात्कार रूपज्ञान क्किन्तलू तदुपायभूत - अन्तह ज्ञानक्कॆ साधनवाद, आत्मध्यानमेव - आत्मध्यानवे ऎन्दरॆ आत्मस्वरूप चिन्ननवे, आत्महितत्वे विशिष्यते - आत्माविगॆ हित वन्नुण्टुमाडुवदरल्लि उत्तमवादुदॆन्दु विश्लेषिसि हेळल्पट्टिरुत्तदॆ; ई आत्म ध्यानवु यावुदॆन्दरॆ आत्मावलोकन सिद्धिगागि ६ नॆय अध्यायदल्लि हेळल्पट्टि दुदु. हिन्दॆये निनगॆ ज्ञानयोगवु कष्टवु, आदुदरिन्द करयोगदिन्दले आत्मावलोकन सिद्धियुण्टॆन्दु हेळिदुदु ज्ञापिसल्पट्टितु.
@@ -178,6 +193,11 @@ Perfect meditation on the self is superior to incomplete knowledge about the sel
 <details><summary>आदिदेवानन्दः</summary>
 
 More conducive than imperfect meditation (i.e., meditation unaccompanied with renunciation), is the activity performed with renunciation of the fruits.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩ् पिऱगु जीवात्म ताऩम् वॆगु नाळ् सॆय्य, पिऱगु जीवात्म साक्षात्कारम सिऱिदु सिऱिदाग नेरुम्। ज्ञाऩ स्वरूबबऩाय् आऩन्द स्वरूऩाय् ऎङ्गुम् परवुम् कर्मबूद ज्ञाऩमु मुडैयऩाय् अहद पाप्मा ऎऩ्ऱवाऱॆल्लाम सॊल्लक् कूडियवऩु मागिऱ जीवऩै उळ्ळबडि अऩुबविप्पदु ऎळिदिलागादु।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -262,6 +282,11 @@ When the mind is at peace, perfect meditation on the self is possible. From medi
 तत्-तद्-अशक्ताधिकारि-विशेष-विषयत्वं सिद्धम् -- इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अत्तगैय आत्माविऩ् साक्षात्कारत्तिऱ्कुप् पिऱगुच् चॆय्युम् (पगवत् अर्च्चऩादिगळाऩ सत्कर्मावुम्) पगवत् परिसीलऩमुमे पगवत् तियाऩत्तिऱ्कु उऱुप्पागुम्। कीऴ्प्पडियिल् अमरामल्, मेलॆऴुवदैविड कीऴ्प्पडियिल् सिऱिदु तामदिप्पदे पलऩ् पॆऱ अऩुगूलमागुमॆऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 श्रेयो हि ज्ञानमभ्यासात् – The अभ्यास told here is not the proper practice of the repeated contemplation of Bhagavan. Because compared to that the realization of the knowledge of the Self cannot be superior. So what is told here is that practiced by one who is not capable of doing that because he has not yet become an adhikari. Bhashya explains this as
@@ -340,6 +365,13 @@ Peace of mind results from total destruction of sins through actions done withou
 <details><summary>आदिदेवानन्दः</summary>
 
 And for one practising the discipline for attaining the self (Jnana Yoga) without acisition of perfect tranillity of mind, disinterested activity (Karma Yoga), including in it meditation on the self, is the better path for the knowledge of the self. \[Thus the steps are performance of works without desire for fruits, eanimity of mind, meditation on the self, self-realisation, and devotion to the Lord.\] Now Sri Krsna enumerates the attributes reired of one intent on performance of disinterested activity:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(आग निष् काम कर्माऩुष्टाऩम् तॊडङ्गि पगवत् पक्ति योगम् वरैयिलाऩ पडिगळॆल्लाम् इन्द अत्तियायत्तिले ऒरुवाऱु कूऱप् पॆऱ्ऱऩ ऎऩत् तॆळिग।
+
+निष्काम कर्मानुष्टाऩम् सॆय्गिऩ्ऱवऩ् ऎव्वाऱु वेण्डुमॆऩ्बदै पल च्लोगङ्गळाल् विरित्तुरैक्किऱार् -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

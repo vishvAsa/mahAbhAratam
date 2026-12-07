@@ -52,6 +52,11 @@ title = "38 विषयेन्द्रियसंयोगाद्यत�
 That which at the 'beginning,' i.e., at the time of experience looks like elixir because of the contact of senses with their objects agreable to them,
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इम्मै मऱुमैयिऩ्बङ्गळ् कण् वाय् मुदलाऩ इन्द्रियङ्गळाल् अऩुबवीक्कप् पडुगिऩ्ऱवै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यत्तत् That sukha which विषयेन्द्रियसंयोगात् due to the contact of senses with their objects अग्रे अमृतोपमं is equal to amruta at the time of experience परिणामे विषमिव and is like poison at the end तत् सुखं that sukha राजसं स्मृतम् is said to be raajasa. अग्रे - अनुभववेलायां विषयेन्द्रियसंयोगाद् यत् तद् अमृतम् इव भवति, परिणामे - विपाके विषयाणां सुखतानिमित्तक्षुधादौ निवृत्ते तस्य च सुखस्य निरयादिनिमित्तत्वाद् विषम् इव पीतं भवति; तत् सुखं राजसं स्मृतम् ।  
@@ -104,6 +109,11 @@ but 'at the end,' i.e., when satiation or further incapacity to enjoy due to ove
 
 पारदारिक-रसादीनि हि भयादि-भूयिष्ठ-क्षणिक-क्षुद्रतर-सुखान्य् अनन्तर-काल-भाव्यतिघोर-निरतिशय-दुःखाय भवन्तीत्यागामिकं विषत्वम् आह --  
 **निरयादि-निमित्तत्वाद्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पिरमऩिऩ् उलगु वरैयिलुळ्ळ ऐच्वर्यमॆऩप् पट्टवै ऎल्लाम् इन्द राजस सुगमेयागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -174,6 +174,11 @@ The import is this: The divinities etc., who are the objects of sacrificial wors
 परम-कर्तृत्वात् कर्तृत्व-समर्पणं, परम-शेषित्वाद् आराध्यत्वादि-समर्पणम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सॆय्दु ऎऩक्के अर्प्पणमावदु- सॆय्गिऩ्ऱवऩुम् पलऩ् अऩुबविप् पवऩुम् आरादिप्पवऩुमाऩ नी ऎऩ्ऩ, आरादिक्कप्पडुम् वेऱु तेवदैयॆऩ्ऩ, आरादऩमायिरुक्कुम् क्रियैयॆऩ्ऩ, ऎल्ला वऱ्ऱैयुम् ऎऩक्कु समर्प्पिप्पदु, अदावदु सॆय्गिऱ नाऩुम् मऱ्ऱ तेवदैयुम् क्रियैयुम् अवऩुक्के सेषबूदम्, तऩक्कागवे ऎऩ्ऩैक् कॊण्डु इव्वाऱु सॆय्दु कॊळ्गिऱाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Here the doubt is – Jivatma is told as कर्ता in shastras – कर्ता शास्त्रार्थवत्त्वात् (ब्र.सू. 2-3-33) says Jivatman is कर्ता because shastra is purposeful. And Indra and other deities are objects of
@@ -234,6 +239,11 @@ Actuated by overwhelming love, contemplate yourself and other factors such as th
 
 [[यस|यद्]] अशनं यच् च होमादीत्य् एवम् अर्थः ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इच् चॆयल् अवऩदे ऎऩ्ऱु तॆळिवदाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

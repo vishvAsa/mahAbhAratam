@@ -93,6 +93,11 @@ You should remove this doubt altogether from my mind;
 **अर्हसि** -- सर्वज्ञत्व-कारुणिकत्व-प्रिय-सखत्वादि-युक्तस् त्वं योग्यो ऽसीत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎल्लाम ऎल्ला समयङ्गळिलुम् प्रत्यक्षमाय् इयऱ्कैयाय् अऱिन्दिरुप्पवर् नीर्, मऱ्ऱवर् सिलवऱ्ऱैच् चिल समयम् पल पिरयासै याल् अरैगुऱैयाग अऱिबवर्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 37 0 Krsna, without attaining success in yoga what position does he reach he who is possessed of faith, (but) is devoid of diligent exertion and has (in consequence) his mind drifting from yoga?
@@ -128,6 +133,11 @@ for there is no other remover of this doubt than You, who always perceive direct
 
 इति तु भगवन्-नाथमुनि-मिश्राणां वचनम् अनुसंहितम्।  
 **न ह्य् उपपद्यत** इति युक्ति-विरोधो ऽभिप्रेतः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेलुम् ऎल्लोरुक्कुम् ऎदऱ्कुम् पलऩ् अळिप्पवरुम् नीरे। आदलाल् योगप्रष्टऩ् विषयत्तिल् नीर् सॆय्वदै उमदु मूलम् अऱिन्दाल् ऐयम् तिण्णम् तीरुम्। योगम् सॆय्दुगॊण्डिरुक्कुम् पोदे कूड ऎवऩ् कॆट्टाऩो। अवऩुक्कु ऎऩ्ऱो अन्द योगम् निऩैवुऱ्ऱालुम्,ऎव्वाऱु अदु मेल् वळम् पॆऱुमॆऩवुम् ऐयप्पडुगिऱेऩ्।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

@@ -57,6 +57,11 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 मूले हित-पदं स्व-हित-परम् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सॊल्लप्पडुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.15 17.15

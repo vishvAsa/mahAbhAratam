@@ -123,6 +123,13 @@ That mind, which is allowed by a person to be submissive to, i.e., allowed to go
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कॊण्डुबोम्।
+
+आगैयाल् मऩदु विदेयमायिरुक्क वेण्डुम्। अदु पगवाऩ् विषयत्तिल् योगम् सॆय्वदालाम्। (इन्द च्लोगत्तिल् यत् मनः ऎऩ्ऱ सॊऱ्कळिरण्डिल् ऒऩ्ऱै इरण्डाम् वेऱ्ऱुमैयाक्कि रु ऎऩ्बदोडु सेर्क्कलागादु। - ऎन्द इन्दिरियम् मऩत्तै यनुसरित्तु वैक्कप्पडुगिऱदो ऎऩ्ऱाल् इन्दिरियम् मऩत्तिऱ्कु वसमागिऱबडियाल् अदऩाल् आत्म विषयमाऩ प्रज्ञै कॆडुमॆऩ्ब तिल्लैये। यत् अनु -- इन्दिरियत्तिऱ्कु इणङ्ग ऎऩ्ऩलुमागादु। पॊदुवागवे इन्दिरियङ्गळुक्कु इणङ्ग ऎऩ्ऩलायिरुक्क ऒव्वॊरु इन्दिरियमागच् चॊल्वदु अवसियमिल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणां विषयेषु चरतां विषयेषु वर्तमानानां – It is not mere स्पन्द (just a reaction etc) but actively engaged in the sense objects. The word वर्तमानानां indicates the औन्मुख्य or being agreeable to the sense objects. This is because all sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु वर्तन्ते कामकारतः’ (5-6). The words यत्, तत् used in this sloka are addressing the mind. Because that is the main thing responsible for losing knowledge. If the external sense organs follow the mind, there will not be प्रज्ञाहरण. This can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य क्षरति प्रज्ञा दृतेः पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.
@@ -163,6 +170,11 @@ Just as a contrary wind forcibly carries away a ship moving on the waters, in th
 
 **अम्भसि** इत्य् अस्य **हरतिना**न्वय-भ्रान्तिम् अपाकरोति -- **अम्भसि नीयमानाम्** इति।  
 अनिष्ट-विषय-प्रापण-निदर्शनत्वायोक्तं -- **प्रतिकूल** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मनुस्मिरुदियिल्मे! इव्वाऱु कूऱ वियलादागैयाल् वेऱु विदमाग उरैप्पदाम्। अव्वाऱे इङ्गु मॆऩ्बदु अवसियमल्ल।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -83,6 +83,11 @@ But those who do not follow this view of Mine, namely, that the self has Me for 
 **नष्टान्** इति -- पुरुषार्थातियोग्यान् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+GIFT: ऎऩ्ऱविडत्तिल् अरिवु ऎऩ्बदु अच्रत्तैयैयुम् कूट्टु वदऱ्काग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भगवदभिमतम् औपनिषदम् अर्थम् अननुतिष्ठताम् अश्रद्दधानाम् अभ्यसूयतां च दोषम् आह –
@@ -163,6 +168,11 @@ attaining what is to be desired by people. They are without a mind – does it m
 <details><summary>आदिदेवानन्दः</summary>
 
 For one united with the Prakrti (body), the sense of agency results from the preponderance of the Gunas of Prakrti. But this agency really rests with the Supreme Person. Contemplating thus, Karma Yoga alone should be practised by both - those who are competent for Karma Yoga only and those who are competent for Jnana Yoga. The implied superiority of Karma Yoga has the following justifications; it is easy to perform, free from liability to lapse, and independent of anything else; it comprises the knowledge of the self also within its scope. On the other hand Jnana Yoga is difficult to practise, is not free from the liability to lapse, leaves one dependent on actions for the sustenance of the body etc.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मयोगम् सॆय्यामल् इदै तोषमाक्कि अच्रत्तै काट्टि ज्ञाऩयोगम् सॆय्य इऴिवारुक्कु ञाऩयोगत्तिले विषय नालु वगैगळ् (आऱाम् अत्यायत्तिले सॊल्लप्पडुमवै पोऩ्ऱवऱ्ऱिल् तॆळिवु वारादु.पलऩै इऴप्पवरावर्। कर्मयोगम् सॆय्दाल् ; ऎऩ्ऱ निलैयिऩ्ऱि नल्ल मऩम् उडैयराय् ऎल्ला वगैगळैयुम् अऱिवार्; पलऩुम् पॆऱुवर्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

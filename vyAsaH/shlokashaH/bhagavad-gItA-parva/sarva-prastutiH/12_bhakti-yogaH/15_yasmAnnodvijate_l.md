@@ -105,6 +105,11 @@ He has no cause to 'fear the world,' i.e., no action on the part of others can c
 यथा सर्वाविरोधित्वेन कर्म-निष्ठं लोको निश्चिनुयात्, तथा ऽसौ कर्म-निष्ठो वर्तेतेत्य् उक्तं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अनपेक्षः शुचिर्दक्ष उदासीनो गतव्यथः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः लोकोद्वेगकरं कर्म किंचिद्िं कचिद्िं कचिद् अपि न करोति इत्यर्थः – means one who does not resort to any act which causes stress to others,

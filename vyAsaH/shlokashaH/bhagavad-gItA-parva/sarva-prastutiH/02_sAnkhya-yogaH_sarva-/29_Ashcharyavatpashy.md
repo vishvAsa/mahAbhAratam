@@ -127,6 +127,11 @@ Among innumerable beings, someone, who by great austerity has got rid of sins an
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुदलिल् केट्पदु, पिऱगु सॊल्लवागुम्बडि मऩऩम् सॆय्वदु पिऱगु तर्सऩम् ऎऩ्ऱ अडैविरुक्क इङ्गे माऱागच् चॊऩ्ऩदऩ् करुत्तावदु- नऩ्ऱागप् पार्त्तवऩुम् सॊल्लवियलाऩ्। पार्त्तुच् चॊल्लुगिऱवऩिडमुम् केट्टऱिवदु पोदादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आ र्यवत्पश्यति आश्च कि देनम् कश्चि आ र्यवद्वदति आश्च तथैव चान्यः ।  
@@ -171,6 +176,11 @@ Such a one speaks of It to another. Thus, someone hears of It.
 **परस्मै** इत्य् अर्थ-लब्धोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अप्पडि केट्टालुम् तॆळिवु पॆऱल् अरिदॆऩ्बदाम्। इऩि काण्बदु मुडियादॆऩ्बदेऩ्? सॊल्वदुम् मुडियाददे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथाविधः कि त् कश्चि परस्मै वदति – The तात्पर्यार्थ of अन्यः is as given already – महता तपसा क्षीणपापः उपचितपुण्यः and this is indicated as तथाविधः. परस्मै – to tell others he should have known first.
@@ -208,6 +218,11 @@ And even after hearing of It, no one knows It exactly that It really exists.
 तत्त्व-वेदिनो ऽत्र दुर्लभत्व-मात्रे तात्पर्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अह्दॆऩ्? केट्पदुम् मुडियाददेयॆऩ्ग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 श्रुत्वा अपि एनं य़थावद् अवस्थितं तत्त्वतो न कि द् कश्चि वेद – If the meaning is simply given as श्रुत्वा अपि न वेद – then it would contradict the very starting of the shastra itself – if Atman cannot be known at all even by listening to the teachings, then what is the use of listening? So the meaning as per Bhashya is that it is not possible to know the real nature as it exists in totality. The complete nature of the Atman as per प्रमाणs without any superimposed (आरोपित) wrong qualities and in all its modes is very very difficult is the meaning. The तात्पर्य is the दुर्लभत्व of such a तत्त्ववेदि and not that Atman cannot be known at all – that is not the meaning here.
@@ -239,6 +254,11 @@ The term 'ca' (and) implies that even amongst the seers, the speakers and hearer
 प्रथमं श्रवणं, ततो मननाच् छ्रवणायत्तात्म-निश्चयः, ततश् च वचन-योग्यता, तत्रापि चिराभ्यासादिना यथावस्थित-वचन-योग्यता, ततश् च निदिध्यासनाद् दर्शनं, ततो रत्न-तत्त्ववच् चिर-निरीक्षण-संस्कारात् सविशेष-दर्शनम् इति वा क्रमः।  
 अत्र देहातिरिक्तश् चेद् आत्मा, किं तथा नोपलभ्यते इति शङ्कापाकरणाय दुर्ज्ञानत्व-कथनम्।  
 "सर्वैर् ज्ञातुम् अशक्ये वा वस्तुनि किं त्वाम् एकम् उपालभे" इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तऩ्ऱागक् केट्टु विट्टाल् मऩऩम् तर्सऩमॆल्लाम् ऎळिदिल् उण्डा मॆऩ्ऱुम् निऩैक्कलागादॆऩ्गिऱार् नाऩ्गाम् अडियिऩाल्। पगवाऩुक्कु मेलाऩ आच्चर्य वस्तु उलगिल् इल्लै। अवऩैप् पोलवे अबूर्व मागवे ऎप्पोदुम् उणरुम्बडि उळदु जीवात्मा ऎऩ्ऱबडि।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -134,6 +134,11 @@ Human beings etc., (i.e., bodies) exist as entities; their previous stages are u
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎत्तगैयदु? ऎऩ्ऱ मुऩ्बिऩ् निलैगळ् नल्लवैयल्ल, आबासमाऩवै मुडिविल्लै। मुऩ् निलै नल्लदागिल् तेहम् उण्डाऩदऱ्के सोगिक्क वेण्डुम्। मीण्डुम् वरुम् निलै नल्लदागिल् अऴिवदऱ्के सन्दोषिक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अ क्तादीनि अव्य भूतानि क्तमध्यानिव्य क्तमध्यानि भारत ।  
@@ -195,6 +200,11 @@ These 'shareeras' (bodies) exist as 'dravyas' (entities) with nothing known abou
 <details><summary>आदिदेवानन्दः</summary>
 
 After thus saying that there is no cause for grief even according to the view which identifies the body with the self, Sri Krsna proceeds to say that it is hard to find one who can be said to have truly perceived the Atman or spoken about It or heard about It or gained a true conception of It by hearing. For the Atman, which is actually different from the body, is of a wonderful nature.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मूऩ्ऱु च्लोगङ्गळाल् पिऱप्पुम् इऱप्पुम् आत्मावुक्कु इसैन् दालुम् वरुन्द नियायमिल्लै यॆऩ्ऱु तेहात्म वादत्तै एऱिट्टुच् चॊल्लि, मीण्डुम् मुऩ् सॊऩ्ऩ उण्मैयाऩ निलैयै ये उऱुदिप्पडुत्तुगिऱार्। तेहत्तैविड आत्मा वेऱागिल् अव्वाऱु एऩ् नऩ्ऱागत् तॆरियविल्लै ऎऩ्ऩ वेण्डा। अदु मिगवुम् सूक्ष्म माऩदॆऩ्गिऱार्-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

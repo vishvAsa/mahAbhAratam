@@ -69,6 +69,13 @@ He, who, has no love for all pleasing objects, i.e., who is indifferent to them,
 एवं द्वेषे ऽपि।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+रि ऎऩ्बदाल् अदिगमिल्लै, सिऱिदु उण्डु इव् अदिगारिक्कु ऎऩ्ऱदाम्।
+
+ऎरिऎङ्गु ऎळिगै ऎऩ्ऱदाल्-वराद विषयत्तिले सिन्दैयिरामलिरुप् पदुबोल् वन्द विषयत्तिल् उणर्च्चियुम् अऱ्ऱिरुक्क वेण्डुम्। अह्दिल्लै आऩाल् उणर्न्दालुम् अदऩैप् पाराट्टादवऩ् इदऩैयुम् विड मुयल्गिऩ्ऱवऩ् स्त्तिदप्रज्ञऩावाऩॆऩ्ऱदाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 –
@@ -109,6 +116,11 @@ The one who is 'anabhisnehaha' meaning indifferent to all objects of pleasure an
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now mentions the next lower state.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऱ्कुम् कीऴ्निलैयावदु-रा-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

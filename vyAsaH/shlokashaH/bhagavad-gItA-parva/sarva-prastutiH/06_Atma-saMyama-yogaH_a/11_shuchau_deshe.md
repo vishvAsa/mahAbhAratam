@@ -91,6 +91,11 @@ title = "11 शुचौ देशे"
 च्वि-प्रत्यय-रहित-प्रयोगात् स्वतश् शुद्धिर् उक्ता।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+टैयवुम् वसदुक्कळुडैयवुम् सम्बन्दमऱ्ऱुम् सुत्तमुमाऩ इडत्तिल् ई ई - मरम् मुदलाऩवऱ्ऱाल् सॆय्द आसऩमागिल् स्त्तिरमाय् असैयामलिरुक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 शुचौ देशे – In a place which is pure not being used by impure people, devoid of selfish feeling of being owned, untouched by impure objects, दार्वादिनिर्मितं नात्युच्छ्रितं ना नातिनीचं – a seat made of wood etc. and not too high or too low, चेलाजिनकुशोत्तरम् – placing cloth, deer skin and kusha grass one able the other, आसनं प्रतिष्ठाप्य - preparing such a seat तस्मिन् मनः प्रसादकरे सापाश्रये उपविश्य – being seated in such a seat which is pleasing to the mind and has a support for the t which is pleasing to the mind and has a support for the back, back, योगैकाग्रम् मनः कृत्वा – focusing the mind only on Yoga, यतचित्तेन्द्रियक्रियः – arresting all activities of chitta and senses, आत्मविशुद्धये – in order to get rid of bondage योगं युᲴयात् युᲴयात् युᲴयात् - should practice आत्मावलोकन ।
@@ -126,6 +131,11 @@ having 'established a firm seat,' a seat made of wood or similar material, which
 "**विपरीतो ऽत्र क्रमश् चेलादीनाम्**" इति च शाङ्करम्।  
 केचित् त्व् अव्यवस्थित-क्रमत्वम् ऊचुः।  
 **प्रतिष्ठाप्य** -- दृढं स्थापयित्वा।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अगा तऩ्ऩा अजिऩम् इडैयिल्।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
@@ -181,6 +191,11 @@ having the mind concentrated on Yoga;
 विरुद्धान्य-वृत्तेर् एतद्-वृत्ति-प्रधानत्वम् इहैकाग्रत्वम्।  
 "**अव्याकुलम् एकाग्रम्**" इति केषुचिद् भाष्य-कोषेषु पाठः;  
 आत्मावलोकनोन्मुखं कृत्वेत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎर् कळ्: At ईर सङ्गर पाष्यत्तिऱ् पोल् कुसा जिनसेलोत्तर मॆऩ्ऱु पॊरुळ् कॊळ्वदुम् उण्डु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -259,6 +274,11 @@ he should practise 'Yoga', i.e., practise the vision of the self for 'the purifi
 
 इति कर्म-बन्धो ह्य् आत्मनाम् अशुद्धिर् उच्यते।  
 "**योगं युञ्जीत**" इत्य् एतद् "ओदन-पाकं पचति" इतिवद् इत्य् अभिप्रायेणाह -- **आत्मावलोकनं कुर्वीतेत्य्** उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+33 - मुदुगुक्कुच् चार्न्दु कॊळ्ळ सौगर्यमागप् पलगैयुम् वेण्डुमॆऩ्ऱु 14 ऎऩ्बर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -51,6 +51,11 @@ title = "40 श्री भगवानुवाच"
 ॥6.40॥ अथोभय-पुरुषार्थान्वय-मुखेन उभय-विभ्रष्टतां परिहरति -- **पार्थे**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कॆट्टाऩ् योगप्रष्टऩ् ऎऩ्ऱु अञ्जुम् अर्जुऩऩुच्कु, 'अवऩ् इरण्डुम् पॆऱुगिऱाऩ्' ऎऩ्ऱु अदिग पलऩै अरुळिच् चॆय्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 पार्थ Hey Partha, तस्य for such a person who has fallen away from Yoga इह अमुत्र here in this world or in other world विनाशः न विद्यते there will no loss. तात Hey dear one, कल्याणकृत् कश्चि त् no one who has performed such good deed दुर्गति न गच्छति हि will attain a state of distress is well known only?

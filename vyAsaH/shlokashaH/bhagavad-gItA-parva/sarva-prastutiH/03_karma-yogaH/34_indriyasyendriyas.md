@@ -73,6 +73,11 @@ An unavoidable attraction has been fixed for organs of sense like ear towards th
 न तु वासनान्तरम् अस्तीत्य् अपि सूचितं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्दन्द इन्द्रियत्तिऩ् विषयत्तिले रागम् उण्डागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्रकृत्यनुयायित्वप्रकारम् आह –
@@ -123,6 +128,11 @@ When their experience is thwarted, an unavoidable aversion is experienced.
 तद्-व्युदासायाह -- **तद्-अनुभव** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎन्द अऩुबवत्तिऱ्कु रागम् उण्डायिऱ्ऱे अदऱ्कुत् तडैयुण्डागिल्।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 This is so because, being united with non-sentient matter, all respond to dictates of Vaasanas flowing from beginningless time.
@@ -144,6 +154,11 @@ Thus, these two, attachment and aversion, bring under their control one who aspi
 एवम् उक्त-वासनानुयायित्व-प्रकारेणेत्य् अर्थः।  
 **नियमित-सर्वेन्द्रियम्** इत्य् अनेन बलात् क्षण-मात्र-निमीलनादि-नियमनम् उच्यते।  
 **स्व-कार्येष्व्** इति विषयानुभवेषु वचनादानादिषु कर्मसु चेत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तडै सॆय्बवरिडम् त्वेषम् उण्डाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -209,6 +224,11 @@ So no one practising Jnana Yoga should come under the sway of attachment and ave
 
 कर्म-योगारम्भे तु चिराभ्यस्त-सजातीय-विषयेषु प्रवृत्तेर् न राग-द्वेषयोर् बलात्कार इति भावः।  
 **आगम्य न विनश्येद्** इति विनाश-हेतु-भूतं तद्-वश-गमनं परिहरेद् इत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ञाऩयोगत्तिल् इऴिन्दाल् रागत्वेष वसमाय्क् कॆडुवोमॆऩ्ऱु अदऩिऩ्ऱु विलग वेण्डुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

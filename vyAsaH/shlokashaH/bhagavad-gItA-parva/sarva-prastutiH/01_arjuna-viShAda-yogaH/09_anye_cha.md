@@ -77,6 +77,11 @@ And heroes, many, ready to lay down their lives for me, armed with bows and othe
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

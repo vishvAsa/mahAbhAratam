@@ -78,6 +78,11 @@ Having known these two paths, no Yogin is deluded. On the contrary, he goes by t
 मार्ग-द्वय-ज्ञानं हेय-मार्ग-प्रहाणार्थम् इत्य् अभिप्रायेणाऽऽह -- **अपि त्व्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पुण्यङ्गळैच् चॆय्दु स्वर्गम् पोगिऩ्ऱवर्गळ् तूमादि मार् कत्तिऩाले पोगिऩ्ऱाराऩालुम् अन्द मार्क्कम् ऎत्तगैयदॆऩ्ऱु अवर्गळ् सिन्दिक्क वेण्डिय अवसियमिल्लै। काण्डत्तिल् अदु कूऱप्पडविल्लै। उबनिषत्तिल् मुमुक्षवुक्कु, अदऩालेये कर्म aru ऎऩ्ऱु इरण्डुक्कुम् उळ्ळ वासि यऱिन्दु अर्च्चिरादि मार्ग सिन्दऩै तिऩन्दोऱुम् सॆय्वदु सॊल्लप् पट्टिरुप्पदाल् अन्द पक्तऩ् विषयमाम् इन्द च्लोगम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न मुह्य ति – Sloka says योगी न मुह्य ति – means he will not be confused. The path taken by all the
@@ -135,6 +140,11 @@ The Yogin who knows both the paths, archiraadhi (light) and dhumaadhi (smoke) is
 <details><summary>आदिदेवानन्दः</summary>
 
 Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taught in the two chapters 7 and 8.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कडैसि कालत्तिल् इन्द मार्गत्तै योगि सिन्दिक्कक् कण्डु पगवाऩ् अम् मार्गत्तै अवऩ् काणुमबडि सॆय्गिऱार्। तिऩन्दोऱुम् अदऩ् सिन्दऩैयिरुन्दाल् अप्पोदु ऎल्लाम् विडामल् त्याऩिक्कक्
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

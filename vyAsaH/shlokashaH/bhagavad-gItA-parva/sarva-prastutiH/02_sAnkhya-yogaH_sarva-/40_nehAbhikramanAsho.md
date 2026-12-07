@@ -86,6 +86,13 @@ Here, in Karma Yoga, there is no loss of 'Abhikrama' or of effort that has been 
 तात्पर्यम् आह -- **आरब्धस्येति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+40 स्वल्बमप्यस्य तर्मस्य त्रायदे महदो पयात् ]39]1 ई- इन्दक् कर्मयोग विषयत्तिल् ऎवु - इन्द तर्मत्तिऩ् रिगा - तॊडक्कम् मट्टुमॆऩ् स्वल्पम् अऩिवु - अऩुष्ट्टाऩम् मिगच् चिऱियदायिऩुम् पदऱ्कुम् ताऩ् अऴियामल् नीडिक्कुम्।
+
+पगवऱ्कीदै अ.2.39-40.
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इह कर्मयोगे – The वैलक्षण्य of what is being told from other karmas is mentioned as कर्मयोग. न अभिक्रमनाशः अस्ति । अभिक्रम आरम्भः नाशः फलसाधनभावनाशः – The meaning of अभिक्रम is आरम्भ similar to उपक्रम. अभिक्रम is क्रियारूप – so what is meant by its अविनाशित्व? नाशः is explained as फलसाधनभावनाशः - Whatever karma is done as karmayoga, even if it is given up after starting, it does not lose its nature of being a means to phala (फलसाधनभाव). It will still be a means to phala.
@@ -123,6 +130,11 @@ No evil result is acired if the continuity of work is broken.
 प्रत्यवाय-शङ्का-हेतुं दर्शयन् द्वितीयं पादं व्याकरोति -- **आरब्धस्य विच्छेदे** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वैदिगमो, लौगिगमो ऎन्दक् कार्यमुम् मुऴुमैयुम् सॆय्यामल् नडुवे विडप्पट्टाल् पलऩ् अळिक्कादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आरब्धस्य विच्छेदे प्रत्यवायः अपि न विद्यते – There is no दोष also even if it is started and left in the middle.
@@ -144,6 +156,11 @@ Even a little of this Dharma known as Karma Yoga or Niskama Karma (unselfish act
 उक्त-विवरण-रूपम् उत्तरार्धं व्याख्याति -- **अस्येति**।  
 **संसार-भयाद्** इति।  
 महत्त्व-विशेषितं भयं संसार-भयम् एव हीति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒऴुङ्गाग यागम् अऩुष्टिक् कादवऩ् प्रह्मरक्षस्सावाऩ् ऎऩ्बर्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -247,6 +264,11 @@ But in works, Vedic and secular, when there is interruption in the middle, not o
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, Sri Krsna distinguishes the Buddhi or mental disposition concerned with those acts which constitute a means for attaining release from those which are concerned with the acts meant for gaining the desired objects:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(तसरदर् अच्वमेदयागम् अऩुष्ट्टिक्क मुयऩ्ऱबोदु सरिवर अऩुष्ट्टिक्कविल्लैयॆऩ्ऱाल् केडु उण्डागुमे ऎऩ्ऱु अञ्जिऩदु काण्ग) नाऩ् सॊल्लुम् अऱि वोडु कर्मयोगत्तै यऩुष्टिक्क मुयऩ्ऱाल् ऎव्वळवु नाळ् अदै यऩुष्ट्टिक्कवेण्डुमो अव्वळवु नाळ् नीडिक्काविट्टालुम् नडु नडुवे सिऱ्सिल तवऱुगळ् नेरिडिऩुम् नऩ्ऱागच् चॆय्द अंसम् इट्ट पडै कऱ्पडैयाग निऩ्ऱु मोक्ष पलऩुक्कु मॆदुवाग इवऩैक् कॊण्डु सॆल्लुम्।
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

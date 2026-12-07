@@ -88,6 +88,13 @@ The whole universe beginning with Brahma and ending with a cluster of grass, wit
 एवं देव-तिर्यङ्-मनुष्यादि-जातिषु वाराह-पाद्मेशान-कल्पादिषु च पुराणेषु प्रपञ्चितस् तत्तद्-गुणोद्रिक्तो विषम-सृष्टि-प्रकारो द्रष्टव्यः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+AR VER.. ऎऩ्ऩाल् पडैक्कप् अरिस... अऱिवायाग।
+
+ऒव्वॊरु वर्णत्तिऱ्कुम् तेहत्तिल् सत्वरजस्तमोगुणङ् गळिऩ् निलै ऒव्वॊरुविदमाग इरुक्कुम्। अन्दन्द वर्णत्तिऱ्कुच् चॆयलुम् वॆव्वेऱु। इप्पडि नाऩ् पिरित्तुप् पडैक्किऱेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथोक्तकर्मयोगारम्भविरोधिपापक्षयहेतुम् आह –
@@ -146,6 +153,11 @@ The mention of 'creation' is for illustration. The universe is protected by Me a
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पडैप् पुक्कु नाऩ् कर्त्तावाऩालुम् अन्द कुणगर्मप्पिरिवु ऎऩ् इष्टप्पडि नाऩ् सॆय्ददऩ्ऱु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सृष्टिग्रहणं प्रदर्शनार्थम्, मया एव रक्ष्यते, मया एव च उपसंह्रियते – In Shruti and other pramanas, it is ordained that Ishvara has to be known as the cause of everything such as creation, sustenance, protection and withdrawal during delusion and so on. That is indicated in Bhashya as सृष्टिग्रहणं प्रदर्शनार्थम्. Even the creation done through Chaturmukhabrahma is done by Bhagavan only. By this it can be known that Bhagavan is the one who does व्य ष्टिसृष्टि, स्थिति etc through चतुर्मुखब्रह्म as told in Vishnu Dharma सृष्टि ततः करिष्यामि त्वामाविश्य प्रजापते (वि.ध. 68-51). This is also established in Brahma Sutra – संज्ञामूर्तिक्लृप्तिस्तु त्रिवृत्करणत उपदेशात् (ब्र.सू. 2-4-17). तस्य विचित्रसृष्ट्यादेः कर्तारम् अपि अकर्तारं मां विद्धि – Though I am the doer of the acts of creation etc.
@@ -180,6 +192,11 @@ Just for illustration only the term 'creation' is used.
 Know Me to be the creator of his manifold actions of creation etc., but at the same time to be non-agent.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आगैयाल् ऎऩ्ऩैक् कर्त्तावल्लऩॆऩ्ऱु निऩै। कर्त्तावायिरुक्क।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 आदुदरिन्द ई चार्तुवन्नू अवरिगॆ बेकाद विचित्र भोग्य वस्तुवुळ्ळ ई जगत्तन्नू सह नाने नन्न सङ्कल्पदिन्द सृष्टिसि अदर स्थितिलयादि कारगळन्नॆल्ला नडॆसुत्तेनॆ; ई कारणदिन्द नानु करावेनो हौदु. आदरॆ गुण करविभागदिन्द तोरुव व्यत्यासक्कू वैचित्रतॆगू नानु कारणनल्लवु; अवरवरु गळ कर्मगळे कारणवादुदरिन्द आविषयदल्लि नानु आकरा, कावल्लवु. हीगॆ पर मात्मनु ई सन्दर्भदल्लि कावु हौदु, अकावू हौदु ऎम्बुदु हेगॆ ऎम्बु दन्नु ऒन्दु लोकदृष्टान्तद मूलक ग्रहिसबहुदु. सुकृतमाडि लोकोप कारक्कागि धनादियन्नु व्ययमाडि श्रमपडुववरिगॆ राज सभॆयल्लि सन्मानवन्नू, लोककण्टकरिगॆ शिक्षॆयन्नू एर्पडिसिरुवदरिन्द कॆलवरु सन्मानवन्नू कॆलवरु शिक्षॆय न्नू हॊन्दुवदक्कू राजनु कारणनागि कद्दावॆन्दु हेळिसिकॊळ्ळुवनु आदरॆ ऒब्बनु हॊन्दुव सन्मानक्कू इन्नॊब्बनु हॊन्दुव शिक्षॆगू अवरवरुगळे कारणवादुद रिन्द राजनु अकावू हौदु. हागॆये परमात्मनू का का ऎरडू हौदु. कॆलवरु अकरा ऎन्दरॆ न विद्यते करा यस्य सः ऎम्ब व्युत्पत्ति मूलक ननगॆ बेरॆ कराविल्लवॆन्दु तिळि ऎन्दु अर्थमाडिरुत्तारॆ. ई अभिप्रायवु अप्र स्तुतवु, प्रकरणक्कॆ याव स्वारस्यवन्नू उण्टुमाडतक्कद्दल्लवु.
@@ -205,6 +222,11 @@ Although the Universe is protected and withdrawn by Me alone - know Me 'to be th
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna explains here how this is possible.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्त्तावल्लऩॆऩ निऩैप्पदु ऎव्वाऱु?
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

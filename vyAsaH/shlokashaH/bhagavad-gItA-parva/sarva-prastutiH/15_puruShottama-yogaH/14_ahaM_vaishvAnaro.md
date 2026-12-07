@@ -64,6 +64,11 @@ Becoming the 'digestive fire', or the fire of digestion, I function within the b
 इत्यादिष्व् आन्तर-पवन-वृत्ति-सन्धुक्षितो ह्य् अग्निः पचनाय प्रभवतीत्य् उच्यत इत्य् अभिप्रायेणाह -- **प्राणापान-वृत्ति-भेद-समायुक्त** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सेर्न्दु अङ्रि उणवै समैक्किऱेऩ्। म्रुगबक्षि मऩुष्यादिगळाम् पिराणिगळिऩ् वयिऱ्ऱिले उणवै जीरणमाक्कुम् अक्ऩियाग नाऩे इरुन्दु प्राणवायु अबानवायु ऎऩ्बवऱ्ऱोडु सेर्न्दु नाऩ्गुविदमाऩ उणवैयुम् उडल् तरिक्क वेण्डुमाऩ सप्तदादुक्कळाम्बडि रसमाग माऱ्ऱुगिऱेऩ्,प्राणऩावदु वॆळियिल् उडलिऩिऩ्ऱु विडप्पडुम् वायु, 'अबान' ऎऩ्ऱ सॊल् उट्कॊळ्ळप्पडुम् वायुवैक् कूऱुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अहं वैश्वानरो भूत्वा I am being present as the fire in the stomach of beings प्राणिनां देहमाश्रितः having taken resort in the body of beings प्राणापान समायुक्तः being associated with the praana and apaana vayus चतुर्विधम् अन्नं पचामि digest four kinds of food. अहं वैश्वान वैश्वानरः - जाठरानलो भूत्वा सर्वेषां प्राणिनां देहम् आश्रितः तैः भुक्तं खाद्यचोष्यलेह्य पेयात्म खाद्यचोष्यलेह्य पेयात्मकं चतुर्विधम् अन्नं प्राणापानवृत्तिभेदसमायुक्तः पचामि ।  
@@ -117,6 +122,11 @@ I am the fire of digestion and function within the bodies of living entities.
 <details><summary>आदिदेवानन्दः</summary>
 
 The Supreme Person who has the Soma, digestive fire etc., as his glory (Vibhuti) is here eated with Him by means of co-ordinate predication in the verses 'Becoming the juicy Soma' and 'Becoming the digestive fire'. He now sets forth the reason for eating these glories with Himself.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळे यिरुक्कुम् कॆट्ट काऱ्ऱै वॆळियाक्कि उबयोगप्पडुम् पुदिय काऱ्ऱै उट्कॊळ्ळ वेण्डुम्। काऱ्ऱिऩ् वीच्चिऩाल् अक्ऩि ऎऴुच्चियैप् पॆऱ्ऱु समैक्कुम्। आहारम् नालु वगैयावदु, कडित्तु उट्कॊळ्ळप्पडुवदु, उऱिञ् जिक् कॊळ्वदु, नाक्किल् तडवप्पडुवदु, कुडिप्पदु ऎऩ्ऱ वगैयाम्। इव्वाऱु प्रुदिवि जलम् अक्ऩि ऎऩ्ऱ मूऩ्ऱु पूदङ्गळुम् वायुवु मागित्ताऩ् उदवुगिऩ्ऱ पडियैयुम् उणर्त्तिऩार्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

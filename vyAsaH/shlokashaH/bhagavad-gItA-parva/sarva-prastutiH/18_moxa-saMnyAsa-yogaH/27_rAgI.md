@@ -119,6 +119,11 @@ the 'harmful' is one, who while acting, hurts others;
 कर्तृत्वोपयोगाय **तैः कर्म कुर्वाण** इति फलितोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उरिय सुत्ति यऱ्ऱवऩ् करिःकार्यम् निऱैवेऱिऩाल् मगिऴ्च्चियुम् इल्लैयेल् वरुत्तमुम् उडैयवऩ्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 हिसात्मकः - परान् पीडयित्वा तैः कर्म कुर्वाणः, - performs the karma by causing suffering to others,

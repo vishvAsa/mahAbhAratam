@@ -91,6 +91,11 @@ Because of their evil actions (Karmas), fools disregard Me - the great Lord of a
 अवज्ञा-कारणं दर्शयति -- **प्राकृतेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऱैवाग इरुन्दाल् ऎऩ्ऩैत् तॆळिय माट्टिलरॆऩ्ऱु ऎदिरिल् वरुगिऱेऩ्। वरुम्बोदु परत्वत्तुडऩ् इरुन्दाल् अणुगमाट्टिवर्। अणुगिऩालुम् कलन्दिरुक्क इसैयार्। अर्च्चामूर्त्तियैप् पोल् वणङ्गि मट्टुम् पोवर् ऎऩ्ऱॆण्णि अवर्गळ् पऴगप् पाङ्गाग अवर्गळ् पऴगुम् मऩिद उरुवम् पोऩ्ऱ उरुवम् पॆऱु किऱेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मनुष्यत्व समाश्रयणमात्रेण माम् इतरसजातीयं मत्वा तिरस्कुर्वन्ति इत्यर्थः – just because I have taken the form of a human thinking that I am of the same class as other humans found here and they reject ME he same class as other humans found here and they reject ME is the meaning.
@@ -151,6 +156,11 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 [[उत्तरलोकमाध्यामे|उत्तर-श्लोक-भाष्ये]] तथा दर्शनात् ।  
 यद् वा "परं भावम्" — श्रेष्ठम् आविर्भावम् इत्य् अर्थः ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩाल् कव्ऩळ अळि ऎऩ्ऱवाऱु ऎऩक्कुप् पुगऴ् अदिगमागिऱदु। इप्पडि परत्वमुम् सौलप्यमुम् सेर्न्दिरुक्कै ऎऩ्ऱ सिऱप्पे ऎऩक्कुप् परबावम्। इदऩै इवर्गळ् अऱिवदिल्लै। महेच्वरऩॆऩ्बदै मऱन्दु मऩिदऩॆऩ्ऱे ऎण्णि मदिक्काम लिरुक्किऩ्ऱऩर्। ऎऩ्ऩ सॆय्यलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

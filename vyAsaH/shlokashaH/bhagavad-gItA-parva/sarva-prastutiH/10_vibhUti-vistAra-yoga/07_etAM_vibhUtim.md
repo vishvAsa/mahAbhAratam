@@ -123,6 +123,11 @@ such a person becomes united with the Yoga or Bhakti of an unshakable nature. Of
 पूर्वापर-परामर्शाद् उपासकान्वित-योग-शब्दस्य योग-विशेष-निष्ठताम् आह -- **भक्तियोगेनेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎव्विदत्तिलुम् ऎऩक्कु अदीऩरॆऩ्ऱ वैबवत्तैयुम् अळ्वु - अदऱ्कुमुऩ् सॊऩ्ऩ कुणच्चेर्त्तियैयुम् उळ्ळबडि अऱिगिऩ्ऱाऩो, - असैक्कप्पडवागाद अंसङ्गळ् अदिगमागत् तॆरियत् तॆरिय पक्ति परवलुऱुमागैयाल् मुऴुवुलगुम् अदीऩमॆऩ्बदै यऱिविक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 योगेन युज्यते – The word योग somes twice here. Same word has different meanings when applied to different things. With respect to Bhagavan, Yoga told here is उभयलिङ्गत्वयोग. With respect to a साधक the Yoga is भक्तियोग. So योगेन युज्यते is steadfastness in the special means adopted for the उपासक. नात्रसंशयः - The explanation given is very interesting in bhashya. Bhashyakarar explains it as स् वयमेव द्रक्ष्यसि – even though it is established by shastra, it is properly understood with all clarity when it is directly perceived – that is साक्षात्कार gives most clarity. So मद्विभूतिविषयं कल्याणगुणविषयं च ज्ञानं भक्तियोगवर्धनम् इति स्वयम् एव द्रक्ष्यसि is the bhashya.

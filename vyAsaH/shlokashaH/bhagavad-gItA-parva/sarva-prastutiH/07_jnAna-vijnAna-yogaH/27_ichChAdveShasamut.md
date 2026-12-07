@@ -49,6 +49,13 @@ As soon as beings are born they are deluded. This delusion springs from sense ex
 इच्छा-द्वेषाभ्यां समुत्तिष्ठतीति **इच्छा-द्वेष-समुत्थः**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩै यऱिन्दवरागिल्, ऎऩ्ऩोडु कलवियिल् कळिप्पुम्, पिरिविल् त्वेषमुम् उण्डाम्। अव्वाऱिऩ्ऱि वेऱु विषयङ्गळिलेये प्रीदि त्वेषङ्गळ् आगिऩ्ऱऩ ऎऩ्गिऱार्—
+
+परदवंसत्तियवऩे! पगैवरै वरुत्तुगिऱवऩे सर् ऎल्ला प्राणिगळुम् मूलमाग मीण्डुम् उण्डाय् - मोहत्तिऱ्कुक् कारण माऩ सीदोष्णादिगळाऩ अऩुगूलम् प्रदिगूल मॆऩ्ऱ वस्तुविऩाल् इच्चैयुम् त्वेषमुम् पॆऱुगिऩ्ऱऩ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथाहि –
@@ -111,6 +118,11 @@ The purport is this: Desire and hatred for the pairs of opposites like pleasure 
 मोह-कारणस्य मोह-जनने च नात्माश्रयादिर् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विरुप्पु वॆऱुप्पु अन्दन्द पिराणिक्कु ऎदॆदु इष्टमायुम् इष्टमिल्गामलुम् मुऩ् इरुन्ददो, अदऱ्कीडाग मेऩ्मेल् अददिल् विरुप्पुम् वॆऱुप् पुम् उण्डागिऱऩ। अददु विषयमागवे सुगदुक्काऩुबवङ्गळुम् प्रीदि वेषङ्गळुम् स्रुष्टि कालम् मुऴुमैयुम् नडमाडुगिऩ्ऱऩ। त्वन्द्वम् सीदोष्णदिगळ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति - गुणमयेषु सुखदुःखादि द्वन्द्वेषु पूर्वपूर्वजन्मनि यद्विषयौ इच्छाद्वेषौ अभ्यस्तौ, - In the experience of dualities such as happiness and sorrow and others which are made of the three qualities satva, rajas and tamas, in the previous births, with respect to whichever objects the likes and dislikes were experienced repeatedly,
@@ -159,6 +171,11 @@ It becomes their nature to have love or hatred for such objects, in place of hav
 अभोग्ये भोग्यता-बुद्धिर् अद्वेष्ये च द्वेष्यता-बुद्धिर् इह सम्मोह इत्य् अभिप्रायेणाह -- **तद्-विषयेति**।  
 
 एवं-विध-सम्मोह-वशाद् इच्छा-द्वेषयोः साक्षात्-प्राप्त-विषय-परित्यागं दर्शयति -- **न मत्-संश्लेषेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऱ्ऱै त्वन्द्वमाग - अऩुगूलमुम् प्रदिगूलमुमाग मोहिप्पदु पऴैय इच्चा त्वेषङ्गळाल्। ऎऩ्ऩैप् पॆऱामैयिल् वॆऱुप्पुम् ऎऩ्ऩैप् पॆऱुवदिल् विरुप्पुम् तॊडर्न्दु यारुक्कु उण्डु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -213,6 +230,11 @@ The Jnanin, however, feels happiness when he is in union with Me and misery when
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु मो हमागाद त्वन्द्वम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – While a Jnani is of the nature that he gets happiness only when he is in union with ME and feels misery only when separated ith ME and feels misery only when separated from ME. No being is born with such nature.
@@ -250,6 +272,11 @@ No other being is born with such a nature as found in the Jnanin.
 <details><summary>वेङ्कटनाथः</summary>
 
 तद्-व्यतिरेकम् एव भूतानां जन्म-सिद्धं दर्शयति -- **न तद्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् महात् मावैप् पॆऱलॆऩ्बदु अरिदे।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

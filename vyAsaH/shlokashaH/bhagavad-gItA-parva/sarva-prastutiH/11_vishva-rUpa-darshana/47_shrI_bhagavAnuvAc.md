@@ -57,6 +57,11 @@ The Lord said The 'luminous' form of Mine is a mass of luminosity.
 **तेजोमयम्** इत्य् अत्र मयटः प्राचुर्यार्थत्वम् अभिप्रेत्याह -- **तेजसां राशिम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तेर्त्तट्टिल् वीऱ्ऱिरुन्दबोदुगूड किरीडम् कदै तिरुवाऴि ऎल् लाम् तरित्तु नाऩ्गु पुजङ्गळुडऩ् इरुन्दाऩ्। अदऩाल्, ताऩ् वेण्डिऩ तऱ्कागक् काट्टिय, ऎण्णऱ्ऱ पुजङ्गळैक् कॊण्डदुम् उलगैयॆल्लाम् तऩदॊरु पुऱत्तिले अमैत्तुमाऩ विच्वरूबत् तै विट्टु अन्द रूबत्तैये काणवरुळ वेणुमॆऩ्गिऱाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अर्जुन Hey Arjuna, यत् which form त्वदन्येन न दृष्टपूर्वं was not seen before by anyone other than you तेजोमयं such radiant विश्वम् being the inner self of entire wold अनन्तम् infinite आद्यं primeval मे इदं परं रूपम् this form of mine which is superior to everything आत्मयोगात् प्रसन्नेन मया तव दर्शितम् was

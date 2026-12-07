@@ -101,6 +101,11 @@ But know My higher Prakrti which is different from this, i.e., whose nature is d
 इदं च धारणं जागरादिषु सङ्कल्पत इति प्रत्यक्षादि-सिद्धम्, अन्यदापि स्वरूपतो धारणम् इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎट्टु विदमाय् निऱ्कुम् प्रक्रुदि संसारत्तै नडत्तुवदु व्यष्टि स्रुष्टियाऩ प्रबञ्जत्तिऩाल्, अप्पोदु इदिल् अडङ्गिय ऎल्ला वुडल्गळुक्कुम् तऩित्तऩि जीवात्मा इल्लैयेल् तरिक्कप्पडा मल् पिणम् पोल् वीणाम्। ऎऩवे अदऩै तरिक्कप् पाङ्गाऩ सैदऩ्यम् ऎऩ्ऱ कुणम् पॆऱ्ऱदाल् असेदऩत्तै विड विलक्षण मागिऱाऩ् सेदऩऩ्। अत्तुडऩ् तक्कवाऱु अददऱ्कु सेषियुमागिऱाऩ्। जीवऩदु अऩुबवत्तिऱ्कागवे यऩ्ऱो प्रबञ्ज स्रुष्टि। महा पाहो। उऩ् कैयाल् काण्डीवम् पोल् इन्द जीवर्गळाल् उडल् कऩ् तरिक्कप्पडुगिऩ्ऱऩ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इयं मम अपरा प्रकृतिः, - The meaning of अपरा is lower or lesser importance. इतः तु अन्याम् - इतः अचेतनायाः चेतनभोग्यभूतायाः प्रकृतेः विसजातीयाकारां – The word तु indicates extreme difference. It would have been sufficient to say इतः पराम् to show the difference in essential nature. But the mula sloka has इतः अन्यां पराम्. So the word अन्याम् is said to confirm that it is of a

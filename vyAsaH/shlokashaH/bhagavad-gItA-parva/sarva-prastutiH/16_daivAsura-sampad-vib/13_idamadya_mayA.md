@@ -53,6 +53,11 @@ title = "13 इदमद्य मया"
 एतेन पूर्वोक्त-चिन्ता-विषयानन्त्यम् अप्य् उदाहृतं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवर्गळ् अज्ञाऩ विमोहिदरॆऩ्ऱु मूऩ्ऱु च्लोगङ्गळाल् विळक्कुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 16.13
@@ -95,6 +100,11 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 
 "[[अभ्यथा|अन्यथा]] इत्यादय" इतिवत् "इति-निश्चिता" इति [[बहुबीहिवृत्तं|बहुव्रीहि-वृत्तं]] नेयम् ।  
 तदा निश्चितं निश्चयः ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इरुक्किऩ्ऱदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -161,6 +171,11 @@ All this land, sons etc owe to my ability and no one else's help.
 <details><summary>आदिदेवानन्दः</summary>
 
 This wealth, gained solely by my ability, is with me.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+- इन्द विरुप्पत्तैयुम् मऱ्ऱुम् इप्पणमुम्
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

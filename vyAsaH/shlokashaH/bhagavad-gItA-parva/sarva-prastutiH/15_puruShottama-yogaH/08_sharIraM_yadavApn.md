@@ -43,6 +43,13 @@ title = "08 शरीरं यदवाप्नोति"
 Whatever body It acires, and from whatever body It departs, the lord of the senses, i.e., the self, goes on Its way taking with It the senses with the subtle elements, just like the wind carrying scents from place to place.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्बदै विळक्कि उडल्गळ् अऩादियागप् पल पल वरिसैयाग वरुगिऩ्ऱऩ ऎऩ्गिऱार्-
+
+अन्दन्द उडलुक्कुत् तऩित्तऩिये इन्द्रियङ्गळ् ऎऩ्बदिल्लै। ओर् उडलै विट्टु मऱ्ऱोर् उडल् पोम्बोदु जीवऩ् तऩदु सक्ति यिऩाले तऩदु इन्द्रियङ्गळैक् कूडवे कॊण्डु सॆल्लुगिऱाऩ्। इदऱ्कु त्रुष्टान्दम् वायु। इदऩ् करुत्तावदु-काऱ्ऱु पू मुदलाऩ वऱ्ऱिऩिऩ्ऱु मणङ्गळैक् कॊळ्ळुम्बोदु अन्दन्द त्रव्यत्तिऩ् नुण्णिय अंसङ्गळैत् ताऩ् पिरित्तु ऎडुक्कुम्। अवऱ्ऱिल् मणम् इऩ्ऱियमैयामैयाल् इरुक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ईश्वरः This Jivatman who is the lord of body and senses यत् शरीरं which ever body यदा आप्नोति whenever he gets यत् च अपि having died from whichever state of body उत्क्रामति departs from it, that time एतानि गृहीत्वा carrying these senses वायुः आशयात् गन्धानि इव just as air carries scents from the flowers and others which house these scents, संयाति he departs. यत् शरीरम् अवाप्नोति, यस्मात् शरीरात् उत्क्रामति, तत्र अयम् इन्द्रियाणाम् ईश्वरः एतानि इन्द्रियाणि भूतसूक्ष्मैः सह गृहीत्वा संयाति । वायुः गन्धान् इव आशयात् - यथा वायुः स्रक्चन्दनकस्तूरिकाद्याशयात् - तत्स्थानात् सूक्ष्मावयवैः सह गन्धान् गृहीत्वा अन्यत्र संयाति तद्व तद्वदि दि दित्यर्थः ।  
@@ -83,6 +90,11 @@ Whatever body It acires, and from whatever body It departs, the lord of the sens
 <details><summary>आदिदेवानन्दः</summary>
 
 Just as the wind takes away scents with subtle parts from flower-garlands, sandal, musk and the rest from their places and moves elsewhere - so does the self. What are these senses; Sri Krsna explains:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मणम् ऎऩ्ऱ कुणत्तै मट्टुम् तऩिये पिरिक्कवुम् आगादु। अदुबोल् आत्मा मरणत्तिल् ओर् उडलै विट्टुप् पुऱप्पडुम्बोदु इन्दिरियङ्गळैक् कॊळ्वदॆऩ्ऱाल् अन्दप् पेरुडलिऩिऩ्ऱु नुण्णिय पूदङ्गळॆऩ्ऩुम् पञ्जबूद सूक्ष्मङ्गळै ऎडुत्तु ऎडुत्तु अवऱ्ऱिऩुळ् इन्दिरियङ्गळै अडक्किक् कॊण्डु पुऱप्पडुम्। स्वर्गादि वुलगिऱ् पोऩवुडऩ् अन्द पूद सूक्ष्मम् अङ्गङ्गु वेण्डुम् उरुवङ्गळागप् पल वस्तुक्कळिऩ् सेर्क्कैयालागुम्। कीऴ् इऱङ्गुम्बोदुम् अव्वाऱे, ऎऩ्ऱदाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

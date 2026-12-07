@@ -46,6 +46,15 @@ title = "04 निश्चयं श्रृणु"
 **मत्तः** भ्रमादि-दोष-रहिताद् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎदु मुडिवॆऩ्ऩिल्, नाऩ् सॊल्वदे मुडिवॆऩ्गिऱार्-
+
+मिगत् तॆळिवागच् चॊल्लप् पॆऱ्ऱदे।
+
+सर्वगर्मत्यागम् काम्यगर्मत्यागम्, सर्वगर्म पलत्यागम्, ऎऩ्ऱु मूऩ्ऱु पक्षङ्गळैक् कीऴे कूऱिऩारे, अदैक् कॊण्डु इङ्गे मूऩ्ऱु विदमॆऩ्ऱु सॊल्लविल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.4 18.4
@@ -118,6 +127,11 @@ Tyaga has been described by Me in respect of actions prescribed by the scripture
 [[श्रीमगबद्रीता|श्रीमद्-भगवद्-गीता]] — अ. 18. [[45|4-5.]]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेले तामसराजससात्विग त्यागङ्गळ् मूऩ्ऱु सॊल्लप्पोगिऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 त्यागः क्रियमाणेषु एव वैदिकेषु कर्मसु – tyaaga in respect of vaidika karmas which are performed,
@@ -160,6 +174,11 @@ Sloka
 The renunciation of fruits consists in the following manner. 'Heaven and such other results arising from acts do not belong to Me.'
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अणिa;ऎऩ्ऱु एऱ्कऩवे सॊऩ्ऩदागक् कूऱियिरुप्पदाल् अप् पिरिवुम् कॊळ्ळत्तगादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कर्मजन्यं स्वर्गादिकं फलं मम न स्याद् इति फलत्यागः – Renunciation of fruits is thinking that ‘Fruits such as svarga and others that arise from karmas are not mine’.
@@ -187,6 +206,11 @@ Renunciation of acts is complete abandonment of the sense of possession in regar
 
 **मदीय-फल-साधनतयेत्यादि** --  
 स्वकीय-प्रीति-साधनतया स्वार्थम् एव भगवान् प्रवर्तयतीति हि मुमुक्षोर् अनुसन्धानम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवै यिरण्डु पिरिवुगळिल् पल कऴिक्कप्पड वेण्डुमे।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -222,6 +246,11 @@ Renunciation referring to agency is the renunciation of agency of oneself by asc
 
 स्व-कर्तृत्वस्य तद्-अधीन्य--तद्-अनुमति-सापेक्षत्वादिभिः सर्वेश्वरे कर्तृत्वानुसन्धानम्।  
 कर्तृत्व-त्यागस् त्व् अनेक-कर्तृके पर-प्रयुक्त--स्वात्म-कर्तृकत्वानुसन्धानम् इत्य् उत्तरत्र विशोधयिष्यते।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आदरिक्कप्पड वेण्डिय मूऩ्ऱुविद त्यागत्तै इङ्गुक् कॊळ्वदु तगुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

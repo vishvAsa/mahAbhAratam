@@ -76,6 +76,11 @@ The countless ancient Karmas which constitute the cause of bondage, do not bind 
 परम-प्रयोजनोपसंहार-रूपत्व-व्यञ्जनाय **बन्ध-हेतु-भूते**त्यादिकम् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+संसार पन्दत्तिऱ्कु आळाक्कवल्लवैयागा।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 योगस᳗यस्तकर्माणं योगस᳗यस्तकर्माणं ज्ञानसञ्छिन्नसंशयम् ।  

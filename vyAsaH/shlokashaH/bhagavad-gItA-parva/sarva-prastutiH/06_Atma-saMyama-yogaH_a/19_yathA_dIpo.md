@@ -53,6 +53,11 @@ title = "19 यथा दीपो"
 ॥6.19॥ अथ योग-दशा लक्ष्यते -- **यथा** इत्यादिना।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्माऩुबव तसैक्कु ओर् उवमै काट्टुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथा Just as निवातस्थो दीपः नेङ्गते a lamp located in a place without air movement does not flicker सोपमा that simile योगिनः one who is a karmayogi यतचित्तस्य has controlled the thoughts of the mind योगं युञ्जतः is engaged in the meditation on the Self आत्मनः स्मृता is used to in respect of the soul of such a Yogi.
@@ -121,6 +126,11 @@ this is the simile used to illustrate the nature of the self of the Yogin who ha
 **योगिनः आत्मन** इति व्यधिकरणे षष्ठ्यौ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+योगियाऩवऩ् मऩत्तै आत्माविल् निऱुत्ति त्याऩम् सॆय्युम् पोदु आत्मावाऩदु तऩ् ञाऩत्तिऩाल् तऩ्ऩैये अऱिन्दु कॊण्डिरुक्कुम्। तळराद तऩ् अऱिवुडऩ् सेर्न्द अन्द आत्माविऩ् निलैक्कु काऱ्ऱिल्लाद इडत्तिल् असैयामल् ऒळियुडऩ् विळङ्गुम् तीबम् ऒप्पुमैयागुम्। तीबमाऩदु योगम् सॆय्युम् पोदु असैयाद उडलुक्कु उवमैयाग इङ्गुक् कूऱप्पडविल्लै। आत्म त्याऩमिऩ्ऱि वेऱु त्याऩत्तिलुम् वेऱु समयत्तिलुम् अव्वाऱेयामे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यतचित्तस्य निवृत्तसकलेतरमनोवृत्तेः, योगिनः, आत्मनि योगं युञ्जतः, - The word चित्त indicates just mind. The explanation निवृत्तसकलेतरमनोवृत्तेः shows सकल-इतर-मनोवृत्ति that is the mind is active with respect to Atman or Self. Else, what is told as युञ्जतो योगम् - practicing meditation on Self would not make sense.
@@ -185,6 +195,13 @@ The meaning is that the self remains with its steadily illumining light of knowl
 आत्मनो निश्चलत्वं चात्र स्व-प्रभा-भूत-ज्ञानस्य विविध-प्रसरण-निवृत्तिः।  
 सा च बाह्य-विषयेषु मनो-वृत्तेर् एवाभावात्, संसार-दशायां च ज्ञानस्येन्द्रिय-द्वारैव प्रसरणाद् इति।  
 **स्मृता** -- समाधि-दशा-सन्दर्शिभिर् योगिभिर् इति शेषः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वॆऱुम् आत्मा स्वयम्ब्रगासमायिरुप्पदाल् अदऱ्कु तीबम् त्रुष्टान्द मागिल् ऎप्पोदुमे यागुम्। आत्मा अऩेगमाय् ऎप्पोदुम् असैयामल् ताऩ् इरुक्कुम्। आगैयाल् आत्मा वॊऩ्ऱैये पऱ्ऱि निलैत्त योग ञाऩत्तुडऩ् कूडियुळ्ळ आत्माविऱ्कु ऒळियुडऩ् असैयाद तीबम् त्रुष्टान्दमॆऩ्ग। (19) योग तसैयिल् पेऱ्ऱिऩ् पॆरुमैयै विळक्कि उत्साहप् पडुत्तुगिऱार्-
+
+estad चिचं निरुद्धं योगसेवया ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

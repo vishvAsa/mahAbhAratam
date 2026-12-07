@@ -25,6 +25,13 @@ title = "+१० विभूति-विस्तार-योग"
 **इदानीं प्रपञ्च्यते** इति पद-द्वयम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒऩ्बदाम् अत्तियायत्तिल् पक्तियोगम् विरित्तुरैक्कप् पॆऱ्ऱदु। अदऩुळ् त्याऩम्,कीर्त्तऩम्, अर्च्चऩम्, नमस्कारम् ऎल्लाम् अडङ्गि यिरुप्पदै विळक्किऩारे। इऩि अन्द पक्ति उण्डा वदुम् वळर्वदुम्, पगवाऩिऩ् अळवऱ्ऱ कल्याण कुणङ्गळैयुम् उलगॆल्लाम् ऎव्विदत्तिलुम् अवऩुक्के अदीऩमॆऩ्बदैयुम् विरिवाग अऱिवदालामॆऩ्ऱु अव्विषयम् इङ्गे कूऱप्पडुम्।
+
+-पगवाऩ् सॊऩ्ऩार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 So far Bhaktiyoga was taught with all accessories. Now in order to induce such devotion and to nourish it so that it becomes abundant, the eternity of the groups of auspicious qualities such as unchallenged sovereignty etc. of Bhagavan and that everything is being HIS body has HIM only as the Self and is governed by HIM is being explained in detail.

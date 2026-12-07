@@ -173,6 +173,11 @@ Since that is not the meaning of the Sastras, one cannot win the fruit of renunc
 मुमुक्षु-प्रकरणत्वात् कर्म-त्यागे तत्-साध्य-स्वर्गादि-फलस्य प्रसङ्गाभावाच् चेत्य् अभिप्रायेणाऽऽह -- **ज्ञानोत्पत्ति-रूपम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तिऱ्कुक् कारणमॆऩ्ऱऱिन्दुम्) ऩूर् तूत्यागम् सॆय्बवऩागि :पुरवु पणच् चॆलवु ऎऩ्ऱे
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् अयथावस्थित-शास्त्रार्थरूपम् इति ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् – he will not attain the fuits of such tyaaga of the form of rise of knowledge as such tyaaga is opposed to what is told in shastraas,

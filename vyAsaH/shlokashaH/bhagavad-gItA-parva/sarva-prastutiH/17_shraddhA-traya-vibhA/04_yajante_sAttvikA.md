@@ -46,6 +46,11 @@ title = "04 यजन्ते सात्त्विका"
 तत् फल-विशेषणानां श्रद्धा-विशेषाणां श्रद्धा-विशेष-निबन्धनत्वम् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩै विरित्तुरैक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.4 17.4
@@ -101,6 +106,11 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 तत्-पुरस्कारेणेत्य् अर्थः ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेलुलगिल् तेवर्गळ् पोल् यक्षर्गळ् राक्षसर्गळ् प्रेदगणम् पूदगणम् ऎऩ्ऱवाऱु पल पिराणिगळिऩ् पिरिवुगळ् वेद पुराण तर्म सास्त्र प्रसिददमायुळ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सात्त्विकाः - While all are having the three gunas, addressing saatvikass or raajasaas etc specifically is due to those having excess of that respective guna.
@@ -127,6 +137,11 @@ The meaning is this: The faith in the worship (sacrifice) of the gods which caus
 श्रद्धाया एव स्वरूपेण निर्दिष्टत्वात् "**तां शृणु**" इति श्रद्धा-स्वभावो हि ज्ञापयितुं विवक्षित इत्य् अभिप्रायेणाऽऽह -- **दुःखासम्भिन्नेति**।  
 आराध्य-सायुज्यादिर् ह्य् आराधनानां फलम् इत्य् अभिप्रायेण दुःखासम्भिन्नत्वादि-कथनम्।  
 एवम् उत्तरयोर् अपि भाव्यम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऱ्ऱैक् कुऱित्तुप् पलवगैयाऩ पूजाविदिगळुम् वगुक्कप्पट्टुळ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -159,6 +174,11 @@ The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasi
 
 तामसानाम् इतरेभ्यो ऽत्यन्त-वैधर्म्य-ज्ञापनायान्य-शब्दः।  
 भूत-गणा रुद्र-पार्षदादयः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऱ्ऱै ओदिक् ताङ्गळे अऱिन्दो अऱिन्दवर् मूलम् केट्टो जऩङ्गळ् पूजैयिल् इऴिगिऩ्ऱऩर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -197,6 +217,11 @@ Those rich in saathvic quality worship gods with saathvic faith.
 The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सात्विगरायिरुप्पार्क्कु तेव पूजैयिल् नोक्कु उण्डागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 दुःखसंभिन्नाल्पसुखजननी राजसी श्रद्धा, - Shraddhaa which is said to be raajasee is that which gives rise to very meager happiness mixed with sorrow.
@@ -229,6 +254,11 @@ Faith in such sacrifice which gives rise to supreme joy 'unmixed with sorrow' is
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+राज सर्क्कु यक्षादि विषयत्तिल्, तामसरुक्कु मऱ्ऱवऱ्ऱिल्, अवरवरिऩ् स्वबावत्तै माऱ्ऱुवदॆऩ्बदु ऎळिदिलागादु। पऴक्क वऴक्कम् वलित्तिरुक्कुम्। ऒव्वॊरु वगुप्पिलुम् कुणत्तिऩ् एऱ्ऱक् कुऱैवुक् केऱ्प उट्पिरिवुमुण्डु। इवैयॆल्लाम् सास्त्रत्तिऱ् सॊऩ्ऩ वऴिगळे।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

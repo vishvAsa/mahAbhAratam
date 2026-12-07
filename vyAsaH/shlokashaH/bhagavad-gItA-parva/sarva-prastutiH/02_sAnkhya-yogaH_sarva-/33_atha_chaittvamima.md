@@ -85,6 +85,13 @@ If in delusion, you do not wage this war, which has started and which is the dut
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+किरि ऎ पुगऴैयुम् विडुवदोडु रC-कॊडिय पाबत्तैयुम् अarcæऩिस - अडैवाय्।
+
+पोर् तर्ममाऩबडियाले, पोरै विडुवदुम् तर्मत्तै विडुवदु मॊऩ्ऱे। आगैयाल् 'पोरै विट्टाल् स्वदर्मत्तै विट्टु' ऎऩ्ब तऱ्कु पोरैविट्टाल् पोरैविट्टु ऎऩ्बदु पॊरुळल्ल; अदु सॆय् ताल् वरुम् पलऩै विट्टु ऎऩ्बदाम्। कडमैयाऩ तर्मत्तैच् चॆय्व ताल् सुगम्, पाबक्षयम् ऎऩ्ऱाऱ् पोऩ्ऱ पलऩ्गळ् उण्डु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 संग्रामं मोहाद् न करिष्यसि चेत् – मोहात् means having the भ्रम of अधर्म even in धर्म. ततः प्रारब्धस्य धर्मस्याकरणात् – Just not engaging in any war will not lead to प्रत्यवाय (that which yields पाप) because in that case a kshatriya will have to engage in war all the time. But leaving a war which has started will lead to पाप – that is clearly indicated by प्रारब्धं in bhashya. प्रत्यवाय is ईश्वर-निग्रह-कारण. It will cause निग्रह and one gets पाप which leads to दुःख. पुण्य and पाप are Ishvara’s अनुग्रह-निग्रह-सङ्कल्पs. There are not पदार्थs. They are ज्ञानविशेष. The fruits of such सङ्कल्प of ईश्वर, is सुख or दुःख.

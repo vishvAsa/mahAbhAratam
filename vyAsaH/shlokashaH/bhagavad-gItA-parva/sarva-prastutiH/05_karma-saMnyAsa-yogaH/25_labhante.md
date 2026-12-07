@@ -46,6 +46,11 @@ title = "25 लभन्ते"
 **लभन्त** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+समदर्सिक्कु आत्माऩुबव सुगमॆऩ्ऱु कूऱि अदऱ्कु उबायमाग प्रीदिबयमऱ्ऱिरुक्कै, वॆळि विषयत्तिल् पऱ्ऱऱ्ऱमै, अदिलुळ्ळ तोषत्तैक् काण्बदु। कामगोब वेगत्तै निऱुत्तल् आत्मावै पोगत्तिऱ्कु सम्बन्दप्पट्ट ऎल्लामागक् कॊळ्वदु ऎऩऱ ऐन्दु अंसङ्गळै ऐन्दु च्लोगङ्गळाल् अरुळिऩार्। इदऩ् मेल् समदर् सऩत्तिऱ्कु नॆरुङ्गियदु सर्व पूदङ्गळिडमुम् हिदत्तिल् नोक् कॆऩ्बदै पलत्तुडऩ् अऱिविक्किऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 छिन्नद्वैधाः Having cutoff the effects of the dualities or pairs of opposites यतात्मानः and established the mind in the Self alone सर्वभूतहितेरताः being always interested in the welfare of everyone just like looking after oneself ऋषयः capable of attaining the vision of the Self क्षीणकल्मषाः having got rid of defects which are obstructing self realization ब्रह्मनिर्वाणं लभन्ते attain the bliss of the experience of the Self.

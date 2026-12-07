@@ -51,6 +51,11 @@ title = "69 या निशा"
 यद् वा श्लोक-द्वयेनावस्था-चतुष्टय-फलं तृतीयेन त्व् अवस्था-चतुष्टयं निगम्यत इति विभागः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रज्ञैयाऩदु आत्मविषयत्तिल् निलैयुऱुमॆऩ्ऱार्। अन्द प्रज्ञैयैप् पुगऴ्वदु मेल् च्लोगङ्गळिल् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं नियतेन्द्रियस्य प्रसन्नमनसः सिद्धिम् आह
@@ -107,6 +112,13 @@ That Buddhi (understanding) which has the self for its object, is night to all b
 स्व-प्रकाशाया अपि बुद्धेर् अप्रसृत-दशायाम् अप्रकाशत्वम् उपपद्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सम् सॆय्गिऩ्ऱवऩुक्कु कळ -इरवाम् ; तोऱ्ऱादु।
+
+ळ ऎऩ्ऱ सॊल्लुक्कु इरवु ऎऩ्ऱदु पॊरुळ्। इरवु ऎऩ्बदु अऱिविल्लाद कालत्तैयुम्, पगल् ऎऩ्बदु अऱिवु विळङ्गुम् कालत्तै युम् कूऱुम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:-हिन्दॆ नाल्कु श्लोकगळिन्द नाल्कु पर्वदल्लि ज्ञानयोगवु सिद्धि सुव प्रकारवन्नु “प्रजहाति यदा कार्मा” ऎन्दु आरम्भिसि हेळिदरु.
@@ -131,6 +143,11 @@ But he, who has subdued the senses and is serene, is awake in respect of the sel
 बुद्धौ जागरण-शब्द-निर्दिष्टं प्रबुद्धत्वं प्रकाशमान-प्रसृत-बुद्धि-विशिष्टत्वम् एव, सा च स-विषया प्रकाशत इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गुक् कालमॆऩ्ऱ पॊरुळै विट्टु वेऱु पॊरुळे कूऱ वेण्डुम्। प्रजैगळुक्कु उऱक्कत्तिऱ्कु इडमाऩ आत्मावै प्रजै कळुक्कु इरवागवुम् ञाऩिक्कुप् पगलागवुम्, ञाऩिक्कुत् तोऩ्ऱाद विषयङ्गळै प्रजैगळुक्कुप् पगलागवुम् ञाऩिक्कु इरवागवुम् कूऱिऩदाग मात्व साङ्गरवुरैगळ् कूऱुम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 69 One who is self-controlled us awake during what is night to all (other) beings To the sage who sees (the self), that is night during which all (other) beings keep awake Whatever understanding, having the self for its subject, is night to all beings, that is, is obscure like night-in respect of that under- standing having the self for its subject, he is awake who controls the senses and has a tranquil mind The meaning is that he keeps seeing the self" In respect of whatever understanding having sound and other sense-objects for its subject, all beings are awake, that is, are actively cognisant -that understanding having sound and other object of sense for its subject is dark like night to the sage who sees the self
@@ -152,6 +169,11 @@ All beings are awake, i.e., are actively cognisant in respect of objects of the 
 सा च बुद्धिः **भूतानीत्य्** असंयमि-निष्ठतया व्यपदेशाद् आत्म-दर्शिनो निशात्व-वचनाच् च **शब्दादि-विषयेत्य्** उक्तम्।  
 **सर्व-भूतानाम्** इत्य् अत्र समास-निमग्नो ऽपि सर्व-शब्दो **भूतानीत्य्** अत्रापि बुद्ध्या निष्कृष्यान्वेतव्य इति **सर्वाणीत्य्** उक्तम्।  
 **पश्यत** इत्य् अत्र कर्माकाङ्क्षायाम् **आत्मानम्** इति प्रकरण-सिद्धम् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्गिऱ स्त्रीलिङ्गम् कीऴ्क्कूऱिय प्रज्ञैयैक् कुऱिक्कुमागैयाल् अदैये इरवुम् पगलु मागक्कॊण्डु उरैप्पदाम् इङ्गु। करुत्तु ऒऩ्ऱे। इङ्गु-प्राणि कळुक्कु इरवाऩ कालत्तिल् योगिगळ् विऴित्तिरुन्दु योगम् सिन्दऩै सॆय्वर्। प्रजैगळ् विऴित्तिरुक्कुम् कालत्तिल् ताङ्गळ् योगादिगळि लिऴियामलिरुप्पर् ऎऩ्ऱु ऒरुवाऱु पॊरुळ् तोऩ्ऱलाम्। इदु यारुम् इसैयाददु। इङ्गे इव्वाऱु कूऱ सन्दर्प्पमुमिल्लै।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

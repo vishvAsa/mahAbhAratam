@@ -54,6 +54,11 @@ title = "31 ये मे"
 प्राधान्यं चात्र मोक्ष-साधने ज्यायस्त्वम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वाऱु कर्माऩुष्टाऩमे तमक्कु सम्मदमॆऩप् पुगऴ्न्दु कूऱुगिऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अयम् एव साक्षाद् उपनिषत्सारभूतः अर्थः इति आह -
@@ -111,6 +116,11 @@ There are those persons who are alified to understand the Sastras and decide for
 ततो ऽप्य् अर्वाचीनावस्थाऽनसूयेत्याह -- **ये चाश्रद्दधाना** इति।  
 "गुणेषु दोषाविष्करणम् असूया" इत्य् असूया-लक्षणाभिप्रायेणाह -- **अपन्न्** इति।  
 अपि-शब्दो वर्ग-त्रय-समुच्चय-पर इति -- **ते सर्व** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तवर्गळुम् (ज्ञाऩयोगत्तिलिऴियामल्) कबिरिवु:- अनादि विऩैगळाल् gfi-- अऩुष्टिक्किऩ्ऱऩरो। - विडप्पडुगिऩ्ऱऩर्। ज्ञाऩयोगत्तिऩ् पलऩैक् कर्मयोगत्तिऩालेये पॆऱलाम्। आगैयाल् इदे ऎप्पोदुमाय् नित्यमागलाम्। अऩुष्टिक्कामऱ् पोऩालुम् इदिल् च्रत्तै युळ्ळवरुक्कुम् मोक्षम् उण्डु। अव्वाऱे असूयैयऱ्ऱवरुक्कुम् मोक्षमॆऩ्ऱबडि। अऩुष्टिक्कामल् च्रत्तै यिरुन्दाल् पोदुमो, अन्सूम्दाऩ् पलऩ् अळिक्कुमो ऎऩ्ऩिल्, अवैयिरुन्दाल् अऩुष्टाऩमुम् अवसियमाय्प् पिऩ्ऩे तॊडरुमागैयाल् पलऩ् उण्डॆऩ्ऱदाम्। इप्पडि इन्द च्लोगत्तिऱ्कु नित्यमाय् अऩुडिप्पवर्गळ्, च्रत् तै युळ्ळवर्गळ् असूयैयऱ्ऱवर्गळॆऩ्ऱ मूऩ्ऱु अदिगारिगळ् विषयमाग उरै सॆय्यप् पॆऱ्ऱदु। इदऱ्कुक् कारणम्.asfg ऎऩ्गिऱ उम्मैदाऩ्। इव्वाऱिऩ्ऱि, च्रत्तै युळ्ळवराय् असूयैयुमिरामल् ऎवर्गळ् नित्यमाय् अऩुष्टिक्किऱार्गळो, अवर्गळुम् मोक्षम् पॆऱु वर् ऎऩ्ऱु उरैत्ताल्। 'अवर्गळुम्' ऎऩ्ऱ उम्मैयाल् कूट्टिक् \ धर्मः त्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा। मोदि वारानद्र पुनाति पुरुष सदा ॥ Bhimj कॊळ्ळप्पडुगिऱवर् यारॆऩ्ऱु पार्क्क वेण्डुम्। ञाऩयोगिगळैक् कॊळ्ळलाम्। अदावदु इदिल् अच्रत्तैयाल् ञाऩयोगत्तिल् इऴिन्दवरुम्, ञाऩियायिरुक्कुम्बोदु एऩ् कर्मडोगम् सॆय्व तॆऩ्ऱु,(कर्मयोगत्तिले कुणमिरुक्क तोषत्तै येऱिट्टु) असू यैयाल् ञाऩ योगत्तिल् इऴिन्दवरुम्, अव्वाऱिऩ्ऱि च्रत्तै अन सूयै इरण्डुडऩ् कर्मयोगमे सॆय्गिऩ्ऱवरुम् मोक्षम् पॆऱुवर् ऎऩ्ऱाल् कर्मयोगम् ञाऩयोगत्तिऩुम् ताऴ्न्ददागवो, सममाग वोदेऱुमल्ल तु ञाऩयोगत्तै विडच्चिऱन्ददॆऩ्ऱु तेऱादु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -184,6 +194,11 @@ By the term, api (even) in 'te pi karmabhih' ('even they from Karmas'), these me
 इत्यादि-सिद्धम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सिऱप् पैच् चॊल्लुम् इन्द सत्तर्प्पत्तिल् इदु सेरादु। कर्मयोगम् नित्यमाय् अऩुष्टिप्पवर्गळ् च्रत्तैयुम् अनसूयैयुम् उडैयवरे यावरागैयाल् श्रद्ध वन्तोऽसूयन्तः ऎऩ्बदु वीणाम्। च्रत्तैयिल्ला तारुम् असूयैयुळ्ळवरुङ्गूड कर्मयोगत्तै विडामल् सॆय्दाल् पलऩ् उण्डॆऩ्बदाऩाल् ऎऩ्ऱिरुक्क वेण्डुम्। आगै याल् कर्मयोगत्तिल् अच्र्त्तैयुम्, अदै तोषमाग निऩैप्पदुम् इरुन्दु ज्ञाऩयोगत्तिलिऴिगिऩ्ऱवऩैविड अदैयुम् कर्मयोत्तै युम् सॆय्यामल् कर्मयोगत्तिल् च्रत्तैयुम् अनसूयैयुम् इरुन्दा लुम् पोदुमॆऩ्ऱु कर्मयोगत्तिऱ्कु एऱ्ऱम् तेऱुम्बडि पॊरुळ् उरैप्पदे तगुमॆऩ्ग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इदानीम् अननुतिष्ठन्तः अपि – Again one more objection may be raised. If those who have shraddhe and do not have असूया are equal to those who are doing अनुष्ठान also in addition, then will not the shastra which ordains अनुष्ठान become futile? In order to answer that objection Bhashya is – इदानीं अन्ननुतिष्ठन्तोऽपि – very subtle aspect is highlighted by Swamy Deshika here. अस्मिन् शास्त्रार्थे श्रद्दधाना अनभ्यसूयवः च श्रद्धया च अनसूयया च क्षीणपापा अचिरेण इमम् एव शास्त्रार्थम् अनुष्ठाय मुच्यन्ते इत्यर्थः – How can mere श्रद्धा and अनसूया be causes of getting rid of all sins? Deshika quotes Mahabharata sloka – धर्मः श्रुतो वा दृष्टो वा स्मृतो वा कथितोऽपि वा । अनुमोदितो वा राजेन्द्र पुनाति पुरुषं सदा ॥ (भा. आश्व. 94-29). This interpretation shows the उदारस्वभाव of भगवान् as well as भाष्यकारर् who has given hope to all categories of people. What is seen in other commentaries that all these are combined in one category is not accepted by us. Those who do not have anushthaana, do not have shraddha but do not have asuyaa would get shraddhaa over a period of time due to the fact of not having asuyaa itself as shown in Mahabharata pramana. That is a special interpretation by
@@ -212,6 +227,11 @@ Since 'api' (te'pi karmabhiḥ) is used, it means those who do not act upon the 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now speaks of the evil that will befall those who do not practice this instruction of the Upanisads, i.e., those who are faithless and who cavil at it.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+असूयादिगळै विडुवदिल् मुऩ् च्लोगत्तिऱ्कु नोक्कॆऩ्बदैत् तॆळिवाक्क मेले ऒरु च्लोगम् -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

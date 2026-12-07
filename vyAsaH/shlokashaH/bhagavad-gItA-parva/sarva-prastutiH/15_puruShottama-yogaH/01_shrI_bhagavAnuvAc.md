@@ -102,6 +102,13 @@ title = "01 श्री भगवानुवाच"
 अनुग्रहः — [[सत्वादिगुणवैपश्येण नत्दृतानुकूल्यम्|सत्त्वादि-गुण-वैषम्येण तत्-कृतानुकूल्यम्]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वु पगवाऩ् पणिप्पदावदु-
+
+कण्णाऱ् काऩुमळवुक्कु मट्टुम् उलगै इसैन्दु इदऩ् तऩ्मैयै उळ्ळबडि यऱियामलिरुप्पर् पॆरुम्बालुम्, वेदम् अऱिन् दवर्गळे इदऩ् उण्मैयै युणर्न्दवरावर्। इदु ऒरु मरमॆऩ्ऩ लाम्। ऎऩ्ऩ मरम्? अच्वत्तम् - अरसमरम्। ऩऱ्ऱदु, इऩ्ऱु उळ्ळदु नाळैक्कु इरादु ऎऩ्ऱदालुम् प्रबञ्जम् अरसमरम् पॆल अच्वत्तमॆऩप्पडुम्। पिऱप्पुम् अऴिवुम् माऱि माऱि वरुमागैयाल् ऒरु विदत्तिल् अव्ययमुमागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 15.1
@@ -170,6 +177,11 @@ Katopanishad (6.1) and Taitthiriya Aranyaka (1.11.5) say: The Ashvattha tree is 
 It has its roots above since it has its roots in Brahma (the Creator otherwise known as Hiranyagarbha) who is seated above the seven worlds. It has 'branches below' ending with denizens like men, animals, beasts, worms, insects, birds and immovables. It is 'immutable' since it cannot be felled, being of the form of a continual flow. It can be felled only at the dawn of perfect knowledge which causes detachment.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऱ्कु वेर् मेले, किळैगळ् कीऴे ऎऩ्बदु सिऱप्पाम्। ऎव्वाऱॆऩिल्, नाऩ्मुगऩ् मेलुलगत्तिल् इरुन्दु कॊण्डु ऎल्ला प्रजैगळैयुम् पडैक्किऱाऩ्। अवऩ् वेर्। सर्वेच्वरऩै वेरॆऩ्ऩलागादु। अऴिक्कुम् सेर्न्दु पोदु वेरुम् अऴियवेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सप्तलोकोपरि निविष्ट चतुर्मुखादित्वेन तस्य ऊर्ध्वमूलत्वम् – And it has its roots on top because it has chaturmukha brahma who is placed above the seven worlds as the foremost among beings.
@@ -213,6 +225,11 @@ Due to continuous (cycle or) flow, it cannot be felled but only through perfect 
 <details><summary>आदिदेवानन्दः</summary>
 
 They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेरुम् वॆट्टुण्बदागवेण्डुम् पडैत्त मरम् तेव तिर्यक् मऩुष्य स्तावरप्राणिगळ् मेले मेले पिऱन्द वण्णमिरुप्पदाल् कीऴे पल किळैगळ् उळ्ळदाम्। प्रजैगळ् पादाळम् वरैयिल् इऱङ्गुगिऩ्ऱऩर्। मेलेऱल् अरिदायिरुप्पदालुम् किळैगळ् कीऴे पोगिऩ्ऱऩ। इत्तऩै पिरजैगळुक्कु अवर्गळ् सॆय्द विऩैगळे कारणम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -267,6 +284,11 @@ Leaves of the Ashvattha tree are likened to Vedas and the tree's size increases 
 He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎन्द विऩैक्कु ऎत्तगैय पिऱप्पॆऩ्बदैयुम्, उयर्न्द पिऱवियै ऎव्वाऱु पॆऱुवदॆऩ्बदैयुम् वेदङ्गळे ओदुगिऩ्ऱबडियाल् वेदङ्गळे इलैगळ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः तम् एवंभूतम् अश्वत्थं वेद, स वेदवित् – One who knows the ashvattha in this way knows the Vedas.
@@ -307,6 +329,11 @@ He who knows such a tree, knows Vedas which prescribe means of severing 'samsaar
 <details><summary>आदिदेवानन्दः</summary>
 
 This tree spreads downward with men etc., who are the products of their Karma, as branches. It again spreads above into Gandharvas, Yaksas, gods, etc. They are nourished by the Gunas of Sattva etc. They have tender shoots augmented by sense-objects. How does this happen; Sri Krsna explains:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेदम् इल्लैयागिल् विऩैगळ् अऱियप्पडा। इलैगळ् मूलम् उणवै उट्कॊण्डु मरम् वळरुम्। अदुबोल् वेदम् अऱिन्दु अदऩ् मूलमे ऎल्लाम् पडैक्कप्पडुगिऱ पडियाल् वेदम् इलैयाम्। मरमाऩबडियाल् ऎळिदिल् वॆट्टवागुम्। इव्वाऱु अऱिन्दवऩ् वेदवित्तु ऎऩ्ऩलाम्। वेऱु प्रमाणत्तिऩाल् इव्विषयङ्गळ् अऱियप्पडावे।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

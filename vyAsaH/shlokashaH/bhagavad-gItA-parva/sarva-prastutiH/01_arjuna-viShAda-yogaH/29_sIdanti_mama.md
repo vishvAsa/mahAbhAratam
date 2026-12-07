@@ -70,6 +70,11 @@ Arjuna continued: “My body is much troubled (limbs are becoming weak), mouth i
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+निमित्तानि च पश्यामि विपरीतानि केशव ।
+</details>
 </details>
 
 </div>

@@ -39,6 +39,13 @@ title = "+१४ गुण-त्रय-विभाग-य्"
 सङ्ग्रहोक्त-गुण-कर्तृत्व--गति-त्रय-स्वमूलत्वयोर् भाष्येऽनुक्तिर् अन्यार्थानुवादत्व-प्रासङ्गिकत्वाभ्याम् इति द्रष्टव्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+क्षेत्रमुम् क्षेत्रज्ञदत्तुवमुम् पिरित्तु अऱिविक्कप् पॆऱ्ऱऩ। ळिऩ्: ऎऩ्ऱु कुणङ्गळोडे सेर्न्दऱिय वेण्डुमॆऩ्ऱार् कीऴे। अदावदु कुणङ्गळ् ऎव्वाऱु संसार पन्दत् तिऱ्कुक् कारणमागिऩ्ऱऩ, ऎव्वाऱु अवऱ्ऱै विलक्कुवदॆऩवुम् अऱियवेण्डुमॆऩ्ऱबडि। अदऩै इन्द अत्तियायत्तिल् विळक्कुगिऱार्।
+
+[[[[ऎ-पगवाऩ् सॊऩ्ऩदावदु-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 In the 13 th thth chapter the following was taught – The Self has to realize the real nature of Prakruti and Purusha who are mutually united and he should resort to bhakti towards Bhag Bhagavan. Then pleased by that, Bhagavan would grace him with amanitva and other qualities avan. Then pleased by that, Bhagavan would grace him with amanitva and other qualities by which he would get released from the bondage of samsara.

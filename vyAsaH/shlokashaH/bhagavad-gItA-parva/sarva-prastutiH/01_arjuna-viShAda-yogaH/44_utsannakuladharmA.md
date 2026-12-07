@@ -69,6 +69,11 @@ For those, from whom their clan-laws have departed, O Janārdana!footnote{See no
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पित्रुक्कळिऩ् वीऴ्च्चियाल् कुलत्तिऱ्कु नरगमॆऩ्ऱेऩ्। कुलदर्मम् विट्टिरुप्पदालुम् नरगमे निलैक्कुमॆऩ्ऱु वेदम् ओदुम्।
+</details>
 </details>
 
 </div>

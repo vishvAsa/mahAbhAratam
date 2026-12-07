@@ -78,6 +78,11 @@ Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nā
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उऱविऩर्गळेयायिऩुम् वदै सॆय्य मुयऩ्ऱिरुक्किऩ्ऱऩरे। पगैवराऩ पिऱगु अवर्गळोडु राज्यम् आळ्वदो ऎऩ्ऩिल् -
+</details>
 </details>
 
 </div>

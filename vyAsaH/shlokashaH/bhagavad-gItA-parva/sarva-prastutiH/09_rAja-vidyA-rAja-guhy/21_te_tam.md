@@ -134,6 +134,11 @@ title = "21 ते तम्"
 **मर्त्य**-शब्देन भू-लोके ऽप्य् अस्थिरत्वं द्योतितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सुवर्गलोगम् स्त्तिरमऩ्ऱेयागिलुम् विसालमाऩदु। अऩुबविक्क वेण्डुमवै पल उळ। आऩाल् अङ्गे पोगिऩ्ऱवर्गळ् पुण्यत्तिऩ् इरुप्पळवे अऩुबविक्कक् कूडुमागैयाल् अदु तीर्न्दवुडऩ् मरिक् कुमवरिऩ् उलगाऩ पूमियिऱ् पुगुगिऩ्ऱऩर्।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** But there are those always who worship Me with exclusive devotion; think of Me desiring eternal union with Me. I carry
@@ -170,6 +175,13 @@ Thus, lacking in the knowledge established in the Vedanta and desiring only the 
 तच् चासङ्ख्यात-प्रवाहम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मीण्डुम् अव्वाऱे पलऩै विरुम्बि वेदङ्गळिल् ओदिय काम्य कर्मङ्गळैच् चॆय्दु अङ्गे पोऩा लुम् तिरुम्बुगिऩ्ऱवर्गळे। पलऩुक्कु योगम् उण्डु; क्षेममिल्लै। सुवर्क्क पलऩ् अङ्गे निलैत्तिरुप्पवरुक्के साच्वदमऩ्ऱु। इङ्गु निऩ्ऱु सॆऩ्ऱवर्गळुक्कु अङ्गे निलैक्क वऴि एदु? (इङ्गे ऎऩ्ऱ सॊल् मेले स ऎऩ्बदऱ्कु ऎदिराऩदॆऩ्ऱु अऱिग इदऩैक् करुदिये पाष्यगारर् मेल् सलोगत्तिल् योगक्षेम पदत् तिऱ्कु वेऱु विदमागप् पॊरुळ् कॊळ्ळामल् इदऱ्कु इणङ्गप् पॊरुळ् पणित्तऩर्।
+
+विशालेऽपि स्वर्गलोके यावत्सम्पातमेवोषित्वा पतित्वा पुनरपि कामकामा एव कर्माणि तथैव कुर्वाणाः पुनर्गता अप्यावर्तन्त एव । एवमेषां त्रैविद्यानां वय्यन्ताननुगामिनां गतिः । अव गतागत- पदेन पुनरावृत्तिमुक्त्वा उपरि, 'योगक्षेमं वहाम्यहम्' इत्युक्तत्वादपि तस्यार्थान्तरमविवक्षित्वा परमपदलाभापुनरावृत्तिपरतया भाष्ये व्याख्यानम् ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 20 Those who follow (merely) the three Vedas, who drink the soma (purce) and who are purified of (their) sins, worship Me by means of sacrifices and pray for being allowed to go to Scarga After going to the happy world of the chef of the gods, they enjoy in the celestial regions the celestial enjoyments of the gods 21 After enjoying the extensive world of Svarga, they enter again the world of the mortals, on then merit disappearing through decrease In this manner the followers of the religious teachings of the three Vedas, who are desirous of attaining objects of desire, gain (only) the going and the coming The triple science is made up of three sciences consisting of (the Vedas known as) the Rq Yapus and Saman Those who follow the triple science are those who are devoted merely to the triple science, but they are not devoted to the Vedanta (or Trayyanta) The great souls, 11 deed, who are devoted to the Vedanta, know Me in the manner des cribed earlier to be the only object to be krown from all the Vedas Holding Me to be the only object of attement, they worship Ma xclusively through reciting My nem and similar actions, induced by exce ding devotion to Me, and also through the sacrifice of know- ledge But the followers of the triple science drink the soma juice, constituting the consecrated remains of sacrifices m honu merely of Indra and other gods by themselves, as taught in the Vedas Purified of sms, that is, purified from the sins that stand in the way of the attainment of Starga, they, by means of sacrifices in which Indra and others by themselves are regards the gods (to be propitiated) really worship Me in their forms But they do not know that I exist in that way, and they pray for being allowed to go to Svarga After going to the world of the chief of the gods, which is happy that 1, not associated with misery, they enjoy everywhere there the celestial enjoyments of the gods After enjoying that extensive world of Svarqa, they enter again the world of the mortals, or then menit, which forms the cause of that experience (of Svarga), disappearing through decrease In this way, those who are devoid of the knowledge esta- blished in Vedanta and are desirous of atteming Scarga and sunlar objects of desire, follow the teaching of three Vedas by itself and gain (only) the going and the coming The meaning is that, after enjoying the triffling and evanescent Svarga and such other objects of desire they turn again and again (to birth) He (Sri Krsna now) proceeds to pont out that because the great souls, engaging in meditation on Me than which nothing is, doarer, attam Me whose bliss is boundless and unsurpassed, nd do not return, therefore are they distinguished
@@ -188,6 +200,11 @@ But after enjoying the heavenly pleasures until the results of their pious activ
 <details><summary>आदिदेवानन्दः</summary>
 
 But the great souls meditating on Me, who am incomparably dear to them, attain boundless and unsurpassed bliss and do not return to Samsara. Sri Krsna desribes their distinguishing features:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तथाच कामकामानां कथञ्चित् योगसत्त्वेऽपि अऱ्प पलऩ्गळै आसैप्पडुगिऩ्ऱवर्गळिऩ् कुऱैयैक् कूऱि अदऱ्कु नेर्माऱाग महात्माक्कळिऩ् पेऱ्ऱिऩ् पॆरुमैयैप् पणिक्किऱार् -
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

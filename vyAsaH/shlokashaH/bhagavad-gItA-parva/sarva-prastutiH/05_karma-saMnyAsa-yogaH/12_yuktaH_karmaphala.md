@@ -45,6 +45,11 @@ title = "12 युक्तः कर्मफलम्"
 ॥5.12॥ एकस्यैव कर्मणो बन्ध-हेतुत्वं मोक्ष-हेतुत्वं च फल-सङ्ग-तद्-अभावादि-रूप-सहकारि-विशेषाद् युज्यत इतीमम् अर्थं विशदयति -- **युक्त** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्म ऒऩ्ऱे याऩालुम्, पलऩै वेण्डल्, विडल् ऎऩ्ऱ वासियिऩाल् तु तीमैक्कुम् नऩ्मैक्कुम् आगुम् मुऱैये ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 युक्तः A Karmayogi कर्मफलं त्यक्त्वा having given up desire in fruits of karma, नैष्ठिकᳵ शान्तिम् आप्नोति attains the bliss of the form of experience of the Self. अयुक्तः One who is not established in Karmayoga, कामकारेण फले सक्तः having desire in fruits due to the temptation of getting benefits निबध्यते is bound by samsara.
@@ -116,6 +121,11 @@ If a man renounces the fruits of actions and performs actions merely for the pur
 निष्ठायां भवतीति नैष्ठिकी।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्दन्दक् करुविये अददऩ् कार्यम् सॆय्गिऩ्ऱदॆऩ निऩैप्प तॆऩ्ऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कर्मफलं त्यक्त्वा केवलम् आत्मशुद्धये कर्मानुष्ठाय – The अनुष्ठान of karmas was told earlier and that is here अर्थसिद्ध – कर्मफलं त्यक्त्वा means performing Karma for the sake of purifying the Self is understood. नैष्ठिकᳵ शान्तिम् आप्नोति; स्थिराम् आत्मानुभवरूपां निर्वृतिम् आप्नोति - नैष्ठिकीम् – निष्ठायां भवाम् – नितरां स्थितिः निष्ठा. – Being firmly established in a particular state – being steadfast we can say. The words नैष्ठिकᳵ शान्तिम् is not साक्षान्मोक्ष and that is indicated as स्थिराम् आत्मानुभवरूपाम् निर्वृतिम्. That is according to context here.
@@ -155,6 +165,11 @@ The unsteady person is one who is inclined towards fruits other than the self. H
 तेन यथाभिमत-फल-सङ्ग-मात्रं विवक्षितम् इत्याह -- **काम-कारेण फले सक्त** इति।  
 **निबध्यत** इत्य् अत्रोपसर्गेण नितरां बन्धो विवक्षित इति दर्शयति -- **नित्य-संसारी भवती**ति।  
 वर्तमान-व्यपदेशाद् वा तथा विवक्षा।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पोदु ऎल्लावऱ्ऱैयुम् उडल् सॆय्गिऩ्ऱदॆऩ्ऱॆण्ण वेण्डुमॆऩ्गिऱार् मेले।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -211,6 +226,11 @@ On the otherhand an unsteady person led by desire becomes ‘attached to fruits 
 <details><summary>आदिदेवानन्दः</summary>
 
 What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(कङ्गणगर्ऩ् ऎऩ्ऱु इरण्डै युम् कर्त्तावागच् चॊल्वदाम्)-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -77,6 +77,11 @@ title = "19 श्री भगवानुवाच"
 The Lord said O Arjuna, I shall tell you My auspicious manifestations - those that are prominent among these.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विरिवुक्कु ऎरिसु मुडिवु इल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 श्रीभगवानुवाच - हे कुरुश्रेष्ठ, मदीयाः कल्याणीः विभूतीः प्रधान्यतः ते कथयिष्यामि – Bhagavan says thus n says thus – Hey Kurushreshtha, I will tell you about the prominent ones among my manifestations.
@@ -149,6 +154,11 @@ I shall declare to you those that are prominent in the world. For it would not b
 नास्ति-शब्दाभिप्रेतम् अशक्यत्वं दर्शयति -- **विस्तरेण वक्तुम्** इति।  
 नेदं वक्तृ-श्रोत्रोर् असामर्थ्य-निबन्धनम् इत्याह -- **तासाम् आनन्त्याद्** इति।  
 तद् एतद् उक्तं **नास्त्य् अन्त** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎल्लाम् सॊल्ल नाऩ् तगुदियुऱ्ऱवऩॆऩ्ऱालुम् कुऱिप्पिट्ट कालत्तिऱ्कुळ्ळे विरिवुक्कु मुडिवुगाणमाट्टामैयाले तिव्यविबूदि कळिलुम् मुक्कियमागच् चिलवऱ्ऱै मट्टुम् कूऱुवेऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -259,6 +269,11 @@ The Vibhootis are too vast to be covered in detail. 'Vibhootithvaa' means being 
 <details><summary>आदिदेवानन्दः</summary>
 
 Again it is stated: 'I am the origin of all; from me proceed everything; thinking thus, the wise worship Me with all devotion' (10.8). Sri Krsna clearly declares that he rules over all creatures by actuating them from within as their Self. He also declares His being the creator, sustainer and destroyer of everything, as connected by the term Yoga.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वळवु आवलुळ्ळवऩाय् कुरु कुलच्रेष्ट्टऩाऩ उऩक्कु वियप्पुऱ्ऱ नाऩ् सॊल्लवेण्डुमे, कुणविबूदिगळ् इरण्डैयुम् विरिवागक् केट्क विरुम्बिऩ अर्जुऩऩुक्कु विबूदियैये विरिवागक् कूऱप्पोगिऩ्ऱाराय् इरण्डैयुम् मुदलिल् सुरुक्किच् चॊल्लुगिऱार् -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

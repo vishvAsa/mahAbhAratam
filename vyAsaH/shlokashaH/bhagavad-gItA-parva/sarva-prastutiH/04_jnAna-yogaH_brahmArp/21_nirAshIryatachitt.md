@@ -194,6 +194,11 @@ One who is thus engaged in bodily work alone as long as he lives, does not incur
 किल्बिष-शब्द-फलितम् उक्तं -- **संसारम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पूर्वार्त्तत्तिल् सॊऩ्ऩ विसेषङ्गळ् इल्लादवऩुक्कुम्, कर्मा वै विट्टु ञाऩयोगम् सॆय्गिऩ्ऱवऩुक्कुमे पाबमाऩ संसार मॆऩ्ऱबडि
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यावज्जीवं केवलं शारीरम् एव कर्म कुर्वन् किल्बिषं संसारं न आप्नोति – The word शारीर indicates that it is as long as one has शरीर. So commented as यावज्जीवम् – as long as one lives or lifelong. For a शरीरि the association of things related to शरीर is difficult to give up. Or it can be taken as not having interest in fruits of karma etc which are related to the mind. Or, it can also mean शारीरं केवलं कर्म may also mean only for purposes of supporting the body and not for purposes of स्वर्ग etc. Or it can also be taken to indicate the distinction from Jnanayoga. Other commentators have taken the meaning as pertaining to a sanyasi but Bhashyakarar applies it to all.

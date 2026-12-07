@@ -43,6 +43,11 @@ title = "16 नासतो विद्यते"
 अस्यापि श्लोकस्योपपादनार्थं प्रतिज्ञा-मात्र-रूपत्वाद् **आरभत** इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विरिवाम्। इदुवरैयिल् सॊऩ्ऩ पॊरुळ्गळुक्के इऩि मुऩ्ऩमे ऎऩ्ऱु तेहङ्गळैप् पऱ्ऱियो आत्माक् कळैप् पऱ्ऱियो सोगिक्क इडमिल्लै ऎऩ्ऱार्। अदै मेले विरित् तुरैक्किऱार् - अदावदु आत्मा अऴिक्कमुयऩ्ऱालुम् अऴिक्कप्पडा तदु - तेहम् काक्कप्पट्टालुम् अऴिवदे ऎऩ्ऱु तॆरिविक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यत्तु आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तमुक्तं – ‘गतासूनगतासूंश्च नानुशोचन्ति पन्डिताः’ (2:’ (2:’ (2-11) इति तदुपपादयितुम् आरभते ।  
@@ -141,6 +146,11 @@ The finale about these, the body and the self, which can be experienced, has bee
 **अनयोर्** इति निर्देश-फलितम् उक्तम् -- **उपलभ्यमानयोर्** इति।  
 तत्त्व-दर्शनस्य **तु**-शब्द-द्योतिताम् उपलम्भानतिवृत्तिम् अभिप्रेत्याह -- **यथोपलब्धि तत्त्व-दर्शिभिर्** इति।  
 एतेन "तद् ब्रह्म तद्-भावस् तत्त्वम्" इति शङ्करोक्तम् अपहसितम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उलगिलुळ्ळ वस्तुक्कळॆल्लाम् सत्तु असत्तु ऎऩ इरुविद मागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -270,6 +280,11 @@ The seers have correctly realised the Truth by experiencing the 'finale' concern
 तद्-अभावाच् च वस्तु-शब्द-वाच्यत्वम् इत्य् अस्मिन्न् अर्थे स्पष्टोक्तिं दर्शयति -- **यत् त्व्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पलविदमाग माऱिये वरुम् वस्तु असत्तु ऎऩप्पडुम्। अदु निलैत्तु ऒरे विदमाग इरुक्कविल्लै। इव्वाऱे तेहमुमाम्। इदऱ्कु माऱाग सत्तुक्कळॆऩ्ऱ आत्माक्कळ् माऱामल् ऒरे विदमाय् इरुक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अन्तो दृष्टः तु - The eternal principle which is addressed by the word सत् here is Atman and it does not get destroyed, so न असद्भावः; That is the meaning of अन्तः. That is what is concluded with respect to सत् which is आत्म. similarly the देह which is अनित्य does not have सद्भाव. That is the conclusion, अन्त with respect to असत् which is देह. निर्णयान्तत्त्वात् निरूपणस्य निर्णय इह अन्त शब्देनोच्यते – In this देहात्मविवेकप्रकरण, the words तत्त्वदर्शिभिः etc. also mean the same. That the final conclusion of a निरूपण is निर्णयान्त. That is only meant by the word अन्त here. देहस्य अचिद्वस्तुनो असत्त्वमेव स्वरूपम्; आत्मनश्चे तनस्य सत्त्वमेव स्वरूपमिति निर्णयो दृष्ट इत्यर्थः - Here a doubt is raised – ‘It is not correct to say that देह does not have सद्भाव because it is against प्रत्यक्ष – what is directly perceived here. We see body existing. Similarly it is not correct to say that आत्म does not have असद्भाव because there is a shruti pramana ‘असदेवेदमग्र आसीत् (छा.6-2-1) which says that during pralaya Atman is called by the name असत्. Even from a point of view of अवस्थाविशेष – सत्त्व and असत्त्व are equal to both देह and आत्म. So, just as commented upon by others, this should be taken as talking about सत्कार्यवाद etc.’ is the objection here.
@@ -351,6 +366,11 @@ It is seen from this that this (i.e., perishableness of the body and imperishabl
 तद्-धेतुत्वं चात्र स्व-रसतो ऽवगम्यमानं परित्यज्यार्थान्तर-परत्वं व्याख्यातुं न युक्तम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वाऱु मुडिवु सॆय्दऩर् मुऩ्ऩोर्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 मूलदल्लि व्यत्यस्तक्रमवु आत्म प्राधान्यन ऎन्दु तिळियतक्कद्दु. तदेव - आ कारणदिन्दले, सत्यासत्य इत्यादि - चित्रक्कॆ सत्व, अचित्रक्कॆ असत्ववॆम्बदागि हेळिकॆगॆ कारणवॆन्दु, गम्य ते - तोरिबरुत्तदॆ.
@@ -374,6 +394,11 @@ This verse has no reference to the doctrine of Satkaryavada (i.e., the theory th
 न ह्य् अत्र वैशेषिकादि-निरासः, एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञोपपादनं, साङ्ख्य-सिद्धान्तोपन्यासादिर् वा प्रक्रियते।  
 न च सत्-कार्य-वादेन देहात्म-विवेकोपपादनं शोक-शान्तिर् वा सिद्ध्येत्।  
 सर्वस्य नित्यत्वाच् चेतनानाम् अपि नित्यत्व-वर्णनम् असिद्धस्यात्यन्तासिद्धेन साधनम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(तत्तुवदर्सि ऎऩ्ऱु परासरादिगळैक् कॊळ्ळलाम्। विष्णु पुराणत्तिल् सत् असत् ऎऩ्ऱ सॊऱ्कळिऩ् पॊरुळ् विरिवाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

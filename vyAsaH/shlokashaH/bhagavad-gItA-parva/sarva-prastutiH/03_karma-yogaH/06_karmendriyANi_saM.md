@@ -100,6 +100,11 @@ He whose inner and outer organs of senses are not conered because of his sins no
 मूढत्वम् आत्म-वैमुख्यम्।  
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऩ् निऩैप्पदु, वेऱॊऩ्ऱुम् सॆय्यामल् आत्मावै सिन्दित्तु इरुक्कवेण्डुमॆऩ्ऱे . अदऱ्काग वीऱ्ऱिरुप्पाऩागिलुम् वीऱ्ऱिरुप्पदु मट्टुमे यागुम्। आत्म सिन्दै वारादु। इवऩ् वॆळिच्चॆयलै यडक्कलामल्लदु वॆळि विषयमाऩ सिन्दैयै अडक्कलागादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 If one does not follow this path, even if such a person starts to practice jnanayoga he will become mithyacaara or a hypocrite.
@@ -143,6 +148,11 @@ and who conseently lets his minds dwell on them
 
 येभ्य एवेन्द्रियाणि निरोद्धुम् इष्टानि  
 तान् एवेत्य् **एव**-कारार्थः।  
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पूर्व वासऩैयुम् पाबमुमिरुप्पदाल् मऩमो इन्दिरियमो इवऩ् वसमल्ल।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -206,6 +216,11 @@ The meaning is that by practising the knowledge of the self in this way, he beco
 शाङ्करे प्रति-शब्दो भ्रष्टः स्यात् ।  
 [[श्रीभगवद्रीता म. 3. 8.|श्री-भगवद्-गीता अ. 3.8.]]
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒरु सिन्दैक्कु उट्कार्न्दु मऱ्ऱ सिन्दैयिल् इरुप्पदाल् इवऩ् याऩ्, आगैयाल् कर्मेन्दिरियङ्गळुक्कु अऩुगूलमाऩ कार्यम् अळिक्क वेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

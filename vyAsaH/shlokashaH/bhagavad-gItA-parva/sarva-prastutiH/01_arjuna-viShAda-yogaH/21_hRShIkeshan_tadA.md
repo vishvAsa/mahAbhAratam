@@ -95,6 +95,11 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 शत्रूणां ये [[प्राणइराः|प्राण-हराः]], सुखं येन [[इनिध्यथ|हनिष्यथ]]" इति भीमं प्रति हनुमद्-वचनम् ।
 
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

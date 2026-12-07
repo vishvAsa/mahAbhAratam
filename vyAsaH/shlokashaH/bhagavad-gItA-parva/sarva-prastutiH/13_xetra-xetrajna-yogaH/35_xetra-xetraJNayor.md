@@ -157,6 +157,11 @@ Moksa is that by which deliverance is effected. The means of deliverance as alre
 तत्र चायं मोक्ष-शब्दः "अकर्तरि च कारके संज्ञायाम्" [अष्टा.3.3.19] +++(←"चकारः संज्ञाव्यभिचारार्थः")+++ इति करणार्थ-घञन्तः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रक्रुदि मोक्षमावदु प्रक्रुदियिऩिऩ्ऱु विडबडुविक्कुम् करुवि अमा नित्वादि कुणङ्गळ्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 Those who thus know, with the aid of the eye of knowledge, the difference between the body and the knower of the body, as also the means of release from the prakrts in the form of material elements (construing the body)-they reach the highest Those who know thus, in the manner described, the difference (antaram), that is, the distinction between the body and the knower of the body, with the help of the eye known as that knowledge which deals with what discriminates and (know) also the way of release from the prakrts in the form of material elements (constituting the body) they attain the highest, that is, the self completely freed from bondage Maksa' is that by means of which release is effected The meaning is that it is the means of release such as freedom from arro- gance and other qualities already described Those who, through the knowledge already taught relating to the distinction between the body and the self, understand the distinction between them, and then, after learning that freedom from arrogance and such other qualities constitute the means of release from the prakrts which has evolved into the material elements (constituting the body), put (the qualities) into practice-they, completely freed of bondage, attain the self characte- rised by unlimited knowledge and abidig in its own form

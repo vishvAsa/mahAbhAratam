@@ -115,6 +115,11 @@ Compared to अकर्म or ज्ञाननिष्ठा, karmayoga is s
 प्रकृति-संसृष्टेनेति।  
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नडक्कादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नियतं व्याप्तम् – It is given the meaning of समानाधिकरण – व्याप्तम् which is more meaningful and useful. This concomitant relation happens by nature of the karma or through शास्त्र or both. If both are applicable it is best. While commenting on शरीरयात्रापि च ते – शास्त्रीयकर्मनियम is meant and so here स्वभावतो नियतत्वम् is meant. When the difficulty in doing ज्ञाननिष्ठा was told, naturally the ease of doing karmayoga would follow and keeping all these in mind Bhashyakarar gives the meaning व्याप्तम् for नियतम्.
@@ -200,6 +205,11 @@ Because of the instruction at the beginning (of this context), 'No man experienc
 इत्य् अर्थः। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴ्क्कूऱियबडि कर्म ऎऩ्बदु प्राणिक्कु इऩ्ऱियमैयाम लिरुप्पदाल् वॆळिच्चॆयल् सॆय्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्रकृतिसंसृष्टेन हि व्याप्तं कर्म, प्रकृतिसंसृष्टस्त्वम् अनादिवासनया नियतत्वेन सुशकत्वाद् असंभावितप्रमादत्वाच्च कर्मणः, कर्म एव कुरु; - The relation for the व्याप्ति is told as प्रकृतिसंसृष्टेन. अकर्मणः ज्ञाननिष्ठाया अपि कर्म एव ज्यायः । 'नैष्कर्म्यं पुरुषोऽश्रुते' (गीता 3।4) इति प्रक्रमात् अकर्मशब्देन ज्ञाननिष्ठा एव उच्यते; ज्ञाननिष्ठाधिकारिणः अपि अनभ्यस्तपूर्वतया हि अनियतत्वेन दुःशकत्वात् सप्रमादत्वाच्च ज्ञाननिष्ठायाः कर्मनिष्ठा एव ज्यायसी - Earlier in कर्मण्येवाधिकारस्ते मा ते सङ्गोऽस्त्वकर्मणि – the word अकर्म was commented upon as not doing karma (कर्माभाव). So in order to make sure the same meaning is not applicable here, the sloka नैष्कर्म्यं is quoted. The meaning of नैष्कर्म्य was given earlier as निष्क्रान्तकर्मयोगः पर्यवसितकर्मयोगः ज्ञाननिष्ठः निष्कर्मा तस्य भावः नैष्कर्म्यम् - So it is not अनुष्ठानत्याग but stressing that अनुष्ठान only is superior. In this context, the comparison between karma and jnanayoga is mentioned in the beginning in respect of superiority and hence here that is the meaning to be given.
@@ -259,6 +269,11 @@ Subseently it will be described how, one with the knowledge of the true nature o
 तस्येहाभिप्रेतत्वं दर्शितम्। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आऩाल् आत्म ज्ञाऩत्तिऱ्कु आम् पडि सॆय्। ज्ञाऩ योगम् सॆय्यवल्लऩुक्कुम् अदैविड इदे मेलागुम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 उपासन निष्पत्तियु बहुकालानन्तर सिद्धिसुवदरिन्द यावत्पाधन समाप्ति शरीरधारणं कारं ऎन्दु हेळल्पट्टितु. मुन्दॆ योगनिष्पत्तियु ई जन्मदल्ले सिद्धिसिदरू सिद्धिसबहुदु; इल्लवे मुन्दिन जन्मदल्लादरू सिद्धिस बहुदु. आदुदरिन्द धर्मार्जित द्रन मूलक अपिसिद भगवदाराधन, मत्तु वैश्वदेवादिगळिन्द परिशुद्धवाद अन्नोदिन्द रयात्रॆयु मडॆयतक्कदु; कर्मयोगवन्नु त्यजिसिदवनिगॆ इदू कूड सिद्धिसुवदिल्लवॆन्दु हेळुत्तारॆ.
@@ -298,6 +313,11 @@ Conseently, we should take the meaning here to be that, because knowledge of the
 <details><summary>वेङ्कटनाथः</summary>
 
 उत्तरार्धस्यावतारम् आह यदीति।  
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदिल् तवऱुदल् उण्डु। मऱ्ऱॊरु विषयम्। आत्म सिन्दै यॆऩ्बदु उयिर् तरित्तु ताऩे सॆय्य वेण्डुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -413,6 +433,11 @@ The body has to be necessarily sustained until the means are executed to the ful
 इति भावः। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उयिर् तरिक्क उण्ण वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कर्मणि क्रियमाणे च आत्मयाथात्म्यज्ञानेन आत्मनः अकर्तृत्वानुसंधानम् अनन्तरम् एव वक्ष्यते; अतः आत्मज्ञानस्य अपि कर्मयोगान्तर्गतत्वात् स एव ज्यायान् इत्यर्थः – This is another reason why karmayoga is told as superior to jnanayoga. आत्मयाथात्म्यज्ञान is very much part of karmayoga. कर्मणो ज्ञाननिष्ठाया ज्यायस्त्ववचनं ज्ञाननिष्ठायाम् अधिकारे सति एव उपपद्यते – Here Swamy Deshika makes an observation that ज्ञानयोग is not compared with कर्मयोग here but one who is trying to start ज्ञानयोग without doing कर्मयोग is compared with one who is going to कर्मयोग and then ज्ञानयोग. If one is so qualified only it will be possible is the भाव. यदि सर्वं कर्म परित्यज्य केवलं ज्ञाननिष्ठायाम् अधिकरोषि तर्हि अकर्मणः ते ज्ञाननिष्ठस्य ज्ञाननिष्ठोपकारिणी शरीरयात्रा अपि न सेत्स्यति – The explanation of second half of the sloka starts here (शरीरयात्रापि च ते न प्रसिद्ध्येत् अकर्मणः). Here the word अकर्मणः is in बहुव्रीहिसमास – अकर्मणि स्थितिः यस्य सः अकर्मा तस्य अकर्मणः ज्ञाननिष्ठस्य. यावत्साधनसमाप्ति शरीरधारणं च अवश्यं कार्यम्; - A doubt may arise here: If someone gives up all karmas (सर्वकर्मपरित्यागि) and for him शरीरयात्रा does not happen, does that mean he will become मुक्त, because his उपाय or means is fulfilled and all impediments are removed and so without any effort such a person should be liberated? Answer is no because if it is simply interpreted as absence of karma, then it will be easily possible to achieve that during states such as सुषुप्ति.
@@ -477,6 +502,11 @@ This is made clear from scriptural texts like, 'When the food is pure, the Sattv
 एवं-विधा च शरीरयात्रा  
 ज्ञान-योग--साध्य-- भक्तियोग-दशायाम् अप्य् अविच्छेद्या  
 इत्य् अभिप्रायेण आहाराशुद्धि-श्रुत्य्-उपादानम्।  
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उण्बदु सास्तिरम् इसैन्द अऩ्ऩत्तै।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -596,6 +626,11 @@ Besides, the understanding of the true nature of the self is incorporated in Kar
 > अतः कैमुत्यात् कर्मयोगम् एव कुर्व् 
 
 इति वा त्वं-शब्दाभिप्रायः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पगवाऩुक्कु निवेदऩम् पञ्जमहा यज्ञमॆल्लाम् सॆय्दे अव् अऩ्ऩत्तै उट्कॊळ्ळ वेण्डुम् अददऱ्साग कर्माक्कळैच् चॆय्दु ताऩे आग वेण्डुम्। ऎङ्ङऩे ऎल्ला कर्मावैयुम् विडुवदु?
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>

@@ -149,6 +149,11 @@ Having gained this knowledge, all sages, namely, those given to meditation, have
 इयं परा सिद्धिः कीदृशी इत्य् अतः तत्-स्वरूपम् आह -- **परां परिशुद्धात्म-स्वरूप-प्राप्ति-रूपाम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सत्तुव रजस्तमोगुणङ्गळ् ऎव्वाऱु संसारत्तिऱ्कुक् कारणमागिऩ्ऱऩ ऎऩ्बदैच् चॆव्वऩे अऱिन्दाल् विडुबड वऴि युणर्न्दु वीडु पॆऱलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यत् ज्ञानं ज्ञात्वा सर्वे मुनयः तन्मननशीलाः – Having acquired this knowledge, all munis – means those given to meditation,

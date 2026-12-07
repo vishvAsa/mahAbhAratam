@@ -56,6 +56,13 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 जीव-विषयो ऽयं श्लोक इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऱु सॊऩ्ऩदै विरित्तु उरैक्किऱार्-
+
+कण्णाऱ् काणक्कूडियवऱ्ऱिऩ् प्रगासम् सूर्यादिगळिऩ् तुणै याल् उण्डागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सूर्यः The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांकः न Neither can the Moon पावकः न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory, means it is the Jivatman or Individual Self who is my inseparable attribute.
@@ -125,6 +132,11 @@ External lights, however, are helpful only in removing the darkness which hinder
 इत्य् अत्राह -- **बाह्यानि त्व्** इति।  
 **सम्बन्ध-विरोधीति** सामग्री-मध्य-पाति-विशिष्ट-सम्बन्धाकार-विवक्षयोक्तम्।  
 न हि कुड्यादिवत् तमो व्यवधायकं; तमो-व्यवहितालोकस्थ-ग्रहणात्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्वाऱागामल् स्वयम्ब्रगासमुमाऩ आत्मावै अवऱ्ऱाल् काण्बदु एदु?
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -261,6 +273,11 @@ That supreme light, reaching which they do not return any more is the self, whic
 अनुभवानुरोधात् तमो-रहित-वस्तु-सम्बन्ध-रूपो विशिष्टेन्द्रिय-सम्बन्धः प्रत्यक्ष-हेतुर् इति ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्मावै अदऩुडैय तर्मबूद ञाऩत् तैक् कॊण्डु तॆळिवाग अऱिवदऱ्कुम् सूर्यादिगळालावदॊऩ्ऱु मिल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः, - Having attained which one does not retun to samsara, that is exalted place, supreme light.
@@ -300,6 +317,11 @@ The supremacy of this light (i.e., individual self) consists in its capacity to 
 <details><summary>वेङ्कटनाथः</summary>
 
 अत्र निरङ्कुश-पारम्यवत्-परमात्म-व्यतिरिक्त-विषय-धाम-शब्द-निर्दिष्ट-ज्योतिर्-विशेषण-भूतं परमत्वं सन्निहित-ज्योतिरपेक्षयेति, तत्-फलितम् आह -- **आदित्यादीनाम् अपीति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे प्रुहदारण्यगत्तिल् जनगयाज्ञवल्क्यसंवादम् पाष्य सन्द्रिगैगळिऩ् करुत्तिलुळ्ळदु (6.3) निऩैत्तऱ्पालदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

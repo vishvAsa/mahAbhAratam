@@ -49,6 +49,11 @@ title = "10 उत्क्रामन्तं स्थितम्"
 योग्यानुपलम्भं च परिहरति -- **उत्क्रामन्तम्** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अऩुबविक्क आत्म वस्तुवैक् काणामल् वॆळिवस्तुक्कळै इन्द इन्द्रियङ्गळ् वेण्डुम्। अव्वऩुबवत्तिल् इऴिगिऱाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 गुणान्वितम् One who is bound being associated with satva and other gunas, उत्क्रामन्तं one who departs leaving the body, स्थितं one who stays in the body itself, भुञ्जानं वा or one who is enjoying the experiences of sense objects, such this Self, विमूढाः the ignorant ones नानु पश्यन्ति do not see. ज्ञानचक्षुषः Those who have the eyes of knowledge पश्यन्ति they see the Atman who is very different.
@@ -83,6 +88,11 @@ The deluded do not perceive the Atman (self) as a form of knowledge separate fro
 प्रकृति-परिणाम-विशेष-मनुष्यत्वादि-विशिष्ट-पिण्डाद् इत्य् अर्थः।  
 ज्ञानैकाकारत्वोक्तिर् वैलक्षण्य-प्रकाराणाम् उपलक्षणार्था।  
 **विमूढा नानुपश्यन्तीति** भगवतः सानुक्रोशोक्तिः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+जीवऩुक्कु मरणम्, जऩऩम्, स्त्तिदि ऎऩ्ऱ मूऩ्ऱु निलैगळिलुम् तेहत्तुडऩ् सेर्न्दु इरुप्पुम् तेहात्माबिमाऩमुमे युळ्ळदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -170,6 +180,11 @@ However, those who possess the eye of knowledge, i.e., have the knowledge concer
 <details><summary>वेङ्कटनाथः</summary>
 
 नित्य-स्वप्रकाशत्वाद् व्यतिरेकाय विविक्ताकारत्वोक्तिः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रळयत्तिल् तेहमिल्लैयाऩालुम् अन्द अबिमाऩमुमिल्लाद
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

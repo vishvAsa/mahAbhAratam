@@ -109,6 +109,11 @@ Your unlimited greatness, immutable and eternal, Your principalship (Sesitva) ov
 "भूमिर् आपः" \[7।4\], "मत्तः परतरं नान्यत्" \[7।7\], "मयि सर्वम्" \[7।7\], "बुद्धिर् ज्ञानम्" \[10।4\] इत्यादिभिर् इदं शेषित्वादिकं प्राक् प्रपञ्चितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पगुत्तऱिवुक्कु मेलाग एऴाम् अत्तियायम् तॊडङ्गि ऎल्लाम् पडैप्पदुम् अऴिप्पदुम् नियमिप्पदुमाऩ उमदु कुण विबूदिगळुम् विरिवाग अऱियप् पॆऱ्ऱऩवे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वाधारत्वं चिन्तितनिमिषितादिसर्व-प्रवृत्तिषु तव एव प्रवर्तयितृत्वम्, इत्यादि अपरिमितं माहात्म्यं च श्रुतम् - your सर्वाधारत्व - being the support of everything and you being the actuator of all activities such as those done voluntarily and those that are involuntary such as blinking etc. – such greatness of yours which has no end, I heard in detail.
@@ -146,6 +151,11 @@ Here the term, 'hi' (verily) expresses the desire to have the vision which is go
 
 **हि-शब्दो वक्ष्यमाण-दिदृक्षा-द्योतनार्थ** इति।  
 हेतुत्व-प्रसिद्ध्याद्य्-आनुगुण्याभावात् प्रकृतानुगुणो ऽयम् अर्थ इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+र् ऎऩ्ऩ ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

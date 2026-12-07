@@ -69,6 +69,11 @@ Now, hear about the pleasure to which the knowledge, action, agent etc., already
 [[म्यरन्द्रिकासहित गीतामाध्यम 18 86-87 सुरस्वैविध्यम्|तात्पर्य-चन्द्रिका-सहित-गीता-भाष्यम् 18, 36-37. सुख-त्रैविध्यम्।]]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि, पलऩाऩ् सुगत्तिल् सात्विगादि पिरिवु पणिक्कप्पडुम्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.36 Sloka 18.36 – first half

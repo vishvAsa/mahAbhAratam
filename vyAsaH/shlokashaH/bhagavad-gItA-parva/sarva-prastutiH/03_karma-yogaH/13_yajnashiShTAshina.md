@@ -50,6 +50,11 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+12. मेऩ् मेल् आरादऩत्तिऱ्कु वस्तुक्कळैप् पॆऱुवदु पोल् पाबङ्गळ् ऒऴिवदुम् पॆरुम्बलऩ्। अऩ्ऱि, तऩक्काग ऎऩ्ऱु समैयल् सॆय्दु तेवदैगळुक्कु अर्प्पणम् सॆय्दाल् तेवदैगळ् कॊळ्ळ माट्टार्गळ्। अवर्गळुक्कॆऩ्ऱे अवऱ्ऱैच् चॆय्य वेण्डुम् ऎऩ्ऱवाऱु विरित्तुरैक्किऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यज्ञशिष्टाशिनः सन्तः Those who carryon their living by partaking what is left over after offering to the Lord in sacrifices सर्वकिल्बुषैः मुच्यन्ते they will get rid of all blimishes that are being accumulated from beginningless time and which are opposed to attaining the vision of the Individual Self. ये पापाः आत्मकारणात् पचन्ति Those sinners who cook food (given by परमपुरुष for His worship through the Gods) for selfish needs and eat ते तु अघं भुञ्जते they eat sin only (meaning cook food for attaining hell only being turned away from realizing the Self). Gist: Gist: Those who live only by partaking what is left over after offering to the Lord will get rid of all their accumulated blemishes which is stopping them from realizing the Individual Self. But those use all things given to them for worshipping the Lord for their own selfish needs, will only go to hell being turned away from realizing the Self. They eat sins means they eat food not offered to the Lord and so it becomes the cause of sin and hence called as sin itself.
@@ -151,6 +156,11 @@ Lord. The word सन्तः may also mean साधुs or सज्जनs a
 इति।  
 एतेन विरोधित्वाविशेषात् सांसारिक-पुण्यान्य् अप्य् अत्र किल्बिष-शब्देनोच्यन्त इत्य् अपि सूचितम्।  
 पूर्वोत्तराघ-विघातिनो भक्ति-योगाद् विशेष-सूचनाय -- **उपार्जितेत्य्** उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴ् इरण्डु च्लोगङ्गळिले अवर्गळुक्कुक् कॊडुक्कामल् ऎऩ्ऱुम् तऩक्कागच् चॆय्गिऱाऩॆऩ्ऱुम् सॊऩ्ऩदिऩिऩ्ऱु इङ्गु यज्ञम् नित्यनैमित्तिगमाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -282,6 +292,11 @@ Sri Krsna says that, from the standpoint of the world as well as that of the scr
 गृहस्थस्य [[प्रद्यातादिसाधनम्|??-साधनम्]] ।  
 कण्डनी
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+काम्यमल्ल ऎऩत् तॆळिवाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
