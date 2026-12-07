@@ -102,6 +102,11 @@ You should know, i.e., understand, neither more nor less than what constitutes t
 अत्र **अवबोधयन्तीत्य्** अनेनाज्ञात-ज्ञापन-रूप-विधान-शब्दार्थो विवृतः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वाऱु तेवासुरविबागम् सॆय्दु असुररिऩ् केट्टैक् कूऱि सास्त्रत्तिऱ्कु वसप्पड वेण्डुमॆऩ्ऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 धर्मशास्त्रेतिहासपुराणाद्युपबृंहिता वेदा – Vedas which are supplemented by dharmashastra, itihasa, purana and others,

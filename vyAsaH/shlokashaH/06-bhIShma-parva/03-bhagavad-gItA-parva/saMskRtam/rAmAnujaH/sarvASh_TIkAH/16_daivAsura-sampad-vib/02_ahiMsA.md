@@ -20,6 +20,11 @@ title = "02 अहिंसा"
 स्व-पीडा ऽपि मूर्खाणां पर-पीडाभिप्रायेति वा भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[१-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अहिसा - परपीडावर्जनम् – Abstaining from causing injury to others.

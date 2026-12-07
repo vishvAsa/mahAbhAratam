@@ -26,6 +26,11 @@ title = "47 कर्मण्येवाधिकारस्ते मा"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कॊळ्ळ वेण्डुवदु ऎदु, विडवेण्डियदॆऩ्ऩ ऎऩ्बदै विरित्तुरैक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 –
@@ -73,6 +78,11 @@ As for obligatory, occasional and desiderative acts taught in the Vedas and asso
 यथोत्पत्ति-वाक्ये स्वरूपेणैवोत्पन्नानां कर्मणां कामाधिकारे स्वर्गादि-फल-विशेषेण सम्बन्धितया श्रुतत्वात् स्वर्गादिकं फलम् इष्यते,  
 एवं मोक्षाधिकारे ऽपि मोक्षाख्य-फल-विशेषेण सम्बन्धितया श्रुतत्वात् सो ऽपि फलम् इति भावः।  
 **ते** इति शब्दस्य प्रकृतान्वितं तात्पर्यम् आह -- **नित्य-सत्त्व-स्थस्य मुमुक्षोर्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उऩ्ऩैक् कर्दावागवुम् ऎन्दक् कर्मावुक्कुम् पलऩ् उण्डु। वर्णाच्रमङ्गळुक्कुत् तक्कऩ वागिल्, काम्यगर्मावैक्कूड सॆय्यलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -184,6 +194,11 @@ Do not become an agent of acts with the idea of being the reaper of their fruits
 नात्र वस्तुतो हेतुत्वं निषिध्यते, अपि तु हेतुत्वानुसन्धानम् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अक्कर्माविल् मट्टुम् अदि कारमेयऩ्ऱि, पलत्तिल् नोक्कुत् तगादु, कर्माविल् अदिगारमॆऩ्ऱ ताले कर्मावैच् चॆय्बवऩाग उऩ्ऩैये नी निऩैक्कलादु। उण्बदु पोऩ्ऱ लौगिग कर्माक्कळुक्कुप् पसियडङ्गुवदु पोऩ्ऱ पलऩ्गळ् इऩ्ऱियमैयादवै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 त्वया अनुष्ठीयमाने अपि कर्मणि नित्यसत्त्वस्थस्य मुमुक्षोः तवाकर्तृत्वम् अपि अनुसन्धेयम् – The mula sloka has कर्मण्येवाधिकारस्ते and मा ते सङ्गोस्त्वकर्मणि – in which case how can कर्महेतुत्व be barred here? The answer is नात्र वस्तुतो हेतुत्वं निषिध्यते; अपि तु हेतुत्वानुसन्धानम् ।  
@@ -271,6 +286,11 @@ Later on it will be said that both of these, agency of action and desire for fru
 इत्य् अधिकरणे स्थापितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अप् पलऩ्गळै उऩक्कु नीये सॆय्दु कॊण्ड तागवुम् निऩैक्कादे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् उभयं गुणेषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् इति उत्तरत्र वक्ष्यते – Here one doubt may arise – when one is actually the cause of कर्म and हेतु, how can it be thought of that one is not the cause? Will it not lead to what चार्वाकs say as निर्हेतुकत्व? For them, it is the स्वभाव of the vastus that they exist like that, that’s all. Then, again उपायानुष्ठान will not ensue because if everything is अहेतुक then one need not put any effort. This is answered by bhashyakarar as – तदुभयं गुणॆषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् – कर्महेतुत्व and फलहेतुत्व both. This is the main aspect of the third chapter and will be told there in detail. This is also as per Yamunacharya
@@ -312,6 +332,11 @@ Thinking thus, do work.
 
 पूर्वोत्तर-वाक्याद्यविरोधाय कर्म-स्वरूप-परित्यागं परिहरति -- **एवम्** इति।  
 गुणेश्वराधीनत्व-बुद्धाव् अपि "किं मे परित्यक्त-फलेन दुःख-स्वरूपेण भोजनादि-कर्मणा" इति त्वया नोदासितव्यम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऱ्काग कर्मावै सॆय्यामल् विडुवदुम् तगादु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -376,6 +401,11 @@ The meaning is let your interest be only in the discharge of such obligatory dut
 <details><summary>वेङ्कटनाथः</summary>
 
 अकर्म-सङ्ग-निषेध-फलितम् अन्यत्र सङ्गम् आह -- **उक्तेनेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(ऒव्वॊरु पादत्तिऱ्कुम् पॊरुळ् वॆव्वेऱु ऎऩ्बदैक् कवऩित्तुक् कॊळ्ग।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -13,6 +13,11 @@ title = "17 श्रद्धया परया"
 एवं शारीर-वाचिक-मानस-रूपेण त्रि-विधस्यापि तपसः सत्त्वादि-गुण-भेदेन त्रैविध्यम् उच्यते -- **श्रद्धया** इत्यादिना।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तवम् मुक्करणङ्गळालावदागैयाल् मुव्वगै यॆऩ्ऱार्। इऩि अदिल् सात्विगादि पिरिवुगळैप् पणिक्किऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अफलाकाङ्क्षिभिः Those who have no desire in fruits युक्तैः who think all acts are forms of worship of Bhagavan नरैः by such persons परयाश्रद्धया endowed with supreme shraddhaa त्रिविधं तपः तप्तं the three types of tapas such as shaareera, vaak and maanasarupa which are perfomed तत् such tapas सात्विकं परिचक्ष्यते is said to be saatvika tapas. अफलाकाङ्क्षिभिः – फलाकाङ्क्षारहितैः, युक्तैः - परमपुरुषाराधनरूपम् इदम् इति चिन्तायुक्तैः नरैः परया श्रद्धया यत् त्रिविधं तपः कायवाङ्मनोभिः तप्तं, तत् सात्त्विकं परिचक्षते ।  

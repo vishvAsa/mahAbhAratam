@@ -53,6 +53,11 @@ Devouring all these kings with Your flaming mouths, You lick them up, namely, li
 क्रिया-समभिहारे हि यङो विधानं, पौनःपुन्यं भृशार्थो वा क्रिया-समभिहार इत्य् अभिप्रायेणाह -- **पुनः पुनर् लेहनम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उमदु वायिल् विऴुम् अवर्गळै, एऩ् विऴुगिऩ्ऱऩरॆऩ्ऱ कवलै यिऩ्ऱि उत्साहमाग विऴुङ्गि वॆळियिल् पॆरुगुम् इरत्तत्तैयुम् उळ्ळे कॊळ्ळुगिऩ्ऱवरागि, अव् अऴिविल् उमक्कुळ्ळ आर्वत्तैक् काट्टुगिऱीर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 राजलोकान् समग्रान् ज्वलद्भिः वदनैः ग्रसमानः – The entirety of the collections of kings swallowing with your blazing mouths,
@@ -112,6 +117,11 @@ Your fiery rays scorch the universe by the brilliant flow of radiance filling th
 <details><summary>आदिदेवानन्दः</summary>
 
 You have manifested Yourself in this terrible form for revealing Your limitless sovereignty as reested by me thus: 'Reveal Yourself to me completely'(11.4), so that I may realise Your limitless sovereignty.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेऩ्मेल् उक्रमाऩ किरणङ्गऩ् ऎङ्गुम् किऩ्ऱऩवागि सम्हारत्तिल् नोक्किऩ् नीट्चियै यऱिविक्किऩ्ऱऩ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

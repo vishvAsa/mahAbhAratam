@@ -76,6 +76,11 @@ title = "01 श्री भगवानुवाच"
 कार्य-शब्दस्य चोदित-विषयत्वे मन्द-प्रयोजनत्वं स्याद् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मयोगिये ञाऩयोगियुम् कर्मयोगियुमागिऱाऩ्। Rत ऎरिक्कः। कर्मयोगम् सॆय्यादवऩो ञाऩबोगम् मट्टुम् सॆय्गिऱवऩो अव्वाऱागाऩ् ऎऩ्ऩलाम्। अक्ऩि ऎऩ्ऱ सॊल्लाले अक्ऩियिल् सॆय्युम् कर्माक्कळैयुम ई ऎऩ्ऱु मऱ्ऱ कर्ममाक्कळैयुम् कॊण्डाल् कर्माक्कळैयॆल्लाम् विट्टवऩ् अव्वाऱगाऩॆऩ्ऩलाम।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कर्मफलं - स्वर्गादिकम् अनाश्रितः, कार्यं - कर्मानुष्ठानमेव कार्यं, सर्वात्मना अस्मत्सुहृद्भूत-परमपुरुषाराधनरूपतया कर्मैव मम प्रयोजनं न तत्साध्यं किंचिद्िं कचिद्िं कचिद् इति यः कर्म करोति, स संन्यासी च – ज्ञानयोगनिष्ठश्च; योगी च – कर्मयोगनिष्ठश्च; - One who is not desiring for fruits such as attaining heaven etc. performs Karma only with a sense of duty and with the idea that it is in every aspect the worship of our dearest friend, Parama Purusha and so mere performance is the benefit and nothing else is to be achieved rusha and so mere performance is the benefit and nothing else is to be achieved – with such idea – is a ज्ञानयोगनिष्ठ and also a कर्मयोगनिष्ठ – is established in Jnanayoga as well as Karmayoga.
@@ -177,6 +182,11 @@ Karmayoga as a means does not need the intervention of Jnanayoga to achive that 
 "अनग्निर् अनिकेतः स्यात्" [मनुः 6।25], "त्यक्त्वा द्रव्याग्नि-साध्यानि कर्माणि" [6।43] इत्यादि-प्रतिपादित-सन्न्यासाश्रम-व्यवच्छेद इहासङ्गत इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्म योगत्तिल् कर्मांसम् ञानांसम् इरण्डुमिरुप्पदाल् अक्ऩिबदत् ताले कर्मांसत्तैयुम् ईर पदत्ताले ञाऩांसत्तैयुम् कॊण्डु ऒऩ्ऱैविट्टवऩुम् अव्वाऱागाऩ् ऎऩ्ऱुम् पॊरुळाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः ।  
@@ -217,6 +227,11 @@ Such a Karma Yogin being intent on both enables himself attainment of Yoga, that
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna teaches that there is an element of knowledge in the Karma Yoga as defined above.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आग इरण्डु अंसङगळुम् वेण्डुमॆऩ्ऱदायिऱ्ऱु।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

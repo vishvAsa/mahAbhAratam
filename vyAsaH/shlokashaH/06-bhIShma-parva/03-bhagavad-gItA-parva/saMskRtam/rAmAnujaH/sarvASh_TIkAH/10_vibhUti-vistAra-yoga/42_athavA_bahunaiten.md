@@ -98,6 +98,11 @@ I sustain this universe with an infinitesimal fraction of My power - this univer
 स्तम्भनम् अत्र स्वैरान् निवारणं स्व-वशीकरण-रूपम् अधिष्ठानं वा।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आग ऎङ्गुमे ऎऩ्ऩैक् काण्बदु तगुम्। नी केट्टदऱ्कागच् चिल इडङ्गळ् कुऱित्तेऩत्तऩै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इदं चिदचिदात्मकं कृत्स्नं जगत् कार्यावस्थं कारणावस्थं स्थूलं सूक्ष्मं च स्वरूपसद्भावे, स्थितौ, प्रवृत्तिभेदे च यथा मत्संकल्पं न अतिवर्तेत, तथा मम महिम्नः अयुतायुतांशेन विष्टभ्य अहम् अवस्थितः - This entire world consisting of the sentient and non-sentients, in the causal s sentients, in the causal state as well as the state of effect, in the gross form tate as well as the state of effect, in the gross form and subtle form, in their getting their essential nature, sustenance and engaging in various functions, in all these I am supporting them with a ten thousandth part of MYSELF in such a way that they do not violate my WILL.

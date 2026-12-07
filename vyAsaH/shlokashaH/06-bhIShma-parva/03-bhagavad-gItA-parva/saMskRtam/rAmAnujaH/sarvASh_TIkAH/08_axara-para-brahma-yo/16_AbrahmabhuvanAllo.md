@@ -43,6 +43,13 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऐच्वर्यमॆऩ्बदु पलविद लोगमाऩ विषय प्राप्तिये यागै याले अदैप् पॆऱुगिऩ्ऱवर्गळुक्कुप् पुऩर्जऩ्ममुण्डु, मऱ्ऱवरुक्कु इल्लै ऎऩ्ऱु इरण्डुक्कुम् उळ्ळ वासियै विळक्कुगिऱार्-
+
+प्रह्मलोगम् वरैयिलुळ्ळ जऩङ्गळे पगवाऩै यडैन्दाल् पुऩर्जऩ्मम् पॆऱुगिऱदिल्लै यागैयालुम् प्रह्मलोगम् वरै यिलाऩ लोगङ्गळॆऩ्ऱ पोदु लोगः ऎऩ्ऩुम् सॊल् उलगत्तै ये सॊल्लत् तगुमागैयालुम् लोगबदत्तिऱ्कु जऩम् ऎऩ्ऱ पॊरुळ् कॊळ्ळविल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 8.16 8.16
@@ -103,6 +110,11 @@ On the contrary there is no rirth to those who attain Me, the Omniscient, who ha
 असर्वज्ञम् असत्य-सङ्कल्पं कार्य-कोटि-घटितं (तमनिर्गुणं) निर्घृणं रजस्तमो-मूल-राग-द्वेषादि-नाना-विकार-शालिनं कञ्चन क्षुद्र-दैवतं प्राप्तानां हि तद्-अन्येन तेनैव वा पुनरावृत्तिः स्याद् इति विशेषणानां तात्पर्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+लोगङ्गळुक्कु पुनरावर्त्तियावदु कारणदसैक्कु माऱुवदुम् मीण्डुम् कार्यदसैयैप् पॆऱुदलुमे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मां - सर्वज्ञं सत्यसङ्कल्पं निखिलजगदुत्पत्तिस्थितिलयलीलं परमकारुणिकं सदैकरूपं प्राप्तानां विनाशप्रसङ्गाभावात् तेषां पुनर्जन्म न विद्यते – The word तु in मामुपेत्य तु shows the other पक्ष – which is अपुनरावृत्ति and the special reasons associated with it are explained in Bhashya starting with the attribute सर्वज्ञं. Attaining the worlds of gods who do not have these attributes would lead to पुनरावृत्ति.
@@ -135,6 +147,11 @@ All the lokas in this Brahmaanda (The cosmic Universe) though conferring prosper
 <details><summary>आदिदेवानन्दः</summary>
 
 He now elucidates the time-period settled by the Supreme Person's will in regard to the evolution and dissolution of the worlds upto the cosmic sphere of Brahma and of those who are within them.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऱ विडत्तिल् पूर्वार्त्तत्तिऱ्कु इणङ्ग, कडैसि च्लोगत्तिल् - issaw'ऎऩ्ऩप्पडुम् उलगमुम् करुदप् पॆऱुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -16,6 +16,11 @@ title = "01 तन् तथा"
 "**तं तथा**" इत्यादि श्लोक-त्रयं व्याख्याति -- **एवम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्मुऩ् तॊडङ्गिय सञ्जयरे सॊल्लुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Shloka 1: Sanjaya said (Sanjaya uvaacha): To him (tam), who was completely overwhelmed by compassion (krupayaa aavishtam) like this (tathaa), who had eyes filled with tears, (ashru poornaakulekshanam), with grief (visheedantam), Krishna, Madhusoodana, the slayer of demon Madhu (Madhusoodana), told (uvaacha) these words (idam vaakyam).
@@ -143,6 +148,11 @@ Arise for battle, abandoning this grief, which has arisen in a critical situatio
 **हृदय-दौर्बल्य-कृतम्** इत्य् उक्तम् -- अदृढ-हृदयत्व-कृतम् इत्य् अर्थः।
 
 "**परन्तप**" इत्य् अनेन ज्ञापितं प्राकरणिकम् अर्थम् अध्याहृत्योक्तं -- **युद्धायोत्तिष्ठेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुदलिल् क्रुबै अदावदु पिऱर्गष्टम्बॊऱामै, पिऱगु वरुत्तम्, अदऩाल् कण्णीर्बॆरुक्कु ऎऩ्ऱ अडैवु इङ्गे च्लोगत्तिल्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

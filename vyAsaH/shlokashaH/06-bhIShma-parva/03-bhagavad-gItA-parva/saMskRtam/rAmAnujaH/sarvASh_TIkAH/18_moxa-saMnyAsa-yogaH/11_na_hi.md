@@ -15,6 +15,11 @@ title = "11 न हि"
 "**न हि**" इति श्लोकेन निगम्यत इत्याह -- **तद् आहेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नित्य कर्माक्कळ् तेहम् तरिप्पदऱ्कुम् वेण्डियऩवागिऱबडि याल् यारुम् विडमुडिया ऎऩ्गिऱार्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.11 18.11
@@ -95,6 +100,11 @@ for eating, drinking etc., reired for nourshing the body and other acts connecte
 "तद्-अनुबन्धिनो ऽर्थार्जनादयो भवन्तु लौकिकानि किं शास्त्रीयैः" इत्य् अत्राऽऽह -- **तद्-अर्थं चेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ज्ञाऩत्तिले करुत्तु उळ्ळवऩुक्कु मऩम् सुत्तमायिरुक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कर्माणि अशेषतः त्यक्तुं शक्यम्, - it is not possible to abandon karmas completely.
@@ -121,6 +131,11 @@ He who has given up the fruits of the five great sacrifices, is said to have ren
 
 श्रुति-स्वारस्य-हेतुकां स्वरूप-त्याग-शङ्कां परिहर्तुं "**यस् तु**" इत्यादिकम् उच्यत इत्य् अभिप्रायेणाऽऽह -- **यस् त्व्** इति।  
 **अभिधीयते** इत्य् अस्य "कैः" इत्य् आकाङ्क्षा-शमनाय "**त्यागेनैके**" इत्यादि-श्रुत्य्-उपपादनम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सुत्तमाऩ आहारत्ताल् तेहत्तै सुत्तमाग वैत्तुक् कॊण्डाल् ताऩ् सुत्तमाग मऩत्तैक् कॊळ्ळलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -198,6 +213,11 @@ Renunciation of fruits of actions is illustrative; it implies much more. It impl
 <details><summary>आदिदेवानन्दः</summary>
 
 This statement may be estioned in the following manner: 'Agnihotra, the full moon and new moon sacrifices, Jyotistoma etc., and also the five great sacrifices are enjoined by the Sastras only for the attainment of their results like heaven. They are not purposeless. Even the injunction with regard to obligatory and occasional ceremonies is enjoined because they yield results, as implied in the following passage: "For householders, Prajapatya ceremony" (V.P., 1.6.37). Therefore, as the performance of actions has to be understood as a means for attaining their respective results, the accruing of agreeable and disagreeable results is inevitable, even though they are performed without any desire for fruits, just as a seed sown must grow into a tree and bear fruit. Hence, actions ought not to be performed by an aspirant for release, because the results are incompatible with release. Sri Krsna answers such objections:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आहारम् सुत्त मावदु पञ्जमहायज्ञङ्गळाल् पगवाऩुक्कु नैवेत्यमाक्कप् पडुगिऱबडियाल्, अदऱ्कु ऒरुवऩ् अदिगारियाग वेण्डुमागिल् स्ऩाऩ सन्द्यादि सड टङ्गुगळैच् चॆय्य वेण्डुम्। ऎऩवे पल नित्य कर्माक् कळै इवऩ् विड मुडियादु। अदऩाल् कर्मत्यागमॆऩ्ऱाल् कर्म पल त्यागमॆऩ्ऱे पॊरुळ् कॊळ्ग।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

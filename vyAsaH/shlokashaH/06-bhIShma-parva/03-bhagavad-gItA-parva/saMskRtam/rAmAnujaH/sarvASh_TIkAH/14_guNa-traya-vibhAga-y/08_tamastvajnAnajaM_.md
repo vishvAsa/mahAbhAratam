@@ -28,6 +28,11 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 'जाया [[में|मे]] स्यात्, प्रजायेय, वित्तं मे स्यात्, अथ कर्म कुर्वीये'त्य् उपनिषत् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द्रियङ्गळ् वेलैसॆय्यामलिरुक्कै नित्रै। अदिल् वॆळि यिन्द्रियङ्गळ् वेलैयऱ्ऱिरुक्कै सॊप्पऩम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, तमः The quality of tamas अज्ञानजं विद्धि know that it causes ignorance. सर्वदेहिनां मोहनम् Know that it causes delusion to all embodied selves. तत् That quality of tamas प्रमादालस्य निद्राभिः निब᳔ाति binds the selves deeply through erroneous acts, indolence or laziness and sleep.
@@ -126,6 +131,11 @@ Being the cause of negligence, indolence and sleep, it binds the embodied self t
 आलस्य-शब्दस्यात्र सप्रयोजने ऽपि विषये प्रवृत्ति-विरोधि-स्वभाव-परताम् आह -- **स्तब्धतेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऩत्तिऱ्कुम् वेलै यिल्लैयागिल् उऱक्कम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत् - तमः प्रमादालस्यनिद्राहेतुतया तद्द्वारेण देहिनं निब᳔ाति निब᳔ाति निब᳔ाति – how does it bind one is told now. It binds through pramaada, alasya and nidraa being their cause.
@@ -177,6 +187,11 @@ Embodied selves are led by erroneous knowledge or delusion.
 स्वप्नस्यानुक्ति-शङ्का-परिहाराय स्वप्न-सुषुप्त्योर् निद्रा-भेदत्वं दर्शयति -- **तत्रेति**।  
 निद्राया बन्धकत्वं चोदितानुष्ठान-विरुद्धाद् अकाल-करणात् काले चाकरणात् पापिष्ठ-स्वप्न-द्वारा च द्रष्टव्यम्।  
 उक्तं च -- "युक्त-स्वप्नावबोधस्य" \[6।17\] इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(सॊप्पऩत्तिल् वस्तुक्कळ् सत्यम् ऎऩ्ऱ पोदु वॆळियिन्द्रियङ्गळुक्कुम् वेलैयुण्डाऩालुम् पॊदुवागक् काण्बोरिऩ् कॊळ्गैप्पडि इव्वुडलिल् अवै वेलै सॆम्यामै यैक् कॊण्डु इव्वाऱु कूऱियदॆऩ्ग।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

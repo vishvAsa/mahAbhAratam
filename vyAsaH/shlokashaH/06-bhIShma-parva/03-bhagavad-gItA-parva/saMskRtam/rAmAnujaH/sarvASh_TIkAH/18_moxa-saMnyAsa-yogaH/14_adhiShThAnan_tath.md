@@ -92,6 +92,11 @@ For all actions, performed through body, words or mind, whether they be authoriz
 तथापि क्षेत्रज्ञ-कर्तृकेषु परमात्मना स्वेच्छयैवम् उपकरणी-कृतान्य् एतानीत्य् अभिप्रायेण हेत्व्-अन्तरोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्त्तावाऩ आत्मा, ताऩ् तऩिये इरुन्दु कर्त्तावागिऱदिल्लै।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न्याय्ये – शास्त्रसिद्धे, विपरीते - प्रतिषिद्धे वा सर्वस्मिन् कर्मणि शारीरे, वाचिके, मानसे च पञ्च एते हेतवः – In all acts tha that are either nyaayya t are either nyaayya – meaning as per what is enjoined in the shastras, or vipareeta – what is prohibited by shruti, all acts performed with the body or speech or mind – these five are causes.
@@ -137,6 +142,11 @@ For all actions, performed through body, words or mind, whether they be authoriz
 तद्-व्यवच्छेदाय **जीवात्मनेति** विशेषितम्।  
 जीवाधिष्ठेयस्यापि करणादेः पृथङ्-निर्देशात्  
 तत्-सङ्कोचायाऽऽह -- **महा-भूत-सङ्घात-रूपम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऩुक्कु उडल्, इन्द्रियङ्गळ्, प्राणवायु, परमात्मा ऎऩ्ऱ नाऩ्गुम् वेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -251,6 +261,11 @@ The Lord puts forward the five causes - The five causes for all actions whether 
 वागादिष्व् एकैकस्य वचनादान-विहरणोत्सर्गानन्द-सङ्कल्पादि-क्रिया-व्यापारो हि मिथो विलक्षणः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवऩैयुम् उडल् मुदलाऩ करुविगळैयुम् अन्दन्दच् चॆयलै नडत्तुमाऱु कवऩित्तु सङ्गल्बित्तु एवुगिऱवऩ् सर्वेच्वरऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 करणं च पृथग्विधम् - वाक्पाणिपादादिपञ्चकं समनस्कं कर्मेन्द्रियम्,– The next is ‘karanam ca pruthakvidham’ – karanam means the karmendriyas or five organs of action driyas or five organs of action – vaak, paani, paada, paayu and upastha and mind,
@@ -289,6 +304,11 @@ The body, which is made of a combination of the 'great elements', is called the 
 **चेष्टा-शब्देनेति** पूर्वेणान्वयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऩे ऎल्लावऱ्ऱिलुम् मुक्कियमागिऱाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विविधा च पृथक् चेष्टा - चेष्टाशब्देन पञ्चात्मा वायुः अभिधीयते, तद्वृत्तिवाचिना – The word ‘cheshtaa’ means functions of vaayu and by that the vaayu which is of five forms is told.
@@ -323,6 +343,11 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 
 इति।  
 पञ्च-वृत्तित्वोक्तिश् च नाग-कूर्म-कृकर-देवदत्त-धनञ्जय-रूप-वृत्त्य्-अन्तर-पञ्चकस्यापि प्रदर्शिका।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उडल् मुदलाऩवै आत्मावुक्कु उट्पट्टवै।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -427,6 +452,11 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 तथा शरीरादेः प्रवृत्तौ जीवः प्रधान-हेतुः, तथा तस्याप्य् असाव् इत्य् अभिप्रायेणाऽन्तर्यामित्वोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवै करुविगळागुम्। इवऩ् कर्त्तावागैयाल् अवऱ्ऱैविड प्रदाऩ कारणमागिऱाऩ्। इवऩुक् कुम् मेले यिरुप्पवऩ् परमात्मा।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 18.14, 18.14, 18.15.15
@@ -473,6 +503,11 @@ It has been already affirmed: 'I am seated in the hearts of all. From Me are mem
 <details><summary>वेङ्कटनाथः</summary>
 
 तद्-विवक्षाम् अत्र पूर्वापराभ्यां स्थापयति -- **उक्तं हीत्यादिना**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+करणङ्गळावऩ-वाक्कु, कै, काल् ऎऩ्ऱ इन्द्रियङ्गळुम् कीऴ् इन्द्रियङ्गळ् इरण्डुम्, मऩमुम् आग आऱु आम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -573,6 +608,11 @@ Now an objection may be raised in this way: If the agency of the individual self
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कण् मुदलाऩ ज्ञानेन्द्रियङ्गळै इङ्गे कॊळ्ळ वेण्डा। अवै सॆयलुक्कु नेरागक् कारणङ्गळल्लवे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ननु एवं, परमात्मायत्ते जीवात्मनः कर्तृत्वे जीवात्मा कर्मणि अनियोज्यो भवति – If that is so, a doubt would arise – If the doership of Jivatman is dependent on Paramatman, it would not be possible for shastras to impose responsibility of performan man mance of karma on ce of karma on Jivatman’.
@@ -631,6 +671,11 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 तत्र सर्व-प्रवृत्तिषु परमात्माधीनासु कथं कृत-प्रयत्नापेक्षत्वम् उच्यते,  
 वैयर्थ्य-चोद्यस्य चावैयर्थ्यासिद्ध्य्-अर्थतया परिहारे साध्याविशेषश् च स्याद्  
 इति शङ्कायां सूत्रस्याभिप्रायिकम् अर्थम् आह -- **एतद् उक्तम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्राण वायुविऩ् सञ्जारम् पलविदम्। अवऱ्ऱै सेष्टा ऎऩ्ऱदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -808,6 +853,11 @@ The purport is this: By means of his senses, body etc., granted by the Supreme S
 
 [[नतु|ननु]] अदृष्टस्य जीव-गतत्वे स्व-गतेन ज्ञानादि-तुल्येन गुणेन पुण्यं पापं वा कुर्वन्तं फलम् अनुभावयतीति युज्यते;  
 अदृष्टस्य भगवत्-प्रीत्यादि-रूपत्वे स्वयं कारयित्वा ऽनुभावयतीति दोषः स्याद् इति [[चेष्ठतीत्यादिरूपत्वेऽपि|चेत् — प्रीत्यादि-रूपत्वे ऽपि]] तस्य जैव-पूर्व-क्रिया-जनितत्वात् तज्-जीव-विषयकत्वाच् च स्व-कार्ये स्वयम् एव कारणं भवतीति युक्तः फलानुभव इति
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒरे वायु प्राण-अबान व्यान उदान-समा नङ्गळॆऩ्ऱ पिरिवुगळैक् कॊळ्वदु प्रसित्तम्। अदु पोल् नाग-कूर्म - क्रुगर-तेवदत्त तनञ्जयङ्गळॆऩ्ऱ वेऱु पिरिवुगळुम् उण्डु। अन्दन्दप् पिरिविऩाल् सॆय्यप्पडुम् सॆयलुम् वॆव्वेऱागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

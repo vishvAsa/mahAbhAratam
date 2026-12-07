@@ -18,6 +18,11 @@ title = "19 बहूनाञ् जन्मनामन्ते"
 इति भगवच्-छास्त्रं, "जन्मान्तर-सहस्रेषु" (पां॰ गी॰ 4) इत्यादिकां स्मृतिं चानुसन्दधान आह -- **नाल्पे**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वऱिवु ऎळिदिल् वरादागैयाले इदुळ्ळवऩैप् मिगवुम् अरिदॆऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ‘, ‘
@@ -54,6 +59,11 @@ Further after passing through innumerable auspicious births, one gets the knowle
 **बहूनां जन्मनाम्** इत्य् अत्र न तावद् बहु-जन्म-सद्-भाव-मात्रं विवक्षितं, तस्यात्रानुपयुक्तत्वात्।  
 न च बहु-जन्म-मात्रस्य ज्ञान-हेतुत्वम् उच्यते, सर्वेषाम् अयत्नतो ज्ञानित्व-प्रसङ्गात्; अतः **पुण्य-जन्मनाम्** इति विशेषितम्।  
 ईदृश-ज्ञानवत्त्वम् एवम्भूत-विशिष्ट-प्रपत्तौ हेतुर् इति दर्शयितुं, ज्ञानवतोऽनेक-जन्म-भ्रम-व्युदासाय च **ज्ञानवान् भूत्वे**त्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उबेयमुम् उण्मै यऱिवदु पल जऩ्मङ्गळिऱ् सॆय्द पुण्यङ्गळ् पलऩागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -168,6 +178,11 @@ This is the only meaning of the statement that 'Vasudeva is all,' because of the
 प्रकरण-विरुद्धः प्रकरणानुपयुक्तो वाऽर्थः प्रकरण-विशेष-सिद्धोपयुक्ततमार्थे जागरूकेऽनादरणीय इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उण्मैयावदु तऩदु आत्म स्वरूबम् पगवाऩु सेषबूदम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 'प्रियो हि ज्ञानिनोऽत्यर्थमहम्' (7 ' (7-17) 'आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्' (7 ' (7-18) इति प्रक्रमात् ।ज्ञानवान् च अयम् उक्तलक्षण एव, अस्य एव पूर्वोक्तज्ञानित्वात्, - Because the teaching started as ‘I am most dear to a Jnani’ and ‘Such a Jnani is always associated with ME and thinks ME as the most coveted utmost goal to be attained’. So one who was told such is only a ज्ञानवान्. Because one told here. Because one told here is the same knowledgeable one told earlier.
@@ -252,6 +267,11 @@ For, it has been said that the two Prakrtis, the animate and the inanimate, have
 
 **कार्य-कारणोभयावस्थस्ये**ति कार्यत्व-कारणत्व-रूपोभयावस्था-विशिष्टस्येत्य् अर्थः।  
 स्व-रूप-स्थित्यादि-तादधीन्यं "मयि सर्वम्" (7।7), "रसोऽहम्" (7।8) इत्यादिषु व्यक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवऩुक्केयाग वेण्डुमॆऩ्ऱ तॆळिवु। इव्व उळ्ळवऩ् तऩक्कॆऩ्ऱु ऒऩ्ऱैयुम् विरुम्बाऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

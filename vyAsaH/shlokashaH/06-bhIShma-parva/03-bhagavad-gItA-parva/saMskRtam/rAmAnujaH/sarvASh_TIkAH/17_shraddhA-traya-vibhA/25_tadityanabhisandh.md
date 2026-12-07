@@ -22,6 +22,11 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 "**एतेषाम्**" इति त्रयाणां परामर्शः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पलऩैक् कोरामल् सॆय्युम् वैदिग तर्मङ्गळुक्कु ऎऩ्बदोडु सम्बन्दमॆऩ्गिऱार्। अदऩाल् aa ऎऩ्बदऱ्कु अवै पॊरुळागुम्। ऎऩ्बदऱ्कु मऱ्ऱुम् सिलवऱ्ऱैप् पॊरुळागक् कूऱप्पोगिऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.25 25
@@ -80,6 +85,11 @@ Whatever acts such as the study of the Vedas, sacrifices, austerities and gifts 
 'किं यत् तत् पदम् अनुत्तमम्' ([[ति. ख.|वि. स.]]) इति [[तच्छन्दो|तच्-छब्दो]] हि [[ब्रभवाची|ब्रह्म-वाची]] प्रसिद्धः ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मोक्षत्तै विरुम्बुगिऩ्ऱवर्गळागैयाल् इवर्गळ् परमात्मा वै अऱिन्दवरे। ऩ ऎऩ्ऱ सॊल् परमात्मावैक् कूऱुमॆऩ्बदु सहस्र नामत्तिल् प्रसित्तमे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एतेषाम् – Indicates all three – braahmana, veda and yajna. तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः ।  
@@ -131,6 +141,11 @@ For it is well known that the term Tat signifies brahman, as in the following pa
 विशेषतः साक्षात्-परब्रह्म-नामत्वं सिद्धम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रक्रुदि मण्डलत्तिऱ्कु अप्पाल् वॆगुदूरत्तिल् इरुक्कुम् परम्बॊरुळैत् ताम् अडैय विरुम्बि यिरुप्पदु तॆळिवावदऱ्काग A ऎऩ्ऱ नामावैक् कूऱुवदाम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 Acts of sacrifice and austerity as well as various acts of gifting are done without desiring frunts by the seekers of final release, after uttering 'tal' Those acts of the study of the Vedas, sacrifices, austerities and giving away gifts, which are done without desire for fri its by those of the first three castes who seek final release are denotable by the word, 'tat', which refers to the Brahman, on account of their being the means for the attainment of the Brahman For it 18 well known that the word, 'tat', is one that refers to the Brahman, as may be. indeed, made out from the following "(He 18) sah, vah, kah, kım. yat, tat, padam anuttamam" (M B XIII 254 93) 837 Thus, the connection of 'tat' has been stated to be based on the fact that the study of the Vedas, sacrifices and similar works are to be indicated by the word, 'tat', when they become the means of attaining final release The connection with the word, 'tat' of the three (higher) castes also arises olely because of their following the study of the Vedas and other works in the manner described Then, in order to teach the manner in which the word 18 linked with these, He (Sri Krana) describes the way in which the word, 'sat', 18 derived in the world
@@ -157,6 +172,11 @@ Thus, the study of the Vedas, sacrifices etc., which are the means of attaining 
 <details><summary>वेङ्कटनाथः</summary>
 
 श्लोके ऽनुक्तस्यापि वेदाध्ययनस्य प्रयोजकेन सङ्गृहीतत्वम् आह -- **एवम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आग अप् पॆरुमाऩैप् पॆऱ विरगाग तु सॆय्यप् पॆऱुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -198,6 +218,11 @@ The connection of the term Tat with the three stations is shown because of their
 "**मोक्षकाङ्क्षिभिः क्रियन्त**" इत्य् अनेन परम्परया तदन्वयः सूचित इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अल्लदु अप् पॆरुमाऩिऩ् उवप्पुक्कागवे वेऱु पलऩुक्कागामल् इदु सॆय्यप् पॆऱुम् ऎऩ्ऱु कुऱित्तदागुम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 **Notes:**  
@@ -212,6 +237,11 @@ The connection of the term Tat with the three stations is shown because of their
 <details><summary>आदिदेवानन्दः</summary>
 
 In order to show how the term Sat is connected with these, Sri Krsna shows the etymology of the term Sat, as it is prevalent in the world:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि ई ऎऩ्ऱ सॊल्लै निष्काम कर्मावैक् करुदि मुदलिल् सॊल्वदॆऩ्ऱदायिऱ्ऱु।
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

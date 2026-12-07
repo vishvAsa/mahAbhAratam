@@ -56,6 +56,11 @@ Of those who reckon with the desire to cause evil, I am the god of death - (here
 पक्षिषु वैनतेयस्य वेगातिशयाद् वेद-मयत्वादिना चोत्कर्षः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पवनः पवतामस्मि रामः शस्त्रभृतामहम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनर्थप्रेप्सुतया गणयतां मध्ये कालः मृत्युः अहम् – Among those who keep track desiring to cause something bad, I am Mrutyu.

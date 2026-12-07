@@ -13,6 +13,11 @@ title = "11 कायेन मनसा"
 ॥5.11॥ एवम् उक्तार्थ-दृढीकरणाय शिष्टाचार-सिद्धतोच्यते -- **कायेने**ति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पलर् इव्वाऱु अऩुष्टिक्किऩ्ऱऩर् ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कायेन With the body, मनसा mind, बुद्ध्या buddhi, केवलैः इन्द्रियैरपि and with the sense organs of sensation, योगिनः Kaymayoganishthas, सङ्गं त्यक्त्वा giving up attachment – that is having given up the idea of doership and attachment to fruits आत्मशुद्धये कर्मकुर्वन्ति perform karmas for purifying the Self.
@@ -56,6 +61,11 @@ What was told earlier is again confirmed by citing aspects which are well known 
 इत्यादिकम् अपि सूचितं भवति।  
 
 आत्म-शुद्धेर् अत्रैव फलतया निर्देशान् निष्फल-प्रवृत्त्य्-अयोगाच् च **स्वर्गादि-फल-सङ्गम्** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उडल् मुदलाऩवऱ्ऱिल् ममगारम् इरुन्दाल् अददु सॆय्युम् सॆयलैत् ताऩ् सॆय्ददाग निऩैप्पाऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -106,6 +116,11 @@ i.e., for annulling the bonds of his previous Karma which have afected the self 
 
 शुद्धिर् हि केनचिद् दूषितस्यापेक्षिता;  
 स च दोषो ऽत्र स्वतः शुद्धस्याप्यात्मनो ऽनादि-काल-कृतम् आत्म-तत्त्व-साक्षात्कार-विरोधि कर्मेत्य् अभिप्रायेणाह -- **आत्म-गते**ति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् ममगारत्तैयुम् विड वेण्डुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

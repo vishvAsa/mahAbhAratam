@@ -266,6 +266,11 @@ That all activities are for performing the worship of the Supreme Person will be
 प्रोक्त-शब्द-निर्दिष्टम् अ-व्यामिश्राभिधानम्, अन्-अभिसंहित-फलत्वोक्तिं च व्यनक्ति — "इहापि" इति। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 लौकिकस्य – this word indicates that they are all part of this संसारलोक and hence will have uncontrolled senses or sense organs which easily get disturbed by the objects of the senses (विषयव्याकुलेन्द्रियत्व). The word सहसा in Bhashya says without performing karmayoga. न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते ।

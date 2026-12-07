@@ -41,6 +41,11 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 तद् अपि प्रीति-रूप-भक्ति-पारवश्याद् एव ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नाऩ् अच्चमुऱ्ऱेऩ् ऎऩ्ऱदै नऩ्गु विळक्कुगिऱाऩ्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नभःस्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many colours, व्यात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा having seen you who are such, प्रव्य थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति न विन्दामि I am unable to support myself शमं च and do not have peace of mind too. नभःशब्दः, ', 'तदक्षरे परमे व्योमन्' (महा. 1-2) 'आदित्यवर्णं तमसः परस्तात्' (श्वेश्वे. उ. 3-8,

@@ -57,6 +57,11 @@ Those who are sure to die today or tomorrow 'obsess themselves with cares' in re
 कथम् अयं [[वक्तव्य|वक्तव्यः]] [[इत्यवतरिकावाक्यार्थः|इत्य् अवतारिका-वाक्यार्थः]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तेहात्मवादियाऩवर् तम् उडल् उळ्ळवरैक्कु वेण्डुमदै याराय्न्दु अदोडु निऩ्ऱाल् ऒरुवाऱु पॊरुन्दुम्। अह्दिल्लैये।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अद्य श्वो वा मुमूर्षवः – Though they are going to die today or tomorrow, hey are going to die today or tomorrow,
@@ -103,6 +108,11 @@ Likewise, they look upon 'enjoyment of desires' as their highest aim, viz., they
 तदाह -- **कामोपभोग एवेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पिरमऩिऩ् आयुळ्मुडिवुक्काऩ कालम् वरैयिल् मेल् नडप्पदऱ्कु एऱ्पाडुगळ् सॆय्दु, वरुम् कालनिलै ऎप्पोदु ऎव्वाऱॆऩ्बदै युणरामल् पलवगैयाऩ सॆलवुगळ् सॆय्दु ऎल्लाम् अऴिक्किऱार्गळ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा कामोपभोगपरमाः - कामोपभोग एव परमपुरुषार्थः इति मन्वानाः – In the same way, thinking that enjoyment of sensual pleasures is only the ultimate goal to be attained,
@@ -140,6 +150,11 @@ They are convinced that this is all, viz., they are assured that there is no val
 
 स्वर्गापवर्ग-प्रतिषेधार्थ एतावच्-छब्द इत्याह -- **इतो ऽधिक** इति।  
 **सञ्जात-निश्चया** इति। अत्र निश्चित-शब्दे "भुक्ता ब्राह्मणाः" इतिवत् कर्तरि क्त इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎदुवुम् इव्वुलगिल् यदेच्च पोगत्तिऱ्के यॆऩ्ऱ कॊळ्गैयैत् तिडमागक् कॊळ्गिऩ्ऱऩर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

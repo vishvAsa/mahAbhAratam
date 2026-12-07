@@ -24,6 +24,11 @@ title = "09 सत्त्वं सुखे"
 निःशेष-ज्ञानावरणे सुषुप्त्यादि-रूपत्वात् प्रमादाख्य-दशा न स्याद् इत्य् अत्राह -- **वस्तु-याथात्म्य-ज्ञानम् आवृत्येति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मूऩ्ऱु कुणङ्गळुक्कुम् मुक्यमाऩ कार्यङ्गळ् मेले सॊल्लप् पडुगिऱऩ
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सत्त्वादीनां बन्धद्वारभूतेषु प्रधानानि आह –
@@ -79,6 +84,11 @@ One more thing explained by this is – even sushupti is an effect of tamas. Sin
 <details><summary>आदिदेवानन्दः</summary>
 
 The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इम् मूऩ्ऱु कुणङ्गळिल् ऒऩ्ऱु उण्मैयाऩ अऱिवुक्कुम् मऱ्ऱॊऩ्ऱु वॆळिच् चॆयलुक्कुम्, मऱ्ऱॊऩ्ऱु अज्ञाऩत्तिऱ्कुम् कारण माग निऩ्ऱाल्, ऒऩ्ऱोडु ऒऩ्ऱु मुरण्बडुवदाल् ऎऩ्ऩदाऩ् कार्यम्
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

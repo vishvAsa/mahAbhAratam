@@ -13,6 +13,11 @@ title = "09 यज्ञार्थात्कर्मणोऽन्यत�
 इति ज्ञापयितुं शङ्कते एवं तर्हीति। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडियागिल् आहारत्तिऱ्कागप् पणम् पॆऱप् पाडुबड वेण्डियिरुप्पदाल् संसारबन्दमेयागुमॆऩ्ऩिल् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 If so, because the acts of earning material etc are filled with the feelings of selfishness and ownership etc and thus cause the senses to get disturbed, a person would only get bound to the cycle of birth and death due to the reminiscent impressions. If such a doubt arises, the answer is given here:

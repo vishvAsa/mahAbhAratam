@@ -54,6 +54,11 @@ O Supreme Person, You Yourself know Yourself by Yourself; namely, by virtue of Y
 स्व-प्रकाशात्म-धर्मातिरिक्त-धर्मवत्तया स्व-ग्रहणं धर्म-भूत-ज्ञानेनैव ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उम्मै पिराणिगळैयॆल्लाम् पडैत्तु नियमिक्कुम् उम्मै, तेवर्गळै पिराणिगळ् मेम्बट्टवरॆऩ्ऱु आरादिप्पदुबोल्, तेवर्गळ् आरा तिक्किऩ्ऱऩर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 पुरुषोत्तम – This is one of the auspicious names of Bhagavan. It is going to be said later अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः - it is a संज्ञा शब्द. It does not mean superior among humans here but it is
@@ -150,6 +155,11 @@ O God of gods, namely, O the Supreme Deity even of all divinities! Just as the g
 **सौन्दर्य-सौशील्ये**ति विग्रह-गुणानाम् आत्म-गुणानां चोपलक्षणम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि ऎल्ला उलगुक्कुम् स्वामियाऩ इङ्गुळ्ळारुक्कु मेलाऩ मुक्तर्गळुम् अऱियगिल्लार्। इङ्ङऩमिरुप्प ताल् नीर् उम्मै निजमाग अऱिगिऩ्ऱवण्णम् यार् अऱिवर्। नीर् त्त वस्तुक्कळिले ऎदिल् ऎव्विदमाऩ उमदु अंसम् तोऱ्ऱ नीर् आत्मावायिरुक्किऱीर् ऎऩ्बदु उमक्कु मट्टुमे तॆरिवदामॆऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथा मनुष्यमृगपक्षिसरीसृपादीन् सौन्दर्यसौशील्यादिकल्याणगुणगणैः दैवतानि अतीत्य वर्तन्ते, - just as Gods exceed hum humans, animals, birds and insects and other creatures in their qualities of ns, animals, birds and insects and other creatures in their qualities of सौन्दर्य, सौशील्य (condescension) and such host of auspicious qualities,
@@ -185,6 +195,11 @@ You, originator of all creatures (bootha bhaavana), You the controller (niyanthr
 <details><summary>आदिदेवानन्दः</summary>
 
 O Ruler of the universe, O Master of the universe!
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+cf. त्वमेव त्वां वेत्थ यो ऽसि सोऽसि ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

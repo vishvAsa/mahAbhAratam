@@ -69,6 +69,11 @@ As one gains detachment from sense-objects, one should seek and find out the goa
 छन्दोनुरोधाय च्छान्दसं **निवर्तन्ति** इति परस्मैपदम् इत्य् अभिप्रायेण स्वयम् आत्मनेपदं प्रायुङ्क्त।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रबञ्जत्तै वॆट्टुवदावदु तऩ्ऩै वदैक्क सक्तियऱ्ऱ ताक्कुगै।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु-ऒळ्ळॆ ज्ञान मूलकवाद असण्ण शस्त्रवु लभिसिदरल्लवे ई संसारवृक्षवन्नु छेदिसबहुदु; संसारगळिगॆ इदु लभिसुवदु दुर्लभवॆन्दे हेळिदन्तायितु अल्लवे? ऎन्दरॆ हागल्लवु; सुलभवागिये अदन्नु हॊन्दुव साधन उण्टॆन्दु “ निर्मानमोहाः” ऎन्दु आरम्भिसि हेळिद साधनगळ मूलक अदन्नु हॊन्दबहुदॆन्दु तिळिसुत्तारॆ. आदरॆ अदु ताने लभिसोणवु हेगॆ? प्रतिबन्धकगळाद पूरैकरगळु बलिष्ठवल्लवे?
@@ -97,6 +102,11 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 निर्मानमोहाः… \[अग्रे 15.5 तमे संवलितम्\]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विषयप्पऱ्ऱु ऎऩ्बदु अऩादि कालमागत् तॊडर्न्दु वारा निऱ्किऱदे।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** a man should deligently seek that place from which , having gone, one never returns and there surrender to that Primeval Being from whom this flow of beginningless creation has begun
@@ -116,6 +126,11 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 <details><summary>आदिदेवानन्दः</summary>
 
 One should seek 'refuge (Prapadyet) in the Primal Person' alone in order to overcome this ignorance. One should seek refuge (Prapadyeta) in Him who is primal, namely, the beginning of all entities, as stated in the following text: 'With Me as the Lord, the Prakrti gives birth to all that which moves, and that which does not move' (9.10), 'I am the origin of all; from Me proceed everything' (10.8), and 'There is nothing higher than Me, O Arjuna' (7.7).
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु ऎङ्ङऩे अऱुमॆऩ्ऩ अरुळिच् चॆय्गिऱार्- प्रपद्येत् च-- इदऱ्कागवुम् सरण मडैय वेण्डुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -171,6 +186,11 @@ From Me, the creator of everything, has streamed forth this ancient activity, co
 This has been declared already by Me: 'For this divine Maya of Mine consisting of the Gunas is hard to break through. But those who take refuge in me alone shall pass beyond this Maya' (7.14).
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पुः ऎऩ्गिऱ पाडत्तिल् रः ऎऩ्ऱु पदङ्गळैप् पिरित्तु, 'अन्द पुरुषऩैये रा सरणमडैन्द पिऱगु (अडैवदाल्) 7: अज्ञाऩप् पऱ्ऱु ऒऴियुमळवुक्कु मूलमाग वरुम् रिईः सादुक्कळिऩ् प्रव्रुत्तियाऩदु मुऩि मुऱ्कालत्तिऩिऩ्ऱु वर निऱ्किऱदु, ऎऩप्पॊरुळ् कॊळ्वदाम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 हागॆ मुक्ति हॊन्दिदवरु यारॆन्दरॆ सनकादिगळु, प्रह्लादनु, मनुविन पत्नि शतरूपा स्वायम्भुवमनुवु आतन मक्कळु, प्राचीन बर्हि, मुचुकुन्दरु, विभीषण, जानश्रु,ति, विश्वामित्र, मान्धाता, मॊदलादवरु. ई ऎरडनॆय अर्थवू स्वारस्यवादुदरिन्द श्री यति वररिगॆ इदू अभिमतवादुदरिन्द अदर अर्थवन्नू सह दयपालिसिरुत्तारॆ.
@@ -223,6 +243,11 @@ Or a variant of this stanza is 'prapadya iyatah pravrttih' (in place of 'prapady
 <details><summary>आदिदेवानन्दः</summary>
 
 The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रबत्ये यदः ऎऩप्पिरिक्कलागादु, ज् सरणमडैगिऩ्ऱेऩ् ऎऩ्ऱु कण्णऩ् कूऱवागादे।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

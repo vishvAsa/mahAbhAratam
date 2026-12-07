@@ -28,6 +28,11 @@ title = "17 यस्त्वात्मरतिरेव"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुक्तऩ आत्माविऩिडम् रुसि कुऩ्ऱादवऩ्, वेऱॊऩ्ऱिल् नसै यऱ्ऱवऩ्। अवऩुक्कु अऩ्ऩबाऩमॆऩ्ऱ पोषगमुम् आत्मावे, सन्दऩम् तामबूलमॆऩ्ऱाऱ् पोऩ्ऱ पोक्यमुम् आत्मावे। पत्तऩा यिरुप्पवऩुक्कु यज्ञम् सॆय्दाल् ताऩ् आदम ज्ञाऩम् पिऱक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 असाधनायत्तात्मदर्शनस्य मुक्तस्य एव महायज्ञादिवर्णाश्रमोचितकर्मानारम्भ इत्याह – Thus it was told that even by a ज्ञानयोगि duties are to be necessarily done, as it would be told again by तस्मादसक्तः and others, the two slokas यस्तु आत्मरतिरेव स्यात् and नैव तस्य कितेनार्थो are not talking about one who is a ज्ञानयोगि etc but they are about the फलदशा - state of attainment of the fruits.
@@ -100,6 +105,11 @@ But for him, who is not in need of the means of Jnana Yoga and Karma Yoga, who f
 यस्य तु ज्ञान-योग-निष्ठस्यापि धारणादिकम् अन्न-पानादिभिर् एव, तस्य कर्तव्यं विद्यत एवेति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुक्कऩुक्कु अव्वुबायम् सॆय्दु वरवेण्डुवदु ऒऩ्ऱुमिल्लै। पत्तऩ् ऎन्द निलैयिलुम् नित्य नैमित्तिगङ्गळै विडलागादु। विट्टाल् प्रत्यवायम् - पुदिय पाबम् सेरुम्। सॆय्दाल् उळ्ळ पाबमुम् विलगुम्.अदु पोल् मुक्तऩुक्कु सॆय्दु पॆऱ वेण्डियदुमिल्लै; विट्टाल् पाबमुमिल्लै; वेऱेदेऩुम् पलऩ् तऩक्को तऩ्ऩैच् चार्न्दारुक्को वेण्डुगिऱाऩॆऩ्बदुमिल्लै। पत्तऩायिरुप्पवऩ् वैच्ला नरेष्टि पोऩ्ऱ नैमित्तिगम् पिळ्ळै पोऩ्ऱ पिऱरुक्कु नऩ्मैक्काग उलगिल् सॆय्वदुण्डे। त्वादसि व्रदमुळ्ळ अम्ब रीषऩ् तुर्वासरुक्कुच् चॆय्ददु काण्ग। अव्वाऱुम् मुक्तऩुक्कु वेण्डुवदिल्लै। मुक्तऩागादवऩुक्कु ऎन्द निलैयिलुम् इवै वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः तु ज्ञानयोगकर्मयोगसाधननिरपेक्षः – The Mula sloka has यस्तु and in that the word तु is for making it clear that now the person who is going to be talked about is one who is not performing any means (is not a साधननिष्ठ). That is made clear in Bhashya as ज्ञानयोगकर्मयोगसाधननिरपेक्षः. स् वत एव – Then a doubt may arise – if he is not performing any means, how can there be the fruits which are obtained after performing any means only (when साधन is absent, how can साध्य be present)? For that bhashya is स्वत एव – the means are needed for getting rid of any obstructions to attaining the fruits. But when the knowledge of the Self is obtained for one directly, then there is no need for any means to be adopted.
@@ -164,6 +174,11 @@ for him nothing remains to be performed for the vision of the self, because the 
 
 "यस् त्व् आत्मरतिः" इत्यादिनाभिप्रेतं हेतुं व्यनक्ति -- **स्वत एवेति**।  
 **स्वत एव सर्वदा** इत्य् उभाभ्याम् उत्पत्त्यर्थं विनाश-परिहारार्थं च साधनापेक्षा नास्तीति ज्ञापितम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सॆय्दाल् पाबम पोम्। आत्माविल् रुसि अप्पोदु ताऩ् उण्डाम्। सार्न्दारिऩ् नऩ्मैयुम् तऩक्कुमे सिल पलऩ्गळुम् नित्य नैमित्तिगङ्गळ् मूलम् संसारि जीवऩुक्कु उण्डामॆऩ्बदु म् सलोगत्तिऩ् उट्करुत्तु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

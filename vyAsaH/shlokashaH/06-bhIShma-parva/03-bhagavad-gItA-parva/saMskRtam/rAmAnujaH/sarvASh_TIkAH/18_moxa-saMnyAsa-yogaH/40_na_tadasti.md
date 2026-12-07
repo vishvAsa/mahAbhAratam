@@ -64,6 +64,11 @@ Among men on this earth or gods in devaloka, there is no one from Chaturmukha Br
 'Tyaga', which has been determined as forming the means for release in the Sruti texts like 'By Tyaga alone do they attain immortality' (Ma. Na., 8.14), is of the same meaning as of the word 'Sannyasa'. It is rooted in the relinishment of the sense of agency in actions that are being performed. The relinishment of the results and of possessiveness in actions, and the relinguishing of agency are to be gained by ascribing the agency to the Supreme Person.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुक् कुणम् विट्ट सेदऩऩ् वेऱिडत्तिलिरुप्पदु 'इङ्गिल्लै' ऎऩ्ऱ इच्चॊऱ् पोक्किल् कुऱिक्कप्पडुम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 इल्लि दिवि शब्ददिन्द, भूमि व्यतिरिक्तवाद भुवःसुवः मॊदलाद मत्तु अग्नि वरुण कुबेरादि लोकगळू उपलक्षण रूपदल्लि हेळल्पट्टवु. ऎल्ला चेतनरिगू देह मूलक प्रकृति संसर्गवु इद्दे इरुत्तदॆ. तन्मूलक सत्व रजोस्तमोगुणगळु प्रतियॊब्ब प्राणियल्लि उण्टे उण्टु. आदरॆ महर्षि गळु ज्ञाननिष्ठरे मॊदलादवरुगळल्लि सात्विक गुणवु तुम्बा हॆच्चु, राजस तामस गुणगळु कम्मि, हीगॆ गुणगळ तारतम्यदिन्द प्राणिगळल्लॆल्ला तारतम्य उण्टु. महाप्राज्ञरल्लि रजस्तमोगुणगळ कारवू उण्टॆम्बुदन्नु, वसिष्ठ विश्वामित्ररुगळिगिद्द परस्पर क्रोधकलहगळिन्दलू, व्यापारगळिन्दलू तिळिय बहुदु. हागॆये पराशररु तम्म तन्दॆयन्नु राक्षसनु वधिसिदुदरिन्द सर राक्षस नाशक्कागि कोपदिन्द यज्ञवन्नारम्भिसिदरु.
@@ -106,6 +111,11 @@ As all these are the effects of the increase of Sattva-guna, the differences of 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna, with a view to inculcate that actions done including their fruits, as a means to release and attainment of Him, must be of the nature of the worship of the Supreme Person, and that the fruit thereof is the attainment of Him - describes the actions obligatory for the alified classes of the people such as Brahmanas, differentiated by virtue of the natural alities arising from the Gunas such as Sattva, as also the occupations prescribed for those classes.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदु परम पदत्तिलाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

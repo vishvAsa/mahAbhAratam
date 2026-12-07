@@ -26,6 +26,11 @@ title = "12 परम् ब्रह्म"
 10.12 - 10.13 Arjuna said You are He whom the Srutis proclaim as the Supreme Brahman, the Supreme Light, the Supreme Sanctifier. Thus the Srutis assert: 'From whom all these beings are born, by whom, when born, they live and unto whom they go when they perish - desire to know that well. This is Brahman' (Tai. U., 3.1.1); 'He who knows Brahman attains the Highest' (Ibid., 2.1.1); and 'He who knows the Supreme Brahman becomes the Brahman' (Mun. U., 3.2.9).
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वळवु करुणै कूर्न्द पगवाऩिऩ् कुणविबूदिगळै इऩ्ऩुम् विरिवाग अऱिय आवल् कॊण्डाऩ् अर्जुऩऩ्। अदऩै अऱिविक्क वेण्ड निऩैत्तुत् तऩक्कु उण्डायिरुक्कुम् च्रत्तैयै विण्णप्पम् सॆय्गिऱाऩ्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.12 10.12 10.12, 13, 13
@@ -427,6 +432,11 @@ So also divine sage Narada, Asita, Devala and Vyasa declare: 'This Narayana, Lor
 पूर्वं 86 अध्याये, [[६|च]] 88 अध्याये । श्रुत-
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+र् पुऩिदमाक्कुम् वस्तुक् कळिऱ् सिऱन्दवर् (इव् वाऱु वेदम् ओदुम्) रिषिगळ् ऎल्लोरुम् इङ्गुक् कूऱिय पॆरुमैगळुक्काऩ मेऱ्कोळ्गळै पाष्यादिगळिल् काण्ग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं सकलेतरविसजातीयं भगवदसाधारणं शृण्वतां निरतिशया निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यवितति च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच –
@@ -570,6 +580,11 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 **स्वयम् एवेति** -- स्वतः-सर्वज्ञो ब्रह्मादीनाम् अपि गुरुस् त्वम् एवेत्य् अर्थः।  
 
 "भूमिर् आपः" \[7।4\] इत्यादिषु सर्व-शेषित्वं सर्व-कारणत्वं सर्व-शरीरित्वम् इत्यादिकम् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(1213)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

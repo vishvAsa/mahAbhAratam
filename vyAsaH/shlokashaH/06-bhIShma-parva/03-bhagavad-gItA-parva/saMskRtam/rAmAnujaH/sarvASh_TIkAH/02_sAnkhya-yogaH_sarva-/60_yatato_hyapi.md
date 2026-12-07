@@ -13,6 +13,11 @@ title = "60 यततो ह्यपि"
 अथानिवृत्ते विषय-रागे दुर्जयानीन्द्रियाणीत्य् उच्यते -- **यततः** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩालॆऩ्ऩवॆऩिल्, वरुम् केट्टै विळक्कुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय Hey Arjuna, विपि तः one who has the विवेकज्ञान or discriminatory knowledge यततः अपि and who is laboring towards it, even then पुरुषस्य प्रमाथीनि इन्द्रियाणि a person’s powerful senses मनः प्रसभं हरन्ति distract the mind by force.
@@ -50,6 +55,11 @@ Except by the experience of the self, the hankering for objects will not go away
 
 इति स्मर्यते इति ज्ञापनाय **बलवन्तीत्य्** उक्तम्।  
 इन्द्रियाणां बलं च रागादिर् एव।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मवऩुडैयवुम् रागम् उळ्ळवऩ् ऎऩ्ऩ मुयऩ्ऱालुम्, इवऩैक् कलक्कि इवऩदु इन्द्रियङ्गळ् इवऩदु मऩत्तै वॆळियिल् कॊणर्न्दु विडुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -91,6 +101,11 @@ Thus, the subduing of the senses depends on the vision of the self, and the visi
 <details><summary>वेङ्कटनाथः</summary>
 
 उक्त-श्लोक-द्वय-तात्पर्य-सिद्धम् अन्योन्याश्रयणं तत्-फलं चाह -- **एवम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩाल् आत्मावैक् काण्बदु मऩोजयत्तिऩाल् ; आत्मावैक् काणाद पोदु रागम् विलगामैयिऩाल् मऩोजयम् पॆऱप्पडमाट्टा तागैयाल् अदैक् कण्ड पिऱगे मऩोजयमॆऩ्ऱु तेऱुवदाल् (अन्योन्याच्रयमाय् ) ऒऩ्ऱै ऒऩ्ऱु सार्न्दिरुप्पदाल् पलऩ् कैक्कूडादॆऩ्ऱदायिऱ्ऱु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

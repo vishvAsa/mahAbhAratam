@@ -52,6 +52,11 @@ title = "15 रजसि प्रलयम्"
 [[तावेव|तत एव]] "[[तमस्त्वज्ञ नजमिति|तमस् त्व् अज्ञान-जम् इति]]" [[ग्लोकोक्तामेव|श्लोकोक्तम् एव]] रजसः स्वर्गादि-फल-[[लो मकरत्वात्|लोभात्मकत्वात्]] राजसाः फल-साधन-[[भृतं|भूतं]] [[कर्माद्वाय|कर्मादाय]] [[तत्फलननुभूय|तत्-फलम् अनुभूय]] पुनरपि जनित्वा …[[??]] 'नोच्यते । देव-लोक-शब्दो वा पर-ब्रह्म-लोकम् अपि सङ्गृह्णातीति' …[[??]]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पिऱवियैक् कण्डु अदऱ्कुत् तक्कवाऱु पूर्वजऩ्म मुडिविल् कुणमिरुन्ददाग ऊहिक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्र जनित्वा स्वर्गादिफलसाधन-कर्मसु अधिकरोति इत्यर्थः – That also means having born in such families he will be qualified to perform karmas which would lead to attaining svarga and other fruits. orm karmas which would lead to attaining svarga and other fruits.
@@ -91,6 +96,11 @@ He will be qualified to undertake good acts (karmaas) leading one to the path fo
 <details><summary>आदिदेवानन्दः</summary>
 
 (b) Similarly, one who dies when Tamas is preponderant is born in the wombs of beings lacking in intelligence, namely, in the wombs of dogs, pigs etc. The meaning is that he is rorn as one incapable of realising any human end.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव् ऊहम् मुडिवुगालत्तिल् सत्तुवगुणम् वळमाम्बडि वऴि सॆय्यक् कारणमाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -42,3 +42,8 @@ Arjuna saw them all, his own relatives - fathers-in-law and well-wishers, on bot
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[२६-तमस्य व्याख्या दृश्या।]]
+</details>

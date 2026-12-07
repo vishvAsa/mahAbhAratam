@@ -86,6 +86,11 @@ seizing through 'delusion,' viz., through ignorance that such desires can be ful
 **गृहीत्वेति** तादात्विक-विनियोग-परत्वाद् आत्मीयत्वाभिमान-परत्वाद् वा पुनरुक्ति-परिहारः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+लाद सिल एऱ्पाडुगळैत् ताङ्गळे सङ्गल्प्पित्तुक् कॊण्डु
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्सिषाधयिषया मोहात् - अज्ञानात् – being deluded by the desire to attain the impossible,

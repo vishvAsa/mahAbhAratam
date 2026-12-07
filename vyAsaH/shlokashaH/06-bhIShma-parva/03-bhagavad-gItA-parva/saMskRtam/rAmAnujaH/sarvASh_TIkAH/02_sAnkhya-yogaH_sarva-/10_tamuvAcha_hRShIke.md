@@ -19,6 +19,11 @@ title = "10 तमुवाच हृषीकेशः"
 Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding the self for the sake of Arjuna - whose natural courage was lost due to love and compassion in a misplaced situation, who thought war to be unrighteous even though it was the highest duty for warriors (Ksatriyas), and who took refuge in Sri Krsna to know what his right duty was -, thinking that Arjuna's delusion would not come to an end except by the knowledge of the real nature of the self, and that war was an ordained duty here which, when freed from attachment to fruits, is a means for self-knowledge.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अग मेल् च्लोगत्तिले अवऩुडैय अविवेगत्तै वॆळि यिडप् पोगिऱारागैयाले विवेगियाऩ उऩक्कुम् इव्वळवु अवि वेगमा ऎऩ्ऱु अत्ताऩैप् परिहळिक्किऱार् पोलुम् ऎऩ्ऩलाम्। (0) तवऱागप् पेसिच् चॊऩ्ऩबडि नडक्कादवऩायिऩुम् सरणागदऩागैयाल् अवऩिडम् सीऱ्ऱमिल्लैयॆऩक् कुऱिक्कच् चिरित्तार् पोलुम् ऎऩ्ऩलाम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 मूलक्कॆ अर्थ:-हे भारत - ओ धृतराष्ट्रने, ऎन्दु सञ्जयनु सम्बो धिसि हेळुव वाक्यवु, उभयोः सेनयोः – युद्धक्कागि उद्युक्तरागिरुव ऎरडु सेनॆगळ, मध्यॆ - मध्यदल्लि ऎन्दरॆ मध्यदल्लिरुववनागि, सीदमानं-दुःख दिन्द तप्पिसुत्तिरुव शरीरवुळ्ळवनागि, विषदन्तं ऎन्दु पाठान्तरवु, तं-हागॆ निश्चष्टनागि कुळित अर्जुननन्नु कुरितु, हृषीकेशः - सत्वर इन्द्रियगळिगू नियामकनादुदरिन्द ईग अर्जुन विषाद योगक्कू कारणभूतनाद श्री कृष्णनु प्रहसन्निव - नगुत्तानॆयो ऎन्नुवहागॆ सेवॆयन्निवनागि, इदं वचः - ई मुन्दॆ हेळुव प्रकार मातन्नु, आ मातु अमोघवादुवॆम्बभिप्रायदिन्द इदु वचः ऎम्ब प्रयोगवु, प्रहसन्निव ऎम्ब प्रयोगदिन्द श्री कृष्णने ई अर्जुन विषादक्कॆ कारणनागिरुवदरिन्द, ताने ईग समाधानवन्नू माडलु हॊर टिरुवदरिन्द नगुवहागॆ तोरुत्तिद्दनॆन्दू हेळबहुदु. अथवा इन्तह युद्ध रङ्गदल्लि वीरावेशवन्नु हॊन्दिरुवदक्कॆ बदलागि कैब्रसूचक खेदवु इन्तह पराक्रमिगॆ उण्टागिदॆये ऎन्दु प्रहसन्निव ऎन्दू ऊहिसबहुदु, उवाच - हेळिदनु.
@@ -108,6 +113,11 @@ The Supreme Person spoke these words as if smiling, and looking at Arjuna, who w
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+2) विवेगियाऩ अर्जुऩऩुक्कुम् पुत्तियै माऱ्ऱि अवऩै व्याजमाक्कि उलगुक्कु वेदान्द उबदेसम् सॆय्य वाय्त्तदऱ्कु सन्दोषित्तुक् सिरित्तार् पोलुम् ऎऩ्ऩलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 O Dhritaraashtra (Bhaarata), in the middle of the two armies (ubhayoh senayoh madhye), Arjuna who was lamenting (seedamaanam tam), Krishna (hrusheekeshah) as though smiling (prahasan iva) told these words (idam vachah uvaacha).
@@ -162,6 +172,11 @@ Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There ne
 "**न त्वेवाहम्**" [2।12] इत्यादिकम् **इदं**-शब्दार्थः।  
 
 अत्र "मां शुचः" [16।5] इत्य् एतद्-अन्तं भक्ति-योग-गोचरम् इति निर्देशः सर्व-साधकस्यापि चरम-श्लोकोक्त-प्रपदनस्य प्रकृतान्वयेन भक्ति-विरोधि-निवर्तकतयोदाहरिष्यमाणत्वात्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अरुम् पॊरुळ्गळै यॆल्लाम् ताम् (3) सर्वक्ञराय् सर्व सक्तराऩ पडियिऩाले अनायासमाय् सरसमाय् ऎळिदिल् अऱियुमाऱु उबदेसिप्पदाल् परिहास वाक्यम्बोल् तोऩ्ऱि पोरिल् पिऱर् इदु उबदेसमॆऩ्ऱऱियवागादबडि यिरुन्ददु ऎऩ्ऩ लाम्। अवरुक्कु इयऱ्कैयिल् उळ्ळ मन्दहासम् इप्पोदु परिह
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

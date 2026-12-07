@@ -36,6 +36,13 @@ title = "02 श्री भगवानुवाच"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कुऱिप्पदागत् तॆरिगिऱदु ऎऩ्ऱुम् निऩैक्किऱाऩॆऩ्ऩलाम्।)
+
+सीक्किरम् पलऩ् अळिप्पदुम् कर्मयोगमे ऎऩ्ऱ करुत्तिऩाल् इव्वाऱु अरुळिऩार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 संन्यासः Jnanayoga कर्मयोगश्च and Karmayoga उभौ निःश्रेयसकरौ both these means beget one Liberation. तयोस्तु But between them कर्मसंन्यासात् कर्मयोगः विशिष्यते Karmayoga is worthy of selection compared to Jnanayoga due to its wonderful characteristics.
@@ -80,6 +87,11 @@ Still, of these two, Karma Yoga excels over the renunciation of actions, i.e., J
 तर्हि द्वाव् अप्य् अनियमेन यथेच्छम् उपादेयौ,  
 कर्म-योगस्य तु किमर्थं प्रशंसा इति शङ्का-व्युदासाय **तु**-शब्दः।  
 तद्-अभिप्राय-व्यञ्जनार्थम् **एव**-कारः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩैये तॆळिवाक्क मेले सॊल्वर्-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

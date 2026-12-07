@@ -31,6 +31,11 @@ Those who 'do not know the whole truth' are those persons who are trying for the
 इत्य् अभिप्रायेणोक्तं -- **प्रकृतेर् गुणैर् यथावस्थितात्मनि सम्मूढा** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि अऱिन्दुम् सॆय्वदु लोगसङ्ग्रहत्तिऱ्काग ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्रकृतेः गुणसंमूढाः Those who are confused about Atman by the qualities of Prakruti गुणकर्मसु सज्जन्ते get deeply attached to the karmas which are the effects of those qualities. कृत्स्नवित् One who has complete knowledge of the Self, तान् अकृत्स्नविदो मन्दान् न विचालयेत् should not distract them, who lack complete knowledge of the Self and hence are ignorant. Gist: People who are not clear about the qualities of Prakruti and are confused get deeply attached to the karmas which are the effects of those qualities. A knower of the Self should not distract or disturb those who lack complete knowledge of the Self and hence are ignorant from what they are doing.
@@ -93,6 +98,11 @@ They are alified only for Karma Yoga.
 **न प्रभवन्ति** -- न समर्था इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मयोगत्तिऩिऩ्ऱु असैयच् चॆय्यलागादु।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 29 Those who are led astray by the qunas of prakrts get attached to the actions done by the gunas He who knows the whole (truth) should not cause those dull persons who do not know the whole to move away (from karma-yoga) Those who do not know the whole truth are those who are striving to see the self and are led astray about the nature of the self as it is by the gunas of the prahrt on account of their contact with the prakrti, they become attached to the actions done by the gunas-that, 18, only to religious rites (constituting karma-yoga) and not to the real nature of the self which is different from it (e, the prakrt) Therefore, for the reason that they are not able to practice jñana-yoga, their quali- fication is only for karma-yoga One who knows the whole truth should not, by himself remaining engaged in jana-yoga, cause such men who are dull-witted and who do not know the whole to move away Those dull men who follow the practices of a great man, when they see him risen above karma-yoga, will have their minds led away from karma-yoga Therefore, the great man, while himself staying in karma-yoga, should, through his knowledge of the true nature of the self, meditate on the self not being the agent, and by showing that karma-yoga by itself is an independent means for seeing the self, satisfy those who do not know the whole (truth) This is the meaning The superiority of this (karma-yoga,) indeed, over jñāna-yoga even for those who are qualified for pñana-yoga has already been stated Hence one who is renowned should follow this (karma-yoga) alone with a view to protect the people The method of performing duties and rituals after ascribing agency to the gunas by ascertaming the essential characteristics of the self as distinct from the prakrte is (thus) taught.
@@ -145,6 +155,11 @@ Those, the ignorant, who tend to follow the behaviour of a great man, when they 
 Thus, the great man, should himself remain established in Karma Yoga, while having the full knowledge of the true nature of the self and contemplating on the self as not being the agent.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अगारि तेहत्तिऩुम् आत्मा वेऱॆऩ्ऱ ऎण्णमिल्लैयागिल् कर्मयोगत्तिलिऴियाऩे।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 प्रकृतेर्गुणसम्मूढाः - ऎम्बुदक्कॆ भाष्यवन्नु बरॆयुत्तारॆ:- अक्क विदस्तु - आत्मविषय सम्पूर्ण जानविल्लदवरादरो, आत्मदर्शनाय प्रवृत्ताः - आत्म साक्षात्कारक्कागि प्रवरिसिदवरागि, प्रकृतिसंसृष्टतया - शरीर सम्बन्धविरु वदरिन्द, प्रकृतेर्गुणॆ 3 - शरीरद गुणगळाद सत्वरजस्तमोगुणगळिन्द, यथावस्थितात्मनि - यथावत्तागिरुव आत्मनल्लि, सत्कथाः - भ्रमॆयिन्द सेरिद ज्ञान वुळ्ळवरु ऎन्दरॆ आत्मस्वरूपवन्नु यथावत्तागि तिळियदवरु, गुणकरसु - आ गुणगळ कार्यरूपवाद कर्मगळल्लि ऎन्दरॆ, क्रियाव - अन्तह क्रियॆगळ लेने, इदरल्ले कनर् योग कर्मगळू सह सेरिदवु, सज्जन्ते - सम्बन्ध वन्नु हॊन्दुवरागुत्तारॆ. सर्व वाक्यगळू अवधारणायुक्तवादवुगळे; आदरॆ आ एवकारवन्नु याव पददॊन्दिगॆ सेरिसतक्कद्दॆम्बुदन्नु प्रकरणदिन्द तिळिय तक्कद्दागिरुत्तदॆ. गुण समढरिगॆ सम्बन्धवु गुणकर्मगळल्ले ऎम्बुदु प्रस्तुत विषयवादुदरिन्द, गुणकरव - ऎन्दु व्याख्यानमाडिरुत्तारॆ. हागॆ एवका रवन्नु सेरिसिदरॆ, इन्नु यावुदरल्लि अवरुगळु सम्बन्धवन्नु हॊन्दुवदिल्लवॆं दरॆ तिळिसुत्तारॆ:-न तद्विविक्तात्मस्वरूपे आ प्रकृतियिन्द बिडल्पट्ट आत्मस्वरू पदल्लि ऎन्दरॆ आत्मस्वरूप ज्ञानदल्लि अवरिगॆ सम्बन्धविरुवदिल्लवॆम्ब तात्पर्यवु अतः - आ कारणदिन्द, ते - आ प्रकृतिय गुणदिन्द सदृढरु, ज्ञानयोगाय - ज्ञानयोगानुष्ठानक्कॆ, न प्रभवति - समर्थरल्लवादुदरिन्द, कर योग एवकर्मयोगदल्लि मात्रवे, अधिकारवु, सज्जने गुण कर्मसु ऎन्दु हेळिरुवदरिन्द अवरु जनयोगक्कॆ अनर्हरॆन्दू, कर्मयोगक्कॆ मात्रवे अधिकारवॆन्दू, इदरिन्द हेळिदन्तायितॆम्ब भाववु. अन्तवरिगॆ कर्मयोगवन्नु त्यजिसि, ज्ञानयोगाधिकारियादवनु बुद्धि चाञ्चल्यवन्नुण्टुमाडबारदॆन्दु उत्त रार्धदिन्दुपदेशिसुत्तारॆ. एवम्भूर्ता-इन्तह, र्ता मंर्दा-आ अल्पज राद, अकृत्स्नविदः - सरियाद आत्मज्ञानविल्लदवरु, स्वयं ज्ञानयोगावस्थानेन - तावे ज्ञानयोगदल्लिरुवदरिन्द, न विचालयेत् कदलिसकूडदु ऎन्दरॆ बुद्धिचाञ्चल्यवन्नुण्टुमाडकूडदु. अवरु मन्दा अवरु मन्दाळि - ऎन्दु हेळल्पट्टितु, याव सन्दर्भदिन्द मन्दमतिगळॆन्दरॆ हेळुत्तारॆ. तावे स्वतन्त्रिसि तिळियुव सामर्थ्यवु अवरिगिल्लद द श्रेष्ठर आचारवन्नु अनुवर्तिसि नडॆयतक्कवरु; एकॆन्दरॆ अवरिगॆ आचारवन्नु तावे निर्णयिसिकॊळ्ळुव शक्तियू इल्लवु, इतररु नडॆ युवदन्नु सरियागि ग्रहिसुव शक्तियू यिल्लवु. अन्तह अल्पज्ञर विषयदल्लि श्रेष्ठनाद ज्ञानियु मनश्चाञ्चल्यवन्नुण्टुमाडदहागॆ जागरूकनागिर बेकॆम्ब भाववु. ते किल - अवरादरो, मन्दाः - मन्दमतिगळु अल्पज्ञरु, आकारणदिन्दले, श्रेष्ठजनाचारानुवर्तिनः - तावे स्वतन्त्रिसि तिळिदुकॊळ्ळुवशक्ति यिल्लदुदरिन्द श्रेष्ठराद जनगळ आचारानुगुणवागि नडॆयुववरु, करॆयो गादु तं-कर्मयोगवन्नु अनुष्ठिसदॆ बिट्टु बन्द, एनं-ई ज्ञानयोगियन्नु, दृष्टा. - नोडि, प्रचलितमनसो - चलिसिद मनस्सुळ्ळवरु ऎन्दरॆ तावू कर योगवन्नु त्यजिसि ज्ञानयोगवन्नवलम्बिसबहुदॆम्ब व्यत्यस्त बुद्धियुळ्ळवरु, भवेयुः - आगबहुदु. आदुदरिन्द ज्ञानयोगियु एनन्नु माडतक्कद्दॆन्दरॆ तिळिसुत्तारॆ; अतः - आकारणद दॆशॆयिन्द, श्रेष्ठः - ज्ञानयोगक्कू सामर्थ्य विरुव प्रसिद्धनु, स्वयमपि-तानू कूड, इदरिन्द तानु ज्ञानयोगार्हनॆम्ब हॆम्मॆयन्नु बिट्टु ऎम्ब भाववु, करॆयोगे तिर्ष्क-कर्मयोगदल्ले इरुवव नागि, आत्मयाथात्म्यज्ञानेन - तनगिरुव आत्मस्वरूपद निश्चयज्ञानदिन्द, व्यदे तसभा ऐ निरूप " न गुरु र्क मारोप, कानुषन आत्मनः - तन्न आत्माविन, ऽकर्तृत्वम् अनुसन्दधानः - अकर्तृत्ववन्नु अनु सन्धानमाडि नवनागि, कर्मयोग एव आत्मावलोकने - आत्मसाक्षात्कार विष यदल्लि, निरपेक्षसाधनम् इति - इवु यावुदरपेक्षॆ इल्लदॆ साधनवॆम्बदागि, दर्शयित्वा - तोरिसि, तान कृविद - आ आत्मजा नविल्लदवरन्नु, जोषयेद् इत्य् अर्थः - कर्मयोगवन्ने प्रीतिसुवहागॆ माडतक्कद्दु ऎम्ब तात्पर्यवु. ई श्लोकदिन्दलू हिन्दिन श्लोकगळिन्दलू तोरिबरुव ऒट्ट तात्पर्यवन्नु ई वाक्यदिन्द व क्षगॊळिसिदरु. श्रेष्ठनाद ज्ञानाधिकारिय कूड कर्मयोगदल्लि इद्दुकॊण्डु ऎन्दरॆ फलकर्तृत्वगळ सङ्गविल्लदॆ स्ववर्णोचित कर्मगळन्नॆस गुत्ता, कर्मयोगवे आत्मावलोकनक्कॆ निरपेक्षसाधनवॆन्दु इतर अल्पज्ञरिगॆ प्रकटिसुववनागि, अवरिगॆ कर्मयोगदल्ले प्रीतियन्नुण्टुमाडतक्कद्दॆम्बुदु मुख्याभिप्रायवु, आदुदरिन्दले ज्ञानयोगक्किन्तलू कर्मयोगवे श्रेष्ठ वॆम्बुदु हिन्दॆये “करज्यायोह्य करण” ऎन्दु ८नॆय श्लोकदल्लि हेळल्प ट्टितु.
@@ -174,6 +189,11 @@ Thus he should demonstrate that Karma Yoga by itself is an autonomous means for 
 <details><summary>वेङ्कटनाथः</summary>
 
 **न विचालयेद्** इत्य् एतत् पूर्वोक्त-जोषण-शेषम् इति दर्शयति -- **अत** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऴिन्दवऩै अऱियादवऩॆऩ्ऩलामो ऎऩ्ऩिल् - अऱिन्ददाल् ताऩ् अवर्गळै ऎऩ्बदु। वेऱेऩ्ऱऱिन्दालुम् आत्म तत्तुवत्तै नऩ्गु उणरविल्लै।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
@@ -337,6 +357,11 @@ The agency of the self is not produced by the inherent nature of the self, but b
 [[प्रथमस्य इदम्पत्यार्थमाह|प्रथमस्येदम्-पदार्थम् आह]] — वक्ष्यमाणम् इति ।  
 द्वितीयम् इदम्-पदं [[कर्तृत्चपदेन|कर्तृत्व-पदेन]] समस्तं सत् पुण्य-पाप-परम् इत्याह — इदं कर्तृत्वम् इति ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎय् पaai Ar ऎऩ्ऱऱिन्दाऩ। 3 (FAIR ऎऩ अऱियविल्लै।
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>

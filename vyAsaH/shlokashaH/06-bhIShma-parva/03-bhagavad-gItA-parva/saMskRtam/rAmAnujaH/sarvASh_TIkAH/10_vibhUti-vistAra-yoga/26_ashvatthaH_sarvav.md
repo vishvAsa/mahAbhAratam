@@ -20,6 +20,11 @@ title = "26 अश्वत्थः सर्ववृक्षाणाम्"
 पारिजातादीनाम् अप्य् अश्वत्थवत् पूज्यत्वं नास्तीति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+योगत्तिल् सित्ति पॆऱ्ऱवर्गळ् अणिमा, मगिमा ऎऩ्ऱाऱ् पोले सिल सित्ति पॆऱलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्ववृक्षाणाम् Among all trees अहं अश्वत्थः I am the Ashvattha tree. देवर्षीणां Among all devarshis च नारदः I am Narada. गन्धर्वाणां चित्ररथः Among Gandharvas I am Chitraratha. सिद्धानां कपिलो मुनिः
@@ -50,6 +55,11 @@ Of celestial seers I am Narada.
 <details><summary>वेङ्कटनाथः</summary>
 
 देवा मन्त्र-दर्शिनो देवर्षयः; देवर्षिषु नारदस्य बहु-प्रकारो ऽतिशयो बहुषु प्रदेशेषु महाभारते एव प्रपञ्चितः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उलग वस्तुक्कळिल् मुऩ् पिऩ् उळ्ळ सिलवऱ्ऱै युमऱियलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -84,6 +94,11 @@ Among trees, I am the Ashvatha which is worthy of worship. Among Devarshis I am 
 <details><summary>वेङ्कटनाथः</summary>
 
 चित्ररथो गन्धर्व-राजः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कबिलर् मूलगारणमाऩ प्रक्रुदि महदहङ्गारादि तत्तुवङ्गळैयुम् जीव तत्तुवङ्गळैयुम् ऒरुवाऱु योगत्तिऱ् कण्डदु सिऱप्पागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -127,6 +142,11 @@ I am Naarada among devarashis (celestial sages).
 
 इति चाहुः।  
 अयम् अपि परशु-रामादिवत्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदु ऎऩदु अबिमाऩत्तिऩालायिऱ्ऱु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

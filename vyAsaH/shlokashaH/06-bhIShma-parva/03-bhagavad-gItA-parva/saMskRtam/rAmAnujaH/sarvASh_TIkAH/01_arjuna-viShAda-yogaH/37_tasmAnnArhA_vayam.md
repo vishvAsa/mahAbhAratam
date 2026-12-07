@@ -48,3 +48,8 @@ Hence 'tis not meet for us to despatch the party of Dhṛitarāshtra along with 
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आततायिनमायान्तं हन्यादेवाविचारयन् ॥ आत्तायिगळैक् कॊल्वदुगुन्दमागादु नातवानिको दोषः हन्छ र्भवति कधन ॥
+</details>

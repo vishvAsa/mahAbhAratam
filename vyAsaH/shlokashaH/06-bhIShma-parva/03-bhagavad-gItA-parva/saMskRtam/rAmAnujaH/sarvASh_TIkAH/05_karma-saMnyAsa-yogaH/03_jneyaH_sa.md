@@ -46,6 +46,11 @@ title = "03 ज्ञेयः स"
 **तत एव द्वन्द्व-सहश् चेति** राग-द्वेषवतो द्वन्द्व-तितिक्षा न शक्येति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मावै अऩुष्टिक्किऱवऩुक्कु इष्टत्तै वेण्ड प्रसक्ति युण्डु। अदऱ्कु विरोदम् सॆय्बवरागच् चिलरै निऩैत्तु त्वेषिक्क वुम् प्रसक्तियुण्डु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कुत इत्य इत्यत्राह - ज्ञेयः स नित्यस᳗यासी नित्यस᳗यासी नित्यस᳗यासी यो न द्वेष्टि न काङ्क्षति ।  
@@ -121,6 +126,11 @@ Such a one therefore is freed from bondage because of his being firmly devoted t
 <details><summary>आदिदेवानन्दः</summary>
 
 The independence of Jnana Yoga and Karma Yoga from each other as means for attainment of the self is now declared.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्द निलैमैयिल् त्वन्द्वमऱ्ऱिरुन्दाल् उण्मैनिलै पॆऱ्ऱवऩागिऱाऩ्। पलऩ्
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

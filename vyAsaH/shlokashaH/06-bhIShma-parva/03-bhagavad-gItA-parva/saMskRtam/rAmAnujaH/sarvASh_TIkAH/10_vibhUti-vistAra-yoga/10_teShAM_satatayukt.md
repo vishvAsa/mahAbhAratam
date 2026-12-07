@@ -65,6 +65,11 @@ To those 'ceaselessly united with Me,' namely, those who desire ceaseless union 
 **माम् उपयान्तीत्य्** अत्रापरामृष्ट-पद-पदार्थैर् मूढैर् ऐक्यापत्तिर् व्याख्याता।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+4 ऎऩ्ऱ सॊल्ले अऩ्बुडऩ् तियाऩत्तैक् कूऱुम्। : ऎऩ्बरे, आगैयाल् रङ्गा ऎऩ्बदु अङ्गे सेर्वदु वीण्। ऎऩ्बदुडऩ् सेर्क्क।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सततयुक्तानाम् – Though the word युक्तानाम् means having attained already, it is not to be taken that way in this context as such सततयोग is still not attained by the devotee. सतत is not to be used along with Bhajana Yoga here. And सतत cannot be taken to mean ‘daily’ also here. सतत भजने is not what is prayed here but सतत प्राप्ति of Bhagavan. And that is desired by such devotees. Considering all these, bhashya is सततयोगम् आशंसमानानाम् – those desiring eternal communion.

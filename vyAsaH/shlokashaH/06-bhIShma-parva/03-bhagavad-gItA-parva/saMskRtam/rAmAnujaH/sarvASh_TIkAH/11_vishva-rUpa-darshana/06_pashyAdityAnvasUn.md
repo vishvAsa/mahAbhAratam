@@ -19,6 +19,13 @@ Behold in My single form (i.e., the many forms in the one form revealed to Arjun
 **पश्यादित्यान्** इत्यादिना प्रधान-देवास् त्रयस्त्रिंशत् प्रथमं निर्दिश्यन्त इत्य् अभिप्रायेण **द्वादशे**त्यादि-सङ्ख्या-विशेष-प्रदर्शनम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎवऱ्ऱिऱ्कु इवऩ् ईच्वरऩो, अवऱ्ऱै यॆल्लाम् कण्डाल् ताऩे, अवऱ्ऱिऩ् ईच्वरऩॆऩ्ऱु सम्बन्दम् अऱियक् कूडुम्। अदऱ्काग अवऱ्ऱैयुम् काण् ऎऩ्गिऱार् -
+
+आदित्या तिगळिल् सिलरै नी कण्डिरुक्कलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, आदित्यान् See the Adityas, वसून् the Vasus, रुद्रान् the Rudras, अश्विनौ Ashwini devatas, तथा and मरुतः the Maruts अदृष्टपूर्वाणि and any form not seen before आश्च र्याणि बहूनि and many wonders पश्य behold them. मम एकस्मिन् रूपे पश्य आदित्यान् द्वादश, वसून् अष्टौ, रुद्रान् एकादश, अश्विनौ देवौ, मरुतः च एकोनपञ्चाशतम् ।
@@ -54,6 +61,11 @@ This is just illustrative.
 <details><summary>वेङ्कटनाथः</summary>
 
 वक्ष्यमाणानुसारेण दृष्ट-मात्राश्रयत्व-व्युदासायाह -- **प्रदर्शनार्थम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आऩालुम् ऎल्लोरै युम् ऎऩक्कु अदीऩमाऩ निलैमैयिल् काण्बदु इप्पोदेयागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -98,6 +110,11 @@ Behold all those things directly perceived in this world and those described in 
 
 प्रतिपन्नानाम् इति ।  
 अदृष्ट-पूर्व-पदेन अप्रतिपन्नानां [[कण्ठोक्कत्वादिति|कण्ठोक्तत्वाद् इति]] भावः ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अत्तुडऩ् वॆगु वियप्पाऩ वस्तुक्कळ् इदऱ्कु मुऩ् ऎऩ्ऱुम् काणादवैयुम् काणलागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

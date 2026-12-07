@@ -160,6 +160,11 @@ If the Vedas had not explained to these persons the means for the attainment of 
 **अत** इति -- उक्त-प्रकारेण काम्योपदेशस्य हिततमत्वाद् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(वैत्य सास्त्रम् अवरवर् उडलुक्कुम् वियादिक्कुम् तगुन्दबडि मरुन्दुगळै विळक्कुवदु पोल्) उलगिल् प्रजैगळ् सत्तुवम् रजस्सु तमस्सु ऎऩ्ऱ कुणङ्गळिल् ऒव्वॊऩ्ऱुमेलिट्टवरा यिरुप्पदाल् ऎल्लोरुक्कुम् पॊदुवाऩ वेदम् मोक्षत्तै मट्टुम् उबदेसिक्कादु। अर्त्तगामङ्गळिल् इऴिन्दवर्गळ् कॊलै मुदलाऩ वऴिगळिलिऱङ्गिक् कॆडलागादॆऩ्ऱु अवर्गळुक्कुम् सिल वऴिगळैक् काट्टि वेदत्तिल् नम्बिक्कैयै उण्डु पण्णुम् अदु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 - Here the meaning of
@@ -278,6 +283,11 @@ Be free from the pairs of opposites; be free from all the characteristics of wor
 सत्त्व-सम्बन्ध-मात्रस्य सर्व-क्षेत्रज्ञ-साधारणत्वान् **नित्य-प्रवृद्धेत्य्** उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सिऱिदुम् पिळ्ळैक्कु इष्टमाग नडक्काद पोदु तायैप् पिळ्ळैयुम् तायाग निऩैप्पाऩा।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Now the अधिकारिभेद is being made clear with a निदर्शन - न च वेदोदितं सर्वं सर्वस्य उपादेयम् – The धर्मs which are found in the Vedas are all meant for specific वर्ण, आश्रम, प्रवर, चरण etc. – for specific adhikAri specific karmas are told. This is well established in the Vedas.
@@ -372,6 +382,11 @@ If you conduct yourself in this way, the preponderance of Rajas and Tamas will b
 न जीवन-विषयकः, किं तु [[उज्जोष मविषयकः|??-विषयकः]] ।  
 [[म कदाचितः|न कदाचित्-कः]], किं तु प्रकर्षेण वर्तमान इति [[अर्थज्ञयं|अर्थ-त्रयं]] पद्य-गम्यम् ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नी उऩक्कु ऎदु तगुमॆऩ्बदै कवऩित्तु सत्तुवगुणम् सॆऴिक्कवुम् रजस्सुम् तमस्सुम् कॆडवुम् ऎदु वेण्डुमो अदऩैक् कैप्पऱ्ऱु। मऱ्ऱ योगक्षेमङ्गळिले मऩम् सॆलुत्तादे।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

@@ -19,6 +19,13 @@ I behold Your infinite form on all sides with many arms, stomachs, mouths and ey
 **सर्वतः पश्यामि** इत्य् अन्वयस् तु दिव्य-चक्षुर्-लाभानुगुणत्वाद् युक्तः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्दत् तिरुमेऩि ऎङ्गुत् तॊडङ्गि ऎङ्गे मुडिगिऩ्ऱदु,ऎदु नडुबागमॆऩ्बदै अऱियगिल्लेऩ् ऎऩ्गिऱाऩ्।
+
+कीऴुम् मेलुम् कण् वैत्तुक् काणक् काण मेऩ्मेले तिरुमेऩि पोय्क् कॊण्डिरुप्पदाल् अडि मुडिवु अऱियवियलामैयाल् इडै 9तु ऎऩ्ऱुम् अऱियमाट्टिलेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनेक बाहूदरवक्त्रनेत्रम् Having many arms, stomachs, mouths and eyes, अनन्तरूपं having infinite forms त्वां सर्वतः पश्यामि such form of your I dehold all around. विश्वेश्वर O Ruler of the World, विश्वरूप One who has the entire world as body, नान्तं पश्यामि I see no end to your form पुनः तव आदिं न and do not see the beginning of your form मध्यं न and do not see the middle too. अनेकबाहूदरवक्त्रनेत्रम् अनन्तरूपं त्वां सर्वतः पश्यामि; विश्वेश्वर - विश्वस्य नियन्तः; विश्वरूप – विश्वशरीर, यतः त्वम् अनन्तः, अतः तव न अन्तं न मध्यं, न पुनः तव आदिं च पश्यामि ।
@@ -64,6 +71,11 @@ O Lord of the universe, namely, the controller of the universe, O Universal Form
 व्याप्य-नियन्ता हि शरीरी।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(रूबम् अऩन्दम् ऎल्लैयऱ्ऱदॆऩ्ऱ ताल् आदिमत्यान्दङ्गळैक् काणविल्लै यॆऩ्बदऱ्कु अवैयिल्लै यॆऩ्बदे पॊरुळाम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 हे विश्वेश्वर ऎन्दरॆ विश्वस्य नियन्तः- विश्वक्कॆल्ला नियामकने!
@@ -107,6 +119,11 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 
 द्वादश-श्लोक-प्रभृति षोडश-[[इलो मागपर्यन्तः|श्लोक-भाग-पर्यन्तः]] तात्पर्य-चन्द्रिका-भागो नष्ट इति भाव्यम् ।  
 [[तावव्याख्यानासम्भवात्|तद्-अव्याख्यानासम्भवात्]] ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(इन्द विच्वरूबम् ऎण्णऱ्ऱ अवदाररूबङ् गळै युट्कॊण्डदालुम् अनन्द रूबमागलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

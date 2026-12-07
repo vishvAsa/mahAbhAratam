@@ -25,6 +25,11 @@ Thus, eipped with a mind which is firmly set in Yoga, called Sannyasa, consideri
 **लौकिकम्** इत्यादि स्वभावार्थ-प्राप्तयोः सामान्य-रूपम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द त्याग पुत्तिक्कुप् पलऩै अरुळिच् चॆय्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं This way सन्यासयोगयुक्तात्मा having a mind associated with the yoga of offering doership, enjoyership etc to ME शुभाशुभफलैः कर्मबन्धनैः मोक्ष्यसे will be released from the bondage of karmas having auspicious and inauspicious results विमुक्तः Having got rid of that माम् उपैष्यसि you will attain ME.

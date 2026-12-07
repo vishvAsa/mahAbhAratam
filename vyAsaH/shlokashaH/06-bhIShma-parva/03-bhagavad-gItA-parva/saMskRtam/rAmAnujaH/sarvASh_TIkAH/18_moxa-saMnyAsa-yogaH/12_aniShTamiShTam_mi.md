@@ -31,6 +31,11 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 [[शक्यमरविन्द्रसुरभिरितियत्|शक्यम् अरविन्द-सुरभिर् इतिवत्]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+केळ्वि - कर्मावैच् चॆय्वदु कर्माविऩ् पलऩैविडुवदु ऎऩ इरण्डुम् सेरा। वयलिल् विदै विदैत्ताल् मुळैक्कामलिरुक्कुमो। आहारम् उण्डाल् वयिऱु निऱैयामलिरुक्कुमो। अदुबोल् कर्मा वैच् चॆय्दाल् अदऩ् पलऩ् वन्दे तीरुम्। आऩाल् काम्य कर्मावुक्कु ताऩे पलऩ्, नित्य नैमित्तिगङ्ळुक्कुप् पलऩ् एदु ऎऩ्गिऱीरो, अदु सरियल्ल ; अवऱ्ऱिऱ्कुम् पलऩ् उण्डु। विष्णु पुराणादिगळिल् अन्दन्द वर्णाच्रम तर्मत्तै ऒऴुङ्गाग नडत्तुगिऱवऩुक्कु मेलुल किल् नाळ्मुगऩ्लोगम् तक्षादिप्राजाबदिगळिऩ् लोगम् ऎऩ्ऱ वाऱाग लोगप्राप्ति उण्डॆऩ्ऩप्पट्टदे आगैयाल् मोक्षम् विरुम्बि वेऱु पलऩ् वेण्डादवर् कर्मावै विडुवदे तगुम् ऎऩ्ऱवाऱु.. इदऱ्कु विडैयाग मेले अरुळिच्चॆय्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.12 18.12
@@ -91,6 +96,11 @@ The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mi
 अन्यथा तस्मिन्न् एव शरीरे त्यागिनाम् अपि त्रिविधस्यापि फलस्यारम्भानुमति-प्रसङ्गात्  
 "**न तु सन्न्यासिनां क्वचित्**" इति व्यतिरेकोक्त्या तस्यापि बाधाच् चेत्य् अभिप्रायेणाऽऽह -- **कर्मानुष्ठानोत्तर-कालम्** इति।  
 अत्राप्य् अनिष्ट-फलानन्वयः पूर्वोक्त-रीत्या प्रामादिक-कर्म-विषयो मन्तव्यः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विदै विदैप्पदुम् वैदिग कर्मावैच् चॆय्वदुम् ऒऩ्ऱागादु। इन्द विदैयिऩिऩ्ऱु इन्द मुळैदाऩ् वरुमॆऩ्बदु उलगिल् कण्ड विषयम्। अदु ताऩे वरक्कूडियदु। कर्माविऩिऩ्ऱु पलऩ् ऎऩ्बदु अव्वाऱिल्लै। अक् कर्माविऩाल् तेवदै आरादिक्कप्पड, अन्द तेवदै अदऱ्कु उवन्दु पलऩ् अळिक्कुम्। अरसरिडत्तिल् प्रजैगळ् एदो केट्पदॆऩ्ऱाल्, ऎऩ्ऩ वेण्डुमो अदैक् कुऱित्तु अवऩि टम् विण्णप्पम् सॆय्वदुबोल् पलऩैक् कोरिये सॆय्य वेण्डुम्। इप्पडि पलऩ् विरुम्बादवर्, अदै वेण्डामले पगवाऩ् उवन् दाऱ् पोदुमॆऩ्ऱे सॆय्यलामॆऩ्ऱुम् सास्त्रम् ओदुगिऱदु। अदु ताऩ् सात्विगत्यागत्तुडऩ् सॆय्वदॆऩ्बदु। अदऱ्कुप् पलऩ् मोक्षमॆऩ्ऱु मुमुक्षक्कळ् विषयत्तिल् कूऱप् पॆऱ्ऱदु। आग इवऩ् वेण्डाद पलऩै ऎन्द कर्मावुम् अळिक्कादागैयाल् इवऩुक्कु संसार पन्दम् कर्मावैच् चॆय्वदाल् वरुमॆऩ्ऱु निऩैक्क वेण्डा। आऩाल् अनिष्ट पलऩ् वारादॆऩ्गिऱारे।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -171,6 +181,11 @@ Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory th
 अव्यवहित-साधन-विवक्षया तु "**नान्यः पन्थाः**" \[श्वेता.3।8, 6।15, ना.प.9।1, त्रि.म.ना.4।3, महाना.3, चित्त्यु.12।7\] इत्यादिभिर् निषेध इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेण्डा ऎऩ्ऱु सास्तिरम् ओदियदैयुम् सॆय्यलामो ऎऩ्ऩिल्, निषित्तमाम् कार्यत् तै ऎदऱ्कागच् चॆय्गिऱाऩ्?
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एतद् उक्तं भवति – this is Bhashyakarar’s way of summarizing what was told so far in this sloka. This is also used when something told is going to be explained in detail. Here it is summarizing.
@@ -242,6 +257,11 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 उपक्रमते, निगमन-च्छाययेति पद-द्वयेन "तद् एवम्" इति वाक्यस्य [[उत्तरभाप्यारम्भरूपत्वं|उत्तर-भाष्यारम्भ-रूपत्वं]] [[पूर्वमाप्यनिगमनत्वञ्च|पूर्व-भाष्य-निगमनत्वं च]] युक्तम् इति [[वाप्यते|ज्ञाप्यते]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कळ्ळैक् कुडिप्पदॆऩ्बदु अन्द समयत् तिल् उण्डाम् ऒरुविद उणर्च्चियिल् विरुप्पत्तिऩाला, पगवाऩिऩ् उवप्पुक्कागवा, वेण्डामॆऩ्ऱु अवऩ् सॊऩ्ऩदै अवऩदु उवप्पुक्कागच् चॆय्यवागुमो?
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् एवं क्रियमाणेषु एव कर्मसु – such being the case, in respect of karmas only which are being performed, performed, तत् means because svarupa tyaaga is taamasa and एवम् means due to varnaashrama dharmas being unavoidable, ble,
@@ -271,6 +291,11 @@ Giving up sense of agency (karthruthva)etc., in the acts actually performed is s
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विदिक्कप्पट्ट कर्माक्कळै ताऩे उवप्पुगागच् चॆय्यलामॆऩ्ऱु सास्त्रम् कूऱुगिऱदु। आगैयाल् कऱ् समयम् नेऱुम् सिऱ्ऱिऩ्बत्तै विरुम्बिये अदैच् चॆय्वाऩॆऩ्ऱ तायिऱ्ऱु। अप्पडि सॆय्गिऱवऩ् सात्विगत्यागम् ऎङ्गे सॆय्वदु। आगैयाल् निषित्त कर्मावै पुत्ति पूर्वमागच् चॆय्य वऴियिल्लै। आऩ पिऩ्बु, अनिष्ट पलऩ् इल्लैयॆऩ्ऱदु प्रामादिगमाग, अदावदु इवऩुक्के तॆरियामल् सिल पाबगर्मा नेर्न्दाल् अदऱ्कु अऩिष्ट माऩ पलऩ् इन्द अदिगारि विषयत्तिल् किडैयादॆऩ्बदैच् चॊल् वदऱ्काग अनिष्टम् ऎऩ्ऱु च्लोगत्तिल् सेर्त्तारॆऩ्ग। (7वदु लोगत्तिल् : रिऩाः ऎऩ्ऱु त्याग सन्नियासङ्गळै ऒऩ्ऱागक् काट्टिऩाऱ्पोल् इङ्गुम् अऩरियर् मॆऩ्ऱु इरण्डुम् ऒऩ्ऱॆऩक् कुऱित्तदु नोक्कुग।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

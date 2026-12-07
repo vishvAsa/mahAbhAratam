@@ -20,6 +20,11 @@ title = "31 आख्याहि मे"
 न हि [[सर्वग्रह|सर्व-ग्रह...]]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+परवु पोर् पुरियच् चेर्न्दवर्गळ् पॆरुम्बालुम् अवऩाल् अऴिगिऩ्ऱ मैयै नेरिऱ् कण्ड अर्जुऩऩ् इदऩ् करुत्तै अऱियमाट्टाद वऩाय् वेण्डिक् केट्किऱाऩ् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 उग्ररूपः भवान् कः Who are you having this most fierce form? मे आख्याहि Tell me. देववर O Lord, who is superior to all Goda, ते नमः अस्तु salutations to you. प्रसीद Be pleased. आद्यं भवन्तं विज्ञातुम् इच्छामि I would like to know you who is the aadipurusha. तव प्रवृत्ति न हि प्रजानामि I am unable to know this act of yours.
@@ -54,6 +59,11 @@ Who are You of this terrible form, what do You intend to do; I wish to know. For
 **न हि प्रजानामि तव प्रवृत्तिम्** इति प्रवृत्ति-प्रश्नाभिप्रायेणाज्ञातांशश् चात्रैव निर्दिश्यत इति तद्-विषय-जिज्ञासयैवायं प्रश्नो युक्त इत्य् अभिप्रायेणाह -- **किं कर्तुं प्रवृत्त** इत्य् उक्तम्।  
 कृष्ण-रूप-प्रच्छन्नागत-दैत्याभिव्यक्त-स्वरूपान्तरादि-शङ्कया ऽयं प्रश्न इति कैश्चिद् उक्तम् एतेन निरस्तम्।  
 तदानीं परिदृश्यमान-विग्रहादि-प्रवृत्ति-मात्र-व्युदासाय **अभिप्रेताम्** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कण्णऩ् तऩदु वेण्डुगोळिऩ्मेल् उलगम् आळुम् तऩ् विच्वरूबत्तैक् काण्बिक्किऱाऩ् ऎऩ्बदु अर्जुऩऩ् मऱन्दुविड विल्लै.H ऎऩ्गिऱ सॊऱ्कळाले अत्तॆळिवु तऩक्कु उळ्ळ तै नऩ्ऱाग अऱिविक्किऱाऩे। इङ्ङऩमिरुक्क नीर् यारॆऩ्ऱु केट्प तॆऩ् ऎऩ्ऩिल्, इदऩै अवऩे मेरिबु ऎऩ्ऱु विरित्तुरैक्किऱाऩागैयाल् ऎळिदिल् तॆळियलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -108,6 +118,11 @@ Salutations to You, O Supreme God! Salutations to You, Lord of everything! Say w
 एतद् एव हि पश्चात् "तद् एव मे दर्शय रूपम्" \[11।45\] इत्यादौ प्रपञ्चयिष्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नीर् यार् ऎऩ्ऱाल् नीर् ऎऩ्ऩ नोक्कुडऩ् इव्वाऱु सॆय्गिऱीरो, अदै अऱियगिल्लेऩ् ऎऩ्ऱदाम्। नीर् ऎऩ्ऩैप् पोरिल् इऴिविप्पदऱ्काग हिदोबदेसम् सॆय्य मुऩ् वन्दवर्। अन्नोक्कै इप्पोदु कै विट्टीरा, अल्लदु अत्तुडऩे इरुक्किऱीरा ऎऩ्ऱु अऱियमाट्टिऱ्ऱिलेऩे। ऎऩ्ऩैक् कॊण्डु सॆय्य वेण्डियदॆल्लाम् इप्पोदे पूर्त्तियाय् वीट्ट ते। इप्पडि नीरे मुयऩ्ऱदु एऩ् ऎऩ्बदै अऱिय मुडियविल्लै। नाऩ् विदेयऩल्लऩ् ऎऩ निऩैक्क वेण्डा। प्रसीद, अरुळ वेणुमॆऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं कर्तुम् अनेन अभिप्रायेण इदं संहर्तृरूपम् आविष्कृतम् इति उक्त्वा प्रसन्नरूपश्च भव – Telling me that - in order to carry out this action, with this intention, this form of destruction was man to carry out this action, with this intention, this form of destruction was manifested, please reveal ifested, please reveal youself in a pleasing form also.
@@ -142,6 +157,11 @@ Who are You having this awesome form and what is Your mission? I wish to know Yo
 <details><summary>आदिदेवानन्दः</summary>
 
 The Lord, the charioteer of Arjuna, being estioned, 'What is Your intention in assuming a terrible form when revealing Your cosmic sovereignty out of overflowing love for Your proteges;' - He spoke to the following effect: The manifestation of a terrible form by Me is to point out that I Myself am operative for the annihilation of the entire world of kings headed by the sons of Dhrtarastra, without any effort on your (Arjuna's) part. Reminding Arjuna of this, is to goad him to fight:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आद्य देववरोऽयमिति स्वनिर्णय संवोधनादिना सम्यगाविष्करोति । श्रीकृष्ण एव सर्वेश्वरः । स्वप्रार्थनया स्वं विश्वरूपमेवं दर्शयतीति सम्यक् जानान एवायं यत् को भवानिति पृच्छति तस्य कोऽर्थ इति नास्माभिः परिश्रम्य ज्ञातव्यम्, यत स एव विवृणोति, 'न हि प्रजानामि तव प्रवृत्तिम्' इति । अस्य चायमाशयः- :- निखिलमपि शत्रुसैन्यं मन्मुखेन नाशयितुमुद्यम्य तत्र मां निर्भय- संशयं प्रेरयितुमेवैतावदुपदेशं विदधता भवता, तदर्थप्रवृत्तिमत्येव मयि विश्वरूपदिदृक्षया किञ्चित् प्राथितवति सति, तत् प्रदर्शयतैव यदिदं सर्वशत्रुहननं स्वयमेव, मन्निरपेक्षमेव च क्रियते, तत्र कारणं न जाने । अहमविधेय इति न मन्तव्यम् ; प्रसीद । अतो यादृगभिप्रायस्सन् एवं अग, सरिया
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

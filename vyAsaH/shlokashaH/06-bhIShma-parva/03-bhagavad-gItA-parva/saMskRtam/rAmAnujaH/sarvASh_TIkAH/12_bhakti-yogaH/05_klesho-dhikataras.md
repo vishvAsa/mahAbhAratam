@@ -106,6 +106,13 @@ The path of the unmanifest is a psychosis of the mind with the unmanifest as its
 **अव्यक्त-विषया मनो-वृत्तिः** सर्वेन्द्रियोपरति-रूपा।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्यक्ता हि गतिर्दुःखं देहवद्भिवाप्यते ॥ ५ ..
+
+अनादि कालमाग तेहमे आत्मा ऎऩ्ऱ तुर्वासऩै एऱियिरुप्प तोडु इप्पोदुम् तेहत्तुडऩे इरुन्दु अदे प्रान्दियिल् उलग यात्रैयिल् इऴिन्दिरुप्पवरे यावरुम्। आगैयाल् तेहत्तै विड वेऱाऩ आत्म स्वरूबत्तै योगत्तिल् सिन्दित्तुप् पॆऱुवदिल् मिक्क पिरयासैये। ईच्वरऩ् वेऱु ऎऩ्ऱ ऎण्णमे ऎल्लोरुक्कुम् इरुप्पदालुम्, ऎऩदु आत्म स्वरूबम् अव्यक्तमाऩालुम्, अदु पोल् ज्ञाऩाऩन्दमाऩ ऎऩदु तिव्यमङ्गळविक्रहम् पॆरुम् पालुम् काणप्पडुवदालुम्, अदऩ् मूलम् ऎऩदु कल्याण कुणङ् गळुम् अऩुबविक्कप्पडुवदालुम् ऎऩ्ऩै इदर विलक्षणमाग अऱि वदिल् इडैयूऱु विसेषमाग इल्लै।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Those who follow the path of Akshara (the Imperishable) and meditate on the pratyagaatma, the individual self which is 'anirdeshya' - being different from the body and cannot be described by terms like deva nor can be seen by sense organs like eyes and 'cannot be conceived in terms of bodies such as those of gods. It is common to all beings and is immovable (therefore it is 'dhruvam'), eternal. By virtue of their knowledge punctuated' by 'sameness of the nature of selves' look upon all beings as 'equal'.
@@ -125,6 +132,13 @@ It is accomplished with difficulty by embodied beings, who have misconceived the
 <details><summary>वेङ्कटनाथः</summary>
 
 ननु देहवत्त्वं सनकादीनाम् अपि सम्भवतीत्याशङ्क्य **देहात्माभिमान-युक्तैर्** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आगैयिऩाल् पिरयासै कुऱै वॆऩ्बदुम् ऒरु वासियागुम्।
+
+जीववत् परमात्मस्वरूपस्याव्यक्तत्वं न भवति । तत्त्र देहात्माभिमानदुर्वासनावत् इह देहैक्य- जीवैक्यादिदुर्वासनाया अभावात् । विलक्षणत्ववासनाया एव लोकव्यापित्वात् । मदीयदिव्य- मङ्गलविग्रहस्य ममेव ज्ञानानन्दरूपत्वस्याविशिष्टतया देहध्यानमूलं मद्ग्रहणस्य सुकरत्वाच्च ।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
@@ -155,6 +169,11 @@ However later He will say that the Supreme Brahman is 'distinct' from the self f
 <details><summary>आदिदेवानन्दः</summary>
 
 The superiority of those who adore the Supreme Being is now stated clearly:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विशिष्य विभवरूपे दृश्यमाने तन्मूलमेव मदीय ज्ञानशक्तिकारुण्यवात्सल्यादिसर्वगुणानुभवस्यापि स्वरसभावितया भक्तयतिशयेन च मत्स्वरूपोपासनस्य सुकरत्वमिति भगवतो भावः ।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

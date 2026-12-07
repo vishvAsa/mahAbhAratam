@@ -22,3 +22,8 @@ Karma-yoga with all its constituents has so far been expounded. The rules for th
 
 Having taught the various aspects of Karma Yoga, the Lord now explains the requirements for its practice concentration comprising "The vision of the self', attainable by both Jnaana Yoga and Karma Yoga, having already shown that 'Karma Yoga by itself forms a means for realisation of the self'. The Lord reconfirms the status of Karma Yoga as an independent means, together with jnaana playing its part, for 'the vision of the self.
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः) - अवतारिका</summary>
+
+ञानागारमाऩ कर्मयोगम् सॊल्लप् पॆऱ्ऱदु। इदऩिऩ्ऱे तलैयाऩ योगम् सित्तिक्कुम् ऎऩ्ऱऱिविप्पदऱ्काग कर्मयोगिक्कु अन्द योगम् सॆय्यवागुम् तगुदियै ऒऩ्बदु च्लोगङ्गळाले विळक्कुगिऱार्। (पिऱगु अन्द योगत्तै विदिक्कप् पोगिऱार्)- वुगळ् - पगवाऩ् सॊऩ्ऩार्-
+</details>

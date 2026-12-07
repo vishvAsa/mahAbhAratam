@@ -38,6 +38,11 @@ title = "24 उत्सीदेयुरिमे लोका"
 **मदाचारेत्यादि**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पोरिलिऴिय नेर्न्द पोदु विडामऱ् सॆय्वदे क्षत्रिय तर्मम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 Yet for the 23 For, if at any time, I do not keep Myself engaged in work without andiffrence, men will follow My path, O son of Prtha (Arjuna), in every respect 24 These men will go to run if I do not do work be the maker of confusion and shall destroy these people I shall (then) If 1, the Lord of all, whose will is (unfailingly) true, and whose sport is the creation, sustentation and dissolution of the universe camed out by My will, even though I am born at My pleasure as a mortal man to help the world,134 -1f 1, having descended among men in the house of Vasudeva who is the foremost among wise men, do not keep Myself engaged without indifference at all times in work appropinate to that family then, the wise men who do not know everything (in the sastras) will follow this path of Mine who am the son of Vasudeva the foremost among the wise men thinking that m every way this lone 1s the righteous course And they will attam hell, not having won the self through failure to perform what ought to be done and also through the sin arising from (such) non-performance of duty If I do not do the work appropriate to (My) famuly, in that way alone all the wise men, determining their duties by depending on My practice, will go to run simply from not domg (their duties) That 18, they will become lost And I shall become the maker of confusion to all wise men by failure to protect the code of conduct prescribed in the sastras For this very reason I shall be destroying all these people 135 Even so, if you, being Arjuna, the son of Pandu, the younger brother of Yudhisthira and the leader of the wise claim the privilege of following jana-yoga, then wise aspirants for molşa, who do not know everything and follow your practice, not knowing their own qualifications and not exerting themselves, according to their fitness, to practise devotion to karma, will be ruined Therefore, work alone should be done by one who is worthy of being distinguished as
@@ -86,6 +91,11 @@ Thus I would be bringing about chaos among all virtuous men on account of My fai
 स च ब्राह्मणादि-धर्मस्य युद्ध-निवृत्त्य्-आदेः क्षत्रियादिभिर् अनुष्ठानम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वाऩ् अदै विट्टाल्, अन्दणरैप् पोले क्षत्रियऩुक्कुम् पोरै विडुवदु तर्ममॆऩ्ऱु पिऱर् निऩैप्पर्।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Thus due to My failure to conduct Myself as ordained in scriptures, will result in chaos amongst all virtuous men who will be ruined by Me.
@@ -126,6 +136,11 @@ Therefore I would be destroying all these people.
 इत्य् अभिप्रायेणाह **अर्जुनः सन्न्** इति। 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् ऒरु वर्णत्तिऩ् तर्मम् मऱु वर्णत्तिऱ्कुमागि सङ्गरमाम्, (नी मुऩ्ऩे äकळि acक ऎऩ्ऱॆल्लाम् सॊऩ्ऩाये।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Similarly if you Arjuna, a son of Paandu and a brother of the most virtuous Yudhishtira claim fit enough to follow Jnaana Yoga, (fail to do your duty) then the virtuous aspirants not understanding their competence would, to follow your way, give up the practice of Karma Yoga and will be lost.
@@ -156,6 +171,11 @@ Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the for
 तद् अनधिकारिणां तत्रानुप्रवेशेनोभय-भ्रष्टता स्याद् इति भावः।+++(5)+++
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+लोगसङ्ग्रहमिल्लाविडिल् अव्वाऱागु मॆऩ्बदै इप्पोदु निऩैत्तुप् पार्।) आग जऩङ्गळुक्कुक् केडु कूडादॆऩ्ऱे नाऩ् सॆय्दु वरुगिऱेऩ्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 **Notes:**  
@@ -179,6 +199,11 @@ Therefore work should be done by one who is recognised as learned and worthy.
 <details><summary>वेङ्कटनाथः</summary>
 
 "लोकसङग्रहं" 3।20 इत्यादिनोक्तम् उपसंहरति अत इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नीयो अदऱ्कागवुम् उऩक् कागवुम् तर्मत्तैच् चॆय्य वेण्डुम्।
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

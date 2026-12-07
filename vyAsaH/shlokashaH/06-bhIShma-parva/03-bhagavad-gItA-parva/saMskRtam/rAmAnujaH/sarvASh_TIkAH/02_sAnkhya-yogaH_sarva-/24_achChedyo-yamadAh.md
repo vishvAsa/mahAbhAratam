@@ -44,3 +44,8 @@ Weapons have no power to cut (or inflict wounds on), nor fire power to consume, 
 
 [[२३-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आयुदम् मुदलाऩवऱ्ऱिऱ्कु इदऩै अऴिक्कवल्लमैयिल्लै। एऩॆऩिल्
+</details>

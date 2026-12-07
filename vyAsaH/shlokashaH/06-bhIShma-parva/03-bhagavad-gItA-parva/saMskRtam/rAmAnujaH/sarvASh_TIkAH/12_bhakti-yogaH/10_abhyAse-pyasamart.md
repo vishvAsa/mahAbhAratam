@@ -20,6 +20,11 @@ title = "10 अभ्यासेऽप्यसमर्थोऽसि"
 **एवंविधत्वं** निरतिशय-प्रेम-गर्भत्वम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+H ऎऩ्ऩैप् पॆऱ विरुम्बु। त्याऩम् सॆय्गिऩ्ऱवर्गळ् यारायिऩुम्, तियाऩम् ऎदु विषय मागच् चॆय्वार्गळो, अदिल् अडङ्गिय अंसङ्गळैप् पऱ्ऱि विसारित् तुक् कॊण्डे ऎप्पोदुमिरुक्क वेण्डुम्। इदे अप्यास् मॆऩ्ऱुम्, मऩऩमॆऩ्ऱुम्, आलम्बन संसीलऩमॆऩ्ऱुम् सॊल्लप् पडुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अभ्यासेऽपि असमर्थोऽसि If you are incapable of practicing this kind of repeated contemplation also मत्कर्मपरमः भव engage single-mindedly in acts performed for my sake. मदर्थं कर्माणि कुर्वन्नपि सिद्धिम् अवाप्स्यसि you will attain your purpose when engaged in karmas performed only for my satisfaction.
@@ -82,6 +87,11 @@ If you are incapable of practising remembrance in the above manner, then devote 
 श्री-भागवते श्री-कृष्णेन [[उच्च प्रति|उद्धवं प्रति]] (11.27) [[प्रतिमाधाराधनं|प्रतिमाद्य्-आराधनं]] प्रपञ्चितम् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गे मत्कर्म ऎऩ्ऱदु यागादिगळल्ल। अवऱ्ऱै मेले कूऱप् पोगिऱार्। इदु अन्दरङ्ग कैङ्गर्यम्। आलयम् तोट्टम् मुदलाऩ वऱ्ऱै एऱ्पडुत्तल् अर्च्चैयिल् वऴिबाडु मऩोवाक्कायङ्गळाले विस्तारमागच् चॆय्दल् ऎऩ्ऱावाऱाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ एवंविध-स्मृत्यभ्यासे अपि असमर्थः असि, मत्कर्मपरमो भव – If you are incapable of practicing this kind of repeated remembrance, i of repeated remembrance, involve in acts performed to please ME. nvolve in acts performed to please ME.
@@ -130,6 +140,11 @@ Even performing such works which are exceedingly dear to Me, you will, before lo
 तत्-स्मृत्य्-अभ्यासो ऽचिरात् सिध्यतीत्य् अर्थसिद्धम्  
 
 इत्य् अभिप्रायेण अचिराद् इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु पक्तियोगत्तिल् मुदऱ्पडि। इदऩ् मेल् कीऴ्क् कूऱिय अप्यासम्। अदऩ् मेल् उबासऩम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

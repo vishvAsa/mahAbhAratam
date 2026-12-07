@@ -98,6 +98,11 @@ The term 'hi' (for) denotes cause. I, who am to be served by unswerving Bhakti Y
 इति श्रुतिर् अपि दुःख-सहचारि-सुख-निषेध-परेति मन्तव्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्माऩुबव विषयमे कीऴे कूऱप्पट्टदाल् मुदलिल् अदैक् कूऱिऩार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 हि शब्दो हेतौ, - The word हि is in the sense of cause.
@@ -186,6 +191,11 @@ Although the expression 'eternal Dharma' is indicative of the conduct to be obse
 देवतान्तर-त्यागेन [[भगवन्मातोपायकत्वरूपमैकान्त्यं|भगवन्-मात्रोपायकत्व-रूपम् ऐकान्त्यं]] तु चतुर्-विध-भक्त-साधारणम् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऐच्वर्यम् कैवल्यम् मोक्षम् ऎऩ्ऱ मूऩ्ऱु पलऩ्गळुम् ऎऩ् विषयमाऩ पक्तियिऩाले पॆऱप्पड वेण्डियिरुप्पदाल् ऎऩ्ऩिडम् पक्तियुळ्ळवऩुक्कु आत्मनिलै नऩ्गु कैक्कूडुम् ऎऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 शाश्वत धर्म शब्दः - We have to note that here it is indicating प्राप्य and not प्रापक. It is said नारायणः शाश्वतधर्मगोप्ता (भा.मो. 343-5), कृष्णं धर्मं सनातनम्, रामो विग्रहवान् धर्मः etc. And अव्य भिचरितभक्तियोग here includes Prapatti also as a means but as an accessory to
@@ -239,6 +249,11 @@ The purport is this: It has been stated that seeking refuge with the Lord is the
 
 इति श्रीकवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-भगवद्-रामानुज-प्रणीत-श्रीमद्-गीता-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां चतुर्दशोऽध्यायः॥14॥
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मूऩ्ऱु पलऩगळैच् चेर्क्क मूऩ्ऱु काम्। इव्वाऱु प्रक्रुदि कुणङ् गळैप् पऱ्ऱिय विवरम् इव्वत्तियायत्तिल् विरित्तुरैक्कप् पॆऱ्ऱदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

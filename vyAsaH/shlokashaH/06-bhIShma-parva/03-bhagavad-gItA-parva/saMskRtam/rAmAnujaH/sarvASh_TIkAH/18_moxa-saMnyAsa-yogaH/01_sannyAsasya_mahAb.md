@@ -22,6 +22,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 सच्चरित्र-रक्षायाम् "अर्था" इति पदम् अधिकं पठ्यते ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+महाबाहुवाऩ पडियाले ऎक्कार्यमुम् सॆय्य वल्लरे याऩा लुम् इन्दिरियङ्गळै अडक्कियाळ्वदाल् सिऱन्द कार्यङ्गळैच् चॆय्दु कॊण्डुम् अव्वाऱु नडक्काद केसि पोऩ्ऱ आसुर स्वबावरै अऴित्तुक् कॊण्डुम् विळङ्गुगिऱबडियाल्, क्रुत्याक्रुत्यङ्गळिऩ् तॆळिवै तेवरीरिडमे पॆऱ वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.1 18.1
@@ -71,6 +76,11 @@ I would like to know separately.
 त्याग-सन्न्यासयोर् विशेषतस् तत्त्व-बुभुत्सा-हेतुम् आह -- **त्याग-सन्न्यासौ हीति**।  
 कर्म-स्वरूपे स्वर्गापवर्गादि-साधारणे त्यागादि-सञ्ज्ञक-विशेषण-योगाद् एव ह्य् अपवर्ग-साधनत्वम्।  
 अतः प्राप्ताप्राप्त-विवेकेन विशेषणे तत्-साधनत्व-व्यपदेशः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴे त्यागम् सन्नियासम् इरण्डुम् ऒरु पॊरुळाग तेवरीर् करुदियदाग निऩैक्किऱेऩ्। आऩाल् सन्नियासमॆऩ्बदै कर्माऩुष्टाऩत्तैये विट्टॊऴिप्पदॆऩ्ऱ पक्षमुम् काण्गिऱदु। त्याग ऎऩ्ऱ सॊल् पोल् अऩ्ऱि सन्नियास मॆऩ्ऱ सॊल्लिल् 'सम्' ऎऩ्ऱ उबसर्क्कम् ऒऩ्ऱु सेर्न्दिरुप्पदाल् त्यागत्तैविड वेऱु पॊरुळे अदऱ्कुत् तगुमो ऎऩ्ऱु तोऱ्ऱु किऱदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -168,6 +178,11 @@ I want to know separately the truth, viz., whether Tyaga and Sannyasa are synony
 [[सम्म्यासपदस्य|सन्न्यास-पदस्य]] ज्ञान-योग-रूपार्थं तद्-इष्टम् अधिकृत्य वक्तव्यम् अपि उपरि तृतीयाध्यायोक्तानु-...
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदै याऩ् पिरित्तु अऱिय विरुम्बुगिऱेऩ्। इरण्डु सॊऱ् कळुक्कुम् पॊरुळ् ऒऩ्ऱेयाऩाल् अव्वाऱे कूऱिडुग ऎऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्य संन्यासस्य त्यागस्य च तत्त्वं - याथात्म्यं पृथग् वेदितुम् इच्छामि – I would like to know that real nature of sanyaasa and tyaaga separately.y.y.y.
@@ -195,6 +210,11 @@ knowing the nature of something without any doubt or wrong perception etc.
 <details><summary>आदिदेवानन्दः</summary>
 
 The import is this. Do these two terms Sannyasa and Tyaga have different meanings or do they signify the same thing; If they signify different things, I want to know their different natures. If they are synonymous, their identical nature should be elucidated.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(इत् तुडऩ् सात्विग त्यागत्तिऩ् उट्पिरिवुगळैयुम् केट्क विरुम्बुगिऱाऩ् अर्जुऩऩ्। अदऩाल् रग ऎऩ्ऱाऩ्। कण्णबिराऩुम्ऩ् gw- ऎऩ्ऱु एऱ्कऩवे कर्त्रुत्वत्याग- ममदात्याग पलत्याग रूबमाग मूऩ्ऱु उट्पिरिवुगळैच् चॊल्लियिरुक्किऱेऩ् ऎऩ्ऱु कूऱि विरिवाग ऎल्लाम् कूऱि मुडिविल् साक् ऎऩ्ऱ कडै सलोगत्ताले उबायत्वत्यागत्तैयुम् सेर्त्तुक् कॊळ् ऎऩ्ऱु उबदेसिक्कप् पोगिऱार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -239,6 +259,11 @@ Let me know separately whether Thyaaga and Sannyaasa mean one and the same or no
 <details><summary>आदिदेवानन्दः</summary>
 
 Then, in order to prove that the nature of both is identical and that it is such and such, the Lord explains, showing the disagreements among some disputants:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आग इक् केळ्विक्कु मऱुमॊऴि कडैसि च्लोगम् वरैयिलुळ्ळ तॆऩ्ग।)
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

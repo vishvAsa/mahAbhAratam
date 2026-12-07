@@ -99,6 +99,11 @@ He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. A
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+एगान्दमाऩ इडम् ऎव्वाऱिरुक्क वेण्डुम्, उट्कार्न्दा.निऩ्ऱा त्याऩम् सॆय्वदु, ऎङ्गे उडगार वेण्डुमॆऩ्बवऱ्ऱै विरिवागक् कूऱुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 रहसि - जनवर्जिते निःशब्दे देशे स्थितः, एकाकी तत्रापि न सद्वितीयः, - If one choses a crowded place or a place where there are no people but there could be some noise etc. one would get disturbed.
@@ -178,6 +183,11 @@ and be without the 'sense of possession,' without the idea of mineness with rega
 <details><summary>वेङ्कटनाथः</summary>
 
 अपरिग्रह-शब्देन बुद्ध्या स्वीकार-पर्यायः परिग्रहो ऽत्र निषिध्यत इत्य् अभिप्रायेणाह -- **ममतारहित** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+शुकदेव प्राप्यस्व मामनमात्मनः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

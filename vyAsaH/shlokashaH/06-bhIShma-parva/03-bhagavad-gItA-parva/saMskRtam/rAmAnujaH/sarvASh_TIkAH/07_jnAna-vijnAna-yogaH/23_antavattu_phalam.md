@@ -24,6 +24,11 @@ The men of 'small understanding' means those whose understanding is poor, who wo
 अल्प-मेधस्त्वाद् एव तत्-फलस्याप्य् अल्पत्वं सिद्धम् इति कृत्वा -- **अल्पम् अन्तवच् च भवतीत्य्** उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द्रादि तेवदैगळुम् अऱ्पर्गळ्। अवर्गळ् मूलम् पॆऱुम् पलऩ्गळुम् अऱ्पम्। अवऱ्ऱै विरुम्बुवदाल् इवर्गळुडैय पुत्ति युम् अऱ्पम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तेषाम् अल्पमेधसाम् - अल्पबुद्धीनाम् इन्द्रादिमात्रयाजिनां तदाराधनफलं अल्पम् अन्तवत् च भवति – For the dull minded ones means those who worship only the gods such as indra and others, the benefits obtained from such worship will be meager and having an end too.
@@ -69,6 +74,13 @@ Why; The worshippers of divinities like Indra go to the divinities.
 
 **देवान् देव-यज** इत्य् अत्र देव-शब्दो गो-बलीवर्द-न्यायान् मच्-छब्दोक्त-भगवद्-व्यतिरिक्त-देव-परः।  
 अथवा मनुष्यादि-सह-पठित-कर्म-वश्य-देव-जाति-विशेष-पर इत्य् अभिप्रायेण -- **इन्द्रादीन् देवांस् तद्-याजिन** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अत्तुडऩ् अप्पलऩ्गळ् अऴिवुऱुवऩवुमाम्।
+
+एऩ्?
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -122,6 +134,13 @@ And Indra and other divinities possess limited joy and live only for a limited t
 तद् इति पदेन "कामैस् तैस् तैर्" इत्य् उक्त-परामर्शाद् अपि [[तदस्यत्वं|तद्-अल्पत्वं]] सिद्धम् इत्याशयः ।  
 [[श्रीभगवदीता - अ. 7. 83.|श्री-भगवद्-गीता — अ. 7.23.]]
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवर्गळैये पॆरिय पलऩुक्काग आरादित्ताल् अन्द आरादऩम् उमदागिऱबडियाल् अऴिवऱ्ऱ पलऩ् पॆऱलामे यॆऩ्ऩिल्, अदु कूडादॆऩ्गिऱार्-
+
+(ऎऩ्ऩैप् पॆऱुदऱ्कु मेलाऩ ( अदऱ्कु मेलाऩ पलऩ् पॆऱ पलऩिल्लैयागैयाल् इप्पलऩ् माट्टिलर्।) अऴिवऱ्ऱदु।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -209,6 +228,11 @@ but My devotees, knowing that their acts are of the nature of My worship, renoun
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवरवर् अळिक्कक् कूडुम् पलऩैत्ताऩे अवरवरिडम् केट्क लाम्। अऴिवऱ्ऱ पलऩै यळिक्क अवर्गळाल् आगाद पोदु अदऱ्काग अवर्गळै आरादिप्पदु कूडुमो? अप्पोदु ऎऩ्ऩैत् ताऩ् आरा तिक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मद्भक्ता अपि तेषाम् एव कर्मणां मदाराधनरूपतां ज्ञात्वा परिच्छिन्नफलसङ्गं त्यक्त्वा मत्प्रीणनैकप्रयोजनाः माम् प्राप्नुवन्ति; न च पुनर्निवर्तन्ते । '। '। '। 'मामुपेत्य तु कौन्तेय पुनर्जन्म नविद्यते' (8 ' (8-16) इति हि वक्ष्यते – Those who are also my devotees, having known the fact that the very same karmas or rituals are of the form of my worship only, having given up attachment to those limited benefits attain ME only contemplating that the main benefit is to please ME only; and do not revert back. It is going to be said later as, ‘Hey Son of Kunti, after having attained ME, there will be no re-birth’. birth’.
@@ -272,6 +296,11 @@ These demigods fall in due course when their devotees also follow suit.
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna declares: 'But these others (i.e., who worship Indra etc.) regard as insignificant even My incarnations among men and other beings in order to make Myself easy for all to resort to.'
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्दन्द तेवदासायुज्यमळवाऩ पलऩै अवर् कऩिडम् पॆऱुवरॆऩ्ऱ नियायत्तिऩाले ऎऩ्ऩै यारादिप्पवरुम् ऎऩदु सायुज्यम् पॆऱुवरॆऩ्बदु तेऱुमागैयाल् ऎऩ्ऩैये अदऱ्काग आरादिक्क वेण्डुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

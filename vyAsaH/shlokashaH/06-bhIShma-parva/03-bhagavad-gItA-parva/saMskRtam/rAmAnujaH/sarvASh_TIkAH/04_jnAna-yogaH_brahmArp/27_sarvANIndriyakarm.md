@@ -27,6 +27,13 @@ Some again offer as oblations all the functions of the senses, the activities of
 तस्य **ज्ञान-दीपितत्वं** देहातिरिक्त-शुद्धात्म-स्वरूपानुसन्धान-मूलत्वम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द्रियङ्गळै अडक्कुगैयुम् विषयङ्गळुक्कु वलिवै ऒडुक्कु कैयुम् कूऱप्पॆऱ्ऱऩ, इन्दिरियङ्गळ् किळरादबडियुम् अदऱ्कुक् कारणमाऩ प्राणवायुवियाबारम् ऎऴादबडियुम् यडक्कुगै मेले-
+
+मऩत्तै अडक्कुवदाल् मऱ्ऱवऱ्ऱिऩ् सॆयल्गळॆल्लाम् निऩ्ऱु विडुगिऩ्ऱऩ ऎऩ्ऱबडि।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अपरे Some other Karmayogis सर्वाणि इन्द्रिय कर्माणि entire activities or functions of the senses प्राण कर्माणि च and also the functions related to the Pranas ज्ञानदीपिते आत्मसंयमयोगाग्नौ जुह्वति offer as homa in the Yogagni of control of the mind which is shining forth with viveka jnana - the wisdom of discrimination or right judgment.

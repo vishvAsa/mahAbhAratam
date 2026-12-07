@@ -46,6 +46,11 @@ title = "+रामानुजः"
 जीव-ज्ञानं कर्मानुष्ठानं च तन्-निवर्तकत्वेन परम्परयोपाय इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आऱु अत्तियायङ्गळाले जीवात्मावैक् काण्बदऱ्काऩ कर्म योग ञाऩयोगङ्गळ् कूऱप्पॆऱ्ऱऩ। परमात्मावैप् पॆऱुदले मुक्य मोक्षमाऩबडियाले अदऱ्कु उबायम् पक्तियोगमे यागुम्। अदऩै यऩुष्ट्टिप्पदऱ्कु मुऩ् जीवात्मावैक् काणवेण्डुमॆऩ्ऱु अदऱ्काग इवऱ्ऱैक् कूऱिऩार्। आऱाम् अत्तियायत्तिऩ् मुडिविल् तऩ् विषयमाग योगम् सॆय्बवऩे सिऱन्द योगि, इल्लैयेल् मोक्षम् पॆऱवागादे ऎऩ्ऱुम् कुऱित्तार्। आगैयाल् इऩि मत्यमषट्क मॆऩ्ऱ नडु आऱु अत्तियायङ्गळाले पक्तियोगत्तै उबदेसिक् किऱार्। पक्तियोगत्तिऱ्कु विषयम् परमात्मा। अवऩदु उण्मै निलैयऱियामल् उबासिक्कलागादु। ऎऩवे अव्वुण्मैयुम्। अदु प्रक्रुदियिऩाल् जीवर्गळुक्कु मऱैक्कप्पट्टिरुक्किऱदॆऩ्ऱुम्, अदै विलक्क प्रबत्तिये उबायमॆऩ्ऱुम्, अदऩ् मूलम् उबासऩम् सॆय्य वेण्डुमॆऩ्ऱुम्, उबासगर्गळिऩ् उट्पिरिवुगळैक् कूऱि मुमुक्षवाऩ ञाऩिये सिऱन्दवऩॆऩऱुम इन्द एऴाम् अत्तियायत्तिले अरुळ् किऱार्। परमात्म तत्तुवददै विरिवागग कूऱुवदाम् मुदलिल्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 In the first six chapters Sri Krishna taught the realization of the प्राप्ता who is the Individual Self and that it can be attained through the practice of Karmayoga embedding the knowledge of the Self as an accessory to meditation on the Paramatman. This was told in order to begin the teaching on परमात्मोपासन which is the means to attain the Supreme Srimannarayana who is the e Srimannarayana who is the ultimate goal, परब्रह्मन् or Supreme Brahman, is without any defects, is the sole cause of the entire universe, is all knowing or omniscient, is सर्वभूत or is existing as everything being the inner controller, is सत्यसङ्कल्प, of, of, of true willing, is the Lord of the mighty उभयविभूतिs the eternal divine paramapada and the material world and so on.

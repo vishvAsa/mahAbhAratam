@@ -138,6 +138,11 @@ You alone are the guardian of 'the eternal law' - You who protect the eternal Dh
 प्रत्यक्ष-शास्त्राभ्याम् अवगतो ऽयम् अर्थ उच्यत इत्य् अभिप्रायेण -- **एवम्-आदिभिर् अवतारैर्** इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+किरीडादिगळैक् कॊण्डु उम्मै कण्णऩॆऩ सर्वेच्वरऩॆऩ अऱिवदु पोल् मुण्डगम्, कार्गि प्राह्मणम् ऎऩ्ऱाऱ्पोऩ्ऱ वेदङ्गळिऩ् विऴुप्पॊरुळ् नीर् ऎऩ्ऱऱिवदुम् नेरिऱ् कण्डदऩिऩ्ऱु
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 शाश्वतधर्मगोप्ता शाश्वतस्य नित्यस्य वैदिकस्य धर्मस्य एवमादिभिः अवतारैः त्वम् एव गोप्ता - You are protector of the eternal vaidika dharma through your manifestations such as Krishnaavatara and others.

@@ -14,6 +14,11 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 अथ तयोर् हेतुर् उच्यते -- **ज्ञान** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सीदोष्णादिगळ् अऱियप् पॆऱुम्। अदऩाल् मऩम् वॆळि यिन्द्रि यम् ऎल्लाम् माऱुबडामलिरुन्दाल् आत्माऩुबवम् सॆय्य योगत् तिल् इऱङ्गलाम्। (Fu[ ऎऩ्ऱविडत्तिल् परम् आत्मा ऎऩप् पिरिक्क) ऎप्पडि अप्पोदु विगारमऱ्ऱिरुक्किऱाऩ् ऎऩिल् कारणम् कूऱुगिऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ज्ञान Endowed with the knowledge of the nature of the Self विज्ञान and with the specific knowledge that it is distinct from matter तृप्तात्मा one who is satisfied in his mind, कूटस्थः onw who is firmly established in the Self which is of the nature of pure consciousness and is continuing without undergoing any change विजितेन्द्रियः an aspirant who has won over the sense organs समलोष्टाश्मकाञ्चनः one who treats a lump of mud, stone, and gold all equally योगी such a karmayogi युक्तः इत्युच्यते is said to be eligible for practicing yoga.
@@ -43,6 +48,11 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 पारलौकिक-समस्त-कर्मापेक्षित-देहादि-व्यतिरिक्तत्व-धीर् इह **ज्ञानम्**।  
 मोक्षाधिकारिणो विशेषतो ऽपेक्षित-नित्यत्व-निरतिशयानन्दत्वादि-धीस् तु **विज्ञानं**, न पुनर् उपासन-रूप-ज्ञानम्।  
 तत्-सामग्री-परत्वाद् वाक्यस्येति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+...पल योऩिगळिल् पिऱक्कप् पॊदुवायिरुक्कुम् अन्द आत्म स्वरूबत्तिले नोक् कुडऩ् निऩ्ऱवऩाय् .अदऩालेये इन्दिरि यङ्गळै वॆऩ्ऱवऩाय् उडलिलुम् उडलैच् चार्न्दवऱ्ऱिलुम् पऱ्ऱिल्लै यागै याले पॊऩ्ऩै युम् कल्लु मण् कट्टिक्कु सममाग उबेक्षिप्पवऩुमाऩ असेददमाऩ कल् कऩगमॆल्लाम् ऒऩ्ऱॊऩ्ऱार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -122,6 +132,11 @@ and to whom 'earth, stone and gold are of eal value' because of his lack of inte
 इति शङ्का-निराकरणाय **प्रकृतीत्यादि-सम-प्रयोजन** इत्य् अन्तम् उक्तम्।  
 लोष्टाश्म-भेदवद् अश्म-काञ्चनादि-भेदे ऽपीत्य् अनेक-दृष्टान्ताभिप्रायः।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सत्रु, मित्रऩ् ऎऩ्ऱाऱ् पोऩ्ऱ सेदऩर्गळिडमुम् समत्व पुत्ति वेण्डुमॆऩ्गिऱार्।
+</details>
 </details>
 
 यः कर्म-योगी, स **युक्त इत्य् उच्यते** -- आत्मावलोकन-रूप-योगाभ्यासार्ह उच्यते।  
@@ -139,6 +154,11 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 अत्रोद्देश्योपादेयांशौ विभजते -- **य इत्यादिना**।  
 **युक्त**-शब्द एवात्र योग्य-पर्यायः; प्रकरण-वशात् तु योगाभ्यास-विषयत्वं सिद्धम्।  
 यद् वा प्रकृति-प्रत्यययोर् अर्थ-भेद-विवक्षया **योगाभ्यासार्ह** इत्य् उक्तम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+10रुमाळिऩ् पट्टऱैक्कल् पोल् माऱुबाडऱ्ऱ आत्माविलेये नोरुळ्ळवऩ् () मुलम् पोल् प्तॊऩ माऩ आत्माविलेये नोक्कुळ्ळ वऩ् 4 मोळिगळिल् पिऱन्दप् पॊदुवालिरुक्कुम् आत्माविलेये नोक्कुळ्ळवक्
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

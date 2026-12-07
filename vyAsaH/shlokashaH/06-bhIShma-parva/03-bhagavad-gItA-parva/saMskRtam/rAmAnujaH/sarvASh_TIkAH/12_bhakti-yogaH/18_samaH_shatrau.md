@@ -63,6 +63,11 @@ The absence of hate etc., towards foes, friends etc., has already been taught in
 यद् वा अन्य-स्तुति-तात्पर्येण वा निन्दन्ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुऩ्ऩमे अत्वेष्टा ऎऩ्ऩप्पट्टिरुन्दुम् मीण्डुम् सत्रुविऩि टम् समऩ् ऎऩ्ऱदु, मानावमा नादिगळ् नेर्न्द पोदु समऩ् ऎऩ्ऱु मेले मॊऴिवदाल् अदु पोल् सत्रुवाय् नॆरुङ्गिऩ पोदुम् समऩ् ऎऩ्बदऱ्कागवाम्। ऒऩ्ऱिलुम् सङ्गमिल्लामैये सीदोष्णादि कळैप् पॊऱुक्कक् कारणमागुम्। मा नावमा नम् उडलाल् पिऱर् सॆय् वदु। निन्दास्तुदिगळ् नाविऩाल्, मौ नी ऎऩ्ऱ मॆळऩमावदु मऩऩ मल्ल।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 'अद्वेष्टा सर्वभूतानाम्' (12 ' (12-13) इत्यादिना शत्रुमित्रादिषु द्वेषादिरहितत्वम् उक्तम् – It was told previously as ‘
@@ -117,6 +122,11 @@ Who has no 'home', namely, who is not attached to home, etc., as he possesses fi
 द्वौ — "सम" इति [[पूर्वाध उत्तराधे चोको|पूर्वार्ध उत्तरार्धे चोक्तौ]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदु स्त्तिरमदिः ऎऩ्ऱु सॊल्लप् पॆऱ्ऱदे। सङ्गीर्त्तनादि कळ् सॆय्वदाल्, पेसामै ऎऩ्ऱ मौऩमुम् सेरादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनिकेत because he is not interested in house and such things due to his frm understanding that the Self exists for ever unlike house and such things. And for that reason only he treats honour and dishonor equally.
@@ -150,6 +160,11 @@ Because of this, he is 'same even in honour and dishonour.'
 क्वचित् सक्तस्य हि स्वरूपतः सुखत्व-रहितैर् मानादिभिः प्रीत्यादिकम्।  
 अतः क्वचिद् अपि सङ्गाभावान् मानादिषु समत्वम् इत्याह -- **तत एवे**ति।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩवे सन्दर्बत्तिऱ्किणङ्ग, पिऱरै ताऩ् तुदियो निन्दैयो सॆय्य नेर्न्दालुम् सॆय्यादवऩ् ऎऩ्ऱदाम्।
+</details>
 </details>
 
 य एवम्-भूतो **भक्तिमान्** स **मे प्रियः।**
@@ -164,6 +179,11 @@ He who is devoted to Me and who is like this - he is dear to Me.
 <details><summary>वेङ्कटनाथः</summary>
 
 पूर्व-श्लोकेष्व् इवात्रापि यत्-तच्-छब्दाध्याहारेणोद्देश्य-विधेयांश-विभागं दर्शयति -- **य एवम्-भूतो भक्तिमान् स मे प्रिय** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+क्रुहस्त्तऩुम् कर्मयोगि यागैयाल् वीडिल्लादवऩॆऩ्ऩ वॊण्णादु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -191,6 +211,11 @@ Because the aspect of honour and dishonor is mentioned here which are सन्�
 <details><summary>आदिदेवानन्दः</summary>
 
 Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now concludes in accordance with what is stated at the beginning of this chapter in Verse 2.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळ वीट्टिलुम् पऱ्ऱऱ्ऱवऩ् ऎऩ्ऱदाम्। ऎल्लावऱ्ऱिऱ्कुम् कारणम् आत्माविऩिडम् स्त्तिरमाय् मदि निऩ्ऱदे। इव्वाऱु कर्मयोग तसैयिलेये मऩित्ऩुक्कु वेण्डुम् कुणङ्गळ् कूऱप् पॆऱ्ऱऩ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

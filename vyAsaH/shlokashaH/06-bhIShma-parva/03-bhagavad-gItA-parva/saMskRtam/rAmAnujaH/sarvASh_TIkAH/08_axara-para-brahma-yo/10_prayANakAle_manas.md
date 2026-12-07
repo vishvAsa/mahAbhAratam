@@ -48,3 +48,8 @@ Next is described the mode of meditation, to be adopted by the ātma-seeker (Kai
 
 [[९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[९-तमस्य व्याख्या दृश्या।]]
+</details>

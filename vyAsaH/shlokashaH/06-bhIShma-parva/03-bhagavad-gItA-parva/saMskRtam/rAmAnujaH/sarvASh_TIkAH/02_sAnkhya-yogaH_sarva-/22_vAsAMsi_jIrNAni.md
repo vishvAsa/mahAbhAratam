@@ -16,6 +16,11 @@ title = "22 वासांसि जीर्णानि"
 न च वयम् इह मानुषादि-शरीर-विलय-समनन्तरम् अभिनव-वसन-परिधानवद् अनिमिष-देहादि-सङ्ग्रहम् उपलभामह इत्याशङ्क्याह -- **धर्म-युद्धे** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्मा अऴियामऱ् पोऩालुम् उडलिऩिऩ्ऱु आत्मावैप् पिरिप्पदाल् अदऱ्कुक् केडु सॆय्ददागादा ऎऩ्ऩिल्, पोरिल् अऴिप्प ताल् नऩ्मैये ऎऩ्गिऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 The next sloka is commented upon by first raising an objection. Even though Atmans are eternal and there is just the separation from body for them, even so it is cause for grief. Why? When one has a very good body which is an instrument for all kinds of enjoyments, if that body goes the next one can be नारकि-तिर्यक्-स्थावर etc. and so it can cause grief. And, another body may not come also like during pralaya. So losing this body can be cause for grief. Just because something new comes, it does not mean that it is better. Leaving an old palace if one has to stay in a new jail, it cannot be cause for joy. Similarly leaving an old pitambara, if one gets a brand new jute dress, how can it be cause for joy? It will bring only grief. So how can one say that separation from body is not to be grieved? For this doubt, Lord Krishna answers thus: Shloka 22:

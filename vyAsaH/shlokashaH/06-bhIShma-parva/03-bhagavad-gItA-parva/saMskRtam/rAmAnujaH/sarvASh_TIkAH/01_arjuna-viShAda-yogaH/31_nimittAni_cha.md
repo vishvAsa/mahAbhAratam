@@ -42,3 +42,8 @@ Keṣava!footnote{The 23rd and 654th name of God. The etymology is given thus in
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सिन्दित्तुम् काण् किऱेऩल्लेऩ्।
+</details>

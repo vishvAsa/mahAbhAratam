@@ -24,6 +24,11 @@ If you act in this manner and get freed from impurities, your intellect will pas
 कलुष-शब्दो ऽत्र कालुष्य-परः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎरिस - अडैयप्पोगिऱाय्। पुत्ति येऱ्पट्टालुम् वासऩैयिऩ् कऩत्तिऩाल् अज्ञाऩम् तॊडर्न्दे वरुम्। अत्तुडऩ् कर्माऩुष्टाऩम् सॆय्दुवर नाळडै विल् मोहम् पोम्। निर्वेदम् वारामैक्कु मोहमे कारणम्। अदु कऴिन्दाल् निर्वेदमुम् पॆऱलाम्। In ऎऩ्बदु कॆट्ट विषय मागिल्, केट्क विरुम्बामऱ् पोऩालुम् सिल समयम् वेण्डाददुम् कादिल् विऴुमागिल्, अप्पोदु निर्वेदमुम् सेरुमॆऩ्बदाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यदा ते बुद्धिः When your mind मोहकलिलं तितरिष्यति crosses over the कालुष्य (quagmire) of the form of मोह(confusion or अविवेक etc), तदा then श्रोतव्यस्य what is to be heard in future श्रुतस्य what is already heard – in the aspect of कर्मफलत्याग – the rejection of the fruits of karma निर्वेदं गन्तासि you will get dejected, repent yourself.
@@ -110,6 +115,11 @@ of which you have already heard much from us and will hear more later on. You wi
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+च्रो तव्यमॆऩ्ऱु नल् विषयत्तैच् चॊल्वदागिल्, अदु विषयमाग निर्वेदमावदु, इदऩै मुऩ्ऩमे केट्कविल्लैये ऎऩ्ऱ वरुत्तमाम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 **Notes:**  
@@ -124,6 +134,11 @@ of which you have already heard much from us and will hear more later on. You wi
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches the goal called self-realisation (Yoga) which results from the performance of duty as taught in the passage beginning with 'Now, listen to this with regard to Karma Yoga' (2.39) which is based on the knowledge of the real nature of the self gained through the refinement of the mind.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+38वदु च्लोगम् वरैयिल् आत्मस्वरूबत्तै उबदेसित्तु विट्टु, पुत्तियोगत्तुडऩ् कर्माऩुष्टाऩत्तै उबदेसिक्क इऴिन्दु, पुत्तियोगम् इल्लादारुक्कु संसारमाम्; पुत्ति योगत्तुडऩ् कर्माऩुष्टाऩम् सॆय्दाल् मनीषियागि परमबदम् पॆऱुवाऩ्' ऎऩ्ऱार्। इऩि ईरिरियागि ऎऩ्बदऩ् विवरणम्। अदिल् इप्पोदु पुत्तियोगत्तुडऩ् कर्मयोगम् सॆय्य मेले ज्ञाऩयोगमुम् अदऩ् मेल् त्याऩयोगमुम् पॆऱवागुमॆऩ्गिऱार्-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

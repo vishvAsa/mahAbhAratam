@@ -40,6 +40,11 @@ Thus this wheel is set in motion by the Supreme Person: From food arise embodied
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[१४-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१४-तमस्य व्याख्या दृश्या।]]

@@ -55,6 +55,11 @@ To the query 'regarding fruits of Sattva', the Lord responds - Ascending Sattva 
 From Rajas develops likewise 'intense desire' for heaven etc.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ञाऩमुम् अऱिविऩ्मैयुमे उण्डाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा प्रवृद्धाच्च रजसः स्वर्गादिफललोभो जायते – In the same way, from increased rajas, desire to experience the fruits of svarga and others arises.

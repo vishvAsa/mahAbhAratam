@@ -67,3 +67,8 @@ Thyself hast declared to Me, as in:—
 
 The rishis who know the high truth that You are the Supreme Brahman proclaim of You as the eternal principal Lord. So do sages Naarada, Asita, Devala, Vyaasa; The Lord of Mahalakshmi and Milky ocean has descended to Mathura forsaking the serpent-couch. Those who are well-versed in Vedas and Vedanta declare You to be the pure, the most - (sanaathana) eternal dharma - purest among -auspicious among the auspicious, holiest among the holy. The vanaparva of Mahabharatha proclaims the Aadhideva, Mahaayogi Madhusudhana that is, wherever He resides that place is holier than the holiest (13).
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>

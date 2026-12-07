@@ -60,3 +60,8 @@ Brahma-anubhavam of doing eternal service to our Divine Parents – Sri-Mahaa-La
 
 [[११-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[११-तमस्य व्याख्या दृश्या।]]
+</details>

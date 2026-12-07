@@ -45,3 +45,8 @@ Kṛishṇa!footnote{The 58th and 554th name of God. Its etymology is 'Kṛishir
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎदिरिगळैक् कॊऩ्ऱाल् ताऩे इराज्यम् पॆऱलामॆऩ्ऱाल्, अदऱ्कुच् चॊल्लुगिऱाऩ्-
+</details>

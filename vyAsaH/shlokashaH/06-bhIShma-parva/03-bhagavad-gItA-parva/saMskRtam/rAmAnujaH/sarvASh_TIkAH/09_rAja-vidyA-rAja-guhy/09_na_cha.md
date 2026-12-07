@@ -52,6 +52,11 @@ But actions like uneal creation do not bind Me. There can be no imputation of cr
 **चः** शङ्का-निवृत्त्य्-अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ळि कळिऩ् एऱ्ऱत्ताऴ्वैक् काट्टुम् सॆयल्गळ् पोलेऩ्-तयैयिऩ्मै पक्षबाद मॆऩ्ऱ कुऱ्ऱमुळ्ळवऩाक्का उलगिल् पिराणिगळुक्कु इरुक्कुम् एऱ्ऱत् ताऴ्वुगळुक्कु अवर् कळिडम् उळ्ळ पुण्यबाबच् चॆयल्गळे कारणम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं तर्हि विषमसृष्ट्यादीनि कर्माणि नैर्घृण्याद्यापादनेन भगवन्तं ब᳔न्ति ब᳔न्ति ब᳔न्ति इति, अत्र आह -
@@ -116,6 +121,11 @@ because the previous actions (Karmas) of individual selves are the causes for th
 इत्यादिभिः सिद्धो ऽयम् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवर्गळुक्कुप् पिऩ्ऩे नऩ्मै वेण्डुमॆऩ्ऱु नाऩ् पडैप्पवऩाऩालुम् पडैप् पिल् वरुम् वासिक्कुक् कारणमल्लेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न च मां ता तानि नि कर्माणि निब᳔न्ति निब᳔न्ति निब᳔न्ति धनञ्जय ।  
@@ -165,6 +175,11 @@ I am untouched by the ineality. I sit, as it were, apart from it as one unconcer
 तेन कर्मानुष्ठान-दशायाम् ईश्वरस्य वैषम्याद् उदासीनत्वम् एवोच्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तगादवऩुक्कु नऩ्मैयळित् तुम् अरुळ वेण्डुमिडत्तिल् उबेक्षित्तुमिरुप्पेऩागिल् ऎऩ्ऩिडम् कुऱै कूऱलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 These acts of creation with differences etc do not bind ME. Means, do not accuse me of being cruel etc. Because, the cause of differences such as deva, manushya and others is the prior deeds of the embodied souls while I am disinterested in the differences because I stay unconcerned with that.
@@ -211,6 +226,11 @@ Accordingly, the author of the Vedanta-sutras says: 'Not ineality and cruelty, o
 <details><summary>वेङ्कटनाथः</summary>
 
 विषम-सृष्टेः कर्म-सापेक्षत्वे जीवानां तत्-कर्म-प्रवाहाणां च अनादितया प्रलय-काले ऽपि तत्-सद्-भावे सूत्र-द्वयं दर्शयति -- **वैषम्येति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+विकारराजननीनामरूपामजां युवामः । व्यायो यसितानेन धन्यते प्रेर्यते जन्म सूयते पुरुषार्थ न तेनैवापराता जगत् । गोरना यवजी रात्रीभूतभाविनी । अस्मान्माची सृजते विश्वमेतत हान्यो मायया सन्निरुद्धः ॥
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

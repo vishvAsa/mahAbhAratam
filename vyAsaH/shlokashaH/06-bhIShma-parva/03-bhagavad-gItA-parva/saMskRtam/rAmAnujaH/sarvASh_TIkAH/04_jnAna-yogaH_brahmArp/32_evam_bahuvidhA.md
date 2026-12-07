@@ -54,6 +54,11 @@ Thus the various types of Karmayogas are available as the means to attain the vi
 तद् आह -- **आत्म-याथात्म्येति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि कर्मयोगत्तिऩ् पिरिवुगळैक् कूऱिऩार्। इऩि ऎल्ला वऱ्ऱिऱ्कुम् आत्मज्ञाऩत्तोडु सेर्त्ति वेण्डुमॆऩ्ऱु ञाऩत्तिऩ् पॆरुमैयैक् कूऱुगिऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं हि बहुप्रकाराः कर्मयोगाः - The varieties of Karmayoga was explained so far and the fact of the nitya-naimittika karmas (ordained duties which are to be done daily and on specified occasions) being necessarily to be performed else there will be defects of the nature of Bhagavan-nigraha (pratyavaaya) would ensue was also taught. Now the same is being expounded here. ब्र ह्मणो मुखे वितताः आत्मयाथात्म्यावाप्तिसाधनतया स्थिताः – The word ब्रह्म here means यथावस्थित-जीवात्म-स्वरूप – the real nature of the individual Self. This word has different meanings according to context. In other commentaries the meaning given for this word is Veda and Vishnu etc. and they are not accepted in our Bhashya here though elsewhere similar meanings are taken. So Brahma is referring to self-realisation which is the fruit of karmayoga. For any sadhane, one's svarupa has to be known first - self realization is a necessary pre-requisite for God realization.
@@ -110,6 +115,11 @@ Know that all these are forms of Karma Yoga, which have been previoulsy defined 
 [[उपदिश्येत्यनुषङ्गः|उपदिश्यन्ते इत्य् अनुषङ्गः]] ।  
 [[मन्यथा अभिद्दिनमिति परीणामनीयम्|अन्यथा प्रसिद्धिर् इति परिणमनीयम्]] ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मेल् च्लोगङ्गळुक्कु, इऩि ञाऩयोगम् कर्मयोगत्तैविडच् चिऱन्ददॆऩ्गिऱार् ऎऩ्ऱ करुत्तुत्तगादु। 38कर्ऩाऩ्: ऎऩ्ऱु कीऴिलुम्, 52 ऎऩ्ऱु मेलेयुम् कूऱुगिऩ्ऱवर् अदऱ्कु मुरणाग ञाऩयोगत्तिऱ्कु मेऩ्मैयैक् कूऱुवारो, मेलुम् इन्द अत्यायत्तिऩ् मुडिविलेये, ऎऩ्गिऱ च्लोगत्तिल् ञाऩत्तिऩाल् संसयत्तैत् तीर्त्तुक् कॊण्डु त्तरि ऎऩ्ऱु कर्मयोगत्तैच् चॆय् ऎऩ्ऱु मुडिप्प ताल् कर्मयोगत्तिऱ्कु उळ्ळाऩ ञाऩमे इदु ऎऩ्ऱु तॆळिवाम्
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

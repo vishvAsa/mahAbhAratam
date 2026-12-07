@@ -45,6 +45,11 @@ Sanjaya said Having heard the speech of Krsna, ocean of affection for the seeker
 ब्रह्मेश-रक्षकत्वादिभिः **केशवः**, आश्रित-संसार-कर्षणादिभिः **कृष्णः**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तऴुदऴुत्त कुरलुडऩ् तऩदु केळ्विक्कु ऎम्बॆरुमाऩ् अरुळिय मऱुमाऱ्ऱत्तैक् केट्टु करुणैयैक् कण्डु नमस्करित्तु (इदुवरैयिल् ताऩ् सॆय्द कुऱ्ऱङ् गळै निऩैत्तु) मिगवुम् अञ्जि मीण्डुम् तॆण्डऩिट्टुत् तॊण्डैयिल् तडुमाऱ्ऱत्तुडऩ् अर्जुऩऩ् मेले विण्णप्पम् सॆय्दाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आश्रितवात्सल्यजलधेः - Krishna revealed HIS most wonderful divine form to Arjuna just because

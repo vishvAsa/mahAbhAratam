@@ -46,6 +46,11 @@ Stale (Yatayamam) means that food which has lost its original state, being kept 
 तदपि **चिर-कालावस्थितम्** इत्य् अनेनार्थ-सिद्धम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+यादयामम्। पॊदुवाग अऩ्ऩम् मुदलियऩ ऒरु जामगालम् उण्णत्तगुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यातयामं - चि चिरकालावस्थितम्, - Food that has been kept for many days and so has gone bad - stale food.
@@ -92,6 +97,11 @@ Tasteless (Gatarasam) means that which has lost its natural taste.
 [[श्रीभगद्धीता म.|श्री-भगवद्-गीता अ.]] 17.10.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सिल वस्तुक्कळ् नॆय् मुदलाऩवऱ्ऱिल् पक्कुवमाऩ वै अदिग कालमाऩालुम् सास्त्रम् इसैन्दवैयाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 गतरसं - त्यक्तस्वाभाविकरसम्, - Food which has lost its natural taste.
@@ -124,6 +134,11 @@ Putrid (Puti) means emitting a bad smell.
 
 यद्यपि पूति-शब्दो ऽसात्त्विकतया भगवच्-छास्त्रादि-सिद्धे करञ्जादि-द्रव्ये ऽपि प्रयुज्यते,  
 तथाप्य् अत्र द्रव्य-विशेषोपादान-प्रकरणाभावाद् गुणादि-मुखेन सर्वाहारोपलक्षण-प्रकरणाच् चात्र पूति-शब्देन हेयतया लोक-शास्त्र-प्रसिद्ध-गुण-विवक्षामाह -- **दुर्गन्धोपेतम्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उच्चिष्टमबि ऎऩ्ऱ अबिसप्तत्तिऩाल्, सिल ऎच्चिल् उण्णक् कूडियदाऩालुम् मऱ्ऱ वै तगा ऎऩ्ऱु कुऱित्तदाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -302,6 +317,11 @@ Refuse (Ucchistam) means the food that has remained over after being partaken by
 अस्यैव हेयत्वे भुक्तोच्छिष्टस्य हेयत्वं कैमुत्य-सिद्धम् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उबनयऩम् सॆय्दु वेदम् ओदुवित्तल्, च्रौदम् कऱ्पित्तल्, वेदान्दार्त्तोबदेसम् सॆय्दल् ऎऩ्ऱ ऎल्लाम् ऒरुवरिडत्तिल् ऒरु सीडऩुक्कुक् किडैक्कुमागिल्, अन्दच् चिऱन्द आसार्यऩिऩ् ऎच्चिलै सीडऩ् उण्णलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 उच्छिष्टं - गुर्वादिभ्यः अन्येषां भुक्तशिष्टम्, - Food left over after being consumed by those other than Guru and such others.
@@ -388,6 +408,11 @@ Food characterised as stale (having been kept for a longtime), tasteless (lost i
 <details><summary>आदिदेवानन्दः</summary>
 
 Foods of this kind which promote the growth of Tamas are dear to those who are characterised by Tamas.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पर्त्ताविऩ् ऎच्चिल् मऩैविक्कुम्, तगप्पऩिऩ् ऎच्चिल् मगऩुक्कुम्, मूत्तवऩिऩ् ऎच्चिल् इळैडवऩुक्कुम् उण्णत्तक्कवै यॆऩ्ऱुम् सास्त्रम् कूऱुम्, उच्चिष्टम् ऎऩ्ऱ सॊल्लुक्कु ऎच्चिल् ऎऩ्ऱ पॊरुळै विट्टु पिऱरुक्कुप् परिमाऱियदु पोग मिगुदियाय् समैत्त पात्रत्तिल् उळ्ळ (ऎच्चिलाद) वस्तु ऎऩ्ऱ पॊरुळ् कॊळ्वदागिल् मऱ्ऱ पागवदर् कळुण्ण सेषत्तैयुम् पिऱर् उट्कॊळ्ळलाम् तामसमागादु- 'पॊऩगम् सॆय्द सेडम् तरुवरेल् पुऩिदमऩ्ऱे' ऎऩ्ऱ पासुरत् तिऱ्कुम् कीऴ्क् कूऱियवाऱु सास्त्रम् इसैन्द वऴियिल् पॊरुळ् कॊळ्ग।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -14,6 +14,11 @@ title = "36 अपि चेदसि"
 अथ तस्य विरोधि-निवर्तकत्व-रूपं माहात्म्यम् उच्यते -- **अपि चेत्** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप् पलऩैये विरिवागक्कूऱुगिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वेभ्यः पापेभ्यः Compared to all the sinners पापकृत्तमः अपि असि चेत् even if you have accumulated much more sins even then सर्वं वृजिनं all those sins ज्ञानप्लवेनैव संतरिष्यसि you will cross over with the boat of the form of knowledge of the Self.

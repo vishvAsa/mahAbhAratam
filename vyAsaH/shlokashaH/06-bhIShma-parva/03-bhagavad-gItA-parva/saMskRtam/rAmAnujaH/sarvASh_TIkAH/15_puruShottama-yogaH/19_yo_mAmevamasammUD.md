@@ -50,6 +50,11 @@ He who, without delusion, knows the Supreme Person as Myself, as already stated,
 प्रकृति-पुरुषेश्वर-भेदस्य पारमार्थिकत्वं च व्यञ्जितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मोक्षोबायमाऩ वऴिगळ् पल उळ्। अवऱ्ऱै यॆल्लाम् अऱिन्दु अवऱ्ऱिलॊऩ्ऱाऩ ऎदु तऩक्कु प्रियमागुमो अव्वऴि यिलिऴिन्दु ऎऩ्ऩैप् पॆऱ वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 य़ः एवम् - उक्तेन प्रकारेण पुरुषोत्तमं माम् असंमूढो जानाति – Thus one who knows ME as Purushottam in the way told without any delusion,
@@ -108,6 +113,11 @@ such a devotee knows all. He knows all that is to be known as the means of attai
 [[श्रीराक्ट्री ---|??]]
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎन्द वऴियऱिबवऩुम् मुदऩ् मुदल् अऱिय वेण्डुवदॆऩ्ऩवॆऩिल्, नाऩ् कीऴ्क्कूऱियवाऱु ऎव् विदत्तिलुम् पुरुक्षोत्तमऩ् ऎऩ्बदे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 स सर्ववित् – such as person is all-knowing, मत्प्राप्त्युपायतया यद् वेदितव्यं तत् सर्वं वेद – means he will know everything that is to be known as the means to attain ME.
@@ -153,6 +163,11 @@ He worships Me in 'every way,' i.e., whatever ways of worshipping Me have been p
 भाव-शब्दो ऽत्र क्रिया-वाची पदार्थ-मात्र-वाची वा सन् प्रकाराख्य-विशेषे विश्रान्तः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩैत् तॆळियाद पोदु ऎन्द वऴियिऩ् अऱिवुम् तॆळिवागादु। अत्तॆळिवु इराद पोदु ऒरु पजऩमुम् सॆय्यवागादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भजति मां सर्वभावेन – he will also worship ME in all ways, ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते – means whatever is prescribed as the ways of worshipping ME as the means to attain ME, in all those ways he will worship ME.
@@ -196,6 +211,11 @@ Whatever love is evoked in Me towards one approaching Me by all forms of knowled
 सर्व-विध-भजन-करणं च, स्वरूपान्यथात्वात्।  
 न चारोप्य स्तुतिः; अनूर्जितत्वान् निष्फलत्वाच् च।  
 न चात्र हेतु-फल-भाव-विवक्षा -- "एतद् बुद्ध्वा बुद्धिमान् स्यात्"
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु ऎल्लावऱ्ऱिऱ्कुम् मूलमागै याल् इदैयऱिन्दवऩ् ऎव्वऴियिलुम् इऴियिलामागैयाल् अन्दन्द वऴियै यऱिन्दवर् अऩैवरिडमुम् अव्वऴियाग पजऩम् सॆय्गिऩ्ऱवर् अऩैवरिडमुम् नाऩ् वैत्तिरुक्कुम् प्रीदि सेर्न्दाल् ऎव्वळवागु मो, अव्वळवु प्रीदि इवऩिडम् ऎऩक्कॆऩ्ऱऱिवायाग।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

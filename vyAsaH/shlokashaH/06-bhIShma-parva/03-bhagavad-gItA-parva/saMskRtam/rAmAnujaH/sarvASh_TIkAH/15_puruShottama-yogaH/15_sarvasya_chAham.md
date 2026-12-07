@@ -70,6 +70,11 @@ www.sadgopan.org
 आत्मत्वोपपादनायोक्तं **सर्वं मत्-सङ्कल्पेन नियच्छन्न्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वऩुमावेऩ् अदावदु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तयोः सोमवैश्वानरयोः सर्वस्य च भूतजातस्य सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – In the heart which is the n the heart which is the place where knowledge arises, which knowledge is the source of all functioning and non arises, which knowledge is the source of all functioning and nonfunctioning of the host of beings and of moon and fire,
@@ -115,6 +120,11 @@ So the Srutis declare in the following texts: 'Entering within, He is the ruler 
 <details><summary>वेङ्कटनाथः</summary>
 
 **तथाहुर्** इति। नियमनार्थम् अन्तः-प्रविष्टत्वेनात्मत्वेन चेमम् आहुर् इत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेऩ् ऎऩ्ऩैच् चॊल्वदु वेदमॆऩ्ब तै नाऩे यऱिवेऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -191,6 +201,11 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 श्रुत्य्-उपबृंहण-स्मृति-भ्रम-व्युदासायाह -- **स्मृतिर्** इति।  
 बाह्य-विषयानन्वितत्व-मत-व्युदासायोक्तं **पूर्वानुभूत-विषयम्** इति।  
 प्रत्यभिज्ञान-प्रत्यक्ष-व्यावृत्त्यर्थं **मात्र**-पदम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रबञ्जत्तै अऴियुम् मरमॆऩ्ऱु कूऱि अदिल् सिक्कुण्ड जीवऩ् सुत्तनिलैयैच् पॆऱुदल् परमबुरुषऩै प्रबत्ति सॆय्वदालॆऩ्ऱार्, अवऩ् मूलमे इवऩुक्कु ऎप्पलऩुमॆऩ्ऱुम् कूऱिऩार्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -408,6 +423,11 @@ I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, t
 अन्त-शब्दस्य कथं फल-परत्वम् इत्य् अतस् तद् उपपादयति -- **फले ही**ति।  
 "अहं हि सर्व-यज्ञानां भोक्ता च प्रभुर एव च" \[9।24\] इतिवत्।  
 "वेदैश् च सर्वैर् अहम् एव वेद्य" इत्य् अनेन फलित-सर्व-कर्म-समाराध्यत्वानन्तरं तत्-फल-प्रदत्वोक्तिस् तैर् एव सङ्गतेति सूचयन् फलितम् अर्थं स-संवादम् आह -- **वेदोदित-फलस्ये**त्यादिना।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि विरिवाग अन्द जीवर्गळै इरु निलैयिलिरुप्पदाल् इरुवगैयागप् पिरित्तु अवर्गळुक्कु मेम्बट्टवऩ् पुरुषोत्तमऩ् नाऩॆऩ्ऱु परमार्त् तोबदेसम् सॆय्गिऱार्-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -98,6 +98,11 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 **नित्य-नैमित्तिक**-शब्देन फलाभिसन्धि-पूर्व-कर्म-व्युदासः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैये निऩैप्पदुम् ऎऩ्ऩिडम् पलऩ् पॆऱुम् नोक्कमुम् उडैयऩाय् ऎऩ्ऩैये ऎप्पोदुम् वाऴ्नाळिल् निऩैत्तु वर वेणुम्। अव्वाऱु निऩैवु वरुदऱ्कुक् कारणम् वेऱु पलऩिल् नोक्किऩ्ऱि नित्यगर्माऩुष्टाऩत्तैच् चॆय्वदे।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अहरहः अनुस्मृतिकरं युद्धादिकं वर्णाश्रमानुबन्धि श्रुतिस्मृतिचोदितं नित्यनैमित्तिकं च कर्म कुरु - Also perform the mandatory daily and ocaasional duties ordained by shruti and smruti in accordance to one’s station in life ( station in life (वर्णाश्रम) such as wagin) such as wagin ) such as waging war etc. which help one in thinking about ME again and g war etc. which help one in thinking about ME again and again ( again (अनुस्मृतिकर), every day.), every day.
@@ -204,6 +209,11 @@ Thus, by means of adept thinking centred around Me, you will remember Me at the 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having laid down the common principle that the attainment of one's end is dependent on one's last thought, Sri Krsna proceeds to describe different modes of contemplation (Upasana) to be practised by the three groups of devotees for aciring their objectives. Of these, he first speaks about the modes of contemplation to be adopted by the seekers of enjoyments and power and the type of the last thought consistent with their contemplation.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् पाबम् पोग, सत्तुवगुणम् मऩत्तिल् मेलिट्टाल् अदु ऎऩ्ऩैये निऩैक्कुम्। वेण्डुम् पलऩ् अळिप्पवऩ् नाऩे ऎऩ्ऱ पुत्तियुम् निलैक्कुम्। इप्पडि नाऩ्गुविद पक्तरिल् ऒरुवऩागलाम्। ञाऩिये यावदु तरम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

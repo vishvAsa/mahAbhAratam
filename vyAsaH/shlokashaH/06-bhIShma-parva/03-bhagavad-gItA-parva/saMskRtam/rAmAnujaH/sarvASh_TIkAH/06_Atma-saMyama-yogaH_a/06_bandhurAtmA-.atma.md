@@ -87,6 +87,11 @@ In the case of one whose mind is not conered in this way, his own mind, like an 
 शत्रु-कृत्यम् इह शत्रुत्वं विवक्षितम् इत्याह -- **स्व-निश्श्रेयस-विपरीत** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्वळवु पगै अवऩ् मऩमे अवऩिडम् वैक्कुम् अदै वॆल्ला मल् विट्टाल् वॆऩ्ऱाल् अदे मिगवुम् अऩुगूलमागिऱबडियाल् अदु इल्लामल् इवऩुक्कु ऒरु पलऩुमिल्लै यागैयाल् वॆळि सत्रुवैप् पोल् अदै ऒऴिक्कलागादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 येन पुरुषेण स्वेन एव स्वमनो विषयेभ्यो जितं तन्मनः तस्य बन्धुः – Winning over the mind means making it to turn away from sense experiences and that is indicated in Bhashya as विषयेभ्यो जितम्. अनात्मनः - अजितमनसःस्वकीयम् एव मनः स्वस्य शत्रुवत् शत्रुत्वे वर्तेत - स्वनिःश्रेयसविपरीते वर्तेत इत्यर्थः – The mula sloka has आत्मैव. The meaning of एव is that is explained as स्वकीयमेव मनः. स्वकीयम् means the mind which is subservient to oneself, that itself has become an enemy is the bhava. One has to win over one’s mind by oneself. What was told earlier - Nigraha: kim karishyati – shastra also can not restrain one but can only provide the knowledge. And effort has to be put by oneself to control it is the bhava.

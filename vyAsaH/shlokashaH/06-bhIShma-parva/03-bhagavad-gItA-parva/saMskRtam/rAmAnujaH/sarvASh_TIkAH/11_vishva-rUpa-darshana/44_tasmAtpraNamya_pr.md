@@ -75,6 +75,11 @@ Just as, when entreated with salutation, a father will show mercy to his son, or
 **प्रसादये, सोढुम्** इत्याभ्याम् अर्थ-सिद्धं वदन् दृष्टान्त-दार्ष्टान्तिकयोः साधर्म्यम् उपपादयति -- **यथा कृतापराधस्यापीत्यादिना**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+युडैयरागिऱीर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथा कृतापराधस्य अपि पुत्रस्य, यथा च सख्युः प्रणामपूर्वकम् प्रार्थितः पिता वा सखा वा प्रसीदति; - just as a father who is prayed to by the son who has committed a sin, bowing down in reverence shows mercy, and a friend towards a friend who has sinned but is bowing down in reverence shows mercy, in the same way,

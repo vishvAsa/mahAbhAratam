@@ -89,6 +89,11 @@ It is not that these selves like you, who are subject to My Lordship, did not ex
 "न त्वं नासीः, नेमे जनाधिपा नासन्" इत्य् अन्वयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎल्ला आत्माक्कळुम् ऎल्लाक् कालङ्गळिलुम् इरुक्किऩ्ऱवैये ऎऩ्ऱु इदऩाल् सॊल्लियायिऱ्ऱु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 त्वन्मुखाः च एते ईशितव्याः क्षेत्रज्ञा न नासन् अपि त्वासन् । - The क्षेत्रज्ञाs that are addressed as ‘yourself’ त्वं, and you all यूयं, etc. differently are all belonging to the same group ईशितव्याः - all are being ruled over by ME.
@@ -184,6 +189,11 @@ Even as no doubt can be entertainted that I, the Supreme Self and Lord of all, a
 
 ननु मिथ्यात्वात् निषेध एवास्तु अनुषङ्गं विनेति [[वेन उश्वरार्धविरोधात्|चेत् न, उत्तरार्ध-विरोधात्]] ।
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इङ्गु जीवात्मावुक्कु अऴिवुण्डु ऎऩ्गिऱ सन्देहम् तीर्प्पदऱ्कु अदु नित्यम् ऎऩ्बदे पोदुमा यिरुक्क।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -286,6 +296,11 @@ For, different terms like 'I', 'you', 'these', 'all' and 'we' have been used by 
 **वयम्** इति स्वेन सहात्मतयैक-वर्गीकृतानन्त-व्यक्तित्वेन इति भावः।  
 
 **इति व्यपदेशाद्** इति -- न ह्य् अत्र "नाहम्" इति कश्चिद् अस्ति, न च "त्वम्" इति, नाप्य् "अन्य" इति प्रत्यादेशः कृत इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सर्वेच्वरऩुक्कुम् अऴिविल्लै ऎऩ्ऱु ऎदऱ्कागच् चॊल्व तॆऩिल् - त्रुष्टान्दमागच् चॊऩ्ऩदॆऩ्ग।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -469,6 +484,11 @@ As regards the theory of the Advaitins that the perception of difference is brou
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैप् पोल् नीङ्गळुम् ऎप्पोदुम् इरुक्किऩ्ऱीर्गळ् ऎऩ्ऱु उबदेसिक्किऩ्ऱार्। मेलुम्, सारा।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Now Bhashyakaarar states that all the acharyas accept that Krishna is Parama purusha and paramaartha drushti (one who knows reality). If Krishna is paramaartha drushti, he should teach paramaartha which He knows. And, what He has taught in this sloka is that the bheda is real. So, that should be paramaartha. There is nothing here which says everything is false or differences are all mithyaa etc. On the contrary, Krishna’s words here clearly state that Bheda is real.
@@ -522,6 +542,11 @@ The argument that the Supreme Being, though possessed of the understanding of no
 
 **नैतद् उपपद्यत** इति -- दृष्टान्त-मात्रम् उक्तं न तूपपत्तिः, प्रत्युतानुपपत्तिश् च विद्यत इति भावः।  
 अनुपपत्तिं सोदाहरणाम् आह -- **मरीचिकेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कः ऎऩ्ऱबडि मोक्षत्तुक्कुप् प्रदाऩ उबायमाऩ पगवाऩै कीदै मुक्कियमागच् चॊल्ल वेण्डि यिरुप्पदाल् तॊडङ्गुम् पोदे तऩ्ऩैये मुदलिल् उबदेसिप्पदु सालप् पॊरुन्दुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -617,6 +642,11 @@ Nor can the Lord be conceived as having been previously ignorant and as attainin
 ईश्वरस्य पूर्वम् अज्ञत्वे, शास्त्राधीन-ज्ञानत्वे, तद्-उपदेष्ट्रन्तर-सद्-भावे, भ्रान्त्य्-अनुवृत्तौ च श्रुति-स्मृति-विरोधम् आह -- **यः सर्वज्ञ** इति।  
 स्वरूपतः प्रकारतश् च सर्वं जानाति वेत्तीति विवक्षया **सर्वज्ञ-सर्व-विच्-छब्दयोर्** अपुनरुक्तिः;  
 सर्वं विन्दति प्राप्नोतीति वा **सर्ववित्**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मयोग क्ञाऩयोगङ्गळिलुम् जीवात्मा पर मात्मा ऎल्लोरुम् समर् ऎऩ्गिऱ अऱिवु वेण्डियिरुप्पदाल् तऩ्ऩै युम् मऱ्ऱु ऎल्लोरैयुम् इङ्गु मुदलिल् कूऱिऩार् ऎऩ्ऩलुमाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -772,6 +802,11 @@ The theory of the persistence of the sublated is thus impossible to maintain, as
 
 **अनादेर्** इति -- स्वरूपतः प्रवाहतो वा अनादेर् अन्यानिवर्त्यतयैतावन्तं कालम् अनुवृत्तस्य भेद-ज्ञान-कारण-भूतस्य दोषस्य यदि अद्वैत-ज्ञानेनापि नाशो न स्यात्, नित्य-संसारित्वं ब्रह्मणः स्याद् इति भावः।  
 अत्र **अज्ञानादेर्** इति कश्चित् पाठः; तत्रादि-शब्देन भेद-भ्रमस् तद्-विषयश् च गृह्यते।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अऴि वुऱुम् तेहङ्गळैविड वेऱाग आत्माक्कळै ऎडुत्तु नाऩ् नी 'ऎदिरिल् तॆरियुम् तेहङ्गळिल् उळ्ळ आत्माक्कळ् ऎल्लोरुम् ऎप्पोदुम् इरुक्किऩ्ऱवर्गळ् ऎऩ्ऱदाले जीवात्माक्कळ् पलर्, अवर्गळैविड ईच्वरऩ् ऒरुवऩ् वेऱु, ऎदिर्गालत्तिलुम् जीवात्माक्कळुक्कु ऒरुवरोडु ऒरुवर्क्को परमात्मावुडऩो ऐक्कियम् वारादु ऎऩ्ऱु इन्द मुदल् च्लोगम् तॆळिवाक्कुवदाल् इदऱ्कु इणङ्गवे मुऴु कीदैक्कुम् पॊरुळ् कॊळ्ळवेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -1097,6 +1132,11 @@ If it is maintained that the disciple's knowledge destroys ignorance etc., becau
 अथ परिहास-काकु-पूर्वम् अपच्छेदनयम् आशङ्क्य परिहरति -- **कल्पितत्वे ऽपीत्यादिना**।  
 एवम् उपदेशानुपपत्तौ तस्य सर्व-द्रष्टुर् एकस्यापि जीवस्य कदाचिद् अपि मोक्षायोगात्  
 शास्त्र-प्रयोजनम् अपि नास्तीति ततो ऽपि शास्त्रारम्भानुपपत्तिर् इति फलितम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्द च्लोगमुम् इदऱ्कु मेलुळ्ळ मूऩ्ऱु च्लोगङ्गळुम् सेर्न्दु मुऴु कीदैयिऩ् सुरुक्कमॆऩ्ऩलाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

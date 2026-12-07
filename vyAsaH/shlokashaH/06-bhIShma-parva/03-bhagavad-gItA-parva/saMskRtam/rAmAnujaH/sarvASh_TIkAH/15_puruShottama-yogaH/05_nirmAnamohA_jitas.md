@@ -39,6 +39,11 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 [[पूर्वलोके|पूर्व-श्लोके]] "निवर्तन्ती"तिवत् ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदऩैत् तऱ्काल अऩुबवत्तैक् कॊण्डुम् तॆळिविक्किऱार्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अमूढाः Those who are knowledgeable, निर्मानमोहाः and do not have the delusion of the nature of perceiving what is not ehe Self as the Self, जितसङ्गदोषाः who have over come the defect of attachment to sense objects caused by triguna, अध्यात्मनित्याः always contemplating on the nature of the Self, विनिवृत्तकामाः not having desire in anything other than the Atman, सुखदुःखसंज्ञैः द्वन्द्वैः विमुक्ताः who are liberated from the dualities called sukha-dukha, तत् अव्य यं पदं गच्छन्ति they attain the atma svarupa which is of the nature of boundless consciousness.

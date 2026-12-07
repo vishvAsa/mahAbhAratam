@@ -14,6 +14,11 @@ title = "10 वीतरागभयक्रोधा मन्मया"
 अयम् एव **वीतराग** इति श्लोकेनोच्यत इत्याह -- **तद् आहे**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अवदाररहस्यम् इव् वऴियिल् पलऩ् अळिक्कुमॆऩ्बदैये मूदलिप्पित्तु विरित्तुरैक्किऱार् -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 वीतरागभयक्रोधाः Being devoid of desire, fear and anger, मन्मयाः having his mind steadfast in me मामुपाश्रिताः having taken refuge in ME बहवः ज्ञानतपसा पूताः many having become pure due to the meditation of the form of knowledge of my incarnations मद्भावमागताः have attained my nature.
@@ -80,6 +85,11 @@ Gist: Many persons being devoid of desire, fear or anger and having their mind f
 तद्-अर्थम् एव हि शब्दः, न तु अन्तिम-प्रत्ययादि-विवक्षया ।  
 [[भषक त्वम् मनुष्यशब्दः ख्यादीनामपि|अत एव मनुष्य-शब्दः स्त्र्यादीनाम् अपि]] सङ्ग्राहक इत्य् अभि-
 
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुऩ्ऩे अवदार रहस्य सिन्दऩै सॆय्गिऩ्ऱार्क्कु पक्तियिलोप्र पत्तियिलो नोक्कु प्रबलमागुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -174,6 +184,11 @@ Many may have changed in this way having been purified by the tapas (austerity) 
 <details><summary>आदिदेवानन्दः</summary>
 
 It is not that I protect only those who resort to Me in incarnations in the shapes of gods, men etc.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पिऩ्ऩे अवदाररहस्य सिन्दऩै सॆय्बवरुक्कु तडै सॆय्युम् पाबङ्गळ् नीङ्ग, विरैविल् पलऩाम्.इव् इरण्डाम् अंसत्तैयुम् अऱिविक्कवे aager gar AaRa: ऎऩ्ऱु सेर्त्तुच् चॊऩ्ऩदुबोलुम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

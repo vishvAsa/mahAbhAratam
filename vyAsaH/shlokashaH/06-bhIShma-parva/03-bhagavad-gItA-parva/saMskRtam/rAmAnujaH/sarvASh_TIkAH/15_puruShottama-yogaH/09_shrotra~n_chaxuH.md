@@ -30,6 +30,13 @@ Presiding over these sense-organs, of which the mind is the sixth, the lord of t
 तथा इन्द्रियाणि तद्-आधार-भूत-सूक्ष्म-सहितान्य् एव कृष्यन्त इति सूच्यते ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इन्दिरियङ्गळिऩ् पॆयरैक् कूऱि अवऱ्ऱिऩालावदैयुम् अऱिविक्किऱार्—
+
+वरुगिऱाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कानि पुनः तानि इन्द्रियाणि? इत्यत्राह -

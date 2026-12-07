@@ -60,6 +60,11 @@ In regard to those who seek victory I am policy which is the means of getting vi
 **विजिगीषूणां जयोपाय-भूता नीतिर्** इति बुद्धि-व्यापार-विशेषो विवक्षितः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴे 'पूदानामस्मि सेदना' ऎऩ्ऱविडत्तिल् असेदनत्तिऩुम् वेऱुबाट्टिऱ्काऩ अऱिवु ऎऩ्ऱ कुणम् पॊ तुवागक् कूऱप्पॆऱ्ऱदु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विजिगीषूणां जयोपायभूता नीतिः अस्मि - I am the policy which is the means by which those desiring victory achieve victory.
@@ -151,6 +156,11 @@ I am the wisdon of those who are wise.
 "भूतानाम् अस्मि चेतना" \[10।22\] इति चैतन्य-मात्रस्य पूर्वम् उक्तत्वाद्  
 अत्र **ज्ञानं ज्ञानवताम्** इति पुरुषार्थौपयिकातिशयित-ज्ञान-विशेषोऽभिमतः;  
 "तज् ज्ञानम् अज्ञानम् अतोऽन्यद् उक्तम्" (तज् ज्ञानम् एवाह तपोऽन्य-रूपं) \[वि.पु.6।5।87\] इतिवत्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पोदु सिऱन्द ञाऩम् सॊल्लप्पट्टदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

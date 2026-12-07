@@ -47,6 +47,11 @@ Sanjaya said Having thus spoken, Sri Krsna, who is the great Lord of Yoga, namel
 प्रशासितृ-शब्देनाधिष्ठातृत्वं विवक्षितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ई (त्रुदराष्ट्रऩुक्कु) सञ्जयरे सॊऩ्ऩ पेच्चु
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सञ्जय उवाच

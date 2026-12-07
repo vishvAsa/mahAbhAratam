@@ -128,6 +128,11 @@ Seeing Duryodhana rather despondent, Bhishma in an effort to cheer him up, roari
 Observing his (Duryodhana's) despondecny, Bhisma, in order to cheer him, roared like a lion, and then blowing his conch, made his side sound their conchs and kettle-drums, which made an uproar as a sign of victory.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+परविऩालुम् अदऩाल् उमदु पिळ्ळैगळिऩ् नॆञ्जुगळे पिळक्कप् पट्टऩ ऎऩ्ऱ इप् पेच्चिऩिऩ्ऱु तऩ् मक्कळुक्कुत् तोल्वि ऎऩ्ऱु त्रुदराष्ट्रऩ् तॆळियलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तस्य विषादम् आलोक्य भीष्मः तस्य हर्षं जनयितुं सिहनादं शङ्खाध्मानं च कृत्वा शङ्खभेरीनिनादैः च विजयाभिशंसिनं घोषं च अकारयत् - On seeing Duryodhana’s despondency, Bhishma roared like a lion, blew his conch and made others sound loudly various instruments such as Bheri and others generating a resounding noise indicating their desired victory.
@@ -365,6 +370,11 @@ Arjuna and the Lord of all lords, Sri Krishna, blew their divine conchshells Paa
 <details><summary>आदिदेवानन्दः</summary>
 
 Sanjaya said to Dhrtarastra: Then, seeing the Kauravas, who were ready for battle, Arjuna, who had Hanuman, noted for his exploit of burning Lanka, as the emblem on his flag on his chariot, directed his charioteer Sri Krsna, the Supreme Lord-who is overcome by parental love for those who take shelter in Him who is the treasure-house of knowledge, power, lordship, energy, potency and splendour, whose sportive delight brings about the origin, sustentation and dissolution of the entire cosmos at His will, who is the Lord of the senses, who controls in all ways the senses inner and outer of all, superior and inferior - by saying, 'Station my chariot in an appropriate place in order that I may see exactly my enemies who are eager for battle.'
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सञ्जयर् पोरैप् पऱ्ऱि इवऩुक्कुच् चॊल्वदॆल्लाम् इऩियावदु महाराजर्मऩम् तिरुन्दुमा ऎऩ्ऱ नोक्किऩालॆऩ्ग।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -87,3 +87,8 @@ All these are knowers of sacrifices Their sins are destroyed by sacrifices
 
 Thus these persons perform different types of Karma Yoga depending on their capacity starting with sacrifice of material objects to the control of breath. Devoted to sacrifices comprising obligatory and occasional and initially Pancha- Maha - Yajna (text 3.10), they have their sins cleansed. Those who sustain themselves on the residue from sacrifices 'realise the self which has Brahman for its soul' (30).
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+[[२९-तमस्य व्याख्या दृश्या।]]
+</details>

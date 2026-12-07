@@ -38,6 +38,11 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 [[मनु|ननु]] ख्याति-लाभ-[[पूजारूपैहिकफललये|पूजा-रूपैहिक-फल-त्रये]] सति एक-मात्रोक्तिः कुत इति चेत् — आह — [[कमेति|क्रमेति]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सास्त्रत्तिल् विदिक्कप्पट्ट यागत्तैये सास्त्रत्तिऱ् सॊऩ्ऩ पलऩुक्कागवे! ऒरुवऩ् सॆय्वदाऩालुम् पॆरियोईडैय अऩुमदि यैप् पॆऱ्ऱे सॆय्यवेण्डुम्। तगाद इडत्तिल् प्रदिक्रहम् सॆय् यामल् सास्त्रम् इसैन्द मुऱैयिल् पॆऱ्ऱ त्रव्यत्तैक् कॊण्डु हविस्सु मुदलाऩवऱ्ऱै सेगरिक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.13 17.13
@@ -90,6 +95,11 @@ which is 'Asrstanna' viz., which uses offerings (materials) not sanctioned by th
 > यजमानो हि भिक्षित्वा प्रेत्य चण्डालतां व्रजेत् इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अददऱ्काऩ मन् द्रङ्गळैच् चॊल्लिच् चॆय्य वेण्डुम्। विदित्त तक्षिणैयै प्रीदि युडऩ् अळिक्क वेण्डुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मन्त्रहीनम् अदक्षि अदक्षिणं, - Without reciting mantras and without offering dakshina or gifts,
@@ -108,6 +118,11 @@ Sloka
 <details><summary>आदिदेवानन्दः</summary>
 
 which is performed without recitation of hymns; and which is bereft of gifts and faith.
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+च्रत्तैयुडऩ् सॆय्य वेण्डुम्। अव्वाऱिऩ्ऱि ऎन्द अंसत्तिल् कुऱैवाऩालुम् तामसमे। अदऱ्कु ऎव्वाऱु पलऩ् अळिप्पदु ऎऩ्बदैत् तक्कवाऱु अळिप्पवऩे अऱिवाऩ्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -146,6 +161,11 @@ The sacrifice which is without authorisation, which makes use of materials not s
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, to explain the threefold division of austerities according to their source in the Gunas, Sri Krsna describes their differences in respect of the body, speech and mind:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+टर्बत्तिऱ्कागच् चॆय्बवरिडम् इन्द तोषमॆल्लाम इरुक्कुम्। इदु सास्त्रम विदित्त यज्ञत्तैप् पऱ्ऱियदु - विदिक्कप्पडाददु एदेऩुम् अवरवर् वेद पाह्यर्गळैप् पोल् कऱ्पऩै सॆय्दु सॆय्वार् कळागिल् अदु आसुरम् असास्त्रियम् इव्वगुप्पिऩिऱ् कूड सेरादु।
 </details>
 </details>
 </details>

@@ -13,6 +13,11 @@ title = "40 अज्ञश्चाश्रद्दधानश्च"
 ॥4.40॥ उक्त एवार्थो व्यतिरेकेण स्थाप्यते -- **अज्ञश् च** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ञाऩमुम् च्रत्तैयुम् मिगवुम् वेण्डुमॆऩ्ऱार्। संसयमागिऱ ञाऩम् मिगवुम् कॆट्टदॆऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अज्ञश्च One who does not have the knowledge (of the Self) अश्रद्दधानश्च does not have faith also
@@ -56,6 +61,11 @@ The teaching of the previous sloka is repeated considering the negative aspects 
 नित्यस्यात्मनः पुरुषार्थ-शून्यत्व-लक्षणस्य विनाशस्य पूर्वापर-भावेन सन्तन्यमानस्य प्राचीनस्यैवानुवृत्ति-प्रदर्शनाय  
 प्रकृति-प्रत्ययार्थ-भेद-विवक्षया **नष्टो भवतीत्य्** उक्तम्।  
 "विनष्टा वा प्रणष्टा वा" [वा.रा. 5।13।15] इत्यादिषु प्रध्वंस-व्यतिरिक्त-विषये प्रयोगो ऽप्य् अनेन सूचितः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऩत्तिल् उडैयऩुम् रग सुगमॆऩ्बदेयिल्लै। ञाऩमिल्लामैयालुम् ञाऩम् इरुन्दुम् उबायत्तै यऩुष्टिक्क तुरिदप्पडामैयालुम् मऩिदऩुक्कु नष्टमे। अदु पोल् संसयमे युडैयवऩुक्कुमाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -123,6 +133,11 @@ When this knowledge taught to him about the real nature of the self is doubted, 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+संसयप्पडुगिऩ्ऱवऩ् पॆरिय कार्यङ् गळैच् चॆय्य इऴियमाट्टाऩ्। अप्पोदु प्राक्रुद वुलगप् पलऩ् कळुमिल्लै मोक्षमेदु। इदु निऱ्क.ऎदिलुम् संसयप्पडुगिऩ्ऱ वऩुक्कु वीण् सिन्दैयुम् व्यागुलमुमे ऎप्पोदुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् उपदिष्टेआत्मयाथात्म्यविषये ज्ञाने संशयात्मनः अयम् अपि प्राकृतलोको न अस्ति, न च परः, धर्मार्थकामादिपुरुषार्थाः च न सिद्ध्यन्ति, कुतो मोक्ष इत्यर्थः – In the 31st sloka also नायं लोकोऽस्त्ययज्ञस्य – Loka was given the meaning of पुरुषार्थs attainable in the world. Here also the words अयं लोकः परः लोकः does not relate to this world and heavens since it is Mokshashastra, the other world means Moksha. When one doubts the means to attain liberation itself, how can it be possible to attain any other पुरुषार्थ Is the bhava. शास्त्रीयकर्मसिद्धिरूपत्वात् सर्वेषां पुरुषार्थानां शास्त्रीयकर्मजन्यसिद्धेः च देहातिरिक्तात्म-निश्चयपूर्वकत्वात्; अतः सुखलवभागित्वम् आत्मनि संशयात्मनो न संभवति – The fruits of Yajnas are heavens etc. as it is said ज्योतिष्टोमेन स्वर्गकामो यजेत etc. – and that fruit of the form of svarga cannot be attained while in this body but in another birth. If the body is destroyed and one does not believe in the existence of the Self, how can such benefit be possible for such a person? So belief in the existence of Atma who is different from the body is very necessary even for any other purushartha. Even artha and kaama attained in this world should be according to dharma. And धर्म is known from shastras only. So for all these, absolute faith or belief in shastras is necessary. It is not easy to get such belief or faith as there are so many different darshanas and even charvaka is called a darshana, though नास्तिक दर्शन. It is very easy to get distracted into various theories and thoughts which are against the shastras. In respect of extra-sensory aspects –
@@ -181,6 +196,11 @@ For all the ends of human life can be achieved through the actions which are pre
 यद् वा ऽनन्त-सुख-दुःख-भोग-रूप-निश्श्रेयस-निरय-पर्यन्त-संशयस्य मनस्-ताप-हेतुत्वात्  
 तदानीन्तन-दुःखाभिप्रायेण **न सुखम्** इत्य् उक्तम्।  
 अथवा पुरुषार्थ-योग्यताभिमान-मूल-सुखाभावो ऽभिप्रेतः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अदऩाल् पलऩ् पॆऱ उबायम् सॆय्यामऱ् पोऩालुम् मुऩ्विऩैप् पयऩाय् सिलवऱ्ऱैप् पॆऱ्ऱिरुन्दालुम् अदऩ् मूलमुम् सुगमिल्लै। आगैयाल् तॆळिवाऩ ञाऩत्तै विरुत्ति सॆय्य वेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

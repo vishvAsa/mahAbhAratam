@@ -65,6 +65,11 @@ Great warriors like Karna, Duryodhana, etc., hitherto held you in high esteem as
 सुग्रहत्वं चात्र सुग्रहत्वाभिमान-विषयत्वम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पोरिल् वॆऱ्ऱि यॆऩ्बदु ऎऩ्ऱुम् ऒरुवऩ् पक्कमे यॆऩ्ऱ निलै यिल्लै। माबॆरुम् कूट्टमाऩ ऎदिरिगळिऩ् वलिवु इप्पोदे मिगवा यिरुप्पदाल्, नीयुम् उट्पुगुन्दु पार्त्तु विलगुगिऱ पडियाल् अच्चत् तिऩाल् नी विलगिऩाय् ऎऩ्ऱ अवर्गळदु अऩुमाऩम् ताऩ् उलग सम्मदमागुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 येषां कर्णदुर्योधनादीनां महारथानाम् – What is told in mula as येषां indicating ‘being well known’ is commented upon as karna, duryodhana and others. By this, the huge अपकारs which they did is being reminded. Even though
@@ -112,6 +117,11 @@ The reply would be: To 'Mahaarathis' like Karna, Duryodhana, you, who were estee
 These great warriors will think of you as withdrawing from battle out of fear.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+महारदर्गळल्लरो अव्वाऱु ऊहिप्पवर्। वीर क्षत्रियऩ् विवेगियाऩवऩ् पोरिलिऴिन्दवरिडत्तिल् स्नेहम् वैप्पदुण्डो?
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 अवरु महारथरु, ऎन्दिगू सुम्मनिरुवदिल्लवु. निन्नन्नु हिम्बालिसि बन्दु बन्धिसि ऎळॆदुकॊण्डु होगुवरु, हीगॆ बहु लाघववन्नु हॊन्दुवि.
@@ -131,6 +141,11 @@ Because turning away from battle does not happen in the case of brave enemies th
 
 **बन्धु-स्नेहाद्** इत्याद्युक्तां शङ्कां निराकरोति -- **शूराणां हीति**।  
 यदि शूरत्व-वैरित्वयोर् अन्यतरन् न स्यात्, तदा युज्येताप्य् अन्यथा-सिद्धिर् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अस्त्तान स्नेहमागैयाल् - तगादविडत्तिल् अऩ्बागैयाल् अदै अऩुमाऩम् सॆय्यार्। (मंस्यन्दे ऎऩ्ऱदे सरियाऩ पाडम्।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

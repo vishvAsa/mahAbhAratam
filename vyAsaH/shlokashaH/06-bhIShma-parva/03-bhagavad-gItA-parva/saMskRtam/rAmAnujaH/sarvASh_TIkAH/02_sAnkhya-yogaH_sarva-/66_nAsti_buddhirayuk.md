@@ -54,6 +54,11 @@ In him who does not focus his mind on Me but is engaged only in the control of s
 अति-चिर-काल-प्रयासेनापीत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+आत्मसिन्दऩैयुमिल्लै। ऎÀतु1.- मोक्षसुगम् ऎदु?
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मयि संन्यस्तमनोरहितस्य स्वयत्नेन इन्द्रियनियमने प्रवृत्तस्य कदाचिद् अपि विविक्तात्मनिषया बुद्धिः न सेत्स्यति ।  
@@ -120,6 +125,11 @@ In one who cannot think of the pure self, there arises the desire for sense obje
 
 इत्याद्य्-आनुगुण्येन शान्तिं विशिनष्टि -- **विषय-स्पृहा-शान्तिर्** इति।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+'युक्त आसीद मत्परः' ऎऩ्ऱबडि ऎऩ् विषयमाऩ योगम् सॆय्याद वऩुक्कु इन्द्रिय जॆयमिल्लैयागैयाल् स्तिद प्रज्ञदैयिल्लै.ई कळ्ळ ऎऩ्बदु ऎदऱ्कॆऩ्ऩिल्, स्त्तिदप्रज्ञऩावदऱ्कुप्पोल् सिरस्साऩ योगत्तिल् इऴियुम्बोदुम् तऩ् विषयमाग योगम् सॆय्यवेण्डुमॆऩ्बदऱ्काग। इदऩै आऱाम् अत्यायत्तिल् कुऱिप्पार्।
+</details>
 </details>
 
 
@@ -135,6 +145,11 @@ How can eternal and unsurpassed bliss be generated in him who is not serene but 
 <details><summary>वेङ्कटनाथः</summary>
 
 अशान्तस्यैव स्वर्गादि-सुख-लाभाद् अमृतत्व-प्रकरण-सिद्धं सुखस्य विशेषम् आह -- **नित्य-निरतिशयेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+(इन्द च्लोगत्तिऩाल् योगाङ्गमाऩ प्रत्याहार-तारणा-तियाऩङ् गळुम् पलऩुम् पगवाऩ् तिरुमेऩियै त्याऩम् सॆय्यादवऩुक्किल्लै यॆऩ्ऱदुमाम्।) कीऴे इन्दिरियङ्गळ् सञ्जारम् सॆय्दालुम् वागिल् तॆळिवे यॆऩ्ऱार्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -156,6 +171,11 @@ Whence will there In the case of him whose mind is not dedicated to Me and who i
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna speaks again of the calamity that befalls one who does not practise the control of the senses in the way prescribed above:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मऩम् तऩक्कु विदेयमऩ्ऱि इन्दिरियङ्गळुक्कु विदेय माऩाल् वरुम् तीम्बैक् काट्टुगिऱार्-
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

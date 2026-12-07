@@ -18,6 +18,11 @@ title = "16 कर्मणः सुकृतस्याहुः"
 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इव्वाऱु पिऱन्दवर्गळिळ् पिऩ्ऩे पॆऱुम् पलऩ्गळैक् कूऱुगिऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सुकृतस्य कर्मणः For good deeds सात्विकं निर्मलं फलम् the fruits are pure which increase the quality of satva आहुः that is what the knowledgeable ones say. रजसः फलं तु while the fruits of rajas दुःखम् are only grief they say. तमसः अज्ञानं फलम् the fruits of tamas are ignorance. एवं सत्त्ववृद्धौ मरणम् उपगम्य आत्मविदां कुले जातेन अनुष्ठितस्य सुकृतस्य - फलाभिसन्धि-रहितस्य मदाराधनरूपस्य कर्मणः फलं पुनः अपि ततः अधिकसत्त्वजनितं निर्मलं दुःखगन्धरहितं भवति, इति आहुः, सत्त्वगुणपरिणामविदः ।  

@@ -13,6 +13,11 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 ॥10.11॥ उक्त-बुद्धियोगोत्पत्ति-प्रतिबन्ध-निरसनं **तेषाम् एव** इति श्लोकेनोच्यत इत्य् अभिप्रायेणाह -- **किञ्चेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि उण्डाक्कुम् पुत्तियोगत्तिऱ्कु एदेऩुम् तडै उण्डागिल् अदऩैयुम् विलक्कुगिऱेऩ् ऎऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 10.11 10.11 10.11 किं च –
@@ -93,6 +98,11 @@ To show favour to them alone, abiding in their mental activity, i.e., establishe
 [[अनुग्रहाथै तदधिगमाधि करणो का निपुनिवृत्ति समर्थ बुद्धियोगोत्पादनार्थम्|अनुग्रहार्थं — तद्-अधिगमाधिकरणोक्त-??-निवृत्ति-समर्थ-बुद्धि-योगोत्पादनार्थम्]] ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैये पॆऱ विरुम्बि अऩ्बुडऩ् पजऩम् सॆय्गिऩ्ऱवर्गळुक्कु नाऩ् अळिक्क निऩैत्त पुत्तियोगत्तिऱ्कुत् तडैयाऩ सिल पाबम् इरुक्कुम्। अदऩाल् एदेऩुम् विषयत्तिल् पऱ्ऱु विळैयुम्.अदऱ्कु अवर्गळ् मऩत्तिल् निऩ्ऱु ऎऩदु कल्याणगुणङ्गळिल् अऱिवै विळक्कुवेऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनुकम्पार्थम् – This indicates the अनुग्रहविशेष – अनुकम्पा indicates अनिष्टनिवृत्तिपूर्वकैष्टप्राप्तिहेतु - the special grace of Lord which leads to attainment of the ultimate goal through elimination of all evils. This is also going to be told as मदनुग्रहायपरमम् (11-1). So it is not mere सहजकारुण्य as अर्थ also is very meaningful. Hence the word अनुकम्पार्थम् is commented as अनुग्रहार्थम्. अहम् – The स्वरूप of Bhagavan having ज्ञान, शक्ति, कारुण्य, दिव्य मङ्गलविग्रह which are useful for अनुग्रह is indicated by this word.
@@ -144,6 +154,11 @@ To show My grace on them alone, I, having established Myself in their mind with 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus having heard of the Lord as having a host of auspicious attributes, and of the extent of His sovereign glories which are unie and different from all others and which generate unsurpassed bliss in listeners, - Arjuna desired to listen to the details about them and said:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩदु पोक्यदै नऩ्गु उणरप्पॆऱ्ऱु अवर्गळ् विषयप्पऱ्ऱऱ्ऱु अन्द पुत्तियोगत्तैप् पॆऱुवर्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

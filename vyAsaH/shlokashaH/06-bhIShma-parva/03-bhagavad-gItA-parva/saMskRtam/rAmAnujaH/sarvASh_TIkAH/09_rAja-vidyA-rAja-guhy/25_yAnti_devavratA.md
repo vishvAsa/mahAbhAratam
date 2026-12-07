@@ -19,6 +19,11 @@ title = "25 यान्ति देवव्रता"
 सङ्कल्प-भेदाद् विचित्र-फल-साधनत्वं ज्योतिष्टोमादिष्व् अपि सिद्धम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पित्रुक्कळैप् पॆऱुवर्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 This great wonder is most surprising! That is performing the same karma, due to the difference in mere sankalpa, some become beneficiaries of very meager fruits and of the nature of falling down from their attainment while some get to attain the Supreme, Parama arama Purusha, which is of urusha, which is of the form of unsurpassed ultimate ltimate bliss and they attain the state of non-return to this world for ever.
@@ -133,6 +138,11 @@ Those who intend worshipping manes, resolving 'Let us worship the manes through 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+सङ्गल्प्पम् सॆय्दु आरायक्षराक्षसबिसासादिगळैक् तिप्पवर् यारैक् कुऱित्तु आरादऩम् सॆय्गिऩ्ऱऩरो, अवर्गळैप् पॆऱ्ऱु अवर्गळ् अळिक्कुम् पलऩैये पॆऱुवारागैयाल्, ऎऩ्ऩैप् पॆऱ्ऱुप् पलऩ् कॊळ्वदुम् ऎऩ्ऩैक् कुऱित्तु आरादऩम् सॆय्द पोदेयाम्.(Cris ऎऩ्गिऱ अबिसप्तम् मुऩ् सॊऩ्ऩवर्गळोडु इवर्गळुक्कु ऒत्तुमैयैक् काट्टुम्, आरादिक्कप्पट्टवरिडम् पलऩ् पॆऱल् ऎऩ्बदु ऎल्लोरुक्कुम् ऒक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ये च पितृयज्ञादिभिः पितॄन् यजामहे इति पितृयजनसंकल्पाः, ते पितॄन् यान्ति – Those who do sankalpa to worship Pitrus with pitruyajna and others, they attain Pitru saayujya.
@@ -158,6 +168,11 @@ But those who, with the same rites of worship, worship Me with the intention, 'L
 न तु ज्योतिष्टोमादि-वाक्यवत् फलार्थोपाय-विधानं क्रियत इति ज्ञापनाय यत्-तच्-छब्द-विन्यासेन व्याख्यातम्।  
 देवेषु व्रतं येषां ते **देवव्रताः**,  
 भूतान् उद्दिश्येज्या येषां ते **भूतेज्याः**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पॆऱुम् पेऱ्ऱिलुळ्ळवासियै नऩ्गु उणर्न्दाल् तेवबित्रुबूदङ्गळुक्कागच् चॆय्युम् सॆयल्गळै ये ऎऩक्के आरादऩमागच् चॆय्वर्।)
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

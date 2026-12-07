@@ -41,6 +41,11 @@ title = "13 त्रिभिर्गुणमयैर्भावैरे�
 उत्पत्ति-प्रलययोर् अविरोधं सर्वेषु कल्पेषु तस्यैव कारणत्वं चाभिप्रेत्योक्तं -- **काले काल इति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+- वस्तुक्कळाले इवै सात्विग राजस तामसङ्गळागैयाल् इवऱ्ऱिऩ् अऩुबवम् तुक्कमुम् अज्ञाऩमुम् कलन्देयिरुक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 त्रिभिः गुणमयैः Having an abundance of the qualities which are three namely saatvika, raajasa and taamasa, एभिः भावैः by these substances मोहितम् इदं सर्वं जगत् this entire world being confused एभ्यः परम् different from all these being superior to all अव्य यं being of the same form without any modifications मां नाभिजानाति is not knowing ME. तदेवं चेतनाचेतनात्मकं कृत्स्नं जगत् मदीयं काले मत्त एव उत्पद्यते, मयि च प्रलीयते, मयि एव अवस्थितं, मच्छरीरभूतं मदात्मकं च, इति अहम् एव कारणावस्थायां कार्यावस्थायां च सर्वशरीरतया सर्वप्रकारोऽवस्थितः । अतः कारणत्वेन शेषित्वेन च ज्ञानाद्यसंख्येयकल्याण-गुणगणैः च अहम् एव सर्वैः प्रकारैः परतरः । मत्तः अन्यत् केन अपि कल्याणगुणगणेन परतरं न विद्यते । एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भो तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि तैः एव त्रिभिः गुणमयैः निहीनतरैः क्षणध्वंसिभिः पूर्वकर्मानुगुण-देहेन्द्रियभोग्यत्वेन अवस्थितैः पदार्थैः मोहितं देवतिर्यङ्मनुष्यस्थावरात्मना अवस्थितम् सर्वं इदं जगत् न अभिजानाति ।  
@@ -138,6 +143,11 @@ Such being the case, I am superior to these entities composed of the alities of 
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इवऱ्ऱिऱ्कु मेलाऩ ऎऩदु अऩुबवत्तिल् अक् कलप्पिऱ्क्कु इडमिल्लै.इङ्गुप् पॆऱुम् आऩन् दम् ऎऩ्ऩैयऩुबविक्कुम् आऩन्दत्तिल् कडलिल् कुळप्पडि नीर्बोल् अडङ्गिक् किडक्कुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि - Thus being superior to all objects which are having the qualities of satva, rajas and tamas, being associated with unique groups of auspicious qualities, by means of the most enjoyable modes of those auspicious qualities, being superior and always being of the same unchanged form, even then,
@@ -191,6 +201,11 @@ How is it possible that all experiencing beings think as enjoyable objects which
 > विष्णु-माया-महावर्त-मोहान्ध-तमसावृताः (वि॰ पु॰ 5।30।17)
 
 इत्यादिकम् अत्रानुसन्धेयम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वस्तुक्कळ् अऴिवुऱुवऩवागैयाल् इव्वाऩन् दम् अऴिवुऱुम्। ऎऩ्ऩैप् पॆऱ्ऱाल् आऩन्दम् निलैक्कुमॆऩ्ऱबडि।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

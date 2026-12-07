@@ -97,6 +97,11 @@ Answer – There is no place for imagining the power of words here – शब्
 क्वचिद् अव्यवहितं, क्वचिज् जीव-व्यवहितं च सामानाधिकरण्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎः अऩ्बु - सन्द्रऩ् नाऩ्। रामक्रुष्णात्यवदारङ्गळ् पोले विष्णुमूर्त्तियुम् अवदारमे यऩ्ऱि अङ्गुत् तऩि जीवऩ् किडैयादु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आदित्यानाम् – Means among the sons of अदिति. Twelve आदित्यs are born of कश्यप and अदिति – विष्णु, इन्द्र, अर्यमा, धाता, त्वष्टा, पूषा, विवस्वान्, सविता, मैत्र, वरुण, अंशु and भग. They are called द्वादशादित्यs (वि.पु. 1-15-132,133). यः उत्कृष्टः - The genitive case – षष्ठी विभक्ति is in निर्धारणार्थ here – specifying one among them. That is indicated as उत्कृष्टः. Among various substances mentioned here for some their excellence is directly known while for some it is temporary. So सामानाधिकरण्य is some cases is direct while in some cases it is through जीवात्मा. ज्योतिषां रविः अंशुमान् – The meaning of ज्योतिषाम् is told as प्रकाशकानाम् in a general sense. The adjective जगति told makes it clear that it is not परंज्योति who is Paramatman because the brilliance of Sun is negligible in front of Bhagavan and it is given by HIM only – तस्य भासा सर्वमिदं विभाति. So जगति is used to indicate it. The word रविः applies equally to all the आदित्यs and hence bhashya is आदित्यगणः. मरीचिः मरुताम् – There are 49 मरुत्s. They are sons of दिति. They are present as seven groups of seven each.
@@ -163,6 +168,11 @@ Of luminuous bodies, namely, among luminaries in the world, I am the sun, the mo
 परन्तु लक्षणा ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩवे विष्णुवै विबूदि यॆऩ्ऱदु, अङ्गु ऒरु आत्मा तऩक्कु नियाम्यमॆऩ्बदालल्ल।'मऱ्ऱ आदित्य मूर्त्तिगळालाम् सूर्य प्रमणादि व्याबारङ्गळ् जीवर्गळै यिडैयिट्टु ऎम्बॆरुमाऩिऩ् नियमऩत्तिऩालाम्; विष्णुमूर्त्तिया लामवै नेरागवे' ऎऩ्गिऱ सिऱप्पिऩालॆऩ्ग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वेषां स्वेन अविनाभाववचनात् । अविनाभावश्च नियाम्यतया इति 'मत्तः सर्वं प्रवर्तते' (10।8) इति उपक्रमोदितम् – A doubt is raised here – In statements such as – यज्ञदत्तं विना अन्ये गृहे न सन्ति, रज्जुं विना सर्पादिकं नास्ति –
@@ -210,6 +220,11 @@ Of Maruts I am the paramount Marici.
 मरुतो वायव एकोनपञ्चाशद् दिति-पुत्राः; येषां सप्तकाः सप्त गणा भवन्ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+रविः, मरीसिः ऎऩ्ऱ वस्तुक्कळिल् पगवाऩुडैय अऩुप्रवेसम् अदिगम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मरुताम् उत्कृष्टो मरीचिः यः सः अहम् अस्मि – Among the Maruts, I am Marichi who is the superior.
@@ -249,6 +264,11 @@ Of constellations, I am the moon. The genitive case here is not to specify one o
 
 इति -- तत्राह -- **भूतानाम् अस्मि चेतनेतिवद्** इति।  
 मुख्ये सम्भवति लक्षणा न न्याय्या; न चात्र सर्वत्र निर्धारणार्थता -- "भूतानाम् अस्मि चेतना" \[10।22\], "सर्गाणाम् आदिर् अन्तश् च मध्यं चैवाहमर्जुन" \[10।32\], "वादः प्रवदताम् अहम्" \[10।32\], "अहम् एवाक्षयः कालः" \[10।33\], "उद्भवश् च भविष्यताम्" \[10।34\], "द्यूतं छलयताम् अस्मि" \[10।36\], "तेजस् तेजस्विनाम् अहम्" \[7।10\], "जयो ऽस्मि व्यवसायो ऽस्मि" \[10।36\] इत्यादिषु निर्धारणाभावात्; अतो ऽत्र चन्द्रस्य नक्षत्र-जातीयत्वाभावात् षष्ठ्य्-अभिहितस्य सम्बन्ध-सामान्यस्य प्रमाण-सिद्ध-विशेषे पर्यवसानम् इति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नट्चत्रङ्गळै विड सन्दिरऩिडमुम् अदु मिक्कदेयागुम्। आऩाल् रवियुम् सोदिगळि लॊऩ्ऱागुम्। मरीसियुम् मरुत्तुक्कळिल् ऒऩ्ऱाम्। अव्वाऱु नट्चत्रङ् गळिलॊरुवऩागाऩ् सन्द्रऩॆऩ्ऱ वासियुण्डु। अऩुप्रवेसम्, अबि माऩम्, नियमऩसक्ति अदिगमॆऩ्बदे पॊदुवाग अऱिय वेण्डुवदु-
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

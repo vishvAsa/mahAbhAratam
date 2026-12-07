@@ -42,6 +42,11 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 एकस्मिन्न् एव वाक्ये उभयं [[पृथकूपृथगम्वेतीति|पृथक् पृथग् अन्वेतीति]] भावः ।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इऩि ताऩम् (कॊडै) मूऩ्ऱुविदमाग मॊऴियप् पॆऱुम्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.20 17.20

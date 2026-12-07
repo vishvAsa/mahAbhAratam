@@ -58,6 +58,11 @@ and is not therefore disturbed by the Gunas through hatred and longing
 अविचाल्यत्व-विवरणाय **द्वेषाकाङ्क्षा-द्वारेणे**ति विचलन-प्रकारोक्तिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इत्त सलोगमुम् अडुत्त च्लोगमुम् 25वदु च्लोगत्तिऩ् नाऩ्गाम् पादत्तुडऩ् सेरुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 गुणैः द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण यो न विचाल्यते; - in the same way, does not get mentally disturbed by satva and other gunas through hatred or liking towards everything else (other than Atman),

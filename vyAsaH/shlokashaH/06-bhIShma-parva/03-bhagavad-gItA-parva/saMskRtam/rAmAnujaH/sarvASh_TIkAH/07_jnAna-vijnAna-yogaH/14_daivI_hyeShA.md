@@ -34,6 +34,13 @@ title = "14 दैवी ह्येषा"
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडियुळ्ळ निलैयै उणर्न्दवर् एऩ् संसारत्तिलिऴिगिऩ्ऱऩ रॆऩ्ऩिल् -
+
+कीऴे ऎट्टुविदमाग असेदऩ वस्तुविऩ् उट्पिरिवैयुम् अवऱ्ऱोडु जीवरासिगळिऩ् सेर्क्कैयैयुम्। अवऱ्ऱिऩुळ् ताऩ् पुगुन् दिरुप्पदैयुम्, पलगाल् स्रुष्टि प्रळयङ्गळैयुम् कूऱि इव्वुण्मै यै अऱियामैयाल् संसार पन्दमॆऩ्ऱु मुक्कुणमुळ्ळ वस्तुवै मायै यॆऩ्बदाल् माया ऎऩ्ऱ सॊल्लुक्कुप् पॊय् ऎऩ्ऱ पॊरुळ् पॊरुन्दादु। पलविडङ्गळिल् माया ऎऩ्ऱ सॊल् प्र योगिक्कप्पडुगिऱदु। ऎङ्गुम् आच्चर्यमाऩ कार्यम् सॆय्युम् वस्तु ऎऩ्ऱ पॊरुळे पॊरुन्दुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 14 – first half
@@ -161,6 +168,11 @@ The word Maya is used for the effects of the three Gunas, because it has got the
 माया-शब्द-प्रयोगस्य सत्य-विषयत्वाद् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पालऩाऩ प्रह्लादऩैक् काप्पदऱ् काग पगवाऩ् सम्बरासुरऩाल् प्रयोगम् सॆय्यप् पॆऱ्ऱ आयिरक् कणक्काऩ मायैगळैत् तऩ् तिरुवाऴियिऩाल् अऴित्तरुळिऩाऩ्' ऎऩ्ऱ विडत्तिल् मायै ऎऩ्बदऱ्कुप् पॊय् ऎऩ्ऱ पॊरुळ् पॊरुन्दुमा? कयिऱ्ऱैप् पाम्बाग निऩैत्ताल् अप् पॊय्प् पाम्बाऩदु, इदु पाम्बऩ्ऱु, कयिऱे ऎऩ्ऩ तत्वञाऩत्तिऩाल् नीङ्गुमल्लदु तडिया लडिक्कप्पडुवदऩ्ऱे। तिरुवाऴियायुदत्तिऩाल् अऴिक्कप्पडुम् मायै कळ् पॊय् वस्तुक्कळामो।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 19 19-19 19 19,20) इत्यादौ – This prakruti has got the name माया due to its capability to create wonderful effects just like the st like the आसुरास्त्र, राक्षसास्त्र etc. which are also called by similar name due to their effects. There is also usage like that. In Vishnu Purana it is said thus: ‘Then to protect him (Prahlada) came the supreme chakra ordered by Bhagavan and sporting a a garland of flames, having the name Sudarshana and most coveted. Moving fast knowing the steps of Shambarasura, that Sudarshana chakra which was protecting the boy destroyed the thousands of wonderful effects created by Shambarasura one by one’.
@@ -227,6 +239,11 @@ Even with regard to magicians, when the term, Mayavin (one who possesses Maya) i
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+जऩगरुडैय कुलत्तिल् तेव मायैये उरुवॆडुत्तु सीदैयायिऱ्ऱॊऩ्ऱाल् पॊय् सीदैयॆऩ्ऱदागुमो? इप्पडि प्रक्रुदियिल् उट्पट्ट सिल विसित्र वस्तुक्कळे मायैयाऩाल् प्रक्कुदि अऱ्पुदमाग ऎल्लाम् पडैप्पदाल् अदै मायै यॆऩ्ऱु सॊल्लत् तट्टॆऩ्ऩ? इन्द्रजालादिगळैच् चॆय्बवऩै मायावि ऎऩ्गिऱोम्। अदुवुम् अवऩ् वैत्तिरुक्कुम् मन्द्रम् ओषदि मुदलाऩ वै उण्मैयायिरुन्दु अऱ्पुद कार्यम् सॆय्वदाल्दाऩ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतो माया मायाशब्दो न मिथ्यार्थवाची । ऐन्द्रजालिकादिषु अपि केनचिद् मन्त्रौषधादिना मिथ्यार्थविषयायाः पारमार्थिक्या एव बुद्धेः उत्पादकत्वेन मायावी इति प्रयोगः - So the word माया does not mean मिथ्या or false. Even in case of magic ( of magic (इन्द्रजाल) by using some mantra or medi) by using some mantra or medi ) by using some mantra or medicine an idea of reality is created in the mind in cine an idea of reality is created in the mind in respect of things which are false and so the usage of मायावी for those who do that is found.
@@ -283,6 +300,11 @@ The Maya of the Lord, which is absolutely real and which consists of the Gunas, 
 > स्व-याथात्म्यं प्रकृत्यास्य तिरोधिः शरणागतिः (गी.सं. 11)
 
 इति। चोद्य-परिहारतां दर्शयन्न् उपसंहरति -- **अत** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इप्पडि मॆय्वस्तुक्कळे मायैयाऩबोदु अवऱ्ऱालुण्डाऩ पॊय् वस् तुक्कळै मायै यॆऩ्बदुम् अव्वाच्चार्य वस्तुवाल् सॆय्यप्पट्ट मैयिऩालाम्; पॊय् ऎऩ्ऱ कारणत्तिऩालल्ल। मेगङ्गळिऩ् ऎऴुच्चि। कडल् अडङ्गि यिरुक्कै, काऱ्ऱिऩ् किळर्च्चि, निच्चलुम् सूर्यऩ् उदयमा किऩ्ऱमै,सन्दिरऩिऩ् पिऱैगळिल् एऱ्ऱक्कुऱैवु,ऎऩ्ऱाऱ् पोऩ्ऱ वैविष्णुविऩ् मायैगळ् ऎऩ्ऱाल् यारुम् सॆय्यवागामल् अवर् सॆय्युम् आच्चर्यगरमाऩ वगैगळ् ऎऩ्ऱ पॆरुळे यल्लदु ऎल्लाम् पॊय् ऎऩ्ऱ पॊरुळल्लवे?
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -345,6 +367,11 @@ Sri Krsna teaches the way of deliverance from Maya: (b) But those who take refug
 उपासन-प्रकरणत्वाद् वक्ष्यमाणार्तादि-चतुष्टय-साधारणत्वाच् चोपासनाङ्ग-भूता प्रपत्तिर् अत्रोच्यत इत्य् अभिप्रायेणाह -- **मायाम् उत्सृज्येति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पॊय्वस्तुविल् विष्णुविऩ् पॊय् ऎऩ्ऱ पॊय्क्कु ऒरु विसेषमो, आगैयाल् माया ऎऩ्ऱ सॊल्लैक् कॊण्डे मयङ्गुवदो मयक्कुवदो मायैयेयाम् 'ऎऩ्बर्, साङ्गरात्वैदिगळ् नीङ्गलाग, मऱ्ऱ अत्वैदिगळुम् मऱ्ऱ मदत् तिऩरुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 When Krishna says that the entire world does not know HIS wonderful nature due to the delusion caused by Prakruti, Arjuna would naturally ask ‘then what is way to escape this bondag bondage of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad e of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad Yamunacharya
@@ -381,6 +408,11 @@ In the Bhashya मदीयां गुणमयीं मायां तर�
 <details><summary>आदिदेवानन्दः</summary>
 
 Why, then do all not take recourse to refuge in the Lord which is conducive to the worship of the Lord;
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+प्रबत्तियुम् पक्तियुम् सॆय्दे इम् मायैयैक् कडक्क वेण्डुमॆऩ्ऱदालुम् इदु पॊय्यल्लवॆऩ्बदु तॆळिवाम्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

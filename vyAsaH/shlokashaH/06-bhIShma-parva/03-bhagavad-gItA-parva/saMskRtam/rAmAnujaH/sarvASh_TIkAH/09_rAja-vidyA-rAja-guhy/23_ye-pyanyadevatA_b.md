@@ -18,6 +18,11 @@ title = "23 येऽप्यन्यदेवता भक्ता"
 तु-शब्दः शङ्का-निवृत्त्य्-अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+महात्माक्कळ् मोक्षम् पॆऱ्ऱु निलैप्पदऱ्काग ऎल्लाप् पाडुम् पडुम् नीर्, तेवदान्दरङ्गळै आरादिप्पवर्गळिडमुम् करुणै कूर्न्दु मोक्षमळिक्कलागादो। अवर्गळ् अऱियामलिरुन्दालुम् उण्मै यिल् अन्दक् कर्माक्कळ् उमदु आरादऩम् ताऩे ऎऩ्ऩ, उत्तरम् अरुळिच् चॆय्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ये अन्यदेवताभक्ताः Those who are devoted to other deities श्रद्धयान्विताः यजन्ते worship them with shraddhe or faith तेऽपि they also कौन्तेय Hey Arjuna, अविधिपूर्वकं without having the knowledge taught in the Vedas मामेव यजन्ति worship ME only.
@@ -41,6 +46,11 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 <details><summary>वेङ्कटनाथः</summary>
 
 **अन्य-देवता-भक्ता** इत्य् एतत्-समभिव्याहार-फलितम् **इन्द्रादीन्** इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+'वेऱु तेवदैगळै आरादित्ताल् अन्द कर्माक्कळ् अवर्गळ् मूलम् पलऩै अळिक्किऩ्ऱऩ ऎऩ्बदु, उण्मैयिल् अवै ऎऩदु आरादऩमागिऱबडियाल्' ऎऩ्गिऱदु वेदम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -77,6 +87,11 @@ They worship the deities without knowing what is prescribed in the Vedas that Bh
 इत्यादौ चेति भावः।  
 "**माम् एव यजन्ति**" इत्य् अन्तं शङ्कितानुवाद-रूपं; शेषं तु विधेय-रूपम् इत्य् अभिप्रायेणाह -- **अपि त्व्** इति।  
 विधिः स्व-ज्ञान-द्वारा यस्य पूर्वं कारणं, तद् विधि-पूर्वं; तद्-अन्यद् अविधि-पूर्वकम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदैयऱियामल् अवर्गळै आरादिक्किऩ्ऱऩर्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -158,6 +173,11 @@ For all Vedanta texts lay down that the Supreme Person alone is to be worshipped
 हविर्-उद्देश्य-परम-पुरुष-विशेषणतयेन्द्रादीनाम् उद्देश्यानुप्रवेशः, यथा प्रतर्दन-विद्यादिषूपास्यानुप्रवेश इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नाऩ् अवर्गळुक्कु आत्मावागैयाल् ऎऩदु आरादाऩमागवे अवैयामाऩालुम् अवर्गळ् अव्वाऱु अऱिय विल्लैये,(अवर्गळ् इन्द्रादिगळैयुम् आरादिक्किऱ पोदु ऎऩ्ऱ एवगारम् कूडुमो ऎऩ्ऩिल्, ऎऩ्ऩै आरादिक्काम लिल्लै यॆऩ्ऩलाम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधत् आत्मभूतस्य परमपुरुषस्य एव साक्षात् आराध्यत्वं विदधाति – The entire group of Vedanta Vakyas while establishing the aspect of Indra and other Gods, who are existing as the sharira (body) of Paramapurusha, being objects of worship in Karmas actually establish that Paramapurusha who is the inner stablish that Paramapurusha who is the inner-self of all is the one worshipped directly. When one performs those karmas with such knowledge that Bhagavan is the Atman and all karmas are for worshipping HIM only, it becomes विधिपूर्वक and when karmas are not done with such knowledge they becomes t done with such knowledge they becomes अविधिपूर्वक – अज्ञानपूर्वक without
@@ -233,6 +253,11 @@ The meaning is that in the Caturhotri sacrifice like Agnihotra, the full moon an
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अल्लदु नाऩे आरादऩत्तिऱ्कु मुडिवॆल्लै यागिऱेऩ् ऎऩ्ऱदाम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 मुन्दॆ मेलिन प्रमाणवाक्यद अर्थवु क्लिष्टवादुदरिन्द ऎल्लरू अर्थ माडिकॊळ्ळलाररागि अदन्नु तावे व्यक्तपडिसुत्तारॆ. चतुर्होतारो - नाल्कु होतृगळुळ्ळ कर्मगळु अवु यावुवॆन्दरॆ, अग्नि होत्र दर्शपूर्ण मासवे मॊदलाद कर्मगळु, यत्र ऎम्बुदक्कॆ सतिसप्तमि अर्थवॆन्दु, परमात्मन्य् आत्मतयावस्थिते सत्य् एव - याव परमात्मनन्ने आत्मावागि वुळ्ळवुगळागिरुवुवो आ कारणदिन्द ऎम्ब भाववु, तच्छरीरभूतैर् इन्द्रादिदेवैः - आ परम पुरुषनिगॆ शरीरभूतवाद इन्द्रादि देवतॆगळिन्द, इमांसम्पदं गच्छन्ति-ई कर्मगळु इन्द्रादि देवतॆगळ आराधनरूपवागि, इन्तह श्रेयस्सन्नु हॊन्दिवॆ ऎम्ब तात्पर्यवु. यत्र ऎन्दु “अन्तः प्रविष्ट श्यास्ता जनानां सात्मा” (यजु, आर. ३. १०. २) इत्यादिगळल्लि प्रसिद्धवागि हेळिद पददल्लि सर्वाभि प्रायवू अडगिवॆ ऎम्ब भाववु. आदुदरिन्दले श्रुतियु यत्र आद ऒडनॆये सम्पदं गच्छन्ति ऎन्दु हेळि, अप्रधानवागि देवैः ऎन्दु कॊनॆयल्लि हेळिरु इदॆ. ई अभिप्रायगळॆल्ला प्रतर्दनादि विद्यॆगळल्लि सुव्यक्तवु. प्रतर्दनरु इन्द्रनन्नु कुरितु हेळुत्तारेनॆन्दरॆ, यावुदु हिततमवॆम्बुदु निनगॆ चॆन्नागि तिळियुवदु, परम पुरुषार्थक्कागि यारन्नु उपासिसलि ऎम्बुदागि प्रश्नॆयु; इदक्कॆ इन्द्रनु “मामुपास्व” नन्नन्ने उपासिसु ऎन्दु उत्तर कॊट्टनु. इदु हेगॆ समञ्जसवु? ऎम्बुदु, शास्त्रदृष्टातु उपदेशः वामदेववत्” ऎम्ब ब्रह्म सूत्रदल्लि (१. १. ०१) उपपादितवु. इद्रनन्नु उपासिसिदरॆ प्रतीका लम्बनवागुवदरिन्द अधिकारिगॆ मोक्षविल्लवु. प्रतर्दन विद्यॆयु मोक्ष प्राप कवु. हागादरॆ उपदेश हेगॆ ऎन्दरॆ “शास्त्र दृष्टातु उपदेशः” - (शा. सू.१ १.३१) वेदान्त शास्त्रद प्रकार समञ्जसवे; अदु बोधिसुत्तदेनॆन्दरॆ “ऐददात्ममिदं सत्वं”“ अन्तः प्रविष्ट शास्ता जनानां साता“आत्मनि आर्ष” “एष सत्व भूतान्तरात्मा” इत्याद्यनेक प्रमाणगळ रीत्या शास्त्र दृष्टि यिन्दले मां उपास्य ऎन्दु इन्द्रनु हेळिदुदु; आदुदरिन्द इन्द्रनिगॆ आत्मा वाद परम पुरुषने उपासनॆन्दु इन्द्रन उपदेशवु, वामदेवरु हागॆये उपदेशिसिरुत्तारॆन्दु वामदेववत् ऎन्दु हेळल्पट्टितु.
@@ -251,6 +276,11 @@ They are not following the teachings of Vedanta texts which declare that 'the Su
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, the votaries of the three Vedas do not understand that these rituals form the worship of the Supreme Person and that He alone is to be worshipped. As they do not do so, they become experiencers of limited results, and they are again liable to fall into Samsara. Sri Krsna gives expressions to this:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेऱु तेवदैगळ्मूलम् वरुम् पलऩुम् ऎऩ्ऩाल् वरुगिऱदॆऩ्बदै यऱिन्दाल् ताऩे अरुळ् पुरियुम् ऎऩ्ऩै ये, अवर्गळै विट्टु, आरादित्तु नल्ल पलऩ् पॆऱलामॆऩ्ऱु तोऩ्ऱुम्।)
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

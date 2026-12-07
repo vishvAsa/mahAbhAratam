@@ -44,6 +44,11 @@ title = "+रामानुजः"
 तद्-अन्विततया ऽन्यद् अत्रोच्यत इत्य् अभिप्रायः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+उबासऩम् सॆय्गिऱवर् पलविदमायिरुप्पर्, वॆव्वेऱु पलऩै विरुम्बुवदालॆऩ्बदु विळक्कप् पॆऱ्ऱदु। इऩि, उबासऩत्तिऩ् स्वरूबम् विळक्कप् पॆऱुम्। अदऱ्काग उबासिक्कप्पडुम् वस्तुविऩ् मेऩ्मैयुम् उबासिक्कुम् महात्माक्कळिऩ् सिऱप्पुम् सॊल्लप्पडुम्। -पगवाऩ् सॊऩ्ऩार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 The distinguishing characteristics which differentiate the four types of seekers w ishing characteristics which differentiate the four types of seekers were ere told. Now the greatness or eminence of Paramapurusha, the Supreme Person who is the object of meditation and the distinction of Jnanis will be researched and the nature of meditation which is earched and the nature of meditation which is of the form of Devotion or Bhakti is going to be told.

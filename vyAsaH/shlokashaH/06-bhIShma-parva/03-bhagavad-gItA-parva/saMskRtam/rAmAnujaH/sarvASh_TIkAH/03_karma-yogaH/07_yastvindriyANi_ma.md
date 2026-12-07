@@ -59,6 +59,11 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कर्मेन्दिरियङ्गळ् वॆऱुमऩे इरा। अडक्किऩाल् तगाद विषयङ् गऩिले नम्मै मीऱिच् चॆल्लुम्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः – In the beginning itself, a karmayogi is praised by rejecting one who wants to get into jnanayoga as a first step. This is also the sangati, continuing what is already being told and is indicated by the word अतः. पूर्वाभ्यस्तविषयसजातीये – What was told in the sloka न हि कश्चि त् क्षणमपि.. as the reason for jnanayoga being difficult to perform, the same reason is being told here as very useful and so easy to chose for karmayoga. Doing karma is natural for the senses and so it is more logical and easy for one to chose.
@@ -104,6 +109,11 @@ Conseently, he who, with aspiration to have the vision of the self, directs his 
 
 "कर्मेन्द्रियैर्" इत्य् अनेनाभिप्रेतं सौकर्यं विशदयति  
 "स्वत एव कर्म-प्रवणैर् इन्द्रियैर्" इति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+वेऱु पऱ्ऱिऩ्ऱि मऩत्तिऩाल् अवऱ्ऱै नमक्कु वेण्डुम् सास्त्रीय कर्माविल् इऴियच् चॆय्य वेण्डुम्। अप्पोदु नाऩ् सॊऩ्ऩ पुत्तियोगत्तैयुम् कॊण्डु पऱ्ऱऱ्ऱुच् चॆय्दाल् अदे कर्मयोगमागिऱदु।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -154,6 +164,11 @@ and who then begins to practise Karma Yoga, after renouncing attachment, with th
 
 वैशिष्ट्य-प्रकारं, विशेषस्य चावधिं दर्शयति  
 अ-सम्भाव्यमान-प्रमादत्वेन ज्ञान-निष्ठाद् अपीति।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अच्चॆयलिले मऩम् वेऱॊऩ्ऱै निऩैयादु। आगैयाल् सत्यासारऩावाऩ्।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

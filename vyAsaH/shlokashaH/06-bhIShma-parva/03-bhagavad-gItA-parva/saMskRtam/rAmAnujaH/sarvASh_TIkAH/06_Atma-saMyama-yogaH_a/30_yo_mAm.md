@@ -90,6 +90,11 @@ He who, having reached the highest stage of maturity, views similarity of nature
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इदु जीवात्मावुक्कुम् परमात्मावुक्कुमुळ्ळ ऒऱ्ऱुमैयैच् चॊल्लुगिऱदु। मुऩ् सॊऩ्ऩदे अदावदु ज्ञानागारमॆऩ्बदे परमात्म विषयत्तिलुम् ऒऱ्ऱुमैयागलाम्। अदऱ्कागत् तऩि सलो कम् वेण्डुवदिल्लै। ज्ञानागारऩायिरुन्दालुम् तऩ्ऩै जीवऩ् पाबियाग निऩैप्पदाल् 'अव्वाऱिऩ्ऱि अबहदबाप्मा ऎऩ्ऱ तऩ्मै ये इवऩुक्कुमुळ्ळदु अदु मोक्षत्तिलुम् तॆरियवरुम्। इप्पो तुळ्ळ पाबम् इयऱ्कैयाऩदऩ्ऱु' ऎऩ्ऱु तॆरिन्दुगॊण्डु अबहदबाप्मावागत् तऩ्ऩै उबासिक्क वेण्डुम्। अव्वाऱु उबा सऩत्तिऩाल् अव्वाऱु अऩुबवम् वन्द पोदु परमात्मावोडु ऒप्पुमैयैक् कण्डदाल् परमात्मावैये कण्डदु पोलाम्। तु वेदत्तिल् ओदप् पॆऱ्ऱ साम्यम्। पुण्यबाबे विदूय निरञ् ऐनः परमम् साम्यम् उबैदि" ऎऩ्गिऱदे मुण्डगोबनिषत्तु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः सर्वत्र आत्मवस्तुनि मां पश्यति, सर्वम् आत्मवस्तु च मयि पश्यति, - He sees similarity in all selves present everywhere with me, and sees in me similarity with all selves.
@@ -173,6 +178,11 @@ To him who perceives the nature of his own self, I am not lost on account of My 
 तादृशत्वानुसन्धानस्याभावो निषिध्यत इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+34-3 जीवात्मा तऩ्ऩै इव्वाऱु कण्डाल् अदु ऎऩ्ऩैक् कण्डदु पोलवे ऎऩ्बदऱ्काग ईऩत् ऎल् ऎऩ्ऱार्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तस्य स्वात्मस्वरूपं पश्यतः अहं तत्साम्यात् न प्रणश्यामि, न अदर्शनम् उपयामि, - Thus for him who realizes his essenti essential nature I will not be unperceivable due to being of similar nature. al nature I will not be unperceivable due to being of similar nature.
@@ -231,6 +241,11 @@ He (the Yogin) viewing his own self as similar to Me, always remains within My s
 
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+नालाम् पादम् ऎदऱ्कॆऩ्ऩिल्, ऎऩ्ऩै नाऩ् अबहदबाप्मावागक् कण्डु कॊण्डिरुक्किऱेऩे, इदुवे ऎऩक्कु अवऩैयुम् कण्डदु पोलागिऱ पडियाल् अवऩुक्कुम् तऩ्ऩैक् काण्बदु ऎऩ्ऩैक् काण्बदागुमे ऎऩ्ऱु अदऩै ऊर्जिदप्पडुत्तुगिऱार्। अदऩाल् अन्द साम्यम् उण्मैयाऩदु, स्तोत्रमऩ्ऱु।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मम अपि मां पश्यतः, मत्साम्यात् स्वात्मानं मत्समम् अवलोकयन् स न अदर्शनम् उपयाति – For me also, seeing me also due the same reason of similarity, he who is seeing his Self as of the same f also due the same reason of similarity, he who is seeing his Self as of the same form as mine, orm as mine, will not be away from my sight.
@@ -263,6 +278,11 @@ The one perceiving his own self as being similar to Me will remain within My sig
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna describes a still more mature steps (of Yoga):
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अव्वाऱे नाऩुम् काण्गिऱेऩादलिऩ् ऎऩ्ऱदुमायिऱ्ऱु।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -91,6 +91,11 @@ and who has thus abandoned all entrprises in which embodied beings are involved 
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+पक्कङ्गळिल् - सॊल्लप्पडुगिऱाऩ्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 Who 18 equal-minded towards the honour and dishonour arising from it (te, auch misapprehension of the body as the self) and towards the sides of friends and enemies arising therefrom, on account of the absence of any connection between these and himself, and who has accordingly given up all undertakings arising from his embodied existence he who 18 like this, he is said to have transcended the gunas He (Sri Krsna) mentions the principal cause in such transcendence

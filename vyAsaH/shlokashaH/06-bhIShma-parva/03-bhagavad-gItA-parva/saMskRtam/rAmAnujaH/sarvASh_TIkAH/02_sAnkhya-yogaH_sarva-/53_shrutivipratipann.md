@@ -87,6 +87,11 @@ When your intellect, which, by hearing from us, has become specially enlightened
 इत्यादिभिर् अनेकार्थतया प्रसिद्धो ऽयं शब्दस् तत्तद्-वाक्यानुकूलम् अनुसन्धेयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+समाधोयते अस्मिन् आत्मज्ञानं इति समाधिः, मनः । (ता। चान्द्र का) 54 तुवरैयिल् पुत्तियॆऩ्ऱुम् योगमॆऩ्ऱुम् पुत्तियोग मॆऩ्ऱुम् समत्व योगत्तैच् चॊल्लि वन्दार्। अदऩै इङ्गुम् सॊल्वदाऩाल् ऎऩ्ऱु ऎदिर्गालमागवुम्, अदऱ्कुप् पिऱगु योगम् पॆऱप्पोगिऱायॆऩ्ऱुम् सॊल्लवॊण्णादु। ऎऩवे कीऴ्च् चॊऩ्ऩ... पुत्तियोगत्तुडऩ् सेर्न्द कर्मानुष्टाऩत्तिऩिऩ्ऱु ऒरु पुत्ति वरुमॆऩ्ऱुम् अदऱ्कुप् पिऱगु ऒरु योगम् पॆऱ् वागुमॆऩ्ऱे इङ्गु स्वरसमाऩ पॊरुळ्।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 'योगे त्विमां शृणु ' इत्यादिना उक्तस्य आत्मयाथात्म्यज्ञानपूर्वकस्य बुद्धिविशेषसंस्कृत -धर्मानुष्ठानस्य लक्ष्यभूतं योगाख्यं फलम् आह
@@ -200,6 +205,11 @@ Listening to Me if your intellect has become enlightened specially 'having for i
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna, thus taught, estions about the nature of 'firm wisdom' which constitutes the means for the attainment of Yoga and which itself is attainable through Karma Yoga which consists in work with detachment, and also about the mode of behaviour of a man of 'firm wisdom.'
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्द पुत्तियाऩदु स्त्तिद परज्ञदै ऎऩ्ऱु मेले अर्जुऩऩदु केळ्वियिऩिऩ्ऱु तॆळिवाम्। अदऩ् पिऱगु वरुम् योगमाऩदु 'परदिरुष्ट्वा निवर्ददे ऎऩ्ऱु मेले सॊल्लुम् आत्म तर्सऩमागुम्।
 </details>
 </details>
 </details>

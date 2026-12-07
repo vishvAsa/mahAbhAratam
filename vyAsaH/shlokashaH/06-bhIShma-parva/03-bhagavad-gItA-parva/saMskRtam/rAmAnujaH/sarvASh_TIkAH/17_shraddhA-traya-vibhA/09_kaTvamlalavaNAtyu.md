@@ -115,6 +115,11 @@ Pungent foods are those which are unsuitable and difficult to be taken by others
 अतो ऽत्र प्रयोग-क्षण-प्रभृति प्रतिकूलतमानि द्रव्याणि तीक्ष्णानीत्य् अभिप्रायेणोदाहरति -- **अतिशैत्येति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+कीऴे सुगप्रीदि ऎऩ्ऱविडत्तिऱ् पोल् इङ्गे तुक्क सोग ऎऩ्ऱ विडत्तिलुम् पॊरुळ् कूऱिऩदु कॊळ्ग।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतिशैत्यातितैक्ष्ण्यादिना दुरुपयोगाः तीक्ष्णाः, - Those that are तीक्ष्ण are ones which are not fit for use due to being very cold or burning due to pungent spices.
@@ -227,6 +232,11 @@ They promote pain, sorrow and disease.
 शोक-प्रदत्वं तत्-परामर्शज-पश्चात्तापादिना,  
 आमयः काल-क्रमेण।  
 न केवलम् अत्रैव तमोवद् दुःखादि-हेतुत्वम्, अपि तु परम्परया पर-लोके देहान्तरे ऽपीत्य् अभिप्रायेण सत्त्व-वर्धक-सात्त्विकाहार-समान-न्याय-सिद्धम् अर्थम् आह -- **रजो-वर्धनाश् चेति**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+इल्लैयेल् मीमिसैयाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

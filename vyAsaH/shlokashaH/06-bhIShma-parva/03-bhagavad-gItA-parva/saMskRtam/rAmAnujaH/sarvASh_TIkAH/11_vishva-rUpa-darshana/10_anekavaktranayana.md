@@ -55,6 +55,11 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 देव-शब्दस्यात्रानुपयुक्त-जाति-विशेषादि-मात्र-निष्ठता-व्युदासार्थं  
 विग्रह-विशिष्ट-विषयत्व-प्रदर्शनार्थं च **द्योतमानम्** इत्य् उक्तम्।
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऒव्वॊरु मुगत्तिलुम् कण्गळ् पल ऎऩ्बदऱ्काग ऎऩ्ऱ सॊल्लैयुम् सेर्त्तदु।
+</details>
 </details>
 
 **अनन्तं** काल-त्रय-वर्ति-निखिल-जगद्-आश्रयतया देश-काल-परिच्छेदानर्हं,
@@ -100,6 +105,11 @@ title = "10 अनेकवक्त्रनयनमनेकाद्भु�
 "[[मानाजातीयेति|नाना-जातीयेति]]" — [[अनेकaraक बहुनेत्रद्यत्तादिजातीत्यर्थः|अनेक-वक्त्र-बहु-नेत्र-वत्तादि-जातीत्य् अर्थः]] ।
 
 [[हे|देहे]] शिरः-कण्ठ-मध्य-काय-पादादि-विभागार्थं मध्ये मध्ये [[विग्रहासम्बन्धत्यावश्यकत्वात्|विग्रहासम्बन्धस्यावश्यकत्वात्]] [[चित्र देशपरिच्छेदोऽपीदस्तीति|चित्र-देश-परिच्छेदो ऽपीहास्तीति]] भावः ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ण् ऎऩ्ऱ सॊल् मुगम् कण् नीङ्गलाग मऱ्ऱ अवयवङ्गळाल् प्रियदर्सऩऩ् ऎऩ अऱिविक्कुम्। वु ऎऩ्ऱदु ऎल् लाम् अप्राक्रुदमाय्, इव्वुलगिल् उण्डाऩवै यल्लवागैयाले।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -157,6 +167,11 @@ And the form beheld by Arjuna was like this: 'Divyam' meaning dazzling.
 "सर्वत्र मुख-युक्तम्" इति च परोक्तं (शं.) अयुक्तम्; पाणि-पादादिषु मुखाभावाद् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+तिरुमेऩि तिव्यमॆऩ्बदु 4म् अत्तियायत्तिलेये तॆरिन्दिरुप्प ताल् इङ्गुक् कूऱप्पडविल्लै। Tay ऎऩ्ऱ सॊल्लुम् तिरुमेऩिक्कु विसेषणमागैयाल् लावण्यत्तिऩ् मिगुदियैक् कूऱुम्।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 10 Having many mouths and eyes, many wonderful aspects, many divine ornaments, and many divine weapons held erect 11 Wearing divine garlands and apparel, anointed with celestial perfumes, full of all wonders, 542 resplendent, infinite and with faces in all directions (The form 18) infinite in the sense that it is incapable of being limited by place and time on account of its forming the support of the entire universe and persisting throughout triple time (te, the past, the present and the future) Viśvatomukham' means 'with faces in all directions' (The form has) divine apparel, perfumes, garlands, ornaments and weapons suitable to it He (Sri Krsna) further explains that same resplendence which has been indicated by the word, deva'
@@ -182,6 +197,11 @@ This form is adorned with divine raiments, perfumes, garlands, ornaments and wea
 अत्र **दर्शयामास** इति पूर्वेणान्वयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+मुदल् पूर्वार्त्तम्ऩिरि gऩः पऩrकिः ऎऩग ऎऩ्ऱ पुरुष सुक्तत्तै निऩैत्तुत् तॊडङ्गियदागलाम्।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 वस्त्र, गन्धमालिकॆगळु, आभरणगळु, आयुधगळु इवुगळिन्द अन्वितम्-कूडि कॊण्डिरुव, ई रूपदल्लि धरिसिरुव मालिकॆगळू, वस्त्रगळू, आभरणगळू, आयु धगळू सह ई नन्न लोकदवुगळ हागल्लदॆ शाश्वतवादवुगळॆन्दु तिळिसुवुदक्कागि, चित शब्दवू, दिव्य शब्दवू ऎन्दु भाविसतक्कद्दु. रूपमैश्वरं दर या मास ऎन्दु अन्वयवु. साश्चरमयं ऎन्दरॆ आश्चर भूत सताश्रयभूतं ऎन्दु श्री देशिकरु अर्थमाडिरुत्तारॆ, आश्चर करगळाद सत्व तत्वगळिगू आश्रय रूपवादुदु आ विश्वरूपवॆम्बर्थवु.
@@ -200,6 +220,11 @@ This form is adorned with divine raiments, perfumes, garlands, ornaments and wea
 <details><summary>आदिदेवानन्दः</summary>
 
 He explains the same resplendence expressed by the term 'Divyam':
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ऎऩवे स ऎऩ्ऱदु पादम् मुदलाऩवऱ्ऱैक् करुदियाम्। अङ्गेऩिऩ् ऎऩ्ऱु तलैयैच् चॊऩ्ऩा लुम् अवै तऩक्कु नेर्मुगमायिरुप्पदु पऱ्ऱि ऎ ऎऩ्ऱाऩ् इङ्गु। (11 दिवि सूर्यसहस्रस्य भवेत् युगपदुत्थिता । Lee N. P - 31-1-857आ
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

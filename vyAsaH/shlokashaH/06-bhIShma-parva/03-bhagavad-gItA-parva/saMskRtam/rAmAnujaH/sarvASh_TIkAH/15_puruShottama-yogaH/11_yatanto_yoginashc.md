@@ -13,6 +13,13 @@ title = "11 यतन्तो योगिनश्चैनम्"
 उक्त एवार्थः सहेतुकम् उपपाद्यते -- **यतन्त** इति श्लोकेन।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+ञाऩमॆऩ्ऱ मोहमे। उण्मैयाऩ आत्म स्वरूबम् ऎल्ला निलै कळिलुम् वेऱायिरुक्कुमॆऩ्बदै ज्ञाऩिगळे अऱिवार्गळ्।
+
+सास्त्र ज्ञाऩम् मट्टुम् काण्बदऱ्कुप् पोदादॆऩ्गिऱार्-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 www.sadgopan.org
@@ -64,6 +71,11 @@ The 'striving Yogins' i.e., those striving in the path of Karma Yoga etc., after
 वरणाभावः भगवद्-अवृतत्वम् ।  
 भगवत्-कर्तृक-वरणासंस्कृतत्वम् ।  
 [[शरणचरणाभावप्रयुक्तो|शरण-वरणाभाव-प्रयुक्तो]] वरणाभाव इति वा [[पाठ:|पाठः]]?
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+त ऎऩ् मुऩ् रऩ् ऎऩ्ऱु कीऴ्क् कूऱिय प्रबत्तियै मुक्यमागक् कॊण्डु मुयऩ्ऱाल् योगिगळागि उडलिऩुळ् मऱैन्द आत्मावैत् तऩिये काणलाम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -136,6 +148,11 @@ Through effect of 'sharanagathi' (self-surrender) prior to which they have been 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, it has been said that the self, whether released or not, is a manifestation of the glory (Vibhuti) of the Lord, Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light … is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life' (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+अन्द प्रबत्तियिऩाल् तिरुत्तम् पॆऱादवरुक्कु मऩच्चुत्तियिल्लै यागैयाल् ऎऩ्ऩ विदम् मुयऩ्ऱालुम् अदऩैक् काणलागादु। आग ऎऩ्ऩालेयावदाल् ऎऩ्ऩै आच्रयिक्त वेण्डुम्।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
