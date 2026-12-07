@@ -361,6 +361,13 @@ Thus, verily, he is My self.
 इति स्व-भक्त-स्तुति-परः श्लोकः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+पूर्वे ज्ञानीत्युक्तः अत्र ज्ञानवानित्युकश्चैक एव । अतिशायने मतुप् । तत्र म इत्येतत्तुल्यार्यकम प्रपद्यत इति । तस्याच वासुदेवः सर्वमिति विवरणम् । ज्ञानियेात् नाथ महाभूतान्यङ्कार इत्यादि विवक्षितार्थविषयकता। सोशः सर्वेभ्रकसाधारणः ।
+
+मत इति न शाङ्करपाठः । अन्यत्र च्यात् । श्रीभगवद्वता - म. 7. 19.
+</details>
+
 <details><summary>आदिदेवानन्दः - अग्रिम-श्लोकावतारिका</summary>
 
 The attainment of this state of mind reires innumerable auspicious births. It is attained after gaining the knowledge of the real nature of the self and the self feels that Its happiness consists in being a dependant (Sesa) of Myself.

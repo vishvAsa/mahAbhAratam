@@ -94,6 +94,13 @@ So engaged in appropriate actions, you can learn, according to the maturity of y
 **ज्ञानिनः** -- अहं वा अन्यो वेति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+कर्मयोगान्तर्गतयोः कर्माशज्ञानांशयोरुभयोरपि भगवत्प्रणनत्वात् यहश्वम् ।
+
+"ये तु खं सिरसीद भक्तिहीनास्तेषाममोभिरपि नैव यथार्थवशेषः" इति पूर्वार्धम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 काले प्रणिपात-परिप्रश्न-सेवादिभिः विशदाकारं ज्ञानिभ्यो विद्धि – All three aspects as told, prostrating at the feet of the Guru, enquiring with the right relevant questions and serving have to be done.

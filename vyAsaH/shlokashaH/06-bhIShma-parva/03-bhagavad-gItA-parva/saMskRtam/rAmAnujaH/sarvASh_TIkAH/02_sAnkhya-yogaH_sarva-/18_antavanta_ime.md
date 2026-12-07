@@ -356,6 +356,11 @@ Therefore the self is eternal, for (1) It is not a complex being of a single for
 एवं यथोचितम् अन्यद् अपि भाव्यम् इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+नन्वाकाशापेक्षया शस्त्रं सूक्ष्ममेव अल्पपरिमाणत्वादित्यवाह सूक्ष्मत्वस्य चेति । तत्प्रतिघातकत्वे सति तेनाप्रतिहन्यमानत्वं ततस्सूक्ष्मत्वम । द्वयोः पाषाणयोः मिथः प्रतिघातकत्वेऽपि कस्यचि सूक्ष्मत्वम् । अतोऽप्रतिहतत्वमपि निवेश्यम । आकाशाप्रतिहतत्वात् पुनश्शास्य सूक्ष्मत्वापतिरिति तत्प्रतिघातकत्वस्यात चित्रक्षा । स्वप्रतिघातक शस्त्रादिव्याप्यत्वरूप हेतोराकाशे · प्रभावान व्यभिचारः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वत्र देहे 'अहम् इदं जानामि' इति देहाद् अन्यस्य प्रमातृतया एकरूपेण उपलब्धेः – Here सर्वत्र is to be taken as covering entirety of deha. At each and every point of the देह there is this awareness of ‘I know this’ by which we can conclude that प्रमातृ who is atman and different from देह is known as one in the same way – एकरूप उपलब्धि. Though we say that my head-ache is fully relieved but I have pain in the leg etc. such व्यवहारs of सुख, दुःख in specific parts of body, the atman is निरवयवि only because everywhere in the body it is known as ‘I know this’ अहम् इदं जानामि only. OR, सर्वत्र देहे may also mean that in the multitude of varieties of bodies such as देव, मनुष्य etc. nowhere in any body the सावयवत्व of atman is experienced or known. The word अहम् in एकवचन (singular usage) in any body shows the एकत्व of the atman. By this, the fact that देह, इन्द्रिय, मनः, प्राण, धीभ्योऽअन्यो is also established. The word इदम् shows that देह is just like गृह, क्षेत्र etc – house, land etc. The usage of स्थूलोऽहम् etc are with an idea of अपृथक्सिद्ध for one who is knowledgeable, and due to भ्रान्ति for one who does not have the knowledge and so there is no दोष. प्रमातृतया – while knowing something atman is always known as प्रमातृ only. When not knowing anything also, न किञ्चिदहम् अज्ञासिषम् shows that he is known as प्रमातृ only. While knowing himself also, ‘अहं मां जानामि’ – shows that he is known as प्रमातृ clearly.

@@ -58,6 +58,15 @@ And the Mahatman, i.e., one whose resolves are always treu, reassured him who wa
 अप्रतिहत-सङ्कल्पत्वात् सर्वम् उपपन्नम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+शिव्दसद्भावात् तथेतिपदं चार्थे । श्राश्रमवानुषा वेति वचनक्रिया रूपवाक्यार्थेन दर्शयामासेत्येतद्वाक्यार्थसमुचय इत्युक्तं भवति ।
+
+भूदिति क्रियापदस्याभावाद माइस्थ नेत्यर्थस्वीकारे, न तं व्यथा नापि विमूढभाव इत्यर्थः स्यादिति भावः ।
+
+अयथासन्धिरार्षः |
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 The great Krishna who is of True Will – सत्यसङ्कल्प, reassured Arjuna who was terrified on seeing the unknown form by revealing HIS well known pleasant form.

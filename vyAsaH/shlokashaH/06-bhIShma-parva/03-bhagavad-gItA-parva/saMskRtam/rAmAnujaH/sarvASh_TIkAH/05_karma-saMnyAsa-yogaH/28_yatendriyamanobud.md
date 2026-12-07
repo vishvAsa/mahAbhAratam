@@ -71,3 +71,10 @@ The easy mode of accomplishing Karma-yoga with its auxiliaries made up of the de
 
 - ensuring that the senses / manas / intelligence are capable of only aiming at the 'vision of the self', being free from lust, fear and anger intent on the final goal of release, such a sage intent on 'the vision of the self' is almost liberated and is at the verge of ultimate fruition (28).
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मिति भावः ।
+
+विदितेति शाङ्करपाठो नास्मदिशः ।
+</details>

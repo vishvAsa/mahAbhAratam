@@ -322,6 +322,11 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 इत्याद्य्-अनन्यथा-सिद्ध-वैदिक-लौकिक-प्रयोगान् मनुष्यादि-शब्दानाम् आत्म-पर्यन्तत्वं मुख्यम् एवेति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+(ऊह इति । स्मृतिमुक्त्या तुमनुभवं ज्ञानपदेनोक्त्या न तर्क पोहनपजाति भावः । अतो न ज्ञानातिरिक्त मीमांसकपसिद्धोहनसकिरत्न ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वं मत्संकल्पेन नियच्छन् अहम् आत्मतया सन्निविष्टः - Sloka says सन्निविष्टः - residing. In order to show it is not like आकाश or ether, bhashya is आत्मतया सन्निविष्टः. Ether also resides but Paramatman is residing as the Self. That आत्मत्व is established as सर्वं मत्संकल्पेन नियच्छन्. तथा आहुः श्रुतयः – तथा आहुः means in order to control HE entered into all and stays as Self of all. 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3-11) – This shruti indicates that he did अन्तःप्रवेश for the purpose of शासन of all – HE is self of all. 'यः पृथिव्यां तिष्ठन्' (बृ. उ. 3-7-3) 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो… यमयति ।' (बृ. उ. 3-7-22) – Establishes that HE resides within everything, he controls and he is the Atman, अन्तर्यामी - controls all from within. 'पद्मकोश प्रतीकाशं हृदयं चाप्यधोमुखम् ।' (तै. ना. 11) 'अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म' (छा. उ. 8।1।1) इत्याद्याः – These are pramanas that HE resides in the heart. =========== स् मृतयःस्मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17

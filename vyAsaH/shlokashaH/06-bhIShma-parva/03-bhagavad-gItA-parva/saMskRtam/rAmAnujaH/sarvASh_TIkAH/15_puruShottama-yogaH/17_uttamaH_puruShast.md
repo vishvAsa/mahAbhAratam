@@ -118,6 +118,13 @@ How; 'Entering the threefold world,' supports it. 'Loka' (world) is that which i
 **स** इति -- परमात्मेति निर्दिष्ट इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अवेदं लोकद्वयं स्तोत्रभाष्ये (लो. 12) व्याख्यातम् ।
+
+उपपादकत्वेनेत्यस्य साधकत्वे ऽन्वयः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कथम्? – How is it known?

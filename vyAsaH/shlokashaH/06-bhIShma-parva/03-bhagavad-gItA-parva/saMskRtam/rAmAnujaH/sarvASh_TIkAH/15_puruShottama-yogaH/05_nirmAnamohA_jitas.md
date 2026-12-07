@@ -30,6 +30,13 @@ title = "05 निर्मानमोहा जितसङ्गदोषा"
 तद् एव विवृणोति -- **पुरातना ही**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+भाष्ये मायातरणमुक्तम् । असङ्गहेतुत्वपराण्येत्र वाक्यानि स्वयं दर्शयति तेषामिति । तत्रापि सङ्ग पत्र प्रकृतः, मोहितं नाभिजानातीति ।
+
+पूर्वलोके निवर्तन्तीतिवत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अमूढाः Those who are knowledgeable, निर्मानमोहाः and do not have the delusion of the nature of perceiving what is not ehe Self as the Self, जितसङ्गदोषाः who have over come the defect of attachment to sense objects caused by triguna, अध्यात्मनित्याः always contemplating on the nature of the Self, विनिवृत्तकामाः not having desire in anything other than the Atman, सुखदुःखसंज्ञैः द्वन्द्वैः विमुक्ताः who are liberated from the dualities called sukha-dukha, तत् अव्य यं पदं गच्छन्ति they attain the atma svarupa which is of the nature of boundless consciousness.

@@ -52,3 +52,8 @@ Alas! Coveting possessions and enjoyments, 'tis strange that we thought of commi
 
 [[४७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अशस्त्रमिति । सशस्त्रत्वे युद्धकरणात् तैहन्तुमशक्योऽहम् | युद्धाकरणेऽपि सशस्त्र पराजित इति अयशः स्यात् । अतः शस्त्रस्याग पत्र युक्त इति ।
+</details>

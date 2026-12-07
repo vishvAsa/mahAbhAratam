@@ -87,6 +87,13 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 पूर्व-श्लोकोक्त-जितेन्द्रियत्वादाव् हेतुर् अयम् उक्त इत्याह -- **तत एवेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+समः इति शाङ्करे मुद्रितपाठः ।
+
+पूर्वमिति 2-61; 3-22, 4-1-9, 5-29.
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कूटस्थः - देवाद्यवस्थासु अनुवर्तमान-सर्वसाधारण-ज्ञानैकाकारात्मनि स्थितः, तत एव विजितेन्द्रियः,- The word कूट here means pure Self in औपचारिक sense. That is in a sense of courtesy. It indicates that inspite of coming into contact with a continuous flood of changes which come and go and are impermanent, the Self does not undergo any change or deterioration in the essential nature. Even tough a Self gets associated and dissociated with bodies such as deva, manushya etc and such states keep continuing in a flood of births and deaths, he is unchanged as taught in the sloka न जायते म्रियते वा विपश्चि त् (2-20) and so on and hence is addressed as कूट here. That is he is firm and unchanged. That is the cause for attaining जितेन्द्रियत्व told earlier and hence bhashya is तत एव जितेन्द्रियः. समलोष्टाश्मकाञ्चनः – प्रकृति-विविक्त-स्वरूपनिष्ठतया प्राकृतवस्तुविशेषेषु भोग्यत्वाभावात् लोष्टाश्मकाञ्चनेषु समप्रयोजनो यः कर्मयोगी – How can one see mud, stone and gold as equal is explained as समप्रयोजनः - since he does not find any joy in any of them, they are all of same use and treated just as grass is the bhava.

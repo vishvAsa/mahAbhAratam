@@ -69,6 +69,15 @@ If you are incapable of practising remembrance in the above manner, then devote 
 तत्-स्थान-प्राप्त्या प्रतीयते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मयाजी मां नमस्कुरु इत्यत्र प्रधानभूतभक्तयन्तर्गतं भगत्वपूजनादिरूपभजनं कथितम् । मन्त्र सदुपाय कोटिगतं कर्म कथ्यते ।
+
+चल स्वभावत्वान्मन एकत्र न तिछेदिति चेत् मा भूत् । भमन्तेषु गुणेषु परिभ्रमतु । न तस्वभावमङ्गः नापि नः कापि हानिरिति नानागुणनिर्देशः । .3 उपरि मद्योगमाश्रित इति प्रयोगः तावत्पर्यन्तोकस्य भक्तियोग प्रति द्वारत्वं दर्शयति ।
+
+श्री भागवते श्रीकृष्णेन उच्च प्रति (11.27 ) प्रतिमाधाराधनं प्रपञ्चितम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ एवंविध-स्मृत्यभ्यासे अपि असमर्थः असि, मत्कर्मपरमो भव – If you are incapable of practicing this kind of repeated remembrance, i of repeated remembrance, involve in acts performed to please ME. nvolve in acts performed to please ME.

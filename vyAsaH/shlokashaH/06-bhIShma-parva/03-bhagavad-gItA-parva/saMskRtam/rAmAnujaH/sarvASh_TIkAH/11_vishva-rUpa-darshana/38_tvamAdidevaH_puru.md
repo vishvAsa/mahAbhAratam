@@ -96,6 +96,11 @@ You are the Primal God, the Ancient Person. You are the supreme resting place of
 एतेन निधान-शब्दस्यात्राव्यक्त-परत्वं कैश्चिद् उक्तं निरस्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रपितामहा ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः त्वम् आदिदेवः पुरुषः पुराणः, त्वम् अस्य विश्वस्य परं निधानम् - निधीयते त्वयि विश्वम् इति त्वम् अस्य विश्वस्य परं निधानम्; - For that reason you are the आदिदेव, पुरुष and पुराण. You are. You are परं निधानम् – means because the entire world is resting in you, you are the supreme support of this world.

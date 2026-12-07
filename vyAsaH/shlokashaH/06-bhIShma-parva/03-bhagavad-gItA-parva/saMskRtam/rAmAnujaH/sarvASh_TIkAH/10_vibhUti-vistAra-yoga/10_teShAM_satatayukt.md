@@ -15,6 +15,11 @@ title = "10 तेषां सततयुक्तानाम्"
 भगवत्-प्रसादावान्तर-व्यापारकम् उच्यते -- **तेषाम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+कालमदने त । त्रकार एव श्रोतारश्च भूम्या रमन्न इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तेषां सततयुक्तानां भजतां To such devotees who meditate upon ME desiring eternal communion with ME ते येन माम् उपयान्ति by which Buddhi Yoga they attain ME तं बुद्धियोगं that Buddhi Yoga प्रीतिपूर्वकं ददामि I will give them lovingly. तेषां सततयुक्तानां - मयि सततयोगम् आशंसमानानां मां भजमानानाम् अहं तमेव बुद्धियोगं विपाकदशापन्नं प्रीतिपूर्वकम् ददामि; येन ते माम् उपयान्ति ।

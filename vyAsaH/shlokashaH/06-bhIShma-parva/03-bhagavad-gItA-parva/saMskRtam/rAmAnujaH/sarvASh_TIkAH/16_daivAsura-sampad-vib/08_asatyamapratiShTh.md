@@ -70,6 +70,13 @@ They maintain that the universe is 'without truth,' viz., they do not accept tha
 अतो ऽत्र कपिल--गुरु--कुमारिल--जिन--सुगत--चार्वाकादि-मतानुवर्तिन इवाब्रह्मात्मकं जगद् आहुर् इति विवक्षामाह -- **सत्य-शब्दे**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+नापि चेतिमूलस्थश्वकारः न सत्यमिति वाक्यान्ययी ।
+
+मूलानुरोधे ब्रह्मात्मकं न भवतीत्याहुरित्येवंरीत्या वक्तव्यम् । नानुरिति भाषणं हेतुभिरब्रह्मात्मकत्वस्थपनाभावेपि ब्रह्मात्मकत्वानिष्टिरपि असुरस्वभाव इति ज्ञापनाय ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 असत्यं - जगत् एतत् सत्यशब्दनिर्दिष्टब्र ह्मकार्यतया सत्यशब्दनिर्दिष्टब्र ह्मकार्यतया ब्रह्मात्मकम्ब्र ह्मात्मकम् इति न आहुः – This world is asatya – means they do not say that this world is brahmaatmaka as it is the effect of Brahman denoted by the word satya.

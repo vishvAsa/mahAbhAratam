@@ -117,6 +117,11 @@ It is this desire alone which, when hampered, develops into anger towards those 
 इति हि प्रसिद्धम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+परिहर्तुमिले। केन प्रयुक्तश्चरतीसि अश्वगतार्थप्रनः बलादिव नियोजित इति पचा: वतार्थकीकरणम् इति मर्ति परिहर्तुमित्यर्थः । क्रममेदेन—बरतीत्यस्य पश्चात् योजनेन । ममिच्छति । शानयोगप्रवृत्तस्यान्येच्छाविरहात् बलाभियोजितञ्चरतोति वक्तव्यम् । वाथूदकादिप्रेरिततुल्यवेत्, तदाचरणं कथं पापम् । यावुक्तौ रागद्वेषौ तौ मन्दाग्निबुभुक्षावत् मकार्यकरौ । सीवी तु निरोधात् पायें। भतोऽयमनिनिति मावः केनेदम् । नूनं के-ईश्वरेन स्यादिति च ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एष एव प्रतिहतगतिः प्रतिहतिहेतुभूतचेतनान् प्रति क्रोधरूपेण परिणतो महापाप्मा परहिसादिषु प्रवर्तयति; – The Bhashya प्रतिहतगतिः shows the cause of क्रोध which is a modification of काम only. Though काम is towards the sense objects such as शब्द etc, krodha is with respect those who prevnt one from attaining that desire. It is said as महापाप्मा because it makes one engage in torturing others. महान् पाप्मा कार्यतया यस्य अस्तीति महापाप्मा – that which has great sins as the effect. Hanumar says in Srimadramayana – क्रुद्धो हन्याद्गुरूनपि (रा.सु. 55-5). एनम् रजोगुणसमुद्भवं सहजं – What is told here as रजोगुण and in earlier sloka as प्रकृति meaning वासना – these are the causes and that which is their effect is told here as रजोगुणसमुद्भवं सहजम्. ज्ञानयोगविरोधिनं वैरिणं – The mula sloka has विद्धि एनम् इह वैरिणम् – the word इह is addressing Jnanayoga which is filled with difficulties and so Bhashya is ज्ञानयोगविरोधिनं वैरिणम्.

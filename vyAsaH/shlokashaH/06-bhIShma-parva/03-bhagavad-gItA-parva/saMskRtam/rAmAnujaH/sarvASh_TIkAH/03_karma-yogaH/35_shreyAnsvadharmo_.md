@@ -85,6 +85,11 @@ Therefore Karma Yoga is better than Jnana Yoga. For, it forms one's own duty, si
 एवं विच्छेदाविवक्षायां स्वनुष्ठिताज् ज्ञान-योगाद् विगुणः कर्म-योगः श्रेयान् इत्य् एतद् असङ्गतं स्यात्, सगुणस्याविच्छिन्नस्य फलाविनाभावाद् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+ननु ज्ञानयोगे कृते मत्रैव जन्मनि फलं भवेत् । मध्ये विच्छेदशन भवतीति चेत्कर्मयोगे अविच्छिऽपि अपूर्णे कृतं व्यर्थमित्यत्राह स्वधर्म इति । स्वधर्मः इत्यस्य बहिर्मु प्रवृत्तियाकुलपुरुष कार्यमित्यर्थः । परधर्मः ताराचैयाकुलीरहित पुरुषकार्यम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः सुशकतया स्वधर्मभूतः कर्मयोगो – Here the specialty of our Bhashya is explained by Swamy Deshika in detail. The meanings of स्वधर्म and परधर्म is very special in our Bhashya as कर्मयोग and

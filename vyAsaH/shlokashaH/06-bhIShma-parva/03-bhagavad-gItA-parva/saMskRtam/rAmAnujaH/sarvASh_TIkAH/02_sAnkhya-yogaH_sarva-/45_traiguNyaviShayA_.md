@@ -366,6 +366,11 @@ If you conduct yourself in this way, the preponderance of Rajas and Tamas will b
 स्वयम् एव यथार्हं नाशोन्मेषौ स्याताम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+वेदो न देहविषयकः किं तु आत्मविषयकः । न जीवनविषयकः किन्तु उज्जोष मविषयकः म कदाचितः किं तु प्रकर्षेण वर्तमान इति अर्थज्ञयं पद्यगम्यम् ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 In regard to you conducting yourself in this manner, the prepon- derating influence of rajas and tamas will be destroyed, and sativa will increase

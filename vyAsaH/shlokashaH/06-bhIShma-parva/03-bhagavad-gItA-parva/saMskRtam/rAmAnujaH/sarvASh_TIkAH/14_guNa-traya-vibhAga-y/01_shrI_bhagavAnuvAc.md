@@ -74,6 +74,11 @@ This knowledge going to be revealed is the best of all forms of knowledge concer
 **सर्वेषां प्रकृति-पुरुष-विषय-ज्ञानानाम्** इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+एवं त्रयोदशे ज्ञानयोगलभ्यं कैवल्यमुक्तम् । तदा अनवच्छिन्नज्ञानप्रसरा भावे ऽपि ज्ञानस्य तथा प्रसरयोग्यता ऽस्तीति साक्षात्क्रियते, अपहतपाप्मत्वादिवत् ; न तु कस्याप्याविर्भावः । परमात्मप्राप्तावेव तद्भावात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत् च ज्ञानं सर्वेषां प्रकृतिपुरुष विषयज्ञानानाम् उत्तमम् – That knowledge is superior to all other types of knowledge having prakruti and purusha as t kruti and purusha as the objects.

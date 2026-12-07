@@ -71,6 +71,13 @@ title = "+रामानुजः"
 जीव-स्वरूपादि-ज्ञातव्यस्योपासनाद्य्-अनुष्ठेयस्य च भेद-जिज्ञासयाऽर्जुन उवाच -- **किं तद्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+उपास्यत्यमित्यः उपास्यस्येति तालपाठः ।
+
+तथा चार्थ लोकार्थ. - सर्वाधिकारिलाघा रणावियशसाहित्येन समाध्याचिभूताचिदेधाकारविशिष्टतया ये मां बिदु, ते, तदितरे च प्रयाणकालेऽपि मां विदुरिति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 In the Seventh Chapter, it was taught that Vaasudeva who is the Supreme Brahman is the object of meditation, HE is the master of all the sentient and non-sentient entities, HE is the sole cause of this Universe, HE is the support for everything, HE is denoted by all words due to the fact of having everything as HIS mode due to everything being HIS body, HE is the sole controller of everything and HE being most supreme due to being the abode of groups of entire set of auspicious qualities. And that such wonderful nature of Supreme Brahman is concealed by entities which exist in the form of objects of enjoyment and as body and senses having abundance of the three qualities of Satva, Rajas and Tamas as a result of the flood of bad deeds being done from beginningless time. Then the different types of devotees or seekers or

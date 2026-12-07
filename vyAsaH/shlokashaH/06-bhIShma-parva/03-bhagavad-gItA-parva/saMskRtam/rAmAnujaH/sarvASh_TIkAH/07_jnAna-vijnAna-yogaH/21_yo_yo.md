@@ -23,6 +23,11 @@ title = "21 यो यो"
 परम-कारुणिको ऽहम् एव तत्तद्-आराधन-हेतु-श्रद्धा-विघ्न-शान्तिं तत्-फलं च प्रयच्छामीति श्लोक-द्वयेनाह -- **यो य** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+देवतान्तरप्रस्ताव एव 4-12, 9-25. स्थलद्वयेऽपि द्रव्यः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यो यो भक्तः Whichever devotee यां यां तनुं श्रद्धया अर्चितुम् इच्छति likes to worship with faith whichever God who is the body of Paramatman तस्य for those devotees तामेव श्रद्धाम् that same faith अचलां विदधामि I will make firm.

@@ -70,6 +70,11 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 इति तन्-निन्दा-प्रवृत्तत्वाद् इत्य् अभिप्रायेणोक्तं -- **तान् एव हि स्वाभिलषितान्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+शाङ्करमनुसरति यज्ञेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ततः मत्तनुभूतेन्द्रादि-देवताराधनात् तान् एव हि स्वाभिलषितान् कामान् मया एव विहितान् लभते - ततः means by: means by that worship of deities such as Indra and others who are MY body, gets all those desires being bestowed by ME only.

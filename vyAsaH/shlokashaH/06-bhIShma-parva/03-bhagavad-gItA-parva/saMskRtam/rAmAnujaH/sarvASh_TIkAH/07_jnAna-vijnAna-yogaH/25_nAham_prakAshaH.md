@@ -45,6 +45,11 @@ Concealed by the Maya called Yogamaya, I am associated with a human form and oth
 **प्रकाशः** -- पर-स्वभावेनेति शेषः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रकाश्य से इति पाठाभावे परभाव इति कर्तेति ध्येयम् । तत्सत्वे एवं परमावेन त्वं न प्रकाश्य से कुत इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कुत एवं न प्रकाश्यते इति, अत्र आह –

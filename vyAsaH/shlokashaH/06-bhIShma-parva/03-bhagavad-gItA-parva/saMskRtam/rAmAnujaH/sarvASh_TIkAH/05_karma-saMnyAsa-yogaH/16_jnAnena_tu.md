@@ -248,6 +248,13 @@ Therefore, it is appropriate to understand that knowledge contracts by Karma in 
 एवं प्रभा-तुल्य-द्रव्यत्वोपपादनेन प्रकृतम् आवृतत्वादिकं युज्यत इत्याह -- **तत एवेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मुद्रिवशाङ्करे अध्याहारो न दृश्यत ।
+
+ननु तेषां ज्ञानमित्यनन्वयात् ज्ञानमादित्यवत् तेषां प्रकाशयतीत्येवान्वयात् कथं ज्ञानस्य स्वाभाविकधर्मत्वलाभ इत्यत्राह आदित्येति । प्रभावदित्यनुक्त्वा मादित्यपवेनादित्य प्रमोक्तिः प्रमाप्रभावतोरिय ज्ञानशाखोरपृथ कियद्धिस्वभावत्वबापनायेति भावः । आदित्यस्येदमादित्यमिति । तेषां ज्ञानमित्येषाम्ययः । द्वितीयपक्षे प्रभातुल्यमिति अर्थसिद्धम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत एव संसारदशायां ज्ञानस्य कर्मणा संकोचः मोक्षदशायां विकासः च उपपन्नः – Just as the rays of light are an attribute of Sun, knowledge is also an attribute of the Selves. The प्रभा or light is inseparably associated with Sun, Lamp etc and it is special luminous material. In the same way, the attributive consciousness of the Self undergoes contraction during the bound state in संसार and expansion when liberated. So though ज्ञान is an आत्मधर्म, it is also a material as it undergoes contraction and expansion and is inseparably associated with the Self as an attribute. This is established in Vedartha sangraha, shribhashya etc.

@@ -129,6 +129,13 @@ It has been stated by Bhagavan Parasara also: 'The mind of man is the cause both
 इति शङ्कायां कर्म-कर्त्रादि-भेद-व्यपदेशौचित्यात् पूर्वोत्तरानुसन्धानाच् च सिद्धम् एवार्थं संवादेन द्रढयति -- **यथोक्तम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अये रिपवः सांसारिक कार्यविरोधिनेऽपि मोक्षविरोधित्वात् प्रत्युतानुकूलत्वात् अश्वि इति | आत्मप्रवृत्तीत्यस्य मात्मविषयकप्रवृत्तीत्यर्थः ।
+
+विघातकत्वमुभयसाधारणम् । बाह्यशः वाह्येविघातकः 4 आन्तरस्त्वान्तरेष्ट्रविघातक इति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथोक्तं भगवता पराशरेण अपि - 'मन एव मनुष्याणां कारणां बन्धमोक्षयोः । बन्धाय विषयासङ्गि मुक्त्यै निर्विषयं मनः ॥' (वि॰ पु॰ 6।7।28) इति – To answer the doubt how can winning over the mind mean turning it away from sense experiences, the reference from Vishnu Purana is given.

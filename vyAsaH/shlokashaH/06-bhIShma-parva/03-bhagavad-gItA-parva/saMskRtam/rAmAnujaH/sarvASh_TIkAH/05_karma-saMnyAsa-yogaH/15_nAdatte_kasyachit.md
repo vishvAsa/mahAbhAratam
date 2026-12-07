@@ -52,6 +52,15 @@ Because, It, the Atman is 'all-pervading', i.e., is not limited to particular ar
 तद् एवं कार्याभावौपयिक-हेत्व्-अभाव-प्रतिपादन-परो विभु-शब्द इत्य् अभिप्रायेणाह -- **यतो ऽयम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रभुत्वं सत्यसङ्कल्शदिमत्त्व तस्वस्थायामि सर्वे न सजतीति अस्य औपाधिकता ।
+
+आधत्ते इति प्रयोगे करोतीत्यर्थः स्यात् न त्व । अतो न पूर्वइलोकोक्त सृजतितुल्यता । अपहरणरूपार्थे प्रयोगश्च "यथा वै श्येनो नित्याऽऽदत्ते, एवमयं द्विषन्तं भ्रातृव्यं नियत्याऽऽदन्ते" इति तपक्षित मत्स्याद्यपहारकथनात् ।
+
+yaarभृतो दुःखसुखहरणं तच्छरीरसस्थ एव, न तु तज्जीवे सर्वदा । तदपि स्वकीयप्रकृतशरीरे सत्येव । न तु स्वस्यान्यदेदमाती इति स्थलान्तरोत्पस्य त्राविना विभुपदेन ज्ञाप्यते । एवञ्चौपाधिकत्वं स्थापितं भवति । कस्यचिदित्यस्य सर्वदा कस्यापि जीवस्येत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विभुः This Jivatman who is present in several places and thus pervading कस्यचित्पापं नादत्ते does not receive anyone’s sin. सुकृतं न चैव Does not receive anyone’s virtues as well. ज्ञानम् The attributive consciousness of the Self अज्ञानेन आवृतम् is covered by ignorance. तेन जन्तवः मुह्य न्ति By that all beings are confused.

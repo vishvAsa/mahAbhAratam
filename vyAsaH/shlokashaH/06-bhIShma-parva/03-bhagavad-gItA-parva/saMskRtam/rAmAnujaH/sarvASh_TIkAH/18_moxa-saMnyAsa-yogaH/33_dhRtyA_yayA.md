@@ -106,6 +106,11 @@ The meaning is that the Dhrti or fortitude by means of which one sustains the ac
 इत्यादिभिर् उत्थान-काल-भावि-योगाङ्ग-निषेवण-रूपेण प्रत्याहारे निरुध्यमान-रूपेण वा।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+योगेनाध्यभिचारिण्या - योगरूपप्रयोजनव्याप्ययेस्यर्थः । यया धृत्येत्यनेनान्वयः । श्रीगीत- 18 31 85 धूमिवैविध्यम्
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 योगेन प्रयोजनभूतेन अव्य भिचारिण्या अव्य भिचारिण्या योगोद्देशेन – by means of yoga which is useful, only for the purpose of achiving the end goal of yoga with single minded focus,

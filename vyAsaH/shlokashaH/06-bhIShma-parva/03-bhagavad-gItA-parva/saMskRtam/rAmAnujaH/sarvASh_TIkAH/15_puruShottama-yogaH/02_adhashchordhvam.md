@@ -83,6 +83,25 @@ title = "02 अधश्चोर्ध्वम्"
 पुनर् अधश् चोर्ध्वं च प्रसृतेः किं मूलम् इति शङ्काभिप्रायेणाह -- **कथम् इत्य् अत्राहेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अत एव परमसंहितायां (२६. २) "संसारस्य परं मूलं त्वमेव कमलोद्भव" इत्यारभ्य ऊर्ध्वमूलमिमं वृक्षमित्यादि ।
+
+आ इति पृथक्पदं मर्यादार्थकम्। असङ्गहेतुभूतास् सम्यग्ज्ञानोदयात् प्रागिति यावत् ।
+
+तत्र भान्तमिति प्रकृतस्य तदेव शुक्रं तद् ब्रह्मेति वक्ष्यमाणस्य चेत्यर्थ:
+
+अत उपाधिमात्रमेवैतदर्थं इति भावः । कथमुपर्यन्त्रय इति चेत्-एप संसार एवम्भूतः एतद्विलक्षणं तदेव निर्दोषत्वामिदिति वैलक्षण्यं बोध्यत इति ।
+
+ब्रश्चू छेदने इति धातुपाठः ।
+
+अवयवान्तरत्वारूपणेनेति शेषः । श्रीभगवदीता, 15, 12, वेदवित् ।
+
+प्रणवविषयत्वमिति । ऊर्ध्वमूलमिति प्रकृतलोकस्येति शेषः ।
+
+कर्ममूलत्वेन अत एव भगवदधीनत्वेन वृक्षवत् छेद्यत्वेन च यो वेद स वेदवित् । तथा तस्य वेवैकगम्यत्वादिति भावः । कथमित्याह -
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तस्य शाखाः The branches of this ashvattha tree गुणप्रवृद्धाः having grown being nourished by satva and other qualities विषयप्रवालाः and having the objects of senses such as shabda, sparsha, rupa, rasa and gandha as its tendershoots, ऊर्ध्वम् अधश्च प्रसृताः are spread upwards and downwards too. अधश्च The branches spread downwards मनुष्यलोके कर्मानुबन्धीनि मूलानि having become the roots which are the abode to the karmas of chetanas in this human world अनुसन्तनानि and have spread joined with lower branches.

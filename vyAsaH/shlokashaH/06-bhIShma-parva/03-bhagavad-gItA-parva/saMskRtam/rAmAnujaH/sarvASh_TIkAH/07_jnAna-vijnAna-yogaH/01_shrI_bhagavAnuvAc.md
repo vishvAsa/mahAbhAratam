@@ -101,6 +101,13 @@ the Supreme Person 2) concealment of that 'Bhagavath swaroopa' by Prakriti, 3) s
 मद्-अनुभवैक-धारक इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+चकारा भत्र न स्यात् ।
+
+अनुभव एव धारको यस्येति बहुबीहिः मदाश्रय इत्यमेव ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा मदाश्रयः-स्वयं च मया विना विशीर्यमाणतया मदाश्रयो मदेकाधारः, -As else even his very existence would be lost without ME

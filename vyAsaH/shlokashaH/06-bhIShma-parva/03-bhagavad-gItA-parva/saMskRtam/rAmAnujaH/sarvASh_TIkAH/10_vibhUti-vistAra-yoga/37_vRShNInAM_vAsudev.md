@@ -29,6 +29,11 @@ Here the Supreme Vibhuti (manifestation) is that of being the son of Vasudeva, b
 सर्वनाम्नो युष्मद्-अस्मच्-छब्दाद् अपि साक्षान्-नाम्नो ऽत्यन्तासन्नत्वादिभिर् अतिशयो ऽत्र विवक्षितः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+धनार्जनकालात् बसन्तस्य तदार्जनोपायस्य छलेस्य, तद्वत् तदुपायस्य तन्मूलकतया अर्जुनादी प्रसक्कस्य च युद्धस्योपयोगिनस्तेजसः, तत्फलस्य च जयप्रभृते रूपस्थितिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 वृष्णीनां वासुदेवोऽस्मि I am vaasudeva among those born in the Vrushni vamsha. पाण्डवानां धनञ्जयः I am Dhananjaya among the sons of Pandava. मुनीनामपि अहं व्यासः I am Vyasa among sages. कवीनाम् उशना कविः Among poets, I am the poet named Ushanas. वसुदेवसूनुत्वम् अत्र विभूतिः । अर्थान्तराभावाद् एव । पाण्डवानां धनंजयः अर्जुनः अहम् । मुनयो - मननेन आत्मयाथात्म्यदर्शिनः, तेषां व्यासः अहम् । कवयो विपश्चि तः विपश्चि तः ।

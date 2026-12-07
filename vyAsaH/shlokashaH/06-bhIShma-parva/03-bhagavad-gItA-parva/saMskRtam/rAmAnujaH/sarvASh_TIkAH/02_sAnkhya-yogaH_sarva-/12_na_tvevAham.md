@@ -172,6 +172,15 @@ Even as no doubt can be entertainted that I, the Supreme Self and Lord of all, a
 तथा क्षेत्राद् विलक्षणत्वेन वक्ष्यमाणेन क्षेत्रगतम् अनित्यत्वादिकं तन्-नियन्तरि जीवे न शङ्कनीयम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अनभिमतपक्षेति । भद्वैतिभिर्निविशेषनेय यस्त्विति वादिभिः सत्यमित्यव्यासद्व्यावृसमित्यर्थ इष्यते न तु सप्ताश्रय इति । अत्रापि न समित्यभिमता असद्व्यावृत्तिरेवोका, न तु सति च्येत । तविषेधानभावः। प्रतियोग्यप्रसिद्धी सदभावाभाम्रोऽपि दुवैच इति सत्त्वं स्वीकार्यमिति भावः ।
+
+भाध्ये अतः परम् अस्मादनन्तरे इत्यक्ष, अतः परस्मिन् अनन्ते इसि वालपाठः । पूर्वमादावितिवत् अत्र अनन्त दयाजश्यकम् ।
+
+ननु मिथ्यात्वात् निषेध एवास्तु अनुषङ्कं विनेति वेन उश्वरार्धविरोधात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 परमात्मा – देशकालस्वरूप-अनवच्छिन्न व्याप्तिरिति परमात्मपदनिरुक्तिः । तथा च व्याप्तत्वात् व्याप्यैः अस्य न नाशः ।  
@@ -435,6 +444,15 @@ As regards the theory of the Advaitins that the perception of difference is brou
 व्याघातापसिद्धान्त-शास्त्रानारम्भोपदेशाभाव-निष्फल-परिश्रमत्व-श्रुति-विरोधादि-दोष-शतम् उन्मिषेद् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+पवित्राणानिति । ननु पवित्राणां पविषत्यमेसुरितियत् भिश्यानां नित्यत्वहेतुरित्युक्तौ अनित्यत्वं कथं भवेदिति शङ्कापगपाय अनित्यत्वपर्यवसिति । पवित्राणाम्मध्ये मतिशयितपवित्रत्ववदित्यर्थः । नित्यानां मध्ये परस्यातिशयितानेरयस्वमिति शाङ्कररीती किञ्चिदधिककालवर्तित्वरूपापेक्षिकनित्यत्वमेव जीवेषु निति भावः ।
+
+स कामान् विदधातोति अशुद्धः पाठः । श्रुतिगतयच्छन्दप्रति सम्बन्धिन स्वच्छन्दस्य तत्रैवोत्तरार्थे तमात्मस्थाम्मेति वर्तमानतया पूर्वा तच्छन्दानवेक्षणात् । वेतनहसन् पाठोपलम्भात् अस्तु तथा । अन्यथा स इति माऽस्तु । याग्नै योश कपालोऽमावास्यायां पोर्णमास्याञ्चाच्युतो भवतीति वत्
+
+अल वाक्ये यच्छन्दसावेऽपि सर्वे विशेषणविशिशुविधानात् विशेषणानामपि विधेयत्वम् । इद् अत्रापि नित्यः इत्यारभ्य सर्वस्याप्यंशस्य पूर्वार्ध बोध्यविशिष्टार्थ रूपविधेयघटकतया विधेयत्वमिति भावः । अप्राप्तत्य एवम् । प्राप्तत्वपक्षेऽपि प्रामाणिकत्वात् तद्विरोध पत्र मतान्तरस्य ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Now Bhashyakaarar states that all the acharyas accept that Krishna is Parama purusha and paramaartha drushti (one who knows reality). If Krishna is paramaartha drushti, he should teach paramaartha which He knows. And, what He has taught in this sloka is that the bheda is real. So, that should be paramaartha. There is nothing here which says everything is false or differences are all mithyaa etc. On the contrary, Krishna’s words here clearly state that Bheda is real.
@@ -696,6 +714,11 @@ If it be replied by Advaitins holding the Bimba-Pratibimba (the original and ref
 **कमपीति** -- लौकिकम् अलौकिकं वा, दृष्टार्थम् अदृष्टार्थं वा, किं पुनर् मोक्षार्थम् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+परमपुरुपस्योपदेष्वासम्भव उक्तः । सर्वस्यापि तदसम्भव उच्यते किञ्चित्यादिना ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 If you say it is to Arjuna who is seen like his own mirror image, that becomes incompatible or unreasonable (anupapatti). No one in his right mind would teach to an image of himself in a precious stone or the blade of a sword or a mirror, knowing well that it is his own reflection and is not different from himself. So, what to say of sakshaat ishvara Himself (Krishna) who is sarvajna, sarvavit etc. Children who may not have such knowledge may be seen doing such things in mirror etc but not one who has tattva jnaana as he will then be called भ्रान्त (out of mind).
@@ -855,6 +878,11 @@ But in the present context (i.e. the Advaitic), the conception of difference, wh
 
 अथ कारणस्यापि बाध्यतया विषयत्वापारमार्थिकत्व-लक्षणं दृष्टान्ताद् वैषम्यं विवृण्वन् बाधितानुवृत्त्य्-असम्भवं निगमयति -- **इह त्व्** इति।  
 **न कथञ्चिद् अपि** -- अनाद्य्-अज्ञानेन वा भेद-ज्ञान-वासनादिभिर् वेत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अद्वैतविषयज्ञानस्य दोषमूलत्वाज्ञानमात्रेणाद्वैतसिद्धिर्न भवति । न हि सम्यग्ज‍ शुक्तिभ्रमै तस्य दोषमूले त्वाज्ञानमात्रण शुक्तिसिद्धिरित्यर्थः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

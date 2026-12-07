@@ -124,6 +124,13 @@ But one following Jnana Yoga by itself, completes Jnana Yoga with great difficul
 दुःख-साध्यत्वाद् विलम्बित-फलो ज्ञान-योगः, कर्म-योगस् तु सुख-साध्यत्वाद् अविलम्बित-फल इति वैषम्यम् अनेन श्लोकेनोक्तं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मात्र पदेन मात्मावलोकनांशस्यापि व्यवच्छेदः ।
+
+भरी भाचसन्तत्वादिकमिटम
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न चिरेण अल्पेनैव कालेन ब्रह्म अधिगच्छति - आत्मानं प्राप्नोति – The word न is to be used with चिरेण and not with अधिगच्छति. This is made clear in Bhashya as अल्पेनैव कालेन. The word ब्रह्म is the end result as applicable to Karmayoga and so आत्मानं प्राप्नोति is Bhashya. Meaning of प्राप्ति is साक्षात्कार. ज्ञानयोगयुक्तः तु महता दुःखेन ज्ञानयोगं साधयति; दुःखसाध्यत्वाद् आत्मानं चिरेण प्राप्नोति इत्यर्थः – The end result is delayed in case of Jnanayoga while it is attained without delay in case of Karmayoga. That is the वैषम्य or differentiating factor between the two.

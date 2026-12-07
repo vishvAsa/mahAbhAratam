@@ -21,6 +21,11 @@ title = "17 यस्त्वात्मरतिरेव"
 वर्णाश्रम-विशिष्टस्यैव हि वर्णाश्रम-धर्मारम्भः, न पुनर् वर्णाश्रमाधीन-नाम-रूप-विनिर्मुक्तस्येति **मुक्त-शब्दस्य** भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+लोकद्वयस्य सम्यङ्मुक्तपरतयैव टीकायां स्पष्ट व्याख्यानात् अन्तिममाध्यानुसाराश्च योगदशापरत्वाभावात् पवकार एवात्र युक्तः । क्षेत्रःकरणीति श्रीभाष्यगृहीतविष्णुपुराणइलोक बदिदम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 असाधनायत्तात्मदर्शनस्य मुक्तस्य एव महायज्ञादिवर्णाश्रमोचितकर्मानारम्भ इत्याह – Thus it was told that even by a ज्ञानयोगि duties are to be necessarily done, as it would be told again by तस्मादसक्तः and others, the two slokas यस्तु आत्मरतिरेव स्यात् and नैव तस्य कितेनार्थो are not talking about one who is a ज्ञानयोगि etc but they are about the फलदशा - state of attainment of the fruits.

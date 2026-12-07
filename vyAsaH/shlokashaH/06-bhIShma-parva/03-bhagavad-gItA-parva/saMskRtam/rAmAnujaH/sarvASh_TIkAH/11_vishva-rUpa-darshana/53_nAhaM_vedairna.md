@@ -154,6 +154,11 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+श्रीपाञ्चराले उपासन विशेषात् विभवमात्रस्य पश्चादू व्यूहस्य च प्रातिरप्युकाऽस्ति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्यया तु भक्त्या तत्त्वतः शास्त्रैः ज्ञातुं, तत्त्वतः साक्षात्कर्तुं, तत्त्वतः प्रवेष्टुं च शक्यः – While I am possible to be known as I am, be perceived directly as I am, to be entered into in reality through Shastras combined with single-minded undivided devotion.

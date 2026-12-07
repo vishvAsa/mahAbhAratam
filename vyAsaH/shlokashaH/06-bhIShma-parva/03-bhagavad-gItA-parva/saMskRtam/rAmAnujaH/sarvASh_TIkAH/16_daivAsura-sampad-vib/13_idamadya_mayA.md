@@ -51,6 +51,13 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 एवकाराभिप्रेतं विवृणोति -- **नादृष्टादिनेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+भाष्ये क्षेत्र पुत्रेति पाठो दृश्यते टीकायां तु पुत्रक्षेत्रेति ।
+
+अभ्यथा इत्यादय इतिवत् इतिनिश्चिता इति बहुबीहिवृत्तं नेयम् । तदा निश्चितं निश्चयः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इदं क्षेत्रपुत्रादिकं सर्वं मया - मत्सामर्थ्येन एव लब्धम्, - All these land, children and others – all these were obtained only by my capability and cleverness.

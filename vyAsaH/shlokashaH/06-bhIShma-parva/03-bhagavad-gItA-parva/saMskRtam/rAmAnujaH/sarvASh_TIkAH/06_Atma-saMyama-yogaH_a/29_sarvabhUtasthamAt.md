@@ -140,6 +140,15 @@ in the sense that he sees the similarity of the selves in himself and in every b
 अतो ऽयम् आत्म-शब्दः परमात्म-विषयः स्याद् इति तत्राह -- **सर्व-भूत-समानाकारम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अतोऽयमात्मशब्दः विषयस्स्यादिति तलाह सर्वभृतसमानाकारमिति ।
+
+चत्र पुनरुक्तिः उसराधे एकैकांशत्यापि विधेयत्वादित्याशयेनाह एवमिति । सदा-
+
+लावधिकत्वरूपानिवृत्तिद्वारेति मुद्रितपाठान्तरम् । सावधिकत्ववालपाठः । अन तालग्रन्थलिपिपाठे रनि इत्येतत्स्थाने ति इति युक्तं पः सावधिकत्व रूपान्तातिवृत्तिद्वारेति पाठो युक्तः । मत्यन्तशब्दार्थो हीदानीं 3. " योगी चतुर्धा" इति सङ्ग्रहद्वितीयांशो निरूप्यत इति भाषः ।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Bodies or Prakriti give rise to inequalities and the yogin with his mind, riveted in Yoga perceives sameness in the nature of all selves, and as centres of Intelligence, differences being caused by the bodies.

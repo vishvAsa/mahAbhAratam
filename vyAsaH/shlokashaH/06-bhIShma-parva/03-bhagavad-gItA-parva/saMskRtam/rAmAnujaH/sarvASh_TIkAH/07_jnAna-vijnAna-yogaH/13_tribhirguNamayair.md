@@ -129,6 +129,11 @@ Such being the case, I am superior to these entities composed of the alities of 
 एवं निर्दिष्ट-भोग्यतम-स्वरूपस्याविकारित्वेन कालावच्छेद-व्युदास-परो ऽव्यय-शब्द इत्य् अभिप्रायेणाह -- **सदैकरूपम् इति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+नत्वहं तेष्विति तुशब्नघटितनिषेधवाक्यं तेमयीत्यंशस्य पूर्वसद्भाष एव वस्तमिति विमृश्य भाष्ये उत्तरभागव्याख्यानं पूर्वे कृतम् । धर्मरूपभावानां द्रव्यद्वारे भगवति खितिरिध । तथा द्रव्यद्वारेष तेषामाचारस्वं निषिध्यते । साक्षादाधारत्वमसत्यमाषात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवंभूतं मां त्रिभ्यः सात्त्विकराजसतामस-गुणमयेभ्यः भावेभ्यः परं मदसाधारणैः कल्याणगुणगणैः तत्तद्भोग्यताप्रकारैः च परम्-उत्कृष्टतमम् अव्य यं अव्य यं सदा एकरूपम् अपि - Thus being superior to all objects which are having the qualities of satva, rajas and tamas, being associated with unique groups of auspicious qualities, by means of the most enjoyable modes of those auspicious qualities, being superior and always being of the same unchanged form, even then,

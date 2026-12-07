@@ -48,6 +48,11 @@ O Supreme Person, You Yourself know Yourself by Yourself; namely, by virtue of Y
 "आत्मा जीवे" इत्यारभ्य "यत्ने ऽर्के ऽग्नौ मतौ वायौ" इति पाठात्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+आत्मना स्वयमन्युभयं कुन इति विसृश्य, स्वयं स्वे-स्कायें नत्वर्थी भाषितः । स्वप्रकाशात्म धर्मातिरिक्तधर्मवत्तया स्वग्रहणं धर्मभूतज्ञानेनैव ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 पुरुषोत्तम – This is one of the auspicious names of Bhagavan. It is going to be said later अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः - it is a संज्ञा शब्द. It does not mean superior among humans here but it is

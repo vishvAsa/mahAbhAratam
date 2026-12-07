@@ -181,6 +181,11 @@ The नराधमाs are those who though have basic knowledge of MY essentia
 इति न्यायाच् चायम् आसुरो भावो भगवति द्वेष एवेत्य् अभिप्रायेण **द्वेषायैव भवतीत्य्** उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+[मत्र श्रीमद्स्य ज्ञखसारदर्शितं श्रीषादिहं साम्बु बाइसुभ्याहृतमनुपेयम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आसुरं भावम् आश्रिताः - मद्विषयं मदैश्वर्यविषयं च ज्ञानं सुदृढम् उपपन्नं येषां द्वेषाय एव भवति, ते आसुरं भावम् आश्रिताः । उत्तरोत्तराः पापिष्ठतमाः – Those who have resorted to demonic nature are the ones whose knowledge about MY nature and sovereignty etc being well established only leads to creating more and more hatred towards ME. Here the latter ones are comparatively more sinful to the ards ME. Here the latter ones are comparatively more sinful to the former.

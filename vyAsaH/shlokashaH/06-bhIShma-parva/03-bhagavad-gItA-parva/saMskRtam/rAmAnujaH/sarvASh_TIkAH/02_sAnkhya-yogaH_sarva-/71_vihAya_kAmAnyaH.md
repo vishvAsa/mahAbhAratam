@@ -15,6 +15,11 @@ title = "71 विहाय कामान्यः"
 विषय-सङ्ग्रहण--स्पृहा--ममकार--देहात्म-भ्रमाणां क्रमात् कार्य-कारण-भाव-निबन्धनानुलोम-प्रतिलोमान्वय-व्यतिरेक-द्वयानां निवृत्ति-रूपाम् अवस्थाम् आह -- **विहायेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+उत्तरदेवात्रापि अपिशब्दाभावेऽपि न किश्चिद । अथापि विकाशपादकत्वं प्रमेशस्याति• शपितमिति तदुक्तिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यः पुमान् That person who सर्वान् कामान् विहाय having abandoned completely all the sense objects निस्पृहः having no desire in them निर्ममः having no selfish feeling निरहङ्कारः not having the idea of self in the body चरति does all acts सः शान्तिम् अधिगच्छति such a person gets peace.

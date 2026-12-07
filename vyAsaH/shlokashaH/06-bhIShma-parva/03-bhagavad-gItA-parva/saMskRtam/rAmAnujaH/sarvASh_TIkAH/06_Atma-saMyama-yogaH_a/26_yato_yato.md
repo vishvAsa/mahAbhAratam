@@ -13,6 +13,13 @@ title = "26 यतो यतो"
 ॥6.26॥ पूर्वोक्तम् एव दुर्ग्रहत्व-द्योतनायावधान-विधानाय च प्रपञ्चयति -- **यतो यत** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+न किञ्चिदपि चिन्तयेत् । आत्मानमुबन्धिचिन्तामात्र राहित्यमिति न, योगकाले इदमिदमस्तु, इदमिदं मास्त्वित्येवं तदुपयोगिनया चिन्ताप्यन्य विषयकत्वादयुक्तेत्यर्थः । सर्ववृत्तिनिरोधो हि योगः; तस्मादात्मानमपि न चिन्तयेदिति नार्थः ।
+
+मताशेषतस्त्यागवचनात् स्पर्शजेषु तथात्यागा सम्भवसूचनमिति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्थिरं Not focusing steady on the Self चञ्चलं मनः the mind which is by nature fickle or wavering यतः यतः निश्च रति in whichever way wanders out desiring contact with sense objects ततः ततः from those sense objects एतत् नियम्य controlling this mind आत्मन्येव वशं नयेत् one should make it stay focused on the Self only.

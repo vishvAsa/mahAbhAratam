@@ -49,6 +49,11 @@ Those who are sure to die today or tomorrow 'obsess themselves with cares' in re
 असङ्ख्येयेषु चिन्ता-विषयेष्व् एकैको ऽपि दुस्साध्य इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रलयान्तामित्यारभ्यावसारिका । मरणान्तामिति शाङ्करव्याख्यायां पदस्य मन्दफलखात् यथावस्थितप्रलयग्रहणे चिन्तायास्तावद्व्यापित्वं दुर्वेचं भवतीति कथमयों वक्तव्य इत्यवतरिकावाक्यार्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अद्य श्वो वा मुमूर्षवः – Though they are going to die today or tomorrow, hey are going to die today or tomorrow,

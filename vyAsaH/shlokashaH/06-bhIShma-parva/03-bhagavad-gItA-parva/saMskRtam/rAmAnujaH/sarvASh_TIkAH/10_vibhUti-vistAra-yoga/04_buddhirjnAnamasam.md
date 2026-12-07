@@ -313,6 +313,11 @@ experiences. अभाव is the depressed state of mind caused by disagreeable 
 अभयाहिंसयोर् अभाव-रूपयोर् अपि भावान्तरत्व-वेषेण मनो-वृत्ति-रूपत्वं भाव्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अहिंसा समना ष्टम्तयो दाने यशोऽयशः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भयम् - आगामिनो दुःखस्य हेतुदर्शनजं दुःखम्, तन्निवृत्तिः - अभयम् । अहिसा - परदुःखाहेतुत्वम् – भय is the grief caused by the perception of causes of future grief. अभय is removal of such grief. अहिसा is not being a source of sorrow to others.
@@ -547,6 +552,13 @@ All these mental faculties - these functioning of the mind - resulting either in
 
 **मत्त एव** इत्य् अत्र परोक्त-सन्निधि-मात्रादि-व्युदासाय पञ्चम्य्-अवगतं हेतुत्वं व्यापार-मुखेनेत्याह -- **मत्-सङ्कल्पे**ति।  
 पृथग्-विधानां परस्पर-विरुद्धानाम् अप्य् अहम् एको हेतुर् इत्य् एव-काराभिप्रायः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+जभयसामर्थ्य सद्भावः भाष्य ( 16. 2, 18, 42 ) एवं ज्ञायते । तते शिष्टं द्रष्टव्यम् ।
+
+मैत्री करुणा मुदिता उपेक्षा इति चत्वारि वित्तपरिकर्माणि यो
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

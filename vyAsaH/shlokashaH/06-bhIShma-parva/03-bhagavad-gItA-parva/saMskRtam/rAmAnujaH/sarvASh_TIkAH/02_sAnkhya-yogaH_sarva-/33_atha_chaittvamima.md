@@ -53,6 +53,11 @@ If in delusion, you do not wage this war, which has started and which is the dut
 न केवलं दृष्टादृष्ट-रूप-निरतिशय-पुरुषार्थ-हान-मात्रं, निरतिशय-दुःख-हेतु-भूतं **पापम् अवाप्स्यसी**ति वाक्यार्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+एतद्विवेचनम्, 'अशुद्धमिति चेन्न शब्दात्' इत्यत्र भाष्यार्थदर्पणेऽपि द्रव्यम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 संग्रामं मोहाद् न करिष्यसि चेत् – मोहात् means having the भ्रम of अधर्म even in धर्म. ततः प्रारब्धस्य धर्मस्याकरणात् – Just not engaging in any war will not lead to प्रत्यवाय (that which yields पाप) because in that case a kshatriya will have to engage in war all the time. But leaving a war which has started will lead to पाप – that is clearly indicated by प्रारब्धं in bhashya. प्रत्यवाय is ईश्वर-निग्रह-कारण. It will cause निग्रह and one gets पाप which leads to दुःख. पुण्य and पाप are Ishvara’s अनुग्रह-निग्रह-सङ्कल्पs. There are not पदार्थs. They are ज्ञानविशेष. The fruits of such सङ्कल्प of ईश्वर, is सुख or दुःख.

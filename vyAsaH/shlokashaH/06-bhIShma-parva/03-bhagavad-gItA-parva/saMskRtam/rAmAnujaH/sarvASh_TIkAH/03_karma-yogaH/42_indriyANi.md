@@ -319,6 +319,13 @@ Thus it is said here: 'But what is greater than intellect is that.' What is grea
 तथा सत्य् उत्तर-श्लोकस्थात्म-शब्दोऽप्य् एतद्-अनुरोधेन वर्णनीयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+यद्यपि हिशब्दस्य व्यर्थत्वात् प्रजादहि इति ओहाक त्याग इसे घातोलोण्ण्मध्यमपुरुष इति युक्तम् । शाङ्करेपि ऐकपद्यसम्भवात् । अथापि तथामूर्ततया त्याज्यत्वाभावात् नाश्यत्वात् लोकसू प्रजहि इति इनधातुस्वीकारयन्द्रिकायामपि (४५) । अन्यथा सर्वत्र प्रजहिदीति ग्रोधनीयम्, पृक हिराव्दव्यागयानाभावात् ।
+
+धर्मवर्गविषयक ज्ञानस्येति पूर्वमर्थः । अथवे सिपक्ष विवेकस्य - शास्त्रस्य यो विषयः तस्येत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तदिदम् उच्यते - यो बुद्धेः परतः तु सः, इति, बुद्धेः अपि यः परः सः कामः इत्यर्थः – That is told as यो बुद्धेः परतस्तु सः. That which is more powerful than buddhi among the enemies of Jnana is kaama.:. That which is more powerful than buddhi among the enemies of Jnana is kaama.

@@ -53,6 +53,13 @@ The embodied self who is self-controlled, renounces all actions to the city of n
 देहात्मनो विवेकस्य प्रदर्शनार्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+नन्वयोगिनोऽपि कायादिभिरेव कुर्वन्ति भन को विशेष इति शङ्कार्यां न सौंशो विधेयांशनिविष्ट शापनाय उद्देश्येतदन्वयः कृतः ।
+
+पुरुषान्तरं कारयन्नित्यस्याप्रेस कत्वात् स्वविषयमेव सर्वम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ देहाकारपरिणतायां प्रकृतौ कर्तृत्वसंन्यास उच्यते – From now on one should reflect having attributed the doership to प्रकृति or matter which has modified into the body.

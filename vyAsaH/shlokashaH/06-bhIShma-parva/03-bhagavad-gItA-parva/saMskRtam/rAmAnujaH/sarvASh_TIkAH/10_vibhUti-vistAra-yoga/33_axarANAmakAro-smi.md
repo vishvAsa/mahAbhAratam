@@ -54,6 +54,11 @@ Samasika means collection of compound words. In it, I am the Dvandva compound; i
 पूर्वोत्तरान्य-पदार्थ-प्रधानेभ्यो ऽव्ययीभाव--तत्पुरुष--बहुव्रीहिभ्यो द्वन्द्वस्योत्कर्षम् आह -- **स ह्य् उभयेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+घारे उपयोगात् अक्षराणाम, अमेकपदघटितत्वात् समासस्य समासस्यानित्यस्त्रोको नित्यस्य कालस्योपस्थितिः । ततो नित्यतुल्यस्य दीर्घः घातुः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सामासिकः - समाससमूहः, तस्य मध्ये द्वन्द्वसमासः अहम् । स हि उभयपदार्थ-प्रधानत्वेन उत्कृष्टः - सामासिक means the group of समासs or compound words. In that I am t s or compound words. In that I am the he द्वन्द्वसमास. That has excellence due to its. That has excellence due to its giving equal importance to the meanings of both the constituents forming the compound.

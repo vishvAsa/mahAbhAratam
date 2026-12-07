@@ -140,6 +140,11 @@ The knowers of the Veda declare thus: 'The origin of clouds, the waters of the o
 माया-शब्दस्य मिथ्यार्थत्व-निरसनायाह -- **विष्णोर्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+'शिपो मातरिश्वा दधाति' इति श्रुत्या वायोबण्डु घर कत्यमुच्यते । तादृशधायुधारकर परमात्मन एव नाकाशस्येति च तत्रैव तस्मिन्निति पदेन मातदिवेति पद बहितेन चाप्यते । अस आकाशस्य धारकत्वम सम्भवि । तादृशभुतिमादायात्रोपपादने सर्वविषयेऽपि श्रुतेरेय सम्भवात् यथेति निर्देशायोगात् युक्तथैव वायोरीश्वरधार्यत्वमत्र विवक्षितम् । तत्राकाशस्थित इति पद मूम्याद्यालम्बनाहि स्वज्ञापनाय । अचेतनत्वाश्चास्य न धारकनिरपेक्षत्वमिति युक्तिरियं सर्वाधारपरमात्मत्यनुप्रासि |
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथा आहुः वेदविदः- 'मेघोदयः सागरसन्निवृत्तिरिन्दोर्विभागाः स्फुरितानि वायोः। विद्युद्विभङ्गो गतिरुष्णरश्मेः विष्णोर्विचित्राः प्रभवन्ति मायाः ॥' इति । विष्णोः अनन्यसाधारणानि महाश्च र्याणि महाश्च र्याणि इत्यर्थः – The learned ones he learned ones who have studied the Vedas say thus – ‘The formation of clouds, the ocean not exceeding its limits, the waning and the waxing of the Moon, the sounds of winds, the bursts of lightening, the impact of thunder, the movement of the Sun – all these marvelous manifestations are due to wonderful willing of Vishnu. That means these are the unique wonders of Vishnu not possible for anyone else.

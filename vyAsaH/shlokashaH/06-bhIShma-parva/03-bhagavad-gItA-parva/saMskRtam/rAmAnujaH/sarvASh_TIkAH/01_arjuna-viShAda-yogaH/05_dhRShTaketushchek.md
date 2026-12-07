@@ -42,3 +42,10 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+भवान् मध्यश्च कर्णश्च कृषि समि अः । अश्वथामा विकर्णश्च भीमसिस्तथैव च ॥
+
+अम्बे च बहव शुरू की।
+</details>

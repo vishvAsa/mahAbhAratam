@@ -78,6 +78,11 @@ The sages are those who know the real nature of the self in all beings. They see
 सम द्रष्टुं शीलं येषां ते **समदर्शिनः**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+स्थलविशेषमाप्तेः प्रापतुक्तावाद न ततः पुनरावृस्वमावोऽनोच्यते । ज्ञानयोगामात् स्वरूपाविर्भावोऽपि न भवति, यस्याश्च्यू च्युतिर्धकव्या । यत् स्वरूपभाविर्भूतञ्चव शिरोमनेत् तत्स्वरूपानुभवमानं तु भवतीति तात्पर्येणैवमुक्तम् । मनिवर्त्यवस्थ स्वरूपमन्ती। क्रम-25
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विषमाकारः तु प्रकृतेः, न आत्मनः; आत्मा तु सर्वत्र ज्ञानैकाकारतया समः इति पश्यन्ति इत्यर्थः - The differences in forms are due to प्रकृति or matter and not due to the Selves in them. The Self being of the nature of consciousness everywhere, it has the same form in all of them and so they perceive similarity in all of them.

@@ -38,6 +38,11 @@ After attaining knowledge through instruction in the manner described, he must h
 **श्रद्धावान्** -- त्वरमाणः; **अश्रद्दधानः** इत्य् अत्र **अत्वरमाणः** इति हि व्याख्यास्यति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+पूर्वा लोकपः पत्यं परिपाकानन्तरमेवेत्युतरार्धेनोच्यते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तदेव विस्पष्टम् आह –

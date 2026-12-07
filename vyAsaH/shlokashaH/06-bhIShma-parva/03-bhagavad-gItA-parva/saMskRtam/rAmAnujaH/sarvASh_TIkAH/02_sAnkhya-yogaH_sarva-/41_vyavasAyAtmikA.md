@@ -540,6 +540,11 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 देशादि-वैगुण्य-कृतोत्तराननुष्ठान-परम् इति च दर्शितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मनापश्यावधेयमंशमाद - एतेनेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 For a मुमुक्षु even अवान्तरफलs will be only to aid in उपासना – what is told in छान्दोग्य – सर्वमायुरेति, ज्योग्जीवति etc are all only for the purposes of उपासना and not for any other purpose and it is अन्तर्भूत in the main मोक्षफल. एतद् उक्तं भवति – एतदुक्तं भवति - संगृहीतस्य विस्तारः संग्रहो विस्तृतस्य च एतदुक्तं भवतिना ।  

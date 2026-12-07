@@ -239,6 +239,11 @@ I Myself grant him the capacity to attain full maturity in devotional practice n
 **तस्याहं सुलभः** इत्यादेर् उक्तार्थ-परत्व-स्थिरीकरणाय अस्यैवार्थस्य वक्ष्यमाणं विस्तरम् उदाहृत-श्रुत्य्-उपबृंहण-रूपं दर्शयति -- **वक्ष्यते चेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+यमेवेति वाक्यानन्तरमेव सत्यातीति वाक्यं पाठ्यम् । व्याख्यानुरोधात् भवित्याश्च ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद्वियोगमसहमानो अहमेव तं वृणे । मत्प्राप्त्यनुगुण उपासविपाकं तद्विरोधिनिरसनम् अत्यर्थमत्प्रियत्वादिकं चाहमेव ददामि इत्यर्थः - Not able to tolerate separation from him, I will only take HIM to my fold. M Not able to tolerate separation from him, I will only take HIM to my fold. Means, the eans, the intensity of meditation needed to attain ME, destruction of any obstructions, the state of MY being most dear to HIM – all these I will grant HIM MYSELF.

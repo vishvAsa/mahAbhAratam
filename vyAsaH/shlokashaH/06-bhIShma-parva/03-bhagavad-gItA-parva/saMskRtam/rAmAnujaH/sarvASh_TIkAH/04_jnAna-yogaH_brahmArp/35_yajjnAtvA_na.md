@@ -88,6 +88,11 @@ By this (knowledge) you will see in yourself all the beings which appear in dive
 "पुमान् न देवो न नरः" (वि.पु.2।13।98), "नायं देवो न मर्त्यो वा" इत्याद्य् अनुसारेणाह -- **ज्ञानैकाकारतयेति।**
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+नतु पद्यन्ये स्वमारिणः पातु वयुः समात्मज्ञानवैशयं कथमिति (शङ्काय सर्वात्मसाम्यमाह । देहातिरेकतोऽपि साम्यं ग्राह्यम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 येन च देवमनुष्याद्याकारेण अनुसंहितानि सर्वाणि भूतानि स्वात्मनि एव द्रक्ष्यसि – Being endowed with which knowledge you will see all the Individual Selves which are being perceived as of the form of m of देव, मनुष्य and others in your own Self meaning equal to your own Individual Self.

@@ -324,6 +324,17 @@ The agency of the self is not produced by the inherent nature of the self, but b
 एतेन "कर्ता शास्त्रार्थवत्त्वात्" [ब्र.सू. 2।3।33] इत्य् अधिकरणार्थः सूचितः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मुमुक्षुः बुभुक्षुसम्प्रदाय तत्कर्तध्ये सर्वे कर्म कुर्यादित्युक्तो क्षोभ एव स्यात् । वेदान्तशिक्षा वर्था स्यात् । अतः एकलक्ष्यकजनानां मध्ये तदन्तर्गतः श्रेष्ठः तदम्य सम्प्रदाय तच्छक्यमेव कुर्याविश्वर्थः ।
+
+माध्ये उक्त इति वाक्यस्य इदानीमिति वाक्येन सम्बन्धः ।
+
+उकांशं श्लोकत्रयविवक्षितांशम् ।
+
+प्रथमस्य इदम्पत्यार्थमाह वक्ष्यमाणमिति । द्वितीयमिदम्पदं कर्तृत्चपदेन समस्तं सं पुण्यपापपरमित्याह इदं कर्तृत्वमिति ।
+</details>
+
 <details><summary>आदिदेवानन्दः</summary>
 
 Now it is said that the agency of works, first attributed to Gunas, ultimately go to the Supreme Person who is the Self of all. It is done by discerning that the nature of the individual self is one of subservience to the Supreme Person, as they constitute His body:

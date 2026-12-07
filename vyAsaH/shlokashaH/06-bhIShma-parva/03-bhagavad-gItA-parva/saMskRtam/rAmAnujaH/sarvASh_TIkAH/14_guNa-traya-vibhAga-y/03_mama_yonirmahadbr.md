@@ -25,6 +25,13 @@ title = "03 मम योनिर्महद्ब्रह्म"
 In that great brahman forming my womb, I lay the germ. The non-conscient Prakrti is alluded to in the text 'Earth, water, fire, air, ether, Manas, Buddhi and Ahankara - thus My Prakrti is eightfold' (7.4-5). This Prakrti is designated here by the name 'the great brahman' by reason of its being the cause of modifications like the Mahat, the Ahankara etc. In the Srutis also, here and there, even the Prakrti is designated as brahman, as in: 'He who is all-knowing, all-wise, whose austerity consists of knowledge - from Him are produced this brahman as also food, i.e., the universe of name and form' (Mun. U., 1.1.9)
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+महदपेक्षया यत् ब्रह्म, तत् महदूद्ब्रह्मेत्यर्थस्फूर्तिरपि । वस्तुतः तासां ब्रह्म महद्योनिरित्यलेब महदिति पृथक्पदमेव ।
+
+ननु कार्यावस्थब्रह्म तासां मूर्तीनां योनिः मूलप्रकृतिभूतं तु स्वयोनिरिति शङ्काय पूर्वोकमे मुखान्तरेण पुनर्ज्ञापयति तस्मिन्निति । अन्न "वैरस्यम् । तस्मिन् गर्भे दधाम्यहमित्यसामञ्जस्यञ्च” इति पाठे अनुपपन्नमित्यन्तपूर्ववाक्येन पुनरुक्तिः स्यात् । अत्न पाठे मुखान्तरेण पञ्चम्यन्तत्वान्न दोषः।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ प्राकृतानां गुणानां बन्धहेतुताप्रकारं वक्तुं सर्वस्य भूतजातस्य प्रकृतिपुरुषसंसर्गजत्वम् 'यावत्संजायते किञ्चित्' (13

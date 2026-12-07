@@ -47,6 +47,15 @@ Those who, through their multitude of good acts, have taken refuge in Me and hav
 **दैवीं** सात्त्विकीम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+यत् कर्तुम् - अबजानन्तीत्युक्ता यज्ञापूर्वकं मद्वाधनादिकं यत् कर्तुम् ।
+
+अंशइयेति । व्युत्क्रमेण व्याख्यानम् । आशापदं व्याख्याय मोघपदमपि व्याख्यातीति भावः ।
+
+मामित्यादि भाष्यं लोके पदानामन्ययक्रमदर्शकमिति भावः । श्रिताः विचेतसः मोघशाना: मोरयाशाः मोधकर्माण इत्यन्वयः । गवती अ. 9 18-14. माथिटा महात्मानः ते भूतः हिमव्यवन वनसगोचर नामकर्म रूपं परमकारुणिकतया साधुपरित्राणाय मनुष्यत्वेनावदी में इस्व. अनन्यमनसो मां भजन्ते (न्ति ) मत्प्रियस्वातिरेकेण मद्रजनेन विना मनसाऽऽत्मनव वाह्यकरणानां च धारणमलभमाना मजजनैकप्रयोजना भजन्ते ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ये तु स्वकृतैः पुण्यसञ्चयैः मां शरणम् उपगम्य विध्वस्तसमस्तपापबन्धाः दैवीं प्रकृतिम् आश्रिताः महात्मानः – But those who having accumulated punya by their virtuous deeds, having surrendering unto ME and got destroyed the bondage of all sins and have resorted to daivee prakruti are the ed to daivee prakruti are the noble, noble, greatminded ones,

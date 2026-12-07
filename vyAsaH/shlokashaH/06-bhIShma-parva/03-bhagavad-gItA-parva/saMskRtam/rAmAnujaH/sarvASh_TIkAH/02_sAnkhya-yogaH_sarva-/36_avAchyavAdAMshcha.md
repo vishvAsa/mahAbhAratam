@@ -112,6 +112,11 @@ Can there be anything more painful to you than this; You yourself will understan
 अत इदानीं निवृत्तो ऽपि तदा दुस्सह-तर-दुःख-प्रेरितो युद्धं करिष्यसीति हृदयम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+बहुयेन महत्त्वेन । इति त्वमेव मंस्यसे ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 – It is better to die than listen to this kind of bad words which are not deserving of a person of your stature. It is as though Krishna is telling Arjuna that later during the wat you will think of killing even Dharmaraja in one situation. Krishna is reminding Arjuna what is his true nature. Arjuna had a pratijna – if someone talks ill of my Gaandheeva, I will kill them, if not, I will do agnipravesha (jump into a fire and die). One day bhishma told duryodhana that he will capture dharmaraja and fought fierecely and caused much grief to him. Arjuna had a tough time getting him out. Then dharmaraja says ‘what is the use of keeping this gandheeva, burn it’. Then Arjuna has to kill him but cannot kill his elder brother and so he said he will do agnipravesha. This is going to happen later during the war and it is as though Krishna is telling him ‘you are such a person’. So such a person you are who could not tolerate if someone talks ill of even gandheeva and now if your enemies who have given so much trouble to you, if they talk ill of you only, how will you tolerate.

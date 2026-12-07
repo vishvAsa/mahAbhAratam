@@ -200,6 +200,15 @@ Because the unending accumulation of evil heaped up from beginningless time has 
 **सर्वाणि कर्माणि** याग-दान-होमादीनि।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अत्र "कान्त" इत्येव पाठः स्यात् | उत्तरत्न सततं कीर्तयन्त इत्यत्रैव कामाणशब्दसमर्थमाद ।
+
+कर्मजेसि ज्ञानजमोक्षसिद्धि व्यावृत्तिः । मोक्षसिद्धिः कर्मयोगप्रयोज्या; न साक्षात् तज्जा !
+
+सिद्धिमित्यन्वयो नापेक्षितः उत्तरार्धे तदुक्तेः। भत इद्द देवताः इत्यन्वये अवधारणात् प्रकृतिमण्डलमात्रवर्तिदेवता इति सिध्यति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्व एव हि लौकिकाः पुरुषा अक्षीणानादिकालप्रवृत्तानन्तपापसंचयतया अविवेकिनःक्षिप्रफलाकाङ्क्षिणः, पुत्रपश्वन्नाद्य-स्वर्गाद्यर्थतया सर्वाणि कर्माणि, इन्द्रादिदेवताराधनमात्राणिकुर्वते; - All persons in these worlds who are without any wisdom due to undiminished beginningless immeasurable collection of sins are desirous of quick fruits and so perform all karmas worshipping only gods such as Indra and others wanting to get children, cattle, food, enjoyments in heaven etc.

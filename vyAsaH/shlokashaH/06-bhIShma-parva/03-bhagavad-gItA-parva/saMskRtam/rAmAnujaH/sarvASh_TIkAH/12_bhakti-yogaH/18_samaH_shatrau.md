@@ -112,6 +112,11 @@ Who has no 'home', namely, who is not attached to home, etc., as he possesses fi
 अत एव "अद्वेष्टा" \[12।13\] इत्यादीनां सर्वेषाम् अप्य् अक्षरोपासक-सन्न्यासि-विषयत्वं शङ्करोक्तं निरस्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+द्वौ - सम इति पूर्वाध उत्तराधे चोको ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनिकेत because he is not interested in house and such things due to his frm understanding that the Self exists for ever unlike house and such things. And for that reason only he treats honour and dishonor equally.

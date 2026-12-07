@@ -23,6 +23,13 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 तत्-परिहाराय **हितत्व**-वचनं पुरुषार्थ-पर्यवसायीत्य् अभिहितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+ताचदिति आदाबित्यर्थः ।
+
+एवं पूरणाभावे पुरुषार्थत्यादिकमनन्वितम्। मूले हितपदं स्वहितपरम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.15 17.15

@@ -199,6 +199,15 @@ What are all to be inculcated was told and now what is to be given up is told.
 सोपसर्ग-मान-निषेध इत्याह -- **अस्थाने गर्व** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+वक्ष्यमाणैरिति । अष्टमलोकप्रारभ्येति आदिः । तमश्शीलम्, तामसीति तत्वोक्त्या तमसः स्वभात्र इत्यर्थः ।
+
+एतच्च दानश्च ।
+
+महत्या आयदः प्राप्ताविति शुद्धः स्यात् । महतीमापदं प्राप्येति पाठः स्तोत्ररत्वभाये ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नातिमानिता - अस्थाने गर्वः अतिमानित्वम्, तद्रहितता – Having pride with respect to wrong aspects is or misplaced pride is अतिमानित्व. Not having that is. Not having that is नातिमानिता. एते गुणा दैवीं संपदम् अभिजातस्य भवन्ति – These qualities are found in those who are born with daivee sampat.

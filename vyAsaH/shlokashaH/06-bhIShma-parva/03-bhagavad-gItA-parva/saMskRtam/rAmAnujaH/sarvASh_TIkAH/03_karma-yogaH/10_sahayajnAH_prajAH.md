@@ -116,6 +116,11 @@ As there is the scriptural text beginning with 'The Lord of Universe' (Tai. Na.,
 एवं श्यामैकरूप-सप्तदशायातयामाज्य-दैवत-विष्णु-विषय-प्रजापति-शब्द-श्रुतिर् अप्य् अनुसन्धेया।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+'विग्रहो हषिरादानं युगपत् कर्मसन्निधिः प्रीतिः फलप्रदानञ्च देवतानां न विद्यते' इति मीमांसक निरस्तपञ्चकेत्यर्थः । तैः फलप्रदानं नास्तीत्युक्तम् । अत्र वरप्रदत्वमस्तीत्युच्यते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 As heard in shruti text beginning with 'The Lord of entire Universe' (Tai.Na., 11.3) and others, Prajapati which is used unconditionally indicates Narayana who is the Overlord, the creator of the Universe, inner controller of the entire world and the ultimate goal of all. Long back, means at the time of creation that प्रजापति who is भगवान् (भगवानिति शब्दोऽयं तथा पुरुष इत्यपि । निरुपाधी च वर्तेते
@@ -216,6 +221,11 @@ Naaraayanuvaaka (11.3), the term Prajaapathi stands for Sriman Naaraayana, the S
 असद्-व्यपदेश एकत्व-व्यपदेशादिश् च निर्व्यूढः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+ननु पुरुष सूक्तं चतुर्मुखस्यैव देवादिष्ट इत्याह निोिऽपीति । तत्र यो निर्दिष्टः सोपीत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनादिकालप्रवृत्ताचित्संसर्गविवशा - Everywhere while telling about सृष्टि, संहार is first told and so here also.
@@ -286,6 +296,11 @@ In the beginning, i.e., during the creation, He, the Lord of beings, saw all bei
 > एवं निसर्ग-सुहृदि त्वयि सर्व-जन्तोः स्वामिन् न चित्रम् इदम् आश्रित-वत्सलत्वम्॥ (स्तो.र. 10)
 
 इत्य् आदिकम् अभिप्रेतम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+"श्यामा एकरूपा भवन्ति एवमिव हि प्रजापतिः" इति
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
