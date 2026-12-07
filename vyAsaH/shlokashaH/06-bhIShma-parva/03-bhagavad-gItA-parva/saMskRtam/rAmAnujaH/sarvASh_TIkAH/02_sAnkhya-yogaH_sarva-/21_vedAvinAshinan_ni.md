@@ -46,6 +46,11 @@ He who knows the self to be eternal, as It is indestructible, unborn and changel
 **घातयति हन्त्योः** पौनरुक्त्यम् आशङ्क्य बुद्धिस्थ-क्रमेणार्थम् आह -- **कथं नाशयतीत्यादि**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्र नित्यमिति परमसाध्यानुवादः अविनाशिनम् अजमव्ययम् इति तद्धेत्वनुवादाः । तथा च अविनाशित्वेन अजत्वेनाव्ययत्वेन च नित्यम् एनम् आत्मानं यो वेद स पुरुषः कम् - कथं घातयति देवतिर्यगादिशरीरावस्थितेषु शरीरिषु कं कथं घातयति इत्यर्थः । कमिति निर्धारणस्य अनिर्धारितानेकव्यक्तिसापेक्षत्वाद्देवतिर्यगादिशरीरावस्थितम् अशरीरिष्वित्यस्य लाभः । तेष्वात्मानुकम्पा कथं हन्तीति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवम् अविनाशित्वेन अजत्वेन व्य यानर्हत्वेनव्य यानर्हत्वेन च नित्यम् एनम् आत्मानं यः पुरुषो वेद – Here अविनाशित्व, अजत्व and अव्य यत्व are हेतुs for नित्यत्व. By the word अव्य य – any changes or modifications such as अपक्षय or छेदन etc are indicated other than जन्म and नाश. One may say that there is no birth or death but will there be any changes or modifications? That is also ruled out here.
@@ -92,6 +97,11 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 तद्-उत्पादक-प्रकार-प्रतिषेधायैव ह्य् अत्र **कथं**-शब्द इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा च एतान् घातयामीत्यनुशोचनम् अज्ञानमूलकमिति भावः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 आत्मा नित्यमाऩबडियाल् अदै अऴिक्क नाऩो पिऱरो तूण्डु वदागवुम्, अऴिक्कुम् सॆयलिल् ऎवरैयुम् कर्त्तावागवुम् निऩैक्क लागादु।
@@ -116,6 +126,11 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 <details><summary>आदिदेवानन्दः</summary>
 
 Let it be granted that what is done is only separation of the bodies from the eternal selves. Even then, when the bodies, which are instruments for the experience of agreeable pleasures, perish, there still exists reason for sorrow in their separation from the bodies. To this (Sri Krsna) replies:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ननु नित्यस्यात्मनः साक्षाद्धननासम्भवेऽपि भोगसाधनशरीरविश्ले षसम्भवात् तन्निमित्तः शोकस्स्यादेव इत्यताऽह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

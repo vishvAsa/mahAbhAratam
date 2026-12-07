@@ -24,6 +24,11 @@ title = "26 यतो यतो"
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ पूर्वोक्तमेव दुर्ग्रहत्वद्योतनायाऽवधानाय च प्रपञ्चयति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्थिरं Not focusing steady on the Self चञ्चलं मनः the mind which is by nature fickle or wavering यतः यतः निश्च रति in whichever way wanders out desiring contact with sense objects ततः ततः from those sense objects एतत् नियम्य controlling this mind आत्मन्येव वशं नयेत् one should make it stay focused on the Self only.
@@ -64,6 +69,11 @@ Wherever the mind, on account of its fickle and unsteady nature, wanders, becaus
 सम्भवन्ति ह्य् अतर्कितोपनता विषय-सन्निधान-तत्-कीर्तनादयो विषय-प्रावण्य-हेतवः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+चञ्चलं - स्वभावतः चपलम् अत एव अस्थिरम् - आत्मन्यस्थिरं मनः यतो यतो निश्चलति यस्माद्यस्माद्विषयान्निश्चलति प्रयोजनतया हेतौ पञ्चमी बन्धा विषय सम्मन्थार्थं नितरां चलति । यद्वा येन येन इन्द्रियद्वारेण निश्चलतीत्यर्थः । यद्वा ‘सार्वविभक्तिकस्तसिः' । यं यं विषयमभिमुखीकृत्य चरति इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 चलस्वभावतया आत्मनि अस्थिरं मनः – There is no पुनरुक्ति or repetition in words अस्थिर and चञ्चल is shown in bhashya. चञ्चल is the nature of the mind and due to that it is अस्थिर. It is not able to stay fixed on one object as by nature it is wavering.
@@ -102,6 +112,11 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 <details><summary>वेङ्कटनाथः</summary>
 
 सुख-भावनया वशी-करणं शक्यम् इत्य् उच्यते -- **अतिशयित-सुख-भावनयेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततस्ततो तस्मात् तद्विषयादिन्द्रियाच्च । एतन्मनः नियम्य आत्मन्येव निरतिशयसुखसम्भावनया आत्मन्येव वशं नयेत् । वशीकरण हेतुं निरतिशयसुखरूपत्वमेवाह -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

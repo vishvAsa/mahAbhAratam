@@ -28,6 +28,11 @@ title = "02 श्री भगवानुवाच"
 शास्त्राविहिते ऽपि विशेषादर-प्रदर्शने कश्चिद् विशेषो वक्तव्य इति भावः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आह
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 17.2 17.2
@@ -69,6 +74,11 @@ The Lord said 'Threefold is the faith among all' embodied beings. And it arises 
 
 परिसङ्ख्येति ।  
 [[शास्त्रीपश्रद्धायां|शास्त्रीय-श्रद्धायां]] [[फलतैविध्योक्ती|फल-त्रैविध्योक्तौ]] [[अशा स्वीयायां|अशास्त्रीयायां]] [[तद्भावोऽर्थसिद्ध|तद्-अभावो ऽर्थ-सिद्ध]] इति भावः ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+देहिनां ब्रह्मादीनां इत्युक्तम् । ननु शास्त्रेषु साधारणेषु कथं पुरुषभेदात् त्रैविध्यमित्यत श्रद्धेत्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -116,6 +126,11 @@ What is called Svabhava is the state unie to one's own nature. It is the special
 कार्यासाधारणत्वाय कारणासाधारणत्व-विवक्षाम् आह -- **स्वभावः स्वासाधारणो भाव** इति।  
 को ऽसौ भावः, कश् च तस्याप्य् असाधारण्य-हेतुः? इत्य् अत्राऽऽह -- **प्राचीनेति**।  
 भाव-शब्दो ऽत्र धर्म-विशेष-परः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स्वभावजा - स्वस्वभावो धर्मविशेषः स्वासाधारणो धर्मः इत्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -177,6 +192,11 @@ For 'faith' is zeal or eagerness about any means in the belief that it is the wa
 "श्रद्धा विश्वास-काङ्क्षयोः" इति त्वरा-पर्यन्त-विश्वासे ऽपि हि श्रद्धा-शब्दं नैघण्टुकाः पठन्ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तस्माज्जायत इति तथोक्ताः, तदसाधारणधर्मश्च प्राचीनवासनानिमित्तस्तत्तद्रुचिविशेषः । तज्जन्यत्वं च श्रद्धाया अन्वयव्यतिरेकसिद्धम् । श्रद्धा च स्वाभिमतं सावयत्येतदिति विश्वासपूर्विकासाधने त्वरा ‘श्रद्धा विश्वासकाङ्क्षयोः' इति हि निघण्टुः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 – Bhashyakarar defines shraddhaa here. Its is the tvaraa – urgency combined with faith/belief that urgency combined with faith/belief that urgency combined with faith/belief that ‘this will achieve my desired goal’.
@@ -234,6 +254,11 @@ The Sattva and the other Gunas are the alities of the body, the senses, the inte
 अतीन्द्रियाणाम् अननुभूतानां कथं वासना-हेतुत्वम्? इत्य् अत्राऽऽह -- **सत्त्वादि-गुण-युक्तेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+वासनारुचिश्च श्रद्धा च आत्मधर्माः शुद्धस्वभावस्यैव आत्मनः कर्ममूलगुणमयप्रकृतिसंसर्गोपाधिकधर्मभूतज्ञानपरिणतिविशेषाः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तेषाम् आत्मधर्माणां वासनादीनां जनकाः देहेन्द्रियान्तःकरणविषयगता धर्माः – The source of these aatmadharmas namely vaasanaa, ruchi and shraddhaa are the qualities of the objects related to body, sense and mind. How do we perceive them?
@@ -288,6 +313,11 @@ Thus faith is threefold as marked by Sattva, Rajas and Tamas.
 <details><summary>वेङ्कटनाथः</summary>
 
 मूल-कारणापेक्षया श्रद्धायाः सात्त्विकादि-सञ्ज्ञा-भेद इत्याह -- **ततश् चेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततश्च सत्त्वादियुक्त देहसमुद्भवा श्रद्धा च सात्त्विकी - राजसी - तामसी च इति त्रिविधातामेनां शृणु, त्रिप्रकारकधनादेव त्रैविध्यस्य श्रुतत्वात् पुनः शृण्वित्युक्तिः, तत्प्रकारविशेषाभिप्रायेण ॥
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

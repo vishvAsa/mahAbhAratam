@@ -16,6 +16,11 @@ title = "02 श्री भगवानुवाच"
 The Lord said: I consider them to be the highest among the Yogins (i.e., among those striving for realisation) - them who worship Me focusing their minds upon Me as one exceedingly dear to them, who are endowed with supreme faith, and who are ever 'integrated' with Me, namely ever desirous of constant union with Me.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्रीभगवानुवाच इति । उभयोर्मध्ये स्वोपासकस्यैव शीघ्रगामित्वम् इतरस्य विलम्बितत्वं च भगवानर्जुनं प्रति उवाच इत्यर्थः ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ये Those who मयि मनः आवेश्य having fixed their mind on ME परया श्रद्धया उपेताः being with supreme faith नित्ययुक्ताः माम् उपासते meditate on ME being incessantly-associated ते युक्ततमाः they attain me soon. मे मताः They are dear to ME. अत्यर्थमत्प्रियत्वेन मनो मयि आवेश्य श्रद्धया परया उपेता नित्ययुक्ताः - नित्ययोगं काङ्क्षमाणाः ये माम् उपासते - प्राप्यविषयं मनो मयि आवेश्य ये माम् उपासते इत्यर्थः । ते युक्ततमा मे मताः - मां सुखेन अचिरात् प्राप्नुवन्ति इत्यर्थः ।
@@ -63,6 +68,11 @@ Those who thus worship Me, focusing their minds on Me as their supreme goal, att
 **मयी**ति। **मय्यावेश्य** इत्य् अत्रोपासनान्यथानुपपत्ति-लभ्य-विषयीकरण-मात्र-परत्वे निष्प्रयोजनत्वाद्,  
 अक्षर-निष्ठस्याप्य् उपायतया भगवति चित्तावेश-साम्यात्,  
 तद्-व्यवच्छेदार्थम् आह -- **प्राप्य-विषयम्** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+मनः प्राप्य विषयं मनः मयि परमप्राप्यभूते मयि आवेश्य - अत्यर्थं प्रियत्वेन निवेश्य परया श्रद्धया उपेताः नित्ययुक्ताः - नित्ययोगमाशंसमानाः ये उपासते ते मे मम युक्ततमाः । योगवित्तमा मताः मां सुखेन अचिरात् एव प्राप्नुवन्ति इति मता इत्यर्थः । अक्षरोपासकस्यापि उपायतया भगवति चित्तावेशसाम्येपि प्राप्यतया तदभावात् एकाकारेण तत्सूचनाच्च, तद्वैलक्षण्यसिद्धिः अथैतदपेक्षया अक्षरोपासकस्य निकर्षमाह - ये तु इत्यादिभिः त्रिभिः श्लोकैः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

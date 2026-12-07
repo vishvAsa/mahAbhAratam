@@ -18,6 +18,11 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 **लोभः प्रवृत्तिः** इत्यादौ स्पृहा-शब्द-पौनरुक्त्य-परिहाराय रूढि-प्रकर्ष-सिद्धं लोभ-शब्दार्थम् आह -- **स्वकीय-द्रव्यस्यात्याग-शीलतेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+लोभ इति । लोभः स्वकीयस्य द्रव्यस्य अपरित्यागशीलताप्रवृत्तिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भरतर्षभ Hey Arjuna, the distinguished of Bharata clan, लोभः miseriness of the nature of not parting with one’s possessions प्रवृत्तिः engaging in activities without any purpose कर्मणाम् आरम्भः starting to engage in karmas which yield various benefits अशमः wavering senses स्पृहा unsatiated desire in experience of sense objects एतानि रजसि विवृद्धे सति जायन्ते all these happen when the quality of rajas is pronounced.
@@ -111,6 +116,11 @@ title = "12 लोभः प्रवृत्तिरारम्भः"
 द्वाभ्याम् अपौनरुक्त्याय अशमो ऽत्र प्रवृत्ति-हेतुर् इन्द्रियोद्रिक्ततेत्याह -- **इन्द्रियानुपरतिर्** इति।
 
 पूर्व-श्लोकवद् अत्रापि गुण-विवृद्धि-लिङ्गोपदेश-परताम् आह -- **यदेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तृणच्छेदाङ्गकम्पादि वृथा चेष्टा आरम्भः कर्मणां दृष्टादृष्टफलसाधनकृषियज्ञादि कर्मणामारम्भः उपक्रमः अशमः इन्द्रियानुपरतिः स्पृहा विषयवाञ्च्छा एतानि रजसि विवृद्धे जायन्ते । यदा लाभादयः प्रवर्तन्ते तदा रजः प्रवृद्धमिति विद्यादित्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

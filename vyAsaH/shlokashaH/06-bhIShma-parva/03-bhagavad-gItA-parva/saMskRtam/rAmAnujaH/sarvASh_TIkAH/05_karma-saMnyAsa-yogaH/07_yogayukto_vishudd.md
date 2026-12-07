@@ -51,6 +51,11 @@ Because of the fact that the differences in forms such as Gods, Men etc are all 
 विशुद्धिर् अत्र रजस्-तमो-निवृत्तिस् तन्-मूल-राग-द्वेषादि-कषाय-निवृत्तिश् च।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+योगयुक्तः - कर्मयोगयुक्तः, विशुद्धात्मा - कर्मयोगनिष्ठस्य शास्त्रीयकतानुष्ठानेन रजस्तमसोः निवृत्तौ तन्मूलरागद्वेषादि कषायस्यापि निवृत्तेः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ञाऩयोगत्तिलिऱङ्गा मल् कर्मयोगत्तैये तॊडर्न्दु सॆय्दालुम् क्षात्कारत्तिऩ् विरोदि विलगवागिऱाऩ्।
@@ -91,6 +96,11 @@ He thus subdues his self, i.e., subdues his mind easily, because his mind is eng
 सर्वेन्द्रिय-कूटस्थे मनसि जिते बाह्यानीन्द्रियान्तराणि जितानि भवन्तीत्य् अभिप्रायेण **तत एवे**त्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+विशुद्धमनाः अत एव विजितात्माऽपि जितमनाः स्वाभ्यस्ते कर्मणि व्यापृतेः सुशकत्वात् इति भावः । अत एव जितेन्द्रियः - वशीकृतबाह्येन्द्रियः ।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 But a Karma Yogin is busy in actions, as per shaastras, aimed at propitiating the Supreme Person and controls his mind easily; senses being subdued 'his self is said to have become the self of all beings' - i.e. his self is similar to that of other beings like gods etc., and differences are due to the particular 'modifications of Prakriti' Speaking, answering nature-calls, grasping, opening, closing his eyes etc.
@@ -111,6 +121,11 @@ His self is said to have become the self of all beings. Because of his being dev
 
 सर्व-भूतेत्याद्य्-उपपादनाय **कर्तुर्** इत्य् उक्तम्।  
 प्रथमस्य भूत-शब्दस्यात्र देवादि-देह-मात्र-विषयतां द्वितीयस्य क्रियात्मतां विग्रहं च दर्शयति -- **सर्वेषाम्** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वेन्द्रियकूटस्थे मनसि जिते बाह्येन्द्रियाणां जयस्य सिद्धत्वात् इति भावः । सर्वभूतात्मभूतात्मा तत्र प्रथमोभूतशब्दः देवादि देहपरः । द्वितीयस्तु क्रियापरः । तथा च अयं विग्रहः सर्वेषां देवादिभूतानाम् आत्मभूत आत्मा यस्य स तथोक्तः । सर्वदेवादिशरीरवर्त्यात्मात्मकस्वात्मवान् इत्यर्थः । यद्यपि सर्वदेहवर्त्यात्मनां भिन्नत्वात् सर्वभूतात्मभूतात्मकत्वम् अयुक्तम् ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -243,6 +258,11 @@ Sri Krsna will teach: 'For the Brahman (an individual self), when untainted, is 
 साम्यस्यात्र विवक्षितत्वे संवादकम् अनन्तरम् एव साम्याभिधानं दर्शयति -- **प्रकृति-वियुक्त** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथापि स्वरूपैक्यस्यानुक्तैः साम्यस्यैवोक्तेर्नायुक्तता । ननु सर्वभूतात्मभूत आत्मेत्युक्ते ऐक्यमेव प्रतीयत इति चेत् मैवम्; सर्वेषु गेहेषु अयमेव व्रीहिः इत्युक्ते स्वगेहवर्तिव्रीहिणां यथा समानाकारत्वं तथा अत्रापि समानाकारत्वस्यैव प्रतीतेः इति नानुपपत्तिः कुर्वन्नपि न लिप्यते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ….continuing…. स् वस्यविषयेषु वर्तन्ते इति धारयन् - अनुसन्दधानो न अहं किंचित् करोमि इति मन्येत – He should reflect that the senses are engaged in their respective objects and I am not doing anything.
@@ -296,6 +316,11 @@ The meaning is that one, who has become enlightened in this way, active though h
 प्रस्तुतार्थतया निगमयति -- **अत** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मसाक्षात्काराख्यफलविरोधिना केनचिन्न लिप्यते । अतो न चिरेणात्मानम् अवाप्नोति इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 च्लोगत्तिल् कर्मयोगम् ऎऩ्ऱ सॊल् इल्लै। सेर्क्कुम् सॊल्लै ah ऎऩ्बदोडु सेर्त्तु काळिय त कर्मयोगत्तैयुम् विडादु सॆय्दु कॊण्डु ऎऩ्ऱ करुत्तुमाम्।
@@ -319,6 +344,11 @@ Unembodied self is of the same nature all over, being of the form of knowledge -
 <details><summary>आदिदेवानन्दः</summary>
 
 As Karma Yoga is superior to Jnana Yoga because it is more easily pursued and is more rapidly efficacious in securing the fruits, listen to its reirement:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यतः सौकर्यात् शैघ्याच्च कर्मयोग एव श्रेयान् । अतः तदपेक्षितम् शृणु ॥
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

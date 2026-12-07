@@ -64,6 +64,10 @@ Besides, among these who have entered the mouths, kecit, some; samdrsyante, are 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+ऎल्लरू अवनिपाल सङ्घगळॊडनॆ जॊतॆयल्लिये अवनियन्नु ऎन्दरॆ भूमियन्नु
+</details>
 </details>
 
   

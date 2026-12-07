@@ -25,6 +25,11 @@ That gift which is given to unworthy recipients at wrong place and time, without
 देशादि-सम्पत्ताव् अप्य् असत्कृतत्वादि परिहर्तव्यम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अदेश: देशशब्दः पुण्यदेशपरः तद्भिन्नेकलिङ्गकीटादिदेश इत्यर्थः । एवम् अकाले अयोग्यरात्र्यादिकाले अपात्रेभ्यः पङ्किदूर-मूर्ख-तस्कर - कितववन्दिवैतालिकेभ्यः यद्दीयते च शब्दः अनुक्तसमुच्चयार्थः । ततश्च अपात्रेभ्यश्च इत्यर्थः । असत्कृतम् सत्कृतं सत्करणं भावे निष्ठा तद्रहितं पादप्रक्षाळनादि सत्काररहितम् अवज्ञातं अहमुत्कृष्ट इति दुरभिमानेन वाचा तिरस्कारपूर्वकं च देशेकालेऽपि यच्चदीयते तत्तामसम् इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 लौगिगमाऩ आहारत्तैप् पोले सास्त्रम् विदित्त यज्ञम् तवम् ताऩम् ऎऩ्बवऱ्ऱैयुम् सात्तुविग राजस तामसङ्गळागप् पिरित्तुत् तॆळिवित्तार्।
@@ -78,6 +83,11 @@ Sloka
 <details><summary>आदिदेवानन्दः</summary>
 
 So far, the divisions due to differences of Gunas in respect of sacrifices, austerities and gifts as enjoined by the Vedas have been portrayed. Now is given the definition of Vedic sacrifices etc., according to their association with Pranava (i.e., the syllable Om), and as signified by the terms Tat and Sat.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं वैदिकानां यज्ञदानतप आदीनां सत्त्वादिगुणभेदेन भेदमभिधाय तस्यैव वैदिकस्य यज्ञादेः प्रणवसंयोगेन तत्सच्छब्दव्यपदेश्यतया च लक्षणमुच्यते ॥
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

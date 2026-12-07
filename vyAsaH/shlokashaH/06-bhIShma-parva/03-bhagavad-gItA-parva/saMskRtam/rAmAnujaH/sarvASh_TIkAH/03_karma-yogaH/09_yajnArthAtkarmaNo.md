@@ -13,6 +13,11 @@ title = "09 यज्ञार्थात्कर्मणोऽन्यत�
 इति ज्ञापयितुं शङ्कते एवं तर्हीति। 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नन्वेवं कर्मबन्धनस्य अनिवृत्तिः स्यात् कर्मणामहङ्कार - ममकारादिमनोवृत्तिगर्भत्वेन इन्द्रियव्याकुलता सम्पादकत्वादित्यत आह-
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इप्पडियागिल् आहारत्तिऱ्कागप् पणम् पॆऱप् पाडुबड वेण्डियिरुप्पदाल् संसारबन्दमेयागुमॆऩ्ऩिल् -
@@ -55,6 +60,11 @@ On the query if action of earning money implies the 'I' ness and 'My -ness' etc 
 <details><summary>वेङ्कटनाथः</summary>
 
 द्रव्यार्जनादेर् इत्य् अत्रादिशब्देन महा-यज्ञादि-ग्रहणम्। 
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यज्ञ एव अर्थः । प्रयोजनं यस्य स तथोक्तः ।
 </details>
 </details>
 
@@ -162,6 +172,11 @@ The world is imprisoned by the bond of work only when work is done for personal 
 **लोको** ऽत्र संसारि-चेतन-वर्गः।  
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तस्मादन्यत्र आत्मीयप्रयोजन शेषभूते कर्मणि अयं लोकः संसारिचेतन वर्गः कर्मबन्धनः बध्यते अनेन इति बन्धनं, कर्मैव बन्धनं वासना द्वारा यस्य स तथोक्तः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 बन्धनं भविष्यति – It causes one to get associated with bodies in future and hence becomes the cause of putting one in the cycle of birth and death.
@@ -203,6 +218,11 @@ So, for the purpose of sacrifice, you must perform acts like the acisition of mo
 द्रव्यार्जनादिकम् इत्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अतः तदर्थं स यज्ञ एवार्थो यस्य तत्तथोक्तं कर्ममुक्तसङ्गः मुक्तस्सङ्गः फलाभिलाषा येन तथोक्तस्सन् समाचर - सम्यक् आचर ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः त्वं यज्ञार्थं द्रव्यार्जनादिकं कर्म समाचर – Because any karma done for purposes of Yajna etc do not bind one. The word द्रव्यार्जनादिकं is used in Bhashya to specifically say that a war will lead to earning lot of material benefits etc and if all those are earned with the idea that it is only for purposes of Yajna, it will not bind one. Kalidasa says दुदोह गां स यज्ञाय सस्याय मघवा दिवम् – Dilipa milked the earth (meaning earned or accepted all things in this world) for purposes of Yajna and Indra milked the sky (meaning caused rains) for purposes of growing plants.
@@ -240,6 +260,11 @@ Acquisition of money for sacrifices calls for acts and in doing which attachment
 इति चेत्  
 सत्यं प्रयोजन-साधनत्व-बुद्ध्य्-अभावे ऽपि  
 सुहृद्-उपचारवद् भगवत्-समाराधन-रूपतया स्वरूपेण प्रयोजनत्व-बुद्ध्या प्रवृत्त्य्-उपपत्तिः।  
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अकर्तृत्वानुसन्धानपूर्वकम् आचर इत्यर्थः । प्रयोजनसाधनत्वबुद्ध्यभावेऽपि 'सख्याद्युपचारवत्' भगवदाराधनरूपतया स्वयमेव प्रयोजनमिति बुद्धया कुरु इत्यर्थबोधनाय समेत्युपसर्गद्वयोक्तिः उक्तमर्थ निन्दाप्रशंसादिभिः द्रढयति ।
 </details>
 </details>
 

@@ -47,6 +47,11 @@ title = "12 युक्तः कर्मफलम्"
 तच् चात्र फलान्तर-विरक्ति-पूर्वकम् आत्म-प्रावण्यम् एवेति व्यञ्जनाय **आत्म-व्यतिरिक्ते**त्याद्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+युक्तत्वं समाहितचित्तत्वं तच्च फलान्तरविरक्ति पूर्वकम् आत्म प्रामाण्यं तथा च अयुक्त इत्यस्य आत्मव्यतिरिक्तफलेषु चपल इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 युक्तः - आत्मव्य तिरिक्तफलेषु अचपलः आत्मैकप्रवणः – The meaning of युक्तः is equanimity of mind – समाहितचेतस्त्वम्. That is nothing but deep interest in the experience of the Self while renouncing every other fruit. So Bhashya is according to that.
@@ -87,6 +92,11 @@ If a man renounces the fruits of actions and performs actions merely for the pur
 तद्-व्युदासायाह -- **स्थिराम्** इति।  
 प्रकरण-लब्धो ऽयं विशेषः।  
 निष्ठायां भवतीति नैष्ठिकी।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्मफलं - स्वर्गादिकं कर्मजन्यं फलम् । अत्र फलमात्रस्य त्यागोत्यात्मशुद्धये कर्मानुष्ठाय इत्यंशः सूच्यते । नैष्ठिकीम् - निष्ठायां भवतीति नैष्ठिकीतां स्थिराम् इत्यर्थः । शान्तिम् - निर्वृतिम् आत्मानुभवरूपं सुखम् इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -133,6 +143,11 @@ The unsteady person is one who is inclined towards fruits other than the self. H
 तेन यथाभिमत-फल-सङ्ग-मात्रं विवक्षितम् इत्याह -- **काम-कारेण फले सक्त** इति।  
 **निबध्यत** इत्य् अत्रोपसर्गेण नितरां बन्धो विवक्षित इति दर्शयति -- **नित्य-संसारी भवती**ति।  
 वर्तमान-व्यपदेशाद् वा तथा विवक्षा।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आप्नोति - अयुक्तः तद्भिन्नः आत्मव्यतिरिक्तेषु च फलः कामकारेण कामकारः कामकृतप्रेरणं तेन फले सक्तः निबध्यते । नितरां बध्यते अविच्छिन्नसंसारी भवति इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -194,6 +209,11 @@ On the otherhand an unsteady person led by desire becomes ‘attached to fruits 
 <details><summary>आदिदेवानन्दः</summary>
 
 What is said is this: Free of attachment for fruits and attributing one's actions to Prakrti which has developed into the form of senses, one should perform actions merely to free the self from bondage. Next, the shifting of agency to Prakrti, from which the body has come into existence, is described:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं शरीराश्रितेषु इन्द्रियप्राणादिषु कर्तृत्वं न्यस्य केवलमात्मशुद्धये कर्म कुर्वीतेत्युक्तम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

@@ -64,6 +64,11 @@ This land, sons etc., have I gained solely by my ability and not by the help of 
 तदा निश्चितं निश्चयः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इदं - क्षेत्रादिकम् अद्य इदानीं मया लब्धं प्राप्तं मयैव लब्धं न अदृष्टादिना इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इरुक्किऩ्ऱदु।
@@ -104,6 +109,11 @@ I shall attain this desire also myself and not by good fortune or any other mean
 एवम् एवोत्तम-पुरुषाकृष्टाहं-शब्द-व्याख्यान-रूपे **अहम् एवेत्यादाव्** अप्य् अभिप्रायः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इमं - मनोरथम् अहमेव प्राप्स्येव ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इमं च मनोरथम् अहम् एव प्राप्स्ये, न अदृष्टादिसहितः, - This desire of mine also I will only attain and not t being assisted by adrushtaa and others.
@@ -133,6 +143,11 @@ All this land, sons etc owe to my ability and no one else's help.
 <details><summary>आदिदेवानन्दः</summary>
 
 This wealth, gained solely by my ability, is with me.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इदं धनम् अस्ति - इदं धनं मे पुनरपि इदं भविष्यति - अनेन चिन्ताविषयममेयं ज्ञापितम् । असौ शत्रुर्मया बलवता मया हतः संहृतः अपरा न अन्यानपि शत्रून् हनिष्ये संहरिष्यामि ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -173,6 +188,11 @@ And this also shall be mine through my own ability.
 <details><summary>वेङ्कटनाथः</summary>
 
 **इदम् अस्तीदमपीति** चिन्तायां विषय-भूयस्त्व-ज्ञापनम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थम् इष्टप्राप्त्यनिष्टपरिहाराया स्वसामर्थ्याधीनत्वभ्रम उक्तः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -53,6 +53,11 @@ Devouring all these kings with Your flaming mouths, You lick them up, namely, li
 क्रिया-समभिहारे हि यङो विधानं, पौनःपुन्यं भृशार्थो वा क्रिया-समभिहार इत्य् अभिप्रायेणाह -- **पुनः पुनर् लेहनम्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ज्वलद्भिः वदनैः - वक्त्रैः समग्रान्लोकान् जनान् - ग्रसमानः समन्ताल्लेलिह्यसे पुनः पुनरोष्ठपुटलेहनं करोषि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 उमदु वायिल् विऴुम् अवर्गळै, एऩ् विऴुगिऩ्ऱऩरॆऩ्ऱ कवलै यिऩ्ऱि उत्साहमाग विऴुङ्गि वॆळियिल् पॆरुगुम् इरत्तत्तैयुम् उळ्ळे कॊळ्ळुगिऩ्ऱवरागि, अव् अऴिविल् उमक्कुळ्ळ आर्वत्तैक् काट्टुगिऱीर्।
@@ -91,6 +96,11 @@ Your fiery rays scorch the universe by the brilliant flow of radiance filling th
 यद् वा ब्रह्मादीनाम् अपि पश्यतां दुस्सहत्व-मात्रे तात्पर्यम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+हे विष्णो! तव उग्राः तीव्राभासो रश्मयः तेजोभिः स्वकीयैः प्रकाशैः समग्रं - सर्वं जगत् प्रतपन्ति - सन्तापयन्ति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तव अतिघोरा भासो - रश्मयः तेजोभिः - स्वकीयैः प्रकाशैः जगत् समग्रम् आपूर्य प्रतपन्ति – Your most fierce rays are scorching the world filling it completely with their brilliance. स् वयमेव त्वरमाणाः आत्मनाशाय विशन्ति - Was told in bhashya of previous sloka, does it mean Bhagavan has nothing to do with this act of destruction? That is answered as लेलिह्य से - you are licking them up again and again. And the cause of such destruction is the karmas of the respective beings. Getting angered with their karmas, Bhagavan does such destruction and such acts.
@@ -117,6 +127,11 @@ Your fiery rays scorch the universe by the brilliant flow of radiance filling th
 <details><summary>आदिदेवानन्दः</summary>
 
 You have manifested Yourself in this terrible form for revealing Your limitless sovereignty as reested by me thus: 'Reveal Yourself to me completely'(11.4), so that I may realise Your limitless sovereignty.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ग्रसनार्थं पचन्तीति भावः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

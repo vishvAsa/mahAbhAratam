@@ -59,6 +59,11 @@ Those who hate Me in this manner, I hurl them, the cruel, inauspicious and the v
 तद्-बहुत्वोक्तिश् चक्र-परिवृत्त्यानन्त्याद् इत्य् आह -- **जन्म-जरेत्यादिना**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+द्विषतः मामिति शेषः । मामसहमानान् इत्यर्थः । क्रूरान् - क्रौर्ययुक्तान् नराधमान् - कृत्याकृत्यविवेकशून्यतया नरेषु अधमान् अशुभान् स्वसंर्गेण परेष्वपि दोषजनकान् अजस्त्रं - निरन्तरं संसारेषु जन्मजरामरणादिरूपेण चक्रवत्परिवर्तमानेषु संसारेषु - तत्राप्यासुरीषु योनिष्वेव क्षिपामि - मदानुकूल्यप्रत्यनिकेष्वेव जन्मसु संयोजयामि इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तान् क्रूरान् नराधमान् अशुभान् – Bhagavan gives three attributes of such people an gives three attributes of such people – cruel, vilest of humans and of inauspicious deeds,
@@ -152,6 +157,11 @@ The meaning is that I shall connect them to cruel minds as would impel them to a
 
 इत्यादि-श्रुत्य्-अनुसारेण **क्षिपामीत्य्** उक्तस्य द्वारम् आह -- **तत्-तद्** इति।  
 पाप-प्रवृत्ति-हेतु-भूत-क्रूर-बुद्ध्यादि-प्रदानम् अपि प्राचीन-प्रद्वेषादि-फल-भूतत्वान् नेश्वरस्य वैषम्य-नैर्घृण्यापादकम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तमोपकर्ष परम्परामाह -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

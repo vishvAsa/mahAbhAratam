@@ -16,6 +16,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 सक्ता इत्यादि-श्लोक-द्वयेन।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+त्वया परित्यागे कृते त्वमेवै तादृशो भवसि इति बोधनाय सत्कुलप्रसूतत्वद्योतनार्थकेन पार्थशब्देन मुहु सम्बोधनं लोकस्य कर्मयोगज्ञानयोगयोः अधिकारप्रकारं विदुषः तदधिकारानुरूपाचरणं लोकसङ्ग्रहप्रकारं च आह
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि, पॊदुवाग वर्णाच्रम तर्म विषयमागक् कूऱिऩार्। इव् वाऱे,मुमुक्षवागि अददऱ्कु विरगॊऩ्ऱु सॆय्य इऴिन्द पोदु ज्ञाऩयोगत्तै विट्टुक् कर्मयोगत्तै लोग सङ्ग्रहत्तिऱ् कागच् चॆय्य वेण्डुमॆऩ्गिऱार्-
@@ -75,6 +80,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 पूर्वोक्तं प्रकृति-सम्बन्धेन कर्मणो ऽवर्जनीयत्वं  
 "सक्ताः" इत्यनेन विवक्षितम् इत्य् अभिप्रायेणाह —  
 कर्मण्य्-अवर्जनीय-सम्बन्धा इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अविद्वांसः - अनात्मविदः कर्मणि सक्ता अवर्जनीय कर्मसम्बन्धाः ज्ञानयोगानधिकारिण इति समुदायार्थः ।
 </details>
 </details>
 
@@ -138,6 +148,11 @@ Because of their incomplete knowledge of the self, they are not alified for Jnan
 इत्यभिप्रयन् वाक्यार्थम् आह — आत्मनीत्यादिना कुर्याद् इत्यन्तेन।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यथा कुर्वन्ति - येन प्रकारेण अनुतिष्ठन्ति । विद्वानात्मवित् ज्ञानयोगाधिकारिइत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 तळि सॆय्य वेण्डुम्।
@@ -180,6 +195,11 @@ The latter, giving guidance to others in virtuous conduct should protect the wor
 स्वानुष्ठाने समानाभिप्रायतया स-यूथ्यताऽऽपादनम्  
 इत्यर्थः।
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+लोक सङ्ग्रहं समीकृत्य ग्रहणं स्वानुष्ठानेन समानाभिप्रायतया स यूध्यतासम्पादनम् इत्यर्थः । तेन प्रकारेण स्वानुष्ठानं दृष्ट्वा येन प्रकारेणान्येपि कुर्यस्तेन प्रकारेण इत्यर्थः ।
+</details>
 </details>
 
 
@@ -190,6 +210,11 @@ The latter, giving guidance to others in virtuous conduct should protect the wor
 <details><summary>आदिदेवानन्दः</summary>
 
 As they should practise Karma Yoga for the vision of the self in the same manner Karma Yoga should be practised by one who is recognised as virtuous, who is unattached to work by reason of the vision of the self, and who wishes that his conduct should give guidance to others in virtuous conduct. In this way he should protect the world from chaos by his example. Such a person, even though alified for Jnana Yoga, should practice Karma Yoga.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्मकर्मयोगं कुर्यात् ॥
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

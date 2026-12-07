@@ -18,6 +18,11 @@ title = "16 कर्मणः सुकृतस्याहुः"
 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्मण इति । सुकृतस्य कर्मणः सत्त्वविवृद्धिकाले देहविरमं प्राप्य पुनः आत्मयाथात्म्यविदां कुले जाते न अनुष्ठितस्य मदाराधनात्मककर्मणा इत्यर्थः । सात्त्विकं पूर्वसत्त्वापेक्षयाऽभ्यधिकसत्त्वजनितं निर्मलं - निष्कल्मषं फलं प्राहुः - सत्त्वगुणपरिणाम विद इति शेषः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इव्वाऱु पिऱन्दवर्गळिळ् पिऩ्ऩे पॆऱुम् पलऩ्गळैक् कूऱुगिऱार्।
@@ -71,6 +76,11 @@ One who has excess of tamo guna cannot avoid births filled with ignorance and he
 But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अन्त्यकालप्रवृत्तस्य रजोगुणस्य फलं दुःखं फलसाधनकर्मानुष्ठातृकुले तत्र फलाभिसन्धिपूर्वककर्मारम्भः ततः तत्कर्मफलानुभवः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अन्त्यकालप्रवृद्धस्य रजसः तु फलं फलसाधनकर्मसङ्गिकुले जन्म, - While the fruits of increased quality of rajas at the time of death ath is birth in families who are involved in performance of karmas which yield various fruits,
@@ -102,6 +112,11 @@ When one dies with ascending Sattva involving 'worship to Me' without expecting 
 <details><summary>आदिदेवानन्दः</summary>
 
 'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+पुनर्जन्म तत्रापि रजोविवृद्धिः इत्येवं दुःखप्रायमेव फलमिति तद्याथात्म्यविद आहुरिति अज्ञानं तमसः फलम् अन्त्यकालप्रवृद्धस्य तमसः फलमज्ञानपरम्परारूपमिति । तद्याथात्म्यविदः प्राहुः इत्यर्थः । उक्तानि फलानि तेभ्यः कथम् इत्याशङ्क्यपपादयति
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -50,6 +50,11 @@ When the mind which usually goes after sense enjoyments, abandons such desires a
 प्रयोजनान्तरेषु सत्सु क्वचिद् विशेषेण नियतत्वे को हेतुः इत्य् अत्राह -- **निरतिशये**ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यस्यामवस्थायां चित्तम् - प्रयोजन चिन्तापर्यवसितं मनः आत्मन्येव निरतिशय सुखरुपतया निरतिशयप्रयोजनभूते आत्मन्येव विनियतं विशेषेण नियतं क्षुद्रप्रयोजनान्तरपरिहारेण नियतम् अवतिष्ठते निश्चलं तिष्ठते सर्वकामेभ्यः निर्गता स्पृहा यस्य तादृग्विधस्सन् सर्वकामेषु निरपेक्षस्सन्नुत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यदा प्रयोजनविषयं चित्तम् आत्मनि एव – The अवधारण एव indicates that such a Yogi is disinterested in other benefits which are meager compared to experience of the Self. So the mind is thinking of some benefit and that is indicated in bhashya as प्रयोजनविषयं चित्तम्. When so many benefits are available the reason for focusing on only one of them is shown as निरतिशय प्रयोजनतया – because it is unsurpassable benefit.
@@ -95,6 +100,11 @@ then, being 'free of yearning for all desires,' one is said to be integrated. He
 
 **युक्त** इत्य् एतावतोऽत्र विधेयत्वाद् **निस्स्पृह** इत्य् अस्याप्य् उद्देश्य-कोट्यनुप्रवेशाय **निस्स्पृहः सन्न्** इत्य् उक्तम्।  
 "सर्व-कामेभ्यो निर्गता स्पृहा यस्य स तथोक्तः, सर्व-कामेषु निस्स्पृहः" इत्य् अर्थः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मन्यवस्थितमनास्सयुक्त इति । तदा तस्यामवस्थायाम् उच्यते योगार्ह उच्यत इत्यर्थः । अथ योगदशामाह -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

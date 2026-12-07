@@ -86,6 +86,11 @@ The person, who wants peace must abandon all sense-objects such as sound, touch 
 आत्म-दर्शि-पुरुष-पर्व-भेद-विषयौ पूर्व-श्लोकौ, अयं त्व् आत्म-दर्शनार्थि-पुरुष-विषय इति विवेकं द्योतयति -- **आत्मानं दृष्ट्वेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यः पुमान् सर्वान्कामान् विहाय कामशब्दस्य पूर्वपद तत्र कामेषु निस्स्पृहः । अदर्शने स्पृहा रहितः निर्मम उपस्थितेषु ममता रहितश्च निरहङ्कारश्च अनात्मन्यात्माभिमानोऽहङ्कारः तद्रहिता च अतिवर्तते । स शान्तिम् अधिगच्छति । आत्मानं दृष्ट्वा शान्तिम् अधिगच्छति इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ‘सा निशा पश्यतो मुनेः’. विहाय कामान् – here काम means the sense objects which are desired, काम्यन्ते इति कामाः शब्दादयो विषयाः Previous two slokas या निशा सर्वभूतानाम् and आपूर्यमाणम् अचलप्रतिष्ठं show the पर्वभेद – different states or levels of one who is having आत्मदर्शन. This sloka is about one who is interested in attaining such आत्मदर्शन – how such a one can attain it.

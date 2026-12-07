@@ -29,6 +29,11 @@ They are held in 'high esteem by themselves'; the meaning is they are full of th
 अतो मूले ऽध्याहारो नेष्ट इति भावः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मसम्भाविताः - 'सर्वं वाक्यं सावधारणम्' इत्यवधारणगर्भता आत्मनैव सम्भाविता इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 16.17 16.17
@@ -73,6 +78,11 @@ They feel self-sufficient, viz., regarding themselves as perfect, they do nothin
 किञ्चिद् गुरु-वन्दनादिकम् अपीत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स्तब्धा आत्मानं परिपूर्णं मन्यमानाः किञ्चिदपि सत्कर्माकुर्वाणा इत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 इतररु तम्मन्नु स्तोत्रमाडिदरू, भगवन्तनन्नु स्तुतिसतक्क सन्द र्भदल्लि तम्मन्नु स्तुतिसुत्तारल्ला ऎन्दु दैवी सम्पत्तिनवरु लक्ष्मिसुवरु. हीगिरु वाग इवरादरो, तम्मन्ने तावे प्रशंसॆमाडिकॊळ्ळुवरॆम्बुदु मुख्यानित्रा यवु. स्तब्धाः - एनन्नू माडदॆ सुम्मनिरुववरु, इदु एकॆन्दरॆ तिळिसुत्तारॆ. परिपूर्णं मन्यमाना न किञ्चित् कुर्वाणाः - तमगॆ एनॊन्दू न्यूनतॆ इल्लवु, तावु परिपूर्णरॆन्दु तिळिदवरागि एनन्नू माडदॆ सुम्मनिरुववरु, कथम् - अदु हेगॆ परिपूर्णरु?
@@ -96,6 +106,11 @@ How; They are 'possessed of the intoxication of wealth and pride,' viz., they ar
 
 इति सन्नियोग-शिष्टत्वाद् धनस्यात्रोक्तेश् च  
 तत्-समभिव्याहृतो मद-हेतुर् मानो विद्याभिजन-निबन्धन इत्य् आह -- **विद्याभिजनाभिमानेन चेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्र हेतुमाह - धनमानमदान्विताः - धनेन मानेन च यो मदः तेनान्विताः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -137,6 +152,11 @@ They perform sacrifices in name only,' viz., they perform sacrifices for the fam
 अविधि-पूर्वकत्वोक्त्यैव तद्-अर्थ-सिद्धेश् च।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+'विद्या मदो धनमदः तथैवाभिजनो मदः' इति सन्नियोगशिष्टधनग्रहणान्मानशब्देन तत्सन्नियोगशिष्टविद्याभिजनजन्यमानो ज्ञेयः । दृष्ट सम्पत्यादृष्टवैकल्यतिरस्कारः इति भावः । यजन्त इति नामयज्ञैः नामसम्बन्धिनो यज्ञानाम् अयज्ञाः सम्बन्धश्च फलपरिभावातमकानामैकप्रयोजनैः इत्यर्थः । यष्टेति नाममात्र सम्पादकेरिति यावत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नामयज्ञैः - नामप्रयोजनैः यष्टा इति नाममात्रप्रयोजनैः यज्ञैः यजन्ते – Yajnas which have just fame as the benefit, means sacrifices which will lead to the fame ‘he has performed such yajna’ – they perform such yajnas.
@@ -176,6 +196,11 @@ These are performed for ostentation acutated with the motive of becoming famous 
 
 **दम्भेन हेतुनेत्य्** अभिसन्धि-विषयस्य हेतुत्वोक्तिः।  
 **यष्टृत्व-ख्यापनायेति** तु विषयतः प्रयोजनतश् च तद्-विवरणम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+दम्भेन - दम्भेन हेतुना दम्भमभिसन्धाय इत्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -224,6 +249,11 @@ and not in accordance with the proper rulesof the Sastras, viz., without regard 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna says that they perform sacrifices in the following manner:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अविधिपूर्वकं - विधिः विधायकं वाक्यं तदुक्तप्रकारपरित्यागो विधिपूर्वकत्वं विधिम् अतिक्रम्यैव यजन्त इत्यर्थः । ते च इत्थं यजन्त इत्याह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -74,6 +74,11 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 तत्-पुरस्कारेणेत्य् अर्थः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सात्त्विकाः सत्त्वप्रचुराः श्रद्धया युक्ताः देवान् यजन्ते ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 मेलुलगिल् तेवर्गळ् पोल् यक्षर्गळ् राक्षसर्गळ् प्रेदगणम् पूदगणम् ऎऩ्ऱवाऱु पल पिराणिगळिऩ् पिरिवुगळ् वेद पुराण तर्म सास्त्र प्रसिददमायुळ।
@@ -105,6 +110,11 @@ The meaning is this: The faith in the worship (sacrifice) of the gods which caus
 श्रद्धाया एव स्वरूपेण निर्दिष्टत्वात् "**तां शृणु**" इति श्रद्धा-स्वभावो हि ज्ञापयितुं विवक्षित इत्य् अभिप्रायेणाऽऽह -- **दुःखासम्भिन्नेति**।  
 आराध्य-सायुज्यादिर् ह्य् आराधनानां फलम् इत्य् अभिप्रायेण दुःखासम्भिन्नत्वादि-कथनम्।  
 एवम् उत्तरयोर् अपि भाव्यम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततश्च आराध्य सायुज्य प्राप्तेः एव आराधनफलत्वात् तेषां दुःखासम्भिन्नं फलमिति । तादृशफलहेतुभूतदेवयागविषया श्रद्धा सात्त्विकीत्युक्तम् भवति । तेन श्रद्धां शृणु इत्युक्तया सात्त्विकाद्यनुष्ठानप्रदर्शने असङ्गतिः इति नाशङ्कनीयम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -142,6 +152,11 @@ The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasi
 
 तामसानाम् इतरेभ्यो ऽत्यन्त-वैधर्म्य-ज्ञापनायान्य-शब्दः।  
 भूत-गणा रुद्र-पार्षदादयः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यक्षरक्षांसि राजसाः रजः प्रचुरा: यक्ष रक्षांसि यजन्त इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -185,6 +200,11 @@ Those rich in saathvic quality worship gods with saathvic faith.
 The faith born of Rajas brings about limited joy mixed with pain, while the faith born of Tamas gives rise to extremely limited joy which verges almost on pain.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्रापि पूर्ववत् दुःखसम्भिन्नाल्पसुख जननी राजसी श्रद्धा इति पर्यवसानं कार्यम् । अन्ये उभाभ्यां भिन्नास्तामसाः - तमः प्रचुराः प्रेतान्भूतगणान् रुद्रपार्षदांश्च यजन्ते । अत्रापि दुःखमयाल्पसुख जननी श्रद्धा तामसी इति पर्यवसानं कार्यम् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 सात्विगरायिरुप्पार्क्कु तेव पूजैयिल् नोक्कु उण्डागुम्।
@@ -222,6 +242,11 @@ Faith in such sacrifice which gives rise to supreme joy 'unmixed with sorrow' is
 <details><summary>आदिदेवानन्दः</summary>
 
 Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं शास्त्रीयेषु यागादिषु गुणश्रद्धाभेदेन तव प्रश्न एव अयुक्त इत्यर्थात् उक्तमथ कण्ठत एव प्रश्नप्रतिषेधमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

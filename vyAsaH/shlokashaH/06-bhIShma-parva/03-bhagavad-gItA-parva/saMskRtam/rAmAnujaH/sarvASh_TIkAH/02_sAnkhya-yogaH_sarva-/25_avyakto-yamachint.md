@@ -60,6 +60,11 @@ The self is not made manifest by those Pramanas (means of knowledge) by which ob
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अयमात्मा अव्यक्तः, इन्द्रियैः अग्राह्यः, तदुक्तं मोक्षधर्मे 'इन्द्रियैर्गृह्यते यद्यत्तत्तद्व्यक्तमिति स्थितिः । अव्यक्तमिति विज्ञेयं लिङ्गग्राह्यमतीन्द्रियम्' ॥ इति भेदनादि योग्यानि शरीराणि यैः प्रमाणैः प्रत्याय्यन्ते तैः अयम् अग्राह्यः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 छेदनादियोग्यानि वस्तूनि यैः प्रमाणैः व्य ज्यन्तेव्य ज्यन्ते तैः अयम् आत्मा न व्य ज्यतेव्य ज्यते इति अव्य क्तः अव्य क्तः – Removing any doubts that Atman can be inferred as told in previous sloka also, the answer to all the objections are given by this bhashya that Atman cannot be seen by those प्रमाणs by which the objects which can be cut, burnt, wet, dried etc can be seen/known. So Atman is called अव्य क्त. अतः छेद्यादिविसजातीयः – For that reason only he is of a different class than those objects which can be cut etc. The body and others are known to be possible of getting cut etc. Atman is not known like that. Atman is known only as ‘I know’ – ‘जानामि इत्यादिरूपेणैव उपलम्भः’. Other aspects of the Atman such as नित्यत्व, अणुत्व, ज्ञानस्वरूपत्व, शेषत्व etc are known only from Shastra and hence he can never be known by any other means used for knowing achetana vastu.
@@ -104,6 +109,11 @@ being different in kind from objects susceptible to cleaving etc.,
 इत्याशङ्क्याह -- **अतश् छेद्यादि-विसजातीय** इति।  
 साजात्य-ग्राहकाभावाद् वैजात्य-ग्राहकाच् चेति भावः।
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अतश्चेदनाद्यनर्ह इत्यर्थः ।
+</details>
 </details>
 
 
@@ -122,6 +132,11 @@ It is inconceivable, being different in kind from all objects. As It does not po
 एतेन सौगताद्य्-अभिमतानाम् आत्मानित्यत्व-साधनानां सत्त्वादीनां  
 तद्-अनुग्राहक-तर्काणां चोपलम्भागमादि-विरोधाद्  
 भूल-शैथिल्यम् +++(मूल-शैथिल्यम्)+++ उक्तं भवति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ननु व्यक्त्यभावेऽपि कुसूलबीजादिवत् साजात्यात् तदर्हत्वं स्यात् इत्यत आहसाजात्यग्राहकाभावात् शास्त्रतो वैजात्यस्यैव ग्रहाच्च नैवं शङ्क्य इति भावः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -174,6 +189,11 @@ Therefore, It is unchanging, incapable of modifications.
 तत्-परिहारकं प्रत्ययार्थं विवृणोति -- **विकारानर्ह** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अतश्च अविकार्य:- विकारानर्ह उच्यते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः च अविकार्यः विकारानर्हः - For that reason only he does not undergo any changes. The अचेतन is all the time undergoing changes – सततविक्रिया – prakruti, mahat, ahankara, akasha tattva, vayu tatva, agni tatva etc and pancha bhutas made of these tatvas after panchikarana and then bhautika padarthas etc. Seed, tree, cotton, thread, cloth, gets burnt/destroyed, gets deteriorated and merges into pancha bhutas etc and in this way, the achetana is all the time undergoing changes in its essential nature itself while the Atman does not undergo any change and is
@@ -201,6 +221,11 @@ So knowing this self to be possessed of the above mentioned alities, it does not
 तेनात्म-वेदनस्य शोकाभाव-हेतुत्वम् उक्तं भवति।
 
 **अर्हसि** -- आत्म-वेदिनस् ते शोक-योग्यतैव न स्याद् इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तस्मात् एनमेवं विदित्वा नानुशोचितुमर्हसि आत्मानमनुसृत्य शोकं कर्तुं नार्हसि । आत्मस्वरूप वेदिनः तव शोकयोग्यतैव नास्तीति भावः । इत्थं देहातिरिक्तात्माभ्युपगमे शोकनिमित्ताभावम् उक्त्वा 'तुष्यतु दुर्जन' इति न्यायेन नास्तिकदृष्ट्या देहात्मभाववादाभ्युपगमेऽपि तन्नास्तीत्याह -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

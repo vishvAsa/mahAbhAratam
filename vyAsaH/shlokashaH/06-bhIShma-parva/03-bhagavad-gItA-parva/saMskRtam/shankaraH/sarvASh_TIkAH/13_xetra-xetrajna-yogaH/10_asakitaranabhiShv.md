@@ -85,6 +85,10 @@ From the use of 'etc.' (it is understood that this fondness is) even with regard
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+**टिप्पनी:** 1. क. २-१-१ ; (भा. भा. ११०) मां. का. भा. ३-४३ (भा. भा. २०५). 2. 'feab me? yo -' will will इति आह 3. 'तुल्यवर्तनम्' म॥
+</details>
 </details>
 
   

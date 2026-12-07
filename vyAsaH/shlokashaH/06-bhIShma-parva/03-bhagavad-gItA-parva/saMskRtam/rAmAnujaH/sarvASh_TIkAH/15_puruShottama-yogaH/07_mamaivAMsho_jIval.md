@@ -40,6 +40,11 @@ title = "07 ममैवांशो जीवलोके"
 That self, whose nature has been described thus, though constituting an everlasting part of Myself, becomes the bound individual self in the world of life. Covered by ignorance in the form of beginningless Karma, It attracts to Itself the five senses and the mind, which are located in the bodies of gods, men etc., and which are particular transformations of Prakrti.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थमुक्तस्वरूपः सनातनो ममांश एव जीवभूतः । अनादिकर्मरूपाविद्या वेष्टितो जीवभूतः । जीवलोके वृत्तित्वं सत्पम्यर्थः । तत्र वर्तमानस्सन् इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इत्थम् उक्तस्वरूपः सनातनो मम अंश एव सन् – Thus being of the ng of the nature as told, the eternal who exists as an inseparable attribute to ME being my body,
@@ -109,6 +114,11 @@ Some parts of Myself (i.e., the selves), becoming free from ignorance (Avidya) i
 <details><summary>आदिदेवानन्दः</summary>
 
 But the bound individual self is very much contracted in power and knowledge. The individual self is the lord of the senses and the mind in bodies, and forms a bound individual in combination with a particular transformation of the Prakrti through Karma. Thus Karma attracts the selves hither and thither according to its nature.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रकृतिस्थानि प्रकृतिपरिणामविशेषशरीरस्थानि मनःषष्ठानि मनष्षष्ठं येषां तानि इन्द्रियाणि चक्षुरादीनि ज्ञानेन्द्रियाणि कर्षति कर्मानुगुणम् । इतस्ततः कर्षति इत्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

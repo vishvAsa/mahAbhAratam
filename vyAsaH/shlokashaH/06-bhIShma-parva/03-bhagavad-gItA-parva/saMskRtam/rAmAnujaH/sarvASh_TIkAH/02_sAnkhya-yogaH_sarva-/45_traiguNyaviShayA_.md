@@ -44,6 +44,11 @@ title = "45 त्रैगुण्यविषया वेदा"
 **कथं वेति** -- वेद-विरुद्धं हि त्याज्यतयोपदेश्यं, न तु वेद-विहितम् इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+न च तदिष्टं प्रेक्षवद्रक्षार्थं प्रवृत्तस्य तदयोगात् विहितस्य त्यागे दोषोक्तैश्च इत्यत आह
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 –
@@ -112,6 +117,11 @@ The word Traigunya means the three Gunas - Sattva, Rajas and Tamas. Here the ter
 **सत्त्व-प्रचुराणाम्** इति दृष्टान्ताभिप्रायः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+त्रयोगुणाः - त्रैगुण्यं चातुर्वर्ण्यादित्वात् स्वार्थेषु यङ् । गुणाश्च । सत्त्वरजस्तमांसि गुणाः सत्वं रजस्तम इति कोशात् । तत्प्रचुराश्च अधिकारिणः पुरुषाः त्रैगुण्यशब्देन लक्षणया उक्तास्तथा च अयमर्थः । वेदाः त्रैगुण्यविषयाः सप्तवरजस्तमः प्रचुरतत्तदधि कारविषया इति ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 45 The Vedas have for their subject to the three gunas 0 Arjuna, be free from the three gunas, free from the pairs of opposites, steadily fixed always in (pure) sattva, indifferent alike to fresh acquisitions and the saje- guarding of what has been acquired, and marked by self-control The expression, trasgunyam' stands for the three gunas-sativa, rajas and tamas (taken collectively) Heie by the word, 'traigunyam', are indicated the persons in whom sattva, rajas and tamas are prepon- derant The Vedas are concerned with these (persons) On account of their exceeding affection, the Vedas teach what is good to those in whom tamas preponderates, to those in whom rajas preponderates and to those in whom sattva preponderates Had they (te, the Vedas) not taught those (in whom tamas or rajas preponderates) the attainment of Svarga and such other fruits suitably to the gunas (preponderant in them), then, those persons, being averse to salvation, the fruit of sattva, on account of the preponderance of rajas and tamas (in them), and not knowing the means for the accomplishment of the results desired by them, would be overcome by their attachment to worldly desires, and having become involved with what should not be resorted to under the delusion of such things being worthy of acceptance, they would get lost 70 Hence the Vedas have for their subject the three gunas.
@@ -158,6 +168,11 @@ If the Vedas had not explained to these persons the means for the attainment of 
 पुरुषार्थ-योग्यता-गन्ध-रहिता भवेयुर् इत्य् अर्थः।
 
 **अत** इति -- उक्त-प्रकारेण काम्योपदेशस्य हिततमत्वाद् इत्य् अर्थः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्तद्गुणानुगुण्येन निकृष्टपुरुषार्थ साधनमेव हिततमा बोधयन्ति । अतः तदुक्तप्रकारेण अनुतिष्ठन्तः तैर्दुष्कर्म परिपाकदशेन स्थावरादि भावं प्राप्य असत्कल्पतया प्रणष्टा भवेयुः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -234,6 +249,11 @@ Be you free from the three Gunas. Try to acire Sattva in abundance; increase tha
 **निस्त्रैगुण्यो भव** इत्य् एतत् "अरोगो भव" इत्यादिवत्  
 पुरुष-व्यापारासाध्यत्वेन प्रेषणानुपपत्तेर् आशीरूपाम् इव दृश्यत इत्य् अत्राह -- **न तद्** इति।  
 रजस्-तमः-प्राचुर्य-हेतु-भूताहारादिकं परित्यजेत्य् उक्तं भवति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नमिति उक्तया इदानीं सत्व प्रचुरस्त्वं गुणत्रय साम्यो मा भूः इदानीं सत्वप्राचुर्यहृद्योतनायैव विशुद्धवचनेन अर्जुनशब्देन सम्बोधनम् । यद्यपि निस्स्त्रैगुण्य इति गुणत्रय निषेधः प्रतीयते । तथापि नित्य सत्त्वस्थ इति विशेषण स्वारस्यात् न त्रितय निषेधो युक्तः । किन्तु सङ्कीर्णगुणत्रयनिषेध परत्वात् अन्योन्य सङ्कीर्ण गुणत्रयावन्नभवेत्यर्थः । सिद्धं सत्वप्राचुर्यं परित्यज्य विहिताकारणनिषिद्धकरणादिना रजस्तमसो न वर्धय इत्याकूतं निर्द्वन्द्वः निर्गतो द्वन्द्वेभ्यः द्वन्द्वशब्दः तन्मूल सकलसांसारिक परः निर्गतसकलसांसारिकस्वभाव इत्यर्थः । नित्यं सत्वस्थ एव सन्नित्यर्थः । यद्वा नित्यं रजस्तमोभ्याम् अनभिभवादस्खलितं (तिष्ठ) त्य सत्वम् । अत्र तिष्ठतीति तथोक्तः । ननु रजस्तमः प्राचुर्यं न वर्धय । सत्त्व प्राचुर्यमेव वर्धयेति निषेधो विधिष्टा न युज्यते ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -326,6 +346,11 @@ If it is estioned how that is possible, the reply is as follows. Never care to a
 **आत्मवान् भव** इत्य् अत्र मत्व्-अर्थानुपपत्तिम् आशङ्क्याह -- **आत्म-स्वरूपान्वेषण-पर** इति।  
 स्वस्यैवाप्रमत्तता-गर्भ-स्व-बुद्धि-विशेषतः प्राप्त्य्-अपेक्षया सम्बन्ध-विषयः प्रत्ययः।  
 यद्वा स्वरूपान्वेषणाद् एव ह्य् अयम् आत्मानं लभते, अन्यथा आत्म-हानिर् एव स्याद् इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इदं तमः इदमहं वर्धयामि इति बुद्ध्या तन्त्र प्रवृत्तत्वात् जीवेन निषेधानुपपत्तेः सत्वतदुपाययोः अज्ञानेन विधिना तत्प्रवर्तनायोगात् इत्यत आहनिर्योगक्षेम आत्मवानिति । योगः - अप्राप्तार्थं प्रापणं, क्षेमः प्राप्तार्थरक्षणम् । निर्गतो योगक्षेमाभ्यां तथोक्तः । । । आत्मबहिर्भूतानाम् अर्थानां प्राप्तिं प्राप्तानां रक्षणं च परित्यज्य आत्मवान् भव इत्यर्थः । अत्र आत्मशब्दो न मनः पर, किन्तु स्वरूपपरः; स्वरूपान्वेषणवान् भव इत्यर्थः । ततश्च निषेधस्य योगक्षेम निषेधपरता विधेश्च आत्मस्वरूपान्वेषणपरत्वम् इति उक्त दोष इति भावः । अथ वेदस्य वर्णाश्रमप्रवर चरणादिभेदेन तत्तत्फलाभिलाष्याधिकारि भेदेन च प्रतिनियताधिकारिविषयतया वेदोदितेषु सर्वेषु न सर्वस्याधिकारः । अतः सत्वस्थस्य तव यदहम् तदेवोपादेयम् इति उक्तार्थं स दृष्टान्तं स्पष्टमुपपादयति
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

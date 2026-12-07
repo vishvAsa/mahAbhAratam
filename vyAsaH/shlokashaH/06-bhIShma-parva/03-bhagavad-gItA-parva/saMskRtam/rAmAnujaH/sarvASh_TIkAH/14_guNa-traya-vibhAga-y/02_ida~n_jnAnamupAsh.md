@@ -14,6 +14,11 @@ title = "02 इदञ् ज्ञानमुपाश्रित्य"
 इष्ट-प्राप्तिः पूर्वत्रोक्ता; अनिष्ट-निवृत्तिर् अत्रोच्यत इति न पौनरुक्त्यम् इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आह
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 अव् वीट्टै विळक्कुगिऱार्-
@@ -90,6 +95,11 @@ They, 'resorting to this knowledge' which will be expounded later, come to parta
 श्री-भाष्ये बहुलं मुख्य-मोक्ष-परतयैवैतद्-वाक्य-ग्रहणम् ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इदम् इति । इदं वक्ष्यमाणप्रकारं ज्ञानमुपाश्रित्य साम्यम् आगताः उपागताः सर्गेऽपि न उपजायन्ते - न उत्पद्यन्ते ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 कीऴे 12-23ल् ईळऩ् ऎऩ्ऱु सॊऩ्ऩ पलऩेयाम् इदु। प्रक्रुदि पुरुषर्गळै कुणङ्गळुडऩ् अऱिन्दवऩुक्कु अप्पलऩै अङ्गुच् चॊऩ्ऩार् अन्द अत्तियायत्तिले प्रक्रुदि पुरुष विवेगम् मट्टुम् अऱिविक्कप् पॆऱ्ऱदु।
@@ -119,6 +129,11 @@ They, 'resorting to this knowledge' which will be expounded later, come to parta
 <details><summary>वेङ्कटनाथः</summary>
 
 **व्यथन्ति** इत्य् अस्य दुःखार्थकत्वे ऽपि जनि-समभिव्याहारात् संहार-लक्षकत्वम् उचितम् इत्य् अभिप्रायेणाह -- **न च संहृति-कर्मतां भजन्त** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रलये - नाशकाले न व्यथन्ति - न संह्रियन्ते ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -169,6 +184,11 @@ He goes on to laud this knowledge and different fruits therefrom- 'idam' meaning
 <details><summary>आदिदेवानन्दः</summary>
 
 In order to show how the Gunas of Prakrti constitute the cause of bondage, Sri Krsna now declares that, the aggregation of beings, born from the conjunction of Purusa and Prakrti as stated already in the passages, 'Whatever being is born' (13.26), is brought about by the Lord Himself:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ गुणानां बन्धहेतुत्व प्रकारं वक्तुं यावत्सञ्जायत इत्युक्तम् । सर्वस्य भूतजातस्य प्रकृतिसंसर्गजत्वं स्वेनैव कृतम् इत्याह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

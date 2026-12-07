@@ -57,6 +57,11 @@ Looking at Your mouths, extremely terrifying and like cosmic fire at the end of 
 अतः "[[स्पृशमित्येवोकम्|स्पृशम्" इत्य् एवोक्तम्]], न तु "[[भोष्यापिनमिति|नभो-व्यापिनम् इति]]" ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+दंष्ट्राभिः करालानि भयङ्कराणि । अपि च कालानलसन्निभानि - प्रलयकालप्रवृद्धवह्नितुल्यानि ते मुखानि दृष्ट्वैव - एतद्दर्शनमात्रादेव इत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:- ऎल्ला अवयवगळिगिन्तलू मुखवु तुम्बा भीषणवादु दागि इत्तु ऎम्बुदन्नु तिळिसुवदक्कागि प्रवृत्तवादुदु ई श्लोकवु, तुम्बा तनगॆ भय उण्टागिदॆ. प्रसन्ननागु ऎन्दु अर्जुननु प्रार्थिसुत्तानॆ-युगान्तकालानलवत् सर्वसंहारे- युगद कॊनॆयल्लि उण्टागुव प्रळयकालद अग्निय हागॆ समस्त सृष्टिय संहारदल्लि ऎन्दरॆ यावुदू इल्लदहागॆ नाशवल्लवु, ईग बहुवागि तोरुवदॆल्ला स्वामि सल्पदिन्द नामरूपगळिगॆ अनर्हवाद सूक्ष्म दॆशॆयन्नु हॊन्दिसुव कालदल्लि, प्रवृत्तान्य् अतिघोराणि तव- इदु दंष्ट्राकराळानि ऎम्बुदर अर्थवु तुम्बा क्रूरवाद, तवमुखानि दृष्टा निन्न मुखगळन्नु नोडि, दिशो नजानॆ-दिक्कुगळन्नु नानु तिळियॆन्नु, ऎन्दरॆ दिक्कुगळे ननगॆ काणबरुवदिल्लवॆम्ब तात्पर्यवु, सुखञ्च नलभे-मनस्सिन अनुकूलावस्थॆये सुखवादुदरिन्द, अदु इल्लदुदरिन्द सुखवन्नू नानु हॊन्द लारॆनु.
@@ -143,6 +148,11 @@ Arjuna sees the Lord's from touching the Heavens, which connotes that it is at t
 <details><summary>आदिदेवानन्दः</summary>
 
 Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रसादनार्थं सम्भाषणार्थं मुखदर्शनमेव कर्तुं न शक्यत इत्यभिप्रेत्य पुनरपि दंष्ट्राकरालानीत्युक्तिः । दृष्ट्वैवेत्येवकारश्च दिशो न जाने म एव तातिः । अन्यत् ज्ञानं तु न स्यादिति भावः । शर्म सुखं न लभे जगन्निवासं जगदाश्रयभूतदेवेश ब्रह्मादिदेवानामीश प्रसीद प्रसन्नो भव । यथाऽहं प्रकृतिं गतो भवानि तथा कुर्वित्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

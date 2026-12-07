@@ -60,3 +60,8 @@ To these, most speedily do I become the Mighty Deliverer from the ocean of death
 
 [[६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[६-तमस्य व्याख्या दृश्या।]]
+</details>

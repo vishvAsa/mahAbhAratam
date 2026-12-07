@@ -58,6 +58,11 @@ The root 'dih' means 'to grow.' Hence these bodies (Dehas) are characterised by 
 व्याप्ति-दृष्टान्ताव् आह -- **उपचयेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इमे पराक्त्वेन प्रतिपन्ना देहाः अन्तवन्तः अन्तो नाशः मतुप् नित्ययोगे विनाशस्वभावा इत्यर्थः । कुत इति हेत्वपेक्षायां पक्ष निर्देशार्थत्वेन निर्दिष्टो देहशब्द एव अवयवार्थयोगेन तत्समर्पक इति स नोक्तः । स हि 'दिह उपचय' इत्यस्मान्निष्पन्नः सावयवत्वं देहस्याह - पुनरपि देहस्य विनाशस्वभावताम् उपपादयति - नित्यस्योक्ताः शरीरिण इति शरीरि इत्यत्र मत्वर्थीये 'नि' प्रत्ययेन शरीरिण इमे इत्यन्विततया षष्ठ्या च सम्बन्धः प्रतीयते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 'दिह उपचये' (धातुपाठे1015) इति उपचयरूपा इमे देहा अन्तवन्तः – The हेतु reason for telling अन्तवन्तः is in the word देह itself which is the धर्मिप्रतिपादक and is derived as दिह उपचये. What ever is उपचयरूप is सावयव is indicated. The word देह is by रूढि (रूढ्यर्थ) धर्मिप्रतिपादक and by योग (यौगिकार्थ) it is हेतुप्रतिपादक. So whatever is उपचयरूप is अन्तवन्त is told in bhashya. विनाशस्वभावाः – The meaning of प्रकृति and प्रत्यय of the word अन्तवन्तः is given here. Here the word अन्त is not giving the meaning of निर्णय as in निरूपण or परिमाण as in देश (indicating conclusion or end of a region etc) etc. The प्रत्यय मतुप् gives the meaning of नित्ययोग here. This meaning is only proper is shown in the example,
@@ -102,6 +107,11 @@ The bodies of the embodied self, which are made of conglomerated elements, serve
 कैश्चिच् छास्त्रैस् तावद् देहानाम् उत्पत्ति-विनाशौ द्वाव् अप्य् अभिधीयेते।  
 यैश् च कर्माधीनोत्पत्ति-मात्रम् उक्तं तैर् अप्य् अर्थात् कर्मावसाने विनाशो ऽप्य् उक्त एव स्याद् इति भावः।  
 एवं च **इमे देहाः शरीरिण** इति पद-त्रयेण सूचितं भूत-सङ्घात-रूपत्व--सावयवत्व--कर्म-फल-भोगार्थत्व-रूपं शरीरानित्यत्वे हेतु-त्रयम् उक्तम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स च कर्महेतुकः । तत्सूचनायैव इमे इति कर्मभूमिस्थत्व निर्देशः तेन भूतसम्भूतात्मकत्वमपि लभ्यते तदपि अनित्यत्वे हेतुः शरीरि इति प्रत्यय - प्रकृत्या शीर्यत इति शरीरम् इति व्युत्पत्तिमत्या कर्मावसानविनाशित्वं लभ्यते ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -157,6 +167,11 @@ Further the self is imperishable. Why; Because it is not measurable. Neither can
 एतेन ज्ञानाविषयत्व-मात्रं व्याकुर्वन् निरस्तः।  
 प्रमेयत्वं चात्र भोग्यत्व-पर्यवसितम्।  
 तद्-व्यतिरेकश् च पूर्वोक्त-कर्म-फल-भोगार्थत्व-रूप-हेतु-व्यतिरेक-रूपेण भोक्तृत्व-पर्यवसितः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अयं तु तत्रैव हेतुः ततश्च सावयवत्वात् भूतसङ्घातरूपत्वात्कर्मावसानविनाशित्वात् । देहविनाशस्वभावा इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -241,6 +256,11 @@ Besides, the self is not seen to be made up of many (elements). Because in the p
 न ह्य् अनेकेषां चेतनानाम् अवयवानां प्रमा-प्रसर-यौगपद्य-नियमो ऽस्तीति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ आत्मनो नित्यत्वमपि द्वाभ्यां हेतुभ्यां समर्थयते अनाशिनोऽप्रमेयस्य इति । अनाशित्वात् - अप्रमेयत्वन्नित्यस्य इत्यर्थः । ततश्च नित्यस्येत्यस्य साध्यपरत्वात् अनाशिन इत्यस्य तत् स्थिरीकरणार्थ हेतुपरत्वात् पदद्वयस्यापि पुनरुक्तिः अप्रमेयत्वं प्रमेयभिन्नत्वम् ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 इदु अणुवाद प्रयुक्त निरवयवु, आदुदरिन्द नित्यवादुदॆन्दु हेळु त्तारॆ. नक........उपलभ्यते - आत्मतत्ववु अनेक भूतसङ्घातगळु सेरि वृद्धि हॊन्दिरुवदागि तोरिबरुवदिल्लवु. एकॆन्दरॆ, सत्र देह - देहद ऎल्ला भाग
@@ -267,6 +287,11 @@ Further, this knower cannot be dismembered and seen in different places as is th
 
 इत्यादि।  
 यद्वा **आकार-भेद** इति पाणि-पादादि-सन्निवेश-भेदो विवक्षितः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तेन प्रमेयतैकस्वभावशरीरादिव्यावृत्तं प्रमातृत्वं लभ्यते ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -377,6 +402,11 @@ Therefore the self is eternal, for (1) It is not a complex being of a single for
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तच्च कर्मफलभोक्तृत्वं, प्रमेयत्वं च कर्मफलभोगार्थत्वम् । तद्भिन्नरूपतत्फलभोक्तृत्वरूपप्रमातृत्वे कर्मफलभोगार्थोत्पन्न प्रमेयभिन्नतया अनुत्पन्नत्वलाभान्नित्यत्वसिद्धिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वत्र देहे 'अहम् इदं जानामि' इति देहाद् अन्यस्य प्रमातृतया एकरूपेण उपलब्धेः – Here सर्वत्र is to be taken as covering entirety of deha. At each and every point of the देह there is this awareness of ‘I know this’ by which we can conclude that प्रमातृ who is atman and different from देह is known as one in the same way – एकरूप उपलब्धि. Though we say that my head-ache is fully relieved but I have pain in the leg etc. such व्यवहारs of सुख, दुःख in specific parts of body, the atman is निरवयवि only because everywhere in the body it is known as ‘I know this’ अहम् इदं जानामि only. OR, सर्वत्र देहे may also mean that in the multitude of varieties of bodies such as देव, मनुष्य etc. nowhere in any body the सावयवत्व of atman is experienced or known. The word अहम् in एकवचन (singular usage) in any body shows the एकत्व of the atman. By this, the fact that देह, इन्द्रिय, मनः, प्राण, धीभ्योऽअन्यो is also established. The word इदम् shows that देह is just like गृह, क्षेत्र etc – house, land etc. The usage of स्थूलोऽहम् etc are with an idea of अपृथक्सिद्ध for one who is knowledgeable, and due to भ्रान्ति for one who does not have the knowledge and so there is no दोष. प्रमातृतया – while knowing something atman is always known as प्रमातृ only. When not knowing anything also, न किञ्चिदहम् अज्ञासिषम् shows that he is known as प्रमातृ only. While knowing himself also, ‘अहं मां जानामि’ – shows that he is known as प्रमातृ clearly.
@@ -424,6 +454,11 @@ Therefore, as the body is by nature perishable and the self by nature is eternal
 युद्धस्यानीप्सित-राज्यादि-क्षुद्र-भोगान्तर-प्रधानकत्व-व्युदासाय प्रकरणारम्भोक्तम् एव फलम् उचितम् इति -- **अमृतत्व-प्राप्तये** इत्य् उक्तम्।  
 धात्व्-अर्थस्य पराभिमतं करणतयान्वयम् अपाकुर्वन् **युध्यस्व** इत्य् अत्र प्रकृति-प्रत्ययार्थौ विविच्याह -- **युद्धाख्यं कर्मारभस्वेति**।  
 अयम् अर्थः सेश्वर-मीमांसायां प्रपञ्चितो ऽस्माभिः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रमातृत्वस्य प्रमाश्रयत्वरूपत्वेऽपि ईश्वरदृष्टान्तस्वीकारेण तस्य नित्यत्वसाधकत्वं ज्ञेयम् । तस्मादात्मनां नित्यत्वे न देहानां विनाश स्वभावत्वेन च उभयोरपि शोकस्थानत्वाभावात् इत्यर्थः । युध्यस्वशस्त्रपातादि परुषस्पर्शान् स्वगतानन्यगतांश्च सोढ्वा युध्यस्व भरतवंशप्रसूतस्य अत्राधैर्यं न युक्तमिति सूचनाय भारतेति सम्बोधनम् । अथ अविनाशित्विति श्लोकोक्तं 'नैनं छिन्दन्ति' इत्यादिना प्रपञ्चयिष्यमाणः शस्त्रादिनाम् आत्मानं प्रति हन्तृत्वमात्मनश्च हन्तव्यत्वं नास्तीति द्रढयति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

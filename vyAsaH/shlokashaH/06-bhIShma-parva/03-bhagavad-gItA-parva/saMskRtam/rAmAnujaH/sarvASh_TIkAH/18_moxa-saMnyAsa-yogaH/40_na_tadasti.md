@@ -34,6 +34,13 @@ There is no Sattva or creature born either among men etc., on the earth or among
 **जातम्** इति वा व्यस्तम् -- आसंसारं जन्म-प्रभृति गुण-बद्धता-द्योतनार्थम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्राकृत - गुणातीतशुद्धसत्त्वमयभगवत्प्राप्तिलक्षणमोक्षात्प्राङ्नियतदेशकालफलभोगैः उच्चावचैः उक्तस्य त्रैगुण्यस्य सर्वैः अपि क्षेत्रज्ञैर्निश्शेषदुस्त्यजत्वकथनमुखेन गुणकार्यप्रकारणं निगमयति ॥
+
+देवेषु वा इत्युक्तो वा शब्दः अनुक्त मनुष्यादि समुच्चयार्थः । तथा दिवि - स्वर्गे देवेषु सत्त्वोत्तरेषु ब्रह्मादिषु पृथिव्यां भूमौ मनुष्यादिषु वा प्रकृतिजै: एभिः उक्तस्वभावैः मुक्तं सत्त्वं प्राणिजातं न दृश्यते, गुणनिर्मुक्तं किञ्चिदपि सत्त्वं न इत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 मूलक्कॆ अर्थवु-प्रकृति सम्बन्धदिन्द प्राप्तवागुव मूरु गुणगळ विषयवन्नु १४नॆय अध्यायदल्लि, १७नॆय अध्यायदल्ल, ई अध्यायदल्ल BA2e. 40]
@@ -111,6 +118,11 @@ As all these are the effects of the increase of Sattva-guna, the differences of 
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna, with a view to inculcate that actions done including their fruits, as a means to release and attainment of Him, must be of the nature of the worship of the Supreme Person, and that the fruit thereof is the attainment of Him - describes the actions obligatory for the alified classes of the people such as Brahmanas, differentiated by virtue of the natural alities arising from the Gunas such as Sattva, as also the occupations prescribed for those classes.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं सर्वेषां संसारिणां गुणत्रयवश्यत्वमुक्तम् । अथ तत्तद्गुणतारतम्यवत् देहयोगिनाम् अधिकारिणां यथाधिकारं शास्त्रैर्विभक्तानि कर्मादीनि विविच्यन्ते ॥
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

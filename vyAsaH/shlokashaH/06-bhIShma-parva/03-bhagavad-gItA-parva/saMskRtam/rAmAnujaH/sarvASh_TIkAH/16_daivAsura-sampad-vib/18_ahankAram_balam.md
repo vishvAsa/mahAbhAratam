@@ -51,6 +51,11 @@ And they perform Yajnas being endowed with the demoniac nature as told next. Her
 They depend on their egoism in the form of 'I can do everything without the help of anyone';
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अहङ्कारम् - अहमेव करोमि इति बुद्धिं समाश्रिताः सम्यक् आश्रिताः निरपेक्षत्वेनाभिमन्यमाना इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्यापेक्षः अहम् एव सर्वं करोमि इति एवंरूपम् अहङ्कारम् आश्रिताः, - Having resorted to egoistic feeling that without anyone’s help I will do everything myself,
@@ -77,6 +82,11 @@ They depend on their egoism in the form of 'I can do everything without the help
 likewise, in performing everything they depend on their power, 'My power is sufficient';
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनेन देवः प्रक्रमते इत्यस्यार्थस्य वैपरीत्यं सूचितम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा सर्वस्य करणे मब्दलम् एव पर्याप्तम् इति च बलम्, - in the same way depending on their own power thinking ‘my own strength is enough for achieving everything’, verything’,
@@ -91,6 +101,11 @@ likewise, in performing everything they depend on their power, 'My power is suff
 <details><summary>आदिदेवानन्दः</summary>
 
 hence pride takes the following form, 'There is nobody like myself.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तदा बलमाश्रिताः मष्टलमेव अत्र पर्याप्तमिति मन्यमानाः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -140,6 +155,11 @@ The Lord describes the way they perform the sacrifices : Depending on false ego 
 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.'
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एतेन 'भगवतो बलेन' इत्यस्य वैपरीत्यं दर्शितं ; गर्वं तदुभयमूलं सर्वाज्ञाने हेतुभूतः मनोवृत्तिविशेषः तमाश्रिताः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मम ये अनिष्टकारिणः तान् सर्वान् हनिष्यामि' इति च क्रोधम्, - exhibiting anger of the form, ‘I will destroy everyone who cause evil to me’,
@@ -165,6 +185,11 @@ Thus, depending on themselves,
 
 **संश्रिताः** सम्यग् आश्रिताः -- निरपेक्ष-हेतुत्वेनाभिमन्यमाना इत्य् अर्थः।
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कामं क्रोधं - पूज्यपूजाप्रस्पर्धिनी कामक्रोधौ च संश्रिताः - आत्मपरदेहे तु आत्मशब्दः आत्मीय परः ।
+</details>
 </details>
 
 स्व-देहेषु **परदेहेषु** चावस्थितं सर्वस्य कारयितारं पुरुषोत्तमं **माम्**
@@ -188,6 +213,11 @@ Thus, depending on themselves,
 भगवतो बलेनेति — [[बलमन्त्रोकस्य|बलम् अत्रोक्तस्य]] ।
 
 देहेषु स्थितम् इत्य् अर्थ इति भावः ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मीय्यानां परेषां च देहेषु यज्ञाद्यनुकूलेषु ऋत्विगादिदेहेषु तत्प्रतिकूलतस्करादिदेहेषु मां - सर्वस्य कारयितारं माम् - अभ्यसूयकाः प्रद्विषन्तः - कर्मणैव सर्वनिष्पत्तौ किमीश्वरेण इति कुयुक्तिदोषमाविष्कुर्वन्तः द्विषन्तष्टा यजन्त इत्यन्वयः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

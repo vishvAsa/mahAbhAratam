@@ -13,6 +13,11 @@ title = "06 बन्धुरात्माऽऽत्मनस्तस्�
 एकस्यैवैकं प्रति बन्धुत्वं रिपुत्वं च व्याहतम् इति शङ्का परिह्रियते -- **बन्धुरात्मेति** श्लोकेन।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 येन आत्मना By whom आत्मैव जितः his mind only is won over तस्य आत्मनः for such a person आत्मा बन्धुः the mind only becomes a relative. अनात्मनस्तु For one who has not controlled the mind आत्मैव his mind only शत्रुवत् शत्रुत्वे वर्तेत remains in enemity just as an enemy.

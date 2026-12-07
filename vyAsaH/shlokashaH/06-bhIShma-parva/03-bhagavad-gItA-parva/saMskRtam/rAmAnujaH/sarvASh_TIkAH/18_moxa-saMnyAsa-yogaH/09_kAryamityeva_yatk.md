@@ -50,6 +50,11 @@ Sloka 18.9 18.9
 अत एव ह्य् अनन्तर-श्लोके **त्यागी** इति शब्दः सङ्ग-फल-कर्तृत्व-त्यागीति व्याख्यायते।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नियतं - वर्णाश्रमानुबन्धितया दुस्त्यजं कर्म नित्यनैमित्तिकात्मकं कर्म कार्यमित्येव प्रयोजनम् इत्येव मदाराधनात्मकतया स्वयं प्रयोजनमित्येव इत्यर्थः । यत् - यस्मात् सङ्गं कर्मणि ममतां फलं च त्यक्त्वा क्रियते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नित्यनैमित्तिकमहायज्ञादिवर्णाश्रमविहितं कर्म मदाराधनरूपतया कार्यं - स्वयंप्रयोजनम् इति मत्वा – With the knowledge that the nitya and naimittika karmas or daily and occasional duties that are ordained r daily and occasional duties that are ordained as obligatory for one’s station in life are to be performed as forms of MY worship means just for their own sake (for pleasing Bhagavan alone),
@@ -132,6 +137,11 @@ That Sattva generates the knowledge of things as they really are, has been taugh
 अकरणे प्रत्यवाय-भिया नित्यानुष्ठाने प्रत्यवायानुवाद-रूप-[[फलोदेशात्|फलोद्देशात्]] कथं फल-त्याग [[इत्यवाह|इत्य् अत्राह]] — मद् इति ।  
 आराधन-धियैवानुष्ठानम्, प्रत्यवायानुत्पाद आनुषङ्गिकः ।  
 [[श्रीःजीराअ|श्री-गीता अ.]] 18. 10.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स त्यागस्सात्त्विकः सत्वमूलक तज्जन्ययथावस्थित शास्त्रार्थज्ञानमूल इत्यर्थः । तदेव उपपादयति ॥
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

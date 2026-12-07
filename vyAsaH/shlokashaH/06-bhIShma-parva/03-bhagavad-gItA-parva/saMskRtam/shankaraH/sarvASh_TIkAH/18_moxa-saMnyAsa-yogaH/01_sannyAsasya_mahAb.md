@@ -39,6 +39,10 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+२. श्रीभगवन्तनिन्तॆन्दनु काव्यकर्मगळन्नु बिडुवदन्नु कविगळु सन्न्यासवॆन्दु तिळियुत्तारॆ ; सर्वकर्मगळ फलवन्नु बिडुवदन्नु विचक्षणरु त्यागवॆन्दु करॆयुत्तारॆ.
+</details>
 </details>
 
   
@@ -74,7 +78,6 @@ The word sannyasa and tyaga, used in various places in the preceding chapters, a
 श्रीबगवाऩ् कूऱिऩार्-
 
 </details>
-
 </details>
 </details>
 

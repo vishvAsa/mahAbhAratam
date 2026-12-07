@@ -78,6 +78,11 @@ who is 'pure', namely, whose body is nourished on the food prescribed by the Sas
 फली-भूतस्य शुचित्वस्य स्वरूपेण विधातुम् अशक्यत्वात् तद्-हेतौ तात्पर्यम् इत्याह -- **शास्त्र-विहिते**ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+न विद्यते अपेक्षा आत्मव्यतिरिक्तेषु यस्य सोऽनपेक्षः शुचिः जात्याश्रयनिमित्तात् दुष्टादन्नात्कायशुद्धिमान् दक्षः । उपयुक्तशास्त्रीय अनुष्ठानसामर्थ्यवान् उदासीनः । अविहिते प्रतिषिद्धे च पक्षपातरहितः तत्र अप्रवृत्तस्य इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 शुचिः - शास्त्रविहितद्रव्यवर्धितकायः, - maintaining his body only with things prescribed in the shastras,
@@ -154,6 +159,11 @@ who is free from 'agony', i.e., of pain caused by heat, cold, contact with coars
 निषिध्यमान-व्यथा-प्रसङ्गं दर्शयति -- **शास्त्रीय-क्रिया-निर्वृत्ताव्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+गतव्यथः - अवर्जनीयेषु शीतोष्णादिषु व्यथारहितः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 गतव्य थः - शास्त्रीयक्रियानिर्वृत्तौ अवर्जनीय शीतोष्ण-परुषस्पर्शादिदुःखेषु व्य थारहितःव्य थारहितः, - does not feel pained by the agony caused due to heat, cold, contact with harsh objects etc which are unavoidable while performing karmas ordained by the shastras.
@@ -190,6 +200,11 @@ who renounces all 'undertakings,' i.e., who renounces all undertakings except th
 तस्योपादानं वा।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वारम्भपरित्यागी आरभ्यमाणत्वादारम्भाः व्यापाराः सर्वे च ते आरम्भाः तेषां परित्यागी अनुपयुक्तवागादि सर्वव्यापारपरित्यागीत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वारम्भपरित्यागी - शास्त्रीयव्य तिरिक्त शास्त्रीयव्य तिरिक्त-सर्वकर्मारम्भपरित्यागी, - has renounced all karmas and does not even start anything other than those prescribed in the shastras
@@ -224,6 +239,11 @@ the devotee who is like this is dear to Me.
 <details><summary>वेङ्कटनाथः</summary>
 
 एतद् अखिलम् अपि मद्-भक्ति-विशिष्टतयैव प्रियत्व-कारणम् इति मद्-भक्त-शब्देन विवक्षितम् इत्याह -- **य एवम्-भूतो मद्-भक्त** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यो मद्भक्तः स मे प्रियः एतदखिलमपि भक्तिविशिष्टत्वात् विशेषेणैव प्रीतिहेतुः इति बोधनाय पुनः पुनः यो मद्भक्त इत्युक्तिः । अनेन आत्ममात्रापेक्षितत्वं तद्व्यतिरिक्तेषु निरीहत्वं च उक्तम्
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

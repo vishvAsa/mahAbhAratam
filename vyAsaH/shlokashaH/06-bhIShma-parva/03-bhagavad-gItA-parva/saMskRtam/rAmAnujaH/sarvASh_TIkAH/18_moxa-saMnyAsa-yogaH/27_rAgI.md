@@ -19,6 +19,11 @@ The 'passionate' doer is one who aspires for fame; 'who seeks the fruits of his 
 ॥18.27॥ **कर्मफलप्रेप्सुः** इत्य् अनेनानुश्रविक-स्वर्गादि-फलार्थित्वस्याभिधानाद् **रागी** इत्य् आनुषङ्गिक-दृष्ट-फल-सङ्ग-विवक्षाम् आह -- **यशोऽर्थीति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+रागी यशः प्रतिष्ठादिरूपदृष्टफलार्थी कर्मफल प्रेप्सुः कर्माधिकारवाक्यगतफलापेक्षी लुब्धः उचित द्रव्यव्ययस्वभावरहितः हिंसात्मकः काममात्मानं भार्यां पुत्रं वा उपरुन्ध्यान्नत्वेन दानकर्मकरमित्युक्तस्वभावरहित इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Sloka 18.27 18.27
@@ -142,6 +147,11 @@ the 'impure', is one who lacks the purity reired for the act;
 <details><summary>आदिदेवानन्दः</summary>
 
 who is moved by 'delight and grief' in war etc., is one who is elated or depressed by success or failure in victory (or the opposite) - a doer who fulfils these conditions is declared to be Rajasika.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अशुचिः - कर्मण्यतासम्पादकशुचित्वेपहितः हर्षशोकान्वितः - कर्मणि कृते तत्फलसिद्ध्यसिद्धयोर्हर्षशोकवान् राजसः कर्ता ॥
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

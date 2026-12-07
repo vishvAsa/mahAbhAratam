@@ -52,3 +52,8 @@ Arjuna continued: “I want to see all those gathered there, who came to please 
 
 Having the flag marked with Hanuman who burnt Lanka, and seeing the battle- ready Kauravas, Arjuna addresses Lord Krishna, the Lord of lords enriched by the six - qualities (shadguna) viz knowledge, power, lordship (Aishwarya), energy, potency (veerya) and splendour (Tejas); whose mere sport it is to effect origin, maintenance and dissolution of the entire universe with His will (sankalpa), who controls both the external and interal senses of all beings both great and inferior, by telling: 'Locate my chariot in a strategic place so that I can have a close look at the enemies who are eager to fight' (20-23).
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>

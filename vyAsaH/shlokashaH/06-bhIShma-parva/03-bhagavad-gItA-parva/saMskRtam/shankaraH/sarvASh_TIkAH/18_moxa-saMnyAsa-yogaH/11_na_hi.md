@@ -32,6 +32,10 @@ title = "11 न हि"
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
   

@@ -17,6 +17,13 @@ title = "08 शरीरं यदवाप्नोति"
 Whatever body It acires, and from whatever body It departs, the lord of the senses, i.e., the self, goes on Its way taking with It the senses with the subtle elements, just like the wind carrying scents from place to place.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्षणप्रकारमेव आह
+
+यच्छरीरमवाप्नोति परिगृह्णाति यच्चाप्युत्क्रामति - यस्माच्छरीरादुत्क्रामतीत्यर्थः । ईश्वरः - इन्द्रियाणां नियन्ता जीवः । एतानि इन्द्रियाणि गृहीत्वा भूतसूक्ष्मैः सह गृहीत्वा संयाति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऎऩ्बदै विळक्कि उडल्गळ् अऩादियागप् पल पल वरिसैयाग वरुगिऩ्ऱऩ ऎऩ्गिऱार्-
@@ -64,6 +71,11 @@ Whatever body It acires, and from whatever body It departs, the lord of the sens
 <details><summary>आदिदेवानन्दः</summary>
 
 Just as the wind takes away scents with subtle parts from flower-garlands, sandal, musk and the rest from their places and moves elsewhere - so does the self. What are these senses; Sri Krsna explains:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कथमिव वायुः गन्धानिवाशयात् । वायुः यथा आशयात् गन्धाशयात् चन्दनकुसुमादेः गन्धान् गृहीत्वा संयाति तथा इत्यर्थः । अत्र वायुदृष्टान्तेन गन्धं गृहीत्वा वायुः यथाऽन्यत्र याति । तथाभूतसूक्ष्मैः सह इन्द्रियाणि गृहीत्वा देहान्तरं गच्छति इति द्योतितम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

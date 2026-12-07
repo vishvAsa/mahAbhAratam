@@ -24,6 +24,11 @@ title = "09 सत्त्वं सुखे"
 निःशेष-ज्ञानावरणे सुषुप्त्यादि-रूपत्वात् प्रमादाख्य-दशा न स्याद् इत्य् अत्राह -- **वस्तु-याथात्म्य-ज्ञानम् आवृत्येति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सत्त्वम् इति । सत्त्वं सुखे सञ्जयति सुखसङ्गमेव प्रधानतया द्वारीकृत्य निबध्नाति इत्यर्थः । रजःकर्मणि इति । पूर्ववदर्थः । तमः ज्ञानमावृत्य वस्तुयाथात्म्यज्ञानमाच्छाद्य प्रमादे सञ्जयति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 मूऩ्ऱु कुणङ्गळुक्कुम् मुक्यमाऩ कार्यङ्गळ् मेले सॊल्लप् पडुगिऱऩ
@@ -84,6 +89,11 @@ One more thing explained by this is – even sushupti is an effect of tamas. Sin
 <details><summary>आदिदेवानन्दः</summary>
 
 The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रमादसङ्गं प्राधान्येन द्वारीकृत्य बध्नाति इति उत इत्यपि च इत्यर्थः । देहाकारेण परिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयः । यथार्थादिज्ञानेन सुखदुःखादिपरस्परविरुद्धकार्याणि कथं कुर्वन्ति इत्याशङ्क्याह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

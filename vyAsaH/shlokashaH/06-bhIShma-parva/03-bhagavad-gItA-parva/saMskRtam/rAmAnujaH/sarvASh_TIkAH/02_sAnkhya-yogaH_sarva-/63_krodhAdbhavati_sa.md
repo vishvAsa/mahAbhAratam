@@ -15,6 +15,11 @@ title = "63 क्रोधाद्भवति सम्मोहः"
 'From the loss of memory there comes the destruction of discrimination.' The meaning is that there will be destruction of the effect of efforts made earlier to attain the knowledge of the self.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[६२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 [[६२-तमस्य व्याख्या दृश्या।]]

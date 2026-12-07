@@ -70,6 +70,11 @@ l death.
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यस्मादन्तिमप्रत्ययाधीनं फलम् अन्तिमप्रत्ययश्च पूर्वाभ्यस्तविषय एव जायते तस्मादित्यर्थः । सर्वेषु कालेषु आप्रयाणं सर्वस्मिन्नपि काल इत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:-यस्मात्-यावकारणदिन्द, पूर कालाभ्यस्थ विषये एन-मॊदलिनिन्दलू अभ्यासरीतियल्लि स्मरिसुत्तिद्द विषयदल्ले, अने प्रत्य यवू, जायते-उण्टागुत्तदो, तस्मात्-आकारणदिन्द, सर्वेषु कालेषु- सदा, आप्रयाणाद् -देहवियोग उण्टागुववरॆगू, अहरहः- प्रति दिनदल्ल, अदक्कागि क्लिप्तकालवन्नु प्रतिदिनदल्लि एर्पडिसिकॊण्डु ऎम्ब भाववु तिङ्गळ लॊन्दु दिन, प्रति एकादशियल्ल, ऒन्दु पक्षदल्लि ऒन्दु दिन, शनिवार ऒन्दु दिन, हीगॆ उपासन माडिदरॆ उप्पनवागुवदिल्लवॆन्दु सूचिसुवदक्कागियू अह रहः ऎम्ब प्रयोगवु.
@@ -96,6 +101,11 @@ Engage yourself in actions appropriate to your station and stage in life, which 
 **वर्णाश्रमानुबन्धी**त्य् उपलक्ष्य-सङ्ग्राहकाकारः।  
 **चोदितम्** इत्य् अनेन शमादि-विधेश् चोदित-व्यतिरिक्त-विषयत्वं सूचितम्।  
 **नित्य-नैमित्तिक**-शब्देन फलाभिसन्धि-पूर्व-कर्म-व्युदासः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा च श्रुतिः 'स खल्वेवं वर्तयन्यावदायुषं प्रायणान्तमोङ्कारमभिध्यायीत' इति प्रतिमासम् प्रति पक्षमनुस्मरणेऽपि आप्रयाणमिति वक्तुं शक्यमिति । तद्व्यवच्छेदाय बहुवचनम् । तेन अहरहः पूर्वापररात्रेषु युञ्जान इति विहितैकाग्रतानुकूलेषु सर्वेषु कालेष्वपि इत्यर्थ लाभः । युध्य च माम् अनुस्मर इत्युक्तया विहितस्य युद्धस्य फलवत्स्मृतिसन्निधिपाठात् 'फलवत्सन्निधावफलं तदङ्गमिति न्यायात् स्मृत्यङ्गत्वं लभ्यते । युध्येति पदं तद्वर्णाश्रमविहितधर्ममात्रप्रदर्शकम् । तथा च मामनुस्मर तादृशस्मृतिनिष्पादकं वर्णाश्रमानुबन्धिश्रुति चोदितम् । फलाभिसन्धिरहितं नित्यं नैमित्तिकं कर्म कुरु ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -154,6 +164,11 @@ Thus, by this means, with your mind and intellect set on Me, you will remember M
 इत्यादिकम् अत्रानुसन्धेयम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं कुर्वन् मय्यर्पितमनोबुद्धिः मनसोर्पणं नाम अहरहरनुस्मरणं बुद्धेः अर्पणं फलप्रदत्वाध्यवसायः । मयि इत्येतस्य अयमेव मदभिलषितं दास्यति इति दृढमध्यवस्य नैरन्तर्येण मामनुस्मरन् इत्यर्थः । मामेवैष्यसि इति । यथाभिलषितप्रकारं मां प्राप्स्यसि इति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Thus by means of having fixed your mind and intellect in ME and thinking about ME only at the time nd thinking about ME only at the time of death also you will attain whatever you desire in the way desired. In this aspect, there is no doubt.
@@ -209,6 +224,11 @@ Thus, by means of adept thinking centred around Me, you will remember Me at the 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having laid down the common principle that the attainment of one's end is dependent on one's last thought, Sri Krsna proceeds to describe different modes of contemplation (Upasana) to be practised by the three groups of devotees for aciring their objectives. Of these, he first speaks about the modes of contemplation to be adopted by the seekers of enjoyments and power and the type of the last thought consistent with their contemplation.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+असंशयः संशयोनास्ति इत्यर्थः । 'अमानोनाः प्रतिषेध' इत्येतदपि प्रत्येकं प्रतिषेध बोधकमिति ध्येयम् । यद्वा न विद्यते संशयो यस्य इत्यसंशयः; इत्यर्जुनविशेषणं त्वम् असंशयश्चेदेष्यसि इति । अनेन विशेषणेन 'निस्संशयेषु सर्वेषु नित्यं वसति वैहरिः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

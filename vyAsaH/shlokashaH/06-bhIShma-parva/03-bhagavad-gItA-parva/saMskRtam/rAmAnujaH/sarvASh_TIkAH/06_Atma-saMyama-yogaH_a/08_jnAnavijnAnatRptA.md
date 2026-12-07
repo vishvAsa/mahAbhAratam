@@ -50,6 +50,11 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 तत्-सामग्री-परत्वाद् वाक्यस्येति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ज्ञानं पारलौकिकसमस्तकर्मापेक्षितदेहात्मव्यतिरिक्तत्व धीः विज्ञानं विविच्य ज्ञानं मोक्षाधिकारिणो विशेषेणापेक्षित नित्यत्वनिरतिशयानन्दत्व धीः ताभ्यां तृप्तमनाः कूटस्थः कूटशब्दः कूटसाम्यात् परिशुद्धात्मस्वरूपपरः तस्मिन् तिष्ठति इति तथोक्तः । यथा कूट: आगन्तुक विनश्वरायः पिण्डादि संश्लेषप्रवाहे वर्तमानोऽपि स्वरूपशैथिल्यं न आप्नोति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ...पल योऩिगळिल् पिऱक्कप् पॊदुवायिरुक्कुम् अन्द आत्म स्वरूबत्तिले नोक् कुडऩ् निऩ्ऱवऩाय् .अदऩालेये इन्दिरि यङ्गळै वॆऩ्ऱवऩाय् उडलिलुम् उडलैच् चार्न्दवऱ्ऱिलुम् पऱ्ऱिल्लै यागै याले पॊऩ्ऩै युम् कल्लु मण् कट्टिक्कु सममाग उबेक्षिप्पवऩुमाऩ असेददमाऩ कल् कऩगमॆल्लाम् ऒऩ्ऱॊऩ्ऱार्।
@@ -105,6 +110,11 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा देवाद्यागन्तुकशरीरसंश्लेषप्रवाहपतितोऽपि जन्मादि विकारान्न प्राप्नोति इति विशुद्धात्मा कूटशब्देन उपचरितः तत्सत्वं नाम ज्ञानैकाकारस्वात्मानुसन्धानपरत्वम् । अत एव विजितेन्द्रियः - जितबाह्याभ्यन्तकरणः लोष्टो मृत्पिण्डः, अश्मा प्रस्थर, काञ्चनं हिरण्यम् एतानि स्वरूपाकारकारणादिभिः अत्यन्त विषमाण्यपि समानि त्याज्यत्वोपादेयत्वयोः तुल्यानि यस्य स तथा प्रकृतिविविक्तस्वरूपनिष्ठतया प्राकृतेष्वैकरूप्येण भोग्यत्वबुद्धिमानिति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कूटस्थः - देवाद्यवस्थासु अनुवर्तमान-सर्वसाधारण-ज्ञानैकाकारात्मनि स्थितः, तत एव विजितेन्द्रियः,- The word कूट here means pure Self in औपचारिक sense. That is in a sense of courtesy. It indicates that inspite of coming into contact with a continuous flood of changes which come and go and are impermanent, the Self does not undergo any change or deterioration in the essential nature. Even tough a Self gets associated and dissociated with bodies such as deva, manushya etc and such states keep continuing in a flood of births and deaths, he is unchanged as taught in the sloka न जायते म्रियते वा विपश्चि त् (2-20) and so on and hence is addressed as कूट here. That is he is firm and unchanged. That is the cause for attaining जितेन्द्रियत्व told earlier and hence bhashya is तत एव जितेन्द्रियः. समलोष्टाश्मकाञ्चनः – प्रकृति-विविक्त-स्वरूपनिष्ठतया प्राकृतवस्तुविशेषेषु भोग्यत्वाभावात् लोष्टाश्मकाञ्चनेषु समप्रयोजनो यः कर्मयोगी – How can one see mud, stone and gold as equal is explained as समप्रयोजनः - since he does not find any joy in any of them, they are all of same use and treated just as grass is the bhava.
@@ -154,6 +164,11 @@ he, that Karma Yogin, is called integrated i.e., fit for the practice of Yoga wh
 अत्रोद्देश्योपादेयांशौ विभजते -- **य इत्यादिना**।  
 **युक्त**-शब्द एवात्र योग्य-पर्यायः; प्रकरण-वशात् तु योगाभ्यास-विषयत्वं सिद्धम्।  
 यद् वा प्रकृति-प्रत्यययोर् अर्थ-भेद-विवक्षया **योगाभ्यासार्ह** इत्य् उक्तम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+य एतादृशो योगी कर्मयोगी स युक्त इत्युच्यते आत्मावलोकनरूपयोगार्ह इत्युच्यत इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

@@ -58,6 +58,11 @@ By those whose minds rest in ealness with regard to all selves in the aforesaid 
 निरुपाधिकात्म-स्वरूपं ज्ञानैकाकारतया समम् इति पूर्व-भाष्योक्त-प्रकारेणेत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+येषां पण्डितानां, मनः साम्येस्थितं-निरुपाधिकात्मस्वरूपं ज्ञानैकाकारतया सममित्येवं प्रकारेण, साम्ये स्थितं - प्रतिष्ठितं तैरिहैव साधनावस्थानदशायामेव सर्गः सृज्यत इति सर्गः संसारः तस्यैव कर्मभिः सृज्यत्वात् जितः परास्तः; मुक्तप्रायस्य इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इह एव - साधनानुष्ठानदशायाम् एव – Though it may mean in this world, it is more appropriate to relate to the specific state of the karmayogins and so bhashya is highlighting the state of practice of means.
@@ -92,6 +97,11 @@ For the Brahman is of the same nature everywhere when uncontaminated. The meanin
 ब्रह्मत्वम् एव विधेयम्, अन्यथा "तस्माद् ब्रह्मणि ते स्थिताः" इत्य् अनन्वयात्, "समदर्शिनो ब्रह्मणि स्थिताः, समस्य ब्रह्मत्वात्" इति ह्य् अन्वयः स्यात्, ततश् चोक्त-चोद्य-परिहार इत्य् अभिप्रायेणाह -- **आत्म-वस्त्व्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ननु आत्मन्येव स्थितिः संसारजयहेतुः भवति । न तत्साम्ये स्थितिः तत्राह निर्दोषं हि इति । हि यस्मात् निर्दोषम् - निवृत्तप्रकृतिसंसर्गदोषम् आत्मवस्तु समम्, तस्मात् समत्वत एव ब्रह्म - असङ्कुचितशुद्धात्मस्वरूपं ब्रह्मसाम्याद्ब्रह्म इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 तोषमऱ्ऱ निलैयिल् आत्मा मऱ्ऱ आत्माक्कळोडु सममाय् पर मात्मावोडुम् सममागिऱबडियाल् परमात्मावैप् पगरुम् प्रह्म पदत्तिऩाल् आत्मावैयुम् सॊल्वदाम्।
@@ -123,6 +133,11 @@ If they are fixed in the eality of all selves, they verily abide in Brahman. The
 
 ततः किं प्रकृतस्येत्य् अत्राह -- **ब्रह्मणि स्थितिर्** इति।  
 ब्रह्म-शब्दो ऽत्र शुद्धात्मनि ब्रह्म-साम्यात्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततः किम् इत्यताह - तस्मादिति साम्ये स्थितत्वादेव इत्यर्थः । ते ब्रह्मणि स्थिताः आत्मसु ज्ञानैकाकारतया साम्यमेवाऽनुसन्दधाना मुक्ता एव इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -189,6 +204,11 @@ Those who contemplate on the sameness of all selves, because of their having the
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches that mode of life by following which the maturity of knowledge in the form of sameness of vision comes to a Karma Yogin.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ येन प्रकारेण अवस्थितस्य कर्मयोगिसमदर्शनरूपो ज्ञानविपाको भवति ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

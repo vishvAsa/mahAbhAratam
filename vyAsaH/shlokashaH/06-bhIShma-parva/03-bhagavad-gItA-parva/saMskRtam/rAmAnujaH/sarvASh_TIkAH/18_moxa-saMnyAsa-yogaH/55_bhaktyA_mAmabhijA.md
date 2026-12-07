@@ -56,6 +56,11 @@ Through such devotion, he knows 'who I am,' i.e., knows My own essence and My na
 **तत्त्वतः** इत्य् अस्य **यावान् यश् चे**त्य् अत्रानपेक्षणात्, **अभिजानाती**त्य् अत्र संशयादि-व्युदासाय तदपेक्षणाच् च **तत्त्वतो ऽभिजानाती**ति योजितम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अहं विधिनिषेधरूपनिरूपकधर्मैः स्वरूपतः सर्वविधानुयायि स्वरूपनिरूपकधर्मेश्च स्वभावतः योऽस्मि । यद्वा स्वरूपतः परत्वव्यञ्जकधर्मैः स्वभावतः सौलभ्यव्यञ्जकधर्मैश्च योऽस्मि यावानस्मिनिरूपितस्वरूपविशेषकैः ज्ञानशक्त्यादिभिः धर्मैः विभूतिभिश्च यावानास्मि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पर पक्तियॆऩ्ऱ पक्तियोगम् मेऩ्मेल् वळर्न्दु वारा निऱ्क, पगवाऩ् इवऩुक्कु मोक्षम् अळिक्कक् कालम् कुऱुगियदॆऩ्ऱु कण्ड पोदु अबार करुणैयाले तऩ्ऩैत् तऩदु कुण विबूदि पूर्त्ति युडऩ् इवऩ् काणुम्बडि सॆय्गिऱाऩ्।
@@ -114,6 +119,11 @@ Knowing Me truly, he rises to a higher level than this Bhakti, and aciring knowl
 [[भक्तियोगात्यये|भक्ति-योगान्वये ??]] संवादं दर्शयितुं प्राग्-उक्तत्वाच् चेत्य् अन्तम् उक्तम् ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्त्वतः तथा विधं मां भक्त्या अभिजानाति - संशयविपर्ययादिराहित्येन जानाति, तत्त्वतो ज्ञात्वा अयं तत्त्वतो जानाति इत्यनुवादः । स च उपायभूतस्य तत्त्वज्ञानस्य स्वादुतमतया सुदुर्लभत्वेन आदरातिशयद्योतनाय । तदनन्तरं तत्त्वज्ञानानन्तरं ततः भक्तयैव विशते मां प्रविशति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 अन्द परिबूर्ण साक्षात्कारम् तत् कालत्तिल् वरुवदे पर ज्ञाऩमॆऩप्पडुम्।
@@ -138,6 +148,11 @@ The meaning is that he attains Me by means of infinite and unsurpassed Bhakti wh
 
 सैव तु तथा-विधावस्था साक्षान् मोक्ष-साधनम् इत्याह -- **तत्त्वत** इत्यादिना।  
 दर्शन-शब्देनानुभाषणात् **तत्त्वतो ऽभिजानाती**त्य् अस्य साक्षात्कार-परत्वं व्यञ्जितम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्त्वतः स्वरूपस्वभावगुणविभूतिदर्शनोत्तरकालभाविन्यानन्यया भक्तया मां प्राप्नोति इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -203,6 +218,11 @@ Here the term 'Tatah' (through) denotes that devotion is the cause of attainment
 <details><summary>आदिदेवानन्दः</summary>
 
 In this way, the crowning development has been told starting from the disinterested performance of periodical and occasional rites suitable for the various stations and stages of life, which are to be performed to propitiate the Supreme Person. Sri Krsna now explains that even for actions meant for attaining desired objects (Kamya-karmas) the crowning stage is the same as for these described above, provided they too are done not for fulfilling one's desires but as offerings to propitiate the Supreme Person.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवम् अनुष्ठितानां भगवदाराधनात्मकानां नित्यनैमित्तिकानां कर्मणां परभक्तिपरज्ञानपरमभक्तिपर्यन्तत्त्वरूपो विपाक उक्तः । इदानीं काम्यकर्मणामपि तथानुष्ठितानां स एव विपाक इत्याह -
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

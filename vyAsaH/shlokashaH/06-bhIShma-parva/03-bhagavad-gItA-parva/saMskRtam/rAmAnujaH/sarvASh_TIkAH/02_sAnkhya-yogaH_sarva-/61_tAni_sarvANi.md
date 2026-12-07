@@ -49,6 +49,11 @@ With a desire to overcome this mutual dependence between the subduing of the sen
 **युक्त**-शब्देनात्र विषय-स्वभावात् सुकरं चित्त-समाधानं विवक्षितम् इत्य् आह -- **समाहित** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तानि विषयानुरागयुक्ततया दुर्जयानि सर्वाणि इन्द्रियाणि संयम्य विषयस्पर्शो यथा न स्यात् । तथा विनिवार्यमत्परः । मदेकप्रवणः । शुभाश्रये मयि निवेशित चेताः युक्तस्समाहितः विषयापेक्षयाऽपि सुखरूपं माम् अवेक्ष्य चित्तसमाधानं कुर्वन् इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तानि सर्वाणि संयम्य Having withdrawn all sense organs from respective sense objects मत्परः having established the mind in ME, युक्त आसीत one should stay with समाहितचित्त steady in that state. इन्द्रियाणि यस्य वशे One who has senses under control तस्य प्रज्ञा प्रतिष्ठिता हि his ज्ञान will be firm and steady only.
@@ -91,6 +96,11 @@ When the mind is focussed on Me as its object, then such a mind, purified by the
 अत्राशेष-शब्देनोपाय-विरोधि-सर्व-कर्म-सङ्ग्रहः।  
 निर्मली-कृतं रजस्-तमो-विरहितं तत एव हि शब्दादि-विषयानुराग-रहितम्।  
 अत्र **प्रज्ञा**-शब्दस्य ज्ञान-निष्ठा-फल-पर्यन्तत्वम् **आत्म-दर्शन**-शब्देनोक्तम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आसीत वर्तेत शुभाश्रयमदवलम्बनेन चित्तसमाधाने कृते उपाय विरोधिसर्वकर्म निवृत्या मनोनैर्मल्ये जाते निर्मलं मन आत्मदर्शनं विनैव इन्द्रियाणि स्ववशानि करोति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -173,6 +183,11 @@ Sri Krsna teaches the same here: 'He whose senses are under control, his knowled
 अतः पूर्वोक्त-साध्य-साधन-भावोपपत्तिर् इत्य् उत्तरार्धेनोच्यत इत्य् आह -- **तदाहेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अतो नान्योन्याश्रयदोष इति पूर्वोक्त साध्यसाधनभावः उपपन्न इत्याहवशे हि यस्येन्द्रियाणि वर्तन्त इति शेषः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पिऱगु ञाननिष्टै कूडुम्।
@@ -199,6 +214,11 @@ Vishnu Puraana declares: As fire aided by wind burns away a forest of dry trees,
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna says: 'One who endeavours to subdue the senses, depending on one's own exertions, and does not focus the mind on Me in this way, becomes lost.'
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं अन्योन्याश्रयदोषाप्रसक्तिप्रकारं उपदिश्य पूर्वोक्त अन्योन्याश्रयफलभूतायाः इन्द्रियजयात्मदर्शनयोः असिद्धेः प्रकारमाह -
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

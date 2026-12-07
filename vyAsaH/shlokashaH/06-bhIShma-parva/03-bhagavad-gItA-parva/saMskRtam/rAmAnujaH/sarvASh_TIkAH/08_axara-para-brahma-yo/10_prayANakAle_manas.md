@@ -53,3 +53,8 @@ Next is described the mode of meditation, to be adopted by the ātma-seeker (Kai
 
 [[९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[९-तमस्य व्याख्या दृश्या।]]
+</details>

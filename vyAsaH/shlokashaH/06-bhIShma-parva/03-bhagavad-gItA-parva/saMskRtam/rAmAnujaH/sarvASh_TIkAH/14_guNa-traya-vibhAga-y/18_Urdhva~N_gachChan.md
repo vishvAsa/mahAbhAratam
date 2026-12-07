@@ -25,6 +25,11 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 [[शिष्टमद्वादशे|शिष्टम् अष्टादशे]] ॥
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ऊर्ध्वम् इति । सत्त्वस्थाः उक्तरीत्या सत्त्वविवृद्धिवन्तः । ऊर्ध्वं गच्छन्ति क्रमेण संसारबन्धान्मोक्षं व्रजन्ति राजसाः मध्ये तिष्ठन्ति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि पडिप्पडियाग ओङ्ग, मुडिवाऩ पलऩैक् कूऱुगिऱार्-
@@ -72,6 +77,11 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 Those who, 'abiding in Rajas' which produces greed for heaven etc., engage themselves in actions which constitute the means for obtaining such results. Experiencing those results, they are born again and engage in, and perform, the very same acts. So they remain in the 'middle'. This is mostly suffering, as it is characterised by rirths.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+फललाभाय कर्मानुतिष्ठन्तः तत्फलं स्वर्गादिकमनुभूय पुनरपि जनित्वा तदेव कर्म कुर्वाणाः मध्य एव वर्तन्त इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 (मोक्षलोगम् मेले ऒऩ्ऱु उळदॆऩ्बदै इसैयादवर् इन्द च्लोगत्तिल् सत्तुव कुणच्चिऱप्पुक्कुप् पलऩाग उयर्न्द तेवलोग वाऴ्वैये कूऱुवर्। सत्तुवगुणम् सिऱन्दाल् आत्म ज्ञाऩमे वरुवदाल् अदऩ् पलऩाग मोक्षत्तैक् कूऱुवदे तगुम्।
@@ -111,6 +121,11 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 <details><summary>आदिदेवानन्दः</summary>
 
 Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever worse in them. They go 'downwards' i.e., to the lowest state among human beings, then to the condition of animals; then to that of worms; insects etc., then of immovable things, and even to the condition of shrubs and creepers, and ultimately to the condition of stones, wood, clod of earth, straw etc.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तमोनिष्ठाः जघन्यगुणवृत्तिस्था: उत्तरोत्तरनिकृष्टतरगुणवृत्तिषु स्थितास्सन्तः अधो गच्छन्ति । अन्त्यत्वं ततस्तिर्यक्त्वं, ततः कीटत्वमित्यवम् अधो गच्छन्ति इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -156,6 +171,11 @@ Those caught in Tamas slide to lower levels with Tamas increasing - they touch l
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches about the manner of those in whom the Sattva has gradually increased by adopting special holy food and performance of special disinterested deeds, and who thus rise upward by transcending the Gunas.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ वर्धितसत्त्वानां गुणात्ययद्वारेण ऊर्ध्वगमनप्रकारमाह तामसाः
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

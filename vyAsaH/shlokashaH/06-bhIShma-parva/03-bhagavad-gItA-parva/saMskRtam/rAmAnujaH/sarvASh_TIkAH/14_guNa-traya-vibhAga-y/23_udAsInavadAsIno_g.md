@@ -20,6 +20,11 @@ He who sits like one 'unconcerned,' namely, whose satisfaction consists in the v
 आत्म-व्यतिरिक्तौदासीन्यं च गुण-कार्य-द्वेषाकाङ्क्षा-निवृत्ति-हेतुः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+उदासीनवत् इति । उदासीनवदासीनः - आत्मावलोकनतृप्ततयात्मा - अतिरिक्तेषु उदासीनवदासीनः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 उदासीनवत् आसीनः Being present as though unconcerned, गुणैः from the effects of the qualities satva and others, यः न विचाल्यते one who stays firm unaffected in mind, गुणाः वर्तन्ते इत्येव यः अवतिष्ठति one who stays knowing well that only qualities of satva and others are exhibiting their nature, नेङ्गते – one who does not come under the sway of satva and other qualities is said to be गुणातीत – one who has transcended satva and other qualities of matter. उदासीनवद् आसीनः - गुणव्य तिरिक्तात्मावलोकनतृप्त्या गुणव्य तिरिक्तात्मावलोकनतृप्त्या अन्यत्र उदासीनवद् आसीनः, गुणैः द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण द्वेषाकाᮗक्षाद्वारेण यो न विचाल्यते; गुणाः स्वेषु कार्येषु प्रकाशादिषु वर्तन्ते इति अनुसंधाय यः तूष्णीम् अवतिष्ठते । नेङ्गते - न गुणकार्यानुगुणं चेष्टते ।  
@@ -56,6 +61,11 @@ and is not therefore disturbed by the Gunas through hatred and longing
 
 **न विचाल्यते** -- बाह्य-विषयेषु कार्य-द्वारा न प्रवर्तत इत्य् अर्थः।  
 अविचाल्यत्व-विवरणाय **द्वेषाकाङ्क्षा-द्वारेणे**ति विचलन-प्रकारोक्तिः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत एव गुणैः न विचाल्यते । तद्गुणकार्यद्वेषाकाङ्क्षा द्वारेण विषयेषु न प्रवर्तत इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -111,6 +121,11 @@ and who remains iet, reflecting: 'The Gunas function in their effects like illum
 एते इति । द्वेष-काङ्क्षे कथं निवर्तेते इत्य् अर्थः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+गुणाः वर्तन्ते - स्वकार्येषु प्रकाशादिषु वर्तन्त इत्यनुसन्धाय इत्यर्थः । अनुतिष्ठति गुणकार्यप्रवृत्तैः एतैः किं ममेति तूष्णीम् अवतिष्ठति इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 गुणाः स्वेषु कार्येषु प्रकाशादिषु वर्तन्ते इति अनुसंधाय यः तूष्णीम् अवतिष्ठते – contemplating on the aspect that satva and other qualities are present in their respective effects प्रकाश, प्रवृत्ति and मोह, he stays quiet,
@@ -144,6 +159,11 @@ and so 'rests unshaken,' i.e, does not act in accordance with the effects of the
 **न विचाल्यत** इत्य् अनेन **नेङ्गते** इति विवृतम्।  
 तद् आह -- **न गुण-कार्यानुगुणं चेष्टत** इति।  
 न द्वेषाकाङ्क्षानुगुणं प्रवर्तत इत्य् अर्थः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+परस्मैपदमार्षं ततो नेङ्गते न चलति न द्वेषकाङ्क्षानुगुणं प्रवर्तत इत्यर्थः । अत्र उत्तरार्धे अवतिष्ठति इत्यन्तम् । औदासीन्यविवरणं नेङ्गते - इत्येतन्न चाल्यत इत्यस्येति विवेकः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

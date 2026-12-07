@@ -93,3 +93,8 @@ These and such like mental dispositions are the causes, prompting creatures to e
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>

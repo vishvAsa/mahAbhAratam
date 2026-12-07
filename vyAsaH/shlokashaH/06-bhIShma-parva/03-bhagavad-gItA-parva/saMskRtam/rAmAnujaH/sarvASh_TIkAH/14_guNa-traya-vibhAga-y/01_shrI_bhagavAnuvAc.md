@@ -21,6 +21,13 @@ The Lord said I shall declare again another kind of knowledge which is distinct 
 सङ्ग्रहेण पूर्वाध्यायोक्तं गुणानां बन्ध-हेतुत्वम् एव विस्तरेणात्र **भूयः प्रवक्ष्यामी**त्य् अर्थ इति न विरोध इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+पूर्वोक्तार्थ एव वक्तव्यं विषयं पर्यालोच्य पुनर्भगवानुवाच इत्यर्थः ।
+
+परम् इति । अत्र परशब्दोऽन्यार्थः, न उत्कृष्टार्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भूयः Again, परं what is different from that which is already taught ज्ञानानां ज्ञानमुत्तमं the most celebrated knowledge among various types of knowledge प्रवक्ष्यामि I will teach you in detail. यत् ज्ञात्वा Having gained which knowledge, सर्वे मुनयः all those involved in meditation इतः having got released from this sphere of Samsara परां सिद्धि गताः attained the pure essential nature of the
@@ -82,6 +89,11 @@ This knowledge going to be revealed is the best of all forms of knowledge concer
 परमात्म-प्राप्ताव् एव तद्-भावात् ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ज्ञानानां ज्ञानमुत्तमम् इत्युक्तेः ततश्च परं पूर्वोक्तादन्यत् ज्ञानं कीदृशं ज्ञानानाम् उत्तमं भूयः पुनरपि भूय इत्यनेन तज्ज्ञानं प्रकृति-पुरुषान्तर्गतं सत्वादिगुणविषयमेव इति व्यञ्जितम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत् च ज्ञानं सर्वेषां प्रकृतिपुरुष विषयज्ञानानाम् उत्तमम् – That knowledge is superior to all other types of knowledge having prakruti and purusha as t kruti and purusha as the objects.
@@ -118,6 +130,11 @@ Having gained this knowledge, all sages, namely, those given to meditation, have
 भगवद्-भक्त्य्-एक-लभ्य-भगवत्-प्राप्ति-रूप-सिद्धेर् एतत्-साध्यत्वासम्भवेन  
 परत्व-प्रतिसम्बन्धि-विशेषस्यापेक्षितत्वाच् च तत्-परत्वम् आह -- **इतः संसार-मण्डलात् पराम्** इति।  
 इयं परा सिद्धिः कीदृशी इत्य् अतः तत्-स्वरूपम् आह -- **परां परिशुद्धात्म-स्वरूप-प्राप्ति-रूपाम्** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रवक्ष्यामि उत्तमत्वमेव यज्ज्ञात्वा इति । तज्ज्ञानं ज्ञात्वा स प्रकारं ज्ञात्वा सर्वे मुनयः मननशीलाः सन्तः । इतः संसारमण्डलात् परां सिद्धिं परिशुद्धात्मस्वरूपरूपासिद्धिं गताः - प्राप्ताः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -161,6 +178,11 @@ With this knowledge all sages given to meditation have done away with samsaara a
 <details><summary>आदिदेवानन्दः</summary>
 
 He further extols this knowledge, distinguishing it by its fruits:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+पुनरपि तदेव ज्ञानं विशिनष्टि ।
 </details>
 </details>
 </details>

@@ -42,3 +42,8 @@ title = "52 विविक्तसेवी लघ्वाशी"
 
 'vivikthasevi' meaning residing in a place having no hindrances to meditation, eating little, directing the operations - yatha vaak kaaya manasah - of body, speech and mind to enable Yoga of meditation constantly until death; developing aversion to all objects 'except the one entity to be meditated upon' and practising detachment to everything conscious of the imperfection of all objects (52).
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>

@@ -42,6 +42,13 @@ title = "01 श्री भगवानुवाच"
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्रीभगवानुवाच इति । स्वविषयभक्तिस्वरूपं विशदयन् भगवानुवाच इत्यर्थः ।
+
+इदं वक्ष्यमाणं बुद्धिस्थतया इदमिति निर्देशः । 'एष तु वा अतिवदति' इत्यत्र प्राणातिवाद्यपेक्षया सत्यातिवादिनोऽतिशयद्योतनवत्कर्मयोग-ज्ञानयोगाभ्याम् आधिक्यद्योतनाय तु शब्दः ; गुह्यतमं - रहस्यतमम् । एतेन इतरयोः गुह्यत्वं गुह्यतरत्वम् च ज्ञापितम् शुश्रूषातिशयोत्थापनद्योतनार्थं गोपनाधिक्यशिक्षणार्थं च एतत् विज्ञानसहितम् - उपासनगत प्रकारविशेषसहितं ज्ञानम् - उपासनाख्यज्ञानम् अनसूयवे - गुणेषु दोषाविष्करणचित्तवृत्तिविशेषो-सूयातद्विपर्ययोऽनसूया ते गुणेषु गुणाध्यवसायपराय इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 अदऩुळ् उबासगर्गळ् सॆय्युम् उबासऩम् ऎत्तगैयदु, सङ्गीर्त्तऩम् नमस्कारम् मऱ्ऱुम् पल सॆयल्गळ् ऎव्वाऱु अडङ्गि यिरुक्कुम् ऎऩ्बदु मिक्क इरहस्यमागुम्।
@@ -119,6 +126,11 @@ The import is this: You have heard of My eminence, which is distinct in kind fro
 **प्रवक्ष्यामि** कृत्स्नं लघु व्यक्तं च वक्ष्यामीत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रवक्ष्यामि - कृत्स्नं लघुव्यक्तं च वक्ष्यामि इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनसूयवे ते प्रवक्ष्यामि । मद्विषयं सकलेतरविसजातीयम् अपरिमितप्रकारं माहात्म्यं श्रुत्वा एवम् एव संभवति इति मन्वानाय ते प्रवक्ष्यामि इत्यर्थः – As told in इदं ते नातपस्काय.. One who is jealous should never be told. असूया is गुणे दोषत्वबुद्धिः - seeing defects in good qualities and that is the worst enemy. One who has असूया should never be taught Krishna says and because Arjuna does not have any असूया he has firm faith in what Krishna is teaching. Krishna is teaching about Bhakti which has HIM only as the object of meditation. And Krishna knows that Arjuna does not find fault in the teachings and on the other hand firmly belives that ‘what Krishna is telling is the truth and it has to be like this only’. That is explained wonderfully in Bhashya. It is मद्विषयम्, सकलेतरविसजातीयम्, अपरिमितप्रकारं माहात्म्यम् – so listening to such excellent characteristics of Bhakti, Arjuna fully believes that is true and so is eligible to receive this knowledge which is गुह्य तम. And not mere teaching, Krishna says प्रवक्ष्यामि – प्रकर्षेण वक्ष्यामि with all details in depth.
@@ -163,6 +175,11 @@ To you whose mind is thus prepared, I shall declare that knowledge by aciring wh
 
 अशुभ-शब्दस्यात्र स्वर्गाद्यपर-पर्याय--व्यामोहन-निरय-हेतु-भूत--पुण्य-शब्दाभिलप्य-पाप-विषयत्वम् अपि  
 **सर्वस्माद्** इत्य् अनेन विवक्षितम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यज्ज्ञात्वा यज्ज्ञानम् अनुष्ठानपर्यन्तं ज्ञात्वा यद्वा यदुपासनं ज्ञात्वा स प्रकारं विदित्वा अनुष्ठाय इति शेषः । अशुभात् - भक्तयुत्पत्तिविरोधिनः पुण्यापुण्यरूपात्कर्मणः मोक्ष्यसे - मुक्तो भविष्यसि ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

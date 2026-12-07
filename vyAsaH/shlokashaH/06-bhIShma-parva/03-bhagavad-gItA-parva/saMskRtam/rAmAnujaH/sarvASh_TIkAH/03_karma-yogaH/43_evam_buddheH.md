@@ -28,6 +28,11 @@ title = "43 एवम् बुद्धेः"
 मनसः कर्म-योगे ऽवस्थापनम् अभिधायाध्यायार्थो ऽप्य् उपसंह्रियते **एवम्** इति श्लोकेन।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सदृशं चेष्टते इत्युपक्रान्तज्ञानयोग स प्रमादतोपसंहारद्वारा मनसः कर्मयोगेऽवस्थानम् अभिधाय अध्यायार्थम् उपसंहरति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 महाबाहो Hey Arjuna, एवं बुद्धेः परं बुद्ध्वा knowing thus the intense desire which is more powerful than buddhi, आत्मना through the buddhi of the nature of knowledge arising from the knowledge of the differentiating nature of the Self (viveka jnana) आत्मानं संस्तभ्य having controlled well the mind दुरासदं कामरूपं शत्रुं जहि destroy the enemy of the form of intense desire which is most difficult to win over.
@@ -91,6 +96,11 @@ and establishing the mind by means of the intellect in Karma Yoga,
 सति हि कामे मनसो ऽपि क्षोभः स्याद् इति पूर्वम् एवोक्तम् इत्य् अभिप्रायेण **कर्म-योगे ऽवस्थाप्ये**त्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवम् उक्तरीत्या बुद्धेः - परं बुध्वा कामं बुद्धेरपि ज्ञानविरोधेपधानं बुध्वा आत्मानं मनः आत्मना - बुद्ध्या संस्तभ्य - कर्मयोगेऽवस्थाप्य, कामरूपं - कामस्वरूपं, दुरासदम् - अननुष्ठित कर्मयोगैः अनिरस्तपापैः अनिगृहीत सुदृढकरणैः वशीकर्तुम् अशक्यम्, शत्रुं ज्ञानविरोधिनं, जहि - विनाशय, अचेतनस्यापि कामस्य हिंसनीयत्वाभिप्रायेण शत्रुमित्युक्तिः ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आत्मानं - मनः, आत्मना - बुद्ध्या कर्मयोगे अवस्थाप्य एनं कामरूपं - Making the mind steadfast before winning over Kaama means establishing it in Karmayoga and not bringing thee mind under complete control. Because, when kaama is present mind does get disturbed. So Bhashya is
@@ -138,6 +148,11 @@ slay, i.e., destroy this foe, in the shape of desire which is difficult to overc
 
 इति श्री-कवितार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु  
 श्रीमद्-भगवद्-गीता-रामानुज-भाष्य-टीकायां तात्पर्य-चन्द्रिकायां तृतीयो ऽध्यायः॥3॥
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+॥ श्रीशैल बुक्कपट्टण येन्नाचान् दासविलिखितेऽध्यायः । तार्तीयः श्रीगीताभाष्यरहस्यार्थसङ्ग्रहो वृत्तः ॥
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

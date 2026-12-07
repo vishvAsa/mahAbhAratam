@@ -51,6 +51,11 @@ I am the Self dwelling in the heart of all beings who constitute My body.
 आत्म-गुण-द्वय-मध्ये विग्रह-गुण-निवेशनस्यानुचितत्वाच् च ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वभूताशयस्थितः - सर्वेषां भूतानां शरीरभूतानां आशये - हृदये स्थितः हेतुगर्भविशेषणमेतत् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 यागिऱेऩ्।
@@ -316,6 +321,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शरीरभूतसर्वभूतानां हृद्देशे नियन्तृत्वेन अवस्थानाद् अहं सर्वेषां आत्मा इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 तोषमिऩ्ऱि कल्याणगुणम् उडैयऩागै योग मॆऩ्बदुम् अव्वाऱे।
@@ -333,6 +343,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मा हि शरीरस्य धारको नियन्ता भवति इति भावः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -387,6 +402,11 @@ To amplify, god, man, bird, tree etc while connoting physical forms end up in 's
 <details><summary>आदिदेवानन्दः</summary>
 
 Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as 'grammatical co-ordination.' It is a context in which a number of words, usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवमात्म भूतोऽहं भूतानाम् आदिर्मध्योन्तश्च उत्पत्तिस्थितिलयहेतुः इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

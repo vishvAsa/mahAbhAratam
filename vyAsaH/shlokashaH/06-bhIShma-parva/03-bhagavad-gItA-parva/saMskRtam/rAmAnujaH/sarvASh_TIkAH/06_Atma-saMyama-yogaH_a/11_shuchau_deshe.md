@@ -54,6 +54,11 @@ title = "11 शुचौ देशे"
 च्वि-प्रत्यय-रहित-प्रयोगात् स्वतश् शुद्धिर् उक्ता।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शुचौ - परिशुद्धे शुद्धिः तत्रासङ्कुचिताग्राह्यानिरुपाधिकनिर्देशात् । तथा च पाषण्डपतितादिभिः अधिष्ठितत्वेन च प्राप्तौ शुद्धिरहितत्वं स्वतश्शुद्धत्वं च सूचितम् । देशे एतादृशे क्वचित्प्रदेशे आस्यते उपविश्यते अत्र इत्यासनम् अधिकरणे ल्युट् दार्वादिनिर्मितं पीठम् इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 टैयवुम् वसदुक्कळुडैयवुम् सम्बन्दमऱ्ऱुम् सुत्तमुमाऩ इडत्तिल् ई ई - मरम् मुदलाऩवऱ्ऱाल् सॆय्द आसऩमागिल् स्त्तिरमाय् असैयामलिरुक्कुम्।
@@ -94,6 +99,11 @@ having 'established a firm seat,' a seat made of wood or similar material, which
 "**विपरीतो ऽत्र क्रमश् चेलादीनाम्**" इति च शाङ्करम्।  
 केचित् त्व् अव्यवस्थित-क्रमत्वम् ऊचुः।  
 **प्रतिष्ठाप्य** -- दृढं स्थापयित्वा।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्कीदृशं नात्युच्छ्रितम् - अत्यन्तौन्नत्यरहितं न अतिनीचम् - अतिनिम्नतारहितं पुनः कीदृशं चेलाजिनकुशोत्तरम् - चेलं च अजिनं च कुशाश्च उत्तरम् एकैकस्योपरि यत्र तत्तथोक्तम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -191,6 +201,11 @@ and holding the activities of the mind and senses in check in all ways -
 एतेन "**मनसो निश्शेष-वृत्ति-विलयो योगः**" इति वदन्तो निरस्ताः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्र पीठस्य कठिनत्वात्मृदुत्वार्थं चेलं निस्सङ्गत्वार्थमजिनं शुद्धयर्थं कुशा इति विवेकः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Keeping the body, head and neck straight and making them stable without shaking and firm with a back support, not looking here and there, fixing the sight on the top edge of the nose, having a mind which is extremely calm and peaceful, being without any fear, practicing the vow of celibacy, cont celibacy, controlling the mind and thinking about ME only and rolling the mind and thinking about ME only and युक्तः - being alert and carefully concentrating, concentrating, मत्परः आसीत should think about ME only.
@@ -237,6 +252,11 @@ he should practise 'Yoga', i.e., practise the vision of the self for 'the purifi
 
 इति कर्म-बन्धो ह्य् आत्मनाम् अशुद्धिर् उच्यते।  
 "**योगं युञ्जीत**" इत्य् एतद् "ओदन-पाकं पचति" इतिवद् इत्य् अभिप्रायेणाह -- **आत्मावलोकनं कुर्वीतेत्य्** उक्तम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एतादृशमासनं स्थिरं यथा भवति तथा प्रतिष्ठाप्य सम्यक्स्थापयित्वा आत्मन इत्येतदुत्तरश्लोकस्थेन मन इत्यनेन अन्वेति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

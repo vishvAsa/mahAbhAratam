@@ -63,6 +63,11 @@ When the 'Sattva prevails' i.e., while the Sattva continues to be prevalent, if 
 [[व साधने अलमस्वरूपविवेश ने इदं यह फलमिति|??]] [[अक्ष|अस्य]] प्रघट्टे उक्तं भवति ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यदा इति । यदा - शब्दो यदिशब्दार्थकः । सत्त्वेप्रवृद्धे देहभृत् - देहधारी प्रलयं याति - मरणं याति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऒव्वॊरु पिऱवियिलुम् नडुनडुवे इरुक्कुम् निलैगळिल् इक्कुणङ्गळ् कारणमागिऩ्ऱमैयैक् कूऱिऩार्। इऩि अन्दिमगालत्तिल् कुणत्तिऩ् ऎऴुच्चिक्केऱ्प मऱ्ऱॊरु पिऱवियिलुम् वेऱुबाडु उण्डॆऩ्गिऱार् -
@@ -109,6 +114,11 @@ When the quality of satva is high (means suppressing rajas and tamas),
 <details><summary>आदिदेवानन्दः</summary>
 
 The purport is this: If Satva preponderates in a person at the time of death, he will be rorn in the families of those who have the knowledge of the self, and thus be alified to perform auspicious acts which are the means of attaining the true knowledge of the self.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यदि तदा उत्तमविदां आत्मयाथात्म्यविदाम् अमलान्निर्मलान् लोकान्प्रतिपद्यते - आत्मयाथात्म्यविदां कुलेषु जनित्वा ज्ञानसाधनेषु पुण्यकर्मसु अनुरक्तो भवति इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

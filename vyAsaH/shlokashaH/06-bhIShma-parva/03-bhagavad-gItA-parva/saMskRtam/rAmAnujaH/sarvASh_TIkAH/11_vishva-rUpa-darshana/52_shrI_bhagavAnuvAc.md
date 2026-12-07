@@ -18,6 +18,11 @@ The Lord said This form of Mine which you have seen, and which has the whole uni
 **यच्**-छब्दस्य प्रसिद्ध-परामर्शित्वेन प्रसिद्धाकारान् आह -- **सर्वस्य प्रशासने ऽवस्थितम्** इत्यादिना।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्रीभगवानुवाच इति । एवं सुखस्थमर्जुनं प्रति भगवान् स्वानुग्रहं व्यञ्जयन् उवाच इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मम इदं यत् रूपं दृष्टवानसि This form of mine that you have seen directly that सुदुर्दर्शं is not possible for anyone to see. देवा अपि Even the gods नित्यम् अस्यरूपस्य दर्शनकाङ्क्षिणः desire to see this form all the time.
@@ -62,6 +67,11 @@ Even the gods ever long to see this form; but they have not seen it.
 **नित्यम्** इत्य् अस्य पदार्थैकदेश-दर्शनान्वयस्यागतिकस्याऽऽश्रयणम् अनुचितम् इत्य् अभिप्रेत्याकाङ्क्षाया नित्यत्वं दर्शनाभावम् अवगमयतीत्याशयेनाह -- **न तु दृष्टवन्त** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+दर्शनापेक्षावान्तः न दृष्टवन्त इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्य रूपस्य देवा अपि नित्यं दर्शनकाङ्क्षिणः, न तु दृष्टवन्तः – Even gods are desiring to see this form of MINE all the time but have never seen.
@@ -103,6 +113,11 @@ The Lord said Even the gods fervently desire to see this form of Mine seen by yo
 <details><summary>आदिदेवानन्दः</summary>
 
 Why; Sri Krsna says:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कस्मादित्यत आह
 </details>
 </details>
 </details>

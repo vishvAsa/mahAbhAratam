@@ -23,6 +23,11 @@ Whatever fear and whatever perlexity have been caused to you by seeing My terrib
 तद्-वारणाय व्याचष्टे -- **ईदृश-घोर-रूप-दर्शनेनेत्यादिना**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ईदृक् - ईदृशं बहुकरालवक्त्रादि युतं घोरम् - भयङ्करं रूपं दृष्ट्वा व्यथा मा भूत् विमूढभावो मोहाविष्टचित्तता सोऽपि माभूत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ईदृक् घोरं मम इदं रूपं दृष्ट्वा Having seen my Vishvarupa which is like this and terrifying मा ते व्य था do not be distressed. विमूढभावः मा Do not get perplexed. व्य पेत भीः having got rid of fear प्रीतमनाः and with a pleased mind त्वं पुनः मे तदेव इदं रूपं प्रपश्य you see well that same form again. ईदृशघोररूपदर्शनेन ते या व्य थाव्य था, यश्च विमूढभावो वर्तते, तद् उभयं मा भूत्; त्वया अभ्यस्तपूर्वम् एव सौम्यं रूपं दर्शयामि, तद् एव इदं मम रूपं प्रपश्य ।
@@ -67,6 +72,11 @@ I shall show you the benign form to which you were accustomed before. Behold now
 वर्तमानत्वात् **तद् एवेदं**-शब्देन रूप-द्वयस्यैक-कालीनत्व-भ्रम-व्युदासाय  
 वर्तमान-सामीप्य-परं **तद्** इत्य् अभिप्रायेण -- **दर्शयामीत्य्** अध्याहृतम्।  
 तथा चेदं-शब्दः प्रदर्श्यमान-पर इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तदेव पुराऽभ्यस्तमेव साम्यं चतुर्भुजादिसहितम् । इदं दर्शयिष्यमाणं रूपं व्यपेतभीः - विगतभयः प्रीतमनाः सन्तुष्टान्तःकरणः पुनस्त्वं प्रपश्य सम्यगवलोकय ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -52,6 +52,11 @@ Having known these two paths, no Yogin is deluded. On the contrary, he goes by t
 मार्ग-द्वय-ज्ञानं हेय-मार्ग-प्रहाणार्थम् इत्य् अभिप्रायेणाऽऽह -- **अपि त्व्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एते सृती - एतौ मार्गों वर्तन्येकपदी सृतिः इत्युक्ततया सूक्ष्मरूपतया बोधनाय सृतिशब्दः जानन् - विदन् कश्चन कोऽपि योगी न मुह्यति - गमनाय वैय्याकुलीं न गच्छति इत्यर्थः । मार्गपरिज्ञानं गन्तुः अव्याकुलगमनाय उपकरोति इति लोकसिद्धम् इति भावः । ‘तत्प्रकाशितद्वारा ' इत्युक्त प्रकारेण स्पष्टमार्गो भवति इति हृदयम् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पुण्यङ्गळैच् चॆय्दु स्वर्गम् पोगिऩ्ऱवर्गळ् तूमादि मार् कत्तिऩाले पोगिऩ्ऱाराऩालुम् अन्द मार्क्कम् ऎत्तगैयदॆऩ्ऱु अवर्गळ् सिन्दिक्क वेण्डिय अवसियमिल्लै। काण्डत्तिल् अदु कूऱप्पडविल्लै। उबनिषत्तिल् मुमुक्षवुक्कु, अदऩालेये कर्म aru ऎऩ्ऱु इरण्डुक्कुम् उळ्ळ वासि यऱिन्दु अर्च्चिरादि मार्ग सिन्दऩै तिऩन्दोऱुम् सॆय्वदु सॊल्लप् पट्टिरुप्पदाल् अन्द पक्तऩ् विषयमाम् इन्द च्लोगम्।
@@ -96,6 +101,11 @@ Therefore, be integrated every day with Yoga called meditation on the path descr
 तच् च ध्यानं प्रस्तुत-गति-चिन्तन-रूपम् एव भवितुम् अर्हतीत्य् अभिप्रायेणाऽऽह -- **तस्माद्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यद्यपि योगिनो मार्गद्वयज्ञानं न आवश्यकं, तथापि परित्यागार्थं हेयमार्गोऽपि ज्ञेय एवेति हृदयम् । सृति ज्ञानस्य फलमाह - तस्मादिति । उक्ताद्धेतोः इत्यर्थः । सर्वेषु कालेषु उपासनानुष्ठानसमयेषु अहरहर्योग युक्तो भव । अर्चिरादिगतिचिन्तनाख्ययोगयुक्तो भव ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 27 On knowing these two paths, O Arjuna (Partha), no yogin becomes deluded by doubt Therefore, O Arjuna, all times, be engaged in (yoga or) meditation (on the path) On knowing these paths, no yogin (or man of wisdom) whatever becomes deluded by doubt at the time of departure from life But on the other hand, he goes by his own path, the path of the gods Therefore, become engaged every day in the yoga called thinking over the path described by epithets beginning with light 410 Then He (Sri Krsna) speaks about the result of knowing the purpose of the sustras, as taught in the two chapters(e, this and the preceding chapters)
@@ -114,6 +124,11 @@ The Yogin who knows both the paths, archiraadhi (light) and dhumaadhi (smoke) is
 <details><summary>आदिदेवानन्दः</summary>
 
 Next Sri Krsna speaks of the fruit of knowing the import of the Sastras, as taught in the two chapters 7 and 8.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अध्याय द्वयोक्त शास्त्रार्थवेदन फलमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

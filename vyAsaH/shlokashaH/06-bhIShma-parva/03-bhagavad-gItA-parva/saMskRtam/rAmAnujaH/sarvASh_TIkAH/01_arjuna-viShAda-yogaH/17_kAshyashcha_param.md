@@ -42,3 +42,8 @@ The great Bowman - King of KaaSi, Sikhandi (who was Amba in the previous life an
 
 [[१९-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[१९-तमस्य व्याख्या दृश्या।]]
+</details>

@@ -52,6 +52,11 @@ Dhṛishtaketu and Chekitāna, the Kāṣi'sfootnote{Kāṣi=Vārāṇasi=Benare
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 यार् अवर् सूरर्गळ् ऎऩ्ऩिल्-

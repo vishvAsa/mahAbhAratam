@@ -19,6 +19,11 @@ title = "10 तमुवाच हृषीकेशः"
 Sanjaya said Thus, the Lord, the Supreme Person, introduced the Sastra regarding the self for the sake of Arjuna - whose natural courage was lost due to love and compassion in a misplaced situation, who thought war to be unrighteous even though it was the highest duty for warriors (Ksatriyas), and who took refuge in Sri Krsna to know what his right duty was -, thinking that Arjuna's delusion would not come to an end except by the knowledge of the real nature of the self, and that war was an ordained duty here which, when freed from attachment to fruits, is a means for self-knowledge.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सेनयोरुभयोः युद्धाय उद्युक्तयोः स्वपरसेनयोः मध्ये अन्तराले अनेन उपदेशावसरो दर्शितः । विषीदन्तम् अकस्मान्निरुद्योगं तं - अर्जुनम् प्रहसन्निव । अधर्मपाराजयादि युद्धनिवृत्तिहेत्वभावेऽपि तन्निवृत्तिं दृष्ट्वा प्रहसन्निव, हृषीकेशत्वात् स्वयमेव धीरम् अर्जुनं प्रक्षोभ्यस्थितोऽस्मि इति स्वकृत्यं पर्यालोच्य प्रहसन्निव इदं 'नत्वे वाहं जातुनासम्' इत्यारभ्या 'हन्त्वा सर्व पापेभ्यो मोक्षायिष्यामि मा शुचः' इत्यन्तम् । आत्मपरमात्म याथात्म्य प्राप्त्युपायभूत कर्मयोगादिगोचरं वाक्यम् उवाच इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 अग मेल् च्लोगत्तिले अवऩुडैय अविवेगत्तै वॆळि यिडप् पोगिऱारागैयाले विवेगियाऩ उऩक्कुम् इव्वळवु अवि वेगमा ऎऩ्ऱु अत्ताऩैप् परिहळिक्किऱार् पोलुम् ऎऩ्ऩलाम्। (0) तवऱागप् पेसिच् चॊऩ्ऩबडि नडक्कादवऩायिऩुम् सरणागदऩागैयाल् अवऩिडम् सीऱ्ऱमिल्लैयॆऩक् कुऱिक्कच् चिरित्तार् पोलुम् ऎऩ्ऩलाम्।
@@ -51,6 +56,11 @@ To Arjuna, who had surrendered to the Lord having lost his courage due to love a
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, has it been said by Sri Yamunacarya: 'The introduction to the Sastra was begun for the sake of Arjuna, whose mind was agitated by misplaced love and compassion and by the delusion that righteousness was unrighteousness, and who took refuge in Sri Krsna.'
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यद्यपि मध्ये 'अशोच्यनन्वशोच' इति श्लोकोऽस्ति । तथापि परिहास व्यक्तीकरणार्थो नोपदेशः । ' अतो नत्वेवाहं' इत्यारभ्येत्युक्तम् । यद्यपि रहस्यतम तत्वार्थो भगवता नोपदेष्टव्यः । 'नापृष्टः किञ्चिदुचरेत्'- 'पृष्टोऽपि न वदेदर्थं गुह्यं सिद्धान्तमेव च' इत्युक्तेः तथापि यश्रेयः स्यात् इति सामान्यप्रश्नात् शिष्यस्तेहम् इति सम्यगुपसन्नत्वा ।
 </details>
 </details>
 
@@ -113,6 +123,11 @@ The Supreme Person spoke these words as if smiling, and looking at Arjuna, who w
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तदुपदेशो युक्त इति ध्येयम् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 2) विवेगियाऩ अर्जुऩऩुक्कुम् पुत्तियै माऱ्ऱि अवऩै व्याजमाक्कि उलगुक्कु वेदान्द उबदेसम् सॆय्य वाय्त्तदऱ्कु सन्दोषित्तुक् सिरित्तार् पोलुम् ऎऩ्ऩलाम्।
@@ -172,6 +187,11 @@ Sri Krsna said, as if in ridicule, to Arjuna the words beginning with, 'There ne
 "**न त्वेवाहम्**" [2।12] इत्यादिकम् **इदं**-शब्दार्थः।  
 
 अत्र "मां शुचः" [16।5] इत्य् एतद्-अन्तं भक्ति-योग-गोचरम् इति निर्देशः सर्व-साधकस्यापि चरम-श्लोकोक्त-प्रपदनस्य प्रकृतान्वयेन भक्ति-विरोधि-निवर्तकतयोदाहरिष्यमाणत्वात्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यद्यप्येवमपि स्वं प्रपन्नम्प्रतिस्वेन तद्दोषनिरीक्षणेन परिहासो नोचितः, तथापि प्रहसन्निवेति 'इव' शब्दशिरस्कतया तेन निखिलनिगमान्त गह्वर विलीनस्य महतोऽर्थ जातस्यानायासेन तव लब्धिः नास्तीति द्योतनात् सरसत्वमेव तेन फलितम् । प्रहसन् इवेत्यस्य निमित्तमाह -
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

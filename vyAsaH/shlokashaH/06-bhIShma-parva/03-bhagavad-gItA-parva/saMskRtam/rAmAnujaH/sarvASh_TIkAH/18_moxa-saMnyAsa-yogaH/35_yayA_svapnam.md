@@ -80,6 +80,11 @@ That Dhrti by which a foolish person does not give up, i.e. persists in, sleep, 
 आगाम्यनवेक्षणेन दुर्मतेस् तद्-धेत्वनुवर्तन-परत्वात्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स्वप्नम् इदं पदं सुषुप्तेरपि प्रदर्शकं स्वप्नसुषुप्ती इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 उऱक्कत्तिलुम् मदत्तिलुम् सुगाबिमाऩमुण्डु अदु ऒरु वगुप्पु। वदु वरुम् केट्टै निऩैत्तु वरुम् वरुत्तम्।
@@ -126,6 +131,11 @@ The terms fear, grief and depression indicate the objects generating fear, grief
 **दुर्मेधाः** -- दुर्मेधस्त्वाद् इत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भयं भयदप्रबल विरोधि वर्गं शोकं शोकक्रोधादिमूलबन्धुवधादिकं विषादं विषादप्रदम् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 सोगमावदु मुऩ् एऱ्पट्ट नष्टत्तिऱ्काऩ वरुत्तम्। विषादमावदु अवै नीङ्गलाग वर्त्तमाऩ विषयमाऩ वरुत्तमाम्।
@@ -149,6 +159,11 @@ That Dhrithi which makes him persist in sleep / sensuous gratification 'through 
 <details><summary>आदिदेवानन्दः</summary>
 
 That Dhrti by which one maintains the activities of the mind, the vital force etc., as a means for these, is of the nature of Tamas.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+वृथावित्तव्ययं, मदं दुर्विषयानुभवजनितं, गर्वं दुर्मेधास्सन् यया न विमुञ्चति । यया धृत्या धारयते सा तामसीति ॥
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

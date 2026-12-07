@@ -52,6 +52,11 @@ title = "06 एतद्योनीनि भूतानि"
 भगवद्-अभिप्रायस्थ-वचन-रूपत्वाद् अत्र मदीय-शब्दोक्तिः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एतच्छब्दः पूर्वोक्तप्रकृतिद्वयपरामर्शकः । तथा च सर्वाणि भूतानि ब्रह्मादिस्तम्बपर्यन्तानि चिदचिन्मित्राणि भूतान्युच्चावचभेदभिदुराणि सर्वाणि एतद्योनीनि चेतनाचेतनात्मकमदीयप्रकृतिद्वययोनीनि इति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एतच्चेतनाचेतन-समष्टिरूपमदीय-प्रकृतिद्वय-योनीनि ब्रह्मादिस्तम्बपर्यन्तानिब्र ह्मादिस्तम्बपर्यन्तानि उच्चावचभावेन अवस्थितानि चिदचिन्मिश्राणि मदीयानि सर्वाणि भूतानि इति उपधारय । मदीय प्रकृतिद्वय योनीनि हि तानि मदीयानि नि एव - All beings which have the these prakrutis sentient and non-sentients in collective form ( sentients in collective form ( sentients in collective form (समष्टिरूप) and having the) and having the mixture of sentient and non-sentient of the higher and lower order and consisting of चतुर्मुखब्रह्म upto the lowest insect, know all these as mine. These two which have my two prakrutis as causes are also MINE only.
@@ -91,6 +96,11 @@ So, know that because the entire universe has its origination in these two Prakr
 तस्यैव विवरणं -- **प्रकृति-द्वयेत्यादि**।  
 पूर्वोक्त-शेषित्वादिसमुच्चयार्थो वा **तथा**-शब्दः।  
 प्रभव-प्रलय-शब्दाव् अत्रोत्पत्ति-लय-स्थान-परौ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं उपधारय निश्चिनु ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -171,6 +181,11 @@ It is proved on the basis of the Srutis and Smrtis that these two, Prakrti and P
 
 [[कषत्|क्त-क्तवत्]]-प्रत्ययौ निष्ठेत्य् उच्येते ।
 
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनेन निर्विकारस्यापि जीवस्य देवादिशरीरेन्द्रिय तदधीनज्ञानक्रिया भोगादिविशिष्टवेषापेक्षया प्रकृतित्वं प्रदर्शितम् इत्यवधेयम् इति श्लोके प्रकृतिशब्देन चेतननिर्देशस्य न अनुपपत्तिः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

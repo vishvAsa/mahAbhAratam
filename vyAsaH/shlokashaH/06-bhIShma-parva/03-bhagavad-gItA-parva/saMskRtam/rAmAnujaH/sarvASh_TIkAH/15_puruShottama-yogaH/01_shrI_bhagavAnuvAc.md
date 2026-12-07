@@ -73,6 +73,13 @@ title = "01 श्री भगवानुवाच"
 अनुग्रहः — [[सत्वादिगुणवैपश्येण नत्दृतानुकूल्यम्|सत्त्वादि-गुण-वैषम्येण तत्-कृतानुकूल्यम्]] ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्रीभगवानुवाच इति । भजनीयस्य स्वस्य बद्धमुक्तोभयविभूतिमत्त्वेन सर्वोत्कर्षं वदन् विभिन्नबन्धाक्षराख्य विभूतिं वक्तुं छेद्यरूपबन्धाकारेण विततम् अचित्परिणाम विशेषमश्वत्थवृक्षाकारं कल्पयन् अर्जुनं प्रति भगवानुवाच इत्यर्थः ।
+
+ऊर्ध्व इति । उत्तरत्र असङ्गशस्त्रेण दृढेन भित्वा इत्युक्तेः असङ्गशस्त्रच्छेद्यस्य संसारस्यैव अत्र अश्वत्थत्वेन रूपणं अव्ययम् - आसम्यग्ज्ञानोदयाद्व्ययरहितं संसारम् ऊर्ध्वमूलमधश्शाखमश्वत्थं प्राहुः - 'ऊर्ध्वमूल अवाक्छाख एषोऽश्वत्थस्सनातनः' । 'ऊर्ध्वमूलमवाक्छाखं वृक्षं यो वेत्ति तत्त्वतः ' ॥
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 वु पगवाऩ् पणिप्पदावदु-
@@ -198,6 +205,11 @@ Due to continuous (cycle or) flow, it cannot be felled but only through perfect 
 They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas are said to be the leaves', since this tree of Samsara increases by actions prompted by worldly desires as taught in certain Srutis as, 'He who desires prosperity should sacrifice a white animal to Vayu' (Taitt. Sam., 2.1.1) and 'The desirer of offspring shall offer to Indra and Agni a sacrifice with eleven cups of rice-cakes' (Ibid., 2.2.1). Indeed the tree flourishes with the help of leaves.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्यादि श्रुतयः प्राहुः इत्यर्थः । ऊर्ध्वमूलत्वं सर्वलोकोपरिवर्तमानचतुर्मुखादिमूलत्वेन एवमधश्शाखत्वं पृथिव्यस्थसकलनर-पशु-मृगाद्यन्ततया अधःप्रदेशस्थितशाखत्वं यस्य संसाराख्यस्य अश्वत्थस्य छन्दांसि श्रुतयः पर्णानि पत्राणि यथा पर्णै: - वृक्षो वर्धते । तथा काम्यकर्मप्रतिपादकैः वेदैः संसारो वर्धत इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 वेरुम् वॆट्टुण्बदागवेण्डुम् पडैत्त मरम् तेव तिर्यक् मऩुष्य स्तावरप्राणिगळ् मेले मेले पिऱन्द वण्णमिरुप्पदाल् कीऴे पल किळैगळ् उळ्ळदाम्। प्रजैगळ् पादाळम् वरैयिल् इऱङ्गुगिऩ्ऱऩर्। मेलेऱल् अरिदायिरुप्पदालुम् किळैगळ् कीऴे पोगिऩ्ऱऩ। इत्तऩै पिरजैगळुक्कु अवर्गळ् सॆय्द विऩैगळे कारणम्।
@@ -255,6 +267,11 @@ Leaves of the Ashvattha tree are likened to Vedas and the tree's size increases 
 He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set forth the means of felling this tree of Samsara. He who understands this is called the knower of the Vedas, since knowledge of the nature of the tree to be cut off is helpful to the knowledge concerning the means of felling the tree.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तम् - तादृशं संसाराख्यमश्वत्थं यो वेद स वेदवित् - छेद्यसंसारस्वरूपं तच्छेदनोपायस्वरूपं च वेदे वदति इति तच्छेद्यस्वरूपवेत्तैव च्छेदनोपायमपि जानाति इति स एव वेदवित् इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऎन्द विऩैक्कु ऎत्तगैय पिऱप्पॆऩ्बदैयुम्, उयर्न्द पिऱवियै ऎव्वाऱु पॆऱुवदॆऩ्बदैयुम् वेदङ्गळे ओदुगिऩ्ऱबडियाल् वेदङ्गळे इलैगळ्।
@@ -300,6 +317,11 @@ He who knows such a tree, knows Vedas which prescribe means of severing 'samsaar
 <details><summary>आदिदेवानन्दः</summary>
 
 This tree spreads downward with men etc., who are the products of their Karma, as branches. It again spreads above into Gandharvas, Yaksas, gods, etc. They are nourished by the Gunas of Sattva etc. They have tender shoots augmented by sense-objects. How does this happen; Sri Krsna explains:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्वो न स्थास्यति इति अर्थबोधनाय वृक्षान्तरवाचकशब्दं विनाऽश्वत्थप्रयोगः । एवं वेदवाचिशब्दान्तरसत्त्वेऽपि छन्दांसि इत्युक्तिः । पर्णवत्संसारवृक्षस्य यथावस्थिताकारं सञ्छाद्य रक्षन्ति इति ज्ञापनाय इत्थं नैमित्तिकसृष्टिप्रक्रियया संसारस्य वृक्षत्वम् अभिधाय अथ नित्यसृष्टिप्रक्रिययापि तदाह -
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

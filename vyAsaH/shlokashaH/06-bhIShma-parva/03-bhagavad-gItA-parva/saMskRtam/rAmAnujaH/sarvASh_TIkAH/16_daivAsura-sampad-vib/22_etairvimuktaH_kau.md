@@ -48,6 +48,11 @@ One who has been 'released from these three' - from desire, wrath and greed whic
 श्रेयः प्रशस्तं; तच् च सङ्ग्रहाद् भगवद्-आनुकूल्यं, तद्-अनुप्रवेशात् सर्वस्य शास्त्रीयस्येत्य् अभिप्रायेणाऽऽह -- **मद्-आनुकूल्य** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तमोद्वारै मद्विपरीतज्ञानहेतुभिः एतैः त्रिभिः कामादिभिः विमुक्तः नरः आत्मन श्रेय आचरति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मद्विपरीतज्ञानहेतुभिः विमुक्तः नर – one who is fully liberated from these causes of wrong knowledge about ME,
@@ -125,6 +130,11 @@ Sloka
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now teaches that the main cause of this Kind of degeneration is lack of reverence for the Sastras:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+मद्विषयज्ञानसम्पादनमतः परिहार्यो हेतुः, शास्त्रानादर इत्याह
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

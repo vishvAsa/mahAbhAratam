@@ -76,6 +76,11 @@ That brilliance of the sun and other luminaries which illumines the whole univer
 तन्-मते चैतन्यस्य व्यङ्ग्यत्वाद्यसम्भवाद् इति ज्योतिषां प्रकाशकत्व-शक्तिः स्वकीयेत्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आदित्यगतं यत्तेजः अखिलं जगद्भासयते - प्रकाशयति । यचन्द्रमसि अग्नौ च गतं यद्भासयति तत्तेजः मामकं विद्धि - मदीयमेव इति विद्धि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 गामाविश्य च भूतानि धारयाम्यहमोजसा ।
@@ -135,6 +140,11 @@ Whatever illumination is there in the Universe by the brilliance of the sun and 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna states that the power in the earth to support all those that reside on it belongs to Him alone:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+' येन सूर्य : तपति तेजसेद्धः यस्यादित्यो भाम् उपयुज्य भाति' इति पृथिव्या भूतधारिण्या शक्तिः मदीयैव इत्याह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

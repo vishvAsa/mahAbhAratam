@@ -50,6 +50,11 @@ The threefold austerity practised with supreme faith through the body, speech an
 पुनरुक्ति-शङ्का-परिहाराय सत्कार-मान-पूजा-शब्दानां क्रमान् मनो-वाक्-काय-निष्पाद्य-सम्भावना-परत्वोक्तिः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अफलाकाङ्क्षिभिः फलाकाङ्क्षरहितैः युक्तैः क्रियमाणमिदं भगवदाराधनात्मकम् इति । तद्योगमाशंसमानै परया श्रद्धया त्रिविधं शारीरादिभेदेन पूर्वोक्तप्रकारं यत्तपस्तप्तं तत्सात्त्विकं परिचक्षते ॥ सत्कारः
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 युक्तैः - Along with absence of desire for any fruits, one should have the thought that everything is the worship of Paramapurusha only as that makes Bhagavan be pleased and enables HIS grace to flow towards us.

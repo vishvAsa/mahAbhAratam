@@ -20,6 +20,11 @@ Usmapa means manes, because the Sruti declares: 'Verily the manes receive the ho
 ॥11.22॥ देव-जाति-भेद-समभिव्याहारानुगुणम् ऊष्मप-शब्दार्थम् आह -- **पितर** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+रुद्रा - एकादश वसवो - अष्टा ये च साध्या देवयोनि विशेषा विश्वे - विश्वेदेवा अश्विनौ मरुतः मरुद्गणः ऊष्मपाः पितरः ‘ऊष्मभागा हिं पितर' इति हि श्रुतिः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 किऩ्ऱऩर्।
@@ -65,6 +70,11 @@ Ooshmapaah' meaning manes (or pithrus) since it has shruthi- pramaana; indeed th
 <details><summary>आदिदेवानन्दः</summary>
 
 All these, struck with amazement, behold You.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+गन्धर्वयक्षासुरसिद्धानां सङ्घा - एते सर्वे त्वां त्वां विस्मिताः सन्तः वीक्षन्ते पश्यन्ति ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

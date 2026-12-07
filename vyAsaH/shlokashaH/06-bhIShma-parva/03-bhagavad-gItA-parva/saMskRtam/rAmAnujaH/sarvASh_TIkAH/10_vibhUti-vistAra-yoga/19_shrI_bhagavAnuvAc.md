@@ -41,6 +41,11 @@ title = "19 श्री भगवानुवाच"
 The Lord said O Arjuna, I shall tell you My auspicious manifestations - those that are prominent among these.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ते अनसूयत्व प्रियमाणत्वाप्तत्वादि गुणवते तुभ्यं शुभाः - कल्याणीः आत्मनः मम विभूतीः कथायिष्यामि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 विरिवुक्कु ऎरिसु मुडिवु इल्लै।
@@ -84,6 +89,11 @@ The term 'Pradhanya' connotes pre-eminence. For it will be said, 'Know Me to be 
 तस्यैव विवक्षितत्वं वक्ष्यमाणेन संवादयति -- **पुरोधसाम्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कथं प्राधान्यतः - प्राधान्येन याः प्रधानभूताविभूतयः ता एव कथयिष्यामि इत्यन्वयः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्राधान्यशब्देन उत्कर्षो विवक्षितः, ', 'पुरोधसां च मुख्यं माम्' (10 ' (10-24) इति हि वक्ष्यते – The word प्राधान्य is used in the sense of prominence or excellence. L the sense of prominence or excellence. Later it is going to be told as ‘Know ME as the most ater it is going to be told as ‘Know ME as the most important one among Purohits’.
@@ -118,6 +128,11 @@ I shall declare to you those that are prominent in the world. For it would not b
 नास्ति-शब्दाभिप्रेतम् अशक्यत्वं दर्शयति -- **विस्तरेण वक्तुम्** इति।  
 नेदं वक्तृ-श्रोत्रोर् असामर्थ्य-निबन्धनम् इत्याह -- **तासाम् आनन्त्याद्** इति।  
 तद् एतद् उक्तं **नास्त्य् अन्त** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+विस्तरेण कथय इत्युक्ते कथं कतिपयाभिधानम् इत्यत आह नास्ति इति विस्तरस्येत्यादौ विभूतीनाम् इत्यध्याहारः विभूतेः विस्तरो महान् इति मे विभूतीनां विस्तरस्य अन्तश्चरमावधिः नास्ति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -233,6 +248,11 @@ The Vibhootis are too vast to be covered in detail. 'Vibhootithvaa' means being 
 <details><summary>आदिदेवानन्दः</summary>
 
 Again it is stated: 'I am the origin of all; from me proceed everything; thinking thus, the wise worship Me with all devotion' (10.8). Sri Krsna clearly declares that he rules over all creatures by actuating them from within as their Self. He also declares His being the creator, sustainer and destroyer of everything, as connected by the term Yoga.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कुरुश्रेष्ठत्वात् ज्ञातुं त्वं समर्थः । सर्वज्ञत्वात् अहं वक्तुमपि समर्थः । तासाम् आनन्त्याद्वक्तुं श्रोतुं न शक्यत इति भावः । विस्तरेणात्मनो योगं विभूतिं च इति पृष्टमर्थद्वयं विस्तरेण वक्तुं द्वयमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

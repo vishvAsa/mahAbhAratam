@@ -43,6 +43,11 @@ Aatic creatures are known as Yadamsi. Of them I am Varuna.
 यद् वा जल-जन्तु-मात्रं विवक्षितं तेषां पतित्वेन सम्बन्धो वरुणस्य तत्-साजात्याभावाद् ग्राह्यः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नागा बहु शिरसः तेषां मध्येऽनन्तोऽस्मि । यादसाम् - जलजन्तूनां वरुणः तत्पतिर्वरुणोऽस्मि । पितॄणां मध्ये अर्यमा पितृराजः स च अस्मि संयमताम् संयच्चतां दण्डयतामित्यर्थः ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 27 Among horses, know Me to be Uccaviravas, brought forth through (the churning of the ocean of milk for) nectar Among the great elephants, (lcnow Me to be) Arrüvata, and among men (know Me to be ) the king 28 Among weapons I am the Vayra (of Indra) Among cows I am Kāmadhuk (the wash-yrelding cow ) I am Kandarpa, the progenitor, and among snakes I am Vasuki 29 And among (many-headed) serpents I am Ananta Among aquatic creatures I am Varuna I am Aryama among the manes and Yama among those who restrain and control Kamadhuk 18 the divine cow (of Indra) I am the god of love who is the cause of birth Sarpas are single-headed (snakes), while nägas are many-headed (snakes) Creatures living in water are known as yādāmss' Among them, I am Varuna.
@@ -70,6 +75,11 @@ Of subdures, I am Yama, the son of the sun-god.
 अर्यमा पितृ-राजः।  
 **संयमतां** संयच्छताम् इत्य् अर्थः।  
 तद् आह -- **दण्डयताम्** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यमः दण्डधरोऽहम् ।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

@@ -69,6 +69,11 @@ title = "08 परित्राणाय साधूनाम्"
 इत्य् अभिप्रेत्योच्यते -- **मत्-समाश्रयण** इत्यारभ्य **आलापादि-दानेने**त्य् अन्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+साधुशब्दो अत्र दुष्कृच्छब्दप्रतियोगित्वेन निर्देशात् सुकृतिनश्च । न चलति निजवर्णधर्मतो । यः वर्णाश्रमाचारवता इत्याद्युक्त सद्वृत्ताः श्रीवैष्णवाः तेषां परित्राणम् अनिष्टनिवृत्तिपूर्वकइष्टप्रापणं तस्मै वैष्णवाग्रेसराणां च भगवदनुभवलाभाभावेव ष्टष्टे ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 सङ्गल्बत्तिऩालेये सादुक्कळैक् काप्पदॆऩ्बदु वेऱु। ऎऩ्ऩैक् कण्डु पेसि आरादित्तुत् तऴुविप् पऴगादबोदु तम्मै ये तरित्तुक्कॊळ्ळ माट्टामल् तुडिक्कुम् पक्तर्गळुक्कु सौलप्य सौसील्यङ्गळैक् काट्टि यल्लदु कात्तल् कूडादागैयाल् अवदरिक् किऱेऩ्।
@@ -243,6 +248,11 @@ So I am born from age to age in the forms of gods, men etc., for protecting them
 स्वरूपम् अत्र विग्रहः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा च मत्समाश्रयण पूर्वक मल्लाभाय इति परित्राणाय इत्यस्यार्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मत्स्वरूप-चेष्टित-अवलोकन-आलापादिदानेन तेषां परित्राणाय – The order of enjoyment of HIS devotees who are desperate to have HIS Vision is this – HIS svarupa or nature, sight, conversation etc. He wants to show HIMSELF to his devotees and see how they enjoy HIM, experience HIM and wants to converse with them, wants to listen to HIS devotees praising HIM, praying HIM etc. This cannot be done without HIS manifestation just like liberation and other things which HE can bestow by HIS mere will. So HE has to appear HIMSELF here.
@@ -295,6 +305,11 @@ They cannot tolerate a moment's separation from Me and therefore I take birth fo
 सो ऽपि धर्म-संस्थापन-पर्यवसितः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+दुष्कृतां तद्विपरीतानां भाङ्गवतविषयकापराधकृताम् इत्यर्थः । विनाशाय च चकारो चयार्थः । साधुपरित्राणमेव उद्देश्यं दुष्कृद्विनाशकरणं तु आनुषङ्गिकम् इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद्विपरीतानां विनाशाय – This is told in अन्तराधिकरणभाष्य as ‘साधवो ह्युपासकाः, तत्परित्राणमेवोद्देश्यम्; आनुषङ्गिकस्तु दुष्कृतां विनाशः, सङ्कल्पमात्रेणापि तदुपपत्तेः’ (1-1-21). Bhagavan destroys those who are opposed to साधुs – that shows the ultimate of bad deed is भागवतापचार – doing dis-service to devotees of Lord. This दुष्कृत् विनाश also ultimately ends up in धर्मसंस्थापन only. Because destroying enemies of sadhus means not अत्यन्तविनाश – complete destruction but making them get rid of rakshasa body etc. and thus enabling them to take on better births and become
@@ -339,6 +354,11 @@ I am born also for the destruction of those who are opposed to such devotees and
 
 इत्यादि च भाव्यम्।  
 एतेन धर्मस्य सम्यक्-स्थापनं हि स्व-पर्यन्ततया स्थापनम् इत्य् उक्तं भवति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+धर्म संस्थापनार्थाय धर्मस्य परिक्षीणस्य स्वाराधनात्मकस्य धर्मस्य संस्थापनम्सम्यक् स्थापनम् । उद्देश्यभूतस्वपर्यन्ततयास्थापनं तदेवार्थः । प्रयोजनं तस्मै युगे युगे प्रतियुगं कृतादिनियमो नास्ति इति बोधनाय वीप्सा सम्भवामि - अवतरामि । मच्छक्तस्त्वं रणे शान्तः परिपूतो भविष्यसि इत्युक्तरीत्या वैपरीत्य हेतुभूतराक्षसप्रकृ तिशरीरग्रन्थिनिवर्तनरूपस्य दुष्कृद्विनाशनस्यापि धर्मसंस्थापनशब्देन क्रोडीकरणसम्भवात् । धर्मसंस्थापनाय इत्यत्र चकाराप्रयोगः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

@@ -72,6 +72,11 @@ For the mind, which is found to be fickle even in matters incessantly practised,
 वैपरीत्ये दार्ढ्यम् इत्याह -- **दृढम् अन्यत्रे**ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कथं स्थिरास्थितिः न स्यादित्याशङ्कायाम् उपपादक हेत्वर्थो । 'हि' शब्दः तथा हि इत्यर्थः । हे कृष्ण ! मनः चञ्चलं अनवरताभ्यस्तविषयेष्वेव चपलमित्यर्थः । अत एव प्रमाथि प्रमथनशीलं तत्र हेतुः बलवदिति बलत्वात् प्रमथि इत्यर्थः । क्वचित्स्थापयितुं पुरुषे प्रयतति तं व्याकुलीकृत्य अन्यत्र स्वयं सञ्चरतीत्यर्थः ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 ARJUNA SAID 33 This Yoga as (the vision of) equality (among the selves and between the selves and the Brahman), which has been taught by You, O Krsna (Madhusudana) -I do not see (the possibility of) its steady con- tinuance because of (the) fickleness (of the mind) 34 For the mind, O Krsna, is fickle, liable to agitation, powerful and (perverselu) stubborn I consider that is subjugation is very difficult like (that) of the wind That yoga which has been taught by You as the vision of equality everywhere among all the selves which till now have been (always) experienced as fundamentally different (as if in kind) by reason of the differences among men, gods etc, and also of the differences between the individual selves and the Lord, (a vision of equality) which arises from their similarity to one another on account of their being solely of the form of knowledge and of their similarity to the Lord on account of their freedom (in essence) from bondage to karma303-in regard to this yoga I do not see (the possibility of) steady continuance on account of the fickleness of the mind For, indeed, the mind which by itself is fickle even in regard to objects incessantly cherished (lit. practised) by it and which cannot be firmly established by a person in any one place, agitates that person violently and wanders away elsewhere stubbornly. In respect of this mind, which is by nature fickle even towards objects cherished by it, I consider that its subjugation with a view to establishing it in the self which is of a character totally opposite to it, is very difficult like (the subjugation) of a strong contrary wind with such things as fans. What 18 meant is that the means for the subjugation of the mind should be described
@@ -103,6 +108,11 @@ Regarding such a mind, which by nature is fickle even in matters practised, I re
 मनो-निग्रहोपाय-दुर्बलत्व-ज्ञापनाय वायोर् मन्दैर् निग्रहासम्भावनार्थं च **व्यजनादिनेवे**त्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तस्य अभ्यस्त विषयेषु चपलस्य मनसः निग्रहमनभ्यस्तविषये आत्मन्यवस्थापनं वायोरिव निग्रहमित्यनुषज्यते । प्रतिकूलवायोः निग्रहमिव दुष्करमहं मन्ये । दुष्करत्ववचनं न प्रतिक्षेपार्थम् । किन्तु उपाय सम्प्रश्नार्थमिति ज्ञापनाय मन्ये इत्युक्तिः ।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 " Mind which is fickle in matters of sense-objects incessantly practised, cannot be firmly fixed at one place; it agitates forcibly and flies away obstinately elsewhere.
@@ -123,6 +133,11 @@ The meaning is that the means for the restraint of the mind should be explained.
 <details><summary>वेङ्कटनाथः</summary>
 
 एवं दुष्करत्व-वचनं न प्रतिक्षेपार्थम्, किन्तूपाय-परिप्रश्नार्थम् इत्याह -- **मन** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+श्रीभगवानुवाचेति ।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

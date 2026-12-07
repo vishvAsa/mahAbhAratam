@@ -54,6 +54,11 @@ Because of such excellence of Yoga, through accumulation of merit collected in m
 **परां गतिम्** इति -- योग एव वा तत्-साध्यात्म-प्राप्त्यादिर् वोच्यते।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत इत्येतदुत्तरत्र स्थितमपकृष्यते । यत एवं योगमाहात्म्यं तत इत्यर्थः । संशुद्धकिल्बिषः पुराकृतैः सुकृतैः साधित पापः । अत एव अनेकजन्मसंसिद्धः अनेकैर्जन्मभिः सम्यग्योगयोग्योनिष्पन्नः प्रयत्नात् ल्यब् लोपे पञ्चमी । इन्द्रियनियमनप्रयत्नं प्राप्य यतमानः अधिकं यतमानः परां गतिं योगं योगसाध्यम् आत्मप्राप्तिं वा यात चलितोऽपि पुनर्याति इति बोधनाय तु शब्दः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पवत्तै योगप्रष्टऩ् पल जऩ्मङ्गळिल् योग योक्यऩाय् ऎल्लाम् पूर्त्ति सॆय्वाऩ्।
@@ -94,6 +99,11 @@ aspect of Despite having gone astray once, owing to the remarkable a Yoga, with 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now speaks of the superiority of the Yogin above all others because of his being devoted to the supreme goal of human existence.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवंविधं माहात्म्यं तपः प्रभृतिषु न कस्यापि अस्ति । अतः तपस्वीप्रभृतिभ्योऽपि कर्मयोगी सप्ताधिक इति योगं योगिनं च प्रशंसन् जीवात्मयोगोपदेशमुपसंहरति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

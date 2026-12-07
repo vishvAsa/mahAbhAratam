@@ -41,6 +41,11 @@ sentients. Here Paramatman is different and distinct from even the sentient Jiva
 **अपरा** अनुत्कृष्टा, अप्रधान-भूतेत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इयमष्टधा प्रोक्ता प्रकृतिः अपरा अनुत्कृष्टा अप्रधानभूतेत्यर्थः ।
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 5 This 18 (My) lower (prakrti) But know, O mighty-armed (Arjuna), that which is other than this (lower one), which is life-constitu- ting, and by which this universe 18 sustained, to be the higher prakyti belonging to Me.
@@ -67,6 +72,11 @@ But know My higher Prakrti which is different from this, i.e., whose nature is d
 "**इदं जगत्**" इति प्रमाण-सिद्ध-निर्देशासङ्कोचात् **कृत्स्नम्** इत्य् उक्तम्।  
 तत्र "**इदम्**" इति पराक्त्व-निर्देशेन सूचितम् अचेतनत्वम्।  
 इदं च धारणं जागरादिषु सङ्कल्पत इति प्रत्यक्षादि-सिद्धम्, अन्यदापि स्वरूपतो धारणम् इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इतस्तु अस्याः प्रकृतेः सकाशात् अस्यां - विसजातीयां तु शब्दोऽत्यन्तवैलक्षण्यद्योतनार्थः । तच्च भोग्य-भोक्तृत्वभावेन जीवभूतां जीवात्मिकां मे पराम् - उत्कृष्टां प्रकृतिं विद्धि यया प्रकृत्या इदं जगत्कृत्स्नम् अचेतनं जगद्धार्यते जागरे सङ्कल्पवशात् स्वापे स्वरूपतश्च धार्यत इत्यर्थः । इत्थं समष्टिरुक्ता ; अथ व्यष्टिसृष्टिमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

@@ -108,6 +108,11 @@ Human beings etc., (i.e., bodies) exist as entities; their previous stages are u
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भूतशब्दो देहपरः । भूतानि आत्मत्वेन त्वदभिमतानि शरीराणि अव्यक्तादीनि अनुपलभ्यमानपूर्वावस्थानि । व्यक्तमध्यानि - उपलब्धमनुष्यत्वादिमध्यावस्था । अव्यक्तनिधनान्येन - अनुपलब्धोत्तरावस्थानैव तत्रैवं स्वस्वभावेषु वर्तमानभूतेषु का परिदेवना किं निमित्ता परिदेवना । अयं भावः । अदर्शनादि हेयातः पुनश्चादर्शनं गतः । नासौ तव न तस्य त्वं वृथा किमनुशोचसीत्युक्तन्यायेन अवस्थात्रययोगिनो निशोच्यत्वम् । तथा हि स्वभावहान्या शोकः कार्यः । तत्र क स्वभावः ?
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऎत्तगैयदु? ऎऩ्ऱ मुऩ्बिऩ् निलैगळ् नल्लवैयल्ल, आबासमाऩवै मुडिविल्लै। मुऩ् निलै नल्लदागिल् तेहम् उण्डाऩदऱ्के सोगिक्क वेण्डुम्। मीण्डुम् वरुम् निलै नल्लदागिल् अऴिवदऱ्के सन्दोषिक्क वेण्डुम्।
@@ -174,6 +179,11 @@ These 'shareeras' (bodies) exist as 'dravyas' (entities) with nothing known abou
 <details><summary>आदिदेवानन्दः</summary>
 
 After thus saying that there is no cause for grief even according to the view which identifies the body with the self, Sri Krsna proceeds to say that it is hard to find one who can be said to have truly perceived the Atman or spoken about It or heard about It or gained a true conception of It by hearing. For the Atman, which is actually different from the body, is of a wonderful nature.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+परिणामिद्रव्यस्य किमव्यक्तपूर्वावस्था । तर्हि स्वभावहान्यामनुष्यत्वावस्थैव शोचनीया स्यात् । यदि व्यक्तमध्यावस्था । स्वभावः तर्हि पूर्वपरकालयोः अव्यक्तावस्थान स्यात् । यदि सा च औपाधिकी तर्हि तस्योपाधेः विगमे पुनर्मनुष्यात्वावस्थाया अयत्नसिद्धत्वेन न कथञ्चिदपि शोचनीयमिति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

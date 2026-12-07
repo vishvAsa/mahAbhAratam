@@ -83,6 +83,11 @@ Weapons, fire, water and air are incapable of cleaving, burning, wetting and dry
 तद्-अर्हत्वं शस्त्रादेः प्रतिषिध्यत इति दर्शयति—**न शक्नुवन्ति** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एनम् - आत्मानं, न छिन्दन्ति - छेत्तुं न शक्नुवन्ति पावको वह्निरेनमात्मानं न दहति । दग्धुं न शोचति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 शस्त्राग्न्यम्बुवायवः छेदनदहनक्लेदनशोषणानि आत्मानं प्रति कर्तुं◌ं कर्तुं◌ं कर्तुं◌ं न शक्नुवन्ति – Weapons, fire, water and air are incapable of cutting, burning, wetting and drying the Atman. The reason is
@@ -128,6 +133,11 @@ for, the nature of the self is to pervade all elements; It is present everywhere
 किन्त्व् अनुप्रवेश-विशेष-योग्यतेति **स्वभाव**-शब्दं प्रयुञ्जानस्य भावः।  
 व्यापित्वस्य पूर्वोक्तं हेतुत्व-प्रकारं प्रपञ्चयति—  
 **सर्वेभ्य** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आपः न क्लेदयन्त्येनं क्लेदयितुं नार्हन्ति । 'आपस्त्री भूम्नी' इत्युक्तेः बहुवचनम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -178,6 +188,11 @@ Therefore the self is eternal. It is stable, immovable and primeval. The meaning
 
 **पुरातन** इति।  
 अत्र **नित्य**-शब्देन अनन्तत्वस्य उक्तत्वात् **सनातन**-शब्दो ऽनादित्व-परतया सङ्कोचनीय इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+मारुतः - वायुर्न शोषयति शोषयितुं नार्हति कुत इत्याशङ्क्य चोदयति ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

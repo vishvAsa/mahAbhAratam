@@ -17,6 +17,11 @@ title = "05 सत्त्वं रजस्तम"
 एवं समष्टि-व्यष्टि-विषय-श्लोक-द्वयोक्त-प्रकारेणेत्य् अर्थः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अतः तदुपपत्तिः इति अभिप्रेत्य आह
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 उलगिल् अन्दन्द पिदावुक्कु उडलै उण्डु पण्णवुम् तॆरियादु। तक्कवाऱु जीवऩैच् चेर्क्कवुम् तॆरियादु। जीवऩैयुम् अऱियाऩ्; इप्पोदु इव्वाऱु पिऱवि युण्डॆऩ्बदैयुम अऱियाऩ्। अवऩुक्कुप् पिदा ऎऩ्ऱु पॆयर् मट्टुम्। उण्मैयाऩ पिदा नाऩे। इव्वाऱु उऱ्पत्तियैक् कूऱि, इदिल् कुणङ्गळ् सॆय्युमदै ऎडुत्तुरैक्किऱार्-
@@ -58,6 +63,11 @@ The three Gunas of Prakrti - Sattva, Rajas and Tamas - are inherent in the essen
 
 इत्यादि-शङ्करोक्तं निरस्तम्।  
 गुण-शब्द-प्रसिद्धिस् तन्-मते विरुद्धेति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सत्त्वम् इति । सत्त्वरजस्तम इति व्यपदिष्टाः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -212,6 +222,11 @@ They bind the self, which is conjoined with bodies such as those of divinities, 
 इति भावः। यथा त्वद्-भुज-बलेन परेषां बन्ध इति वा।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रकृतिसम्भवाः - प्रकृतिस्वरूपानुबन्धिनो गुणाः असाधारणधर्मविशेषाः देहे अव्ययं - गुणसम्बन्धकृतज्ञानसङ्कोचकृत व्ययरहितं; देहिनम् - आत्मानं निबध्नन्ति । अत्र गुणसम्बन्धानर्हस्य कथं देहे निबन्धनम् इत्याशङ्कपनुत्तये देहिनम् इत्युक्तिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 महदादिविशेषान्तैः आरब्ध-देवमनुष्यादि देहसंबन्धिनम् – One who is associated with bodies such as that of deva, m deva, manush and others which are formed starting with mahat and till the anush and others which are formed starting with mahat and till the five elements, (mahat-ahankaara-pancha tanmaatras-pancha bhutas, indriyas, indriyas, indriyas)
@@ -253,6 +268,11 @@ The three gunas, Sattva, Rajas and Tamas which are Prakriti's characteristics ca
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna proceeds to speak of the nature of Sattva, Rajas and Tamas and their modes of binding (the self):
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आमोक्षसाधनादविभिन्नदेह सम्बन्धोपाधि सत्वादुपपदमेव बन्धनमिति द्योत्यते न अयं गुणसम्बन्धो बाहुबलेन इत्युक्तं शक्यत इति बोधनाय महाबाहो - इत्युक्तम् ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

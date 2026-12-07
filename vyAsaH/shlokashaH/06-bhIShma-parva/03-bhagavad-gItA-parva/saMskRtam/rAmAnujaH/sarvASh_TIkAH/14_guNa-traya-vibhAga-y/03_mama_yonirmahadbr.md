@@ -35,6 +35,11 @@ In that great brahman forming my womb, I lay the germ. The non-conscient Prakrti
 [[अत्न|अत्र]] पाठे मुखान्तरेण पञ्चम्य्-अन्तत्वान् न दोषः ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+मम इति । योनिः - जगतः कृत्स्नस्य उपादानं महत् महाभूतानां कारणादहङ्कारात् तत्कारणान्महतत्त्वादपि तत्कारणतया महत् ब्रह्म प्रकृतिः । यद्वस्तु तस्मिन् गर्भं सकलप्राणिबीजभूततया चित्समष्टिरूपं गर्भं दधामि ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ प्राकृतानां गुणानां बन्धहेतुताप्रकारं वक्तुं सर्वस्य भूतजातस्य प्रकृतिपुरुषसंसर्गजत्वम् 'यावत्संजायते किञ्चित्' (13
@@ -163,6 +168,11 @@ I lay the germ, constituting the mass of conscious beings, in that great brahman
 तथा-विध-संयोग-करणस्य कर्म-वश्यानां पुंसां कर्मानुरूप-भोग-प्रदानं प्रयोजनम् इत्य् उक्तं भवति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भोगक्षेत्ररूपया चेतनया प्रकृत्या भोक्तृवर्गभूतां चेतनप्रकृति संयोजयामि इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कृत्स्नस्य जगतो योनिभूतं मम महद् ब्रह्मब्र ह्म यत् – The mahat prakruti which is of the form of the womb for the entire world and which is my sharira,
@@ -224,6 +234,11 @@ From that conjunction between the two Prakrtis, brought about by My will is brou
 इत्यादिषु चतुर्मुख-सङ्कल्पम् अन्तरेणैव स्थावरादि-सृष्टि-वचनाद् धिरण्यगर्भवत् तत्-सृष्टानाम् अपि स्तम्ब-पर्यन्तानां परमात्म-सृज्यत्वं स्पष्टम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततः संयोजकमत्सङ्कल्पकृतात्प्रकृतिपुरुषसंयोगात् सर्वभूतानां ब्रह्मादिस्तम्बपर्यन्तानां भूतानां सम्भवो भवति । आत्मबुद्धिपूर्वकस्सर्गः प्रादुर्भूतस्त मय इति चतुर्मुखसङ्कल्पमन्तरेणैव स्थावरादिसृष्टिवचनात् हिरण्यगर्भस्य तत्सृष्टानां स्तम्बपर्यन्तानामपि परमात्मसङ्कल्पजन्यत्वं बोध्यम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥ अपरेयम्' (7 ' (7-4,5) इति निर्दिष्टा अचेतना प्रकृतिः – The inert prakruti which was addressed as ‘My prakruti is of eightfold as earth, waters, fire, air, ether, mind, intellect and ahankaara. That is my a waters, fire, air, ether, mind, intellect and ahankaara. That is my aparaaprakruti (lower prakruti)’ paraaprakruti (lower prakruti)’
@@ -280,6 +295,11 @@ From the combination of two Prakritis viz sentient and non-sentient or higher an
 <details><summary>आदिदेवानन्दः</summary>
 
 He continues to say: 'I Myself bring about the conjunction of the conscient and unconscient Prakrtis in the manifested state of effect'.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं प्राकृतनैमित्तिकसृष्ट्यो स्वाधीनत्वमुक्त्वा नित्यसृष्टेरपि स्वाधीनत्वमाह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

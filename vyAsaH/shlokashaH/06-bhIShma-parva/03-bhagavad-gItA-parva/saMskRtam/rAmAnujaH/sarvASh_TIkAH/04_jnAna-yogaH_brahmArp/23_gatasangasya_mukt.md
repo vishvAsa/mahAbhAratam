@@ -80,6 +80,11 @@ Of a person whose attachment to all objects is gone because of his mind being es
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ज्ञानावस्थित चेतसः - ज्ञाने - आत्मज्ञाने अवस्थितं - पूर्वोक्तैः बुद्धिपूर्वसङ्ग त्यागादिभिः सुदृढं स्थितं चेतो मनो यस्य तस्य इदानीम् अनियन्तव्य मन इत्यर्थः । अत एव गत सङ्गस्य निरतिशय भोग्यतानुसन्धानास्त्वयमेव सवासनं निर्गतसङ्गस्य । अत एव मुक्तस्य सर्वपरिग्रहैः निर्मुक्तस्य अनेन सर्वपरिग्रहा न त्याज्याः । किन्तु तैरेव अयं मुक्त इति भावः । यज्ञाय - यथावस्थित कर्मयोग निष्पत्तये आचरतः - जितसमस्तजेतव्यतया निष्प्रत्यूहं प्रवर्तमानस्य समग्रं - निःशेषं कर्म । बन्धहेतुभूतं प्राचीनम् आत्मसाक्षात्कार विरोधि पुण्यापुण्यरूपं प्रविलीयते - क्षीयते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आत्मविषयज्ञानावस्थितमनस्त्वेन – Due to giving up attachment etc consciously, such a person’s mind will be firmly established in the contemplation of the knowledge of the Self. So now there will be no need to control it any more.
@@ -122,6 +127,11 @@ Since the mind is established in the knowledge of the self, other than which he 
 <details><summary>आदिदेवानन्दः</summary>
 
 So far the nature of Karma as having the form of knowledge has been described as emerging from constant contemplation on the nature of the self as different from Prakrti. And now Sri Krsna says that all actions together with their ancillaries, have the form of knowledge because of constant contemplation by the aspirant on the Supreme Person who is the Supreme Brahman, as being his soul.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं प्रकृतिवियुक्तात्मस्वरूपानुसन्धानयुक्ततया कर्मणो ज्ञानाकारत्वमुक्तम् ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

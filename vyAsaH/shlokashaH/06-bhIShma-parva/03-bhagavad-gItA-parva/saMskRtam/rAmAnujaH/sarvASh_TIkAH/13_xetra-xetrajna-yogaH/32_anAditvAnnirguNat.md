@@ -41,6 +41,11 @@ This 'supreme self' (Atman) has been defined as having a nature different from t
 ज्ञान-सङ्कोच-रूप-व्ययस्य देहादि-प्रेरण-रूप-कर्तृत्वस्य च प्रत्यक्षादि-सिद्धत्वात् कथम् अव्ययत्वादिर् इत्य् अत्राह -- **स्वभावेन निरूपित** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनादित्वादिति । अयं परमात्मा देहान्निष्कृष्टस्वभावेन निरूपितः शरीरस्थोऽपि अनादित्वात् उत्पत्तिरहितत्वात् अव्ययः - नाशरहितः निर्गुणत्वात्सत्वादिगुणशून्यत्वात् न करोति न लिप्यते ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 केडाऩ तोषङ्गळैप् पॆऱुवदुमिल्लै।
@@ -140,6 +145,11 @@ Aatman, the Supreme Self, which is different from the body but existing in the b
 <details><summary>आदिदेवानन्दः</summary>
 
 Granted that the self being without Gunas, does not act; but how is it possible that the Atman is not tainted by Its constant association with the alities of the body; To this, Sri Krsna replies:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तच्छरीरसंसर्गमात्रेण लेपभाक् न भवति इत्यर्थः । ननु गुणानाम् अभावान्न करोति इत्युपपद्यते न लिप्यत इति ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

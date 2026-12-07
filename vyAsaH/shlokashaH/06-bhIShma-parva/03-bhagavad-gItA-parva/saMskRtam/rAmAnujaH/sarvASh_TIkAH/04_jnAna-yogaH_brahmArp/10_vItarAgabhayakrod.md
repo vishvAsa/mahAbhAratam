@@ -87,6 +87,11 @@ Gist: Many persons being devoid of desire, fear or anger and having their mind f
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ज्ञान तपसा ज्ञानमिह पूर्वप्रस्तुतमवताररहस्य ज्ञानं तदेव तपश्शरीरशुद्धि हेतुत्वात्, तेन पूता - विध्वस्तसमस्तपापाः बहवो मामुपाश्रिताः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 मुऩ्ऩे अवदार रहस्य सिन्दऩै सॆय्गिऩ्ऱार्क्कु पक्तियिलोप्र पत्तियिलो नोक्कु प्रबलमागुम्।
@@ -155,6 +160,11 @@ The Sruti says to the same effect: 'The wise know well the manner in which He is
 **धीमताम् अग्रेसरा एव** इति पाठे तु विशेष-विधेः शेष-निषेधः फलित इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यथोक्त प्रकारेण पुष्कलमद्ध्यान निष्ठाः । अत एव वीतरागभयक्रोधाः - रागाविषयान्तररागः । तदभावे च तन्मूलः क्रोधः, तल्लाभालाभव्यतिरिक्तेष्टानिष्टनिवृत्तिविरहेणेनैव किञ्चिदपि भयमिति मन्मया ज्ञानविषयीभूतेन मया प्रचुराः तादात्म्यविकारयोः अनुपपत्या प्राचुर्यार्थ एवायं मयट् मद्भावं - ममस्वभावं अपहतपाप्मत्वादिकं आगताः - प्राप्ताः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा च श्रुतिः, ‘तस्य धीराः परिजानन्ति योनिम्’ (पु.सू.) इति । धीराः - धीमताम् अग्रेसराः एवं तस्य जन्मप्रकारं जानन्तीत्यर्थः - This shows that there is also shruti pramana for acquiring avatara rahasya jnana. The word धीर means having constant steadfast knowledge till the attainment of Bhagavan. The उपसर्ग परि in परिजानन्ति means they know as it is यथावस्थित – and that is commented as तस्य जन्मप्रकारं जानन्ति. मन्मयाः - In Madhva bhashya this is very nicely said - मां विना न किञ्चित् पश्यन्ति. मामुपाश्रिताः - incidentally Brahmanandagiri, an advaitic commentator explains this as ‘अखिललोकानुग्रहार्थम् अवाप्तलीलामानुष्यम् आश्रितजनसुलब्भम् अतिलीलकारुण्यम् उपाश्रिताः एकान्तप्रेमलक्षणभक्त्याचरणमुपागताः ततो मन्मयाः मदेकतानाः मां विना क्षणमात्रमपि प्राणधारणमलभमानाः तत एव वीतरागभयक्रोधाः’.They are not interested in even the status of चतुर्मुखब्रह्म etc.
@@ -184,6 +194,11 @@ Many may have changed in this way having been purified by the tapas (austerity) 
 <details><summary>आदिदेवानन्दः</summary>
 
 It is not that I protect only those who resort to Me in incarnations in the shapes of gods, men etc.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवं साधुपरित्राणाध्यर्थ स्वेच्छापूर्वकावतारवर्णनमुखेन उपासनोपयोगि सौलभ्यं दर्शितम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

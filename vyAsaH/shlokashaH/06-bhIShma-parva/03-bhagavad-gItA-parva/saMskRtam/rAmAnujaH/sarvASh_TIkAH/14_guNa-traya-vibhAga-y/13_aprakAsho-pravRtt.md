@@ -20,6 +20,11 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 प्राग्-उक्त-निद्रादि-रूप इहायम् अभिप्रेतः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अप्रकाश इति । अप्रकाशः - ज्ञानानुदयः पूर्वोक्तनिद्रा इति यावत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अप्रकाशः True knowledge not arising अप्रवृत्तिश्च keeping quiet प्रमादः not knowing the damage done by not performing what ought to be done or performing prohibited acts मोह एव च and wrong knowledge or delusion एतानि all these कुरुनन्दन Hey Arjuna, तमसिविवृद्धे जायन्ते happen when the quality of tamas has become high suppressing satva and rajas.
@@ -52,6 +57,11 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 **अप्रवृत्तिश् च** प्राग्-उक्तम् आलस्यम् इत्याह -- **स्तब्धतेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अप्रवृत्तिस्तब्धता प्रागुक्तमूलत्वमित्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अप्रवृत्तिः च - स्तब्धता – Not engaging in any action or keeping quiet due to laziness basically. basically.
@@ -73,6 +83,11 @@ title = "13 अप्रकाशोऽप्रवृत्तिश्च"
 <details><summary>वेङ्कटनाथः</summary>
 
 मोह-प्रमादाव् अपि हि ताव् एव।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रमादः - अकृत्यप्रवृत्तिफलम् अनवधानं मोहो विपरीतज्ञानम् । तमसि विवृद्धे एतानि जायन्ते । एतैर्जातैः तमोविवृद्धम् इति विद्यादित्यर्थः । अथान्त्यकाले रजस्तमस्समुद्भवहेतूनाम् आदावेव परिहरणार्थम् अन्तकालप्रवृद्धानां गुणानां पृथक्फलमाह -
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

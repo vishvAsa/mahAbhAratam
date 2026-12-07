@@ -106,6 +106,11 @@ You are the Primal God, the Ancient Person. You are the supreme resting place of
 प्रपितामहा ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आदिदेवः पुराणपुरुषः अस्य विश्वस्य परं निधानम् - आधारश्च त्वं वेत्तासि ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः त्वम् आदिदेवः पुरुषः पुराणः, त्वम् अस्य विश्वस्य परं निधानम् - निधीयते त्वयि विश्वम् इति त्वम् अस्य विश्वस्य परं निधानम्; - For that reason you are the आदिदेव, पुरुष and पुराण. You are. You are परं निधानम् – means because the entire world is resting in you, you are the supreme support of this world.
@@ -181,6 +186,11 @@ You alone are all the knowers and all that must be known. You alone, abiding thu
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वोऽपि वेत्ता त्वमेवासि वेद्यं च सर्वं त्वमेवासि परं सर्वोत्कृष्टं धाम - स्थानं च त्वमेव कुत इत्यत्राह त्वया ततं स्रवमप्यन्तर्यामितया व्याप्तं ततश्च सर्वस्यापि मच्छरीरत्वात् त्वमेव इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 जगति सर्वो वेदिता वेद्यं च सर्वं त्वम् एव; - In this world all the knowers and everything to be known is YOU only.
@@ -225,6 +235,11 @@ By You, O infinite of form, is the universe pervaded. By You the universe, compo
 <details><summary>वेङ्कटनाथः</summary>
 
 सामान्यतो विशेषतश् च प्रवृत्तयोः पूर्वोत्तर-सामानाधिकरण्योर् मध्य-स्थेन "**त्वया ततम्**" इत्यादिना शरीरात्म-भाव एव निबन्धनम् इति स्पष्टम् उच्यत इत्य् अभिप्रायेणाह -- **त्वयात्मत्वेने**ति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत एव अनन्तरूपेति सम्बोधनम् - अनन्तरूपत्वादेव वाय्वादिशब्दवाच्यस्त्वमेव इत्याह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

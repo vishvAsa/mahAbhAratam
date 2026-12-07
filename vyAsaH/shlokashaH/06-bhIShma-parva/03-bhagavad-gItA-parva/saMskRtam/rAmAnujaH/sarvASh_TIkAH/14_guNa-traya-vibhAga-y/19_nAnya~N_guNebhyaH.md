@@ -63,6 +63,11 @@ The seer has in the first place to totally subdue his Rajas and Tamas and stay i
 पुरुष-धर्म-भूत-प्रयत्नाश्रयत्व-लक्षण-कर्तृत्व-व्युदासायाह -- **स्वानुगुण-प्रवृत्तिषु कर्तार** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नान्यम् इति । द्रष्टा सात्त्विकाहारादिभिः फलाभिसन्धिरहितानुष्ठितकर्मभिश्च विवृद्धसत्त्वतयाऽनुद्रष्टा यः पुरुषः गुणेभ्योऽन्यं कर्तारं नानुपश्यति । स्वानुगुणप्रवृत्तिषु गुणा एव कर्तारो नात्मेति पश्यति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ऊर्ध्वं गच्छन्ति सत्वस्थाः - By this moksha has been told as the fruit for one who is established in satva. Now for one who has transcended the three qualities, अपवर्ग is going to be told. How can this be told – are they not contradicting as one is being in satva while the other is going beyond gunas - is the doubt which is answered here. It was told earlier that by consuming satvik food items satva guna increases. So with increased satva, one would go beyond the three qualities which are related to samsara and attain moksha is quite reasonable only is the bhaava. Such a one would increase his satva guna and through that he transcends the three qualities.
@@ -113,6 +118,11 @@ Further he perceives what is 'other than the Gunas,' i.e., perceives the Gunas w
 गुणानां परस्परम् इवान्यत्वे ऽपि कर्तृत्वम् अविरुद्धम् इत्य् अत्र प्रस्तुताकार-विरहो ऽन्य-शब्दाभिप्रेत इत्य् आह -- **अकर्तारम्** इति।  
 गुणाश्रय-प्रवृत्तीनाम् अनाश्रय-भूतं स्वतश् च तन्-मूल-प्रवृत्त्य्-अनर्हम् इत्य् अर्थः।  
 स्वरूपैक्य-भ्रम-व्युदासायानन्तर-ग्रन्थ इत्य् अभिप्रायेण मद्-भाव-शब्दार्थम् आह -- **मम यो भाव** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+गुणेभ्यः - कर्तृभ्यो गुणेभ्यः परमतिरिक्तमात्मानं च । वेत्ति स मद्भावं मम यो भावः तमधिगच्छति ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -184,6 +194,11 @@ The purport is this: The self, pure in nature by Itself, gains agency through va
 
 [[विशश्लोकावतरणभाष्यगतं|विंश-श्लोकावतरण-भाष्य-गतं]] "स भगवद्-भावः कीदृशः" इत्य् अंशं [[विण्वन्|विवृण्वन्न्]] अवतरण-भाष्यं प्रवर्तयति — [[अवेत्यादिना|अत्रेत्यादिना]] ।  
 [[अत्यारभ्य अनुयादितीत्येतत्|अत्रारभ्य "अनुयाती"त्य् एतत्]] पूर्व-श्लोक-स्थतया मुद्रणं सर्वत्र [[हृदयते|दृश्यते]] ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अयम्भावः । स्वतश्शुद्धस्यात्मनो विविधकर्मकर्तृत्वं पूर्वपूर्वकर्ममूलगुणसङ्गनिमित्तं स्वयं तु आत्मानमवच्छिन्नज्ञानाकारोऽकर्तेत्यात्मानं यो वेत्ति - स मद्भावमधिगच्छति इति मद्भावम् इत्युक्तमेव विशदयति ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

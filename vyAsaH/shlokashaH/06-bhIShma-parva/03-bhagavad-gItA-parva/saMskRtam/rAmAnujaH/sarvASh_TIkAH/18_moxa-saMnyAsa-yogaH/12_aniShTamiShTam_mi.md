@@ -31,6 +31,11 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 [[शक्यमरविन्द्रसुरभिरितियत्|शक्यम् अरविन्द-सुरभिर् इतिवत्]] ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततश्च मोक्षविरोधिफलत्वेन मुमुक्षूणां कर्मस्वरूपत्याग एव उचित इत्यत आह
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 केळ्वि - कर्मावैच् चॆय्वदु कर्माविऩ् पलऩैविडुवदु ऎऩ इरण्डुम् सेरा। वयलिल् विदै विदैत्ताल् मुळैक्कामलिरुक्कुमो। आहारम् उण्डाल् वयिऱु निऱैयामलिरुक्कुमो। अदुबोल् कर्मा वैच् चॆय्दाल् अदऩ् पलऩ् वन्दे तीरुम्। आऩाल् काम्य कर्मावुक्कु ताऩे पलऩ्, नित्य नैमित्तिगङ्ळुक्कुप् पलऩ् एदु ऎऩ्गिऱीरो, अदु सरियल्ल ; अवऱ्ऱिऱ्कुम् पलऩ् उण्डु। विष्णु पुराणादिगळिल् अन्दन्द वर्णाच्रम तर्मत्तै ऒऴुङ्गाग नडत्तुगिऱवऩुक्कु मेलुल किल् नाळ्मुगऩ्लोगम् तक्षादिप्राजाबदिगळिऩ् लोगम् ऎऩ्ऱ वाऱाग लोगप्राप्ति उण्डॆऩ्ऩप्पट्टदे आगैयाल् मोक्षम् विरुम्बि वेऱु पलऩ् वेण्डादवर् कर्मावै विडुवदे तगुम् ऎऩ्ऱवाऱु.. इदऱ्कु विडैयाग मेले अरुळिच्चॆय्गिऱार्-
@@ -96,6 +101,11 @@ The 'undesirable result' is Naraka etc., 'the desirable' is heaven etc., 'the mi
 अन्यथा तस्मिन्न् एव शरीरे त्यागिनाम् अपि त्रिविधस्यापि फलस्यारम्भानुमति-प्रसङ्गात्  
 "**न तु सन्न्यासिनां क्वचित्**" इति व्यतिरेकोक्त्या तस्यापि बाधाच् चेत्य् अभिप्रायेणाऽऽह -- **कर्मानुष्ठानोत्तर-कालम्** इति।  
 अत्राप्य् अनिष्ट-फलानन्वयः पूर्वोक्त-रीत्या प्रामादिक-कर्म-विषयो मन्तव्यः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनिष्टं नरकादिफलम् इष्टं स्वर्गादि फलं मिश्रं च इष्टानिष्टसम्भिन्नं पुत्रपश्वन्नादिफलं च इति । त्रिविधं कर्मणः फलं कर्मजन्यं फलम् । अत्यागिनां त्यागिनः फलसङ्गकर्तृत्वत्यागिनो भगवदाराधनात्मकतया कर्मानुष्ठायिनः तद्भिन्नानाम् अमुमुक्षूणामित्यर्थः । प्रेत्य भवति । देहोत्तरकालं भवति । प्रेत्य इत्युपलक्षणं कारीर्यादीनां तस्मिन्नेव देहाभावात् । न तु सन्यासिनां क्वचित् कर्तृत्वममताफलत्यागिनां तु क्वचिदपि मोक्षविरोधिफलं न जायत इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -257,6 +267,11 @@ Such giving up agency etc., are relevant only with regard to acts that are actua
 उपक्रमते, निगमन-च्छाययेति पद-द्वयेन "तद् एवम्" इति वाक्यस्य [[उत्तरभाप्यारम्भरूपत्वं|उत्तर-भाष्यारम्भ-रूपत्वं]] [[पूर्वमाप्यनिगमनत्वञ्च|पूर्व-भाष्य-निगमनत्वं च]] युक्तम् इति [[वाप्यते|ज्ञाप्यते]] ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं क्रियमाणेषु कर्मसु उक्तः त्रिविधस्त्याग एव शास्त्रसिद्धः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 कळ्ळैक् कुडिप्पदॆऩ्बदु अन्द समयत् तिल् उण्डाम् ऒरुविद उणर्च्चियिल् विरुप्पत्तिऩाला, पगवाऩिऩ् उवप्पुक्कागवा, वेण्डामॆऩ्ऱु अवऩ् सॊऩ्ऩदै अवऩदु उवप्पुक्कागच् चॆय्यवागुमो?
@@ -291,6 +306,11 @@ Giving up sense of agency (karthruthva)etc., in the acts actually performed is s
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna now explains the manner of realising that one is non-agent, by attributing all agency to God, who is the Supreme Person and the Inner Ruler, By cultivating this attitude, an aspirant can attain the renunciation of possessiveness with regard to actions and also their fruits. For it is the Supreme Person who performs all actions through the individual selves who belong to Him. The organs, bodies and Pranas of embodied beings are His. They exist for the sake of His own sport as the only purpose. Therefore, even the appeasement of hunger etc., and such other acts which affect the life of the individual souls and their works constitute only the means for accomplishing that purpose, namely, the sport of the Highest Purusa Himself. The purport of the argument is this: The analogy of seeds producing the tree and its fruits is not applicable to the actions of release-seekers. Their actions may look like those of fruit-seekers externally. But as mentally they do not entertain any such purpose, the conseence of their actions can be ite different. The purpose served by their actions is only affording sport for the Supreme Being.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स एव सन्यास इत्युक्तम् । अथ त्रिविधेषु त्यागेषु कर्तृत्वत्यागप्रकारं वदन् भगवति कर्तृत्वानुसन्धानेन आत्मनि कर्तृत्वत्यागप्रकारमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

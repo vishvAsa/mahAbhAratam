@@ -54,6 +54,11 @@ If one swerves from the right path at an advanced stage of Yoga, he will be born
 पूर्व-श्लोकस्थ-गेह-शब्द-तुल्यार्थत्वाद् अत्रापि कुल-शब्दो गृह-वाची।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+व्यवस्थित विकल्पकार्थोऽयम् । अथवा शब्दः परिपक्कयोगः । ततश्चलितश्चेत् इति शेषः । धीमताम् उपदेष्टृत्वयोग्यज्ञानसाम्पन्नानां योगिनां योगं कुर्वतामेव महति कुले अभिजायत इत्यनुषङ्गः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् एतद् उभयविधं योगयोग्यानां योगिनां च कुले जन्म, लोके प्राकृतानां दुर्लभतरम्, - This aspect of being born in the house of these two types of great people namely f great people namely योगयोग्यs and योगिs s – that is those who can teach yoga and those who are themselves practicing Yoga is very very difficult for oranidary people of this world.
@@ -115,6 +120,11 @@ Thus, these two types of birth - one in the family of those who are fit to pract
 [[विपनेति|विपन्नेति]] ।  
 आह चोदयनो न्याय-कुसुमाञ्जलौ, "कर्मणां विषम-विपाक-[[समयतपा|नियमतया]]" इति ।
 
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यत् ईदृशं जन्म - योगमाहात्म्याल्लब्धं पूर्वोक्तम् उभयविधं जन्म लोके - प्राकृतजने, योगाप्रवृत्तजने दुर्लभतरम् अतीव दुर्लभमित्यर्थः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

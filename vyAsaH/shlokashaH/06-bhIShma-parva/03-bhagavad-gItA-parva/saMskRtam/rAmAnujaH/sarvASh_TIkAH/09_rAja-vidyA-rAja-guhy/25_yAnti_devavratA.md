@@ -96,6 +96,11 @@ Here the word 'vratha' connotes 'sankalpa' or will or motive.
 Those who intend to worship gods, like Indra and others with the resolution, 'Let us worship Indra and other gods by ceremonies like the new moon and full moon sacrifices' - such worshippers go to Indra and other gods.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+व्रतशब्दोऽत्र सङ्कल्पवाची देवेषु व्रतं सङ्कल्पो येषान्ते देवव्रताः ते देवान् यान्ति । ये दर्शपूर्णमासादिभिः कर्मभिः इन्द्रादिदेवान्यजामहे इति सङ्कल्प्यानुतिष्ठन्ति । ते देवान् यान्ति तैः सह परिमितभोगान् भुक्त्वा तन्नाशकाले स्वयमपि नष्टा भवन्ति इत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 येच - यारादरॆ, पितृयज्ञादिगळिन्द, पितॄन् यजामहे - विनष्टाभवन्ति पितृगळन्नु आराधिसुवॆवु, इति पितृयजनसङ्कल्पास् - ऎन्दु पितृगळन्नाराधिसुव सल्पवुळ्ळ वरो, ते पिर्तृ यान्ति - अवरु पितृगळन्नु हॊन्दुवरु; येच – यारादरॆ, राजसतामसराद यक्षरु, राक्षसरु, पिशाचरे मॊदलाद भूतग ळन्नु, यजामहे - आराधिसुवॆवु, इति भूतयजनसङ्कल्पास् - ऎम्बुदागि भूतगळन्नु आराधिसुव सल्पवन्नुळ्ळवरो, ते भूतानि यान्ति - अवरु भूत गळन्नु सेरुवरु.
@@ -138,6 +143,11 @@ Those who intend worshipping manes, resolving 'Let us worship the manes through 
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भूतेज्याः - इज्या यजनं भूतोद्देश्या इज्या येषां ते तथोक्ताः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 सङ्गल्प्पम् सॆय्दु आरायक्षराक्षसबिसासादिगळैक् तिप्पवर् यारैक् कुऱित्तु आरादऩम् सॆय्गिऩ्ऱऩरो, अवर्गळैप् पॆऱ्ऱु अवर्गळ् अळिक्कुम् पलऩैये पॆऱुवारागैयाल्, ऎऩ्ऩैप् पॆऱ्ऱुप् पलऩ् कॊळ्वदुम् ऎऩ्ऩैक् कुऱित्तु आरादऩम् सॆय्द पोदेयाम्.(Cris ऎऩ्गिऱ अबिसप्तम् मुऩ् सॊऩ्ऩवर्गळोडु इवर्गळुक्कु ऒत्तुमैयैक् काट्टुम्, आरादिक्कप्पट्टवरिडम् पलऩ् पॆऱल् ऎऩ्बदु ऎल्लोरुक्कुम् ऒक्कुम्।
@@ -168,6 +178,11 @@ But those who, with the same rites of worship, worship Me with the intention, 'L
 न तु ज्योतिष्टोमादि-वाक्यवत् फलार्थोपाय-विधानं क्रियत इति ज्ञापनाय यत्-तच्-छब्द-विन्यासेन व्याख्यातम्।  
 देवेषु व्रतं येषां ते **देवव्रताः**,  
 भूतान् उद्दिश्येज्या येषां ते **भूतेज्याः**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अन्यत्पूर्ववत् भूतशब्दश्च न प्राणिमात्रपरः । किन्तु राजसतामसयाज्य यक्षः निशाचर परः मद्याजिनः मद्यजनशीलाः अपिर्विसोधे तैरेव कर्मभिः मां यान्ति । अहन्तु निरतिशयानन्दरूपो क्षयः अतो मां प्राप्तानां न पुनरावृत्तिः इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -240,6 +255,11 @@ But My worshippers attain Me, who has no beginning or end, who is omniscient, wh
 एतेनान्य-वैतृष्ण्य-हेतुतया स्वेच्छोपाधिक-पुनरावृत्ति-व्युदासः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थं समानेप्यायासे प्राप्तिवैषम्यमुक्तम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मद्याजिनः तु माम् अनादिनिधनं सर्वज्ञं सत्यसंकल्पं अनवधिकातिशयासंख्येयकल्याण-गुणगणमहोदधिम् अनवधिकातिशयानन्दं प्राप्य न पुनः निवर्तन्ते इत्यर्थः – While those who worship ME, they attain ME who is without beginning or end, omniscient, of True Willing, who is a great ocean of innumerable groups of unsurpassed auspicious qualities and having attained ME, they never return back to Samsara.
@@ -279,6 +299,11 @@ But those who devoutly worship Me abide in Me and I too abide in them. return to
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna continues to say, 'There is also another distinguishing characteristic of My worshippers.'
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ उपायवैषम्यमाह -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

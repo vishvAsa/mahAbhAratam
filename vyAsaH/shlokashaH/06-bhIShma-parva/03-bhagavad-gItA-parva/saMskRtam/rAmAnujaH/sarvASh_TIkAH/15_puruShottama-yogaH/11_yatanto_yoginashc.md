@@ -73,6 +73,11 @@ The 'striving Yogins' i.e., those striving in the path of Karma Yoga etc., after
 [[शरणचरणाभावप्रयुक्तो|शरण-वरणाभाव-प्रयुक्तो]] वरणाभाव इति वा [[पाठ:|पाठः]]?
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मनि शरीरे अवस्थितमेनम् आत्मानं यतन्तः - मत्प्रपत्तिपूर्वकं कर्मयोगादिषु यतमानाः योगिनः निर्मलान्तःकरणनिष्पादितयोगाः पश्यन्ति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 त ऎऩ् मुऩ् रऩ् ऎऩ्ऱु कीऴ्क् कूऱिय प्रबत्तियै मुक्यमागक् कॊण्डु मुयऩ्ऱाल् योगिगळागि उडलिऩुळ् मऱैन्द आत्मावैत् तऩिये काणलाम्।
@@ -114,6 +119,11 @@ But those of 'unrefined minds,' namely those who do not practise Prapatti to Me,
 विद्यमानस्यापि चेतसः प्रकृतोपयोगाभावाद् असत्-कल्पत्वम् अचेतश्-शब्देन विवक्षितम् इत्याह -- **आत्मावलोकन-समर्थ-चेतो-रहिता** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तद्विविक्ताकारं स्वरूपेणावस्थितमेव पश्यन्ति । यतन्तोऽपि यतमाना अपि अकृतात्मानः असंस्कृतमनसः मत्प्रपत्तिविरहेण मनस्संस्कारशून्या इत्यर्थः । अत एव अचेतसः - प्रकृतोपयोगाभावात् असत्कल्पचेतसः । नैनं पश्यन्ति आत्मानं यथावस्थितं न पश्यन्ति इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यतमाना अपि – Though engaging in karmayoga and others,
@@ -148,6 +158,11 @@ Through effect of 'sharanagathi' (self-surrender) prior to which they have been 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, it has been said that the self, whether released or not, is a manifestation of the glory (Vibhuti) of the Lord, Its light of knowledge illuminates even the luminaries such as the sun, moon and fire which help the senses to see by removing the darkness that prevents the contact of the senses with their objects as described (in the verses): 'That supreme light … is Mine' (15.6) and 'An everlasting part of Myself having become the (bound) self in the world of life' (15.7). Now, He declares that even the lights of the sun and other luminaries, which form particular developments of Prakrti, are Vibhutis of the Lord:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्थमात्मज्योतिषो विभूतित्वमभिधाय तत्प्रकाशनासमतया व्यवच्छेद्यत्वेन प्रसक्तानां प्रकृतज्योतिषामपि विभूतित्वमाह -
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

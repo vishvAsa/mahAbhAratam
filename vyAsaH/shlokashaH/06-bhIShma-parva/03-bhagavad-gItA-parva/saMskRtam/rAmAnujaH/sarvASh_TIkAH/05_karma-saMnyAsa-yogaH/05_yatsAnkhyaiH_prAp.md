@@ -14,6 +14,11 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 अथैक-फलत्वेन ऐक्याभिधायिनां प्रशंसनं क्रियत इत्य् अभिप्रायेणाह -- **एतद् एव विवृणोतीति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भिन्नफलत्वेन पृथक्त्वाभिधायिनां निन्दां कृत्वा एकफलत्वेन ऐक्याभिधायिनः प्रशंसति ॥
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पण्डिदऩ् ऎवऩॆऩिल् कूऱिप् पुगऴ्गिऱार्-
@@ -57,6 +62,11 @@ title = "05 यत्साङ्ख्यैः प्राप्यते"
 [[एचचैवत्रने सत्येव पर मिलायर उपतितुतप्रशंसापरमिति अपौनरुकथम्|एवं चैतद्-द्वये सत्य् एव ?? अपौनरुक्त्यम्]] ।  
 तद् इदम् अत्र उत्तरत्रावतारिकायां च व्यक्तम् ।
 
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सङ्ख्या आत्मज्ञानं तद्विदस्साङ्ख्याः तद्वेदेत्यणः । यद्वा सङ्ख्या बुद्धिः ज्ञानयोगः तत्सम्बन्धिनः साङ्ख्याः तस्येदमित्यण् । ज्ञानयोगनिष्ठा इत्यर्थः । तैः यत्स्थानं यत्फलं स्थीयते अस्मिन् इति व्युत्पत्तेः प्राप्यते । तत् - तत्फलं योगैरपि योगशब्दोऽत्र लक्षणया युज्यन्त इति कर्मणि घञ् प्रत्ययेन वा योगनिष्ठपरः - कर्मयोगनिष्ठैः इत्यर्थः । गम्यते प्राप्यते साङ्ख्ययोगशब्दयोः उपायपरत्वे बहुवचनानुपपत्तिः इति । इत्थं व्याख्यातम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -114,6 +124,11 @@ He alone is wise who sees that Sankhya and the Yoga are one and the same because
 **स पश्यति** इत्य् एतत् "न पण्डिताः" \[5।4\] इत्य् एतत्-प्रतिरूपं दर्शयति -- **स एव पण्डित** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एकं एकस्यात्मावलोकनफलकत्वेन वैकल्पिकम् अङ्गाङ्गिभाव इतरेतरयोगरहितयोः उपाययोः एरेकफलकत्वे 'विकल्पो विशिष्टफलत्वात्' इति न्यायेन वैकल्पिकत्वमेव इति भावः । साङ्ख्यं च योगं च - ज्ञानयोगं कर्मयोगं च इत्यर्थः । यः पश्यति स पश्यति' उक्तरीत्या यो जानाति स एव पण्डित इत्यर्थः । ननु उक्तं ज्ञानयोगकर्मयोगयोर्वैकल्पिकत्वम् अनुपपन्नम् । उभयोः अत्यन्ततुल्यत्वेऽपि विकल्पः तुल्यत्वं च कर्मयोगो विशिष्यत इत्युक्तम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवम् एकफलत्वेन एकं वैकल्पिकं सांख्यं च योगं च यः पश्यति, स पश्यति, स एव पण्डितःइत्यर्थः – When two means are not mutually accessories (अङ्गाङ्गिभाव is not there) and one does not depend on other for end result, the ऐक्य is for अनुष्ठानविकल्प – option to chose anyone for practice. This can also be seen in Brahmavidyas found in Upanishads. There are 32 and the end result of Moksha is same for all and if a doubt arises whether a mumukshu should chose one or more than one etc, sutrakara says विकल्पोऽविशिष्टफलत्वात् – there is vikalpa means option to choose any one as the fruit achieved by all is the same.
@@ -148,6 +163,11 @@ Expounding further, the Lord says: The fruit being the same for both Jnaana and 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna points out, if the aforesaid is the case, wherein the difference between them lies.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इत्याशङ्क्य सौकर्य - शैघ्याभ्यां वैशेष्यं फलस्य अत्यन्ततौल्येन विकल्पश्चोपपद्यत इत्यभिप्रेत्याह
 </details>
 </details>
 </details>

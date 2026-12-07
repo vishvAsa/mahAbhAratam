@@ -79,6 +79,11 @@ title = "+रामानुजः"
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सप्तमेऽध्याये मय्यासक्तमनाः इत्यादिना भगवत उपास्यत्वम् अभिधाय तच्छेषत्वेन 'भूमिराप' इत्यारभ्य तस्यैव विभूतिद्वयशेषित्वादिभिः परत्वं प्रतिपाद्य त्रिभिः 'गुणमयैः ' इत्यादिना दुष्कृतप्रवाहेन तत्स्वरूपतिरोधानं 'जनास्सुकृतिन' इत्यादिना भगवत्प्रत्यासत्या च तन्निवर्तनमपि उक्त्वा ऐकान्तिकभक्तियुक्तस्य दौर्लभ्यमुक्त्वा ज्ञातव्यार्थविशेषांश्च दर्शितवान् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 In the Seventh Chapter, it was taught that Vaasudeva who is the Supreme Brahman is the object of meditation, HE is the master of all the sentient and non-sentient entities, HE is the sole cause of this Universe, HE is the support for everything, HE is denoted by all words due to the fact of having everything as HIS mode due to everything being HIS body, HE is the sole controller of everything and HE being most supreme due to being the abode of groups of entire set of auspicious qualities. And that such wonderful nature of Supreme Brahman is concealed by entities which exist in the form of objects of enjoyment and as body and senses having abundance of the three qualities of Satva, Rajas and Tamas as a result of the flood of bad deeds being done from beginningless time. Then the different types of devotees or seekers or

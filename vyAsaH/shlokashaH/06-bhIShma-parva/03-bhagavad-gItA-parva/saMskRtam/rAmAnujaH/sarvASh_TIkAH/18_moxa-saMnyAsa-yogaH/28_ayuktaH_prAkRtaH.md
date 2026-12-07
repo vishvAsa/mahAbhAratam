@@ -25,6 +25,11 @@ title = "28 अयुक्तः प्राकृतः"
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+युक्तः कर्मसम्बन्धार्हः तद्भिन्नः अयुक्तः विकर्मस्थ इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि ञाऩम्। कर्म,कर्त्ता ऎऩ्ऱ मूऩ्ऱिल् सात्विगादि पेदम् तॊडङ्गियदु सॊल्लियायिऱ्ऱु।
@@ -65,6 +70,11 @@ who is 'unrefined', means one uninstructed;
 शास्त्राध्ययन-तदर्थोपदेशादि-जनित-सात्त्विक-कर्मानुष्ठानानुगुण-विशेष-राहित्यं प्राकृत-शब्देन विवक्षितम् इत्याह -- **अनधिगतविद्य** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्राकृतः अवैद्यः प्राकृतः प्रोक्त इत्युक्त लक्षणः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्राकृतः - अनधिगतविद्यः, - who does not possess knowledge of shastras, स् तब्धःस्तब्धः - अनारम्भशीलः, - rigid or has lot of inertia – means has the nature of not starting karmas, s the nature of not starting karmas,
@@ -84,6 +94,11 @@ who is 'stubborn', means one who is not disposed to act;
 <details><summary>वेङ्कटनाथः</summary>
 
 पूज्येष्व् अपि त्वरितावश्य-कर्तव्य-यथोचित-प्रणामाद्यारम्भ-विपरीतं स्तिमित-स्वभावत्वम् इह स्तब्ध-शब्दार्थ इत्याह -- **अनारम्भशील** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शास्त्राध्ययनतदर्थोपदेशादिजनित सात्त्विककर्मानुष्ठानानुगुणधी विशेषरहित इत्यर्थः । स्तब्धः - अनारम्भशीलः पूज्येष्वपि त्वरितकर्तव्यप्रमाणादिष्वपिस्तिमितस्वभाव इत्यर्थः ।
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -106,6 +121,11 @@ who is 'depraved' means one who has the taste for black magic etc;
 गूढ-विप्रिय-कृत्त्वं शठत्वं, तच् च प्रकरणाच् छास्त्रोदित-तामस-कर्म-द्वारेत्याह -- **अभिचारादि-कर्म-रुचिर्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शठः गूढविप्रियकृत् अभिचारादितामसकर्म द्वारा परेषाम् अनभिव्यक्ततया विप्रियकृत् इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इडैयिल् ऎऩ्ऱु पू कूऱप्पॆऱ्ऱदे अदिलुम् अदऱ्कु मूलमाऩ निच्चयमाम् पुत्तियिलुम् सात्विगादि पेदत्तै मेले सॊल्लुगिऱार्।
@@ -124,6 +144,11 @@ who is dishonest is one who is treacherous;
 <details><summary>वेङ्कटनाथः</summary>
 
 पुनरुक्ति-परिहाराय माया-प्रतारणादि-लौकिक-कर्म-द्वारा नैकृतिकत्वम् आह -- **वञ्चनपर** इति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नैकृतिकः - निकृतिर्माया वञ्चनादिव्यापारः स एव प्रयोजनं यस्य स तथोक्तः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -184,6 +209,11 @@ who is 'despondent' is one given to excessive despondency;
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अलसः ' श्वः कार्यमद्य कुर्वीत' इत्युक्तकर्तव्यकर्मत्वरारहितः विषादी 'विशरणगत्यवसादनेषु' इत्युक्तेः स्यादोवसादः विषादस्त्वत्यन्तावसादः ताच्छील्यं प्रत्ययार्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 अदऩ् मेल् इदऱ्कॆल्लाम् मुडिवाऩ पलऩ् सुगमागैयाल् अदिलुळ्ळ सात् विगादिबेदत्तैयुम् अऱिविप्पार्।
@@ -212,6 +242,11 @@ and one who is 'dilatory', is a person who, while engaged in black magic, etc., 
 "सूत्र सूत्रेण (वेष्टने)" \[धा.पा.10375\] इति धातुः;  
 सूत्रणं चिन्तनं ताच्छील्यार्थ-प्रत्ययः दीर्घ-सूत्रणाद् दीर्घ-सूत्री।  
 निरपराध-शकुन्तादि-ग्रहणार्थ-दीर्घ-सूत्र-कर्तृ-समानतया दीर्घ-सूत्रीत्य् औपचारिक-ग्रहणं तु मन्दम् इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+देशकालवैगुण्याच्छोकवस्त्यनुस्मृतेश्च जनितमनोस्फूर्तिमान् इत्यर्थः । दीर्घसूत्री ' सूत्र सूत्रणे' इति धातुः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -245,6 +280,11 @@ The doer who is Ayukhtha - unqualified as per shaastras and doing acts against s
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, has been told the threefold division in terms of the Gunas of the knowledge about the work that ought to be performed, and about the agent of work. Now, Sri Krsna describe s the threefold division of Buddhi and Dhrti (fortitude) on the basis of Gunas. These faculties give the determinate knowledge of all realities in existence and of all ends of human life (Purusarthas).
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सूत्रणं चिन्तनं ताच्छील्ये इति प्रत्ययः । चिन्तानुवृत्तिपरव्यसनकारिकर्मलम्पट इत्यर्थः । एवं विधः कर्ता तामस उच्यते ॥ अथ बुद्धेः त्रैविध्यमुच्यते ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

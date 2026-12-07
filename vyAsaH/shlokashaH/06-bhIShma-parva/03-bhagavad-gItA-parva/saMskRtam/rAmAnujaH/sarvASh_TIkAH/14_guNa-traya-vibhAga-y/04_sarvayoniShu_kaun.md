@@ -53,6 +53,11 @@ In all wombs such as those of gods, Gandharvas, Yaksas, Raksasas, men, animals, 
 विशेषाः पञ्च-भूतानि।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वयोनिषु इति । सर्वयोनिषु - सर्वासु योनिषु देवगन्धर्वयक्षरक्षो मनुष्यपशुमृगादियोनिषु या मूर्तयः शरीराणि सम्भवन्ति जायन्ते । तासां सर्वासां मूर्तीनां महद्ब्रह्म प्रकृतिरेव योनिः उपादानम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 कार्यावस्थोऽपि चिदचित्प्रकृतिसंसर्गो मया एव कृतः इत्याह –
@@ -115,6 +120,11 @@ I am the sowing father. The meaning is that I am the imbedder of the multiplex o
 तत्र गर्भ-शब्द-स्थानीयो बीज-शब्दस् तत्तत्-सृष्ट्य्-अनुगुण-चेतन-वाचीति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अहं तु बीजप्रदः पिता, तत्तत्कर्मानुगुण्येन तत्र चेतनवर्गसंयोजकः न चैवम्; परमात्मन एव उपादानत्वम् अपि इति सिद्धान्तविरोधः निर्विकारस्य भगवतो विशिष्टवेषेणैव उपादानत्वस्वीकारेण अनुकूलतया विरोधाप्रसरादिति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अहं बीजप्रदः पिता - तत्र तत्र च तत्तत्कर्मानुगुण्येन चेतनवर्गस्य संयोजकः च अहम् इत्यर्थः – I am the father who m the father who sows the seed – means I am the one who forms this union of the sentients according to their karmas of yore at the time of getting those respective wonderful bodies. Mere prakruti which is inert, by itself cannot be the cause without being associated with sentients and without having Bhagavan as the locus. This is told in bhashya as मया संयोजित चेतनवर्गाः. In महदादिविशेषान्तावस्थाः - विशेषाः indicate पञ्चभूतs.
@@ -140,6 +150,11 @@ Then to the doubt that there is one योनि prakruti and one father – Bha
 <details><summary>आदिदेवानन्दः</summary>
 
 Now, He teaches the cause of continuing births as divinities etc., of those born in this manner at the beginning of a cycle of creation. It is due to the conjunction of these beings with Prakrti, in keeping with their old Karmas:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ननु नैमित्तिक सर्गादौ परमपुरुषसङ्कल्पकृताचित्संसर्गवशात् जन्मोपपन्नम् । प्राचीनकर्म सच्चतेनैव शरीरेण गतं; ततः शुद्ध आत्मा न नित्यसृष्टिविषयस्स्यादित्याशङ्क्य स्वरूपनिरूपकधर्मा न कदाचिदपि धर्मिणं त्यजन्ति ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

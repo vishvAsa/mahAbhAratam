@@ -65,6 +65,11 @@ Besides, if you consider this self as identical with the body, which is constant
 अवधारण-फलितम् आह -- **न देहेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ इति । पक्षान्तरपरिग्रहार्थः प्रश्नार्थः । अभ्युपगमार्थो वा । वा शब्दो विशेषणद्वयसमुचयार्थः । अर्थाच्छरीरमिति लभ्यते एवम्भूतम् अनियतजन्ममरणे शरीरमेव आत्मानं मन्यसे - मनुषे ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नित्यजातं नित्यमृतम् – means नियत-उत्पत्तिनाशम्. This is explained in the next sloka also as ‘जातस्य हि ध्रुवोमृत्युः..’. It is definite and sure to happen. नियत means in a well known or orderly way and it is sure to happen.
@@ -124,6 +129,11 @@ even then it does not become you to feel grief;
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथाविधदेहतया - भिमतस्यात्मनो नाशेऽपि एवमतिमात्रं त्वं महाबाहो त्वं शोचितुं नार्हसि । देहातिरिक्तात्माभ्युपगमे परलोकभयेन शोको युज्यते । देहस्यैवात्मत्वे तदभावात् शोको न युज्यत इति नार्हसि इति वदतो भावः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 पिऱवियुम् अऴिवुम् इऩ्ऱियमैयादवै याऩबिऱगु वरुत्तप्पड वागुमो।
@@ -165,6 +175,11 @@ because, birth and death are inevitable for the body, whose nature is modificati
 <details><summary>वेङ्कटनाथः</summary>
 
 प्रतिज्ञाया हेतु-साकाङ्क्षत्वाद् उत्तर-श्लोक-स्थं वा विशेषण-द्वय-सूचितं वा हेतुं निष्कृष्याह -- **परिणामेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स्वपरमरणोद्योगरूपस्वल्पनिमित्तस्तु शोकः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

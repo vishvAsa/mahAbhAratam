@@ -49,3 +49,8 @@ By the faults of these caste-breakers,—the authors of interminglement,—the a
 
 पित्रुक्कळ् विऴुवदऱ्कुक् कारणम् कूऱुगिऱाऩ् -
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>

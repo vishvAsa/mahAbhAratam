@@ -62,6 +62,11 @@ The worship of the gods, the twice-born, preceptors and enlightened ones;
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+देव-द्विजसुरप्राज्ञानां पूजनं तत्सन्निधाने कर्तव्यः प्रदक्षिणादिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अथ तपसो गुणतः त्रैविध्यंत्रै विध्यं वक्तुं तस्य शरीरवाङ्मनो निष्पाद्यतया स्वरूपभेदं तावद् आह –
@@ -204,6 +209,11 @@ Worshipping Braahmanas, gurus, and enlightened ones; purity through bath in holy
 <details><summary>आदिदेवानन्दः</summary>
 
 non-injury, viz., not hurting any being - these constitute the austerity of the body.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्र शौच शब्दस्तद्धेतुतीर्थसेवादिपरः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

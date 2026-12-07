@@ -13,6 +13,11 @@ title = "20 त्यक्त्वा कर्मफलासङ्गम्"
 ॥4.20॥ अनन्तर-श्लोकस्यार्थान्तर-परत्व-पौनरुक्त्ययोर् व्युदासायाह -- **एतद् एव विवृणोतीति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तदेव विवृणोति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 कर्माक्कळै मेऩ्मेल् सॆय्वदागिल् ञाऩत्तिऩ् तॊडर्च्चि इरुक्कुमो ऎऩ्ऩिल् अदऱ्कु उत्तरम्-
@@ -52,6 +57,11 @@ Whoever performs actions, renouncing attachment to their fruits and is satisfied
 "**निराश्रयः**" इत्य् अत्र न तावद् आश्रय-भूत-देशादि-मात्रं निषिध्यते, तत्-परित्यागस्याशक्यत्वात्;  
 अतो ऽत्र लौकिकानां य आश्रयणीयत्व-बुद्धि-विषयः, तस्याश्रयणीयत्व-बुद्धिर् एव निषिध्यत इत्य् अभिप्रेत्योक्तम् -- **अस्थिरेत्यादि**।  
 तद्-वृत्तस्याकाङ्क्षया **य** इत्य् अध्याहृतम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्राप्यस्य कर्म च फलं च कर्मफले तयोः आसङ्गोभिष्वङ्गः कर्मण्यसङ्गः । स्वकर्तृत्वबुद्धिः फले आसङ्गः फललिप्सा तदुभयं त्यक्त्वा नित्यतृप्तः नित्ये स्वात्मन्येव तृप्तः निराश्रयः पामरैः आश्रीय्यत इत्याश्रयशब्देनास्थिराप्रकृतिरुच्यते । निर्गतस्तस्या इति तथोक्तः प्रकृतावाश्रयणीयत्वबुद्धिशून्य इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -106,6 +116,11 @@ such a perosn, even though fully engaged in actions, does not act at all.
 "**नैव किञ्चित्**" इत्य् उक्ते सामान्यतो ज्ञानम् अपि निषिद्धं स्याद् इति तद्-व्युदासायोचितं विशेष्यम् आह -- **नैव किञ्चित् कर्मेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स एवम्भूतो यः सकर्मणि विषये अभिप्रवृत्तोऽपि आभिमुख्येन प्रवृत्तोऽपि तदेक विषयतया प्रवृत्तोऽपि इत्यर्थः । किञ्चित्किञ्चिदपि कर्म नैव करोति कर्मापदेशेन ज्ञानाभ्यासमेव करोति इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 स कर्मणि आभिमुख्येन प्रवृत्तः अपि न एव किंचित् कर्म करोति; - The meaning of अभि in अभिप्रवृत्तोऽपि is given as आभिमुख्य or तदेकपरते – single mindedness or with lot of willingness. The mula sloka just says नैव किञ्चित् करोति – it actually means नैव किञ्चित् कर्म करोति as it does not negate ज्ञान. कर्मापदेशेन ज्ञानाभ्यासम् एव करोति इत्यर्थः – Even if such a person is doing karma, he does not do any karma – sounds contradicting – so explained as he actually does ज्ञानाभ्यास only with the pretext of karma. He will be performing karma but he is so steadfast at the same time in the contemplation of Self that he actually does that only. So karmayoga is actually only making the senses involve in objects which are favourable and prevents the senses from विपरीतविषयसंचरण.
@@ -151,6 +166,11 @@ He is engaged in the practice of knowledge under the form of action.
 <details><summary>आदिदेवानन्दः</summary>
 
 Again, Karma, having the form of knowledge, is examined:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवमुक्तस्यापि अर्थस्य दुर्ज्ञानत्वाद्विशदप्रतिपत्त्यर्थं पूर्वं बहुषु प्रदेशेषु अभिहितानां सङ्कलय्य प्रतिपत्यर्थं अस्यै वार्थस्यादर्शणीयत्वार्थं च पुनरपि कर्मणो ज्ञानाकारत्वमाह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -14,6 +14,11 @@ title = "14 ततः स"
 Then Arjuna became overcome with amazement on seeing the Lord, at a point of whose being this wonderful universe in its entirely stands supported, who enables all things to act, and who is the possesor of a host of auspicious attributes like omniscience.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततः - दर्शनानन्तरं विस्मयाऽविष्टः - अत्यद्भुतमिदमित्येवम् अनुसन्दधानः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ततः Then सः धनञ्जयः that Arjuna विस्मयाविष्टः being filled with amazement हृष्टरोमा experiencing horripilation all over due to joy देवं शिरसा प्रणम्य prostrated to Krishna flat on ground like a falling stick कृताञ्जलिः अभाषत spoke with folded hands. ततः धनंजयः महाश्च र्यस्य महाश्च र्यस्य कृत्स्नस्य जगतः स्वदेहैकदेशेन आश्रयभूतं कृत्स्नस्य प्रवर्तयितारं च आश्च र्यतमानन्तज्ञानादिकल्याणगुणगणं देवं दृष्ट्वा विस्मयाविष्टो हृष्टरोमा शिरसा दण्डवत् प्रणम्य कृताञ्जलिः अभाषत ।
@@ -51,6 +56,11 @@ Arjuna, bewildered and amazed at seeing the entire Universe at a point in the Lo
 <details><summary>आदिदेवानन्दः</summary>
 
 With his hairs standing erect, he bowed down like a stick, and with folded hands, he spoke thus:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+हृष्टरोमा पुलकाङ्कितसर्वगात्रः धनञ्जयः देवं शिरसा प्रणम्य मनोबुद्ध्यभिमानेन इत्युक्तप्रकारेण साष्टाङ्गं प्रणम्य कृताञ्जलिः - बद्धाञ्जलिस्सन् अभाषत - अवदत् । अर्जुन उवाच इति । अभाषत - इत्युक्तयनन्तरं पुनः अर्जुन उवाच इत्युक्त्या पश्यामि इत्यादिकम् अर्जुनमुखोद्गतमेव इति सूचितम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

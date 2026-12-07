@@ -65,6 +65,11 @@ Address Hrishīkeṣafootnote{Kṛishṇa's name, see note 2, p. 13.} this-wise:
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[२०-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 [[२०-तमस्य व्याख्या दृश्या।]]

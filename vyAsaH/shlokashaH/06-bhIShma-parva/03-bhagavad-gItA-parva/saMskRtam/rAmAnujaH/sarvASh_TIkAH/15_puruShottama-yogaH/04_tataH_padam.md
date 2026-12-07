@@ -69,6 +69,11 @@ As one gains detachment from sense-objects, one should seek and find out the goa
 छन्दोनुरोधाय च्छान्दसं **निवर्तन्ति** इति परस्मैपदम् इत्य् अभिप्रायेण स्वयम् आत्मनेपदं प्रायुङ्क्त।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ततः - विषयासङ्गात् हेतोः तत्पदं परिमार्गितव्यम् - अन्वेषणीयम् । आत्मानमत्विच्छदित्यर्थः। यस्मिन्पदे गता भूयः न निवर्तन्ति - न वर्तन्ते ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 प्रबञ्जत्तै वॆट्टुवदावदु तऩ्ऩै वदैक्क सक्तियऱ्ऱ ताक्कुगै।
@@ -102,6 +107,11 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 निर्मानमोहाः… \[अग्रे 15.5 तमे संवलितम्\]
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+परस्मैपदमार्षम् । ननु रूढमूलस्य संसारवृक्षस्यासङ्गशस्त्रेणच्छेद उक्तः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 विषयप्पऱ्ऱु ऎऩ्बदु अऩादि कालमागत् तॊडर्न्दु वारा निऱ्किऱदे।
@@ -126,6 +136,11 @@ How does this attachment to sense-objects, which consists of the Gunas and erron
 <details><summary>आदिदेवानन्दः</summary>
 
 One should seek 'refuge (Prapadyet) in the Primal Person' alone in order to overcome this ignorance. One should seek refuge (Prapadyeta) in Him who is primal, namely, the beginning of all entities, as stated in the following text: 'With Me as the Lord, the Prakrti gives birth to all that which moves, and that which does not move' (9.10), 'I am the origin of all; from Me proceed everything' (10.8), and 'There is nothing higher than Me, O Arjuna' (7.7).
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+असङ्गशस्त्रालाभे तु दुश्शक इत्याशङ्क्यह - तमेव इति । आद्यं कृत्स्नस्य जगतः आदिभूतं तं पुरुषं सर्वेश्वरत्वेन निस्समाभ्यधिकत्वेन पूर्वोक्तं प्रपद्येत् प्रपद्येत शरणमुपगच्छेत् इत्यर्थः । आर्षं - परस्मैपदम् ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -164,6 +179,11 @@ The Lord answers the query as to how one's attachment to sense objects does ceas
 From Me, the creator of everything, has streamed forth this ancient activity, continuing from time immermorial, of attachment to sense-objects consisting of Gunas.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यदा ज्ञातिलङ्घनाष्टन्धः स एव प्रसादितो मोचक इति बोधनायैवकारः यतः - यस्मात्पुरुषात् पुराणी - पुरातनी प्रवृत्तिः गुणमयभोगप्रवृत्तिः प्रसृतानिष्पन्ना उक्तं ह्येतदेव पूर्वमपि 'दैवी ह्येषा' इति श्लोके तत्र हि पूर्वार्धे यत इत्यादिः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 इयतः प्रवृत्तिः ऎन्दु एकॆ हेळल्पट्टि तॆन्दरॆ शरणागतियु साभीष्ट फलप्रदवु; यावुदक्कागि शरणागतियन्नु माडिदरू अवॆल्लक्कू साधनभूतवॆम्ब तात्सरवु. प्रकृतापुराणि ऎन्दु हेळिरुवदरिन्द हिन्दिन महनीयरू ऋषिगळू पूराचाररू ऎल्लरू अनुष्ठिसिद आर्षेय पद्धति यॆन्दू अदक्कॆ सत्सम्प्रदायत्ववू उण्टॆन्दू हेळिदन्तायितु. हागादरॆ ई उपायवन्नु श्रुतियु बोधिसिरुत्तदो? ऎन्दरॆ “तस्मान्नास मेषां तपसा वतिरिक्त माहुः” ऎन्दु श्रुतियु ई शरणागति रूप भरन्यासवन्नु स त्कृष्टवॆन्दु कॊण्डाडि, आ भरन्यासवु यावुदॆम्ब अपेक्षॆयल्लि, “वसुर” ऎम्ब मन्मदिन्द आरम्भिसि, “ओमित्यात्मानं युत” ई आत्मावन्नु परम पुरुषन पाददल्लि समर्पिसु ऎन्दु उपदेशिसिरुवदरिन्द “न्यास” शब्दक्कॆ इतररु माडिरुव सन्यासादि अर्थवॆल्ला सरियाद अर्थगळल्लवॆम्बुदु व्यक्तवु. (तै. नारा चतुर्थप्रश्नॆयु). ईग नानु हेळुवदरल्लि विश्वासवुण्टागुवदक्कागि हिन्दॆ अनेकरु ई उपायवन्न नुष्ठिसि मुक्तरागिद्दारॆम्बुदक्कॆ पुराणेतिहास निदर्शनगळुण्टु भागवतदल्लि मेलॆ हेळिद हागॆ मूरु श्लोकगळिन्द (भाग. ११) हागॆ मुक्ति हॊन्दिद पूरैकर हॆसरुगळन्नॆल्ला कॊट्टिद्दारॆ. ईग तानु उपदेशिसिरुवुदक्कॆ अवरॆल्लरू साक्षीभूतरॆम्ब तात्सरवु; आदुदरिन्द ई प्रपदन प्रवृत्ति बहु पुरातनवादु दॆन्दु पुराणी ऎम्बुदरिन्द हेळल्पट्टितॆम्ब भाववु.
@@ -184,6 +204,11 @@ From Me, the creator of everything, has streamed forth this ancient activity, co
 <details><summary>आदिदेवानन्दः</summary>
 
 This has been declared already by Me: 'For this divine Maya of Mine consisting of the Gunas is hard to break through. But those who take refuge in me alone shall pass beyond this Maya' (7.14).
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+उत्तरार्धे तमेव इत्यादेः अर्थो दर्शितः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -217,6 +242,11 @@ From Me....... has 'streamed forth' this ancient activity of attachment to sense
 Or a variant of this stanza is 'prapadya iyatah pravrttih' (in place of 'prapadyet yatah pravrittih'). This gives the sense that this discipline of taking refuge in the Supreme Person for dispelling of ignorance has continued from a distant past.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यद्वा प्रपद्येयत इति पाठ: प्रपद्य इयत इति च्छेदः । आद्यं तमेव पुरुषं प्रपद्य इयतः - अज्ञाननिवृत्यादेः कृत्स्नस्य प्रवृत्तिः । अत्रेयच्छब्दोत्तरषष्ठीसम्बन्धार्थासम्बन्धश्च साध्यसाधनभावरूपविशेषविश्रान्तः । ततश्च कृत्स्नाज्ञाननिवृत्तेः साधनभूताप्रवृत्तिः इत्यर्थः । पुराणी प्रसृता - पुरातनी प्रवृत्तेत्यर्थः ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 ई प्रसदनवु एतक्कागि उपदेशिसिदरॆम्बुवदन्नु नावु विवेकिसि तिळिय तक्कद्दु आवश्यकवादुदरिन्द अदन्नु व्यक्त पडिसुवदक्कागि प्रकृतवाद विषय वन्नु, अज्ञाननिवृता दे ऎन्दु मॊदलु तिळिसि, ई शरणागतियु ऎल्लक्कू साधनभूतवाद प्रवृत्ति ऎन्दु हेळिदुदरिन्द अहिरुद्ध वाक्यगळाद “यदेन कामकामेन न्नसाध्यं साधनारैः मुमुक्षुणा यत्साङ्ख्यनयोगेन न च भक्तितः। प्राप्यते परमं धाम यतो नावरते पुनः। तेन ते नाष्यते तत्तन्ना सेनैव महामुने” ऎम्बुवुगळ अर्थवन्ने हेळिदन्तॆ तोरु इदॆ. इदु प्रकृतक्कॆ बेकागिल्लवादरू प्रासणकवागि हेळुवदक्कागि कृत स्य ऎम्ब प्रयोगवु. प्रकृतवादुदेयागलि अप्रकृतवादुदेयागलि सत्ववू ई प्रपत्तियिन्द सिद्धिसुत्तदॆम्ब भाववू सूचितवु, प्रपद्य ऎम्ब शब्दद तात्पर्य वेनॆन्दरॆ, ई शब्दवु पदलत् ऎम्ब धातुविनिन्द उत्पन्नवागि, गत्यर्थवु बुद्ध र्थवादुदरिन्द, आतनु रक्षिसदे इरुवदिल्लवु, आतनु ऎन्दिगू कैबिडुवदिल्लवु ऎम्ब महा विश्वास पूरैक बुद्धियिन्द अतनन्नु उपायवागि आश्रयिसि ऎम्बर्थवु तोरिबरुत्तदॆ. प्र ऎम्ब उपसर्गदिन्दलू कूडिरुवदरिन्द महाविश्वा सरूपा धृवसायवु द्योतितवु. इन्नू हॆच्चु विश्वासवु अर्जुननल्लि उण्टु माडुवद क्कागि प्रकृतापुराणी ऎम्ब प्रयोगवु. ईग उपदेशिसिदुदु भक्तियोगारम्भदॆशॆयल्लि प्रतिबन्धक पापगळु कळॆदु भक्तियोगदल्लि नैर्भरवुण्टागुवदक्कागि ऎन्दादनन्तर, ऎरडनॆय अध्यायद शरणागतियु एतक्कॆ ऎन्दरॆ मोहज्ञान तॊलगुवदक्कागियू यथार्थज्ञान प्राप्तिगागियू “शाधिमां त्वां प्रपन्नं” ऎन्दु प्रार्थिसिदनु. आदुदरिन्द इदु बेरे प्रकरणवु. ई प्रपत्ति एतक्कॆम्बुवदन्नु श्री निगमान्त देशिक रवरु “ नैर्भरं भक्तियोग स्यारम्भे कोपोविभोस्तथा। प्रायश्चि कृतिश्चतदखिलम्फलमकृतम् ” ऎन्दु निक्षेप रक्षॆ यल्लि अनुग्रहिसिरुत्तारॆन्दु हेळल्पट्टिरुत्तदॆ.
@@ -243,6 +273,11 @@ Or a variant of this stanza is 'prapadya iyatah pravrttih' (in place of 'prapady
 <details><summary>आदिदेवानन्दः</summary>
 
 The tendencies of ancient persons seeking liberation are also ancient. The purport is this: The ancient liberation-seekers, taking refuge in Me alone, were released from bondage. \[This can be taken to mean that Prapatti or taking refuge in the Lord had originated in the Bhakti tradition of the Sri-Vaisnavites from ancient sages i.e., from the Alvars who preceded Ramanuja by several centuries. It is not a creation of Ramanuja\].
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नाद्यतनानामेव शिक्षिता । अपितु पूर्वतनैरेवानुष्ठितेत्यर्थः । पुरातना मुमुक्षवो मां शरणम् उपगम्यनिर्मुक्तबन्धा जाता इति उक्तार्थे शिष्टाचारो दर्शितः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

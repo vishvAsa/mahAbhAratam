@@ -48,3 +48,8 @@ Arjuna continued: “My body is much troubled (limbs are becoming weak), mouth i
 
 निमित्तानि च पश्यामि विपरीतानि केशव ।
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>

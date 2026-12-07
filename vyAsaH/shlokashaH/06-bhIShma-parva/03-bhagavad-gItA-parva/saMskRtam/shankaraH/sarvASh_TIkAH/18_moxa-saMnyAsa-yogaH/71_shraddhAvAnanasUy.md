@@ -33,6 +33,10 @@ title = "71 श्रद्धावाननसूयश्च"
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+शिष्य (नाद अर्जुननिगॆ) शास्त्रद अर्थवु तिळियितो तिळियलिल्लवो ऎम्बुदन्नु विङ्गडिसि तिळियलिच्छॆयिन्द हीगॆन्दु केळुत्तानॆ.
+</details>
 </details>
 
   
@@ -65,6 +69,10 @@ In order to ascertaini whether or not the disciple has comprehended the meaning 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+अवनिगॆ तिळियलिल्लवॆन्दु गॊत्तादरॆ मत्तॆ बेरॊन्दु उपायदिन्दादरू तिळिसिकॊडुवॆनु - ऎम्बुदु केळुव (श्रीकृष्णन) अभिप्रायवु.
+</details>
 </details>
 
   
@@ -79,6 +87,10 @@ In order to ascertaini whether or not the disciple has comprehended the meaning 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+बेरॊन्दु यत्नदिन्दलादरू शिष्यनन्नु कृतार्थनन्नागि माडबेकु ऎम्ब आचार्यन धर्मवन्नु (इदरिन्द) तिळिसिकॊट्टन्तॆ आयितु.
+</details>
 </details>
 
 </details>

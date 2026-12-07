@@ -14,6 +14,11 @@ title = "28 द्रव्ययज्ञास्तपोयज्ञा"
 तत एवापर-शब्दो ऽपि प्रत्येकम् अन्वितः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[२५-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अपरे Some other Karmayogis द्रव्य यज्ञाः perform Yajna of the form of worshipping of Gods through material earned righteously. तपोयज्ञाः Some perform Yajnas of the nature of तपस् or austerity or vrata such as कृच्छ्र, चान्द्रायण etc. तथा योगयज्ञाः similarly some do Yajna of the form of living in Punyakshetras स्वाध्याय ज्ञानयज्ञाश्च Some perform Yajna of the form of वेदाध्ययन and some of the form of study of its अर्थज्ञान or understanding the meanings यतयः संशितव्रताः All these are aspirants and are having firm determination.

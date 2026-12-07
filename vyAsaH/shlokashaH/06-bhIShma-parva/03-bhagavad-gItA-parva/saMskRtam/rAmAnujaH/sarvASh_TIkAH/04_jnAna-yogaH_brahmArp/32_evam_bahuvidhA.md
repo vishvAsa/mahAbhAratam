@@ -54,6 +54,11 @@ Thus the various types of Karmayogas are available as the means to attain the vi
 तद् आह -- **आत्म-याथात्म्येति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+द्रव्ययज्ञा बहुविधा: बह्वयो विधाः प्रकाराः येषां ते बहुविधाः । यज्ञाः इत्यादिना निर्दिष्टाः कर्मयोगाः ब्रह्मणः यथावस्थितस्य आत्मनो मुखे - उपाये 'मुखं तु वदने मुख्ये ताम्रेद्वाराभ्युपाययोः' इत्यभिधानात् । आत्मप्राप्युपाये कर्मयोगे वितताः अवान्तरभेदवत्तया विस्तृताः आत्मयाथात्म्यप्राप्तिसाधनतया स्थिता इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि कर्मयोगत्तिऩ् पिरिवुगळैक् कूऱिऩार्। इऩि ऎल्ला वऱ्ऱिऱ्कुम् आत्मज्ञाऩत्तोडु सेर्त्ति वेण्डुमॆऩ्ऱु ञाऩत्तिऩ् पॆरुमैयैक् कूऱुगिऱार्।
@@ -117,6 +122,11 @@ Know that all these are forms of Karma Yoga, which have been previoulsy defined 
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तान् - अन्तर्गतज्ञानतया ज्ञानाकारान् उक्त समस्तप्रकारान् सर्वान् अवान्तरभेदसहितान् कर्मयोगान् कर्मजाननुष्ठीयमाननित्यनैमित्तिककर्मनिष्पन्नान् विद्धि - जानीहि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 मेल् च्लोगङ्गळुक्कु, इऩि ञाऩयोगम् कर्मयोगत्तैविडच् चिऱन्ददॆऩ्गिऱार् ऎऩ्ऱ करुत्तुत्तगादु। 38कर्ऩाऩ्: ऎऩ्ऱु कीऴिलुम्, 52 ऎऩ्ऱु मेलेयुम् कूऱुगिऩ्ऱवर् अदऱ्कु मुरणाग ञाऩयोगत्तिऱ्कु मेऩ्मैयैक् कूऱुवारो, मेलुम् इन्द अत्यायत्तिऩ् मुडिविलेये, ऎऩ्गिऱ च्लोगत्तिल् ञाऩत्तिऩाल् संसयत्तैत् तीर्त्तुक् कॊण्डु त्तरि ऎऩ्ऱु कर्मयोगत्तैच् चॆय् ऎऩ्ऱु मुडिप्प ताल् कर्मयोगत्तिऱ्कु उळ्ळाऩ ञाऩमे इदु ऎऩ्ऱु तॆळिवाम्
@@ -162,6 +172,11 @@ Various kinds of Karma Yogas previously defined lead to 'realisation of the true
 
 Knowing thus, observing them in the manner prescribed, you will be released.
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा एवमिति । एवम् उक्तरीत्या ज्ञात्वा सपरिकरं कर्मयोगस्वरूपम् अवगम्य विमोक्ष्यसे ।
+</details>
 </details>
 
 अन्तर्गत-ज्ञानतया कर्मणो ज्ञानाकारत्वम् उक्तं,  
@@ -172,6 +187,11 @@ Knowing thus, observing them in the manner prescribed, you will be released.
 <details><summary>आदिदेवानन्दः</summary>
 
 It has been stated that actions have the form of knowledge because of the inclusion of knowledge in them. Now Sri Krsna explains the predominance of the component of knowledge in such actions which include knowledge within themselves.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मावलोकनप्रतिबन्धकैः इति शेषः । एवम् अन्तर्गतज्ञानतया कर्मयोगस्य ज्ञानाकारत्वमुक्तं कर्मज्ञानरूपांशद्वयवति । तस्मिन् ज्ञानांशस्य प्राधान्यमाह ज्ञानस्य फलमाह
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

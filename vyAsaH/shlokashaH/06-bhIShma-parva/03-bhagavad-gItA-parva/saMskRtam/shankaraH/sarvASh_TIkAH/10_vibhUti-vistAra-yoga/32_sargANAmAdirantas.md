@@ -32,6 +32,10 @@ title = "32 सर्गाणामादिरन्तश्च"
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+३२. अर्जुननॆ, सर्गगळिगॆ आदि, अन्त, मध्यवू नानु. विद्यॆगळल्लि अध्यात्मविद्यॆयु (नानु), वादमाडुववर वादवु नानु.
+</details>
 </details>
 
 भूतानां  
@@ -58,6 +62,10 @@ At the commencement (verse 20) origin, end, etc. only of things possessed of sou
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+सर्गगळिगॆ ऎन्दरॆ सृष्टिगळिगॆ, ऎलै अर्जुननॆ, आदियू अन्तवू मध्यवू नाने ; हुट्टु, इरवु, हॊन्दु इवुगळु नाने.
+</details>
 </details>
 
   
@@ -90,6 +98,10 @@ Vidyanam, among knowledges; I am the adhyatma-vidya, knowledge of the Self, it b
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+(ई अध्यायद) मॊदलिनल्लि (१०-२०) जीवरु वासमाडुव भूत (शरीर)गळिगॆ मात्र आदियू अन्तवू मुन्तादद्दु (नाने) ऎन्दु हेळित्तु ; आदरॆ इल्लियो (ऎन्दरॆ) इडिय सृष्टिगे आदियू अन्तवू ऎन्दु हेळिदॆ ऎम्बुदु (इल्लिय) विशेषवु.
+</details>
 </details>
 
   
@@ -116,6 +128,10 @@ By the word pravadatam are here meant the different kinds of date held by dators
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+**टिप्पनी:** 1. 'जीवाविष्टानाम्' ऎम्ब म॥ मै॥ पाठगळिगिन्त इदु उत्तम. 2. 'इत्युक्तम्' म॥ मै॥.
+</details>
 </details>
 
 </details>

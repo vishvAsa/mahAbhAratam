@@ -95,6 +95,11 @@ These innumerable kings rush to their destruction in Your flaming mouths, even a
 सहसा विध्वंसनाय तु ज्वलनोदाहरणम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अम्बुवेगाः वेगवन्त्यम्बूनि प्रवाह इत्यर्थः । अभिमुखाः - आभिमुख्यं प्राप्ताः समुद्रमेव द्रवन्ति - समुद्रं प्रत्येव गच्छन्ति । तथा अमी नरलोकवीराः विज्वलन्ति प्रकाशमानानि वक्त्राण्यभिविशन्ति ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एते राजलोका बहवो नदीनाम् अम्बुप्रवाहाः समुद्रम् इव – This collection of kings, just as the floods of rivers enter the ocean, प्रदीप्तज्वलनम् इव च शलभाः just as fire-flies fall into blazing fire, तव वक्त्राणि अभिविज्वलन्ति – blazing mouths of yours स्वयम् एव त्वरमाणा - by themselves being in great hurry

@@ -55,6 +55,11 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 Over-eating and excessive fasting are opposed to Yoga.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्यश्नतः अतीवाश्नतः अधिकाशनस्य योगो नास्ति, न चैकान्तमनश्नतः च शब्द एवकारार्थः नैवास्ति इत्यर्थः ।
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Arjuna, Yoga is neither for him who overeats nor for him who observes a complete fast; not for him who is given to too much sleep, not for him either, who is ceaselessly awake.
@@ -74,6 +79,11 @@ So also are excessive recreation and non-recreation, too much of sleep and too m
 
 **युक्ताहार** इति श्लोके विहारायासयोर् अपि उक्तत्वात् पूर्वत्रापि हि ताव् अभिप्रेताव् इति दर्शयितुम् **अतिविहाराविहाराव् अत्यायासानायासाव्** इत्य् उक्तम्।  
 **जाग्रतः** इत्य् अत्राप्य् अतिर् अनुषञ्जनीयः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अत्यशनात्यन्तानशनयोः धातुवैषम्यसम्पादकत्वेन चित्तैकाग्रविरोधित्वात् इति भावः । न चातिस्वप्नशीलस्य अतिनिद्रासक्तस्य योगो न इत्यर्थः । तस्य तादात्विकेश्वरसृष्ट विषयादिभिः मनश्चाञ्चल्यहेतुत्वादिति भावः । जाग्रतः अन्नाप्यतीत्यनुषज्यते अतिजाततरणं तम उद्रेकहेतुरिति भावः । एवमति विहाराविहारयोः अति चेष्टा चेष्टयोरपि विरोधित्वं ग्राह्यम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

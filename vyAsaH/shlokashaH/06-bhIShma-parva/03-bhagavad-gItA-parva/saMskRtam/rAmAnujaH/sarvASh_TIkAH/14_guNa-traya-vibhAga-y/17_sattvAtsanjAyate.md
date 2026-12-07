@@ -16,6 +16,11 @@ title = "17 सत्त्वात्सञ्जायते"
 From the increase of Sattva, knowledge i.e., 'true and direct knowledge' of the self arises.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सत्त्वात् इति । सत्त्वात्परम्परया जातादधिकसत्त्वादित्यर्थः । ज्ञानमात्मयाथात्म्यावलोकनरूपं ज्ञानं सञ्जायते । अप्रतिबद्धं सत्फलपर्यवसायि जायते । रजसो लोभ एव च परम्परया प्रवृद्धात् रजसो लोभ एव स्वर्गादिफल लोभ एव सञ्जायत इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Which are those fruits attained that are without any blemish and are due to increased satva guna is being told now.
@@ -87,6 +92,11 @@ Increasing Rajas leads to accentuated desire for heaven etc.
 <details><summary>आदिदेवानन्दः</summary>
 
 From Tamas similarly develops 'negligence' leading to evil deeds; and from this, delusion, i.e., erroneous knowledge; and from that still more Tamas; and thence ignorance, namely absence of knowledge.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+प्रमादेति । तमसः परम्परया प्रवृद्धात्तमसः प्रमादमोहौ - प्रमादशब्दस्तन्निमित्तासत्कर्मप्रवृत्ति परः । मोहो विपरीतज्ञानं भवतः स्याताम्, अज्ञानामेव च ततस्तमः प्रवृद्धिद्वाराऽज्ञानं भवति इत्यर्थः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

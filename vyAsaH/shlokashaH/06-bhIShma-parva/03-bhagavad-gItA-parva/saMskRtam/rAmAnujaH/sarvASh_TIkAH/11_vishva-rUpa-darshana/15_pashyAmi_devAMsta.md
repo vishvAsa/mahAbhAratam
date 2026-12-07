@@ -66,6 +66,11 @@ O Lord! I am seeing all the gods in your body.
 So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva abides by the directions of Brahma.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथाभूतविशेषाणां प्राणिविशेषाणां सङ्घान् - ब्रह्माणं चतुर्मुखं कमलासनस्थं - कमलासने स्थितं तदभिमते स्थितम् ईशं रुद्रं सर्वान् ऋषीन् दिव्यानुरगांश्च ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऒरु नागम् विडामल् मेल् नडु कीऴ् उलगङ्गळिलुळ्ळ ऎल्लावऱ्ऱैयुम् ऎल्लाम् पडैक्कुम् पिरमऩैयुम्, अवऩुक्कु अडङ्गि निऱ्कुम् सर्व सम्हारियाऩ परम सिवऩैयुम् उमदु विराट्रूबत्तिल् पार्क्किऱेऩ्।
@@ -85,6 +90,11 @@ So too Siva (Isa) who is seated in the lotus-seated Brahma, meaning that Siva ab
 <details><summary>आदिदेवानन्दः</summary>
 
 So also all the seers of whom the divine seers are the foremost; and lustrous snakes like Vasuki, Taksaka etc.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनेके
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

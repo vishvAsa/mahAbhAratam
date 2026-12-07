@@ -52,6 +52,11 @@ title = "17 अविनाशि तु"
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+न विनष्टुं शीलमस्येति - अविनाशि ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 आत्मा मट्टुम् एऩ् अऴियादु ऎऩ्ऩिल् सॊल्लुगिऱार्।
@@ -105,6 +110,11 @@ Know that the self in its essential nature is imperishable. The whole of insenti
 
 तत् आत्म-[[तत्वमचिनाशीति|तत्त्वम् अविनाशीति]] विद्धि, येन [[जात्मतत्वेन|आत्म-तत्त्वेन]] चेतनेन [[तद्यतिरिक्तमिदमचेतनतथ्यं सर्वे|तद्-व्यतिरिक्तम् इदम् अचेतन-तत्त्वं सर्वं]] ततं व्याप्तम् ।
 
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत् - जीवतत्त्वं इति विद्धि जानीहि । तु शब्दस्तु सार्वलौकिकजननमरणादि प्रतीतेः तान्येवानुविनश्यति इति देहसमानयोगक्षेमत्वश्रुतेश्च अन्यथा सिद्धिं द्योतयति इदमिति पराक्त्वश्रुतेः । सर्वमित्यस्य सर्वमचेतनजातमित्यर्थः । अत एव येन इत्यस्य चेतनेन इत्यर्थः । तथा च अयमर्थः । चेतनसमुदायेन अचेतनसमुदायस्तिलतैलदारुवन्ह्यादिवत् यथांशं व्याप्यत इति । तथा च अविनाशीत्यस्योपपादकं येन सर्वमिदं ततमिति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -193,6 +203,11 @@ Because of pervasiveness and extreme subtlety, the self cannot be destroyed; for
 तस्यासिद्धि-परिहारायोक्तं **तद्-व्याप्यतयेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्र च इत्थं प्रयोगो ज्ञेयः । आत्मा शस्त्रादिपराधीन विनाशो न भवति तद्व्यापकत्वेन ततस्सूक्ष्मत्वात् । यो यदधीन विनाशस्सततस्सूक्ष्मो न भवति । यथा वायु विनाश्यो दीप इति । अव्ययस्य विनाशानर्हस्य अस्य जीवस्य कश्चिदपि तद्व्यतिरिक्तः कोऽपि पदार्थः विनाशं कर्तुं नार्हति । अतिसूक्ष्मत्वात् खलु विनाश अनर्हत्वम् । तत एव तद्व्यतिरिक्तस्य स्थूलत्वात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तद् आत्मतत्त्वम् अविनाशि इति विद्धि, - The mula sloka has तद्विद्धि – here तत् means आत्मतत्त्वम्. अविनाशि means न विनष्टुं शीलमस्य – येन आत्मतत्त्वेन चेतनेन तद्व्यतिरिक्तम् इदम् अचेतनतत्त्वं सर्वं ततं व्याप्तम् – The second paada of the sloka विनाशमव्य यस्यास्य न कश्चि त् कर्तुमर्हति teaches हेत्वंश – reason for being avinashi. The word सर्व is given a meaning with reduced scope (like सर्वं वै पूर्णाहुतिः) which is in line with the anvaya here. इदम् means that which is different from atman and outside it and is पराक् तत्त्व. While the Atman has चेतनत्व and for that reason only the चेतन is व्याप्त as आत्म in अचेतन. ततम् means व्याप्तम् – pervaded. The अचेतनसमुदाय - the entirety of matter is pervaded completely by the चेतन समुदाय just like तिल-तैल, दारु-वन्हि etc.
@@ -237,6 +252,11 @@ Destructive agents like weapons, water, wind, fire etc., pervade the substances 
 व्याप्ति-पूर्वं दृष्टान्तम् आह **नाशकम्** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तेन तद्व्याप्य शिथिलीकरणायोगात् ।
+</details>
+
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 ई आत्मतत्ववु परिदृश्यवाद जगत्तन्नॆल्ला व्यापिसिरुत्तदॆ ऎन्दु तिळिसुवदक्कागि “इदु सं” ऎम्ब प्रयोगवु कण्णिगॆ काणुवदॆल्ला अचिद्द व्यवे विना, आत्मतत्त्ववु कण्णिगॆ काणिसुवदिल्लवु. ऎल्लवन्नू आत्मतत्ववु व्यापिसिरुत्तदॆम्बुदक्कॆ शास्त्र प्रमाण उण्टॆ?
@@ -250,6 +270,11 @@ Destructive agents like weapons, water, wind, fire etc., pervade the substances 
 <details><summary>आदिदेवानन्दः</summary>
 
 Even hammers and such other instruments rouse wind through violent contact with the objects and thery destroy their objects.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तस्यापि नाशकत्वं न इति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -328,6 +353,11 @@ So, the essential nature of the self being subtler than anything else, It is imp
 आत्मनो ऽपि सूक्ष्मतरस्य तन्-नाशकस्यान्यस्यादर्शनाद्,  
 ईश्वरस्यापि तन्-नाश-सङ्कल्पाभावाद्  
 इति भावः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ 'नासतो विद्यते भाव' इति प्रतिज्ञातमंशमुपपादयति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

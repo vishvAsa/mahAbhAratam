@@ -76,6 +76,11 @@ Sloka 8.22 8.22
 
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यस्य अन्तस्स्थानि भूतानि 'मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव मामेभ्यः परम् इत्युक्तस्वभावस्य यस्य भूतान्यन्तस्थानि येन पुरुषेण च इदं सर्वं ततं व्याप्तं पूर्णम् इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ऐच्वर्य कैवल्यङ्गळैये वेऱु वऴियिलुम् पॆऱलाम्। सेदना सेदन सर्वव्याबियाय् कीऴ्क् कूऱप्पॆऱ्ऱ परमबुरुषऩैप् पॆऱुवदु अवऩैये पॆऱ विरुम्बिच् चॆय्द पक्तियिऩालेयाम्।
@@ -200,6 +205,11 @@ This declaration of the goal in the text, 'Those who know it thus etc.,' is not 
 It is taught in the Vidya (meditation) of Five Fires: 'Thus, indeed, in the fifth oblation the waters become Purusa' (Cha. U., 5.9.1) and 'Those with a balance of good Karmas … and those with a balance of bad Karmas' (Ibid., 5.10.7). What is to be understood here is that the state of existence as men and other beings, which has its origin in good and evil Karmas, refer to the 'waters' which alone are mixed with other elements (i.e., to the body-mind); as for the self, there is only contact with them and not identification. Thus, is declared the difference between intelligent self and inanimate matter. Then, by the texts, 'Those who know this' (Ibid., 5.10.1), 'Those who go to the rays of light' (Ibid.), and 'They who proceed by it return not to the human condition here,' it is instructed that those who know this concerning the sentient and inanimate entities - the one to be attained and the other to be rejected , they jourey along the path described by the terms 'beginning with light and do not return to Samsara'.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तथा च श्रुतिः - 'तेनेदं पूर्णं पुरुषेण सर्वम्' इति स परः पुरुषः 'यस्मात्परं नापरमस्ति किञ्चिदित्युक्तः परमपुरुष: अनन्ययाविषयान्तरसम्बन्धरहितया भक्तया लभ्यः पूर्णत्वात्पुरुषमित्युक्त महिमशालिनः स्वस्य प्राप्यत्ववचनात् ज्ञानिनां निरतिशयपुरुषार्थलाभ उक्तो भवति ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इवऩुक्कुप् पञ्जाक्ऩि वित्यैयिऱ् सॊऩ्ऩवऱ्ऱिऩ् अऱिवु वेण्डुमॆऩ्ऱदाल् पञ्जाक्नि वित्यै यॆऩ्ऩुम् पक्तिये उबायमागिऱदु, अव्वुबायम् अऩुष्टिप्पवऩुक्कुक् कैवल्यमाम् पलऩ् कीऴे कीदैयिल् कूऱप्पॆऱ्ऱदु।
@@ -232,6 +242,11 @@ Those, thus knowing the difference between intelligent self and inanimate matter
 <details><summary>आदिदेवानन्दः</summary>
 
 On account of the passage, 'He leads them to the Brahman' (Ibid., 4.15.5), which holds that the Brahman is attained by both the knower of real nature of the self and the devotees of the Supreme Person and also because of the axiom of 'results according to efforts' (Tat-kratu-nyaya), the entity self, separated from the inanimate matter, should be constantly meditated upon as having its sole joy in absolute subservience to the Supreme Brahman who is Its self. The self's nature of finding only joy consists in absolute subservience to the Surpeme Person. This is proved from the Srutis like 'He who dwells within the self … whose body is the self' (Sa. Bra., 14.6.5.5.30).
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अथ आत्मयाथात्म्यविदः परमपुरुषनिष्ठस्य च साधारणम् अर्चिरादिकां गतिमाह
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

@@ -74,6 +74,10 @@ The word rasa is well known as referring to the sense of taste (hankering), as i
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+६०. ऎलै कौन्तेयनॆ, प्रयत्न माडुत्तिरुव पुरुषनु तिळिदवनादरू प्रमाथिगळाद इन्द्रियगळु (अवन) मनस्सन्नु बलात्कारदिन्द अपहरिसुववु.
+</details>
 </details>
 
   
@@ -113,6 +117,10 @@ The idea conveyed is that, one should therefore stabilize one's wisdom which is 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+**टिप्पनी:** 1. अविद्यॆयिन्द उण्टागुत्तिरुव वासनॆयु इल्लदन्तागुवदु ऎन्दर्थ.
+</details>
 </details>
 
 </details>

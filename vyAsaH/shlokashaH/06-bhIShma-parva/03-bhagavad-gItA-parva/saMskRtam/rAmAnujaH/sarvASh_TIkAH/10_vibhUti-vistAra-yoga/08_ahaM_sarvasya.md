@@ -41,6 +41,11 @@ I am the 'origin', namely, the cause of originating everything in this universe 
 अत्र वक्ष्यमाण-प्रकारेण सृष्ट्य्-उपयुक्त-कल्याण-गुण-योगो ऽपि गर्भितः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वस्य - चिदचिन्मिश्रस्य जगतः अहं प्रभवः - उत्पत्तिकारणं प्रभवत्यनेन इति व्युत्पत्तेः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सर्वस्य प्रभवः - The word सर्वस्य here is to be taken without any reduction in sense and hence it is explained as including everything such as the Brahma and others who are also effects. So bhashya is विचित्रचिदचिद्प्रपञ्चस्य. The word प्रभवः is not meaning mere act of creation but being the cause of creation. So उत्पत्तिकारणम् is bahshya. It includes the association of all auspicious qualities such as सर्वज्ञत्व, सर्वशक्तित्व, वात्सल्य, दया etc which are all useful for creation. मत्तः सर्वं प्रवर्तते – This shows even all the powers that Brahma and others have are also under my control. स् वाभाविकं निरङ्कुशैश्वर्यम् – The word स्वाभाविकम् eliminates all other Demigods who are known as ईश्वरs. This ऐश्वर्य of Lord is established by shruti itself and not obtained from someone else and there is nothing above this. Shruti says न तस्य ईशे कश्च न. There is no other ईश्वर for HIM – no other ruler. He is the Supreme ruler and such Supremacy is natural to HIM.
@@ -72,6 +77,11 @@ From Me proceed everything.
 <details><summary>वेङ्कटनाथः</summary>
 
 ब्रह्मादेर् अपि स्व-प्रवृत्ति-सामर्थ्यं मद्-अधीनम् इति **मत्तः सर्वम्** इत्य् अनेन विवक्षितम् इत्य् अभिप्रायेणाह -- **सर्वं मत्त एवेति**।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वं मत्त एव प्रवर्तते सर्वमित्यनेन ब्रह्माद्यधीनप्रवृत्तिरपि मदधीन इति सूचितम् ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -108,6 +118,11 @@ Thinking thus of My sovereignty, natural and unhindered, and knowing Me as endow
 <details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
 "महर्षय" इति विभूति-निरूपणम्, ततः प्राक् [[क याणगुणानामिति|कल्याण-गुणानाम् इति]] भावः ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+इति मत्वा भावसमन्विताः - मयि स्पृहयालवः । बुधाः ज्ञानिनः मां - वात्सल्यसौशील्यादि गुणविशिष्टं मां भजन्ते तदेव भावसमन्वितत्वं विशदयति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>

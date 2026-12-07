@@ -96,6 +96,11 @@ Sloka 17.8 17.8
 [[उत्तरलोके|उत्तर-श्लोके]] [[पृथकरजोवर्धकत्वोत्तया|पृथग् रजो-वर्धकत्वोक्त्या]] इहाप्य् एतत्-सम्भवात् ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आयुः प्रसिद्धं सत्त्वम् - अन्तःकरणकार्यं ज्ञानं 'द्रव्यासु व्यवसायेषु सत्त्व मिति ज्ञानविशेषे निघण्टुः । बलं प्राणादेः उपचयः, आरोग्यं धातुसाम्यादिकं सुखं प्रसिद्धम् । प्रीतिश्च तेषामायुरादीनां विवर्धकाः आयुरादिविवर्धकत्वं आयुर्वेदादिभिः श्रुत्यादिभिः प्रत्यक्षादिभिः यथायोगं ग्राह्यम् । रस्यन्त इति रासा : - मधुररसोपेततया भोग्याः मधुररसस्य रसान्तरेभ्यः शरीरस्थितौ विशेषतया उपयोगित्वम् । 'रसास्वादाम्ललवणतिक्तोष्मणकषायकाः । षट्द्रव्यमाश्रितास्ते च यथा पूर्वं बलावहाः ' । इति वाग्भटवचनसिद्धम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सत्त्वम् अन्तःकरणम्, अन्तःकरणकार्यं ज्ञानम् इह सत्त्वशब्देन उच्यते – Satva told here means internal sense organ which is mind. The effect of the mind, knowledge is told as satva here.
@@ -199,6 +204,11 @@ These foods are rich in sweet juices, wholly fatty, substantial, with 'substanti
 <details><summary>आदिदेवानन्दः</summary>
 
 They are sweet, viz., abundant in sweet juices. They are mixed with oil, viz., wholly oily. They are substantial, viz., they originate substantial effects. They are agreeable viz., they appear to the eye in beautiful forms. Food of this kind, full of Sattva-guna, is dear to the person characterised by Sattva.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+स्निग्धाः स्नेहयुक्ताः स्नेहयुक्ताहारस्य रूक्षवायुकृतशरीरविशरणनिवारकत्त्वम् आयुर्वेदसिद्धं स्थिराः - स्वसाध्यधातुबलादेः स्थैर्यसम्पादकाः हृद्या : - सन्दर्शनमात्रेण प्रीत्युत्पादकवेषाः आहारास्सात्त्विकस्य पुरुषस्य प्रियाः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

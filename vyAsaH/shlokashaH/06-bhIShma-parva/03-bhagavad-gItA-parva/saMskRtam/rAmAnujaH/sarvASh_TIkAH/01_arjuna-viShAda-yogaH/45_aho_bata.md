@@ -61,3 +61,10 @@ Alas! Coveting possessions and enjoyments, 'tis strange that we thought of commi
 अतः [[शस्त्रस्याग पत्र|शस्त्र-त्याग एव]] युक्त इति ।
 
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+उक्तम् अर्थम् निगमयति ।
+
+महत् दोष परम्पराजनकं पापं कर्तुं वयं व्यवसिताः सम्प्रवृताः ।
+</details>
