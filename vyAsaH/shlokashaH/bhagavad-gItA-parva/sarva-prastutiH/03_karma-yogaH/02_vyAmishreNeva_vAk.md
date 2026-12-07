@@ -37,7 +37,7 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 ॥3.2॥ उक्तम् अर्थं हेतूकुर्वन् द्वितीय-श्लोकार्थम् आह अत इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -50,6 +50,11 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 <details><summary>वेङ्कटनाथः</summary>
 
 अचेतनाया बुद्धेर् मोहनस्यौपचारिकत्वान् "माम्" इत्य् उक्तम्।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** You are confusing my mind with seemingly involved expressions which contradict one another; tell me decisively the one discipline by which I may obtain the highest good.
 </details>
 </details>
 
@@ -67,16 +72,6 @@ title = "02 व्यामिश्रेणेव वाक्येन"
 इव-शब्द-द्योतितम् आह प्रतिभातीति।  
 एतेन कारुणिकत्वात् त्वं तावन् न मोहयसि,  
 अहं तु मन्दो मुह्यामीत्य् उक्तं भवति।  
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-2 It seems as if, by deliberately confused language, You bewildered my intellect Tell me the one (course of action) by which I may make certain (what is to be done) and attain bliss
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** You are confusing my mind with seemingly involved expressions which contradict one another; tell me decisively the one discipline by which I may obtain the highest good.
 </details>
 </details>
 
@@ -101,9 +96,7 @@ For, firm devotion to knowledge which forms the means for the vision of the self
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-"Therefore it appears (to me) as if You bewildered me by means of confused language 103 For in regard to steadfast practice of medi- tation which constitutes the means for seeing the self and is of the nature of cessation from the activities of all the senses, the sentence
-
-Work which is of a contrary nature to it (18) the means (thereto) do that alone, is contrary and confused 104 Therefore tell me a sentence enjoining one thing only which is unconfused by nature and by which sentence I may become certam of the course to follow and attam bliss
+2 It seems as if, by deliberately confused language, You bewildered my intellect Tell me the one (course of action) by which I may make certain (what is to be done) and attain bliss "Therefore it appears (to me) as if You bewildered me by means of confused language 103 For in regard to steadfast practice of medi- tation which constitutes the means for seeing the self and is of the nature of cessation from the activities of all the senses, the sentence Work which is of a contrary nature to it (18) the means (thereto) do that alone, is contrary and confused 104 Therefore tell me a sentence enjoining one thing only which is unconfused by nature and by which sentence I may become certam of the course to follow and attam bliss
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

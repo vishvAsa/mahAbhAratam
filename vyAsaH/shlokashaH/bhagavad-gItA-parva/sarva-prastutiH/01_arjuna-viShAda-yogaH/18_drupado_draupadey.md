@@ -65,7 +65,7 @@ Drupada and the Draupadeyāḥ, Saubhadra the mighty-armed, all, O Lord of Earth
 **Translation:** Oh king dhrutharAshtra! the king of pAnchAla (dhrupadha), the sons of dhraupadhi and the son of subhadhrA [abhimanyu] who has long (powerful) hands, individually blew their respective conches.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१६-तमस्य व्याख्या दृश्या।]]
 </details>

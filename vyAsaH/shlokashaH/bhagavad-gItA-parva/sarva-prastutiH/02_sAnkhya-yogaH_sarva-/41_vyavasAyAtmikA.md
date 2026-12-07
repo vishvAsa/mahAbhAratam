@@ -49,15 +49,11 @@ title = "41 व्यवसायात्मिका"
 काम्य-कर्म-विषय-बुद्धिभ्यो हेतु-फल-वैषम्येण विशिंषन्न् उपदिशतीत्य् आह -- **काम्येति**।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆय अर्थवु:- काम्य करविषयाया - काव्य कर्मग ळन्नु कुरित, बुद्ध - (पंचमि) बुद्धिगिंतलू, मोक्षक्कॆ साधन भूतवाद कर्मवन्नु कुरित, बुद्धि॰ - बुद्धियन्नु कुरितु विशिन हॊगळुत्तारॆ. काव्य कर्मगळु फलाकांक्षॆयिंद माडल्पडुत्तवॆ. मुंदॆ हेळुव मोक्षक्कॆ साधन भूतवाद कर्मयोगदल्लादरो फलाकांक्षॆयिल्लवु, भगवत्यर्थवागि माडल्पडुवदरिंद काव्य कर्म बुद्धिगिंत, ई फलाभि संधिरहितवाद कर्मयोग बुद्दियु, हेगॆ तुंबा विलक्षणवादुदॆंबुदन्नु तिळिसुत्तारॆ. हेतु, फलगळॆरड रल्लू काम्य कर्म बुद्धिगिंत, ई कर्मयोग बुद्धियु विलक्षणवॆंदुपदेशिसिसु त्तारॆ. काम्य कर्मदिंदुंटागुव फलवु अल्पास्थिरवादुदरिंद तृणक्कॆ समान वॆंदु हेळल्पट्टिरुत्तदॆ; श्री पराशररु धर्मार्थकामॆरलमल्प का
+भाष्यावतारिकॆय अर्थवु:- काम्यकर्मविषया - काव्य कर्मग ळन्नु कुरित, बुद्ध - (पञ्चमि) बुद्धिगिन्तलू, मोक्षक्कॆ साधन भूतवाद कर्मवन्नु कुरित, बुद्धिं - बुद्धियन्नु कुरितु विशिन हॊगळुत्तारॆ. काव्य कर्मगळु फलाकाङ्क्षॆयिन्द माडल्पडुत्तवॆ. मुन्दॆ हेळुव मोक्षक्कॆ साधन भूतवाद कर्मयोगदल्लादरो फलाकाङ्क्षॆयिल्लवु, भगवत्यर्थवागि माडल्पडुवदरिन्द काव्य कर्म बुद्धिगिन्त, ई फलाभि सन्धिरहितवाद कर्मयोग बुद्दियु, हेगॆ तुम्बा विलक्षणवादुदॆम्बुदन्नु तिळिसुत्तारॆ. हेतु, फलगळॆरड रल्लू काम्य कर्म बुद्धिगिन्त, ई कर्मयोग बुद्धियु विलक्षणवॆन्दुपदेशिसिसु त्तारॆ. काम्य कर्मदिन्दुण्टागुव फलवु अल्पास्थिरवादुदरिन्द तृणक्कॆ समान वॆन्दु हेळल्पट्टिरुत्तदॆ; श्री पराशररु धर्मार्थकामॆरलमल्प का (वि. पु.) काव्यफलगळाद धर्मार्थकामगळु बेकिल्लवु; एकॆन्दरॆ अल्प कास्तॆ” अवुगळु तुम्बा तुच्छवादवुगळॆन्दु हेळिरुत्तारॆ.
 
-(वि. पु.) काव्यफलगळाद धर्मार्थकामगळु बेकिल्लवु ; एकॆंदरॆ अल्प कास्तॆ” अवुगळु तुंबा तुच्छवादवुगळॆंदु हेळिरुत्तारॆ.
-
-मूलक्कॆ अर्थवु:-हे कुरुनंदन - कुरुवंशोत्पन्ननाद अर्जुनने, इह - ई शास्त्रचोदितवाद निष्काम कर्मानुष्ठानदल्लि, व्यवसायात्मका आत्मयाथात्मनिश्चय पूर्वकवाद, बुद्धिः-बुद्धियु, एकाहि - ऒंदेयष्टॆ फलाभिसंधि रहितवागि भगवत्यर्थवागिरुवदरिंद समस्त कर्मदल्लि बुद्धियु ऒंदेरूपवादुदॆंब भाववु, अव्यवसायिनांच अंतह आत्मयाथात्म निश्चय ज्ञानविल्लदवरिगादरो, बुद्ध यः - बुद्धिगळु, बहुशाखाहि ऒंदरल्ले अनेक अवांतर फलगळिरुव प्रयुक्त अनेक विधवादवुगळु, अंतह अनेक काम्य कर्म गळू फलगळू इरुवदरिंद, अनंता8 - लॆ माडलु कूड असाध्यवागि विधविध वादवुगळु.
-
-भाष्यार्थवु :- हिंदिन श्लोकदल्लि करयोगवन्नु प्रशंशिसुव व्याजदिंद तदितर करगळु सरियल्लवॆंदू मत्तु इंतह इतर करगळिगिंत करयोगद कर गळु उत्कृष्टवादवॆंदू हेळल्पट्टवु. ईग उपदेशिसबेकिंदिरुव करगळल्लिन बुद्धि यु काव्य करगळल्लि सक्तवाद बुद्धिगिंत विलक्षणवादुदॆंदु तिळिसुत्तारॆ.
+मूलक्कॆ अर्थवु:-हे कुरुनन्दन - कुरुवंशोत्पन्ननाद अर्जुनने, इह - ई शास्त्रचोदितवाद निष्काम कर्मानुष्ठानदल्लि, व्यवसायात्मका आत्मयाथात्मनिश्चय पूर्वकवाद, बुद्धिः-बुद्धियु, एकाहि - ऒन्देयष्टॆ फलाभिसन्धि रहितवागि भगवत्यर्थवागिरुवदरिन्द समस्त कर्मदल्लि बुद्धियु ऒन्देरूपवादुदॆम्ब भाववु, अव्यवसायिनाञ्च अन्तह आत्मयाथात्म निश्चय ज्ञानविल्लदवरिगादरो, बुद्ध यः - बुद्धिगळु, बहुशाखाहि ऒन्दरल्ले अनेक अवान्तर फलगळिरुव प्रयुक्त अनेक विधवादवुगळु, अन्तह अनेक काम्य कर्म गळू फलगळू इरुवदरिन्द, अनन्ताः - लॆ माडलु कूड असाध्यवागि विधविध वादवुगळु.
 </details>
 </details>
 
@@ -78,6 +74,23 @@ Here, i.e., in every ritual sanctioned by the scriptures, the Buddhi or disposit
 यद् वा सङ्ग्राहकोपाधि-कथनम् इदम्।  
 प्रस्तुत-युद्धादि-मात्र-व्युदासाय **सर्वस्मिन्न्** इति।  
 नित्य-नैमित्तिक-काम्य-तद्-अवान्तर-विधा-भेद-सङ्ग्रहः।
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+भाष्यार्थवु:- हिन्दिन श्लोकदल्लि करयोगवन्नु प्रशंशिसुव व्याजदिन्द तदितर करगळु सरियल्लवॆन्दू मत्तु इन्तह इतर करगळिगिन्त करयोगद कर गळु उत्कृष्टवादवॆन्दू हेळल्पट्टवु. ईग उपदेशिसबेकिन्दिरुव करगळल्लिन बुद्धि यु काव्य करगळल्लि सक्तवाद बुद्धिगिन्त विलक्षणवादुदॆन्दु तिळिसुत्तारॆ. इह ऎन्दरॆ शास्त्रीये सर्त्वकरणि शास्त्रगळल्लि हेळिरुव नित्यनैमित्तिक काव्यग ळिन्द कूडिद समस्त कर्मयोगदल्लि, व्यवसायात्मिकवाद बुद्धि यु, एका - ऒन्दे, ऎन्दरॆ, मुमक्षुणानुकरणि-मोक्षार्थियिन्द अनुष्ठिसल्पट्ट कर दल्लि, बुद्धियु व्यवसायात्मिकवाद बुद्धियु, व्यवसायवॆन्दरॆ निश्चयवु, सा हि बुद्धिः - आ बुद्धियादरो, आत्मयाथात्म्यनिश्चयपूर्विका - जीवात्मन सरि याद स्वरूपद निश्चय ज्ञानपूर्वकवादुदु. इल्लि इह ऎम्बुदक्कॆ शास्त्रीये सर्त्व कर्मणि ऎन्दु वाख्यानमाडिरुवदरिन्द अशास्त्रीयगळागि प्रतिषिद्द कर गळन्नु माडुवदे सरियल्लवॆम्बुदु बोधितवु; अन्तह लौकिक करगळन्नु व्यावरिसि हेळुवदक्कागि हागॆ प्रयोगवु. इदरिन्द दुष्ट निग्रह शिष्ट परिपा लन रूप धर्मयुद्धवु क्षत्रियनिगॆ शास्त्रीय करदल्ले सेरितु ऎम्ब भाववूद्योति तवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+41 That disposition of mind which is here characterised by deter mination is single, O Arjuna (Kurunandana)!
+
+The dispositions of those who are wanting in determination have many branches and are without end.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** In this (Karma Yoga), O Arjuna, the resolute mind is one pointed towards one ideal; the irresolute minds are many branched and endless.
 </details>
 </details>
 
@@ -101,11 +114,19 @@ The Buddhi marked by resolution is the Buddhi concerned with acts which must be 
 **मुमुक्षुणेत्य्** उक्तम् उपपादयति -- **सा हीति**।
 </details>
 
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+“शास्त्रीये सर्सि करणि' ऎन्दु हेळिदुदरिन्द शास्त्र विहितगळाद नित्य नैमित्तिकगळू काव्यगळाद यज्ञयागादिगळू ऎल्लवू हेळल्पट्टवु, ई ऎल्ला करगळल्लि ऒन्दे बुद्धियु मोक्षार्थिगॆ ऎम्बुदर मुख्य तात्पर्यवेनु? ऎन्दरॆ भगवणन मूलक मोक्षफल ऒन्दे अन्तवनिगॆ बेकादुदु ऎम्बुदु. इदु सिद्धिस बेकादरॆ आत्मयाथात्म निश्चय ज्ञान पूर्वकवागिये इरबेकॆम्ब भाववु, शास्त्र दल्लि मोक्षार्थि विषयदल्लि हेळिरुवदू हागॆये ऎम्ब तात्पर्यदिन्द शास्त्रीये सर्त्व करणि ऎन्दु हेळिरुत्तारॆ. हीगॆ ऒन्दाद मोक्षफलद व्यवसायात्मकवा दुदे अन्तवन बुद्दियु ऎन्दु भाविसतक्कद्दु. शास्त्रगळल्लि हेळिरुव विधिगळॆल्ला इवनिगॆ ऒन्दे भगवणन मुखेन मोक्षफलक्कॆ साधकवागिरुववागि ऒन्दे अभि प्रायवु. आदरॆ मोक्षार्थियू नित्यनैमित्तिकगळन्नु अनुष्ठिसुवदरिन्द उपाया नुष्ठानक्कॆ प्रति बन्धकगळाद बेरॆ पाप निवरन फलविरुवाग “बुद्धिरेकेह कुरुनन्दन” ऎन्दु हेळिदुदु हेगॆ समञ्जसवॆन्दरॆ, मोक्ष फलक्कॆ इदू साधनवा दुदरिन्द अदक्कॆ साधनवागि बुद्धियु ऒन्दे ऎन्दु हेळलु एनू अभ्यन्तर विरुवदिल्लवु. इल्लि व्यवसायात्मिका बुद्दियु ऎन्ताद्दॆन्दरॆ आत्म याथात्म निश्चय पूर्वकवादुदॆन्दु हेळल्पट्टितु.
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-41 That disposition of mind which is here characterised by deter mination is single, O Arjuna (Kurunandana)! The dispositions of those who are wanting in determination have many branches and are without end.
+Here, in every rite which is in conformity with the sastras, the disposition of mind characterised by determination is single The disposition of mind characterised by determination is the disposition of mind relating to the work which ought to be performed by one who 18 desirous of salvation Vyavasaya' means determined conviction and this disposition of mind arises out of determined conviction, airived at earlier, about the true nature of the self But the disposition of mind relating to the performance of rituals intended to gain desired objects, is characterised by want of determi- nation For only so much knowledge as that the self exists distinct from the body is necessary to qualify for performing rituals leading to the attainment of particular objects of desire, but not any determined conviction about the true nature of the self.
+</details>
 
-Here, in every rite which is in conformity with the sastras, the disposition of mind characterised by determination is single The disposition of mind characterised by determination is the disposition of mind relating to the work which ought to be performed by one who 18 desirous of salvation Vyavasaya' means determined conviction and this disposition of mind arises out of determined conviction, airived at earlier, about the true nature of the self
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Now the Lord goes on to talk about the 'buddhi' concerning the acts aimed at getting release as distinguished from that related to the acts meant for achieving the desired objects: 'Iha' meaning even in rituals sanctioned in the scriptures 'vyvasaayaathmika buddhih Eka' i.e. the buddhi or mind marked by resolution has to be there.
 </details>
 </details>
 
@@ -179,29 +200,14 @@ another body. That alone is enough and not आत्मस्वरूपया�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इह ऎंदरॆ शास्त्रीये सर्त्वकरणि शास्त्रगळल्लि हेळिरुव नित्यनैमित्तिक काव्यग ळिंद कूडिद समस्त कर्मयोगदल्लि, व्यवसायात्मिकवाद बुद्धि यु, एका - ऒंदे, ऎंदरॆ, मुमक्षुणानुकरणि-मोक्षार्थियिंद अनुष्ठिसल्पट्ट कर दल्लि, बुद्धियु व्यवसायात्मिकवाद बुद्धियु, व्यवसायवॆंदरॆ निश्चयवु, साहि बुद्धि ः - आ बुद्धियादरो, आत्मयाथात्म निश्चय पूर्विका - जीवात्मन सरि याद स्वरूपद निश्चय ज्ञानपूर्वकवादुदु. इल्लि इह ऎंबुदक्कॆ शास्त्रीये सर्त्व कर्मणि ऎंदु वाख्यानमाडिरुवदरिंद अशास्त्रीयगळागि प्रतिषिद्द कर गळन्नु माडुवदे सरियल्लवॆंबुदु बोधितवु ; अंतह लौकिक करगळन्नु व्यावरिसि हेळुवदक्कागि हागॆ प्रयोगवु. इदरिंद दुष्ट निग्रह शिष्ट परिपा लन रूप धर्मयुद्धवु क्षत्रियनिगॆ शास्त्रीय करदल्ले सेरितु ऎंब भाववूद्योति तवु. “शास्त्रीये सर्सि करणि' ऎंदु हेळिदुदरिंद शास्त्र विहितगळाद नित्य नैमित्तिकगळू काव्यगळाद यज्ञयागादिगळू ऎल्लवू हेळल्पट्टवु, ई ऎल्ला करगळल्लि ऒंदे बुद्धियु मोक्षार्थिगॆ ऎंबुदर मुख्य तात्पर्यवेनु ? ऎंदरॆ भगवणन मूलक मोक्षफल ऒंदे अंतवनिगॆ बेकादुदु ऎंबुदु. इदु सिद्धिस
-
-बेकादरॆ आत्मयाथात्म निश्चय ज्ञान पूर्वकवागिये इरबेकॆंब भाववु, शास्त्र दल्लि मोक्षार्थि विषयदल्लि हेळिरुवदू हागॆये ऎंब तात्पर्यदिंद शास्त्रीये सर्त्व करणि ऎंदु हेळिरुत्तारॆ. हीगॆ ऒंदाद मोक्षफलद व्यवसायात्मकवा दुदे अंतवन बुद्दियु ऎंदु भाविसतक्कद्दु. शास्त्रगळल्लि हेळिरुव विधिगळॆल्ला इवनिगॆ ऒंदे भगवणन मुखेन मोक्षफलक्कॆ साधकवागिरुववागि ऒंदे अभि प्रायवु. आदरॆ मोक्षार्थियू नित्यनैमित्तिकगळन्नु अनुष्ठिसुवदरिंद उपाया नुष्ठानक्कॆ प्रति बंधकगळाद बेरॆ पाप निवरन फलविरुवाग “बुद्धिरेकेह कुरु नंदन” ऎंदु हेळिदुदु हेगॆ समंजसवॆंदरॆ, मोक्ष फलक्कॆ इदू साधनवा दुदरिंद अदक्कॆ साधनवागि बुद्धियु ऒंदे ऎंदु हेळलु एनू अभ्यंतर विरुवदिल्लवु. इल्लि व्यवसायात्मिका बुद्दियु ऎंताद्दॆंदरॆ आत्म याथात्म निश्चय पूर्वकवादुदॆंदु हेळल्पट्टितु. मोक्ष फलक्कॆ इदु साधनवॆंब तात्परवु. आदरॆ मोक्षार्थवागियल्लदॆ, इतर फलापेक्षॆयिंद माडिद काव्य करबुद्धिय ऎंताद्दॆंदरॆ तिळिसुत्तारॆ काव्य कर विषयातुबुद्धि - आदरॆ काव्य कर्मगळ विषयवाद बुद्धियादरो, अव्यवसायात्मिका - आत्म याथात्म निश्चय पूर्वकवादुदल्लवु, तत्रहि-आ काव्य क बुद्धिय संदर्भदल्लादरो, कामाधि कारे - कामाधिकारियल्लि, ऎंदरॆ कामनॆयिंद करवन्ननुष्ठिसुववनिगॆ अथवा कामनॆयिंद अधिकारवुळ्ळवनिगॆ, अथवा काव्य करद अधिकारत्वदल्लि अथवा काम्या धिकारत्ववन्नु बोधिसुव शास्त्रदल्लि, देहातिरिक्त इत्यादि-देहक्किंत बेरॆयागि ऒब्ब जीवात्मनिद्दानॆंब इष्टु मात्र ज्ञानवे बेकादुदु, नात्मस्वरूपयाथा त्मनिश्चयः - जीवात्मन स्वरूप निजस्थितिय निश्चयवु बेकागिरुवदिल्लवु ऎंदरॆ जीवात्मन नित्यत्व, अणुत्व, स्वयं प्रकाशत्व, आनंदत्व, भगवत कारत्व, गुणा इकयुक्तत्व, मॊदलादवुगळ ज्ञानवु बेकिल्लवु ऎंब भाववु. आदरॆ देह क्किंत बेरॆयागि आत्मनॊब्बनिद्दानॆंब ज्ञानमात्र काव्य काधिकारिगॆ आवश्य कवो ?
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-But the disposition of mind relating to the performance of rituals intended to gain desired objects, is characterised by want of determi- nation For only so much knowledge as that the self exists distinct from the body is necessary to qualify for performing rituals leading to the attainment of particular objects of desire, but not any determined conviction about the true nature of the self. (This is so) because, even if there is no determined conviction about the real nature of the
-
-65 Even the obligatory (nitya) and occasional (naimittika) rites, when discontinued in the middle, cause sin A little irregularity or incompleteness in performance brought about by illness, weakness, etc, may alone be tolerated With regard to kimya rites, intended for the accomplishment of desires, the slightest irregularity will lead not merely to deprivation of fruits, but also to sin Worldly activities also, when discontinued, bring about evil effects
+मोक्ष फलक्कॆ इदु साधनवॆम्ब तात्परवु. आदरॆ मोक्षार्थवागियल्लदॆ, इतर फलापेक्षॆयिन्द माडिद काव्य करबुद्धिय ऎन्ताद्दॆन्दरॆ तिळिसुत्तारॆ काव्य कर विषयातुबुद्धि - आदरॆ काव्य कर्मगळ विषयवाद बुद्धियादरो, अव्यवसायात्मिका - आत्म याथात्म निश्चय पूर्वकवादुदल्लवु, तत्रहि-आ काव्य क बुद्धिय सन्दर्भदल्लादरो, कामाधिकारे - कामाधिकारियल्लि, ऎन्दरॆ कामनॆयिन्द करवन्ननुष्ठिसुववनिगॆ अथवा कामनॆयिन्द अधिकारवुळ्ळवनिगॆ, अथवा काव्य करद अधिकारत्वदल्लि अथवा काम्या धिकारत्ववन्नु बोधिसुव शास्त्रदल्लि, देहातिरिक्त इत्यादि-देहक्किन्त बेरॆयागि ऒब्ब जीवात्मनिद्दानॆम्ब इष्टु मात्र ज्ञानवे बेकादुदु, नात्मस्वरूपयाथात्म्यनिश्चयः - जीवात्मन स्वरूप निजस्थितिय निश्चयवु बेकागिरुवदिल्लवु ऎन्दरॆ जीवात्मन नित्यत्व, अणुत्व, स्वयं प्रकाशत्व, आनन्दत्व, भगवत कारत्व, गुणा इकयुक्तत्व, मॊदलादवुगळ ज्ञानवु बेकिल्लवु ऎम्ब भाववु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** In this (Karma Yoga), O Arjuna, the resolute mind is one pointed towards one ideal; the irresolute minds are many branched and endless.
-
-Now the Lord goes on to talk about the 'buddhi' concerning the acts aimed at getting release as distinguished from that related to the acts meant for achieving the desired objects:
-
-'Iha' meaning even in rituals sanctioned in the scriptures 'vyvasaayaathmika buddhih Eka' i.e. the buddhi or mind marked by resolution has to be there. Those rituals which are meant for fulfilling desires are 'avyavasaathmika' meaning those marked by
-
-irresolution, since here only certain minimum level of knowledge is sufficient like 'the self is different from the body' and it does not call for knowledge about the true nature of self.
+Those rituals which are meant for fulfilling desires are 'avyavasaathmika' meaning those marked by irresolution, since here only certain minimum level of knowledge is sufficient like 'the self is different from the body' and it does not call for knowledge about the true nature of self.
 </details>
 </details>
 
@@ -284,21 +290,14 @@ Even here ‘यामिमां पुष्पितां वाचं प�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ऎंदरॆ स्वराज्यप भोगक्कॆ उपयुक्तवाद ज्ञानवादुदरिंद आवश्यक वॆंब तात्पर्यवु. मुंदिन वाक्यदिंद आत्मस्वरूप याथात्म निश्चयज्ञानवु आ कामाधिकारिगॆ हेगॆ आवश्यकविल्लवॆंबुदन्नु उपपादिसुत्तारॆ:-स्वरूपया थात्मा निश्चयेपि - जीवात्मन स्वरूपद यथावत्ताद स्थितिय निश्चयज्ञानविल्ल दिद्दरू कूड, स्वरादि इत्यादि, स्वरादि फलार्थि - स्वर्गवे मॊदलाद फल कामनॆयेनु, तत्पाधनानुष्ठान - अदन्नु साधिसुव करद अनुष्ठानवेनु, तत्प लानुभवानां - आ फलगळुपभोगवेनु, इवुगळु, संभवात् - उंटागबहुदा दुदरिंदलू, अविरोधाच्च - शास्त्रविरोधवेनू इल्लदुदरिंदलू, आत्मयाथा
-
-बेकु ऎंब तात्पर्यवु. देहातिरिक्तवागि ऒब्ब आत्मनिद्दानॆंब इष्टु मात्र ज्ञानवु स्वरादि फलगळ कामनॆयिरुववनिगॆ बेकु. एकॆंदरॆ ई देहावसानानंतर आ फलवु सिद्धिसुत्त दॆंदु शास्त्रदल्लि हेळिरुवदरिंद देहातिरिक्तनाद ऒब्ब आत्मनु इद्दानॆंब नंबिकॆयिद्दर ल्लवे स्व प्राप्तिगागि करवन्नॆसगुवनु; हागॆ नंबिकॆ इल्लदिद्दरॆ अंतह करगळन्नु अनुष्ठिसनॆंब भाववु. मोक्षप्राप्तियू, स्वर्गादिप्राप्तियू ऎरडू देहावसान नंतरवे उंटागतक्कवु; आदुदरिंद मरणानंतरवू देहातिरिक्तवागि आत्मनॊ ब्बनुंटु ऎंब ज्ञानविद्दरॆ इवॆरडक्कागियू यत्निसुवनु; ऎरडू हीगॆ समना गिरुवाग स्वर्गकामनिगॆ देहातिरिक आत्मज्ञानमात्र साकॆंदू, मोक्षार्थिगॆ आत्म स्वरूपज्ञानवॆल्ला बेकु ऎंदू हीगॆ विवेकिसि हेळलु कारणवेनु ऎंदु आक्षेप तंदरॆ, मोक्षप्राप्तियल्लि तन्न स्वस्वरूपाविर्भाव उंटागिये तत्पाप्तियादुद रिंद अंतह ज्ञानविल्लदॆ अंतह प्राप्तिगागि यत्निसनु ऎंब भाववु, स्वर्गादि फल कामनॆ यिरुववनिगॆ आत्मन यथार्थस्वरूप ज्ञानविल्लदिरुवदरिंद शास्त्रविरोध वेनू इल्लवॆंदु हेळिदुदरिंद, मोक्षार्थिगॆ इंतह स्वरूपज्ञानविल्लदिरुवदु शास्त्र विरुद्धवॆंदु हेळिदंतायितु.
+आदरॆ देह क्किन्त बेरॆयागि आत्मनॊब्बनिद्दानॆम्ब ज्ञानमात्र काव्य काधिकारिगॆ आवश्य कवो? ऎन्दरॆ स्वराज्यप भोगक्कॆ उपयुक्तवाद ज्ञानवादुदरिन्द आवश्यक वॆम्ब तात्पर्यवु. मुन्दिन वाक्यदिन्द आत्मस्वरूप याथात्म निश्चयज्ञानवु आ कामाधिकारिगॆ हेगॆ आवश्यकविल्लवॆम्बुदन्नु उपपादिसुत्तारॆ:-स्वरूपयाथात्म्यानिश्चये ऽपि - जीवात्मन स्वरूपद यथावत्ताद स्थितिय निश्चयज्ञानविल्ल दिद्दरू कूड, स्वरादि इत्यादि, स्वर्गादिफलार्थित्व - स्वर्गवे मॊदलाद फल कामनॆयेनु, तत्साधनानुष्ठान - अदन्नु साधिसुव करद अनुष्ठानवेनु, तत्फलानुभवानां - आ फलगळुपभोगवेनु, इवुगळु, सम्भवात् - उण्टागबहुदा दुदरिन्दलू, अविरोधाच्च - शास्त्रविरोधवेनू इल्लदुदरिन्दलू, आत्मयाथा बेकु ऎम्ब तात्पर्यवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-self, there can arise yearning for Svarga and such other objectives, the adoption of the means for their attainment and the enjoyment of those fruits and because (on account of this) there is no contradiction (of the teachings of the sastras).
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Acts for fulfillment of desires, with such a general understanding not calling for any definite knowledge about the true nature of self', even including desires for heaven can produce experience of fruits; and there is no contradiction from scriptures on this [here any contradiction is quashed because the differences 'in the disposition of the mind give rise to different results';].
+(This is so) because, even if there is no determined conviction about the real nature of the 65 Even the obligatory (nitya) and occasional (naimittika) rites, when discontinued in the middle, cause sin A little irregularity or incompleteness in performance brought about by illness, weakness, etc, may alone be tolerated With regard to kimya rites, intended for the accomplishment of desires, the slightest irregularity will lead not merely to deprivation of fruits, but also to sin Worldly activities also, when discontinued, bring about evil effects self, there can arise yearning for Svarga and such other objectives, the adoption of the means for their attainment and the enjoyment of those fruits and because (on account of this) there is no contradiction (of the teachings of the sastras).
 </details>
 </details>
 
@@ -319,11 +318,6 @@ The Buddhi (mental disposition) marked by resolution has a single aim, because i
 नापि समुदाय-गोचरत्वात् तद्-योगः, काम्य-कर्मस्व् अपि तत्-साम्याद्  
 इत्य् अत उक्तम् -- **एक-फल-साधन-विषयतयेति**।
 </details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-मुंदॆ मोक्षार्थिगॆ सत्व करगळल्लि ज्ञानवु ऒंदेरीति हेगॆंबुदन्नु उपपादिसुत्तारॆ:-सेयं व्यवसायात्मिका बुद्धि अंतह ई जीवात्म याथात्म निश्चयवुळ्ळ बुद्धियु, एकफलसाधन विषय तया एका - ऒंदे फलवन्नु साधिसुव विषयवादुदरिंद ऒंदे ऎंब भाववु.
-</details>
 </details>
 
 एकस्मै मोक्ष-फलाय हि मुमुक्षोः सर्वाणि कर्माणि विधीयन्ते।  
@@ -341,6 +335,18 @@ For, as far as one desiring release is concerned, all acts are enjoined only for
 **सर्वाणीति** -- नित्य-नैमित्तिक-काम्यानां सर्वेषां कर्मणां मुमुक्षुणा ऽनुष्ठितानां  
 साक्षात् परम्परया वा मोक्ष-साधनोपकारित्वेन मोक्ष एक एव प्रधानं फलम्।  
 "सर्वम् आयुर् एति" \[छां.उ.4।11।2\] इत्याद्य्-अवान्तर-फलाभिधानम् अपि तद्-उपयोगित्व-मात्राद् इति भावः।
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+देहातिरिक्तवागि ऒब्ब आत्मनिद्दानॆम्ब इष्टु मात्र ज्ञानवु स्वरादि फलगळ कामनॆयिरुववनिगॆ बेकु. एकॆन्दरॆ ई देहावसानानन्तर आ फलवु सिद्धिसुत्त दॆन्दु शास्त्रदल्लि हेळिरुवदरिन्द देहातिरिक्तनाद ऒब्ब आत्मनु इद्दानॆम्ब नम्बिकॆयिद्दर ल्लवे स्व प्राप्तिगागि करवन्नॆसगुवनु; हागॆ नम्बिकॆ इल्लदिद्दरॆ अन्तह करगळन्नु अनुष्ठिसनॆम्ब भाववु. मोक्षप्राप्तियू, स्वर्गादिप्राप्तियू ऎरडू देहावसान नन्तरवे उण्टागतक्कवु; आदुदरिन्द मरणानन्तरवू देहातिरिक्तवागि आत्मनॊ ब्बनुण्टु ऎम्ब ज्ञानविद्दरॆ इवॆरडक्कागियू यत्निसुवनु; ऎरडू हीगॆ समना गिरुवाग स्वर्गकामनिगॆ देहातिरिक आत्मज्ञानमात्र साकॆन्दू, मोक्षार्थिगॆ आत्म स्वरूपज्ञानवॆल्ला बेकु ऎन्दू हीगॆ विवेकिसि हेळलु कारणवेनु ऎन्दु आक्षेप तन्दरॆ, मोक्षप्राप्तियल्लि तन्न स्वस्वरूपाविर्भाव उण्टागिये तत्पाप्तियादुद रिन्द अन्तह ज्ञानविल्लदॆ अन्तह प्राप्तिगागि यत्निसनु ऎम्ब भाववु, स्वर्गादि फल कामनॆ यिरुववनिगॆ आत्मन यथार्थस्वरूप ज्ञानविल्लदिरुवदरिन्द शास्त्रविरोध वेनू इल्लवॆन्दु हेळिदुदरिन्द, मोक्षार्थिगॆ इन्तह स्वरूपज्ञानविल्लदिरुवदु शास्त्र विरुद्धवॆन्दु हेळिदन्तायितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Acts for fulfillment of desires, with such a general understanding not calling for any definite knowledge about the true nature of self', even including desires for heaven can produce experience of fruits; and there is no contradiction from scriptures on this [here any contradiction is quashed because the differences 'in the disposition of the mind give rise to different results';].
+
+All Karmas in the case of a mumukshu (the one desiring liberation) are aimed at one single goal or accomplishment of a single fruit viz release; scriptures have also this single purpose; the Buddhi required in the performance of Karmas or acts is also single.
 </details>
 </details>
 
@@ -361,9 +367,9 @@ Therefore, since the purpose of the scriptures here is one only (i.e., liberatio
 एक-शास्त्रार्थ-गोचरत्वाद् एकेत्य् उच्यत इत्य् अर्थः।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-This same disposition of mind characterised by determination is single on account of its being concerned with the accomplishment of a single fruit For to one who is desirous of salvation all rituals are enjoined only for the attainment of the single fruit of salvation There- fore, since the purpose aimed at by the sastras (for such a person) is one only, the disposition of the mind in regard to all rituals cannot but be single
+मुन्दॆ मोक्षार्थिगॆ सत्व करगळल्लि ज्ञानवु ऒन्देरीति हेगॆम्बुदन्नु उपपादिसुत्तारॆ:-सेयं व्यवसायात्मिका बुद्धि अन्तह ई जीवात्म याथात्म निश्चयवुळ्ळ बुद्धियु, एकफलसाधनविषयतयैका - ऒन्दे फलवन्नु साधिसुव विषयवादुदरिन्द ऒन्दे ऎम्ब भाववु. आदन्ने इन्नू उपपादिसुत्तारॆ:- एकस्मै मोक्षफलाय हि - ऒन्देयाद मोक्षवॆम्ब फलक्कागियल्लवे, मुमुक्षोः सर्वाणि कर्माणि विधीयन्ते - मोक्षार्थिगॆ समस्त कर्मगळू विधिसल्पट्टिवॆ; निगमन माडि हेळुत्तारॆ: अतः-आ कारणदिन्द, शास्त्रा कात् - मोक्षारिगॆ समस्त शास्त्राभिप्रायवू ऒन्दे यादुदरिन्द, सर्वकर्मविषया बुद्धिः - नित्य नैमित्तिक काव्यरूप समस्त कर्म गळ विषयवाद बुद्धियु, एकैव - ऒन्दॆये ऎम्बुदु सिद्धवु.
 </details>
 </details>
 
@@ -386,9 +392,14 @@ For example, the set of six sacrifices, beginning with Agneya with all their sub
 तथा चैक-शास्त्रार्थ-गोचरतया तद्-बुद्धिर् अप्य् एकैव, तद्वद् इत्य् अर्थः।
 </details>
 
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+मुन्दॆ ऒन्दु दृष्टान्त मूलक ऒन्दे ऎम्बुदन्नु स्थापिसुत्तारॆ - यथा - हेगॆ, सेतिकर्तव्यताकानाम् - क्रमानुगुणवागि ऒट्टिगॆ माडबेकागिरुव, षण्णां - आराद, आग्नेयादीनां - आत्मीय, अग्नि सोमाय, उपांशुयाज, ऎरडु ऐन्द्र, ऐन्द्राग्नि ऎम्ब आरु यागगळिगॆ, फलसाधनतया - ऒन्दाद स्वर्गफलवन्नु साधिसिकॊडुव आकारदिन्दलू, एकशास्त्रार्थतया - ऒन्दे शास्त्राभिप्रायवन्नु हॊन्दिरुवदरिन्दलू तद्विषया बुद्धि -आ आरु यागगळ विषयवाद बुद्दि यु, एका - ऒन्दॆयो, तद्वत् इत्यस्थ - हागॆये इल्लियू ऎम्बभिप्रायवु.
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-The meaning is that this is to be understood in the same manner as in the following (instance) The group of six sacrifices, beginning with the Agneya with all their elements and subordinate parts, (though enjoined to be performed in separate passages), serves a single purpose of the sastras, on account of their being the means for the accom- plishment of a single fruit and in consequence the disposition of mind with reference to these is one and the same.
+This same disposition of mind characterised by determination is single on account of its being concerned with the accomplishment of a single fruit For to one who is desirous of salvation all rituals are enjoined only for the attainment of the single fruit of salvation There- fore, since the purpose aimed at by the sastras (for such a person) is one only, the disposition of the mind in regard to all rituals cannot but be single The meaning is that this is to be understood in the same manner as in the following (instance) The group of six sacrifices, beginning with the Agneya with all their elements and subordinate parts, (though enjoined to be performed in separate passages), serves a single purpose of the sastras, on account of their being the means for the accom- plishment of a single fruit and in consequence the disposition of mind with reference to these is one and the same.
 </details>
 </details>
 
@@ -407,6 +418,21 @@ But the Buddhi of the irresolute ones who are engaged in rituals for winning suc
 **फलानन्त्याद् अनन्ता** इति।  
 फल-बाहुल्यात् स्वर्गाद्य्-अनन्त-फल-भेदेन तत्-साधनानाम् अपि कर्मणां भिन्न-शास्त्रार्थत्वात्  
 तद्-विषय-बुद्धयो ऽपि यावत्-फल-भेदं भेदिन्य इत्य् अर्थः।
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+दरो ऎन्दरॆ काव्यकगळन्नु फलाभि सन्धि पूरैक माडुववरिगादरो अवरु ऎन्तवरॆन्दरॆ, स्वर, पुत्र, पशु, अन्न मॊदलाद, फलसाधनकर्माधिकृतानां - फलगळन्नु साधिसिकॊडुव काधिकारिगळिगादरो बुद्धयः - बुद्दिगळु, अवरु गळ अपेक्षिसुव, फलाना त फलानात् - फलगळु अनन्यगळादुदरिन्द, अनन्ना - अनन्य वादवुगळु, तत्रापि - अवुगळल्लियू कूड, बहुशाखाः - ऒन्दॊन्दरल्ल अवां तर फलगळिरुवदरिन्द बहुशाखॆयुळ्ळवुगळु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+But the dispositions of those who are wanting in determination (ae, the conviction that all works done without desire for fruit help in the attainment of salvation) and are engaged in the performance of rituals for the accomplishment of such fruits as Starga, sons, cattle, food etc, are without end, on account of (the number of) fruits being without end and even there they have many branches.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The single injunction or scriptural authority comprises performance of Aagneya, Agnishomeeya etc forming a set of six 'yaagaas', all aimed at one fruit and the Buddhi concerning these is one only.
 </details>
 </details>
 
@@ -451,21 +477,19 @@ It is extremely difficult to get मुमुक्षुत्व. निर्
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदन्ने इन्नू उपपादिसुत्तारॆ:- एक मोक्षाख्य फलायहि - ऒंदेयाद मोक्षवॆंब फलक्कागियल्लवे, मुदुको साणिकर्माणि विधीय - मोक्षार्थिगॆ समस्त कर्मगळू विधिसल्पट्टिवॆ ; निगमन माडि हेळुत्तारॆ : अतः-आ कारणदिंद, शास्त्रा कात् - मोक्षारिगॆ समस्त शास्त्राभिप्रायवू ऒंदे यादुदरिंद, सर्वकरविषया बुद्धि 8 - नित्य नैमित्तिक काव्यरूप समस्त कर्म गळ विषयवाद बुद्धियु, एकैव - ऒ॰दॆये ऎंबुदु सिद्धवु. मुंदॆ ऒंदु दृष्टांत मूलक ऒंदे ऎंबुदन्नु स्थापिसुत्तारॆ - यथा - हेगॆ, सतिकत्रव्य ताकानां - क्रमानुगुणवागि ऒट्टिगॆ माडबेकागिरुव, षण्णां - आराद, आग्नॆ यादीनां - आत्मीय, अग्नि सोमाय, उपांशुयाज, ऎरडु ऐंद्र, ऐंद्राग्नि ऎंब आरु यागगळिगॆ, एकफलसाधन तया - ऒंदाद स्वर्गफलवन्नु साधिसिकॊडुव आकारदिंदलू, एकशास्त्रारतया - ऒंदे शास्त्राभिप्रायवन्नु हॊंदिरुवदरिंदलू तद्विषया बुद्धि -आ आरु यागगळ विषयवाद बुद्दि यु, एका - ऒंदॆयो, तद्वत् इत्यस्थ - हागॆये इल्लियू ऎंबभिप्रायवु.
-
-दरो ऎंदरॆ काव्यकगळन्नु फलाभि संधि पूरैक माडुववरिगादरो अवरु ऎंतवरॆंदरॆ, स्वर, पुत्र, पशु, अन्न मॊदलाद, फलसाधन कराधिकृतानां - फलगळन्नु साधिसिकॊडुव काधिकारिगळिगादरो बुद्धयः - बुद्दिगळु, अवरु गळ अपेक्षिसुव, फलाना त फलानात् - फलगळु अनन्यगळादुदरिंद, अनन्ना - अनन्य वादवुगळु, तत्रापि - अवुगळल्लियू कूड, बहुशाखाः - ऒंदॊंदरल्ल अवां तर फलगळिरुवदरिंद बहुशाखॆयुळ्ळवुगळु. हेगॆ बहुशाखॆयुळ्ळवॆंबुदन्नु मुंदिन वाक्यदिंद विवरिसुत्तारॆ. दर्शपूर्णवासाद करणि - दर्शपूर्ण मासवे मॊदलाद कर्मवु एकस्ट्‌फलाय जोडितेपि - ऒंदे स्वर्ग फल पगागि विधिसिद्दरू, “आयुराशास्त्र” इत्यादि, ई यजमाननु दीर्घायु सृन्नू अपेक्षिसुत्तानॆ, सत्संतानवन्नु अपेक्षिसुत्तानॆ, इत्याद्यवगत फलान्नर भेदेन - इवे मॊदलादवुगळल्लि तोरि बरुव मुख वल्लद इतर फल भेददिंद, बहुशाखंच विद्यते - बहु शाखॆयन्नु हॊंदिरोणवू उंटु ; इदरिंद, मोक्षार्थिय बुद्धियु मोक्षवॆंब मुख्य फलवन्नु साधिसि कॊडुवदागि ऒंदे ऎंदू, काव्यकर्मगळन्नु फलक्कागि अनुष्ठिसुववर बुद्धिगळु प्रधानफल भेद गळिंद अनंकगळॆंदू, अवुगळल्लि ऒंदॆंदरल्लण अप्रधान अवांतर फल भेदग ळिंद बहुशाखॆगळुळ्ळवॆंदू हेळल्पट्टितु.
+हेगॆ बहुशाखॆयुळ्ळवॆम्बुदन्नु मुन्दिन वाक्यदिन्द विवरिसुत्तारॆ. दर्शपूर्णमासादौ कर्मणि - दर्शपूर्ण मासवे मॊदलाद कर्मवु एकस्ट्‌फलाय जोडितेपि - ऒन्दे स्वर्ग फल पगागि विधिसिद्दरू, “आयुर् आशास्ते” इत्यादि, ई यजमाननु दीर्घायु सृन्नू अपेक्षिसुत्तानॆ, सत्सन्तानवन्नु अपेक्षिसुत्तानॆ, इत्याद्यवगतावान्तरफलभेदेन - इवे मॊदलादवुगळल्लि तोरि बरुव मुख वल्लद इतर फल भेददिन्द, बहुशाखात्वं च विद्यते - बहु शाखॆयन्नु हॊन्दिरोणवू उण्टु; इदरिन्द, मोक्षार्थिय बुद्धियु मोक्षवॆम्ब मुख्य फलवन्नु साधिसि कॊडुवदागि ऒन्दे ऎन्दू, काव्यकर्मगळन्नु फलक्कागि अनुष्ठिसुववर बुद्धिगळु प्रधानफल भेद गळिन्द अनङ्कगळॆन्दू, अवुगळल्लि ऒन्दॆन्दरल्लण अप्रधान अवान्तर फल भेदग ळिन्द बहुशाखॆगळुळ्ळवॆन्दू हेळल्पट्टितु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-But the dispositions of those who are wanting in determination (ae, the conviction that all works done without desire for fruit help in the attainment of salvation) and are engaged in the performance of rituals for the accomplishment of such fruits as Starga, sons, cattle, food etc, are without end, on account of (the number of) fruits being without end and even there they have many branches. In rituals like the Darsa-purnamasa (or the new moon and full moon sacrifices collectively), even though they are each prescribed for the attainment of a single fruit, there arises to these the character of having many branches, on account of distinctions about secondary fruits, as evidenced in (inter- cessions for blessings such as.) "He desires long life "(?). Hence the dispositions of those who are wanting in determination, have many branches and are without end
+In rituals like the Darsa-purnamasa (or the new moon and full moon sacrifices collectively), even though they are each prescribed for the attainment of a single fruit, there arises to these the character of having many branches, on account of distinctions about secondary fruits, as evidenced in (inter- cessions for blessings such as.) "He desires long life "(?).
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-All Karmas in the case of a mumukshu (the one desiring liberation) are aimed at one single goal or accomplishment of a single fruit viz release; scriptures have also this single purpose; the Buddhi required in the performance of Karmas or acts is also single. The single injunction or scriptural authority comprises performance of Aagneya, Agnishomeeya etc forming a set of six 'yaagaas', all aimed at one fruit and the Buddhi concerning these is one only. Those who have irresolute Buddhi in regard to knowledge about self but conduct rituals for gaining sons, cattle, food, heaven etc have both Buddhi and fruits endless. Even though meant for one fruit the performance of Darshapoornamaasa ritual (Taittriya Braahmana III-5-10-23) it opens up many branches/many secondary fruits as seen in passages: 'He wishes to have a long life'. Hence those with irresolute buddhi are endless and have many branches. So much has been stated here: Renouncing all fruits, both primary and secondary, related to day-to-day and occasional rituals and having moksha / release as the one single goal, all these rituals should be performed consistent with one's capacity, varna and one's station in life (41).
+Those who have irresolute Buddhi in regard to knowledge about self but conduct rituals for gaining sons, cattle, food, heaven etc have both Buddhi and fruits endless.
 </details>
 </details>
 
@@ -560,23 +584,26 @@ For a मुमुक्षु even अवान्तरफलs will be only to
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अतः - आ कारणदिंद, अव्यवसा इनां - आत्मस्वरूप याथात्म निश्चयवल्लद फलक्कागि अनुष्ठिसुव काव्य कर्ममाडुववरिगॆ, बुद्धिगळु, अनन्यगळू मत्तु बहु शाखॆगळुळ्ळवु, एत दुं भवति - ताराभि प्रायवु एनॆंदरॆ - नित्येषु नैमिति केषु करसु- नित्य मित्तिक कगळल्लि, यानि - याव, प्रधान फलान्यवांतर फलानि - मुख्य फलगळू मत्तु मुख्यवादवुगळल्लद इतर फलगळू, शूयमाणानि - श्रुतिग इल्लि हेळल्पट्टिवॆयो, तानिसाणि - अवॆल्लवन्नू, परित्यज्य - चन्नागि त्यजिसि, मोक फलतया मोक्ष फल वॊंदन्नु साधिसिकॊडुवदॆंब भावनॆयिंदलू, एकश स्वार्थतया - ऎल्लवू ऒंदे शास्त्रार्थवन्नु बोधिसुत्तवॆ ऎंब भावनॆ यिंदलू, सत्व करानुष्ठयानि - ई सर्व नित्य नैमित्तिक कर्मगळू अनुष्ठिसतक्कवु, काम्यानिच - काव्य करगळादरो, स्ववल्लोश्र मोचितानि - तन्न तन्न वल्ला श्रमगळिगॆ योग्यवादवुगळन्नु मात्रवे तत्रलानि परित्यज्य -
-
-यानि-इति ॥ ४१ ॥
-
-आया कम्य कर्मगळ फलगळन्नु संपूर्णवागि बिट्टु मोक्षसाधन तया - मोक्षक्कॆ अवू कूड साधनवॆंब बुद्धियिंद, नित्य नैमित्तिक्कॆ रेकीकृत्य . नित्य नैमित्तिकगळॊंदिगॆ एकीभविसिद हागॆ भाविसि, ऎंदरॆ अवुगळ हागॆ इवू ऎंदु भाविसि, ऒंदे फलवन्नु साधिसुवदरिंद ऒंदे शास्त्रार्थवन्नु बोधिसुत्तदॆंदु भाविसि, यथाबलं - तन्न शक्त नुसारवागि, अनुषो यानि - अनुष्ठिसतक्कवु गळु इति - ऎंबुदु मुख्य तात्पर्यवु ; यथाबलं ऎंदु हेळिरुवदरिंद मोक्षार्थिगॆ काव्यगळल्लि एनादरू अण्ण वैकल्यगळुंटादरॆ हेगॆ प्रत्यवायविल्लवो हागॆये नित्य नैमित्तिकगळल्लि कूड अ वैकल्यगळुंटादरू प्रत्यवायविल्ल वॆंब भाववु तोरि बरुत्तदॆ. इदरिंद शास्त्र चोदितगळाद कर्मगळु मूरु विधवु. (१) नित्य (२) नैमित्तिक (३) काव्यवॆंबदागि इवुगळल्लि नित्य नैमित्तिक गळु आवश्यकवागि अनुष्ठिसलेबेकु, आदुदरिंद इवू कयोगदल्लि मुख्य वागि इरतक्कवुगळे, बिट्टरॆ प्रत्यवाय उंटु. अवुगळू स्ववर्णाश्रमोचित नादवुगळन्ने अनुष्ठिसतक्कवु. इदु व्यक्तवादुदरिंदले काव्य कानुष्ठानक्कॆ मात्र स्ववाश्रमोचितवादवुगळागिरबेकॆंदु हेळल्पट्टवु. मोक्षार्थिगॆ मो क्षेतर फलदल्लि अभिप्रायविल्लदुदरिंद आतनु ई मूरु विध करगळन्ननुष्ठिसुवा गलू अवुगळिंद प्राप्तवागुव फलगळन्नु संपूर्णवागि तॆरॆयतक्कद्दु, एना दरू ईश्वर कृपॆयिंद प्राप्तवादरू मोक फलसाधनक्कागि प्राप्तवायि तॆंदू सत्व शास्त्रार्थवू हीगॆ ऎंदू, आ मोक्षार्थिय बुद्दियु व्यवसाया त्मकवागि ऒंदे ऎंबभिप्रायवु. फलापेक्षॆयिंद माडुववन बुद्दिगळादरो अव्यवसायात्मकवागि अनेकवादवू मत्तु बहु शाखॆगळुळ्ळवू ऎंदु हेळल्पट्टितु.
+अतः - आ कारणदिन्द, अव्यवसायिनां - आत्मस्वरूप याथात्म निश्चयवल्लद फलक्कागि अनुष्ठिसुव काव्य कर्ममाडुववरिगॆ, बुद्धिगळु, अनन्यगळू मत्तु बहु शाखॆगळुळ्ळवु, एतद् उक्तं भवति - ताराभि प्रायवु एनॆन्दरॆ - नित्येषु नैमित्तिकेषु कर्मसु- नित्य मित्तिक कगळल्लि, यानि - याव, प्रधानफलान्य् अवान्तरफलानि - मुख्य फलगळू मत्तु मुख्यवादवुगळल्लद इतर फलगळू, श्रूयमाणानि - श्रुतिग इल्लि हेळल्पट्टिवॆयो, तानि सर्वाणि - अवॆल्लवन्नू, परित्यज्य - चन्नागि त्यजिसि, मोक फलतया मोक्ष फल वॊन्दन्नु साधिसिकॊडुवदॆम्ब भावनॆयिन्दलू, एकशास्त्रार्थतया - ऎल्लवू ऒन्दे शास्त्रार्थवन्नु बोधिसुत्तवॆ ऎम्ब भावनॆ यिन्दलू, सत्व करानुष्ठयानि - ई सर्व नित्य नैमित्तिक कर्मगळू अनुष्ठिसतक्कवु, काम्यानिच - काव्य करगळादरो, स्ववर्णाश्रमोचितानि - तन्न तन्न वल्ला श्रमगळिगॆ योग्यवादवुगळन्नु मात्रवे तत्रलानि परित्यज्य - आया कम्य कर्मगळ फलगळन्नु सम्पूर्णवागि बिट्टु मोक्षसाधन तया - मोक्षक्कॆ अवू कूड साधनवॆम्ब बुद्धियिन्द, नित्य नैमित्तिक्कॆ रेकीकृत्य. नित्य नैमित्तिकगळॊन्दिगॆ एकीभविसिद हागॆ भाविसि, ऎन्दरॆ अवुगळ हागॆ इवू ऎन्दु भाविसि, ऒन्दे फलवन्नु साधिसुवदरिन्द ऒन्दे शास्त्रार्थवन्नु बोधिसुत्तदॆन्दु भाविसि, यथाबलं - तन्न शक्त नुसारवागि, अनुषो यानि - अनुष्ठिसतक्कवु गळु इति - ऎम्बुदु मुख्य तात्पर्यवु; यथाबलं ऎन्दु हेळिरुवदरिन्द मोक्षार्थिगॆ काव्यगळल्लि एनादरू अण्ण वैकल्यगळुण्टादरॆ हेगॆ प्रत्यवायविल्लवो हागॆये नित्य नैमित्तिकगळल्लि कूड अ वैकल्यगळुण्टादरू प्रत्यवायविल्ल वॆम्ब भाववु तोरि बरुत्तदॆ. इदरिन्द शास्त्र चोदितगळाद कर्मगळु मूरु विधवु. (१) नित्य (२) नैमित्तिक (३) काव्यवॆम्बदागि इवुगळल्लि नित्य नैमित्तिक गळु आवश्यकवागि अनुष्ठिसलेबेकु, आदुदरिन्द इवू कयोगदल्लि मुख्य वागि इरतक्कवुगळे, बिट्टरॆ प्रत्यवाय उण्टु. अवुगळू स्ववर्णाश्रमोचित नादवुगळन्ने अनुष्ठिसतक्कवु. इदु व्यक्तवादुदरिन्दले काव्य कानुष्ठानक्कॆ मात्र स्ववाश्रमोचितवादवुगळागिरबेकॆन्दु हेळल्पट्टवु. मोक्षार्थिगॆ मो क्षेतर फलदल्लि अभिप्रायविल्लदुदरिन्द आतनु ई मूरु विध करगळन्ननुष्ठिसुवा गलू अवुगळिन्द प्राप्तवागुव फलगळन्नु सम्पूर्णवागि तॆरॆयतक्कद्दु, एना दरू ईश्वर कृपॆयिन्द प्राप्तवादरू मोक फलसाधनक्कागि प्राप्तवायि तॆन्दू सत्व शास्त्रार्थवू हीगॆ ऎन्दू, आ मोक्षार्थिय बुद्दियु व्यवसाया त्मकवागि ऒन्दे ऎम्बभिप्रायवु. फलापेक्षॆयिन्द माडुववन बुद्दिगळादरो अव्यवसायात्मकवागि अनेकवादवू मत्तु बहु शाखॆगळुळ्ळवू ऎन्दु हेळल्पट्टितु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-This is what 18 said Whatever fruits, primary and secondary, are laid down in the scriptures in relation to obligatory and occasional rites, they should all be given up and with salvation as the only fruit (in view), all rites should be performed as having (this) common purpose in the sastras Also, among rites intended for the fulfilment of objects of desire, those which are suited to one's caste and stage in life (or asrama) should be performed to the extent of one's capacity, after giving up their several fruits and treating them as the means for the attain- ment of salvation and, in consequence, as of the same nature as obli- gatory and occasional rites
-
-Then He condemns those who perform religious rites intended for the attainment of special objects of desire
+Hence the dispositions of those who are wanting in determination, have many branches and are without end This is what 18 said Whatever fruits, primary and secondary, are laid down in the scriptures in relation to obligatory and occasional rites, they should all be given up and with salvation as the only fruit (in view), all rites should be performed as having (this) common purpose in the sastras Also, among rites intended for the fulfilment of objects of desire, those which are suited to one's caste and stage in life (or asrama) should be performed to the extent of one's capacity, after giving up their several fruits and treating them as the means for the attain- ment of salvation and, in consequence, as of the same nature as obli- gatory and occasional rites Then He condemns those who perform religious rites intended for the attainment of special objects of desire
 
 **Notes:**  
 66 The reference 18 to six sacrifices known as the Agneyu, the 4gnisomiya, the two Andras, the Andragna and the Upåmáu They are enjoined in six different commandments in the Vedas It is laid down in Taitt Sam (II 2 5) that it is obligatory on the part of one desirous of Starga to perform them all The six sacrifices become reduced to two groups when they are referred to merely as full-moon and new-moon sacrifices (Ibid. I 6 9 1-2) They become further reduced to one composite ritual from the point of view of a person, desirous of obtaining the fruit accruing from their performance (Cf. Kat Sr S. IV. 3. 47).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Even though meant for one fruit the performance of Darshapoornamaasa ritual (Taittriya Braahmana III-5-10-23) it opens up many branches/many secondary fruits as seen in passages: 'He wishes to have a long life'.
+
+Hence those with irresolute buddhi are endless and have many branches.
+
+So much has been stated here: Renouncing all fruits, both primary and secondary, related to day-to-day and occasional rituals and having moksha / release as the one single goal, all these rituals should be performed consistent with one's capacity, varna and one's station in life (41).
 </details>
 </details>
 </details>

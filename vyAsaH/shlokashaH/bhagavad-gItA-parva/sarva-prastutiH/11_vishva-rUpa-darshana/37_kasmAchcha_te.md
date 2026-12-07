@@ -89,17 +89,13 @@ Sloka 37 – second half
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆय अर्थवु :- युक्त तामेव आ युक्ततॆयन्ने, उप पादयति-समर्थनॆयन्नु माडि हेळुत्तानॆ. हिंदिन श्लोकदल्लि अनुकूलराद वरॆल्लरू निन्नन्नु स्तोत्र माडि नमस्कारादिगळन्नु माडुवदु युक्तवे सरि ऎंदु हेळिदनु, आ युक्ततॆगॆ कारणवन्नु हेळि तन्न अभिप्रायवन्ने समर्थनॆ माडि हेळुत्तानॆ.
+भाष्यावतारिकॆय अर्थवु:- युक्त तामेव आ युक्ततॆयन्ने, उप पादयति-समर्थनॆयन्नु माडि हेळुत्तानॆ. हिन्दिन श्लोकदल्लि अनुकूलराद वरॆल्लरू निन्नन्नु स्तोत्र माडि नमस्कारादिगळन्नु माडुवदु युक्तवे सरि ऎन्दु हेळिदनु, आ युक्ततॆगॆ कारणवन्नु हेळि तन्न अभिप्रायवन्ने समर्थनॆ माडि हेळुत्तानॆ.
 
-मूलक्कॆ अर्थवु:-महार्त्म-महत्ताद स्वरूपवुळ्ळवने ! गरी यसे“नतत्समश्चाभ्यधिक शूयते” ऎंदु (शे. ८) श्रुतियल्लि हेळिरुव हागॆ ऎल्ला आत्मरुगळिगिंत श्रेष्ठनाद, मत्तु ब्रह्मणोपि- प्रथम क्षेत्रज्ञनाद चतुर्मुखनिगू कूड, आदिकर मूलकरवाद, ते-निनगॆ कस्मात् याव कारणदिंद, ननमेर्र-नमस्करिसदे इरुवरु ? ऎंदरॆ नमस्करिसदॆ इरलु कारणवे इल्लवु. ऎल्लरिगिंतलू नीनु सर्वोत्कृष्टनु. चतुर्मुखने मॊद लाद ऎल्ला प्रजॆगळिगू आदियागि निन्न नाभीकमलदिंद आतनन्नु सृष्टिसिरु श्रीये. हीगिरुवाग नीनु चतुरुखमॊदलाद सत्वरिंदलू नमस्करिसल्पडदे इरलु कारणवे इल्लवॆंब भाववु. हागादरॆ रक्षस्सुगळु निन्नन्नु नोडि ओडि होदरल्ला, रावणनु “ ननमेयं” ऎंदु हेळि नमस्करिसदे होदनल्ला
+मूलक्कॆ अर्थवु:-महार्त्म-महत्ताद स्वरूपवुळ्ळवने! गरी यसे“नतत्समश्चाभ्यधिक शूयते” ऎन्दु (शे. ८) श्रुतियल्लि हेळिरुव हागॆ ऎल्ला आत्मरुगळिगिन्त श्रेष्ठनाद, मत्तु ब्रह्मणोपि- प्रथम क्षेत्रज्ञनाद चतुर्मुखनिगू कूड, आदिकर मूलकरवाद, ते-निनगॆ कस्मात् याव कारणदिन्द, ननमेर्र-नमस्करिसदे इरुवरु? ऎन्दरॆ नमस्करिसदॆ इरलु कारणवे इल्लवु. ऎल्लरिगिन्तलू नीनु सर्वोत्कृष्टनु. चतुर्मुखने मॊद लाद ऎल्ला प्रजॆगळिगू आदियागि निन्न नाभीकमलदिन्द आतनन्नु सृष्टिसिरु श्रीये. हीगिरुवाग नीनु चतुरुखमॊदलाद सत्वरिन्दलू नमस्करिसल्पडदे इरलु कारणवे इल्लवॆम्ब भाववु. हागादरॆ रक्षस्सुगळु निन्नन्नु नोडि ओडि होदरल्ला, रावणनु “ ननमेयं” ऎन्दु हेळि नमस्करिसदे होदनल्ला ?॥३६॥ ऎन्दरॆ निन्नल्लि गरियस्क उण्टॆम्ब ज्ञान अवरिगिल्लवु; एकॆन्दरॆ निन्न गरीय वन्नु तिळिदु अनुग्रहवन्नु हॊन्दुवदक्कागि नमस्करिसलु, अवर दुष्कृतवु, प्रति बन्धकवायितॆम्ब भाववु. इन्नॊन्दु मुख्य विषयवन्नू गरीयसे ब्रह्म होप्यादिकरे ऎम्ब ई प्रयोगदिन्द ग्रहिसबहुदु, एनॆन्दरॆ-लोकदल्लॆल्ला परमात्मनॊब्बने यागि सत्ववू मिथ्यावादरॆ, ऒब्बने इरुवाग गरीयवू, इदन्नु बोधिसुव ई निस्समाभ्यधिक श्रुतियू सह हेगॆ कूडुत्तवॆ? गीतॆयू श्रुतियू मिथ्यावादक्कॆ ऎल्लियू आस्पदवन्नु कॊट्टिल्लवु. इल्लि ब्रह्मणोपि आदिकरा ऎम्बल्लि अपि शब्ददिन्द तोरुवदेनॆन्दरॆ, ऎल्ला क्षेत्रज्ञरिगू देह प्राप्तिगॆ अवरवरुगळ पितावागि कॊनॆगॆ सर्वरिगू, पितामहनु चतुर्मुखनु कारणनु ऎन्दु भाविसि, अवनिगू कूड करण कळेबरादिगळन्नुण्टुमाडि, वेद गळन्नु कळुहिसिकॊट्ट मूलकर्ता नीनु ऎन्दु हेळिदुदरिन्द, आदि मूलवु नीनु, निन्निन्दले सत्वभूतगळू ऎम्ब भाववन्नु ई अपि शब्दवु सूचिसुत्तदॆ. अवनिगे आदिकरा आदमेलॆ, सर्वक्कू आदिकर्ता ऎन्दु हेळतक्कद्देनिदॆ ऎम्ब भाववु, अपि शब्ददिन्द तोरुत्तदॆ. इल्लि महार्त्म ऎम्बुदु परमात्मनन्नु कुरित सम्बोधनॆयु, भागवतोत्तमरू महात्मरु ऎन्दु हेळल्पडुवरु. आग एनर्थवॆन्दरॆ महत्ताद मनस्सुळ्ळवरॆम्बुदु. अवरुगळ मनस्सु विमलवागि महत्तादुदु ऎम्बर्थवु. हिन्दिन श्लोकदल्लि अनुकूलरू मत्तु प्रतिकूलरू हीगॆ ऎरडुविध जनगळ प्रवृत्तियू हेळिरुवदरिन्द, सुलभवागि ई श्लोकार्ध दल्लि इब्बरिगू अन्वयिसि समर्थनॆ माडि हेळबहुदु- हेगॆन्दरॆ मेलॆ उप पादिसिद अर्थवु अनुकूलरिगॆ आयितु प्रति कूलरिगॆ अन्वयिसुवाग ई प्रतिकू लरु चतुर्मुखनिगू आदिकर्तावागि, गरीयसेपि-सर्व श्रेष्ठनागिद्दरू कूड, ते-निनगॆ, कस्मात्-याव कारणदिन्द ननमेर्र-नमस्करिसुवदिल्लवो, ऎन्दरॆ अवर दुष्कृतवु अष्टु प्रबलवु, हागॆ नमस्करिसदॆ अवरुगळु प्रतिकूलरादुद रिन्द दिक्कु दिक्कुगळिगॆ ओडि होदरॆम्ब भाववू तोरिबरुत्तदॆ. दुद्योधननहागॆ रावणनिगू बुद्धिवादवन्नु हेळदे इरुववरे इल्लवु. सीतॆयु प्रसादयस्व तं चैनं शरणागतवत्सलं ” ऎन्दु हेळिदरू, केळलिल्लवु “ द्विधाभ जैय जै मवं ननमेयन्तु कस्यचित् ” ऎरडागि तन्नन्नु कत्तरिसिदरू तानु यारिगू नमस्करिसुवनल्लवु ऎन्दु पापनिश्चयनाद राक्षसनु हेळिकॊण्डि रुत्तानॆ. (रा. यु. ३६-११) महा कविय चमत्कारदिन्द ऎरडुविध प्रवृत्ति गळिगू हेतुवन्नु ई अर्ध श्लोकदिन्द हेळिरुत्तारॆ.
 
-?॥३६॥ ऎंदरॆ निन्नल्लि गरियस्क उंटॆंब ज्ञान अवरिगिल्लवु ; एकॆंदरॆ निन्न गरीय वन्नु तिळिदु अनुग्रहवन्नु हॊंदुवदक्कागि नमस्करिसलु, अवर दुष्कृतवु, प्रति बंधकवायितॆंब भाववु. इन्नॊंदु मुख्य विषयवन्नू गरीयसे ब्रह्म होप्यादिकरे ऎंब ई प्रयोगदिंद ग्रहिसबहुदु, एनॆंदरॆ-लोकदल्लॆल्ला परमात्मनॊब्बने यागि सत्ववू मिथ्यावादरॆ, ऒब्बने इरुवाग गरीयवू, इदन्नु बोधिसुव ई निस्समाभ्यधिक श्रुतियू सह हेगॆ कूडुत्तवॆ ? गीतॆयू श्रुतियू मिथ्यावादक्कॆ ऎल्लियू आस्पदवन्नु कॊट्टिल्लवु. इल्लि ब्रह्मणोपि आदिकरा ऎंबल्लि अपि शब्ददिंद तोरुवदेनॆंदरॆ, ऎल्ला क्षेत्रज्ञरिगू देह प्राप्तिगॆ अवरवरुगळ पितावागि कॊनॆगॆ सर्वरिगू, पितामहनु चतुर्मुखनु कारणनु ऎंदु भाविसि, अवनिगू कूड करण कळेबरादिगळन्नु॰टुमाडि, वेद गळन्नु कळुहिसिकॊट्ट मूलकर्ता नीनु ऎंदु हेळिदुदरिंद, आदि मूलवु नीनु, निन्निंदले सत्वभूतगळू ऎंब भाववन्नु ई अपि शब्दवु सूचिसुत्तदॆ. अवनिगे आदिकरा आदमेलॆ, सर्वक्कू आदिकर्ता ऎंदु हेळतक्कद्देनिदॆ ऎंब भाववु, अपि शब्ददिंद तोरुत्तदॆ. इल्लि महार्त्म ऎंबुदु परमात्मनन्नु कुरित संबोधनॆयु, भागवतोत्तमरू महात्मरु ऎंदु हेळल्पडुवरु. आग एनर्थवॆंदरॆ महत्ताद मनस्सुळ्ळवरॆंबुदु. अवरुगळ मनस्सु विमलवागि महत्तादुदु ऎंबर्थवु. हिंदिन श्लोकदल्लि अनुकूलरू मत्तु प्रतिकूलरू हीगॆ ऎरडुविध जनगळ प्रवृत्तियू हेळिरुवदरिंद, सुलभवागि ई श्लोकार्ध दल्लि इब्बरिगू अन्वयिसि समर्थनॆ माडि हेळबहुदु- हेगॆंदरॆ मेलॆ उप पादिसिद अर्थवु अनुकूलरिगॆ आयितु प्रति कूलरिगॆ अन्वयिसुवाग ई प्रतिकू लरु चतुर्मुखनिगू आदिकर्तावागि, गरीयसेपि-सर्व श्रेष्ठनागिद्दरू कूड, ते-निनगॆ, कस्मात्-याव कारणदिंद ननमेर्र-नमस्करिसुवदिल्लवो, ऎंदरॆ अवर दुष्कृतवु अष्टु प्रबलवु, हागॆ नमस्करिसदॆ अवरुगळु प्रतिकूलरादुद रिंद दिक्कु दिक्कुगळिगॆ ओडि होदरॆंब भाववू तोरिबरुत्तदॆ. दुद्योधननहागॆ रावणनिगू बुद्धिवादवन्नु हेळदे इरुववरे इल्लवु. सीतॆयु प्रसादयस्व तं चैनं शरणागतवत्सलं ” ऎंदु हेळिदरू, केळलिल्लवु “ द्विधाभ जैय जै मवं ननमेयंतु कस्यचित् ” ऎरडागि तन्नन्नु कत्तरिसिदरू तानु यारिगू नमस्करिसुवनल्लवु ऎंदु पापनिश्चयनाद राक्षसनु हेळिकॊंडि रुत्तानॆ. (रा. यु. ३६-११) महा कविय चमत्कारदिंद ऎरडुविध प्रवृत्ति गळिगू हेतुवन्नु ई अर्ध श्लोकदिंद हेळिरुत्तारॆ.
-
-भाष्यार्थवु :- हे महार्त्म-ओ महत्ताद स्वरूपवुळ्ळवने, ते-ऎंदरॆ तुभ, इदु प्रथमा बहुवचनवल्लवॆंब तात्पर्यदिंद, निनगॆ ऎंबर्थवु, आ नीनु ऎंतवनॆंदरॆ गरीयसे- परावररिगू ईशनागि हीगॆ सर्वोत्कृष्टने, क ३७
-
-अदु हेगॆ ऎंदरॆ, ब्रह्मणः ऎंदरॆ हिरण्यगर्भस्कापि, ऎल्ला क्षेत्रज्ञरिगू मूलपुरुषनु चतुर्मुखनु, अ॰तवनिगू कूड, आदिभूतायक- मूल भूतनागि सर्वक्कू कर्तावाद, ई ग्रंथदल्ले ब्रह्मशब्दवु नाल्कु अर्थगळल्लि उपयोगिसिरुवदरिंद इल्लि चतुरुखनु उद्देशनॆंदु हिरण्यगर्भनॆंदु व्याख्यानवु ते- निनगॆ ऎंब भाववु, हिरण्यगर्भादिगळु ई श्लोकदल्लि कर पदवागि हेळदिद्दरू, अल्लि युद्ध दर्शन कांक्षॆयिंद बंद चतुर्मुखादिगळु ऎंदु करपदवन्निट्टु कॊळ्ळबेकॆंदु हिरण्य गर्भादयः-ऎंब व्याख्यानवु कस्मातोः-याव कारणदिंद, ननमस्तुरु- नमस्करिसदे इरुवरु ?
+भाष्यार्थवु:- हे महार्त्म-ओ महत्ताद स्वरूपवुळ्ळवने, ते-ऎन्दरॆ तुभ, इदु प्रथमा बहुवचनवल्लवॆम्ब तात्पर्यदिन्द, निनगॆ ऎम्बर्थवु, आ नीनु ऎन्तवनॆन्दरॆ गरीयसे- परावररिगू ईशनागि हीगॆ सर्वोत्कृष्टने, क ३७ अदु हेगॆ ऎन्दरॆ, ब्रह्मणः ऎन्दरॆ हिरण्यगर्भस्याप्य्, ऎल्ला क्षेत्रज्ञरिगू मूलपुरुषनु चतुर्मुखनु, अन्तवनिगू कूड, आदिभूताय- मूल भूतनागि सर्वक्कू कर्तावाद, ई ग्रन्थदल्ले ब्रह्मशब्दवु नाल्कु अर्थगळल्लि उपयोगिसिरुवदरिन्द इल्लि चतुरुखनु उद्देशनॆन्दु हिरण्यगर्भनॆन्दु व्याख्यानवु ते- निनगॆ ऎम्ब भाववु, हिरण्यगर्भादिगळु ई श्लोकदल्लि कर पदवागि हेळदिद्दरू, अल्लि युद्ध दर्शन काङ्क्षॆयिन्द बन्द चतुर्मुखादिगळु ऎन्दु करपदवन्निट्टु कॊळ्ळबेकॆन्दु हिरण्य गर्भादयः-ऎम्ब व्याख्यानवु कस्मातोः-याव कारणदिन्द, ननमस्तुरु- नमस्करिसदे इरुवरु?
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
@@ -107,6 +103,8 @@ Sloka 37 – second half
 37 And why should they not, O high-souled one bow down to You who are great, and are the first being and the creator even of Brahmå (the fourfaced creator)?
 
 O high-souled one! for what reason should Brahma and others not bow down to You, who are great and are the first (being) and the cause even of Brahma, that is, of Hirany agarbha the creator?
+
+37 O Boundless One, Lord of the gods, O You who have the universe for Your dwelling place!
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -114,10 +112,6 @@ O high-souled one! for what reason should Brahma and others not bow down to You,
 **Gita Meaning:** You, while terrified raakshas flee in all Kasma cha te na nameran
 
 O Mahaathman, to You who are the progenitor of even Brahma viz., Hiranyagarbha, and the First Being, why shouldn't he and others do 'namaskaaras' to You? (37a).
-
-O Anantha (infinite), Devesha (Lord of Lord's), Jagannivaasa (with
-
-You are Vaayu (wind-god), Yama (god of death), Agni (god of fire), Varuna (god of water), Shashaanka (the moon god), Prajapathi (the father of Brahma himself), and the great grand-sire (39a).
 </details>
 </details>
 
@@ -142,17 +136,15 @@ O Infinite, O Lord of the gods, O You who have the universe for Your abode! You 
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-37 O Boundless One, Lord of the gods, O You who have the universe for Your dwelling place! You are the indestructible individual self, (matter which is both) the existent and the non-existent, and that (emancipated self) which is above these
+You are the indestructible individual self, (matter which is both) the existent and the non-existent, and that (emancipated self) which is above these
+38.
 
-38. You are the First God and the Anorent Purusa the highest mupport of this unwerne
+You are the First God and the Anorent Purusa the highest mupport of this unwerne You are O Boundless One, O Lord of the gods, 0 You who have the universe for Your dwelling place!
+</details>
 
-You are
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-O Boundless One, O Lord of the gods, 0 You who have the universe for Your dwelling place! You are the aksara, that which does not perish is the aksara, that is, the ultimate principle of the individual self For the individual self does not perish, as may be made out from the following and other Sruti texts "The intelligent self is not born, nor does it die" (Kath Up II 18)
-
-[
-
-The
+O Anantha (infinite), Devesha (Lord of Lord's), Jagannivaasa (with You are Vaayu (wind-god), Yama (god of death), Agni (god of fire), Varuna (god of water), Shashaanka (the moon god), Prajapathi (the father of Brahma himself), and the great grand-sire (39a). Hail, hail unto You a thousand times; repeated salutations to You once again (39b) Universe as Abode), Jeevaathma shareeraka (Jivaatma forming your body), Akshara (imperishable) - The individual self which is not perishable, You alone are the existent (sath) and non-existent (asath); both representing prakriti tattva (principle) - while the 'effect' state is 'sath' (name and forms), the 'asath' state is the cause (here subdivisions are not possible).
 </details>
 </details>
 
@@ -178,19 +170,14 @@ You alone are the 'existent and the non-existent,' the principle of Prakrti, in 
 एकस्मिन्न् एव द्रव्ये सद्-असच्-छब्द-प्रयोग-निदानम् आह -- **नाम-रूपे**ति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ऎंदरॆ नमस्करिसिये नमस्करिसुवरु ऎंबर्थवु. हीगॆ नानाविधदिंदलू परमोपकारकनागि, समस्तक्कू कारणभूतनागिरुव निन्नन्नु प्राज्ञरु नमस्क रिसदे इरुत्तारॆयो ?
+ऎन्दरॆ नमस्करिसिये नमस्करिसुवरु ऎम्बर्थवु. हीगॆ नानाविधदिन्दलू परमोपकारकनागि, समस्तक्कू कारणभूतनागिरुव निन्नन्नु प्राज्ञरु नमस्क रिसदे इरुत्तारॆयो?
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-You alone are both the existent and the non-existent ultimate principle of matter (the prakrti), in its states as effect and as cause, is denoted by the words, sat' (that which 1) and avat' (that which is not) 567 You are both the state as effect (of the prakrts) which is denoted by the word sat on account of its being capable of division into names and forms, and also the causal state (of the prakrts), which is denoted by the word, asat, on account of its being incapable of such division What 18 above them, what is above that prakrt and the individual self in association with the prakti and is other than them, namely the category of the emancipated Soul You alone are that also
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Hail, hail unto You a thousand times; repeated salutations to You once again (39b)
+You are the aksara, that which does not perish is the aksara, that is, the ultimate principle of the individual self For the individual self does not perish, as may be made out from the following and other Sruti texts "The intelligent self is not born, nor does it die" (Kath Up II 18) You alone are both the existent and the non-existent ultimate principle of matter (the prakrti), in its states as effect and as cause, is denoted by the words, sat' (that which 1) and avat' (that which is not) 567 You are both the state as effect (of the prakrts) which is denoted by the word sat on account of its being capable of division into names and forms, and also the causal state (of the prakrts), which is denoted by the word, asat, on account of its being incapable of such division What 18 above them, what is above that prakrt and the individual self in association with the prakti and is other than them, namely the category of the emancipated Soul You alone are that also Therefore, You are the First God, the Ancient Purupa You are the highest support of the universe Because the universe rests in You, therefore You are the highest support of the universe 568 The meaning is that Yor alone constitute the highest support to the univer, which constitutes Your body on account of Your being ite Self
 </details>
 </details>
 
@@ -237,22 +224,22 @@ Hail, hail unto You a thousand times; repeated salutations to You once again (39
 सामान्यतो विशेषतश् च प्रवृत्तयोः पूर्वोत्तर-सामानाधिकरण्योर् मध्य-स्थेन "**त्वया ततम्**" इत्यादिना शरीरात्म-भाव एव निबन्धनम् इति स्पष्टम् उच्यत इत्य् अभिप्रायेणाह -- **त्वयात्मत्वेने**ति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ऎंदिगू इल्लवॆंब भाववु तोरिबरुत्तदॆ. श्री कृष्णनु हेगॆ सर्वश्रेष्ठनॆंबुदन्नु मुंदिन एळूवरॆ श्लोकगळिंद तोरिसि, इंतह अत्यद्भुत महिमॆगळन्नुळ्ळवनागि, परमोपकारियागि परम हितैषियादवनन्नु यारादरू शरणुहॊंदि नमस्करिसदॆ इरुत्तारॆयो ? आदुदरिंद नीनु निस्समाभ्यधिकनु ऎंदु इन्नॊंदुसल अनुवादमाडि हेळि, प्रसादये ऎंदु अर्जुननु नमस्करिसुत्तानॆ.
+ऎन्दिगू इल्लवॆम्ब भाववु तोरिबरुत्तदॆ. श्री कृष्णनु हेगॆ सर्वश्रेष्ठनॆम्बुदन्नु मुन्दिन एळूवरॆ श्लोकगळिन्द तोरिसि, इन्तह अत्यद्भुत महिमॆगळन्नुळ्ळवनागि, परमोपकारियागि परम हितैषियादवनन्नु यारादरू शरणुहॊन्दि नमस्करिसदॆ इरुत्तारॆयो? आदुदरिन्द नीनु निस्समाभ्यधिकनु ऎन्दु इन्नॊन्दुसल अनुवादमाडि हेळि, प्रसादये ऎन्दु अर्जुननु नमस्करिसुत्तानॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Therefore, You are the First God, the Ancient Purupa You are the highest support of the universe Because the universe rests in You, therefore You are the highest support of the universe 568 The meaning is that Yor alone constitute the highest support to the univer, which constitutes Your body on account of Your being ite Self
-
 **Notes:**  
-367 Sri Sankara takes ant and asat' to be the concept of existence and non-existence which seek to limit the unconditioned Absolute 568" Where the universe rests during the great dissolution and similar conditions", according to Sri Sankara TC refers to an interpretation of nidhana' as' avyakta' Verse 40]
+367 Sri Sankara takes ant and asat' to be the concept of existence and non-existence which seek to limit the unconditioned Absolute 568" Where the universe rests during the great dissolution and similar conditions", according to Sri Sankara TC refers to an interpretation of nidhana' as' avyakta'
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Universe as Abode), Jeevaathma shareeraka (Jivaatma forming your body), Akshara (imperishable) - The individual self which is not perishable, You alone are the existent (sath) and non-existent (asath); both representing prakriti tattva (principle) - while the 'effect' state is 'sath' (name and forms), the 'asath' state is the cause (here subdivisions are not possible). While bound souls are associated with Prakrithi, the liberated souls are different. You are all these and beyond both (37b).
+While bound souls are associated with Prakrithi, the liberated souls are different.
+
+You are all these and beyond both (37b).
 </details>
 </details>
 </details>

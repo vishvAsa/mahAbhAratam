@@ -53,16 +53,9 @@ title = "12 युक्तः कर्मफलम्"
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-हिंदिन श्लोकगळल्लि फलसङ्गरहितनागि माडुव कर्म गळु संबंधिसदे इरुवुदॆंदू, आत्मावलोकनक्कू भक्तु पायारंभक्कू प्रति बंधकगळाद पूर्वार्जित कर्मगळू नाशवागि आत्मनु परिशुद्धनागुवनॆंदू, कर योग माहात्मयु हेळल्पट्टितु. आदरॆ कर्मगळु हिंदॆ बंधकगळागि परिण विसिदवॆल्ला ईग कर्मगळिंदले तॊलगुत्तवॆंदरॆ, कर्मगळे बंधकगळागियू बंध नाशकगळागियू आगुवदु हेगॆ ऎंब पूरै पक्षक्कॆ समाधानवु इल्लि हेळल्प डुत्तदॆ.-युक्तः - कर्मयोगियु, आदुदरिंद आत्मज्ञानवुळ्ळवनादुदरिंद आत्म व्यतिरिक्त फलदल्लि चापल्यविल्लदवनॆंब भाववु, कफलं त्या - तानु माडुव कर्मगळ फलवन्नु बिट्टु, नैष्ठिकीं शान्तिं - आत्मानुभवरूपवाद आनंदवन्नु अथवा मनश्यांतियन्नु, आप्रॊति - हॊंदुत्तानॆ. कर्मयोग निष्कनल्लदवनादरो ऎंदरॆ, आत्मव्यतिरिक्त विषयगळल्लि चपलनादरो, कामकारेण - आशॆय प्रेरणॆयिंद, फलेसक्कॆ 3 - कर्मफलदल्लि अभिलाषॆयुळ्ळव नागि, इरुवदरिंद आकारणदिंद आत्मावलोकनदिंद विमुखनागि, निबद्धते - संपूर्ण संसारियागुत्तानॆ. आत्मस्वरूप ज्ञानवुळ्ळ कर्मयोगियु आत्म व्यतिरिक्त विषयगळल्लि वैराग्यवुळ्ळवनागुवदरिंद कर्मगळल्लि फलसण्णवन्नु बिडुव दरिंद मोकोपयुक्तवाद आत्म साक्षात्कारवन्नु हॊंदुवनु; हागॆ आत्मस्वरूप ज्ञानशून्यनागिरुव कर्मयोगियल्लदवनु विषयानुभवगळल्लि चपलवागि रुवदरिंद कर्म फलगळल्लि आसक्तियुळ्ळवनागि पुनः पुनः संसारियागुव नॆंब तात्पर्यवु. आयुक्त -
-
-भाष्यार्थवु :- ऒंदे कर्मक्कॆ बंध हेतुवागोणवू बंधमोक्षक्कॆ हेतुवागोणवू सह सहकारिविशेषदिंद कूडुत्तदॆ, हेगॆंदरॆ, फलाभि संधियुक्त वागि अनुष्ठिसिदरॆ बंधक्कू, फलाभिसंधिरहितवागि ईश्वर प्रीतिगागि नडॆसि तानु माडलिल्लवॆंब अनुसंधानविद्दरॆ बंधक निवृत्ति, सहकारियागुत्तदॆंबुदन्नु विशदीकरिसुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-12 He who is devoted (to the quest for self-realisation) gives up the frunts of works and attains enduring peace. One who is not (so) devoted gets attached to the fruits (of works), being impelled by desire, and becomes subject to bondage
+मूलक्कॆ अर्थवु:-हिन्दिन श्लोकगळल्लि फलसङ्गरहितनागि माडुव कर्म गळु सम्बन्धिसदे इरुवुदॆन्दू, आत्मावलोकनक्कू भक्तु पायारम्भक्कू प्रति बन्धकगळाद पूर्वार्जित कर्मगळू नाशवागि आत्मनु परिशुद्धनागुवनॆन्दू, कर योग माहात्मयु हेळल्पट्टितु. आदरॆ कर्मगळु हिन्दॆ बन्धकगळागि परिण विसिदवॆल्ला ईग कर्मगळिन्दले तॊलगुत्तवॆन्दरॆ, कर्मगळे बन्धकगळागियू बन्ध नाशकगळागियू आगुवदु हेगॆ ऎम्ब पूरै पक्षक्कॆ समाधानवु इल्लि हेळल्प डुत्तदॆ.-युक्तः - कर्मयोगियु, आदुदरिन्द आत्मज्ञानवुळ्ळवनादुदरिन्द आत्म व्यतिरिक्त फलदल्लि चापल्यविल्लदवनॆम्ब भाववु, कफलं त्या - तानु माडुव कर्मगळ फलवन्नु बिट्टु, नैष्ठिकीं शान्तिम् - आत्मानुभवरूपवाद आनन्दवन्नु अथवा मनश्यान्तियन्नु, आप्रॊति - हॊन्दुत्तानॆ. कर्मयोग निष्कनल्लदवनादरो ऎन्दरॆ, आत्मव्यतिरिक्त विषयगळल्लि चपलनादरो, कामकारेण - आशॆय प्रेरणॆयिन्द, फलेसक्कॆ 3 - कर्मफलदल्लि अभिलाषॆयुळ्ळव नागि, इरुवदरिन्द आकारणदिन्द आत्मावलोकनदिन्द विमुखनागि, निबध्यते - सम्पूर्ण संसारियागुत्तानॆ. आत्मस्वरूप ज्ञानवुळ्ळ कर्मयोगियु आत्म व्यतिरिक्त विषयगळल्लि वैराग्यवुळ्ळवनागुवदरिन्द कर्मगळल्लि फलसण्णवन्नु बिडुव दरिन्द मोकोपयुक्तवाद आत्म साक्षात्कारवन्नु हॊन्दुवनु; हागॆ आत्मस्वरूप ज्ञानशून्यनागिरुव कर्मयोगियल्लदवनु विषयानुभवगळल्लि चपलवागि रुवदरिन्द कर्म फलगळल्लि आसक्तियुळ्ळवनागि पुनः पुनः संसारियागुव नॆम्ब तात्पर्यवु. आयुक्त -
 </details>
 </details>
 
@@ -87,9 +80,21 @@ title = "12 युक्तः कर्मफलम्"
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-युक्तः ऎंदरॆ, आत्मव्यतिरिक्त फले चपलः - आत्मनल्लदॆ बेरॆ ऐहिक फलगळल्लि चपलनल्लदॆ समाहित मनस्कनु ऎंदरॆ, आत्मक प्रवणः - आत्मस्वरूपानुसंधानदल्ले निरतनादवनु, करफलं त्या - कर्मफलवन्नु बिट्टु, केवल मात्मशुद्धये - मुख्यवागि प्रतिबंधक प्राचीन कर्मगळॆल्ला नाशवागुवदक्कागि, करानुष्ठाय - कर्मवन्नु माडि, नैकीं शास्त्रि
+भाष्यार्थवु:- ऒन्दे कर्मक्कॆ बन्ध हेतुवागोणवू बन्धमोक्षक्कॆ हेतुवागोणवू सह सहकारिविशेषदिन्द कूडुत्तदॆ, हेगॆन्दरॆ, फलाभि सन्धियुक्त वागि अनुष्ठिसिदरॆ बन्धक्कू, फलाभिसन्धिरहितवागि ईश्वर प्रीतिगागि नडॆसि तानु माडलिल्लवॆम्ब अनुसन्धानविद्दरॆ बन्धक निवृत्ति, सहकारियागुत्तदॆम्बुदन्नु विशदीकरिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+12 He who is devoted (to the quest for self-realisation) gives up the frunts of works and attains enduring peace.
+
+One who is not (so) devoted gets attached to the fruits (of works), being impelled by desire, and becomes subject to bondage He who 18 devoted (or yukta) 18 one who is free from longing towards fruits other than (the realisation of) the self and is exclusively devoted to the self.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** 11) sake of self-purification
 </details>
 </details>
 
@@ -123,19 +128,12 @@ Self. Performing acts for attaining desired fruits is the meaning – काम�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-माति-ऎंदरॆ, स्थिरा-स्थिरवाद आत्मानु भवरूपवाद, निर्वृति माति सुखवन्नु हॊंदुवनु भगवदुपासनक्कॆ अर्हनागुवनॆंब भाववु. नैषिकीं शां ऎंदु मूलदल्लिरुवदक्कॆ साक्षान्नॊक्षवन्ने कर्मयोगनिष्ठनु हॊंदु वनु ऎंब भ्रम निवारणक्कागि अदक्कॆ व्याख्यानवागि, स्थिरां आता नुभवरू पां निवृति वाति ऎंदु श्री यतिवर्यरु व्याख्यान माडिरुत्तारॆ; कर्म योगवन्नु हीगॆ अनुसुवदरिंद स्थिरवाद आत्मानुभवरूपवाद सुखवन्नु हॊंदुवनॆंदु अर्थमाडिरुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He who 18 devoted (or yukta) 18 one who is free from longing towards fruits other than (the realisation of) the self and is exclusively devoted to the self. Giving up the fruits of works and performing works only with a view to purify the self, he attams enduring peace that is, be attains the bliss which 18 of the form of the experience of the self and is lasting One who is not (so) devoted has longing for fruits other
+युक्तः ऎन्दरॆ, आत्मव्यतिरिक्त फले चपलः - आत्मनल्लदॆ बेरॆ ऐहिक फलगळल्लि चपलनल्लदॆ समाहित मनस्कनु ऎन्दरॆ, आत्मैकप्रवणः - आत्मस्वरूपानुसन्धानदल्ले निरतनादवनु, करफलं त्या - कर्मफलवन्नु बिट्टु, केवलात्मशुद्धये - मुख्यवागि प्रतिबन्धक प्राचीन कर्मगळॆल्ला नाशवागुवदक्कागि, कर्मानुष्ठाय - कर्मवन्नु माडि, नैकीं शास्त्रि माति-ऎन्दरॆ, स्थिरा-स्थिरवाद आत्मानु भवरूपवाद, निर्वृति माति सुखवन्नु हॊन्दुवनु भगवदुपासनक्कॆ अर्हनागुवनॆम्ब भाववु. नैषिकीं शां ऎन्दु मूलदल्लिरुवदक्कॆ साक्षान्नॊक्षवन्ने कर्मयोगनिष्ठनु हॊन्दु वनु ऎम्ब भ्रम निवारणक्कागि अदक्कॆ व्याख्यानवागि, स्थिरां आता नुभवरू पां निवृति वाति ऎन्दु श्री यतिवर्यरु व्याख्यान माडिरुत्तारॆ; कर्म योगवन्नु हीगॆ अनुसुवदरिन्द स्थिरवाद आत्मानुभवरूपवाद सुखवन्नु हॊन्दुवनॆन्दु अर्थमाडिरुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** 11) sake of self-purification
 
 Such a yogin not going after fruits of action but mainly concerned with the self and self- purification attains ever-lasting peace of the nature of bliss emanating from 'lasting experience of the self'.
 </details>
@@ -188,14 +186,14 @@ sloka.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अयुक्त ऎंदरॆ, आत्मव्यतिरिक्त फलगळल्लि चपल नागिरुववनु, आकारणदिंदलॆ, आत्मावलोकन विमुख - आत्मस्वरूपवन्नु साक्षात्करिसुवदक्कॆ विमुखनागि, कामकारेण - आशॆय प्रेरणॆयिंद, फलेसक्त फलदल्लि संबंधवुळ्ळवनागि, काणि कुर्श्व - कर्मगळन्नु माडुववनागि, नित्यं यावागलू, करभि र्बध्यतॆ - कर्मगळिंद बंधिसल्पडुत्तानॆ ऎंदरॆ, नित्य सं सारी भवति - यावागलू संसारबंधदल्लिरु ववने आगुवनु. ताने नित्य संसारि यागुवहागॆ माडिक्कॊळ्ळुवनॆंब भाववु. निबद्धतॆ ऎंबुदक्कॆ नितरांबते ऎंबर्थवु तोरिबरुवदरिंद नित्य संसारी भवति ऎंब प्रयोगवु. हीगॆ मोक्षार्थियागि फलाभि संधिरहितनागि कर्मगळन्ननुष्ठिसि, परम पुरुषाराधन रूपदल्लि आतनल्लि समर्पिसि, माडुवदिल्लवु ; तनगॆ प्राप्तवाद करण कळेबरग ळिंद नडॆदुदु ऎंब अनुसंधान बरुवतनकवू नित्य संसारि ऎंब भाववु. आत्म स्वरूप याथात्मवन्नरितवनु आतर वस्तुगळल्लि ममतॆयन्निडदॆ फलदल्लि सण्ण विडदॆ कर्ममाडुत्तानादुदरिंद, मोक्षक्कॆ साधनभूतवाद आत्मसाक्षात्कार वन्नु हॊंदुत्तानॆ.
+अयुक्त ऎन्दरॆ, आत्मव्यतिरिक्त फलगळल्लि चपल नागिरुववनु, आकारणदिन्दलॆ, आत्मावलोकनविमुखः - आत्मस्वरूपवन्नु साक्षात्करिसुवदक्कॆ विमुखनागि, कामकारेण - आशॆय प्रेरणॆयिन्द, फलेसक्त फलदल्लि सम्बन्धवुळ्ळवनागि, कर्माणि कुर्वन् - कर्मगळन्नु माडुववनागि, नित्यं यावागलू, कर्मभिर् बध्यते - कर्मगळिन्द बन्धिसल्पडुत्तानॆ ऎन्दरॆ, नित्यसंसारी भवति - यावागलू संसारबन्धदल्लिरु ववने आगुवनु. ताने नित्य संसारि यागुवहागॆ माडिक्कॊळ्ळुवनॆम्ब भाववु. निबध्यते ऎम्बुदक्कॆ नितराम्बते ऎम्बर्थवु तोरिबरुवदरिन्द नित्य संसारी भवति ऎम्ब प्रयोगवु. हीगॆ मोक्षार्थियागि फलाभि सन्धिरहितनागि कर्मगळन्ननुष्ठिसि, परम पुरुषाराधन रूपदल्लि आतनल्लि समर्पिसि, माडुवदिल्लवु; तनगॆ प्राप्तवाद करण कळेबरग ळिन्द नडॆदुदु ऎम्ब अनुसन्धान बरुवतनकवू नित्य संसारि ऎम्ब भाववु. आत्म स्वरूप याथात्मवन्नरितवनु आतर वस्तुगळल्लि ममतॆयन्निडदॆ फलदल्लि सण्ण विडदॆ कर्ममाडुत्तानादुदरिन्द, मोक्षक्कॆ साधनभूतवाद आत्मसाक्षात्कार वन्नु हॊन्दुत्तानॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-than the self He is disinclined to the vision of the self Being impelled by desire, he becomes attached to the fruits (of work) and performs works and gets bound for ever by karmas That is, thus be is per- petually in the cycle of births and deaths.
+Giving up the fruits of works and performing works only with a view to purify the self, he attams enduring peace that is, be attains the bliss which 18 of the form of the experience of the self and is lasting One who is not (so) devoted has longing for fruits other than the self He is disinclined to the vision of the self Being impelled by desire, he becomes attached to the fruits (of work) and performs works and gets bound for ever by karmas That is, thus be is per- petually in the cycle of births and deaths.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -224,21 +222,19 @@ What is said is this: Free of attachment for fruits and attributing one's action
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-हागॆ आत्म स्वरूप यथार्थज्ञानविल्लदवनु, आत्मव्यतिरिक्त विषयगळल्लि लंपटनागुवदरिंद आत्मसाक्षात्कारविल्लदवनागि, संसारबंधदल्लि बिद्दु तॊळलुवनॆंदु हेळल्पट्टितु. हिंदॆ ८नॆय श्लोकद वकिंचित्करोमि ऎंदा रंभिसि ई श्लोकांत्यदवरॆगू माडल्पट्ट उपदेशद मुख्यसारांशवन्नु ई मुंदिन वाक्यदिंद तिळिसुत्तारॆ- अतः - आ कारणदिंद, फलसङ्गरहित- अनुष्टि सुव कर्मफलदसंबंधविल्लदवनागि, इंद्रियाकारेण परिणतायां-इंद्रिय गळ रूपदिंद परिणामवन्नु हॊंदिद प्रकृत - प्रकृतियल्लि, कराणिसंन्यस्य कर्मगळन्नु इट्टु ऎंदरॆ, प्रारब्ध कर्मानुगुणवागि देहवु कॆलसगळन्नु नडॆसु तवॆ ऎंब अनुसंधानवुळ्ळवनागि, काणि कुत कर्मगळन्नु माडतक्कद्दु. इत्युक्त॰ भवति - ऎंबभिप्रायवु उपदेशिसल्पट्टंतायितु.
+हागॆ आत्म स्वरूप यथार्थज्ञानविल्लदवनु, आत्मव्यतिरिक्त विषयगळल्लि लम्पटनागुवदरिन्द आत्मसाक्षात्कारविल्लदवनागि, संसारबन्धदल्लि बिद्दु तॊळलुवनॆन्दु हेळल्पट्टितु. हिन्दॆ ८नॆय श्लोकद वकिञ्चित्करोमि ऎन्दा रम्भिसि ई श्लोकान्त्यदवरॆगू माडल्पट्ट उपदेशद मुख्यसारांशवन्नु ई मुन्दिन वाक्यदिन्द तिळिसुत्तारॆ- अतः - आ कारणदिन्द, फलसङ्गरहित- अनुष्टि सुव कर्मफलदसम्बन्धविल्लदवनागि, इन्द्रियाकारेण परिणतायां-इन्द्रिय गळ रूपदिन्द परिणामवन्नु हॊन्दिद प्रकृत - प्रकृतियल्लि, कराणिसन्न्यस्य कर्मगळन्नु इट्टु ऎन्दरॆ, प्रारब्ध कर्मानुगुणवागि देहवु कॆलसगळन्नु नडॆसु तवॆ ऎम्ब अनुसन्धानवुळ्ळवनागि, काणि कुत कर्मगळन्नु माडतक्कद्दु. इत्युक्तं भवति - ऎम्बभिप्रायवु उपदेशिसल्पट्टन्तायितु.
 
-कत्वं न स्वरूप प्रयुक्त मिति विवेक विषयेण मनसा साणि
+कर णां
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Therefore, what is said is that, devoid of attachment to fruts and attributing works to the prakrts which has evolved into the form of the senses, one should perform works only for the sake of freedom from bondage of the self
-
-Then, the making over of the agency to the pakriti wluch has evolved into the form of the body is taught
+Therefore, what is said is that, devoid of attachment to fruts and attributing works to the prakrts which has evolved into the form of the senses, one should perform works only for the sake of freedom from bondage of the self Then, the making over of the agency to the pakriti wluch has evolved into the form of the body is taught
 
 **Notes:**  
-232 This city is the human body, the nine gateways being the eyes, the ears, the nostrils, the mouth and the organs of excretion kath Up (VI) makos the gateways eleven-probably adding the fontanelle and the navel T C thus makes clear the figure The city is the body, the senses are the citizens, the Lord is its ruler and the individual self is a servant of the Lord Verse 15]
+232 This city is the human body, the nine gateways being the eyes, the ears, the nostrils, the mouth and the organs of excretion kath Up (VI) makos the gateways eleven-probably adding the fontanelle and the navel T C thus makes clear the figure The city is the body, the senses are the citizens, the Lord is its ruler and the individual self is a servant of the Lord
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

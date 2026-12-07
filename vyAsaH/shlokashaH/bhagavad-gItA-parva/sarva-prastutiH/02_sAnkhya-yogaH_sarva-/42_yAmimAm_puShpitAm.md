@@ -190,7 +190,7 @@ This is the meaning of ‘असङ्गकर्मेहा’.
 **Translation:** Oh pArtha! Ignorant persons who are engaged in discussing about results such as svargam etc, who would say “there is nothing beyond svargam”, would speak a lot of flowery words which are like those flowers that do not bear fruit, but look nice from outside.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४३-तमस्य व्याख्या दृश्या।]]
 </details>

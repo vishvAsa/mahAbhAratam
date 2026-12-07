@@ -53,7 +53,7 @@ The great Bowman - King of KaaSi, Sikhandi (who was Amba in the previous life an
 **Translation:** King of kASI, a great archer, and SikaNdI who is a great charioteer, and dhrushtadhyumna, and the king of virAta, and the invincible sAthyaki (blew their conches).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१६-तमस्य व्याख्या दृश्या।]]
 </details>

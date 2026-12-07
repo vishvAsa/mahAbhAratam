@@ -58,7 +58,7 @@ Bhagavaan Sri-Krishna (Bhagavaan, shaadguNya pari-puurna – with all 6 Opulence
 **Translation:** bhagavAn said – Oh arjuna! In this matter [of unqualified relatives], why have you acquired this sorrow that is attained by foolish ones, that which blocks the heavenly after-life, one that is the cause for abomination?
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>

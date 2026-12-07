@@ -68,25 +68,21 @@ Sloka
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु-प्राचीनकरवासनागळिगनुगुणवागि प्राप्तवाद देहेंद्रिय मनस्सुगळु हेगॆ सात्विक राजन तामस गुणयुक्तगळागिवॆयो, हागॆये अंतह मनस्सन्ननुसरिसि श्रद्धॆयू सह सात्विक राजस तामसवागि मूरु विधवॆंदु हेळुत्तारॆ. मनस्सिगू आत्माविन धरभूत ज्ञानक्कू संबंध वुंटु. आदुदरिंद मनस्सु सात्विकधरयुक्तवागिद्दरॆ धरभूतज्ञानक्कॆ संबंधिसिद श्रद्धॆयू सात्विकवागिरुत्तदॆ; राजस तामसवागिद्दरॆ श्रद्धॆयू सह राजस तामसवागुत्तदॆंदु हेळुत्तारॆ. सत्यानुरूपा ऎंबल्लि सं ऎंदरॆ सत्वरजस्तमो गुणगळ मध्यॆ सत्य गुणवॆंबर्थवल्लवु, सत्यवॆंदरॆ अंतःकरणं-मनस्सु, सस्य पुरुषस्य समस्त पुरुषर, श्रद्धा-श्रद्धॆयु,
-
-अन्तःकरुणानुरूपा-मनस्सिगॆ अनुगुणवादुदु, भवति-आगुत्तदॆ ; अदन्ने व्यक्तपडिसि तिळिसुत्तारॆ. अनःकरणं-मनस्सु, यादृशगुणयुक्त - सत्वरजस्तमो गुणगळल्लि ऎंतह गुणाधिक्यदिंद कूडिदुदो, तद्विषया- अंताद्दे ऎंदरॆ अंतह गुणयुक्तवादुदागि, श्रद्धाचायत इत्यर्थ - श्रद्धॆयु उंटागुत्तदॆ ऎंब तात्परवु. इल्लि सत्वशब्दः-सत्ववॆंब शब्दवु, पूक्तानां हिंदॆ हेळिद देहेयादीनां-देह इंद्रियगळन्नू, प्रदर्शनार्थः-उपलक्षण रूपदल्लि, तिळिसुवंताद्दु ; मनस्सन्नु हेळिदुदु, देहेंद्रियगळॆल्लवन्नू कुरितु हेळिदुदु ऎंदु भाविसतक्कद्दॆंब तात्परवु. मुंदॆ श्रद्धा मयोयं पुरुषः ऎंबुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ- अयंपुरुषः ई क्षेत्रज्ञनु, श्रद्धामयः ऎंदरॆ श्रद्धा परिणामः- श्रद्दा रूप परिणामवन्नु हॊंदिरुवनु; योयच्छद्ध ऎंदरॆ यः पुरु यादृश्या श्रद्धयायुक्त याव पुरुषनु ऎंतह' ऎंदरॆ सात्विकवो, राजसपो, तामसवो ऎंतह श्रद्धॆयिंद कूडिदवनागिद्दानॆयो, सएवसः- ऎंदरॆ, स तादृशश्रद्धा परिणाम-अवनु अंतह श्रद्धा परिणतियुळ्ळवनागु त्तानॆ. इदर अभिप्रायवन्नु व्यक्तपडिसुत्तारॆ- पुण्यकरविषये श्रद्धा युक्तश्चित्-पुण्यकरगळ विषयदल्लि श्रद्धायुक्तनादरॆ, पुण्य फलसंयुक्त भवतीति-पुण्यफलदिंद कूडिदवनागुवनु, आदुदरिंद, श्रद्धा प्रधानः- श्रद्धॆये प्रधानवागिवुळ्ळुदुदु, फलसंयोगः-फलदप्राप्तियु, इत्युक्तं भवति ऎंदु हेळिदंतायितु.
+भाष्यार्थवु-प्राचीनकरवासनागळिगनुगुणवागि प्राप्तवाद देहेन्द्रिय मनस्सुगळु हेगॆ सात्विक राजन तामस गुणयुक्तगळागिवॆयो, हागॆये अन्तह मनस्सन्ननुसरिसि श्रद्धॆयू सह सात्विक राजस तामसवागि मूरु विधवॆन्दु हेळुत्तारॆ. मनस्सिगू आत्माविन धरभूत ज्ञानक्कू सम्बन्ध वुण्टु. आदुदरिन्द मनस्सु सात्विकधरयुक्तवागिद्दरॆ धरभूतज्ञानक्कॆ सम्बन्धिसिद श्रद्धॆयू सात्विकवागिरुत्तदॆ; राजस तामसवागिद्दरॆ श्रद्धॆयू सह राजस तामसवागुत्तदॆन्दु हेळुत्तारॆ. सत्त्वानुरूपा ऎम्बल्लि सं ऎन्दरॆ सत्वरजस्तमो गुणगळ मध्यॆ सत्य गुणवॆम्बर्थवल्लवु, सत्यवॆन्दरॆ अन्तःकरणं-मनस्सु, सस्य पुरुषस्य समस्त पुरुषर, श्रद्धा-श्रद्धॆयु, अन्तःकरुणानुरूपा-मनस्सिगॆ अनुगुणवादुदु, भवति-आगुत्तदॆ; अदन्ने व्यक्तपडिसि तिळिसुत्तारॆ. अनःकरणं-मनस्सु, यादृशगुणयुक्तं - सत्वरजस्तमो गुणगळल्लि ऎन्तह गुणाधिक्यदिन्द कूडिदुदो, तद्विषया- अन्ताद्दे ऎन्दरॆ अन्तह गुणयुक्तवादुदागि, श्रद्धा जायत इत्य् अर्थः - श्रद्धॆयु उण्टागुत्तदॆ ऎम्ब तात्परवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-3. The fouth of everyone, O Arjuna (Bhārata)' is in consonance with he internal organ of perception. Every (lut this) person is made up of fasth Of whatever faith he 18, that indeed is he
-
-'Sattva' (here) means the internal organ of perception The faith of every person is in consonance with his internal organ of per- ception The meaning is that with whatever guna his internal organ of perception 18 associated, faith arises having that for its object.18 The word, sattra', is intended to suggest the body, the senses and other things already mentioned Every (hit this) person is made up of faith, that 18, 18 a modification of faith Of whatever faith a man 18, that is, with whatsoever faith a person is endowed, that indeed is be that 18, he is a modfication of faith of that kind What is said is that the attainment of the fruits is principally dependent on faith, because if one is associated with faith about a virtuous action, he becomes united with the fruits of (such) virtuous action
+The fouth of everyone, O Arjuna (Bhārata)' is in consonance with he internal organ of perception.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** O, son of Bharatha, the faith of all men conform to their 'anthahkarana' (internal organ). One evolves a particular faith; whatever his faith is, he is verily that.
 
-Listen about this faith. 'Satthvam' means Anthahkarana or manas (mind; representing body / senses); everyone's faith is as per his mind. This means that whatever Guna, one's satthvam or the internal organ is combined with, his faith goes with it. Man comprises faith and whatever faith a man is possessed,' he is that
+Listen about this faith. 'Satthvam' means Anthahkarana or manas (mind; representing body / senses); everyone's faith is as per his mind.
 </details>
 </details>
 
@@ -115,9 +111,14 @@ The term Sattva covers here body, senses etc., already mentioned.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-सत्तानुरूपाश्रदा ऎंदिरुवदरिंद सत्व शब्दक्कॆ अंतःकरणवॆंबर्थवन्निट्टु कॊंडरॆ समंजसार्थवॆ दॊरॆयुत्तदॆ.
+इल्लि सत्वशब्दः-सत्ववॆम्ब शब्दवु, पूक्तानां हिन्दॆ हेळिद देहेयादीनां-देह इन्द्रियगळन्नू, प्रदर्शनार्थः-उपलक्षण रूपदल्लि, तिळिसुवन्ताद्दु; मनस्सन्नु हेळिदुदु, देहेन्द्रियगळॆल्लवन्नू कुरितु हेळिदुदु ऎन्दु भाविसतक्कद्दॆम्ब तात्परवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Every (lut this) person is made up of fasth Of whatever faith he 18, that indeed is he 'Sattva' (here) means the internal organ of perception The faith of every person is in consonance with his internal organ of per- ception The meaning is that with whatever guna his internal organ of perception 18 associated, faith arises having that for its object.
 </details>
 </details>
 
@@ -144,9 +145,9 @@ Man consists of faith, viz., is the product of his faith.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदरॆ कॆलवरु सत्वशब्दक्कॆ जीवात्म स्वरूपवॆंदु अर्थमाडिरुत्तारॆ. जीवात्मरुगळ स्वरूपवॆल्ला ज्ञानैकाकारतॆयिंद समवॆंदु हेळिरुवाग अदक्कॆ तारतम्य वन्नु हेळबहुदे ?
+श्रद्धामयो ऽयं पुरुषः ऎम्बुदक्कॆ व्याख्यानवन्नु बरॆयुत्तारॆ- अयम्पुरुषः ई क्षेत्रज्ञनु, श्रद्धामयः ऎन्दरॆ श्रद्धापरिणामः- श्रद्दा रूप परिणामवन्नु हॊन्दिरुवनु; योयच्छद्ध ऎन्दरॆ यः पुरु यादृश्या श्रद्धयायुक्त याव पुरुषनु ऎन्तह' ऎन्दरॆ सात्विकवो, राजसपो, तामसवो ऎन्तह श्रद्धॆयिन्द कूडिदवनागिद्दानॆयो, सएवसः- ऎन्दरॆ, स तादृशश्रद्धा परिणाम-अवनु अन्तह श्रद्धा परिणतियुळ्ळवनागु त्तानॆ. इदर अभिप्रायवन्नु व्यक्तपडिसुत्तारॆ- पुण्यकरविषये श्रद्धा युक्तश्चित्-पुण्यकरगळ विषयदल्लि श्रद्धायुक्तनादरॆ, पुण्य फलसंयुक्त भवतीति-पुण्यफलदिन्द कूडिदवनागुवनु, आदुदरिन्द, श्रद्धाप्रधानः- श्रद्धॆये प्रधानवागिवुळ्ळुदुदु, फलसंयोगः-फलदप्राप्तियु, इत्युक्तं भवति ऎन्दु हेळिदन्तायितु. सत्तानुरूपाश्रदा ऎन्दिरुवदरिन्द सत्व शब्दक्कॆ अन्तःकरणवॆम्बर्थवन्निट्टु कॊण्डरॆ समञ्जसार्थवॆ दॊरॆयुत्तदॆ. आदरॆ कॆलवरु सत्वशब्दक्कॆ जीवात्म स्वरूपवॆन्दु अर्थमाडिरुत्तारॆ. जीवात्मरुगळ स्वरूपवॆल्ला ज्ञानैकाकारतॆयिन्द समवॆन्दु हेळिरुवाग अदक्कॆ तारतम्य वन्नु हेळबहुदे?
 </details>
 </details>
 
@@ -180,16 +181,16 @@ shraddha. This is explained further r -
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इदे ग्रंथदल्ले शुनिचैवश्व पाकेच पंडितास्सम दर्शिनः ऎंदु हेळिरुवदक्कॆ विरुद्धवागुत्तदॆ. सत्वशब्दक्कॆ सत्वगुणवॆंदे अर्थमाडिदरॆ, मिक्क ऎरडु गुणगळू देहदल्लिरुवाग अवुगळन्नु त्यजिसि सत्त मात्रवन्नु हेळुवदक्कॆ कारणविल्लव. आग अभिप्रायवू हिंदिन श्लोकक्कॆ सतियू यावुदू कूडुवदिल्लवु. आदुदरिंद देहद ऎल्ला वस्तुगळागलि मुख्यवागि मनस्सॆंदागलि अर्थमाडुवदे समंजसवु. देहद वस्तुस्वभा वानुगुणवागियल्लवे हिंदिन श्लोकदल्लि स्वभावजा ऎंदु हेळल्पट्टितु ? अदक्कनुसारवागियल्लवे इल्लि अर्थमाडतक्कद्दु. आदुदरिंदले सत्वशब्दवु नानार्थवर्गदल्लि “ द्रव्यासु व्यवसायेषु सत्य मतु जंतुषु ” 20e. ]
+इदे ग्रन्थदल्ले शुनिचैवश्व पाकेच पण्डितास्सम दर्शिनः ऎन्दु हेळिरुवदक्कॆ विरुद्धवागुत्तदॆ. सत्वशब्दक्कॆ सत्वगुणवॆन्दे अर्थमाडिदरॆ, मिक्क ऎरडु गुणगळू देहदल्लिरुवाग अवुगळन्नु त्यजिसि सत्त मात्रवन्नु हेळुवदक्कॆ कारणविल्लव. आग अभिप्रायवू हिन्दिन श्लोकक्कॆ सतियू यावुदू कूडुवदिल्लवु. आदुदरिन्द देहद ऎल्ला वस्तुगळागलि मुख्यवागि मनस्सॆन्दागलि अर्थमाडुवदे समञ्जसवु. देहद वस्तुस्वभा वानुगुणवागियल्लवे हिन्दिन श्लोकदल्लि स्वभावजा ऎन्दु हेळल्पट्टितु? अदक्कनुसारवागियल्लवे इल्लि अर्थमाडतक्कद्दु. आदुदरिन्दले सत्वशब्दवु नानार्थवर्गदल्लि “ द्रव्यासु व्यवसायेषु सत्य मतु जन्तुषु ” 20e. ]
 
-इरुवदक्कनुगुणवागि सत्वशब्दवु देहद सकलद्रवगळाद, देहेंद्रिय मनस्सु गळन्नू बोधिसुत्तदॆंदु व्याख्यानवन्नु अनुग्रहिसिरुत्तारॆ. श्रद्धा मयो यं पुरुषः ऎंबल्लिरुव मयट् प्रत्ययवु याव अर्थवन्नु सूचिसुत्तदॆ ऎंब विवेचनॆयल्लि, आभरणवु सुवर्णमयवॆंबल्लिरुव हागॆ स्वार्थवॆंब अर्थवे? अथवा ऊटवु लवणमयवॆंबल्लिरुव हागॆ प्राचुय्यार्थवे ? अथवा प्राणवु अन्नमयवादुदु ऎंबल्लिरुव हागॆ परिणामार्थवुळ्ळदे ? ऎंब विषयदल्लि श्रद्धामयः ऎंबल्लि श्रद्धा विकारनॆंबर्थवु सरिहोगुत्तदॆ ऎंब भावदिंद श्रद्धापरिणामः अयं पुरुषः ऎंबदागि व्याख्यानवु.
+इरुवदक्कनुगुणवागि सत्वशब्दवु देहद सकलद्रवगळाद, देहेन्द्रिय मनस्सु गळन्नू बोधिसुत्तदॆन्दु व्याख्यानवन्नु अनुग्रहिसिरुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-these foolish people torturing the group of elements constituting their bodies as well as Me dwelling in their hearts, know them to be demoniacal in their resolves.
+This means that whatever Guna, one's satthvam or the internal organ is combined with, his faith goes with it.
 </details>
 </details>
 
@@ -217,16 +218,23 @@ The purport is this: If the person is associated with faith in auspicious acts h
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-श्लोकदल्लि मुख्यवागि हेळिरुवदु एनॆंदरॆ, सात्विकश्रद्धॆगॆ शुभफलवू, मिक्क ऎरडु विध श्रद्धॆगॆ अशुभफलवू ऎंदु व्यक्तपडिसुवुदक्कागि पुण्यकरविषये ऎंदारंभिसिद वाक्यवागिरुत्तदॆ. यो यच्छद्ध सृ एव सः ऎंब प्रयोगवु हेगॆ ऎंदरॆ ? सुकृतदल्लि श्रद्धॆ युळ्ळवनु सुकृतिये ; दुष्कृतदल्लि श्रद्धॆ युळ्ळवनु दुष्ट तिये ; ऎंदु हेळिद हागॆ ऎंदु भाविसतक्कद्दु.
+श्रद्धा मयो यं पुरुषः ऎम्बल्लिरुव मयट् प्रत्ययवु याव अर्थवन्नु सूचिसुत्तदॆ ऎम्ब विवेचनॆयल्लि, आभरणवु सुवर्णमयवॆम्बल्लिरुव हागॆ स्वार्थवॆम्ब अर्थवे? अथवा ऊटवु लवणमयवॆम्बल्लिरुव हागॆ प्राचुय्यार्थवे? अथवा प्राणवु अन्नमयवादुदु ऎम्बल्लिरुव हागॆ परिणामार्थवुळ्ळदे? ऎम्ब विषयदल्लि श्रद्धामयः ऎम्बल्लि श्रद्धा विकारनॆम्बर्थवु सरिहोगुत्तदॆ ऎम्ब भावदिन्द श्रद्धापरिणामः अयं पुरुषः ऎम्बदागि व्याख्यानवु. श्लोकदल्लि मुख्यवागि हेळिरुवदु एनॆन्दरॆ, सात्विकश्रद्धॆगॆ शुभफलवू, मिक्क ऎरडु विध श्रद्धॆगॆ अशुभफलवू ऎन्दु व्यक्तपडिसुवुदक्कागि पुण्यकरविषये ऎन्दारम्भिसिद वाक्यवागिरुत्तदॆ. यो यच्छद्ध सृ एव सः ऎम्ब प्रयोगवु हेगॆ ऎन्दरॆ? सुकृतदल्लि श्रद्धॆ युळ्ळवनु सुकृतिये; दुष्कृतदल्लि श्रद्धॆ युळ्ळवनु दुष्ट तिये; ऎन्दु हेळिद हागॆ ऎन्दु भाविसतक्कद्दु.
 
-प्रश्नॆये फलोद्देशदिंदवादुदरिंद, श्रद्दानुगणवागि फलवु ऎंदु उत्त नन्नित्तु, हीगॆ शास्त्रानुगुणवागि माडिद करॆगळु राजस तामस श्रद्धॆयिंद कूडिद्दरॆ, अवुगळिगॆ अशुभफलवागिरुवाग इन्नु शास्त्रविधियन्नु बिट्टु श्रद्धा युक्तरागि नडॆसिदरू अशुभफलवे ऎंदु हेळले कॆलसविल्लवॆंदु अर्जुन प्रश्नॆ साक्षादुत्तरवन्नु मुंदिन ऎरडु श्लोकगळ मूलक दयपालिसुत्तारॆ ॥ ३ ॥
+अर्जुन प्रश्नॆये फलोद्देशदिन्दवादुदरिन्द, श्रद्दानुगणवागि फलवु ऎन्दु उत्त नन्नित्तु, हीगॆ शास्त्रानुगुणवागि माडिद करॆगळु राजस तामस श्रद्धॆयिन्द कूडिद्दरॆ, अवुगळिगॆ अशुभफलवागिरुवाग इन्नु शास्त्रविधियन्नु बिट्टु श्रद्धा युक्तरागि नडॆसिदरू अशुभफलवे ऎन्दु हेळले कॆलसविल्लवॆन्दु अर्जुन प्रश्नॆ साक्षादुत्तरवन्नु मुन्दिन ऎरडु श्लोकगळ मूलक दयपालिसुत्तारॆ॥ ३॥
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 The word, sattra', is intended to suggest the body, the senses and other things already mentioned Every (hit this) person is made up of faith, that 18, 18 a modification of faith Of whatever faith a man 18, that is, with whatsoever faith a person is endowed, that indeed is be that 18, he is a modfication of faith of that kind What is said is that the attainment of the fruits is principally dependent on faith, because if one is associated with faith about a virtuous action, he becomes united with the fruits of (such) virtuous action He (Sri Krana) further explains the same thing "15
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-verily- that is, if he is combined with good (punya) Karmas, he will be subject to their fruits. That means the the fruits are shraddha or faith-related. (3)
+Man comprises faith and whatever faith a man is possessed,' he is that verily- that is, if he is combined with good (punya) Karmas, he will be subject to their fruits.
+
+That means the the fruits are shraddha or faith-related.
 </details>
 </details>
 
@@ -237,11 +245,6 @@ verily- that is, if he is combined with good (punya) Karmas, he will be subject 
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further explains the same subject:
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Sri Krana) further explains the same thing "15
 </details>
 </details>
 </details>

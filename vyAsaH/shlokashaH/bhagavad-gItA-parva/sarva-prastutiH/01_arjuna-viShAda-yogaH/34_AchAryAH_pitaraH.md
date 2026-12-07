@@ -70,7 +70,7 @@ Preceptors and sires, sires' sons and sires' sires, maternal uncles and fathers-
 **Translation:** Teachers, fathers (paternal uncles), sons (of brothers et al), likewise grand fathers, fathers-in-law, grand sons, brothers-in-law, likewise relatives (are present here).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>

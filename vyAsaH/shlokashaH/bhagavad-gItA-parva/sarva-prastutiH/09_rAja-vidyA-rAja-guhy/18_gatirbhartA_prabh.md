@@ -62,25 +62,11 @@ immediately. निवासः means place o: means place of f residence such a
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- हागॆये विश्वप्रकारत्ववन्नु इन्नू उपपादिसु तारॆ. गतिः - याव याव भक्तनिगॆ प्राप्यवागि दॊरकुत्तदो अदॆल्ला नाने ; भा - आतनन्नु भरिसुववनॆल्ला ऎंदरॆ रक्षिसुववनॆल्ला नाने ; स्वामियागि नियामकनागि शासितावागि इरुववनॆल्ला नाने ; वासस्थानवागिरुवदू नाने ; शरणं - आतनु इष्टवादुदन्नु प्रभुः – आतनिगॆ निवासः - आतनिगॆ हॊंदलु मत्तु
+मूलक्कॆ अर्थवु:- हागॆये विश्वप्रकारत्ववन्नु इन्नू उपपादिसु तारॆ. गतिः - याव याव भक्तनिगॆ प्राप्यवागि दॊरकुत्तदो अदॆल्ला नाने; भा - आतनन्नु भरिसुववनॆल्ला ऎन्दरॆ रक्षिसुववनॆल्ला नाने; स्वामियागि नियामकनागि शासितावागि इरुववनॆल्ला नाने; वासस्थानवागिरुवदू नाने; शरणं - आतनु इष्टवादुदन्नु प्रभुः – आतनिगॆ निवासः - आतनिगॆ हॊन्दलु मत्तु अनिष्टवादुदन्नु होगलाडिसिकॊळ्ळलु साधनवागिरुववनू नाने; सुहृत् - आतनिगॆ प्रियवागिरुव स्नेहितनू नाने, प्रभवप्रलयस्थानं - इल्लि जगत्तिन सृष्टि लयादिगळु, विधेयवल्लवु, हिन्दॆये अवॆल्ला हेळल्पट्टिवॆयादुदरिन्द आतनिगॆ बेकादुदर उत्पत्तिगू नाशक्कू स्थितिगू कारणनागिरुववनू नाने; निधानं - सञ्चितवागि मुन्दॆ उपभोगक्कागि इडल्पडुवदॆल्ला ऎन्दरॆ निक्षेपादि गळॆल्ला नाने; बीजं सर्वानुकूलादिगळिगू कारणनु नाने; अव्ययं-नाश रहितवागिरुवदक्कू कारणनु नाने, ऎन्दरॆ इवक्कॆल्ला अन्तरात्मवागिरुववनु नाने ऎम्ब भाववु.
 
-अनिष्टवादुदन्नु होगलाडिसिकॊळ्ळलु साधनवागिरुववनू नाने ; सुहृत् - आतनिगॆ प्रियवागिरुव स्नेहितनू नाने, प्रभव प्रलयस्थानं - इल्लि जगत्तिन सृष्टि लयादिगळु, विधेयवल्लवु, हिंदॆये अवॆल्ला हेळल्पट्टिवॆयादुदरि॰द आतनिगॆ बेकादुदर उत्पत्तिगू नाशक्कू स्थितिगू कारणनागिरुववनू नाने ; निधानं - संचितवागि मुंदॆ उपभोगक्कागि इडल्पडुवदॆल्ला ऎंदरॆ निक्षेपादि गळॆल्ला नाने ; बीजं सर्वानुकूलादिगळिगू कारणनु नाने ; अव्ययं-नाश रहितवागिरुवदक्कू कारणनु नाने, ऎंदरॆ इवक्कॆल्ला अंतरात्मवागिरुववनु नाने ऎंब भाववु.
-
-भाष्यार्थवु :- गमृत इति - हॊंदल्पडुवदरिंद गतियु ऎंदरॆ तत्र तत्र प्राप्य स्थान मित्यर्थः - आया भक्तर संदर्भदल्लि यावुयावुदु प्राप्यवॊ अवॆल्ला ऎंबभिप्रायवु ; इदरिंद नाल्कु जन भक्तरिगू इल्ले याव याव प्राप्यवो, अथवा स्वर्गादिगळो, अथवा दिव्य वैकुंठवो अवॆल्लवू नाने ऎंब भाववु ; भा ऎंदरॆ बिभरि ऎंब क्रियापदद मूलक धारयिता - धरिसि, पुस्थाति - अभिवृद्धियन्नु हॊंदिसुववनू नाने ; भरा ऎंदरॆ स्त्रीगॆ गंड नॆंबर्थवु समंजसवल्लवु, आदुदरिंद भिबरि ऎंब धातुविनिंद धारयिता ऎंब व्याख्यानवु ; प्रभुः ऎंदरॆ शासिता - आज्ञॆ माडुववनॆल्ला नाने ; साक्षी ऎंदरॆ साक्षाद्दप्पा - लोकदल्लि नडॆयदन्नॆल्ला साक्षात्तागिये नोडु ववनू नाने ; निवासः ऎंदरॆ वासस्थानवु, वेश्यादि - मनॆ मॊदलादुवु नाने ; गतिः ऎंब शब्द दॊंदिगॆ पुनरुक्ति दोषवन्नु तप्पिसुवदक्कागि हीगॆ व्याख्यानवु ; शरणं ऎंदरॆ इष्टस्य प्रापकतयाऽनिष्ट निवारकतया च समाश्रयणीयक्षेतनश्यरणं अभिमतवादुदन्नु हॊंदिसुवदरिंदलू अन भिमतवादुदन्नु होगलाडिसुवदरिंदलू सह आश्रयिसलु योग्यनाद चेत ननु यारो, आतनु शरणनु, सचाहमेव अवनू सह नाने ; निवास शब्दवू शरण शब्दवू इरुवदरिंद, निवासशब्दक्कॆ वेश्यादि ऎंदु अर्थहेळि, शरणं गृह रक्षित् ऎंब निघंटन्ननुसरिसि, इष्ट प्रापकनागियागलि अनिष्ट निवारकनाद ऒब्ब चेतननन्नु बोधिसुत्तदॆंदु व्याख्यानमाडिरुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-18 (I am) the goal, the supporter, the lord, the witness, the abode, the refuge, (and) the friend, (I am) the seat of origin and dissolution, that which is preserved (during origination and dissolution), and the indestruc- tible seed
-
-What is attamed the goal 435 the meaning is that is the place to be reached from here and there The supporter is one who upholds The lord 16 he who rules (the world) The witness 18 one who sees directly The abode 18 a place where one lives, like a house etc 436 The refuge is the intelligent self who has to be resorted to, on account of his leading (one) to the attainment of what is desired and warding off of what is undesired I alone am such a being The friend is he who desires (one's) welfare The seat of origin and dissolution is that place where there 13 origin and dissolution of a thing 437 I alone am that
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** I am the goal, the sustainer, the master, the witness, the abode, the refuge, the friend, and the creation, annihilation, resting place and the eternal seed.
+भाष्यार्थवु:- गमृत इति - हॊन्दल्पडुवदरिन्द गतियु ऎन्दरॆ तत्र तत्र प्राप्यस्थानम् इत्य् अर्थः - आया भक्तर सन्दर्भदल्लि यावुयावुदु प्राप्यवॊ अवॆल्ला ऎम्बभिप्रायवु; इदरिन्द नाल्कु जन भक्तरिगू इल्ले याव याव प्राप्यवो, अथवा स्वर्गादिगळो, अथवा दिव्य वैकुण्ठवो अवॆल्लवू नाने ऎम्ब भाववु; भा ऎन्दरॆ बिभरि ऎम्ब क्रियापदद मूलक धारयिता - धरिसि, पुस्थाति - अभिवृद्धियन्नु हॊन्दिसुववनू नाने; भरा ऎन्दरॆ स्त्रीगॆ गण्ड नॆम्बर्थवु समञ्जसवल्लवु, आदुदरिन्द भिबरि ऎम्ब धातुविनिन्द धारयिता ऎम्ब व्याख्यानवु; प्रभुः ऎन्दरॆ शासिता - आज्ञॆ माडुववनॆल्ला नाने; साक्षी ऎन्दरॆ साक्षाद्दप्पा - लोकदल्लि नडॆयदन्नॆल्ला साक्षात्तागिये नोडु ववनू नाने; निवासः ऎन्दरॆ वासस्थानं, वेश्मादि - मनॆ मॊदलादुवु नाने; गतिः ऎम्ब शब्द दॊन्दिगॆ पुनरुक्ति दोषवन्नु तप्पिसुवदक्कागि हीगॆ व्याख्यानवु; शरणं ऎन्दरॆ इष्टस्य प्रापकतयाऽनिष्ट निवारकतया च समाश्रयणीयक्षेतनश्यरणं अभिमतवादुदन्नु हॊन्दिसुवदरिन्दलू अन भिमतवादुदन्नु होगलाडिसुवदरिन्दलू सह आश्रयिसलु योग्यनाद चेत ननु यारो, आतनु शरणनु, सचाहमेव अवनू सह नाने; निवास शब्दवू शरण शब्दवू इरुवदरिन्द, निवासशब्दक्कॆ वेश्यादि ऎन्दु अर्थहेळि, शरणं गृह रक्षित् ऎम्ब निघण्टन्ननुसरिसि, इष्ट प्रापकनागियागलि अनिष्ट निवारकनाद ऒब्ब चेतननन्नु बोधिसुत्तदॆन्दु व्याख्यानमाडिरुत्तारॆ.
 </details>
 </details>
 
@@ -97,6 +83,11 @@ The 'supporter' is one who props.
 
 सर्व-जन-साधारणेष्व् अर्थेषु निर्दिश्यमानेषु तन्-मध्ये स्त्री-विशेष-मात्र-प्रति-सम्बन्धि-पदार्थो न वक्तुम् उचितः;  
 धारणार्थत्वं च बिभर्ति-धातोः प्रसिद्धम् इत्य् अभिप्रायेणाह -- **भर्ता धारयितेति**।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I am the goal, the sustainer, the master, the witness, the abode, the refuge, the friend, and the creation, annihilation, resting place and the eternal seed.
 </details>
 </details>
 
@@ -146,6 +137,11 @@ The 'abode' is that where one dwells in as in a house etc.
 गति-शब्देन पौनरुक्त्य-निरासायोक्तं -- **वेश्मादीति**।  
 गति-शब्दस् तु स्वर्ग-पृथिव्यादि-गन्तव्य-देश-पर उक्तः; तत्तद्-देशानुभाव्य-भोग्य-परो वा।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+18 (I am) the goal, the supporter, the lord, the witness, the abode, the refuge, (and) the friend, (I am) the seat of origin and dissolution, that which is preserved (during origination and dissolution), and the indestruc- tible seed What is attamed the goal 435 the meaning is that is the place to be reached from here and there The supporter is one who upholds The lord 16 he who rules (the world) The witness 18 one who sees directly The abode 18 a place where one lives, like a house etc 436 The refuge is the intelligent self who has to be resorted to, on account of his leading (one) to the attainment of what is desired and warding off of what is undesired I alone am such a being The friend is he who desires (one's) welfare The seat of origin and dissolution is that place where there 13 origin and dissolution of a thing 437 I alone am that That which is preserved is the nidhana 438 The meaning 13 "What 18 originated and dissolved 18 I Myself" The indestructible seed 1 that cause every where which remains unexhausted I alone am that
+</details>
 </details>
 
 **शरणम्** इष्टस्य प्रापकतया, अनिष्टस्य निवारणतया समाश्रयणीयश् चेतनः शरणम्; स चाहम् एव।
@@ -175,8 +171,6 @@ The 'refuge' is the intelligent being wh has to be sought, as he leads one to th
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 I am the 'Gathi', that is, the destination.
-
-I alone am the sustainer, the ruler, the witness (one who sees directly), the abode, the refuge (the intelligent one, to be surrendered to, for obtaining desired things and avoiding evils).
 </details>
 </details>
 
@@ -205,23 +199,9 @@ Sloka
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-इल्लि शरणशब्दक्कॆ अ॰तह रक्षकनॆंब अर्थवु. सुहृत्-सुहृच्छब्दवु शोभनवाद हृदयवुळ्ळवनन्नु बोधि सुवदरिंद हितैषियु; प्रभव प्रलय स्थानं ऎंदरॆ यस्यकस्य चिदुत्पत्ति प्रल ययर्यत् स्थानं, तदहमेन-यारिगेयागलि यावुयावुदर उत्पत्ति नाशगळिगॆयावुदु स्थानवो, अदूनानॆये यारिगागलि प्राप्तवागुव नष्टवागुव
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-That which is preserved is the nidhana 438 The meaning 13
-
-"What
-
-18 originated and dissolved 18 I Myself" The indestructible seed 1 that cause every where which remains unexhausted I alone am that
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-I am the friend (well-wisher), I am the base' of origin and dissolution.
+I alone am the sustainer, the ruler, the witness (one who sees directly), the abode, the refuge (the intelligent one, to be surrendered to, for obtaining desired things and avoiding evils).
 </details>
 </details>
 
@@ -238,6 +218,11 @@ The 'base' is that place in which origin and dissolution takes place.
 
 **यस्य कस्यचिद्** इति -- न केवलं ब्रह्मादेर् अव्यक्तादेर् वा यद् उत्पत्ति-प्रलय-स्थानम् इत्य् अभिप्रायः।  
 "प्रभवः" इति व्यस्तं परोक्तं पाठान्तरम् अप्रसिद्धेर् अनार्जवाच् चानादृतम्।
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+इल्लि शरणशब्दक्कॆ अन्तह रक्षकनॆम्ब अर्थवु. सुहृत्-सुहृच्छब्दवु शोभनवाद हृदयवुळ्ळवनन्नु बोधि सुवदरिन्द हितैषियु; प्रभव प्रलय स्थानं ऎन्दरॆ यस्य कस्यचिद् यत्र कुत्रचित् प्रभवप्रलययोर् यत् स्थानं, तदहमेन-यारिगेयागलि यावुयावुदर उत्पत्ति नाशगळिगॆयावुदु स्थानवो, अदूनानॆये यारिगागलि प्राप्तवागुव नष्टवागुव स्थानवु यावुदादरू इद्दरॆ अदू नाने ऎम्ब तात्पर्यवु; निधानं ऎम्बुदर अर्थवु, निधीयत इति निधानम् - यावुदु कूडिहाकि इडल्पडुत्तदो अदु निधानवॆनिसुत्तदॆ, अदू नाने ऎम्ब भाववु; अदर तात्पर्यवन्नु बरॆयुत्तारॆ, उत्पाद्यम् उपसंहार्यं चाहम् एवेत्य् अर्थः - उण्टागुवदक्कू नष्टवागु वदक्कू कारणवादुदु यावुदो अदु सह नाने; ऎम्बर्थवु; अव्ययम्बीजं ऎन्दरॆ तत्र तत्र व्ययरहितं यत् कारणं तद् अहम् एव - अल्लल्लि नाशरहितवागि याव कारणवुण्टो, अदू नाने, हीगॆ भक्तरे मॊदलाववरुगळिगॆ उण्टागुव सर्वविधप्रवृत्ति भोग मुन्तादवुगळिगॆ यावु यावुवु कारण भूतगळो, अवॆल्लवू नाने, ऎन्दु उपदेशिसिरुत्तारॆ.
 </details>
 </details>
 
@@ -268,9 +253,7 @@ I alone am that 'Nidhana', that which is preserved. What comes into being and is
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-'Nidhaana', that which is preserved is Myself.
-
-The one that comes into being and that which is dissolved, the eternal seed are all Myself (18).
+I am the friend (well-wisher), I am the base' of origin and dissolution. 'Nidhaana', that which is preserved is Myself.
 </details>
 </details>
 
@@ -295,9 +278,14 @@ The imperishable seed is that exhaustless cause everywhere. I alone am that.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-स्थानवु यावुदादरू इद्दरॆ अदू नाने ऎंब तात्पर्यवु ; निधानं ऎंबुदर अर्थवु, निधीयते इति निधानं - यावुदु कूडिहाकि इडल्पडुत्तदो अदु निधानवॆनिसुत्तदॆ, अदू नाने ऎंब भाववु ; अदर तात्पर्यवन्नु बरॆयुत्तारॆ, उत्पाद्यमुपसंहारं चाहमेनेत्यर्थः - उंटागुवदक्कू नष्टवागु वदक्कू कारणवादुदु यावुदो अदु सह नाने ; ऎंबर्थवु; अव्यय॰बीजं ऎंदरॆ तत्र तत्र व्ययरहितं यत्कारणं तदहमेव - अल्लल्लि नाशरहितवागि याव कारणवुंटो, अदू नाने, हीगॆ भक्तरे मॊदलाववरुगळिगॆ उंटागुव सर्वविधप्रवृत्ति भोग मुंतादवुगळिगॆ यावु यावुवु कारण भूतगळो, अवॆल्लवू नाने, ऎ॰दु उपदेशिसिरुत्तारॆ. हीगॆ नानु विश्वात्मकनॆंब ज्ञान यज्ञ दिंद, महात्मराव भक्तरु नन्नन्नु अनन्य मनस्करागि उपासनॆ माडुत्तारॆंब तात्पर्यवु.
+हीगॆ नानु विश्वात्मकनॆम्ब ज्ञान यज्ञ दिन्द, महात्मराव भक्तरु नन्नन्नु अनन्य मनस्करागि उपासनॆ माडुत्तारॆम्ब तात्पर्यवु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The one that comes into being and that which is dissolved, the eternal seed are all Myself (18).
 </details>
 </details>
 </details>

@@ -78,35 +78,23 @@ There exists always a father or mother in a chain. All of them are I only is the
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-हिंदिन श्लोकदल्लि विश्वशरीरकत्व विश्वात्मकत्वगळन्नु विवरिसुव नॆपदिंद अधियज्ञ शब्दार्थवन्नु उपपादिसि, ई श्लोकदल्लि भक्तियोग निष्कनिगॆ सुकृत परिपाकदिंदुंटागिरुव जन्मस्थिति अनुभवक्कॆ कारणभूतरादव
+मूलक्कॆ अर्थवु:-हिन्दिन श्लोकदल्लि विश्वशरीरकत्व विश्वात्मकत्वगळन्नु विवरिसुव नॆपदिन्द अधियज्ञ शब्दार्थवन्नु उपपादिसि, ई श्लोकदल्लि भक्तियोग निष्कनिगॆ सुकृत परिपाकदिन्दुण्टागिरुव जन्मस्थिति अनुभवक्कॆ कारणभूतरादव साधनभूतवागिरुव शास्त्रादिगळू कूड ताने ऎन्दू, विश्वतोमुखत्ववन्ने व्यक्तपडिसुत्तारॆ. अस्य जगतः - ई लोकक्कॆ ऎन्दरॆ लोकद जनरिगू, पिताहं - नाने हित प्रवर्तनॆ माडुव तन्दॆयु इन्तह ऒळ्ळॆ जन्मवन्नित्तु हित प्रवर्तनॆयन्नु माडुव तन्दॆयादवनु नाने, माता - ऒम्भत्तु तिङ्गळु गर्भदल्लि धरिसि, हॆत्तु, अनन्तर प्रीतियिन्द लालिसि पोषिसुव, तायियादवळू नाने, धाता - धारक पोषकनागि जीवनादिगळन्नु ऒदगिसिकॊट्टु उपकरिसुवनू नाने, पितामहः - द्रव्यादिगळन्नु मॊम्मगनि गागि कूडिहाकुवदे मॊदलाद उपकारगळन्नॆसगुव पितामहनू नाने, हीगॆ ऐहिक व्यापारगळाद सुखोप भोगादिगळिगॆल्ला कारणनु ताने ऎन्दरॆ अवरि गॆल्ला अन्तरात्मनु नाने ऎन्दु हेळि, मुन्दॆ शास्त्रज्ञानक्कॆ साधनभूतनू ताने ऎन्दु उत्तरार्धदिन्द तिळिसुत्तारॆ वेद्यं पवित्रमहमेव – वेदगळिन्दुण्टा गुव पावनतरवाद ज्ञानवू कूडा नाने अथवा वेदगळिन्द तिळियल्पडुववनू नाने, ओस्कार - वेद वाक्कुगळ आद्यन्तगळल्लि उच्चरिल्पडुव नन्न स्वरूप माहा कैयन्नु तिळिसुव प्रणववू नाने, ऋक्, साम यजुर्वेदगळू सह नाने.
 
-साधनभूतवागिरुव शास्त्रादिगळू कूड ताने ऎंदू, विश्वतोमुखत्ववन्ने व्यक्तपडिसुत्तारॆ. अस्य जगतः - ई लोकक्कॆ ऎंदरॆ लोकद जनरिगू, पिताहं - नाने हित प्रवर्तनॆ माडुव तंदॆयु इंतह ऒळ्ळॆ जन्मवन्नित्तु हित प्रवर्तनॆयन्नु माडुव तंदॆयादवनु नाने, माता - ऒ॰भत्तु तिंगळु गर्भदल्लि धरिसि, हॆत्तु, अनंतर प्रीतियिंद लालिसि पोषिसुव, तायियादवळू नाने, धाता - धारक पोषकनागि जीवनादिगळन्नु ऒदगिसिकॊट्टु उपकरिसुवनू नाने, पितामहः - द्रव्यादिगळन्नु मॊम्मगनि गागि कूडिहाकुवदे मॊदलाद उपकारगळन्नॆसगुव पितामहनू नाने, हीगॆ ऐहिक व्यापारगळाद सुखोप भोगादिगळिगॆल्ला कारणनु ताने ऎंदरॆ अवरि गॆल्ला अंतरात्मनु नाने ऎंदु हेळि, मुंदॆ शास्त्रज्ञानक्कॆ साधनभूतनू ताने ऎंदु उत्तरार्धदिंद तिळिसुत्तारॆ वेद्यं पवित्रमहमेव – वेदगळिंदुंटा गुव पावनतरवाद ज्ञानवू कूडा नाने अथवा वेदगळिंद तिळियल्पडुववनू नाने, ओस्कार - वेद वाक्कुगळ आद्यंतगळल्लि उच्चरिल्पडुव नन्न स्वरूप माहा कैयन्नु तिळिसुव प्रणववू नाने, ऋक्, साम यजुर्वेदगळू सह नाने.
-
-भाषार्थवु:-अस्य - ऎंदरॆ ई स्थावर जङ्ग मात्मकवाद, जगतः - जग तिगॆ ऎंदरॆ जगत्तिन प्राणि वर्गक्कॆ, तत्र तत्र - आया संदर्भदल्लि ऎंदरॆ आया भक्तन संदर्भदल्लि पितृत्वन - पितृरूपदल्लू, मातृरूपदल्ल, धातृरूपदल्लू, पितामहरूपदल्लू सह, नर मानोहमेव - इरुववनु नाने, ऎंदरॆ पिता माता, धाता, पितामहरूपदल्लिरुव आत्मास्वरूपतः नाने ऎंदु हेळल्पडलिल्लवु, हागॆ हेळिदरॆ प्रकरणक्कॆ विरोधवु; विश्व प्रकारतॆयन्नु हेळिदंतागलिल्लवु. विशे षण विशेष्य भाववे इल्लि उपपादितवु, आदुदरिंद प्रतियॊब्ब भक्तन पिता, माता, धातृशरीरकनागि अवरिगॆ आत्मावागिरुववनू नाने ऎंबर्थवु. पिता, माता, धाता इवरॆल्ला ई भक्तनिगॆ सत्वविध उपकारकरादुदरिंद अवरिगॆल्ला अंतरात्मवा गिरुववनु नाने ऎंदु इल्लि हेळल्पट्टितु. आगलि, “पितात्वं मातात्वं” ऎंदु श्री यामुनॆयरु हेळिरुवहागॆ सत्वविध बंधुवू नाने ऎंदु एकॆ अर्थ माडकू डदु ऎंदरॆ अर्थवेनो स्वारस्यवागिद्दरू प्रकरणक्कॆ योग्यविल्लवु; यामुन मुनिगळ श्लोकद अर्थवु, भक्तन भावनॆयन्नु तिळिसुत्तदॆ. ईग परमपुरुषनु तानु उपपादिसि हेळुव विश्वतोमुखद विवरणॆयादुदरिंद, इदक्कनुगुणवागि श्री यावरर भाष्यवु. आत्म धातृशब्ध मातापितृव्यतिरिक्त उत्पत्ति प्रयो जके चेतनविशेष वत्रते-इल्लि धातृशब्दवु मातापितरिगिंत बेरॆयागि ईतन
-
-उत्पत्तिगॆ साधकवागिरुव चेतनविशेषवन्नु बोधिसुत्तदॆ ; ई धातृ शब्दवु धातृशब्दवु मुंदॆ पितामह शब्ददॊंदिगॆ सेरिद्दरू चतुरुखनन्नु भोधिसुत्तदॆंदु अर्थ माडुवदु अप्रस्तुतवॆंदु तिळिसुवदक्कागि, तत्र तत्र धातृन इरुववरु ऎंदु साक्षात् तन्न उत्पत्तिगॆ मातापितृगळु हेळिरुवदरिंद गोबलवर्धन्यायप्रकार इतर प्रयोजकरु सूचिसल्पट्टरॆंदु व्याख्यान माडिरुत्तारॆ रुद्रेंद्रादिगळु ऒंदु वेळॆ हेळल्पट्टिद्दरादरू हागॆ अर्थ माडबहुदागित्तु. ई अर्थगळे प्रस्तुत विषयक्कॆ उचितवादुवु. धातृशब्दद धात्वर्थवु धारण पोषणॆगळन्नु बोधिसुत्तदॆ.
+भाषार्थवु:-अस्य - ऎन्दरॆ ई स्थावर जङ्ग मात्मकवाद, जगतः - जग तिगॆ ऎन्दरॆ जगत्तिन प्राणि वर्गक्कॆ, तत्र तत्र - आया सन्दर्भदल्लि ऎन्दरॆ आया भक्तन सन्दर्भदल्लि पितृत्वन - पितृरूपदल्लू, मातृरूपदल्ल, धातृरूपदल्लू, पितामहरूपदल्लू सह, नर मानोहमेव - इरुववनु नाने, ऎन्दरॆ पिता माता, धाता, पितामहरूपदल्लिरुव आत्मास्वरूपतः नाने ऎन्दु हेळल्पडलिल्लवु, हागॆ हेळिदरॆ प्रकरणक्कॆ विरोधवु; विश्व प्रकारतॆयन्नु हेळिदन्तागलिल्लवु. विशे षण विशेष्य भाववे इल्लि उपपादितवु, आदुदरिन्द प्रतियॊब्ब भक्तन पिता, माता, धातृशरीरकनागि अवरिगॆ आत्मावागिरुववनू नाने ऎम्बर्थवु. पिता, माता, धाता इवरॆल्ला ई भक्तनिगॆ सत्वविध उपकारकरादुदरिन्द अवरिगॆल्ला अन्तरात्मवा गिरुववनु नाने ऎन्दु इल्लि हेळल्पट्टितु. आगलि, “पितात्वं मातात्वं” ऎन्दु श्री यामुनॆयरु हेळिरुवहागॆ सत्वविध बन्धुवू नाने ऎन्दु एकॆ अर्थ माडकू डदु ऎन्दरॆ अर्थवेनो स्वारस्यवागिद्दरू प्रकरणक्कॆ योग्यविल्लवु; यामुन मुनिगळ श्लोकद अर्थवु, भक्तन भावनॆयन्नु तिळिसुत्तदॆ. ईग परमपुरुषनु तानु उपपादिसि हेळुव विश्वतोमुखद विवरणॆयादुदरिन्द, इदक्कनुगुणवागि श्री यावरर भाष्यवु. आत्म धातृशब्ध मातापितृव्यतिरिक्त उत्पत्ति प्रयो जके चेतनविशेष वत्रते-इल्लि धातृशब्दवु मातापितरिगिन्त बेरॆयागि ईतन उत्पत्तिगॆ साधकवागिरुव चेतनविशेषवन्नु बोधिसुत्तदॆ; ई धातृ शब्दवु धातृशब्दवु मुन्दॆ पितामह शब्ददॊन्दिगॆ सेरिद्दरू चतुरुखनन्नु भोधिसुत्तदॆन्दु अर्थ माडुवदु अप्रस्तुतवॆन्दु तिळिसुवदक्कागि, तत्र तत्र धातृन इरुववरु ऎन्दु साक्षात् तन्न उत्पत्तिगॆ मातापितृगळु हेळिरुवदरिन्द गोबलवर्धन्यायप्रकार इतर प्रयोजकरु सूचिसल्पट्टरॆन्दु व्याख्यान माडिरुत्तारॆ रुद्रेन्द्रादिगळु ऒन्दु वेळॆ हेळल्पट्टिद्दरादरू हागॆ अर्थ माडबहुदागित्तु. ई अर्थगळे प्रस्तुत विषयक्कॆ उचितवादुवु. धातृशब्दद धात्वर्थवु धारण पोषणॆगळन्नु बोधिसुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-17 I am the father, mother, creator and grandfather of this universe (I am) the purifying object of knowledge, (I am) the syllable, 'Om', and also the Rgreda, the Samaveda and the Yajurveda
-
-In respect of thus universe which consists of movable and immova- able things, it is I alone who am everywhere acting as father, mother, (reator and grandfather Here the word, 'dhatr' (creator), stands for that particular soul who brings about (and benefits from) the birth (of beings) and is different from the father and the mother 434 Whatso- ever is the object to be known from the Vedas and is purifying, I alone im that It is I who am the pranava (the syllable Om '), which brings about the knowledge and constitutes the seed of the Vedas Again, it Is I alone who am the Veda, consisting of the Rk, Saman rnd Yajus
-
-**Notes:**  
-434 This may refer to such a person as the maternal grandfather who brought his daughter is in a sense responsible for the birth of his grandson  
-435 Sri Sankara glosses gatas karma phala, the fruits of karma while Sri Madhva interprets it as the goal to be reached by aspirants after salvation Sri Ramanuja's interpretation would make it stand for worlds like Svarga, the earth, etc, or the objects of enjoyment therein, says T  
-436 Sri Sankara renders meusa' as He in whom all creatures live  
-437 Sri Sankara seems to read prabharah pralayassthunam in the second line of the verse
+17 I am the father, mother, creator and grandfather of this universe (I am) the purifying object of knowledge, (I am) the syllable, 'Om', and also the Rgreda, the Samaveda and the Yajurveda In respect of thus universe which consists of movable and immova- able things, it is I alone who am everywhere acting as father, mother, (reator and grandfather Here the word, 'dhatr' (creator), stands for that particular soul who brings about (and benefits from) the birth (of beings) and is different from the father and the mother 434 Whatso- ever is the object to be known from the Vedas and is purifying, I alone im that It is I who am the pranava (the syllable Om '), which brings about the knowledge and constitutes the seed of the Vedas Again, it Is I alone who am the Veda, consisting of the Rk, Saman rnd Yajus
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** I am the ruler of this universe, the father, mother, grandfather; I am the object of knowledge, the purifier the syllable OM and the vedas Rik, Yajur and Saama.
 
-To the world comprising moving and non-moving entities, I am the father, mother, dhaartru; grandfather the word 'dhaartru' represents someone other than parents aiding birth (not Chaturmukha Brahma).
+To the world comprising moving and non-moving entities, I am the father, mother, dhaartru; grandfather the word 'dhaartru' represents someone other than parents aiding birth (not Chaturmukha Brahma). 'Pavitram' - that concerning purifying mentioned is Vedas in Myself.
 </details>
 </details>
 
@@ -136,14 +124,9 @@ Sloka
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-तत्पयोजकरु हेळल्पट्टरॆंदु अर्थ माडबहुदु. यंचि द्वेदवेद्यं पवित्रं-पावनं तदहमेव वेदगळिंद पावनवागि शेष्ठ वादुदु याव स्वल्प वागलि तिळियतक्कद्दु यावुदुंटो अदू नानेये हागादरॆ पावनवल्लद्दु तानल्लवो ऎंबाक्षेपणॆगॆ इल्लि कारणविल्लवु. इल्लि भक्ति योगनिष्ठनाद महात्मनिगॆ बेकादुदु पावनवाद वेदवेद्य विषयवादुदरिंद हागॆ हेळल्पट्टितु ; सत्ववेदवेद्यवू अवने ; अदरल्लि संदेहविल्लवु. हागादरॆ पावनवल्लद्दू अवनॆयो ? ऎंदरॆ, मुंदॆ १९नय श्लोकदल्लि मृत्युवू नाने ऎंदु श्री कृष्ण भगर्वारवरु हेळिकॊळ्ळुत्तारॆ. कॆलवरु पवित्रं ऎंबुदन्नु ओार ऎंबुदक्कॆ विशेषणवागि माडिरुत्तारॆ. नपुंसक लिंगवादुदरिंद वेद वेद्यं ऎंबुदक्कॆ विशेषणवॆंदु भाविसुवदे उचितवु; वेदवेद्यनु नानु ऎंदु हेळल्पट्टितु, इदक्कॆ साधकवु नाने मत्तु साक्षाद्वेदगळू नाने ऎंदु मुंदॆ हेळल्पडुत्तवॆ.
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-'Pavitram' - that concerning purifying mentioned is Vedas in Myself.
+तत्पयोजकरु हेळल्पट्टरॆन्दु अर्थ माडबहुदु. यञ्चि द्वेदवेद्यं पवित्रं-पावनं तदहमेव वेदगळिन्द पावनवागि शेष्ठ वादुदु याव स्वल्प वागलि तिळियतक्कद्दु यावुदुण्टो अदू नानेये हागादरॆ पावनवल्लद्दु तानल्लवो ऎम्बाक्षेपणॆगॆ इल्लि कारणविल्लवु. इल्लि भक्ति योगनिष्ठनाद महात्मनिगॆ बेकादुदु पावनवाद वेदवेद्य विषयवादुदरिन्द हागॆ हेळल्पट्टितु; सत्ववेदवेद्यवू अवने; अदरल्लि सन्देहविल्लवु. हागादरॆ पावनवल्लद्दू अवनॆयो? ऎन्दरॆ, मुन्दॆ १९नय श्लोकदल्लि मृत्युवू नाने ऎन्दु श्री कृष्ण भगर्वारवरु हेळिकॊळ्ळुत्तारॆ. कॆलवरु पवित्रं ऎम्बुदन्नु ओार ऎम्बुदक्कॆ विशेषणवागि माडिरुत्तारॆ. नपुंसक लिङ्गवादुदरिन्द वेद वेद्यं ऎम्बुदक्कॆ विशेषणवॆन्दु भाविसुवदे उचितवु; वेदवेद्यनु नानु ऎन्दु हेळल्पट्टितु, इदक्कॆ साधकवु नाने मत्तु साक्षाद्वेदगळू नाने ऎन्दु मुन्दॆ हेळल्पडुत्तवॆ.
 </details>
 </details>
 
@@ -162,14 +145,18 @@ I am the Pranava, which originates knowledge and forms the seed of the Vedas.
 ऋक्-साम-यजुषां पृथग्-अभिधाने ऽपि तद्-अनुप्रविष्टस्य प्रणवस्य पृथग्-उक्तिः किम्-अभिप्रायेत्य् अत्राह -- **वेद-बीज-भूत** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-वेदकश्च वेदबीजभूतः प्रणवोहमेन - वेद्यवन्नु तिळिसतक्क वेदक्कॆ बीजरूपवागिरुव प्रणववू नाने, ऋक्षाम यजुरात्मकॊ वेदश्चाहमेवऋगादि मूरु वेदगळू नाने; नाल्कु वेदगळिरुवाग मूरे वेदगळु हेळल्पडलु कारणवेनॆंदरॆ, अथर्वणवेदवु सामवेददल्ले सेरिदुदु ऎंब भावदिंद.
+वेदकश् च वेदबीजभूतः प्रणवो ऽहम् - वेद्यवन्नु तिळिसतक्क वेदक्कॆ बीजरूपवागिरुव प्रणववू नाने, ऋक्षाम यजुरात्मकॊ वेदश्चाहमेवऋगादि मूरु वेदगळू नाने; नाल्कु वेदगळिरुवाग मूरे वेदगळु हेळल्पडलु कारणवेनॆन्दरॆ, अथर्वणवेदवु सामवेददल्ले सेरिदुदु ऎम्ब भावदिन्द.
 </details>
 
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-I am pranava, the seed of Vedas originating Knowledge - Rik, Yajur and Saama Vedas are Myself (17).
+**Notes:**  
+434 This may refer to such a person as the maternal grandfather who brought his daughter is in a sense responsible for the birth of his grandson  
+435 Sri Sankara glosses gatas karma phala, the fruits of karma while Sri Madhva interprets it as the goal to be reached by aspirants after salvation Sri Ramanuja's interpretation would make it stand for worlds like Svarga, the earth, etc, or the objects of enjoyment therein, says T  
+436 Sri Sankara renders meusa' as He in whom all creatures live  
+437 Sri Sankara seems to read prabharah pralayassthunam in the second line of the verse
 </details>
 </details>
 
@@ -182,9 +169,14 @@ I am pranava, the seed of Vedas originating Knowledge - Rik, Yajur and Saama Ved
 I am the Veda comprising Rk, Saman and Yajus.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदुदरिंदले वेदगळिगॆ तया ऎंदू, वेदांतक्कॆ त्रंत वॆंदू, हॆसरु उंटु ; आदुदरिंद ई श्लोकवु ताने सर्वरिगू स्वरूपतः पिता, माता, पितामहनॆंदु हेल्पडलिल्लवु. प्रतिभक्तन पिता माता पितामहादिगळि गिल्ला ताने अंतरात्मनागि विश्वतोमुखनॆंदु हेळल्पट्टितु.
+आदुदरिन्दले वेदगळिगॆ तया ऎन्दू, वेदान्तक्कॆ त्रन्त वॆन्दू, हॆसरु उण्टु; आदुदरिन्द ई श्लोकवु ताने सर्वरिगू स्वरूपतः पिता, माता, पितामहनॆन्दु हेल्पडलिल्लवु. प्रतिभक्तन पिता माता पितामहादिगळि गिल्ला ताने अन्तरात्मनागि विश्वतोमुखनॆन्दु हेळल्पट्टितु.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+I am pranava, the seed of Vedas originating Knowledge - Rik, Yajur and Saama Vedas are Myself (17).
 </details>
 </details>
 </details>

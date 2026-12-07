@@ -69,26 +69,21 @@ Thus, in the manner explained, those who 'rest in Sattva rise upwards,' namely, 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु-हिंदिन श्लोकदल्लि जन्म परंपरॆयिंद सत्वगुणाधिक्य रजोगुणाधिक्य तमोगुणाधिक्यगळन्नु हॊंदुववरिगॆ ज्ञान, लोभ, अज्ञानग ळुंटागुत्तवॆंदु प्रधानतॆयिंद उपदेशिसिदुदरिंद, क्रमेण उंटागुव फलग ळावुवॆंदरॆ हेळुत्तारॆ-सत्व स्था8- जन्म परंपरॆगळल्लि सत्वगुणदल्ले इरुववरु, ऊरंगच्छ-हॆच्चु हॆच्चु श्रेयस्सन्नु हॊंदुत्ता होगि, कडॆगॆ ऎल्लादक्कू मेलॆ इरुव अतिशयित पुरुषार्थरूपवाद दिव्यवैकुंठवन्नु कुरितु होगुवरु. क १८]
+मूलक्कॆ अर्थवु-हिन्दिन श्लोकदल्लि जन्म परम्परॆयिन्द सत्वगुणाधिक्य रजोगुणाधिक्य तमोगुणाधिक्यगळन्नु हॊन्दुववरिगॆ ज्ञान, लोभ, अज्ञानग ळुण्टागुत्तवॆन्दु प्रधानतॆयिन्द उपदेशिसिदुदरिन्द, क्रमेण उण्टागुव फलग ळावुवॆन्दरॆ हेळुत्तारॆ-सत्त्वस्था- जन्म परम्परॆगळल्लि सत्वगुणदल्ले इरुववरु, ऊरङ्गच्छ-हॆच्चु हॆच्चु श्रेयस्सन्नु हॊन्दुत्ता होगि, कडॆगॆ ऎल्लादक्कू मेलॆ इरुव अतिशयित पुरुषार्थरूपवाद दिव्यवैकुण्ठवन्नु कुरितु होगुवरु. क १८]
 
-सत्वगुणाधिक्यवुळ्ळवरे मोक्षप्राप्तिगॆ अर्हरादवरे विना, राजस तामसिगळल्लवु ऎंदू हेळिदंतायितु, राजसा - रजोगुण वृद्धियिंद जन्म परंपरॆयन्नु हॊंदिदवरु, मध्यॆतिष्य - इल्लियो अथवा स्वर्गलोकादिगळल्ले, दिव्य वैकुंठक्कू नरकक्कू मध्यॆ निंतु बिडुवरु, इवरिगॆ (पुनः पुनः मनुष्य जन्म प्राप्तियु तप्पिद्दल्लवु, ऒंदुवेळॆ स्वर्गलोकादिगळिगॆ होदरू भोगवु पूरै सिद नंतर “क्षीणे पुण्य मर्त्यलोकं विश” ऎंदु इल्लिगॆ बरुवरु ; तिष्यनि ऎंब शब्द स्वारस्यदिंद मोक्षप्राप्तिगॆ अनुकूलविल्लवॆंबुदु 1 तोरिबरुत्तदॆ. तामसा - इन्नु तामसिगळादरो जघन्य गुणवृति - तुंबा उत्त रोत्तर निकृष्टगळाद जन्मगळन्नॆत्तुवदर मूलक उत्तरोत्तर निकृष्टगळाद गुण मत्तु व्यापारगळल्लिरुववरागि, अधोगच्छंति - अधोगतियन्नु हॊ॰दु
-- वरागुत्तारॆ; हीन जंतुविन जन्मवन्नु हॊंदुत्ता होगि नरक भागिगळू कूड आगबहुदॆंब तात्पर्यवु. ॥ १८ ॥
+सत्वगुणाधिक्यवुळ्ळवरे मोक्षप्राप्तिगॆ अर्हरादवरे विना, राजस तामसिगळल्लवु ऎन्दू हेळिदन्तायितु, राजसा - रजोगुण वृद्धियिन्द जन्म परम्परॆयन्नु हॊन्दिदवरु, मध्यॆतिष्य - इल्लियो अथवा स्वर्गलोकादिगळल्ले, दिव्य वैकुण्ठक्कू नरकक्कू मध्यॆ निन्तु बिडुवरु, इवरिगॆ (पुनः पुनः मनुष्य जन्म प्राप्तियु तप्पिद्दल्लवु, ऒन्दुवेळॆ स्वर्गलोकादिगळिगॆ होदरू भोगवु पूरै सिद नन्तर “क्षीणे पुण्य मर्त्यलोकं विश” ऎन्दु इल्लिगॆ बरुवरु; तिष्यनि ऎम्ब शब्द स्वारस्यदिन्द मोक्षप्राप्तिगॆ अनुकूलविल्लवॆम्बुदु 1 तोरिबरुत्तदॆ. तामसा - इन्नु तामसिगळादरो जघन्य गुणवृति - तुम्बा उत्त रोत्तर निकृष्टगळाद जन्मगळन्नॆत्तुवदर मूलक उत्तरोत्तर निकृष्टगळाद गुण मत्तु व्यापारगळल्लिरुववरागि, अधो गच्छन्ति - अधोगतियन्नु हॊन्दु
+- वरागुत्तारॆ; हीन जन्तुविन जन्मवन्नु हॊन्दुत्ता होगि नरक भागिगळू कूड आगबहुदॆम्ब तात्पर्यवु.॥ १८॥
 
-भाष्यार्थवु-हीगॆ ई मूवरू जन्म परंपरॆगळन्नू ऎत्तुत्ता होगि, तम्म तम्म गुणगळ प्रवद्धियन्नु माडिकॊंडरॆ, उंटागुव फलितांशवेनॆं बुदु ई श्लोकदल्लि उपदेशिसल्पडुत्तदॆ. एवमुक्तन प्रकारेण - हिंदॆये हेळल्पट्ट रीतियल्लि, सत्यस्था ऊर्ध्वं गच्छन्नि ऎंदरॆ क्रमेण संसार बंधाक्षं गच्छन्ति - उत्तरोत्तरातिशयित सगुणवुळ्ळ जन्म मूलक क्रमवागि संसारबंध बिडुगडॆयन्नु हॊंदुवरु, ऎंदरॆ दिव्य वैकुंठवन्नु होगि सेरुवरु ऎंब तात्पर्यवु. इदरिंद ग्रहिसतक्क अंशवु संसार बंध दिंद तप्पिसिकॊळ्ळुवदक्कॆ उपायवु सत्वगुणद प्राचुर्यदिंदुंटागुवदु ऎंबुदु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-18 Those who remain in the sativa go up, those characterised by the rajas stay in the middle, and those characterised by the tamas, adhering to the activities of this vilest quality, go down.
+भाष्यार्थवु-हीगॆ ई मूवरू जन्म परम्परॆगळन्नू ऎत्तुत्ता होगि, तम्म तम्म गुणगळ प्रवद्धियन्नु माडिकॊण्डरॆ, उण्टागुव फलितांशवेनॆं बुदु ई श्लोकदल्लि उपदेशिसल्पडुत्तदॆ. एवम् उक्तेन प्रकारेण - हिन्दॆये हेळल्पट्ट रीतियल्लि, सत्यस्था ऊर्ध्वं गच्छन्नि ऎन्दरॆ क्रमेण संसारबन्धान् मोक्षं गच्छन्ति - उत्तरोत्तरातिशयित सगुणवुळ्ळ जन्म मूलक क्रमवागि संसारबन्ध बिडुगडॆयन्नु हॊन्दुवरु, ऎन्दरॆ दिव्य वैकुण्ठवन्नु होगि सेरुवरु ऎम्ब तात्पर्यवु. इदरिन्द ग्रहिसतक्क अंशवु संसार बन्ध दिन्द तप्पिसिकॊळ्ळुवदक्कॆ उपायवु सत्वगुणद प्राचुर्यदिन्दुण्टागुवदु ऎम्बुदु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Those who abide in the quality of Sattva rise upwards; those in Rajas remain in the middle, and those abiding in tendencies of Tamas go down (hellish worlds).
 
-'Sattvastthaaha oordhvamgacchanthi' means that those abiding in Sattva rise upwards liberated from Samsaara.
+'Sattvastthaaha oordhvamgacchanthi' means that those abiding in Sattva rise upwards liberated from Samsaara. Those given to such results.
 </details>
 </details>
 
@@ -116,23 +111,14 @@ Those who, 'abiding in Rajas' which produces greed for heaven etc., engage thems
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इदु उंटागबेकादरॆ मुख्यवागि सात्विकाहार, सात्विकर सहवास संभाषणॆ, सात्विक शिखामणियाद सदुरुविन उपदेश मॊदलादवुगळॆंदु मुंदॆ हेळल्पडुवुवु. रजसर्गादि फललोभकरात् - रजोगुणद दॆशॆयिंद स्वर्गवे मॊदलाद फलगळल्लि लोभवन्नु उंटुमाडुवदरि॰द, राजसारजोगुणाभिवृद्धियुळ्ळवरु, फलसाधनभूतवाद, कर अनुष्ठाय- कर्मवन्ननुष्ठिसि, तत्सलमनुभूय - अ॰तह फलवन्ननुभविसि, पुनरसि जनित्वा - पुनः जन्मवन्नॆत्ति, तदेव कानुतिष्यति - अंतह कर्मवन्ने पुनः अनरष्टिसु ववरागुवदरिंद, मध्यॆ तिष्यनि - ई मध्यलोकगळाद ई पृथ्वियल्लियो अथवा स्वर्गलोकदल्लो निंतुबिडुवरु, हिंदॆ रजसन्नु फलं दुःखं ऎंदु १६नॆय श्लोकदल्लि राजसिगॆ दुःखरूपवादुदु फलवॆंदु हेळल्पट्टि तल्ला अदु हेगॆंबुदन्नु मुंदॆ उपपादिसुत्तारॆ. तत् - अ फलवु यावुदॆंदरॆ जन्म
-
-beck ack 6-6 sh
+इदु उण्टागबेकादरॆ मुख्यवागि सात्विकाहार, सात्विकर सहवास सम्भाषणॆ, सात्विक शिखामणियाद सदुरुविन उपदेश मॊदलादवुगळॆन्दु मुन्दॆ हेळल्पडुवुवु. रजसः स्वर्गादिफललोभकरत्वाद् - रजोगुणद दॆशॆयिन्द स्वर्गवे मॊदलाद फलगळल्लि लोभवन्नु उण्टुमाडुवदरिन्द, राजसारजोगुणाभिवृद्धियुळ्ळवरु, फलसाधनभूतवाद, कर्मानुष्ठाय- कर्मवन्ननुष्ठिसि, तत्फलम् अनुभूय - अन्तह फलवन्ननुभविसि, पुनो ऽपि जनित्वा - पुनः जन्मवन्नॆत्ति, तदेव कानुतिष्यति - अन्तह कर्मवन्ने पुनः अनरष्टिसु ववरागुवदरिन्द, मध्ये तिष्ठन्ति - ई मध्यलोकगळाद ई पृथ्वियल्लियो अथवा स्वर्गलोकदल्लो निन्तुबिडुवरु, हिन्दॆ रजसन्नु फलं दुःखं ऎन्दु १६नॆय श्लोकदल्लि राजसिगॆ दुःखरूपवादुदु फलवॆन्दु हेळल्पट्टि तल्ला अदु हेगॆम्बुदन्नु मुन्दॆ उपपादिसुत्तारॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Those who remain in the sattva go up thus, in the manner described above, that is, they attain freedom step by step from the bords of samsära As the rajas is productive of covetousness for Svarga and such other fruits, those characterised by the rayas carry out works which are the means for achieving such fruits they when experience those fruits they are again born (in this world) and carry out the very same works Thus, they stay in the middle This (series of experiences) 18 indeed misery for the most part, as it is marked by recurring births
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Those given to such results.
-
-They are given to rebirths, engage in the very acts and 'remain in the middle'.
+18 Those who remain in the sativa go up, those characterised by the rajas stay in the middle, and those characterised by the tamas, adhering to the activities of this vilest quality, go down.
 </details>
 </details>
 
@@ -159,17 +145,19 @@ Those of Tamasic nature 'stoop down' into lower levels, as Tamas grows ever wors
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-संततियन्नु हॊंदुत्ता हीगॆ मध्यॆ निल्लोणवु ; पुनरावृत्तितया - पुनः पुनः जन्मवॆत्तुवदरिंद, दुःखप्रायवेन- दुःखक्कॆ समानवादुदे, तामसास्तु तमोगुणवृद्धियिंद जन्मवॆत्तुवादरो, जघन्यगुण वृत्ति स्था ऎंदरॆ उत्त रोत्तरनिकृष्टतम गुणवृत्ति षु स्थितः - मुंदॆ मुंदक्कॆ तुंबा निकृष्टगळाद गुणगळू मत्तु वृत्तिगळल्लि इरुववरागि,” अधोगच्छन्ति कॆळकॆळगॆ होगुत्ता दुरवस्थॆयन्नु हॊंदुवरु अदु हेगॆ ऎंबुदन्नु व्यक्तपडिसुत्तारॆ मॊदलु अन्नं कॊनॆयवर्णदवरागि ऎंदरॆ शूद्ररागिरुविकॆयन्नु अथवा पंचम रागिरुविकॆयन्नू, ततः 4 अनंतर, क्रिमि कीटादि जन्मवन्नु, स्थावरं मर गिड मॊदलाद जन्मवन्नू, ततोपि-अदक्किंतलू गुल्मलतां- पॊदरु बळ्ळि यागिरुव भाववन्नू, ततत्त्व अल्लिंद मुंदक्कॆ, शिलाकाष्ठ लोष्ठवादित्व कल्लु कट्टिगॆ मण्णिन हॆंटॆ हुल्लु इवे मॊदलादवुगळल्लि सेरिरुव अवस्थॆयन्नु, गच्छत्यर्थः - हॊंदुवरु ऎंब तात्पर्यवु. शिलालो गळु: प्राणिगळे ऎंदरॆ अवुगळन्नु ई अणुवाद आत्मनु हॊंदि बहुकाल हागॆये इद्दु बिडुव नॆंब भाववु अहलैयु शिलॆयादळु ऎंदरॆ इदे अभिप्रायवु छांदोग्यद ५, १०: टरल्लि आ मेघ भूत्वा प्रवर्षतीत इह “हि यवा” ऎंब वाक्यदल्लि पुनर्जन्मवॆत्तुववनु धमाडिवार्गवन्नु हॊंदिदवनु, मेघ दल्लि सेरिकॊंडु, वर्षद मूलक जलाशयद मूलक भत्त गोधियल्लि सेरि कॊंडु, अदन्नु तिंद प्राणिय रेतस्सिनल्लि सेरिकॊंडु, अल्लिंद योषि दर्भवन्नु सेरि पुनर्जन्मवन्नु हॊंदबहुदु ऎंदु हेळल्पट्टिरुत्तदॆ, आदरॆ शामसियादवनु, देहावसानानंतर वर्षदल्लि सेरिकॊंडनंतर भगवन्नि ग्रहक्कॆ पात्रनादुदरिंद जलाशयवन्नु सेरदॆ शिला काष्ट षानिगळन्नु सेरि लॆक्कविल्ल दष्टु काल अल्लिये इद्दु बिट्टु मुंदक्कॆ श्रेयस्सन्नु हॊंदलु अवकाशविल्लद दुस्थितियन्नु हॊंदबहुदु ऎंब तात्पर्यदिंद श्री यतिवर्यरु हागॆ व्याख्यानवन्नु माडिरुत्तारॆ, आदुदरिंदले ई मेलिन छांदोग्य वाक्यदल्लि * आतो, खलु दरि पतरं' ऎंब प्रयोगवु, हागॆ वर्षदल्लि शिलॆ मॊदलाद स्थळदल्लि बिद्द जीवनु अल्लिंद मुंदक्कॆ हॊरटुबरलु असाध्यवाद दुरवस्थॆयन्नु हॊंदुवनु ऎंब भाववन्नु सूचिसुत्तदॆ.
+तत् - अ फलवु यावुदॆन्दरॆ जन्म beck ack 6-6 sh गुल्म सन्ततियन्नु हॊन्दुत्ता हीगॆ मध्यॆ निल्लोणवु; पुनरावृत्तिरूपतया - पुनः पुनः जन्मवॆत्तुवदरिन्द, दुःखप्रायम् एव- दुःखक्कॆ समानवादुदे, तामसास्तु तमोगुणवृद्धियिन्द जन्मवॆत्तुवादरो, जघन्यगुण वृत्ति स्था ऎन्दरॆ उत्तरोत्तरनिकृष्टतमोगुणवृत्तिषु स्थिता - मुन्दॆ मुन्दक्कॆ तुम्बा निकृष्टगळाद गुणगळू मत्तु वृत्तिगळल्लि इरुववरागि,” अधोगच्छन्ति कॆळकॆळगॆ होगुत्ता दुरवस्थॆयन्नु हॊन्दुवरु अदु हेगॆ ऎम्बुदन्नु व्यक्तपडिसुत्तारॆ मॊदलु अन्नं कॊनॆयवर्णदवरागि ऎन्दरॆ शूद्ररागिरुविकॆयन्नु अथवा पञ्चम रागिरुविकॆयन्नू, ततः 4 अनन्तर, क्रिमि कीटादि जन्मवन्नु, स्थावरं मर गिड मॊदलाद जन्मवन्नू, ततोपि-अदक्किन्तलू गुल्मलतां- पॊदरु बळ्ळि यागिरुव भाववन्नू, ततत्त्व अल्लिन्द मुन्दक्कॆ, शिलाकाष्ठ लोष्ठवादित्व कल्लु कट्टिगॆ मण्णिन हॆण्टॆ हुल्लु इवे मॊदलादवुगळल्लि सेरिरुव अवस्थॆयन्नु, गच्छत्यर्थः - हॊन्दुवरु ऎम्ब तात्पर्यवु. शिलालो गळु: प्राणिगळे ऎन्दरॆ अवुगळन्नु ई अणुवाद आत्मनु हॊन्दि बहुकाल हागॆये इद्दु बिडुव नॆम्ब भाववु अहलैयु शिलॆयादळु ऎन्दरॆ इदे अभिप्रायवु छान्दोग्यद ५, १०: टरल्लि आ मेघ भूत्वा प्रवर्षतीत इह “हि यवा” ऎम्ब वाक्यदल्लि पुनर्जन्मवॆत्तुववनु धमाडिवार्गवन्नु हॊन्दिदवनु, मेघ दल्लि सेरिकॊण्डु, वर्षद मूलक जलाशयद मूलक भत्त गोधियल्लि सेरि कॊण्डु, अदन्नु तिन्द प्राणिय रेतस्सिनल्लि सेरिकॊण्डु, अल्लिन्द योषि दर्भवन्नु सेरि पुनर्जन्मवन्नु हॊन्दबहुदु ऎन्दु हेळल्पट्टिरुत्तदॆ, आदरॆ शामसियादवनु, देहावसानानन्तर वर्षदल्लि सेरिकॊण्डनन्तर भगवन्नि ग्रहक्कॆ पात्रनादुदरिन्द जलाशयवन्नु सेरदॆ शिला काष्ट षानिगळन्नु सेरि लॆक्कविल्ल दष्टु काल अल्लिये इद्दु बिट्टु मुन्दक्कॆ श्रेयस्सन्नु हॊन्दलु अवकाशविल्लद दुस्थितियन्नु हॊन्दबहुदु ऎम्ब तात्पर्यदिन्द श्री यतिवर्यरु हागॆ व्याख्यानवन्नु माडिरुत्तारॆ, आदुदरिन्दले ई मेलिन छान्दोग्य वाक्यदल्लि * आतो, खलु दरि पतरं' ऎम्ब प्रयोगवु, हागॆ वर्षदल्लि शिलॆ मॊदलाद स्थळदल्लि बिद्द जीवनु अल्लिन्द मुन्दक्कॆ हॊरटुबरलु असाध्यवाद दुरवस्थॆयन्नु हॊन्दुवनु ऎम्ब भाववन्नु सूचिसुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Those characterised by the tamas adhere to the activities of the vilest quality, that 18, they adhere to the qualities of the tamoguna, which become increasingly vile The meaning is that they attain (in order) the lowest condition (among human beings), then the state of animals, then birth as worms, insects etc, then the state of immovable things, and even there the state of shrubs and creepers, and finally the states of stones, dried up wood, clod, straw and such things
+Those who remain in the sattva go up thus, in the manner described above, that is, they attain freedom step by step from the bords of samsära As the rajas is productive of covetousness for Svarga and such other fruits, those characterised by the rayas carry out works which are the means for achieving such fruits they when experience those fruits they are again born (in this world) and carry out the very same works Thus, they stay in the middle This (series of experiences) 18 indeed misery for the most part, as it is marked by recurring births Those characterised by the tamas adhere to the activities of the vilest quality, that 18, they adhere to the qualities of the tamoguna, which become increasingly vile The meaning is that they attain (in order) the lowest condition (among human beings), then the state of animals, then birth as worms, insects etc, then the state of immovable things, and even there the state of shrubs and creepers, and finally the states of stones, dried up wood, clod, straw and such things He (Sri Krana) now speaks about the way in which those in whom the sattva has increased in a series of stages through particular kind of food and particular good deeds done without desire for fruits go upward by transcending the gunas
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+They are given to rebirths, engage in the very acts and 'remain in the middle'.
 
 Those caught in Tamas slide to lower levels with Tamas increasing - they touch lowest of human beings initially and end up as animals, thereon as worms and progressively immovable things, shrubs, creepers and ultimately stone/wood / clod of earth / straw etc: Now the Lord speaks on the effect of holy food and actions done without expecting fruits on those given to Sattva and its gradual ascending trend (18).
 </details>
@@ -185,14 +173,9 @@ Those caught in Tamas slide to lower levels with Tamas increasing - they touch l
 Sri Krsna now teaches about the manner of those in whom the Sattva has gradually increased by adopting special holy food and performance of special disinterested deeds, and who thus rise upward by transcending the Gunas.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ई श्लोकदल्लि ऊर्ध्व मत्तु अदश्यब्दगळ प्रयोगदिंद श्रेयस्सिगॆ कारणभूतवाद उत्तरो तर जन्मगळू मत्तु केशादिगळिगॆ कारण भूतगळाद निकृष्ण जन्मगळ परंप रयू बोधितवु, मत्तु ऊर्ध्वशब्द स्वारस्यदिंद - सत्वनिगॆ ऒंदानॊंदु कालदल्लि, मोक्षप्राप्तियू तामसिगॆ ऒंदानॊंदु कालदल्लि नरकपाय उंटागबहुदॆंबुदू सूचितवु 11१८!!
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Sri Krana) now speaks about the way in which those in whom the sattva has increased in a series of stages through particular kind of food and particular good deeds done without desire for fruits go upward by transcending the gunas
+ई श्लोकदल्लि ऊर्ध्व मत्तु अदश्यब्दगळ प्रयोगदिन्द श्रेयस्सिगॆ कारणभूतवाद उत्तरो तर जन्मगळू मत्तु केशादिगळिगॆ कारण भूतगळाद निकृष्ण जन्मगळ परम्प रयू बोधितवु, मत्तु ऊर्ध्वशब्द स्वारस्यदिन्द - सत्वनिगॆ ऒन्दानॊन्दु कालदल्लि, मोक्षप्राप्तियू तामसिगॆ ऒन्दानॊन्दु कालदल्लि नरकपाय उण्टागबहुदॆम्बुदू सूचितवु 11१८!!
 </details>
 </details>
 </details>

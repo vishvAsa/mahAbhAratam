@@ -62,7 +62,7 @@ Our strength under Bhīshma's command would seem inefficient before their streng
 **Translation:** Thus, our army headed/protected by bhIshma seems insufficient to win over them, their army headed/protected by bhIma seems sufficient to win over us.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>

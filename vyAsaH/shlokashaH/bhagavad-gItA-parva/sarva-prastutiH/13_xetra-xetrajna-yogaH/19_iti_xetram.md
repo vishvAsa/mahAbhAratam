@@ -47,11 +47,9 @@ title = "19 इति क्षेत्रम्"
 ॥13.19॥ उपसंहरन्न् उक्त-याथात्म्य-ज्ञानस्य फलं चाह -- **इति** इति श्लोकेन।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:- हीगॆ ई अध्यायादियिंद ई १७ श्लोकगळिंदलू हेळल्पट्टदन्नु निगमन माडि हेळुत्तारॆ. निगमनमाडुव संदर्भदल्लि क्षेत्र क्षेत्रज्ञ वैलक्षण्यद, यथार्थज्ञानदिंद भक्तियोगनिनिगुंटागुव फल वन्नू, उपदेशिसुत्तारॆ, इति - हीगॆ क्षेत्र समासतः उक्तम् - क्षेत्र विषयवागि सहवागि हेळल्पट्टितु, हिंदॆ ५, ६ नॆय श्लोकगळल्लि हेळ ल्पट्टु, “एतत् क्षेत्र सिमसेन सविकारमुदाहृतः” क्षेत्र विष यवु सहवागि तिळिसल्पट्टितॆंदु हेळल्पट्टिरुत्तदॆ; तथा-हागॆये ज्ञानवू समासतः उम् - सहवागि हेळल्पट्टितु; ७नॆय श्लोक, मॊदल ११नॆय श्लोकदवरॆगू हेळल्पट्टितु ; जेयं - तिळियल्पडतक्कदाद आत्म विषयवू समासतः उक्तम्‌; ११नॆय श्लोक मॊदलु १७नॆय श्लोकांत्यद वरॆगू हेळल्पट्टितु ; मद्भक्त नन्न उपासकनु, एतद्विज्ञाय - ई विशेष
-
-गळन्नॆल्ला चॆन्नागि तिळिदवनागि ऎंदरॆ क्षेत्रक्षेत्रज्ञ वैलक्षण्यवन्नू, परिशुद्धात्मद स्वरूप स्वभाववन्नू, इदन्नु चन्नागि विमर्शिसि तिळियलु बेकाद अमानितत्वादि गुणगळन्नू, इवॆल्लवन्नू चन्नागि तिळिदवनागि, मद्भावाय-नानु इरुवहागिरुव स्थितियन्नु हॊंदि, नन्न साम्यवन्नु हॊंदलु, उपपद्यते - योग्यनागुवनु, ई श्लोकदल्लि हेळिरुवहागॆ ज्ञानं क्लीं पदगळु हिंदिन श्लोकदल्लू इद्दरू जेय शब्दवु समानार्थवादरू, ज्ञानशब्दवादरो भिन्नार्थ उळ्ळद्दागि तोरिबरुत्तदॆ. हिंदिन श्लोकदल्लि ज्ञानं - ऎंदरॆ ज्ञानस्वरूपवॆंदर्थवु ; इल्लियादरो, जोयद याथात्माव बोधक्कॆ साधनवादुदु ज्ञानशब्ददिंद हेळल्पट्टितु. हिंदॆ ३नॆय श्लोकदल्लि प्रतिज्ञातवादुदॆल्ला हेळल्पट्टि तॆंब तात्सरवु. ॥१८॥
+मूलक्कॆ अर्थवु:- हीगॆ ई अध्यायादियिन्द ई १७ श्लोकगळिन्दलू हेळल्पट्टदन्नु निगमन माडि हेळुत्तारॆ. निगमनमाडुव सन्दर्भदल्लि क्षेत्र क्षेत्रज्ञ वैलक्षण्यद, यथार्थज्ञानदिन्द भक्तियोगनिनिगुण्टागुव फल वन्नू, उपदेशिसुत्तारॆ, इति - हीगॆ क्षेत्र समासतः उक्तम् - क्षेत्र विषयवागि सहवागि हेळल्पट्टितु, हिन्दॆ ५, ६ नॆय श्लोकगळल्लि हेळ ल्पट्टु, “एतत् क्षेत्र सिमसेन सविकारमुदाहृतः” क्षेत्र विष यवु सहवागि तिळिसल्पट्टितॆन्दु हेळल्पट्टिरुत्तदॆ; तथा-हागॆये ज्ञानवू समासतः उम् - सहवागि हेळल्पट्टितु; ७नॆय श्लोक, मॊदल ११नॆय श्लोकदवरॆगू हेळल्पट्टितु; जेयं - तिळियल्पडतक्कदाद आत्म विषयवू समासतः उक्तम्‌; ११नॆय श्लोक मॊदलु १७नॆय श्लोकान्त्यद वरॆगू हेळल्पट्टितु; मद्भक्त नन्न उपासकनु, एतद्विज्ञाय - ई विशेषगळन्नॆल्ला चॆन्नागि तिळिदवनागि ऎन्दरॆ क्षेत्रक्षेत्रज्ञ वैलक्षण्यवन्नू, परिशुद्धात्मद स्वरूप स्वभाववन्नू, इदन्नु चन्नागि विमर्शिसि तिळियलु बेकाद अमानितत्वादि गुणगळन्नू, इवॆल्लवन्नू चन्नागि तिळिदवनागि, मद्भावाय-नानु इरुवहागिरुव स्थितियन्नु हॊन्दि, नन्न साम्यवन्नु हॊन्दलु, उपपद्यते - योग्यनागुवनु, ई श्लोकदल्लि हेळिरुवहागॆ ज्ञानं क्लीं पदगळु हिन्दिन श्लोकदल्लू इद्दरू जेय शब्दवु समानार्थवादरू, ज्ञानशब्दवादरो भिन्नार्थ उळ्ळद्दागि तोरिबरुत्तदॆ. हिन्दिन श्लोकदल्लि ज्ञानं - ऎन्दरॆ ज्ञानस्वरूपवॆन्दर्थवु; इल्लियादरो, जोयद याथात्माव बोधक्कॆ साधनवादुदु ज्ञानशब्ददिन्द हेळल्पट्टितु. हिन्दॆ ३नॆय श्लोकदल्लि प्रतिज्ञातवादुदॆल्ला हेळल्पट्टि तॆम्ब तात्सरवु.॥१८॥
 </details>
 </details>
 
@@ -64,14 +62,14 @@ title = "19 इति क्षेत्रम्"
 This is a brief description of the principle of Ksetra - i.e., the text beginning with 'The great elements, the Ahankara' (13.5) and ending with 'An association' (13.6).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- हिंदॆ हेळिदुदन्नु कॊत्रज्ञर याथात्मज्ञानद फलवेनॆंबुदन्नु तिळिसुत्तारॆ. इति- ऎंब शब्दार्थ वन्नु उपपादिसि पूरार्धक्कॆ भाष्यवन्नु बरॆयुत्तारॆ; एवं- ई प्रकारवागि “महाभूतान्य हष्कारः” (गी, १३५) इत्यादिना ऎंदारंभिसि, संघातश्चतना धृतिः” (गी, १३-६ ) इत्यनेन - ऎंब श्लोकांत्यदवरॆगू, क्षेत्र तत्ववु - समासेनोक्तम् - सहवागि हेळल्पट्टितु.
+भाष्यार्थवु:- हिन्दॆ हेळिदुदन्नु कॊत्रज्ञर याथात्मज्ञानद फलवेनॆम्बुदन्नु तिळिसुत्तारॆ. इति- ऎम्ब शब्दार्थ वन्नु उपपादिसि पूरार्धक्कॆ भाष्यवन्नु बरॆयुत्तारॆ; एवं- ई प्रकारवागि “महाभूतान्य् अहङ्कारः” (गी, १३५) इत्यादिना ऎन्दारम्भिसि, सङ्घातश्चतना धृतिः” (गी, १३-६ ) इत्यनेन - ऎम्ब श्लोकान्त्यदवरॆगू, क्षेत्रतत्त्वं - समासेनोक्तम् - सहवागि हेळल्पट्टितु.
 </details>
 
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-This brief description of 'Kshetra tattva' in the texts was taught follows: as
+Thus the keetra (se, the body) has been briefly described as also knowledge and the object of knowledge Knowing well this, My devotee becomes fit to atten to My state.
 </details>
 </details>
 
@@ -84,21 +82,14 @@ This brief description of 'Kshetra tattva' in the texts was taught follows: as
 'Knowledge' which is the means for attaining the comprehension of the principle known as the self has been taught in the text beginning with 'Modesty' (13.7) and ending with 'Reflection for attainment of knowledge of truth' (13.11).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इदु “इति क्षेत्रं समासतः उक्तम् - ऎंबुदर व्याख्यानवु, “अमानित्वं” (गी १३-७) ऎंदारंभिसि * तत्व ज्ञानार्थचित्रनं” ( गी, १३-११) “इत्यन - ऎंदु मुगिसि, ज्ञातव्यस्य - मुख्यवागि तिळियबेकाद, आत्मतत्वद, ज्ञानसाधनमुक्तम् - ज्ञानक्कॆ साधन भूतवादुदु हेळल्पट्टितु ; इदु तथाज्ञानं समासतः उक्तम् ऎंबुदर व्याख्यानवु. “अनादि मत्परमं” (गी १३-१२) इत्यादिना - ऎंदारंभिसि, “हृदि सत्वस्य विष्ठितम्”, (गी. १३-१७) इत्यनेन ऎंदु मुगिसिरुववरॆगू, श्रेयस्य - आवश्यकवागि तिळियतक्कवनाद क्षेत्रज्ञन, याथात्मंच-यथार्थ वाद स्वरूप स्वभावगळू कूड, संक्षेपणोक्तम् - सङ्गहवागि हेळ ल्पट्टितु; क्षेत्र याथात्मवू, आत्मयाथात्मज्ञानक्कॆ साधनभूतवाद ज्ञा नवू आत्माथात्म ज्ञानवू, मुख्यवागि क्षेत्रक्किंत परिशुद्धात्म स्वरूपवु हेगॆ मह ता दुदु, इवु मूरु हेळल्पट्टव.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-18. Thus the keetra (se, the body) has been briefly described as also knowledge and the object of knowledge Knowing well this, My devotee becomes fit to atten to My state.
-
-Thus, by the passage beginning with "The great elements, the abasibāra " (XIII. 5) and ending with "which is a combination (of the elements) and which forms the support of the consciousness" (XIII 6), the prmciple of the kpetra has been briefly described By the passage beginning with "Freedom from arrogance" (XIII 7) and ending with "reflection in order to attain knowledge of truth" (XIII 11), the knowledge, which is the means for attaining the principle of the self which has to be known, has been taught And by the passage begin- ning with "the beginningless brahman to which I am superior " (XIII 12) and ending with "is present with a special relationship in the hearts of all" (XIII 17), the real nature of the kpetrajña (the individual self) which is the object of knowledge has been briefly described.$74
+इदु “इति क्षेत्रं समासतः उक्तम् - ऎम्बुदर व्याख्यानवु, “अमानित्वम्” (गी १३-७) ऎन्दारम्भिसि * तत्व ज्ञानार्थचित्रनं” ( गी, १३-११) “इत्यन - ऎन्दु मुगिसि, ज्ञातव्यस्य - मुख्यवागि तिळियबेकाद, आत्मतत्वद, ज्ञानसाधनम् उक्तम् - ज्ञानक्कॆ साधन भूतवादुदु हेळल्पट्टितु; इदु तथाज्ञानं समासतः उक्तम् ऎम्बुदर व्याख्यानवु. “अनादिमत् परम्” (गी १३-१२) इत्यादिना - ऎन्दारम्भिसि, “हृदि सर्वस्य विष्ठितम्”, (गी. १३-१७) इत्यनेन ऎन्दु मुगिसिरुववरॆगू, श्रेयस्य - आवश्यकवागि तिळियतक्कवनाद क्षेत्रज्ञन, याथात्मञ्च-यथार्थ वाद स्वरूप स्वभावगळू कूड, सङ्क्षेपेण उक्तम् - सङ्गहवागि हेळ ल्पट्टितु; क्षेत्र याथात्मवू, आत्मयाथात्मज्ञानक्कॆ साधनभूतवाद ज्ञा नवू आत्माथात्म ज्ञानवू, मुख्यवागि क्षेत्रक्किन्त परिशुद्धात्म स्वरूपवु हेगॆ मह ता दुदु, इवु मूरु हेळल्पट्टव.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-13.5-6 The great elements, Ahankaara..... ending with 'an association' 13.7 text beginning with modesty; the knowledge for grasping the principle of self and ending with 'attainment of the knowledge of truth' (13.11).
+This brief description of 'Kshetra tattva' in the texts was taught follows: as 13.5-6 The great elements, Ahankaara..... ending with 'an association' 13.7 text beginning with modesty; the knowledge for grasping the principle of self and ending with 'attainment of the knowledge of truth' (13.11). 13.12 The nature of Kshetrajna (self).
 </details>
 </details>
 
@@ -111,11 +102,14 @@ Thus, by the passage beginning with "The great elements, the abasibāra " (XIII.
 The nature of Ksetrajna (the self) which is the object of knowledge has also been concisely taught by the text beginning with 'The beginningless brahman having Me for the Highest' (13.12) and ending with 'present in the heart of all' (13.17).
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Thus, by the passage beginning with "The great elements, the abasibāra " (XIII. 5) and ending with "which is a combination (of the elements) and which forms the support of the consciousness" (XIII 6), the prmciple of the kpetra has been briefly described By the passage beginning with "Freedom from arrogance" (XIII 7) and ending with "reflection in order to attain knowledge of truth" (XIII 11), the knowledge, which is the means for attaining the principle of the self which has to be known, has been taught And by the passage begin- ning with "the beginningless brahman to which I am superior " (XIII 12) and ending with "is present with a special relationship in the hearts of all" (XIII 17), the real nature of the kpetrajña (the individual self) which is the object of knowledge has been briefly described.$74 My devotee, knowing well this, that is, the nature of the kṣetra, the nature of the means for realising the essential nature of the self apart from the ketra, and the nature of the ketrajña, becomes fit to attain to My state That which is My state 18 (My) own nature, that 18, not being subject to the round of births and deaths The meaning is that he becomes fit 75 to attain the state free from the round of births and deaths.
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-13.12 The nature of Kshetrajna (self). The object of knowledge:
-
-"The anaadhi (beginningless) Brahman having Me for the highest' till "present in the heart of all" (13.17).
+The object of knowledge: "The anaadhi (beginningless) Brahman having Me for the highest' till "present in the heart of all" (13.17).
 </details>
 </details>
 
@@ -138,21 +132,19 @@ My devotee, on knowing this, i.e., the truth about the Ksetra, the truth about t
 **उपपद्यत** इत्य् अस्य ज्ञान-जन्य-योग्यतायां तात्पर्यम् **उपपन्न**-शब्देन दर्शितम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मुंदॆ भक्तियोगनिष्ठनिगॆ ई ज्ञानगळिंदा गुव प्रयोजनवन्नु तिळिसुत्तारॆ-मद्भक्तः - मोक्षार्थियाद नन्न उपासकनु एतत् - ई क्षेत्र याथात्मवन्नू, क्षेत्राद्विविक्तात्मस्व रूप प्राप् पाय याथात्म - ई, क्षेत्रक्किंतलू, बेरॆयागि परिशुद्धवाद आत्मस्वरूप प्राप्तिगॆ
-
-साधनवागिरुवदर याथात्मवन्नू, मत्तु क्षेत्रज्ञन याथात्मवन्नू सह विज्ञाय - विवेकिसि तिळिदु, ऎंदरॆ विवेकिसि तिळिदरॆ, मद्भावा योपसद्यते, इदर तात्परवन्नु तिळिसुत्तारॆ मम यो भावः - नन्न याव भाववु ऎंदरॆ स्वभाववो, अदु यावुदु ऎंदरॆ असंसारि . कर वश नागदॆ पुनर्जन्म वन्नॆत्तदिरुव भाववु, असंसारित्व प्राप्तये - इंतह असंसारित्व रूपदॆशॆ यन्नु हॊंदलु, उपपभवतीत्यर्थ-अर्हनागुवनु ऎंब अभिप्रायवु ; इल्लि एतत् ऎंब पदवु ई मूरु विषयगळ यथार्थ ज्ञानवन्नू ऒळगॊंडिरुव दरिंद एक वचनदल्लिरुत्तदॆ; मूरु ज्ञानवू आवश्यकवॆंदु एतच्छ विवरणॆ यन्नु क्षेत्र याथात्म ऎंदारंभिसिद भाष्यवन्नू ऒळगॊंडिरुवदरिंद एकवचन दल्लिरुत्तदॆ. मद्भावाय ऎंबल्लि स्वरूपैक्यभाववु बोधिसल्पडलिल्लवॆंब अभिप्रा यदिंद, मन यो भावः स्वभावः ऎंदु साम्यश्रुति यन्ननुसरिसि अर्थ माडिरुत्तारॆ.
+मुन्दॆ भक्तियोगनिष्ठनिगॆ ई ज्ञानगळिन्दा गुव प्रयोजनवन्नु तिळिसुत्तारॆ-मद्भक्तः - मोक्षार्थियाद नन्न उपासकनु एतत् - ई क्षेत्र याथात्मवन्नू, क्षेत्राद् विविक्तात्मस्वरूपप्राप्त्युपाययाथात्म्यं - ई, क्षेत्रक्किन्तलू, बेरॆयागि परिशुद्धवाद आत्मस्वरूप प्राप्तिगॆ साधनवागिरुवदर याथात्मवन्नू, क्षेत्रज्ञयाथात्म्यं च विज्ञाय - विवेकिसि तिळिदु, ऎन्दरॆ विवेकिसि तिळिदरॆ, मद्भावा योपसद्यते, इदर तात्परवन्नु तिळिसुत्तारॆ मम यो भावः - नन्न याव भाववु ऎन्दरॆ स्वभावो, अदु यावुदु ऎन्दरॆ असंसारि. कर वश नागदॆ पुनर्जन्म वन्नॆत्तदिरुव भाववु, असंसारित्वप्राप्तये - इन्तह असंसारित्व रूपदॆशॆ यन्नु हॊन्दलु, उपपभवतीत्यर्थ-अर्हनागुवनु ऎम्ब अभिप्रायवु; इल्लि एतत् ऎम्ब पदवु ई मूरु विषयगळ यथार्थ ज्ञानवन्नू ऒळगॊण्डिरुव दरिन्द एक वचनदल्लिरुत्तदॆ; मूरु ज्ञानवू आवश्यकवॆन्दु एतच्छ विवरणॆ यन्नु क्षेत्र याथात्म ऎन्दारम्भिसिद भाष्यवन्नू ऒळगॊण्डिरुवदरिन्द एकवचन दल्लिरुत्तदॆ. मद्भावाय ऎम्बल्लि स्वरूपैक्यभाववु बोधिसल्पडलिल्लवॆम्ब अभिप्रा यदिन्द, मन यो भावः स्वभावः ऎन्दु साम्यश्रुति यन्ननुसरिसि अर्थ माडिरुत्तारॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-My devotee, knowing well this, that is, the nature of the kṣetra, the nature of the means for realising the essential nature of the self apart from the ketra, and the nature of the ketrajña, becomes fit to attain to My state That which is My state 18 (My) own nature, that 18, not being subject to the round of births and deaths The meaning is that he becomes fit 75 to attain the state free from the round of births and deaths.
+Then, the beginninglessners of the association between the prakrts and the self which are of radically different natures, the diffe- rence in the functions of these two when in association with each other, and the cause of this association are stated
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Thus My devotee becomes worthy to achieve My state of Being on knowing (i) the truth about the Field (kshetra), means for 'attaining the nature of self as different from the Field and the truth about Kshetrajna (self)- My state (svabhaava) means crossing the transmigratory existence' or becoming worthy to attain the state of freedom (asamsaaritva). Following the above, the union of totally different form of Prakriti and self, which is beginningless, the difference of the two when associated as also the reason for this union, are covered from now on (18).
+Thus My devotee becomes worthy to achieve My state of Being on knowing (i) the truth about the Field (kshetra), means for 'attaining the nature of self as different from the Field and the truth about Kshetrajna (self)- My state (svabhaava) means crossing the transmigratory existence' or becoming worthy to attain the state of freedom (asamsaaritva).
 </details>
 </details>
 
@@ -165,19 +157,22 @@ Thus My devotee becomes worthy to achieve My state of Being on knowing (i) the t
 Next (1) the beginninglessness of the conjunction between the Prakrti and the self which are completely distinct, (2) the difference in the workings of these two when they are associated with each other, and (3) the cause of this conjunction - these are treated:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अदु यावुदु ऎंबल्लि असंसारित्ववॆंदु हेळिदरु; “नचपुनरा वर्तते” ऎंदु श्रुतियल्लि हेळिरुव हागॆ पुनर्जन्मविल्लदॆ, इरुव स्थितियु ; दिव्य वैकुंठ प्राप्ति मूलक परब्रह्म सायुज्यवॆंब भाववु. इदु मुंदॆ उप पादिसल्पडुत्तदॆ.
+अदु यावुदु ऎम्बल्लि असंसारित्ववॆन्दु हेळिदरु; “नचपुनरा वर्तते” ऎन्दु श्रुतियल्लि हेळिरुव हागॆ पुनर्जन्मविल्लदॆ, इरुव स्थितियु; दिव्य वैकुण्ठ प्राप्ति मूलक परब्रह्म सायुज्यवॆम्ब भाववु. इदु मुन्दॆ उप पादिसल्पडुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Then, the beginninglessners of the association between the prakrts and the self which are of radically different natures, the diffe- rence in the functions of these two when in association with each other, and the cause of this association are stated
 
 **Notes:**  
 674 Sri Sankara observes that so far in the thirteenth chapter the entire teaching of the Vedas and that of the Gitd have been briefly taught  
 675. The intention here is to point out that in the conditions set out one becomes qualified in the sense of having the fitness produced by knowledge' (T 0.)  
 676. Sri Sankara refers to and refutes an interpretation of amidi as na di (not existent at the beginning, that is, having a beginning)
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Following the above, the union of totally different form of Prakriti and self, which is beginningless, the difference of the two when associated as also the reason for this union, are covered from now on (18).
 </details>
 </details>
 </details>

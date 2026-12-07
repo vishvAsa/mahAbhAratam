@@ -53,7 +53,7 @@ For those, from whom their clan-laws have departed, O Janārdana!footnote{See no
 **Translation:** Oh janArdhana! we hear that for those men who have lost their clan’s practices/traditions, permanent residence in hellish planets is ordained.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४३-तमस्य व्याख्या दृश्या।]]
 </details>

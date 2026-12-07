@@ -75,7 +75,7 @@ Than killing these noble-souled teachers, it is in this world by far nobler to s
 **Translation:** Isn’t it better to beg for food in this world than killing the respectable elders (like bhIshma, dhrONa)? Being attached to wealth, how will we enjoy (their) pleasures being tainted with (their) blood after killing the elders (standing) in their land?
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>

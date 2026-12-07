@@ -55,9 +55,9 @@ title = "15 युञ्जन्नेवं सदाऽऽत्मानम�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :-योगक्कॆ कूतु कॊंडु योगारंभक्कॆ मुंचॆ माडुव सरेश्वरभानदिंदुंटागुव प्रयोजनवन्नु “युंजन्ने पं” ऎंबी श्लोकदिंद तिळिसुत्तारॆ. यावाग परम कृपाकरनाद तन्नन्नु ध्यानिसिये प्रतिनित्यवू योगारंभवु माडल्पडुत्तदो आग निश्चलवाद मनस्सुंटागि निर्विघ्नवागि कर्मयॊ गद पराकाष्मा जिल्लॆयु प्राप्तवागुत्तदॆ. ई अवस्थॆयु आत्मसाक्षात्का वॆंदु हेळडुत्तदॆ. नंतर क्रमेण भक्तियोगद्वारा परम निश्मि कूड सिद्धिसुत्तदॆंदु तिळिसुत्तारॆ-योगी - कर्मयोगियु, आत्मानं - तन्न मनस्क, सदा - यावागलू ऎंदरॆ प्रति दिनवू माडुव योगारंभक्कॆ पूर्वभ वियागि, एनं- मेलॆ हेळिद रीत्या, युंर्जि परमात्म नल्लि निल्लिसुववनागि, आ कारणदिंदलॆ, नियतमान सः - नियमिसल्पट्ट अथवा निश्चंचलवाद मनस्सु वनागि, परमात्मधानवु मनस्सिन निश्चंचलत्वक्कॆ कारण वागुत्तदॆंदू तम्म कर्मयोगद विपाकणिकॆयु प्राप्तवागुत्तदॆंदू हेळिदंतायितु, मत्स - नन्नल्लिरुव, नन्न अधीनवागिरुव, निल्दाण सर मां - निरतिशय सुखराटवाद, शास्त्रियन्नु अधिगच्छति - हॊंदुत्तानॆ. ॥१५॥
+मूलक्कॆ अर्थवु:-योगक्कॆ कूतु कॊण्डु योगारम्भक्कॆ मुञ्चॆ माडुव सरेश्वरभानदिन्दुण्टागुव प्रयोजनवन्नु “युञ्जन्ने पं” ऎम्बी श्लोकदिन्द तिळिसुत्तारॆ. यावाग परम कृपाकरनाद तन्नन्नु ध्यानिसिये प्रतिनित्यवू योगारम्भवु माडल्पडुत्तदो आग निश्चलवाद मनस्सुण्टागि निर्विघ्नवागि कर्मयॊ गद पराकाष्मा जिल्लॆयु प्राप्तवागुत्तदॆ. ई अवस्थॆयु आत्मसाक्षात्का वॆन्दु हेळडुत्तदॆ. नन्तर क्रमेण भक्तियोगद्वारा परम निश्मि कूड सिद्धिसुत्तदॆन्दु तिळिसुत्तारॆ-योगी - कर्मयोगियु, आत्मानं - तन्न मनस्क, सदा - यावागलू ऎन्दरॆ प्रति दिनवू माडुव योगारम्भक्कॆ पूर्वभ वियागि, एनं- मेलॆ हेळिद रीत्या, युंर्जि परमात्म नल्लि निल्लिसुववनागि, आ कारणदिन्दलॆ, नियतमानसः - नियमिसल्पट्ट अथवा निश्चञ्चलवाद मनस्सु वनागि, परमात्मधानवु मनस्सिन निश्चञ्चलत्वक्कॆ कारण वागुत्तदॆन्दू तम्म कर्मयोगद विपाकणिकॆयु प्राप्तवागुत्तदॆन्दू हेळिदन्तायितु, मत्स - नन्नल्लिरुव, नन्न अधीनवागिरुव, निल्दाण सर मां - निरतिशय सुखराटवाद, शास्त्रियन्नु अधिगच्छति - हॊन्दुत्तानॆ.॥१५॥
 </details>
 </details>
 
@@ -94,23 +94,14 @@ The answer to the doubt that why should परमात्मानुचिन�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भावार्थवु :- जीवात्मयोग करणदल्लि “मुच्चित्तोमत्सरः” ऎंबदागि परमात्म चिंतनन एकॆ हेळल्पट्टितॆंदरॆ हेळुत्तारॆ. एवं ऎंबुदु हिंदॆ हेळिदुदर आवा न ) आ अनुवादवु हेगॆंदरॆ तिळिसुत्तारॆ, मयि परर्स्प ब्रह्मणि पुर षोनो मनसु भाश्रये परब्रह्मनागियू, शरीरहॊंदिद आत्मरुगळल्लॆल्ला विलक्षणनागि सर्वोत्कृष्टनागिरुव आकारणदिंदले मनस्सिगॆ शुभा श्रयरूप आलंब रवागिरुव नन्नल्लि शुभाश्रय शब्दार्थक्कॆ हिंदॆ ११-१२नॆय श्लोकगळ भाष्यवन्नु नोडि, पुरुषोत्तमनु श्री कृष्णनु हेगॆ ऎंबुदु मुंदॆ १५, १७, १८ नॆय श्लोकगळल्लि उपपादितवु, सदा यावागलू ऎंदरॆ प्रतिदिनवू पूर्वाह्नदल्लि माडुवयोगारंभक्कॆ मॊदलु, आत्मानं - मनस्सन, युंर्ज
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-15 The yogun, by thus constantly applying his mind (to meditation on Me), with his mind well controlled, attains to the peace, which is the supreme height of bliss and is enduringly established in Me
-
-He (the yogin), by thus constantly applying his atman, that is, mind, on Me who am the Supreme Brahman, the Supreme Person (Purusottama) and the holy and auspicious object of meditation for
+भावार्थवु:- जीवात्मयोग करणदल्लि “मुच्चित्तोमत्सरः” ऎम्बदागि परमात्म चिन्तनन एकॆ हेळल्पट्टितॆन्दरॆ हेळुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Thus constantly applying his mind thus, the Yogin of the disciplined mind, attains the peace which is the acme of eternal bliss and which abides in Me.
-
-Ever ‘aathmaanam' meaning applying always his mind on Me,
 </details>
 </details>
 
@@ -129,9 +120,9 @@ Ever ‘aathmaanam' meaning applying always his mind on Me,
 तद्-उत्पत्तौ हेतोर् अवान्तर-व्यापारोऽयम् इत्य् अभिप्रायेणाह -- **मत्-स्पर्शे**ति।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-the mund,220 with his mind well controlled, that is, with his mind steady on account of his becoming purified in mind through contact with Me, attains to the peace which is enduringly established in Me and which 18 the supreme height of bliss That is, he attains to the peace which 18 the lughest limit of bliss 201 and which is mat-samsthu, 1 established enduringly in Me
+एवं ऎम्बुदु हिन्दॆ हेळिदुदर आवा न ) आ अनुवादवु हेगॆन्दरॆ तिळिसुत्तारॆ, मयि परर्स्प ब्रह्मणि पुर षोनो मनसु भाश्रये परब्रह्मनागियू, शरीरहॊन्दिद आत्मरुगळल्लॆल्ला विलक्षणनागि सर्वोत्कृष्टनागिरुव आकारणदिन्दले मनस्सिगॆ शुभा श्रयरूप आलम्ब रवागिरुव नन्नल्लि शुभाश्रय शब्दार्थक्कॆ हिन्दॆ ११-१२नॆय श्लोकगळ भाष्यवन्नु नोडि, पुरुषोत्तमनु श्री कृष्णनु हेगॆ ऎम्बुदु मुन्दॆ १५, १७, १८ नॆय श्लोकगळल्लि उपपादितवु, सदा यावागलू ऎन्दरॆ प्रतिदिनवू पूर्वाह्नदल्लि माडुवयोगारम्भक्कॆ मॊदलु, आत्मानं - मनस्सन, मनसो भगवति शुभाश्रये स्थितिम् अभिधाय अन्यद् अपि योगोपकरणम् आह- सेरिसिदवनागि, आ कारणदिन्दले, नियत मानसः ऎन्दरॆ मत्स्पर्शपवित्रीकृतमानसतया निश्चलमानसः - मनस्सिगॆ नन्न सम्बन्ध दॊरॆतुदरिन्द पवित्र करिसल्पट्ट अदरिन्द निश्चञ्चलवाद मनस्सुळ्ळवनागि, निल्दाण परमां ऎन्दरॆ निर्वाणकाष्ठारूपां - निरतिशय सुखव सर्वोत्तम गॆळॆरूपवाद, मत्संस्थां ऎन्दरॆ मयिसंस्थितां नन्नल्लिरुव, शां - शान्तियन्नु, अधिगच्छति - हॊन्दु वनु.
 </details>
 </details>
 
@@ -160,9 +151,14 @@ comes to the peace which abides in Me, which is of the highest degree of beatitu
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-सो भगवति शुभाश्रयस्थिति मदाया न्यदपि योगोपकरण माह- सेरिसिदवनागि, आ कारणदिंदले, नियत मानसः ऎंदरॆ मर्श पवित्रीकृत मानसतया निश्चलमानसः - मनस्सिगॆ नन्न संबंध दॊरॆतुदरिंद पवित्र करिसल्पट्ट अदरिंद निश्चंचलवाद मनस्सुळ्ळवनागि, निल्दाण परमां ऎंदरॆ निल्दाण काष्ठा रूपं - निरतिशय सुखव सर्वोत्तम गॆळॆरूपवाद, मत्संस्थां ऎंदरॆ मयिसंस्थितां नन्नल्लिरुव, शां - शांतियन्नु, अधिगच्छति - हॊंदु वनु. इल्लि आत्मानं ऎंदरॆ प्रकरणानुगुणवागि मनस्सन्नु ऎंदु अर्थ माडिरु त्तारॆ. परमात्मनन्नु ऎंदु कॆलवरु अर्थमाडिरुवदु प्रकरणवन्नु त्यजिसिदुदू अल्लदॆ परमात्मनन्नु यंर्ज ऎंदु हेळिदरॆ, यावुदरॊंदिगॆ सेरिसि ऎंब प्रश्नॆ य समाधानार्थवागि मनस्सिनॊंदिगॆ ऎंदु अध्याहार माडिकॊळ्ळबेकागुत्तदॆ. इल्लि मत्संस्थां निल्दाण परमां शां ऎंदु हेळल्पट्टितल्ला अदु यावुदु ऎंदु कॊनॆगॆ परिणामदल्लि प्राप्तवागुव अशनपिपासादि ऊरि पट्टगळु इल्लद दॆशॆ यु ऎंदु भाविसतक्कद्दु, कर्मयोगद आत्म चिनद आरंभदल्लि माडुव परमा त्मन चिन्ननदिंद निर्विघ्न वागि योग निष्पत्तिगॆ बेकाद मनस्सिन निश्चंचलत्ववू, आत्म साक्षात्कारवू लभिसुत्तवॆंब भाववु.
+इल्लि आत्मानं ऎन्दरॆ प्रकरणानुगुणवागि मनस्सन्नु ऎन्दु अर्थ माडिरु त्तारॆ. परमात्मनन्नु ऎन्दु कॆलवरु अर्थमाडिरुवदु प्रकरणवन्नु त्यजिसिदुदू अल्लदॆ परमात्मनन्नु यंर्ज ऎन्दु हेळिदरॆ, यावुदरॊन्दिगॆ सेरिसि ऎम्ब प्रश्नॆ य समाधानार्थवागि मनस्सिनॊन्दिगॆ ऎन्दु अध्याहार माडिकॊळ्ळबेकागुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+15 The yogun, by thus constantly applying his mind (to meditation on Me), with his mind well controlled, attains to the peace, which is the supreme height of bliss and is enduringly established in Me He (the yogin), by thus constantly applying his atman, that is, mind, on Me who am the Supreme Brahman, the Supreme Person (Purusottama) and the holy and auspicious object of meditation for the mund,220 with his mind well controlled, that is, with his mind steady on account of his becoming purified in mind through contact with Me, attains to the peace which is enduringly established in Me and which 18 the supreme height of bliss That is, he attains to the peace which 18 the lughest limit of bliss 201 and which is mat-samsthu, 1 established enduringly in Me He (Si Kisna), after thus having taught that the mind should stay in the Lord, who is the holy and auspicious object of meditation, so as to bring about purification of the mind, proceeds to speak of other requisites of yoga for the person who undertakes the yoga of the solf,
 </details>
 </details>
 
@@ -180,14 +176,12 @@ For the person who commences Yoga of the self, Sri Krsna, after thus teaching ho
 यद्वा **मयि संस्थितां शान्तिम्** इत्य् एतद् एव **शुभाश्रये स्थितिम्** इत्य् अन्तेन विवृतम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अनंतर तन्मूलकनागि मॊकोपाय पूर्तियिंद ऊर्मिइट्टिगळिल्लद पराकाष्ठादॆरॆयू उंटागुत्तदॆंदु हेळल्पट्टितु.
+इल्लि मत्संस्थां निल्दाण परमां शां ऎन्दु हेळल्पट्टितल्ला अदु यावुदु ऎन्दु कॊनॆगॆ परिणामदल्लि प्राप्तवागुव अशनपिपासादि ऊरि पट्टगळु इल्लद दॆशॆ यु ऎन्दु भाविसतक्कद्दु, कर्मयोगद आत्म चिनद आरम्भदल्लि माडुव परमा त्मन चिन्ननदिन्द निर्विघ्न वागि योग निष्पत्तिगॆ बेकाद मनस्सिन निश्चञ्चलत्ववू, आत्म साक्षात्कारवू लभिसुत्तवॆम्ब भाववु. अनन्तर तन्मूलकनागि मॊकोपाय पूर्तियिन्द ऊर्मिइट्टिगळिल्लद पराकाष्ठादॆरॆयू उण्टागुत्तदॆन्दु हेळल्पट्टितु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Si Kisna), after thus having taught that the mind should stay in the Lord, who is the holy and auspicious object of meditation, so as to bring about purification of the mind, proceeds to speak of other requisites of yoga for the person who undertakes the yoga of the solf,
 
 **Notes:**  
 200 Soo Note 86  
@@ -196,7 +190,7 @@ He (Si Kisna), after thus having taught that the mind should stay in the Lord, w
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-the Parabrahman, Purushotthaman (parasmin brahmani, the cause of everything and the soul of all souls), the auspicious object of meditation; niyathamaanasah - purified in mind owing to contact with Me; such an one will attain 'mathsamsthaam' - eternal peace of the form of bliss (beatitude) (15).
+Ever ‘aathmaanam' meaning applying always his mind on Me, the Parabrahman, Purushotthaman (parasmin brahmani, the cause of everything and the soul of all souls), the auspicious object of meditation; niyathamaanasah - purified in mind owing to contact with Me; such an one will attain 'mathsamsthaam' - eternal peace of the form of bliss (beatitude) (15).
 </details>
 </details>
 </details>

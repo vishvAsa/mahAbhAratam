@@ -62,27 +62,14 @@ It is the same ancient, unchanged Yoga which is now taught to you, who out of fr
 अङ्गोक्तिर् अप्य् अत्र सविस्तरेति भावः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-THE LORD SAID
-
-1 This imperishable yoga I had explained well to Vivasvat (the sun-god) Vivasrat taught it to (his son) Manu, and Manu declared (t) to (his son) Ikarāku
-
-2 Royal sages came to know of this (karma-yoga) thus handed down from generation to generation O destroyer of foes (Arjuna), that yoga was lost on account of the lapse of a long period of time
-
-3 It is this same yoga which has now been taught to you by Me, as you are devoted to Me and are also friend For it is indeed the highest mystery
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The very same ancient Yoga is now taught to you by Me, because you are My devotee and Friend, and also because this is a supreme mystery.
-
-It is the very and unchanged Yoga that is being taught to you who through friendship and extreme devotion have come to Me 'whole heartedly'- it has been taught to you in full including all the accessories.
 </details>
 </details>
 
@@ -114,10 +101,12 @@ Because it is the most mysterious knowledge declared in the Vedanta, it cannot b
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-That you which has been taught to you, it should not be regarded as having been taught now merely in order to create enthusiasm for war I Myself had taught this yoga to Vivasvat at the beginning of (the present) Manu's age for the uplift of the whole world as (an ele- ment in) the means for the attainment of moksa which constitutes the highest end of human life Vivasvat (taught it) to Manu, and Manu to Iksvaku This yoga, thus handed down by tradition from one generation to another, the royal sages of old165 knew On account of the lapse of a long time, and because of the dulness of the intellect of those who learned (lit listened to) it from rime to time, it almost became lost It is the same ancient yoga, with its essential character unaltered, which has been taught by Me to you, who, out of friendship and exceeding love and devotion, have sought refuge with Me alone The meaning 19 that it (this karma-yoga) has been taught in extenso with all its details Since it is the most secret knowledge taught in the Vedanta, it cannot be understood or explained by anyone other than Myself
+THE LORD SAID 1 This imperishable yoga I had explained well to Vivasvat (the sun-god) Vivasrat taught it to (his son) Manu, and Manu declared (t) to (his son) Ikarāku 2 Royal sages came to know of this (karma-yoga) thus handed down from generation to generation O destroyer of foes (Arjuna), that yoga was lost on account of the lapse of a long period of time 3 It is this same yoga which has now been taught to you by Me, as you are devoted to Me and are also friend For it is indeed the highest mystery That you which has been taught to you, it should not be regarded as having been taught now merely in order to create enthusiasm for war I Myself had taught this yoga to Vivasvat at the beginning of (the present) Manu's age for the uplift of the whole world as (an ele- ment in) the means for the attainment of moksa which constitutes the highest end of human life Vivasvat (taught it) to Manu, and Manu to Iksvaku This yoga, thus handed down by tradition from one generation to another, the royal sages of old165 knew On account of the lapse of a long time, and because of the dulness of the intellect of those who learned (lit listened to) it from rime to time, it almost became lost It is the same ancient yoga, with its essential character unaltered, which has been taught by Me to you, who, out of friendship and exceeding love and devotion, have sought refuge with Me alone The meaning 19 that it (this karma-yoga) has been taught in extenso with all its details Since it is the most secret knowledge taught in the Vedanta, it cannot be understood or explained by anyone other than Myself In this context (of confirming the teaching of karma-yoga), in order to know the truth about the Lord's incarnation, as it actually was, Arjuna said:
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It is the very and unchanged Yoga that is being taught to you who through friendship and extreme devotion have come to Me 'whole heartedly'- it has been taught to you in full including all the accessories.
 
 Since it happens to be 'the most mysterious' Vedanthic Knowledge, it can neither be known nor instructed by anyone 'other than Myself' (3).
 </details>
@@ -133,8 +122,6 @@ In this connection, in order to know the truth about the Lord's descent correctl
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-In this context (of confirming the teaching of karma-yoga), in order to know the truth about the Lord's incarnation, as it actually was, Arjuna said:
 
 **Notes:**  
 165 Such as Asvapati, Ambarisa and Janaka. (T.C)  

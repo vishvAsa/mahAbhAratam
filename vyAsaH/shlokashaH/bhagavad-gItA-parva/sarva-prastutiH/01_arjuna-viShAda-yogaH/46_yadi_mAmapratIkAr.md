@@ -53,7 +53,7 @@ Immense benefit it would be to me if, unresisting and unarmed, I be killed on th
 **Translation:** It would benefit me, if dhuryOdhana et al who are armed would kill me who is being the one who would not take revenge (for the offenses committed towards me) and unarmed in the battle field.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४५-तमस्य व्याख्या दृश्या।]]
 </details>

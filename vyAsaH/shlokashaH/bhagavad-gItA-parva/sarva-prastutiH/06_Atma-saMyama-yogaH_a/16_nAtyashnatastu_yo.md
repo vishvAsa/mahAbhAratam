@@ -64,7 +64,7 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -72,11 +72,6 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 [[१७-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Arjuna, Yoga is neither for him who overeats nor for him who observes a complete fast; not for him who is given to too much sleep, not for him either, who is ceaselessly awake.
 </details>
 </details>
 
@@ -87,6 +82,11 @@ Starting with selecting a suitable place and upto the meditation on the Supreme 
 <details><summary>आदिदेवानन्दः</summary>
 
 Over-eating and excessive fasting are opposed to Yoga.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Arjuna, Yoga is neither for him who overeats nor for him who observes a complete fast; not for him who is given to too much sleep, not for him either, who is ceaselessly awake.
 </details>
 </details>
 

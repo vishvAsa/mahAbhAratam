@@ -135,7 +135,7 @@ The best Bhagavān responded thus:—
 **Translation:** What is adhiyagyam (which is to be known by all three types of qualified aspirants [viz those seeking worldly wealth, those seeking self-enjoyment and those seeking service to bhagavAn]) in indhra et al who are well known as your body in SAsthram? How did it acquire the quality of adhiyagyam? How do you remain the one to be known by those three types of people who have control over their mind while shedding their bodies (to attain their desired goals)?
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>

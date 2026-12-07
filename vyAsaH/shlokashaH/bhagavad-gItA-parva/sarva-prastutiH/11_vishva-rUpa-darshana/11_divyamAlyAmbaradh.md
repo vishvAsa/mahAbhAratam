@@ -69,7 +69,7 @@ And that which has its appropriate Divine garments, unguents, garlands, ornament
 **Translation:** … being decorated with divine garlands and garments, anointed with divine sandalwood paste etc, being the abode of all amazing entities/aspects, unbound by place and time and having faces in all directions – emperumAn manifested such divine form.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१०-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -81,7 +81,7 @@ And that which has its appropriate Divine garments, unguents, garlands, ornament
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** Arjuna saw in that Supreme Deity many mouths and eyes, presenting many marvellous sights, many divine ornaments and many divine weapons;
+**Gita Meaning:** also many divine garlands and clothes and many divine scents like sandal paste smeared over His body; all wondrous, infinite, brilliant and on all sides.
 
 [[१०-तमस्य व्याख्या दृश्या।]]
 </details>

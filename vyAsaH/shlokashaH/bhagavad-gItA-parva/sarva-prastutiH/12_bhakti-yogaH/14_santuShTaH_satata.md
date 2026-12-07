@@ -85,7 +85,7 @@ Manas and buddhi offered to Me=Head and heart concurring that by works performed
 **Translation:** … one who is content, meditates upon self always, is having a controlled-mind, is having firm knowledge/faith (in what is explained in SAsthram), is having a heart which is focussed on me and conviction and who loves me (by engaging in karma yOgam), he is dear to me.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१३-तमस्य व्याख्या दृश्या।]]
 </details>

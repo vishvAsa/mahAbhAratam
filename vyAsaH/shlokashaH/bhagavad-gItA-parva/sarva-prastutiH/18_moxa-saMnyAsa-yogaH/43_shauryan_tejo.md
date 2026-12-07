@@ -52,24 +52,19 @@ title = "43 शौर्यन् तेजो"
 मानस-शारीर-संवलनम् इदम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ आर्थवु पूरैकर्मानुगुणवागि साधारणवागि क्षत्रियनागि जनि सिरुववनिगॆ उंटागुव गुणकर्मगळु यावुवु ऎंबुदन्नु तिळिसुत्तारॆ-शौरं - युद्धदल्लि निश्चयवागि निल्लुव पराक्रमवु, तेजः - युद्धदल्लि शतृगळिंद अप जयवन्नु हॊंददॆ इरुविकॆयु, धृतिः - हिडिद कॆलसक्कॆ विघ्नगळु बंदरू अदन्नु नित्वहिसि पूरैसुव सामर्थ्यवु. दाक्ष - शास्त्रविहितवाद ऎल्ला कॆलसगळन्नू
+मूलक्कॆ आर्थवु पूरैकर्मानुगुणवागि साधारणवागि क्षत्रियनागि जनि सिरुववनिगॆ उण्टागुव गुणकर्मगळु यावुवु ऎम्बुदन्नु तिळिसुत्तारॆ-शौरं - युद्धदल्लि निश्चयवागि निल्लुव पराक्रमवु, तेजः - युद्धदल्लि शतृगळिन्द अप जयवन्नु हॊन्ददॆ इरुविकॆयु, धृतिः - हिडिद कॆलसक्कॆ विघ्नगळु बन्दरू अदन्नु नित्वहिसि पूरैसुव सामर्थ्यवु. दाक्ष - शास्त्रविहितवाद ऎल्ला कॆलसगळन्नू न शौर्यं तेजो धृतिर्दाक्षं युद्ध चा पलायनवन्।
 
-न शौर्य॰ तेजो धृतिर्दाक्षं युद्ध चा पलायनवन् ।
+निश्चयेप्यनिवर्तन, दानं- आत्मीयस्य धनस्य सरस्वत्यापादन परनस्तागः, ईश्वरभावः- मत्तु राज्याडळितक्कॆ सम्बन्धपट्टवन्नॆल्ला नित्वहिसुव दक्षतॆयु, शक्तियु,युद्धच- मत्तु युद्धदल्लि अथवा युद्धदल्लादरो आपलायनं - शत्रु भयदिन्द ओडि होगदिरोणवु, दानं - सत्पात्रदल्लि धन मॊदलादवन्नु त्याग माडोणवु ईश्वर भावर - तन्न वश्यवर्गवन्नु चन्नागि नियमिसि अधीनदल्लिट्टु कॊळ्ळुव शक्तियु, इवॆल्ला, कात्रङ्कर स्वभावज-क्षत्रियनिगॆ सम्बन्धपट्टु आतनिगॆ क‌ मूलक प्राप्तवाद स्वाभाविकवाद करवु. क्षत्रियन इति कर्तव्यतॆगळु यावुवु ऎम्बुदन्नू, आतन जीवनोपायगळागि विहितकर्मगळु यावुवु ऎम्बुदन्नू इल्लि ऊहिसतक्कवागिरुत्तवॆ.
 
-निश्चयेप्यनिवर्तन, दानं- आत्मीयस्य धनस्य सरस्वत्यापादन परनस्तागः, ईश्वर भाव- मत्तु राज्याडळितक्कॆ संबंधपट्टवन्नॆल्ला नित्वहिसुव दक्षतॆयु, शक्तियु,युद्धच- मत्तु युद्धदल्लि अथवा युद्धदल्लादरो आपलायनं - शत्रु भयदिंद ओडि होगदिरोणवु, दानं - सत्पात्रदल्लि धन मॊदलादवन्नु त्याग माडोणवु ईश्वर भावर - तन्न वश्यवर्गवन्नु चन्नागि नियमिसि अधीनदल्लिट्टु कॊळ्ळुव शक्तियु, इवॆल्ला, कात्रंकर स्वभावज-क्षत्रियनिगॆ संबंधपट्टु आतनिगॆ क‌ मूलक प्राप्तवाद स्वाभाविकवाद करवु. क्षत्रियन इति कर्तव्यतॆगळु यावुवु ऎंबुदन्नू, आतन जीवनोपायगळागि विहितकर्मगळु यावुवु ऎंबुदन्नू इल्लि ऊहिसतक्कवागिरुत्तवॆ.
-
-भाष्यार्थवु-शौर्यवॆंदरॆ युद्ध निर्भय प्रवेश सामर्थ्यव युद्धदल्लि सैन्यद ऎदुरिगॆ निर्भयवागि प्रवेशिसुव सामर्थ्यवु ; “शूरं भीरुं” ऎंदिरुवदरिंद, युद्धदल्लि ओडिहोगुवनु भीरुवु, हागल्लदवनु शूरनु, आदुद रिंद शौर्यवॆंदरॆ निर्भयवागि सैन्यवन्नु प्रवेशिसि युद्ध माडुव सामर्थ्य वॆंदु भाष्यवु.
+भाष्यार्थवु-शौर्यवॆन्दरॆ युद्ध निर्भय प्रवेश सामर्थ्यव युद्धदल्लि सैन्यद ऎदुरिगॆ निर्भयवागि प्रवेशिसुव सामर्थ्यवु; “शूरं भीरुं” ऎन्दिरुवदरिन्द, युद्धदल्लि ओडिहोगुवनु भीरुवु, हागल्लदवनु शूरनु, आदुद रिन्द शौर्यवॆन्दरॆ निर्भयवागि सैन्यवन्नु प्रवेशिसि युद्ध माडुव सामर्थ्य वॆन्दु भाष्यवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-43. Herowem, invincibility, resoluteness, skill as also dauntlessness even in battle, generosity, and masterfulness-this is the duty of the Keatriya arising from his innate disposition,
+Herowem, invincibility, resoluteness, skill as also dauntlessness even in battle, generosity, and masterfulness-this is the duty of the Keatriya arising from his innate disposition, Heroism (auryam) 18 the capacity to get into a battle without feeling any fear Invincibility (tejas) is the ability to remain undefeated by enemies Resoluteness (dhrts) is the ability, in respect of a work that has been started, to complete it, in spite of obstacles coming up.
 </details>
-
-
-
 </details>
 
 **तेजः** परैर् अनभिभवनीयता।
@@ -85,11 +80,6 @@ title = "43 शौर्यन् तेजो"
 
 प्रविष्टस्य परैः परिभवे प्रवेशो ऽपि दोषः स्यात्;  
 अतस् तत्-परिहाराय तेज इहोक्तम् इत्याह -- **परैर् अनभिभवनीयतेति**।
-</details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-युद्धक्केनो हॆम्मॆयिंद नुग्गि शत्रुविन ऎदुरिगॆ निल्लबहुदु, आदरॆ आतनिंद पराजयवु कूडदादुदरिंद, तेजः परैरन भिभवनीयता शत्रुगळिंद अपजयवन्नु हॊंददिरुविकॆयु ; धृतिः – ऎंदरॆ आरद्दे करणि- प्रारंभिसिद करदल्लि, विघोसनिपातोपि - विघ्नगळु बंदु मेलॆ बिद्दरू, तत्समापन सामर्थ्य - हिडिद कॆलसवन्नु मुगिसुव सामर्थ्यवु, दाक्ष - ऎंदरॆ सक्रिया निर्वृ सामर्थ्यव - ऎल्ला क्रियॆगळन्नु निश्वहिसुव साम र्थ्यवु ; हागादरॆ धृतिगू दाक्षक्कू एनु व्यत्यासवॆंदु केळबहुदु ; धृति यल्लि विघ्नगळु ऒदगिदरू, अवुगळन्नु निवारणॆमाडि प्रारंभिसिदुदन्नु मुगि सोणवु, सुम्मनॆ क्रियॆगळन्नु निग्टहिसुव शक्तियु दाक्ष्यवॆनिसुत्तदॆंब भाववु.
 </details>
 </details>
 
@@ -109,14 +99,9 @@ title = "43 शौर्यन् तेजो"
 प्रवृत्ति-सामर्थ्यात् प्रवृत्तापरित्यागो ह्य् अन्य एव।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-Heroism (auryam) 18 the capacity to get into a battle without feeling any fear Invincibility (tejas) is the ability to remain undefeated by enemies Resoluteness (dhrts) is the ability, in respect of a work that has been started, to complete it, in spite of obstacles coming up. Skill (daksyam) is the ability to carry out all works Dauntlessness even in battle is not retiring (from battle) even when one's death in felt to be inevitable Generosity is the giving away of one's own wealth till it becomes wholly the property of others Masterfulness is the ability to rule all men other than oneself
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Valour - fighting without fear; Invincibility (power) - remaining undefeated by others; firmness-completing a task already begun despite obstacles; cleverness - able to complete all tasks; Apalaayana - not fleeing when death is staring at one; generosity - gifting possessions even to the full; leadership- able to govern all; these form the inherent nature of (and the duties flowing from them to) Kshathriyas (43).
+युद्धक्केनो हॆम्मॆयिन्द नुग्गि शत्रुविन ऎदुरिगॆ निल्लबहुदु, आदरॆ आतनिन्द पराजयवु कूडदादुदरिन्द, तेजः परैरन भिभवनीयता शत्रुगळिन्द अपजयवन्नु हॊन्ददिरुविकॆयु; धृतिः – ऎन्दरॆ आरद्दे करणि- प्रारम्भिसिद करदल्लि, विघ्नोपनिपाते ऽपि - विघ्नगळु बन्दु मेलॆ बिद्दरू, तत्समापनसामर्थ्यम् - हिडिद कॆलसवन्नु मुगिसुव सामर्थ्यवु, दाक्ष - ऎन्दरॆ क्रियानिर्वृत्तिसामर्थ्यम् - ऎल्ला क्रियॆगळन्नु निश्वहिसुव साम र्थ्यवु; हागादरॆ धृतिगू दाक्षक्कू एनु व्यत्यासवॆन्दु केळबहुदु; धृति यल्लि विघ्नगळु ऒदगिदरू, अवुगळन्नु निवारणॆमाडि प्रारम्भिसिदुदन्नु मुगि सोणवु, सुम्मनॆ क्रियॆगळन्नु निग्टहिसुव शक्तियु दाक्ष्यवॆनिसुत्तदॆम्ब भाववु.
 </details>
 </details>
 
@@ -135,16 +120,14 @@ Valour - fighting without fear; Invincibility (power) - remaining undefeated by 
 **आत्म-मरण-निश्चये ऽपीति**।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-युद्ध चाज्य पलायन - ऎंदरॆ युद्ध चात्ममरण निश्चयेपि - युद्ध दल्लि शत्रुविनिंद तनगॆ मरणवु सिद्धवॆंदु तिळिदिद्दरू कूड, अनिवरनं-हिंतिरुगि ओडिहोगदिरोणवु, दानं - ऎंदरॆ आत्मीयस्य धनस्य - धन्मदिंद गळिसिद तन्न धनद, इल्लि धनशब्दवु दानमाडलु विहितवादुवुगळिगॆल्ला उपलक्षणवु, गृह क्षेत्रगौ मॊदलादुवु, परस्वतापादन पर त्याग:- मुंदक्कॆ तनगॆ एनू संभंधविल्लदहागॆ इतररस्वत्तागि माडुववरॆगू त्यागवु ऎंदरॆ कॊट्टु बिडोणवु, ईश्वरभाववॆंदरॆ स्वव्यतिरिक्त सकलजन नियमन सामर्थ्यम् - तनगिंतलू बेरॆयागि तनगॆ अधीनरागिरुव समस्त जनवन्नू नियमिसुव सामर्थ्यवु; दुष्ट
-</details>
-
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-This is the duty of the Ksatriya arising from his own innate disposition
+Skill (daksyam) is the ability to carry out all works Dauntlessness even in battle is not retiring (from battle) even when one's death in felt to be inevitable Generosity is the giving away of one's own wealth till it becomes wholly the property of others Masterfulness is the ability to rule all men other than oneself This is the duty of the Ksatriya arising from his own innate disposition Farming cattle-breeding, and trade comprise the duty of the Vaidya arising from his innate dispontion Farming is ploughing (the land) with a view to produce crops The meaning of cattle-breeding is looking after kine Trade In the activity which leads to the amassing of wealth and which consists of buying and selling This is the duty of the Vaisya arising from his innate disposition
+</details>
 
-Farming cattle-breeding, and trade comprise the duty of the Vaidya arising from his innate dispontion
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Valour - fighting without fear; Invincibility (power) - remaining undefeated by others; firmness-completing a task already begun despite obstacles; cleverness - able to complete all tasks; Apalaayana - not fleeing when death is staring at one; generosity - gifting possessions even to the full; leadership- able to govern all; these form the inherent nature of (and the duties flowing from them to) Kshathriyas (43).
 </details>
 </details>
 
@@ -155,11 +138,6 @@ Farming cattle-breeding, and trade comprise the duty of the Vaidya arising from 
 <details><summary>आदिदेवानन्दः</summary>
 
 'Generosity' is parting with one's own possessions to others even to its entirety.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Farming is ploughing (the land) with a view to produce crops The meaning of cattle-breeding is looking after kine Trade In the activity which leads to the amassing of wealth and which consists of buying and selling
 </details>
 </details>
 
@@ -180,14 +158,12 @@ Farming is ploughing (the land) with a view to produce crops The meaning of catt
 **सकल-जनेति** स्व-राष्ट्राद्य्-अवच्छिन्न-विषयम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-निग्रह शिष्ट परिपालनारूपनियमनवु इल्लि विवक्षितवु; इल्लि सकलजन शब्ददिंद तनगॆ अधीनरागिरुव सकलजनवु हेळल्पट्टितु, एतत् - इवॆल्लवू, क्षत्रियस्य स्वभावजं कम्म, तन्न प्राचीन कर्मदिंद क्षत्रिययोनियल्लि जनिसिदवन कर्मवु; मूलदल्लिरुव क्षात्रंकर ऎंबुदक्कॆ क्षत्रियस्य करवॆंदु अर्थमाडिरुत्तारॆ. ई मेलॆ हेळिरुव गुणकरगळॆल्ला रजोगुणमूलवादुवादरू, इवु ईतनिगॆ विहित वृत्तिगळादुदरिंद इवुगळन्नु आतनु कर्म करफल सङ्गगळन्नु तॊरॆदु भगव प्रीतिगागि धर्म युद्धवन्नु माडिदरॆ अवु आतनिगॆ परम श्रेयस्सिगॆ हेतुवागुवद रल्लि संदेहविल्लवु ऎंब भाववु. इदू हिंदॆये हेळल्पट्टितु.
+युद्ध चाज्य पलायन - ऎन्दरॆ युद्धे चात्ममरणनिश्चये ऽप्य् - युद्ध दल्लि शत्रुविनिन्द तनगॆ मरणवु सिद्धवॆन्दु तिळिदिद्दरू कूड, अनिवरनं-हिन्तिरुगि ओडिहोगदिरोणवु, दानं - ऎन्दरॆ आत्मीयस्य धनस्य - धन्मदिन्द गळिसिद तन्न धनद, इल्लि धनशब्दवु दानमाडलु विहितवादुवुगळिगॆल्ला उपलक्षणवु, गृह क्षेत्रगौ मॊदलादुवु, परस्वतापादन पर त्याग:- मुन्दक्कॆ तनगॆ एनू सम्भन्धविल्लदहागॆ इतररस्वत्तागि माडुववरॆगू त्यागवु ऎन्दरॆ कॊट्टु बिडोणवु, ईश्वरभाववॆन्दरॆ स्वव्यतिरिक्त सकलजन नियमन सामर्थ्यम् - तनगिन्तलू बेरॆयागि तनगॆ अधीनरागिरुव समस्त जनवन्नू नियमिसुव सामर्थ्यवु; दुष्ट निग्रह शिष्ट परिपालनारूपनियमनवु इल्लि विवक्षितवु; इल्लि सकलजन शब्ददिन्द तनगॆ अधीनरागिरुव सकलजनवु हेळल्पट्टितु, एतत् - इवॆल्लवू, क्षत्रियस्य स्वभावजं कम्म, तन्न प्राचीन कर्मदिन्द क्षत्रिययोनियल्लि जनिसिदवन कर्मवु; मूलदल्लिरुव क्षात्रङ्कर ऎम्बुदक्कॆ क्षत्रियस्य करवॆन्दु अर्थमाडिरुत्तारॆ. ई मेलॆ हेळिरुव गुणकरगळॆल्ला रजोगुणमूलवादुवादरू, इवु ईतनिगॆ विहित वृत्तिगळादुदरिन्द इवुगळन्नु आतनु कर्म करफल सङ्गगळन्नु तॊरॆदु भगव प्रीतिगागि धर्म युद्धवन्नु माडिदरॆ अवु आतनिगॆ परम श्रेयस्सिगॆ हेतुवागुवद रल्लि सन्देहविल्लवु ऎम्ब भाववु. इदू हिन्दॆये हेळल्पट्टितु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-This is the duty of the Vaisya arising from his innate disposition
 
 **Notes:**  
 903 This refers to onete duty only Bhakts and prapaths are open to him ne to men of other oastes, as taught in IX 32 and elsewhere But T C considers caste duty as primary anything else should be done without hindering it

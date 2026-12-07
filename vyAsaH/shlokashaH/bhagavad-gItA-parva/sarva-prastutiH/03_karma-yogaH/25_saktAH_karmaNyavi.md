@@ -42,7 +42,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 सक्ता इत्यादि-श्लोक-द्वयेन।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२६-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -50,6 +50,11 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 [[२६-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** As the ignorant perform their duties with attachment, O Arjuna, so should men act without any the wise attachment, seeking manitenance of the world order.
 </details>
 </details>
 
@@ -73,7 +78,7 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** As the ignorant perform their duties with attachment, O Arjuna, so should men act without any the wise attachment, seeking manitenance of the world order.
+'avidhvaamsaha' meaning those who do not know 'the truth about self' - they are 'yoked' to work inseparably.
 </details>
 </details>
 
@@ -91,11 +96,6 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 पूर्वोक्तं प्रकृति-सम्बन्धेन कर्मणो ऽवर्जनीयत्वं  
 "सक्ताः" इत्यनेन विवक्षितम् इत्य् अभिप्रायेणाह —  
 कर्मण्य्-अवर्जनीय-सम्बन्धा इति।
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-'avidhvaamsaha' meaning those who do not know 'the truth about self' - they are 'yoked' to work inseparably.
 </details>
 </details>
 
@@ -163,6 +163,11 @@ They are qualified for Karma Yoga and practise it for the vision of the self and
 विद्वान्, असक्तः इत्य् उभाभ्यां फलितम् उक्तं  
 ज्ञान-योगाधिकार-योग्यो ऽपीति।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The latter, giving guidance to others in virtuous conduct should protect the world from chaos with their example.
+</details>
 </details>
 
 
@@ -190,8 +195,6 @@ As they should practise Karma Yoga for the vision of the self in the same manner
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-The latter, giving guidance to others in virtuous conduct should protect the world from chaos with their example.
 
 They, though fit for Jnaana Yoga, should Practise Karma Yoga (25).
 </details>

@@ -99,7 +99,7 @@ These and such like mental dispositions are the causes, prompting creatures to e
 **Translation:** … not being the cause for others’ sorrow, with balanced mind (in the matters of income/expenses with regards to self and others), being joyful (on seeing any AthmA), restraining from material enjoyment, engaging in austerities (which are mentioned in SAsthram), giving one’s own enjoyable belongings to others, being famous for having good qualities, being famous for having faults – all these states of mind of all creatures are occurring due to my sankalpa (will).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४-तमस्य व्याख्या दृश्या।]]
 </details>

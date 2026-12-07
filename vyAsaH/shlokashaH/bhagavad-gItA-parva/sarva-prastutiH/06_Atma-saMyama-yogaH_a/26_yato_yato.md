@@ -49,14 +49,9 @@ Due to it very nature of being wavering the mind which does not stay focused on 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२५-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-36 Whither soever the mind, which is (by nature) wavering and (hence) unsteady (in the self), moves out, he should everywhere there restrain st and bring it under control (so as to remain within) the self alone.
 </details>
 </details>
 
@@ -96,6 +91,8 @@ Wherever the mind, on account of its fickle and unsteady nature, wanders, becaus
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
+36 Whither soever the mind, which is (by nature) wavering and (hence) unsteady (in the self), moves out, he should everywhere there restrain st and bring it under control (so as to remain within) the self alone.
+
 Whithersoever the mind, which because of its having a wavering nature is unsteady in the self, moves out in consequence of its proneness to have contact with sense-objects, he should, everywhere there, res- training the mind with effort, bring it under control so as to remain within the self alone by reflecting over the pre-eminent happiness (therefrom)
 </details>
 
@@ -103,9 +100,7 @@ Whithersoever the mind, which because of its having a wavering nature is unstead
 
 **Gita Meaning:** From wherever the restless and fidgety mind wanders, he should withdraw it then and there and bring it under the
 
-Wherever the restless and unsteady mind wanders due to its inclination towards sense objects, he should, striving to subdue the mind, bring it under control so that he remains in the self by
-
-happiness comes as a matter of course.
+Wherever the restless and unsteady mind wanders due to its inclination towards sense objects, he should, striving to subdue the mind, bring it under control so that he remains in the self by happiness comes as a matter of course.
 </details>
 </details>
 
@@ -142,9 +137,7 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 
 The Yogin free from impurities (sins) devoting himself to the Yoga of the self attains easily the supreme bliss of contact with the Brahman.
 
-The Yogin whose mind is 'fixed' in Yoga sees unity (equality) everywhere; he beholds the self as abiding in all beings and also all beings in his self.
-
-'contemplating' on the unexcelled bliss therefrom (26).
+The Yogin whose mind is 'fixed' in Yoga sees unity (equality) everywhere; he beholds the self as abiding in all beings and also all beings in his self. 'contemplating' on the unexcelled bliss therefrom (26).
 </details>
 </details>
 </details>

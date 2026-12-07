@@ -53,7 +53,7 @@ Thus this wheel is set in motion by the Supreme Person: From food arise embodied
 अतः परिशेषाद् भूत-शब्दो ऽत्र जीव-विशिष्टाचित्-परिणाम-विशेष-पर इत्य् अभिप्रायेणोक्तं **सजीवानि शरीराणीति**।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१४-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -64,7 +64,7 @@ Thus this wheel is set in motion by the Supreme Person: From food arise embodied
 
 15 Know that action springs from the brahman (or the physical body)· the brahman proceeds from the imperishable (self): therefore, the brahman which is everywhere is established in the sacrifice.
 
-16 He who does not move in conformity with the wheel thus set in motion here, (he), living the life of sin and revelling in the senses, lives in vain, O son of Prtha (Arjuna)!
+16 He who does not move in conformity with the wheel thus set in motion here, (he), living the life of sin and revelling in the senses, lives in vain, O son of Prtha (Arjuna)! "From food all creatures have their being and from rain is the production of food"-this is what can be seen by all people.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -100,21 +100,15 @@ from rain food; from sacrifice rain; sacrifice from activities which constitute 
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-"From food all creatures have their being and from rain is the production of food"-this is what can be seen by all people. And that from the sacrifice there arises rain is to be understood from the sästras, from such texts as "Oblations properly thrown into fire, reach the sun, and from the sun arises rain" (Manu III 76). And the sacrifice is what is born out of action in the form of the gathering of materials and such other occupations of an active agent. And action (in its turn) springs from the brahman
+And that from the sacrifice there arises rain is to be understood from the sästras, from such texts as "Oblations properly thrown into fire, reach the sun, and from the sun arises rain" (Manu III 76).
 
-Here what is indicated by the word, 'brahman', is the physical body which is made up of modifications of the prakrts
+And the sacrifice is what is born out of action in the form of the gathering of materials and such other occupations of an active agent.
 
-For the prakt 18 indicated by the word, 'brahman', in (the scriptural text)
+And action (in its turn) springs from the brahman Here what is indicated by the word, 'brahman', is the physical body which is made up of modifications of the prakrts For the prakt 18 indicated by the word, 'brahman', in (the scriptural text) "From Him is born this brahman, as also the world of matter and soul (anna) characterised by name and form" (Mund Up I 1.9) Here (in the Gita) also it will be said "The womb (of the universe) is that great brahman of Mine" (BG XIV 3) Hence, by the teaching that 'action springs from the brahman, ' it is taught that action (karma)is a product of the physical body which is of the nature of a modification of the prakrts "The brahman proceeds from the imperishable "Here what 18 denoted by the word, 'imperishable' (or 'aksara '), is the individual Boul.
 
-"From Him is born this brahman, as also the world of matter and soul (anna) characterised by name and form" (Mund Up I 1.9) Here (in the Gita) also it will be said "The womb (of the universe) is that great brahman of Mine" (BG XIV 3) Hence, by the teaching that 'action springs from the brahman, ' it is taught that action (karma)is a product of the physical body which is of the nature of a modification of the prakrts
+The body, which is occupied by a soul gratified by food and drink, 18 capable of action hence the body which forms the instrument of action 18 what proceeds from the imperishable 14.
 
-"The brahman proceeds from the imperishable
-
-"Here what 18 denoted by the word, 'imperishable' (or 'aksara '), is the individual Boul. The body, which is occupied by a soul gratified by food and drink, 18 capable of action hence the body which forms the
-
-instrument of action 18 what proceeds from the imperishable 14. Therefore, the brahman which is everywhere, that 18, the body which 18 with (everyone of) all kinds of persons with different qualifications, 18 ever established in the sacrifice the meaning is that it has its roots in the sacrifice
-
-Thus is set in motion by the Supreme Person (Paramapuruşa) this wheel-from food (come) the bodies which are endowed with souls and which are indicated by the term, 'creatures', from rain food from the sacrifice rain and the sacrifice from action which forms the function of an agent and action from the body endowed with the soul and again this body endowed with the soul from food Thus we have (a series) which seems to revolve like a wheel through the mutual relations of cause and effect 125
+Therefore, the brahman which is everywhere, that 18, the body which 18 with (everyone of) all kinds of persons with different qualifications, 18 ever established in the sacrifice the meaning is that it has its roots in the sacrifice Thus is set in motion by the Supreme Person (Paramapuruşa) this wheel-from food (come) the bodies which are endowed with souls and which are indicated by the term, 'creatures', from rain food from the sacrifice rain and the sacrifice from action which forms the function of an agent and action from the body endowed with the soul and again this body endowed with the soul from food Thus we have (a series) which seems to revolve like a wheel through the mutual relations of cause and effect 125 He who is engaged in attaining any object in this world-be he one qualified for karma-yoga or one qualified for jñāna-yoga- if he does not move in conformity with this, that is, does not keep m motion (the above-mentioned wheel of causes and effects)-he, through not effecting bodily sustenance by means of the remains of sacrifices, lives in an He whose life is wholly given to the pursuit of sin, or is matured in sin, or is of botb these kinds, lives the life of sin Therefore, indeed, does he become a reveller 1 the senses, not a reveller in the self The senses, indeed, become his pleasure-gardens As one whose mind and body are not nourished by the remains of sacrifices, his rajas and tamas are thereby made preponderant, being turned away from the vision of the self, he becomes solely delighted in the enjoyments of the senses Hence, even though (such a person) strives after jñana- yoga and such other practices, since his endeavour is a fruitless one "he lives in vam, O son of Prtha" He (Sri Krsna) says that there is no need for the performance of the (five) 'great sacrifices' and such other 11tes, consistently with caste and order of life, only in the case of the person whose seeing of the self does not depend upon any means even as in the case of one- who is emancipated 128
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -147,19 +141,6 @@ Hence, He who is engaged in spiritual practice - whether one is alified for Karm
 अघ-कारणत्वाद् अप-कार्यत्वाद् उभय-सङ्ग्राहकाघ-सम्बन्धित्व-मात्राद् वाऽत्राघ-शब्देनायुषो लक्षणेत्य् अभिप्रायेण **अघारम्भायैवेत्यादि** निर्वाह-त्रयम् उक्तम्।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He who is engaged in attaining any object in this world-be he one qualified for karma-yoga or one qualified for jñāna-yoga- if he does not move in conformity with this, that is, does not keep m motion (the above-mentioned wheel of causes and effects)-he, through not effecting bodily sustenance by means of the remains of sacrifices, lives in an He whose life is wholly given to the pursuit of sin, or is matured in sin, or is of botb these kinds, lives the life of sin Therefore, indeed, does he become a reveller 1 the senses, not a reveller in the self The senses, indeed, become his pleasure-gardens As one whose mind and body are not nourished by the remains of sacrifices, his rajas and tamas are thereby made preponderant, being turned away from the vision of the self, he becomes solely delighted in the enjoyments of the senses Hence, even though (such a person) strives after jñana- yoga and such other practices, since his endeavour is a fruitless one "he lives in vam, O son of Prtha"
-
-He (Sri Krsna) says that there is no need for the performance of the (five) 'great sacrifices' and such other 11tes, consistently with caste and order of life, only in the case of the person whose seeing of the self does not depend upon any means even as in the case of one- who is emancipated 128
-
-**Notes:**  
-123. The original for rain' here 18' parjanya' This is the name of a rain-god. But the word also stands for rain-bearing clouds and rain itself  
-124 We can easily follow the cycle thus far-creatures from food, food from rain, rain from sacrifices, sacrifices from action, and action from the body. But the production of the body from the individual soul needs some explanation, and this is suggested here In order to do work, the body requires to be animated by a soul In this sense the soul is the producer of the body And as the soul is gratified by food and drink while animating & body it may in a sense be supposed that ita capacity to animate a body arises from food Alternatively, action arises from the soul animated body such body, in turn, arises from food. Bodies animated by souls' are meant by creatures' (bhutans) in III. 14 above (T C)  
-125 The cycle of causes and effects or the wheel' does not seem to be complete on a cursory study of these verses Indeed Professor Edgerton definitely states that rigorous logical sequence cannot be found among the members of the cycle But our great acharyas have tried to indicate how the cycle may be completed Sri Ramanuja, as may be seen above and in the preceding note, solves the difficulty by interpreting brahman' as the prakris, akshara' as the individual soul animating a body, and' bhulans' as embodied souls. Sri Sankara takes brahman' to be the Vedas, aksara' as the Supreme Brahman, yajña' as apúrva' and karma' as the sacrificial ritual HIS followers would complete the cycle this way Creatures study the Vedas springing from the Supreme Brahman, and perform sacrifices revealed by them, thereby the gods become pleased rain results, food grows, more creatures get born, in turn they study the Vedas and perform sacrifices, and so forth Sri Madhva interprets brahman' as the Supreme Lord and aksara' as the Vedas He would complete the cycle by pointing out that the Vedas are made manifest by creatures The Vedas are the cause of the Lord in the sense that they reveal Him to us The cycle would thus be Creatures manifest the Vedas, the Vedas reveal the Brahman, the Brahman inspires the performance of duties, the latter lead to sacrifices, the sacrifices produce rain, rain produces food, from food creatures are born  
-126 Sri Sankara makes verses 17-19 applicable to the sannyasin But Sri Ramanuja regards them as referring to one who has succeeded in self realisation through the grace of God and without going through karma yoga or jñana yoga
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Irrespective of the spiritual practice one is following i.e. Karma Yoga or Jnaana Yoga, if he does not ensure the revolving of the wheel through 'mutual cause and effect', he, failing to sustain the body with remnants of sacrifice 'lives in sin', beginning with sin or in sin or in both.
@@ -189,11 +170,20 @@ Thus he is a reveller in his senses and not in his self. The senses become the p
 इन्द्रियाणां कथम् आरामत्वम् इति शङ्कायाम् "एवं प्रवर्तितम्" इत्यादिना "इन्द्रियारामः" इत्य् अन्तेन फलितम् आह -- **अयज्ञशिष्टेति**।
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+123. The original for rain' here 18' parjanya' This is the name of a rain-god. But the word also stands for rain-bearing clouds and rain itself  
+124 We can easily follow the cycle thus far-creatures from food, food from rain, rain from sacrifices, sacrifices from action, and action from the body. But the production of the body from the individual soul needs some explanation, and this is suggested here In order to do work, the body requires to be animated by a soul In this sense the soul is the producer of the body And as the soul is gratified by food and drink while animating & body it may in a sense be supposed that ita capacity to animate a body arises from food Alternatively, action arises from the soul animated body such body, in turn, arises from food. Bodies animated by souls' are meant by creatures' (bhutans) in III. 14 above (T C)  
+125 The cycle of causes and effects or the wheel' does not seem to be complete on a cursory study of these verses Indeed Professor Edgerton definitely states that rigorous logical sequence cannot be found among the members of the cycle But our great acharyas have tried to indicate how the cycle may be completed Sri Ramanuja, as may be seen above and in the preceding note, solves the difficulty by interpreting brahman' as the prakris, akshara' as the individual soul animating a body, and' bhulans' as embodied souls. Sri Sankara takes brahman' to be the Vedas, aksara' as the Supreme Brahman, yajña' as apúrva' and karma' as the sacrificial ritual HIS followers would complete the cycle this way Creatures study the Vedas springing from the Supreme Brahman, and perform sacrifices revealed by them, thereby the gods become pleased rain results, food grows, more creatures get born, in turn they study the Vedas and perform sacrifices, and so forth Sri Madhva interprets brahman' as the Supreme Lord and aksara' as the Vedas He would complete the cycle by pointing out that the Vedas are made manifest by creatures The Vedas are the cause of the Lord in the sense that they reveal Him to us The cycle would thus be Creatures manifest the Vedas, the Vedas reveal the Brahman, the Brahman inspires the performance of duties, the latter lead to sacrifices, the sacrifices produce rain, rain produces food, from food creatures are born  
+126 Sri Sankara makes verses 17-19 applicable to the sannyasin But Sri Ramanuja regards them as referring to one who has succeeded in self realisation through the grace of God and without going through karma yoga or jñana yoga
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 He revels in senses and not in his self.
 
-Not having his body and mind nourished by remnants of sacrifices and his senses becoming pleasure gardens, he finds Tamas and Rajas predominating his body, resulting in the repulsion of the vision of the self (which if even attempted would be fruitless).
+Not having his body and mind nourished by remnants of sacrifices and his senses becoming pleasure gardens, he finds Tamas and Rajas predominating his body, resulting in the repulsion of the vision of the self (which if even attempted would be fruitless). O Arjuna, he lives in vain (16).
 </details>
 </details>
 
@@ -216,11 +206,6 @@ Therefore, even if he were to attempt for the vision of the self, it will be fru
 <details><summary>आदिदेवानन्दः - अग्रिम-श्लोकावतारिका</summary>
 
 Sri Krsna now says that there is no need for the performance of the 'great sacrifices' etc., according to his station and stage of life, only in respect of a liberated person whose vision of the self does not depend on any external means.
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-O Arjuna, he lives in vain (16).
 </details>
 </details>
 </details>

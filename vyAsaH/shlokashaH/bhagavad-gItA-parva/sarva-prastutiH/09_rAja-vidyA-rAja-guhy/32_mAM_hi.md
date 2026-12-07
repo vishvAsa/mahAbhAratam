@@ -72,7 +72,7 @@ That being so, पुण्याः those of meritorious deeds भक्ता�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>

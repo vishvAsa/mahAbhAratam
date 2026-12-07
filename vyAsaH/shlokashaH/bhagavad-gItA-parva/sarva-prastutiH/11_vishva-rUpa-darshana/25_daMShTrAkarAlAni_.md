@@ -63,9 +63,9 @@ title = "25 दंष्ट्राकरालानि च"
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- हिंदिन श्लोकदल्लि तुंबा भीतियिंद शैथिल्य हॊंदिद अवयवगळुळ्ळवनागियू मनस्वास्थ्यविल्लवॆंदु अरिकॆमाडिकॊंडु, ई श्लोकदल्लि तनगॆ दिक्के तिळियदहागिदॆ. प्रसन्ननागि सुखवन्नु॰टुमाडॆंदु प्रार्थिसुत्तानॆ.-ते विश्वरूपियागिरुव निन्न, दंष्ट्रकराळानि-कोरॆदाडि गळिंद क्रूरगळागिरुव, मत्तु कालानलसन्नि भानि प्रळयकालद अग्निगॆ समान गळाद, मुखानि-मुखगळन्नु, दृष्टि व-नोडिदुदरिंदले, दिशोनजाने- दिक्कुगळे तोचुवुदिल्लवु, नलभेचशर-यावाग मनस्सास्थविल्लवो आग सुखवन्नू हॊंदलारॆनु, हे देवेश ओ ब्रह्मरुद्रेंद्रादि देवतॆगळिगू निया मकने ! हे जगन्निवास-ओ जगत्ते निवासवागिवुळ्ळवने ! अथवा जगत्तुगळि गॆल्ला आश्रयने, प्रसीद प्रसन्न नागु, कृपॆमाडबेकु ऎंब तात्सरवु ॥ २५ ॥
+मूलक्कॆ अर्थवु:- हिन्दिन श्लोकदल्लि तुम्बा भीतियिन्द शैथिल्य हॊन्दिद अवयवगळुळ्ळवनागियू मनस्वास्थ्यविल्लवॆन्दु अरिकॆमाडिकॊण्डु, ई श्लोकदल्लि तनगॆ दिक्के तिळियदहागिदॆ. प्रसन्ननागि सुखवन्नुण्टुमाडॆन्दु प्रार्थिसुत्तानॆ.-ते विश्वरूपियागिरुव निन्न, दंष्ट्रकराळानि-कोरॆदाडि गळिन्द क्रूरगळागिरुव, मत्तु कालानलसन्नि भानि प्रळयकालद अग्निगॆ समान गळाद, मुखानि-मुखगळन्नु, दृष्टि व-नोडिदुदरिन्दले, दिशोनजाने- दिक्कुगळे तोचुवुदिल्लवु, नलभेचशर-यावाग मनस्सास्थविल्लवो आग सुखवन्नू हॊन्दलारॆनु, हे देवेश ओ ब्रह्मरुद्रेन्द्रादि देवतॆगळिगू निया मकने! हे जगन्निवास-ओ जगत्ते निवासवागिवुळ्ळवने! अथवा जगत्तुगळि गॆल्ला आश्रयने, प्रसीद प्रसन्न नागु, कृपॆमाडबेकु ऎम्ब तात्सरवु॥ २५॥
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -92,14 +92,14 @@ Looking at Your mouths, extremely terrifying and like cosmic fire at the end of 
 कराल-शब्दो दन्तुरत्वं विकृतत्वं भीषणत्वं वाऽऽह।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- ऎल्ला अवयवगळिगिंतलू मुखवु तुंबा भीषणवादु दागि इत्तु ऎंबुदन्नु तिळिसुवदक्कागि प्रवृत्तवादुदु ई श्लोकवु, तुंबा तनगॆ भय उंटागिदॆ. प्रसन्ननागु ऎंदु अर्जुननु प्रार्थिसुत्तानॆ-युगां तकालानलवत्सत्व संहारे- युगद कॊनॆयल्लि उंटागुव प्रळयकालद अग्निय हागॆ समस्त सृष्टिय संहारदल्लि ऎंदरॆ यावुदू इल्लदहागॆ नाशवल्लवु, ईग बहुवागि तोरुवदॆल्ला स्वामि सल्पदिंद नामरूपगळिगॆ अनर्हवाद सूक्ष्म दॆशॆयन्नु हॊंदिसुव कालदल्लि, प्रवृत्तानि प्रवर्तिसिद अतिघोराणि- इदु दंष्ट्राकराळानि ऎंबुदर अर्थवु तुंबा क्रूरवाद, तवमुखानि दृष्टा निन्न मुखगळन्नु नोडि, दिशो नजानॆ-दिक्कुगळन्नु नानु तिळियॆन्नु, ऎंदरॆ दिक्कुगळे ननगॆ काणबरुवदिल्लवॆंब तात्पर्यवु, सुखंच नलभे-मनस्सिन अनुकूलावस्थॆये सुखवादुदरिंद, अदु इल्लदुदरिंद सुखवन्नू नानु हॊंद लारॆनु.
+भाष्यार्थवु:- ऎल्ला अवयवगळिगिन्तलू मुखवु तुम्बा भीषणवादु दागि इत्तु ऎम्बुदन्नु तिळिसुवदक्कागि प्रवृत्तवादुदु ई श्लोकवु, तुम्बा तनगॆ भय उण्टागिदॆ. प्रसन्ननागु ऎन्दु अर्जुननु प्रार्थिसुत्तानॆ-युगान्तकालानलवत् सर्वसंहारे- युगद कॊनॆयल्लि उण्टागुव प्रळयकालद अग्निय हागॆ समस्त सृष्टिय संहारदल्लि ऎन्दरॆ यावुदू इल्लदहागॆ नाशवल्लवु, ईग बहुवागि तोरुवदॆल्ला स्वामि सल्पदिन्द नामरूपगळिगॆ अनर्हवाद सूक्ष्म दॆशॆयन्नु हॊन्दिसुव कालदल्लि, प्रवृत्तान्य् अतिघोराणि तव- इदु दंष्ट्राकराळानि ऎम्बुदर अर्थवु तुम्बा क्रूरवाद, तवमुखानि दृष्टा निन्न मुखगळन्नु नोडि, दिशो नजानॆ-दिक्कुगळन्नु नानु तिळियॆन्नु, ऎन्दरॆ दिक्कुगळे ननगॆ काणबरुवदिल्लवॆम्ब तात्पर्यवु, सुखञ्च नलभे-मनस्सिन अनुकूलावस्थॆये सुखवादुदरिन्द, अदु इल्लदुदरिन्द सुखवन्नू नानु हॊन्द लारॆनु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-25 Seeing Your months perce with fangs, and resembling the fire of cosmic destruction I cannot recognise the (marious) directions and I feel no comfort Be gracious O Lord of the gods. O home of the universe
+25 Seeing Your months perce with fangs, and resembling the fire of cosmic destruction I cannot recognise the (marious) directions and I feel no comfort Be gracious O Lord of the gods.
 </details>
 </details>
 
@@ -140,27 +140,25 @@ And Arjuna praying to Lord as प्रसीद does not indicate that Bhagavan
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-हे जगतां निवास जगत्तिगळिगॆल्ला आधारभूतनागि शेषियागिरुवद रिंद आश्रयभूतने ! जगन्निवास-ऎंबुदक्कॆ जगत्तुगळन्नॆल्ला आवासवागिवुळ्ळ वने ऎंदु नारायणशब्दद बहुह्य र्थदहागॆ अर्थमाडबहुदु, आदरॆ ई विश्वरूपदर्शनदिंद प्राप्तवाद अभिप्रायवु सर्वाधारत्ववागि सर्व नियंतृत्व
-
-सर्व शेषित्वभावगळादुदरिंद जगन्निवास-ऎंबल्लि तत्पुरुषार्थवन्ने श्रीयति वर्यरु स्वीकरिसिरुत्तारॆ.
+हे जगतां निवास जगत्तिगळिगॆल्ला आधारभूतनागि शेषियागिरुवद रिन्द आश्रयभूतने! जगन्निवास-ऎम्बुदक्कॆ जगत्तुगळन्नॆल्ला आवासवागिवुळ्ळ वने ऎन्दु नारायणशब्दद बहुह्य र्थदहागॆ अर्थमाडबहुदु, आदरॆ ई विश्वरूपदर्शनदिन्द प्राप्तवाद अभिप्रायवु सर्वाधारत्ववागि सर्व नियन्तृत्व सर्व शेषित्वभावगळादुदरिन्द जगन्निवास-ऎम्बल्लि तत्पुरुषार्थवन्ने श्रीयति वर्यरु स्वीकरिसिरुत्तारॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-After seeing Your mouths which are highly dreadful and which like the cosmic conflagration at the end of (the appropriate number of) yuqas are engaged in the destruction of everything, I cannot recognise the directions of space and I feel no comfort O home of all the worlds! O Lord of the gods, that is, O great lord of even lords hke Brahma be gracious to me The meaning is "Act such a way that I may attain (again) my normal state
+O home of the universe After seeing Your mouths which are highly dreadful and which like the cosmic conflagration at the end of (the appropriate number of) yuqas are engaged in the destruction of everything, I cannot recognise the directions of space and I feel no comfort O home of all the worlds!
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The word 'Nabah' stands for 'Paramavyoman' or Supreme Heaven, not falling within the ambit of Prakriti having the three gunas. The 'imperishable' Supreme Heaven'; 'Beyond Tamas and sun-coloured; "The dweller beyond Rajas; The President in the Supreme Heaven'
+The word 'Nabah' stands for 'Paramavyoman' or Supreme Heaven, not falling within the ambit of Prakriti having the three gunas.
 
-Seeing Your faces frightful due to the gaping mouths with awe-generating teeth, eyes flaring like fire I am perturbed and have no mental tranquility. Be kind to me, O Lord of the Devas! Resting place of the Universe !
+The 'imperishable' Supreme Heaven'; 'Beyond Tamas and sun-coloured; "The dweller beyond Rajas; The President in the Supreme Heaven' Seeing Your faces frightful due to the gaping mouths with awe-generating teeth, eyes flaring like fire I am perturbed and have no mental tranquility. Be kind to me, O Lord of the Devas!
 
-are the usages in Vedas and Upanishads. Arjuna sees the Lord's from touching the Heavens, which connotes that it is at the base of everything - 'the principle of Prakriti with its conditions' and 'of the individual selves- the text 11.20 says as much: "You alone pervade the interface of heaven and earth!"
+Resting place of the Universe ! are the usages in Vedas and Upanishads.
 
-Arjuna says 'Seeing Your form, effulgent and multi-coloured, with wide open mouths, large flaming eyes, my inmost self trembles with fear. Unable to find support for the body and peace of mind. Oh Lord, seeing Your pervading everything, which form is unexcelled in size, wonderful and terrible, I tremble and my senses are shaken. So is the meaning.
+Arjuna sees the Lord's from touching the Heavens, which connotes that it is at the base of everything - 'the principle of Prakriti with its conditions' and 'of the individual selves- the text 11.20 says as much: "You alone pervade the interface of heaven and earth!" Arjuna says 'Seeing Your form, effulgent and multi-coloured, with wide open mouths, large flaming eyes, my inmost self trembles with fear.
 </details>
 </details>
 
@@ -177,16 +175,14 @@ Arjuna says 'Seeing Your form, effulgent and multi-coloured, with wide open mout
 Arjuna's charioteer (Parthasarathi), thus showing that all the worlds depend upon Him for their existence and activities, showed to the son of Prtha (Arjuna) that what He wanted to do, making Arjuna a mere instrument of His, was to lighten the burden of the earth through the destruction of all those who were of Asuric manifestations and who, in the guise of kings, were presenting themselves as the sons of Dhrtarastra and their followers. Many such embodiments of Asuras were present also in the ranks of Yudhisthira's followers. And Arjuna, after having realised with the divine eyes, received through His grace, the complete manifestation of the Lord as the Creator etc., witnessed also the slaughter of the followers of the sons of Dhrtarastra etc., in that Lord Himself, who is the Self of all, even though it (the slaughter) had not happened actually according to human calculations. Arjuna continues:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इदन्ने मुंदिन अवतारिकॆयल्लू “स्वायत्त स्थिति प्रवृत्ति त्वं दरर्य” ऎंदु तोरिसिरुत्तारॆ. आदरॆ जगन्निवास- ऎंबुदक्कॆ बहुहि अर्थवन्नु हेळिदरॆ अहमात्मागुडाकेश ऎंबल्लि हेळल्पट्ट सर्व जगत्तिन व्याप्तियु तोरिबरुवदरिंद, स्वामिगॆ निवासवागिरुव सत्व जगत्तू ऎंदिगू मिध्यॆयागलारदॆंब भाववू सूचितवागुत्तदॆ. देवेश ऎंदरॆ ब्रह्मादीना मश्वराणामपि परम महेश्वर- चतुर्मुखरुद्रे॰द्रादिगळू तम्म तम्मगळ लोकक्कॆ अधिपतिगळागि ईश्वररु ; इदु देवशब्ददिंद तोरि बरुव तात्पर्यवु, अंतह ईश्वररुगळिगू कूड महेश्वर श्रेष्ठ नाद नियाम कनागिरुव स्वामिये ! ऎंबर्थवु ई व्याख्यानवन्नु श्री यतिवर्यरु “तमीश्वराणां परमं महेश्वरं” ऎंब श्वेताश्वतर वाक्यवन्नु मनस्सिन इट्टु अनुग्रहिसिरुत्तारॆ. ई विश्वरूप दर्शनदिंद चतुर्मुखरुद्रादि देवतॆ गळू नम्म हागॆ जीवकोटिगॆ सेरि, सर्वॆश्वरन विभूतिगॆ सेरिदवरागि ई प्रकृ तिमंडलद अधिकारिगळागि नियमिसल्पट्टवरॆंबुदन्नु तिळिदवनादुदरिंदले, देवेश लोकाधि पतिगळाद देवतॆगळिगू कूड नियामकने ऎंब संबोधनॆ यॆंदु भाविसतक्कद्दु. आगलि, कालानलसन्नि भानि ऎंदु इष्टु मात्र इरुवाग प्रळयकालद कालानिल सन्निभानि ऎंब व्याख्यानवु हेगॆ ऎंदरॆ, कालानल शब्ददिंद व्यक्तवागि प्रळयकालद अनलवॆंब भाववु तोरिबरुवदरिंद हागॆ व्याख्यानवु. मां प्रति-नन्नन्नु कुरितु, प्रसन्नोभव संतुष्टनागि अनु ग्रहिसुवनागु ; हीगॆ हेळिदुदरिंद अर्जुनन विषयदल्लेनादरू स्वामिगॆ कोपवे ? प्रसन्ननागु ऎंदु प्रार्थिसिदनल्ला ऎंदरॆ अर्जुनन मनोगत वेनॆंबुदन्नु तिळिसुत्तारॆ. यथाहं प्रकृतिंगतो भवामि- नानु हेगॆ मॊदलिद्द स्वभाववन्नु हॊंदिदवनागबेको, तथाकुत्यर्थ:- हागॆ दय पालिसु, ऎंब भाववु. दिक्कुगळु काणुवदिल्लवु, मनस्सिगॆ अनुकूलविल्ल वॆंदु हेळि प्रसीद ऎंदु प्रार्थिसिदरु. मॊदलिन हागॆ मनस्सास्थ्यवुंटा गुवहागॆ अनुग्रहिसु ऎंबुदे तात्परवॆंदु तोरिसिरुत्तारॆ ई विश्वरूपवन्नु उपसंहारमाडु ऎंब भाववु ॥ २५ ॥
+इदन्ने मुन्दिन अवतारिकॆयल्लू “स्वायत्तस्थितिप्रवृत्तित्वं दर्शयन्” ऎन्दु तोरिसिरुत्तारॆ. आदरॆ जगन्निवास- ऎम्बुदक्कॆ बहुहि अर्थवन्नु हेळिदरॆ अहमात्मागुडाकेश ऎम्बल्लि हेळल्पट्ट सर्व जगत्तिन व्याप्तियु तोरिबरुवदरिन्द, स्वामिगॆ निवासवागिरुव सत्व जगत्तू ऎन्दिगू मिध्यॆयागलारदॆम्ब भाववू सूचितवागुत्तदॆ. देवेश ऎन्दरॆ ब्रह्मादीनाम् ईश्वराणाम् अपि परममहेश्वर- चतुर्मुखरुद्रेन्द्रादिगळू तम्म तम्मगळ लोकक्कॆ अधिपतिगळागि ईश्वररु; इदु देवशब्ददिन्द तोरि बरुव तात्पर्यवु, अन्तह ईश्वररुगळिगू कूड महेश्वर श्रेष्ठ नाद नियाम कनागिरुव स्वामिये! ऎम्बर्थवु ई व्याख्यानवन्नु श्री यतिवर्यरु “ईश्वराणाम् अपि परममहेश्वर” ऎम्ब श्वेताश्वतर वाक्यवन्नु मनस्सिन इट्टु अनुग्रहिसिरुत्तारॆ. ई विश्वरूप दर्शनदिन्द चतुर्मुखरुद्रादि देवतॆ गळू नम्म हागॆ जीवकोटिगॆ सेरि, सर्वॆश्वरन विभूतिगॆ सेरिदवरागि ई प्रकृ तिमण्डलद अधिकारिगळागि नियमिसल्पट्टवरॆम्बुदन्नु तिळिदवनादुदरिन्दले, देवेश लोकाधि पतिगळाद देवतॆगळिगू कूड नियामकने ऎम्ब सम्बोधनॆ यॆन्दु भाविसतक्कद्दु. आगलि, कालानलसन्नि भानि ऎन्दु इष्टु मात्र इरुवाग प्रळयकालद कालानिल सन्निभानि ऎम्ब व्याख्यानवु हेगॆ ऎन्दरॆ, कालानल शब्ददिन्द व्यक्तवागि प्रळयकालद अनलवॆम्ब भाववु तोरिबरुवदरिन्द हागॆ व्याख्यानवु. मां प्रति-नन्नन्नु कुरितु, प्रसन्नोभव सन्तुष्टनागि अनु ग्रहिसुवनागु; हीगॆ हेळिदुदरिन्द अर्जुनन विषयदल्लेनादरू स्वामिगॆ कोपवे? प्रसन्ननागु ऎन्दु प्रार्थिसिदनल्ला ऎन्दरॆ अर्जुनन मनोगत वेनॆम्बुदन्नु तिळिसुत्तारॆ. यथाहं प्रकृतिं गतो भवामि- नानु हेगॆ मॊदलिद्द स्वभाववन्नु हॊन्दिदवनागबेको, तथाकुत्यर्थ:- हागॆ दय पालिसु, ऎम्ब भाववु. दिक्कुगळु काणुवदिल्लवु, मनस्सिगॆ अनुकूलविल्ल वॆन्दु हेळि प्रसीद ऎन्दु प्रार्थिसिदरु. मॊदलिन हागॆ मनस्सास्थ्यवुण्टा गुवहागॆ अनुग्रहिसु ऎम्बुदे तात्परवॆन्दु तोरिसिरुत्तारॆ ई विश्वरूपवन्नु उपसंहारमाडु ऎम्ब भाववु॥ २५॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-The charioteer of Arjuna (Sri Kisha), having thus shown that all the worlds depend on Hum for their existence and activities, pro- ceeded to show to the son of Prtha (Arjuna) that what was desired by Him and would (presently) be done by Himself was the removal
-
-of the burden of the earth by the laughter of all those, who were partial manifestations of Asura and who, remaining in the deceptive form of kings, were followers of Dbrtarastra and had also infiltrated among the followers of Yudhisthira And that son of Prtha (Arjuna), after directly sooing the full glory of the Lord as comprised in His being the creator, etc, saw by the eye obtained through His grace the destruction of the followers of Dhrtarastra and others in that Lord Himself, who is the Self of all, even though it (the destruction) had not yet taken place And he said this
+O Lord of the gods, that is, O great lord of even lords hke Brahma be gracious to me The meaning is "Act such a way that I may attain (again) my normal state The charioteer of Arjuna (Sri Kisha), having thus shown that all the worlds depend on Hum for their existence and activities, pro- ceeded to show to the son of Prtha (Arjuna) that what was desired by Him and would (presently) be done by Himself was the removal of the burden of the earth by the laughter of all those, who were partial manifestations of Asura and who, remaining in the deceptive form of kings, were followers of Dbrtarastra and had also infiltrated among the followers of Yudhisthira And that son of Prtha (Arjuna), after directly sooing the full glory of the Lord as comprised in His being the creator, etc, saw by the eye obtained through His grace the destruction of the followers of Dhrtarastra and others in that Lord Himself, who is the Self of all, even though it (the destruction) had not yet taken place And he said this
 
 **Notes:**  
 555 Sri Sankara reads Am ca team for Am sarre This would necessitate a verb for the verse, and visants from the next verse is taken for the purpose 556 7 gives four verses after this as having been commented on by Yadavaprakas It is also stated that of these three are in Narayanarya's text of the Gita and have been commented on by him But these are not included in the text of the three great dcâryas, Sankara, Ramanuja and Madhva
@@ -194,11 +190,19 @@ of the burden of the earth by the laughter of all those, who were partial manife
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
+Unable to find support for the body and peace of mind.
+
+Oh Lord, seeing Your pervading everything, which form is unexcelled in size, wonderful and terrible, I tremble and my senses are shaken. So is the meaning.
+
 Looking like the fire of 'pralaya' (cosmic fire when Universe ends), Your form engaged as though in destroying everything, has rendered me senseless; cannot even identify the quarters or direction. I do not feel happy.
 
-O the Overlord of gods like Brahina, resting - place of all the worlds, be kind to me. The interpretation is 'please get me back to my original state'!
+O the Overlord of gods like Brahina, resting - place of all the worlds, be kind to me.
 
-Parthasarathi, Arjuna's charioteer that the Lord is, made clear to Partha, the son of Pritha, that he wished to reduce the burden of the earth by destroying the aasuric elements who were masquerading as the sons of Dhritharaashtra ; there were such elements even among Yudhishtira's followers, He let it be known. Through the Divine eyes and Lord's grace, Arjuna was convinced of the manifestation of the Lord as the Originator, Controller etc. and saw the event which was yet to happen as per human calculation viz., the slaughter of the sons of Dhritharaashtra in the Lord's form itself, the Lord being the self of all. (25)
+The interpretation is 'please get me back to my original state'!
+
+Parthasarathi, Arjuna's charioteer that the Lord is, made clear to Partha, the son of Pritha, that he wished to reduce the burden of the earth by destroying the aasuric elements who were masquerading as the sons of Dhritharaashtra ; there were such elements even among Yudhishtira's followers, He let it be known.
+
+Through the Divine eyes and Lord's grace, Arjuna was convinced of the manifestation of the Lord as the Originator, Controller etc. and saw the event which was yet to happen as per human calculation viz., the slaughter of the sons of Dhritharaashtra in the Lord's form itself, the Lord being the self of all.
 </details>
 </details>
 </details>

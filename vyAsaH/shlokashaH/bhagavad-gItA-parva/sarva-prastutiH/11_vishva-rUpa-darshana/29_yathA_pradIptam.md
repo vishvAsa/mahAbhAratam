@@ -59,7 +59,7 @@ Like unto the rapid currents of river-waters speeding into the ocean, and like u
 **Translation:** Just as the moths enter flaming fire with great speed to die, the warriors enter your blazing mouths with great speed to die.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२८-तमस्य व्याख्या दृश्या।]]
 </details>

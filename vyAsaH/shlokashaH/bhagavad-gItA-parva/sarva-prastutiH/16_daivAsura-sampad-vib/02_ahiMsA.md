@@ -66,7 +66,7 @@ Either in vak, manas or kaa Either in vak, manas or kaaya ya –Injury caused by
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>

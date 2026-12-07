@@ -89,7 +89,7 @@ title = "23 तं विद्याद्"
 **न विचाल्यते** -- योग-प्रतिकूलम् अवसादं न गच्छतीत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२२-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -119,11 +119,12 @@ let him know that disunion from all union with pain, i.e., which forms the oppos
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-20. Where the mind, restrained by the practice of yoga, is greatly delighted, and where seeing the atman by the atman one is gratified by the atman solely
+Where the mind, restrained by the practice of yoga, is greatly delighted, and where seeing the atman by the atman one is gratified by the atman solely 21 Where one knows what that intense joy is which is beyond the senses and (yet) 18 comprehensible by the intellect, and staying wherein one indeed does not move from that state 22 That on gaining which one does not consider any other gam superior thereto and being established in which one is not disturbed even by great misery 23 Let him understand that state of separation from (all) association with pain to be what 18 denoted by yoga This yoga must be practised with determination and with a mind free of despondency Where, in yoga, the mind which is restrained everywhere by, reason of its practising yoga, is greatly delighted, that is, is delighted at this (experience) being surpassing happiness and where, in yoga seeing the self (atman) by the mind (atman) one is gratified solely by the self,293 feeling the need for nothing else and where, in yoga, one knows, that is, experiences what that intense joy294 18 which is beyond the senses and which can be understood only by an intellect thinking ou the self and remaining fixed wherein, in (that) yoga, one does not move from that state, that is, that condition (of yoga) on account of excess of joy (therein) having gained which yoga, he longs for it alone when he rests from the yoga and does not value any other gain and abiding in which yoga, even when rosting (from it), one is not disturbed even by great misery such as (18 caused by) the death of a son endowed with good qualities: let him understand that separation from (all) asso- ciation with pain-which constitutes the opposite of association with pain-to be what is denoted by the word, 'yoga'.
+</details>
 
-21 Where one knows what that intense joy is which is beyond the senses and (yet) 18 comprehensible by the intellect, and staying wherein one indeed does not move from that state
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-22 That on gaining which one does not consider any other gam superior thereto and being established in which one is not disturbed even by great misery
+The mind subdued in all respects for practising Yoga, 'uparamathe', rejoices in extreme felicity; wherein through Yoga the mind (Aathman) perceives the self (Aathman), one 'delighted by the self", knows; that is, boundless happiness capable of being grasped only by the intellect meditating on self, and is beyond the 'grasp of the senses', wherein one does not move from that state being in Yoga; having gained such unexcelled happiness, he desires that alone and does not consider 'anything else as gain'; wherein with the gravest of sorrows like loss of a virtuous son, one is not moved.
 </details>
 </details>
 
@@ -158,11 +159,7 @@ This Yoga must be practised with the determination of its nature as such from th
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-23 Let him understand that state of separation from (all) association with pain to be what 18 denoted by yoga This yoga must be practised with determination and with a mind free of despondency
-
-Where, in yoga, the mind which is restrained everywhere by, reason of its practising yoga, is greatly delighted, that is, is delighted at this (experience) being surpassing happiness and where, in yoga seeing the self (atman) by the mind (atman) one is gratified solely by the self,293 feeling the need for nothing else and where, in yoga, one knows, that is, experiences what that intense joy294 18 which is beyond the senses and which can be understood only by an intellect thinking ou the self and remaining fixed wherein, in (that) yoga, one does not move from that state, that is, that condition (of yoga) on account of excess of joy (therein) having gained which yoga, he longs for it alone when he rests from the yoga and does not value any other gain and abiding in which yoga, even when rosting (from it), one is not disturbed even by great misery such as (18 caused by) the death of a son endowed with good qualities: let him understand that separation from (all) asso- ciation with pain-which constitutes the opposite of association with
-
-pain-to be what is denoted by the word, 'yoga'. This yoga should be practised with a mind free of despondency, with a mind elated, through the convinotion (even) at the initial stage that yoga 19 of this nature
+This yoga should be practised with a mind free of despondency, with a mind elated, through the convinotion (even) at the initial stage that yoga 19 of this nature
 
 **Notes:**  
 293. Sri Madhva explains of the mind " seeing the Lord in the body with the help  
@@ -172,11 +169,7 @@ pain-to be what is denoted by the word, 'yoga'. This yoga should be practised wi
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The mind subdued in all respects for practising Yoga, 'uparamathe', rejoices in extreme felicity; wherein through Yoga the mind (Aathman) perceives the self (Aathman), one 'delighted by the self", knows; that is, boundless happiness capable of being grasped only by the intellect meditating on self, and is beyond the 'grasp of the senses', wherein one does not move from that state being in Yoga; having gained such unexcelled happiness, he desires that alone and does not consider 'anything else as gain'; wherein with the gravest of sorrows like loss of a virtuous son, one is not moved. Let him know that detaching from all association of pain i.e. the reverse of association with pain goes by the term 'Yoga'- resolute nature, mind free from wearisomeness (despondency) and zestful exaltation
-
-krthvaa
-
-mark the practice of this Yoga (20, 21, 22, 23).e
+Let him know that detaching from all association of pain i.e. the reverse of association with pain goes by the term 'Yoga'- resolute nature, mind free from wearisomeness (despondency) and zestful exaltation krthvaa mark the practice of this Yoga (20, 21, 22, 23).e
 </details>
 </details>
 </details>

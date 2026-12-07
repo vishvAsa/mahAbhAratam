@@ -47,7 +47,7 @@ title = "29 अनन्तश्चास्मि नागानाम्"
 अप्रजार्थ-कन्दर्प-व्यवच्छेदार्थो वा प्रजन-शब्दः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२८-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -72,22 +72,14 @@ Aatic creatures are known as Yadamsi. Of them I am Varuna.
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-27 Among horses, know Me to be Uccaviravas, brought forth through (the churning of the ocean of milk for) nectar Among the great elephants, (lcnow Me to be) Arrüvata, and among men (know Me to be ) the king
-
-28 Among weapons I am the Vayra (of Indra) Among cows I am Kāmadhuk (the wash-yrelding cow ) I am Kandarpa, the progenitor, and among snakes I am Vasuki
-
-29 And among (many-headed) serpents I am Ananta Among aquatic creatures I am Varuna I am Aryama among the manes and Yama among those who restrain and control
-
-Kamadhuk 18 the divine cow (of Indra) I am the god of love who is the cause of birth Sarpas are single-headed (snakes), while nägas are many-headed (snakes) Creatures living in water are known as yādāmss' Among them, I am Varuna. I am Yama, the son of the sun-god, among those who punish
+27 Among horses, know Me to be Uccaviravas, brought forth through (the churning of the ocean of milk for) nectar Among the great elephants, (lcnow Me to be) Arrüvata, and among men (know Me to be ) the king 28 Among weapons I am the Vayra (of Indra) Among cows I am Kāmadhuk (the wash-yrelding cow ) I am Kandarpa, the progenitor, and among snakes I am Vasuki 29 And among (many-headed) serpents I am Ananta Among aquatic creatures I am Varuna I am Aryama among the manes and Yama among those who restrain and control Kamadhuk 18 the divine cow (of Indra) I am the god of love who is the cause of birth Sarpas are single-headed (snakes), while nägas are many-headed (snakes) Creatures living in water are known as yādāmss' Among them, I am Varuna.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning (10.29):** Among the snakes I am Anantha, of aquatics I am the demi-god Varuna. Of departed ancestors (manes), I am Aryamaa. Of all regulators I am Yama,
 
-Sarpaas are
-
-single-headed snakes, while the naagas are many- headed snakes - I am Anantha among naagas; yaadaamsi means water creatures; of them, I am Varuna.
+Sarpaas are single-headed snakes, while the naagas are many- headed snakes - I am Anantha among naagas; yaadaamsi means water creatures; of them, I am Varuna.
 </details>
 </details>
 
@@ -109,9 +101,10 @@ Of subdures, I am Yama, the son of the sun-god.
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-515. That is, sages who are also gods and to whom the mantras of the Vedas have boon revealed (8rt Snakcara).
+I am Yama, the son of the sun-god, among those who punish
+515.
 
-THE BEAGAVAD-GITA
+That is, sages who are also gods and to whom the mantras of the Vedas have boon revealed (8rt Snakcara). THE BEAGAVAD-GITA
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

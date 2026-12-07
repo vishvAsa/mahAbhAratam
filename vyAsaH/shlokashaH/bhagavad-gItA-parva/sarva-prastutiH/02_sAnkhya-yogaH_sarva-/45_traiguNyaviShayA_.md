@@ -91,23 +91,14 @@ So, it cannot be accepted that such Vedas would teach one means which would only
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[४६-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-\~
-
-45 The Vedas have for their subject to the three gunas 0 Arjuna, be free from the three gunas, free from the pairs of opposites, steadily fixed always in (pure) sattva, indifferent alike to fresh acquisitions and the saje- guarding of what has been acquired, and marked by self-control
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Those who cling so to sense enjoyment and material opulence are attracted by that speech (offering heavenly rewards) and are unable to develop the resolute will of a concentrated mind.
-
-The Lord responds presently to the following aspects: i) The fruits following from the rites prescribed in the Vedas which are endeavouring to save jivas are immeasurably small and these produce only new births ii) Is it proper to give up what is given in the Vedas?
 </details>
 </details>
 
@@ -150,7 +141,14 @@ The word Traigunya means the three Gunas - Sattva, Rajas and Tamas. Here the ter
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-The expression, trasgunyam' stands for the three
+45 The Vedas have for their subject to the three gunas 0 Arjuna, be free from the three gunas, free from the pairs of opposites, steadily fixed always in (pure) sattva, indifferent alike to fresh acquisitions and the saje- guarding of what has been acquired, and marked by self-control The expression, trasgunyam' stands for the three gunas-sativa, rajas and tamas (taken collectively) Heie by the word, 'traigunyam', are indicated the persons in whom sattva, rajas and tamas are prepon- derant The Vedas are concerned with these (persons) On account of their exceeding affection, the Vedas teach what is good to those in whom tamas preponderates, to those in whom rajas preponderates and to those in whom sattva preponderates Had they (te, the Vedas) not taught those (in whom tamas or rajas preponderates) the attainment of Svarga and such other fruits suitably to the gunas (preponderant in them), then, those persons, being averse to salvation, the fruit of sattva, on account of the preponderance of rajas and tamas (in them), and not knowing the means for the accomplishment of the results desired by them, would be overcome by their attachment to worldly desires, and having become involved with what should not be resorted to under the delusion of such things being worthy of acceptance, they would get lost 70 Hence the Vedas have for their subject the three gunas.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Lord responds presently to the following aspects: i) The fruits following from the rites prescribed in the Vedas which are endeavouring to save jivas are immeasurably small and these produce only new births ii) Is it proper to give up what is given in the Vedas?
+
+Those who have acquired the three Gunas Sattva, Rajas and Tamas are known with respective epithets.
 </details>
 </details>
 
@@ -219,20 +217,9 @@ And, Vedas are teaching what is good for all the different types of adhikaris.
 
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-gunas-sativa, rajas and tamas (taken collectively) Heie by the word, 'traigunyam', are indicated the persons in whom sattva, rajas and tamas are prepon- derant The Vedas are concerned with these (persons) On account of their exceeding affection, the Vedas teach what is good to those in whom tamas preponderates, to those in whom rajas preponderates and to those in whom sattva preponderates Had they (te, the Vedas) not taught those (in whom tamas or rajas preponderates) the attainment of Svarga and such other fruits suitably to the gunas (preponderant in them), then, those persons, being averse to salvation, the fruit of sattva, on account of the preponderance of rajas and tamas (in them), and not knowing the means for the accomplishment of the results desired by them, would be overcome by their attachment to worldly desires, and having become involved with what should not be resorted to under the delusion of such things being worthy of acceptance, they would get lost 70 Hence the Vedas have for their subject the three
-
-gunas.
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Those who have acquired the three Gunas Sattva, Rajas and Tamas are known with respective epithets.
-
-Because of their great love for such persons, the Vedas propound what is good to those
-
-having preponderance of any one Guna.
+Because of their great love for such persons, the Vedas propound what is good to those having preponderance of any one Guna.
 
 Since there will be persons with respective Gunas interested in liberation, being concerned about them, the Vedas teach the path for attaining the results desired.
 </details>
@@ -289,11 +276,6 @@ So can there be a विधि like this – सत्वं वर्धय. �
 
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-But do you become free from the three gunas Now you have the sattva preponderant in you that alone do you develop The meaning 18 "Do not become subjected to the preponderance of the three gunas in their state of intermixture. do not foster such preponderance
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Vedas say - Try to be free from an admixture of three Gunas but acquire sattva Guna in abundance - increase that alone (nithyasatthvastthaha).
@@ -333,11 +315,6 @@ Now the अधिकारिभेद is being made clear with a निदर�
 
 सर्वतः संप्लुतोदके उदपाने – उदपान means कूप, तटाक etc. – well or pond etc. पिपासोः यावान् अर्थः यावद् एव प्रयोजनं पानीयम् तावद् एव तेन उपादीयते न सर्वम्; - One who is thirsty will drink as much water is needed to remove the thirst and not all the water in the pond.
 
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-(Be) free from the pairs of opposites-rid, that is, of all the charac- teristics pertaining to worldly life (samsara) (be) steadily fixed always IN sativa that 18, become established in sattva, developed in a state of purity and freed from the mixture of the (other) two gunas If it he asked how (this is to be done), be indifferent alike to fresh acquisitions and the safeguarding of what have been acquired That is, give up the acquisition of objects which are external to the means for the real- sation of the self in its true nature and the safeguarding of such objects already acquired And then be marked by self-control that is, become an ardent seeker after the essential nature of the self Yoga 18 the acquisition of what is not obtamed, and Khsema the safeguarding of what has already been acquired.
 </details>
 </details>
 
@@ -386,21 +363,14 @@ The dharmas of one varna, one ashrama is not upadeya for another varna or ashram
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-In regard to you conducting yourself in this manner, the prepon- derating influence of rajas and tamas will be destroyed, and sativa will
-
-increase
-
-**Notes:**  
-72 Sri Sankara understands the term, Brahmana to mean an ascetio, while Sri Madhva takes it to mean one who has direct vision of the Brahman. Both take the stanza to mean that the fruits of ritu ls are included in those of knowledge
+But do you become free from the three gunas Now you have the sattva preponderant in you that alone do you develop The meaning 18 "Do not become subjected to the preponderance of the three gunas in their state of intermixture. do not foster such preponderance (Be) free from the pairs of opposites-rid, that is, of all the charac- teristics pertaining to worldly life (samsara) (be) steadily fixed always IN sativa that 18, become established in sattva, developed in a state of purity and freed from the mixture of the (other) two gunas If it he asked how (this is to be done), be indifferent alike to fresh acquisitions and the safeguarding of what have been acquired That is, give up the acquisition of objects which are external to the means for the real- sation of the self in its true nature and the safeguarding of such objects already acquired And then be marked by self-control that is, become an ardent seeker after the essential nature of the self Yoga 18 the acquisition of what is not obtamed, and Khsema the safeguarding of what has already been acquired.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The way to become 'nitthya satthvasttha' is by giving up 'Yogakshema': Yoga means acquiring what one does not have and 'kshema' is preserving what you already possess.
 
-This presupposes abiding in pure 'satthva'; do not acquire things not required for self-realisation and give up what you already have (which is not directed towards this).
-
-'Abandoning these is a must for an aspirant after the nature of self'.
+This presupposes abiding in pure 'satthva'; do not acquire things not required for self-realisation and give up what you already have (which is not directed towards this). 'Abandoning these is a must for an aspirant after the nature of self'.
 </details>
 </details>
 
@@ -421,6 +391,14 @@ If you conduct yourself in this way, the preponderance of Rajas and Tamas will b
 न साक्षाद् गुणान् विषयीकृत्य तव किञ्चित् कर्तव्यं,  
 तेषां तु निर्योगक्षेमत्वात्मवत्त्वाभ्याम् असात्त्विकाहारादि-त्याग-हेतुभ्यां  
 स्वयम् एव यथार्हं नाशोन्मेषौ स्याताम् इति भावः।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In regard to you conducting yourself in this manner, the prepon- derating influence of rajas and tamas will be destroyed, and sativa will increase
+
+**Notes:**  
+72 Sri Sankara understands the term, Brahmana to mean an ascetio, while Sri Madhva takes it to mean one who has direct vision of the Brahman. Both take the stanza to mean that the fruits of ritu ls are included in those of knowledge
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

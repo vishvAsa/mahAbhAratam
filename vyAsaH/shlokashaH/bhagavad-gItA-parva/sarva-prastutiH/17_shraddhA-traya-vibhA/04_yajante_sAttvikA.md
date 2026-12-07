@@ -61,13 +61,11 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆय अर्थवु-तदेव निवृणोति अदन्ने ऎंदरॆ कर वासनारुचि इवुगळिंद मनस्सु सात्विकवागिद्दरॆ, श्रद्धॆयू सात्विकवागुत्तदॆ, इल्लदॆ मनस्सु राजस तामसवागिद्दरॆ, श्रद्धॆयू राजस तामसवॆंब अभिप्राय वन्नु, निवृणोति-हेळुत्तारॆ. श्रद्धॆय ऎंथाद्दो ऎंथाद्दो अदक्कनुगुणवागि फलवु, आदुदरिंद श्रद्धॆय विषयवागि इन्नु विवरवागि हेळुत्तारॆंब भाववु. अवरुगळ आराध्य देवतॆगळन्नु परिशीलिसिदरॆ अवरू मत्तु अवर श्रद्धॆय यू सात्विक राजस तामसवॆंबुदन्नु गॊत्तु माडबहुदॆंदु हेळुत्तारॆ.
+भाष्यावतारिकॆय अर्थवु-तदेव निवृणोति अदन्ने ऎन्दरॆ कर वासनारुचि इवुगळिन्द मनस्सु सात्विकवागिद्दरॆ, श्रद्धॆयू सात्विकवागुत्तदॆ, इल्लदॆ मनस्सु राजस तामसवागिद्दरॆ, श्रद्धॆयू राजस तामसवॆम्ब अभिप्राय वन्नु, निवृणोति-हेळुत्तारॆ. श्रद्धॆय ऎन्थाद्दो ऎन्थाद्दो अदक्कनुगुणवागि फलवु, आदुदरिन्द श्रद्धॆय विषयवागि इन्नु विवरवागि हेळुत्तारॆम्ब भाववु. अवरुगळ आराध्य देवतॆगळन्नु परिशीलिसिदरॆ अवरू मत्तु अवर श्रद्धॆय यू सात्विक राजस तामसवॆम्बुदन्नु गॊत्तु माडबहुदॆन्दु हेळुत्तारॆ.
 
-मूलकॆ अर्थवु-सात्वि काजना-सत्व प्राचु‌विरुव जनरु, देर्वा-देवतॆगळन्नू, यजनेयज्ञयागादिगळ मूलक सात्विक श्रद्धॆ यॊंदिगॆ आराधिसुत्तारॆ. राज साः जना-रजोगुण प्राचुरविरुववरु, यक्ष राक्षसरन्नु, यजनेयज्ञयागादिगळ मूलक राजस श्रद्दॆयॊंदिगॆ आराधिसुत्तारॆ. अन्य-इतरराद, तामसाजनाः, प्रेर्ता भूतगर्णा-प्रेत भूत गुणगळन्नु, तामस श्रद्दॆयिंद कूडिदवरागि आराधिसुवरु. हीगॆ अवरु गळ आराध्य देवतॆगळिंदलू अवरुगळ अनुष्ठान प्रक्रियॆयिंदलू अवरुगळू मत्तु अवरुगळ श्रद्धॆयू सात्विकवे, राजसवे तामसवे ऎंबुदन्नु तिळिय बहुदु ऎंब भाववु. इल्लि प्रेताराधनॆयु तामसवॆंदु हेळिरुवदु, प्रेत
-
-गणवन्नु कुरितु हेळिदुदु; इदरिंद प्रपन्ननादवनु मृतनाद तंदॆगॆ माडुव प्रेत संस्कार कैरगळॆल्ला तामसवागि निंद्यवॆंदु भाविसतक्कद्दल्लवु. इदू कूड प्रपन्ननिगू आज्ञांकरवागि अवश्यकत्रव्यवादुदरिंद भगवन्नु खोल्लासक्कागिये माडुवनादुदरिंद सात्विकवे विना तामसवल्लवु. हागॆये सात्विकजनरू देवतॆगळन्नु यज्ञयागादिगळ मूलक आराधिस वदू सह भगवत्नि णनक्कागि माडुवदरिंद ऒंदु वेळॆ प्रसन्न नू माडिदुदादरॆ बंधकवागुवदिल्लवु. आज्ञांकरवॆंदे भाविसि सत्येश्वरनु प्रीतनागुवनु. ई अभिप्रायवु करयोगवन्नु कुरितु हेळुव संदर्भ दल्ले विदितवु.
+मूलकॆ अर्थवु-सात्वि काजना-सत्व प्राचु‌विरुव जनरु, देर्वा-देवतॆगळन्नू, यजनेयज्ञयागादिगळ मूलक सात्विक श्रद्धॆ यॊन्दिगॆ आराधिसुत्तारॆ. राज साः जना-रजोगुण प्राचुरविरुववरु, यक्ष राक्षसरन्नु, यजनेयज्ञयागादिगळ मूलक राजस श्रद्दॆयॊन्दिगॆ आराधिसुत्तारॆ. अन्य-इतरराद, तामसाजनाः, प्रेर्ता भूतगर्णा-प्रेत भूत गुणगळन्नु, तामस श्रद्दॆयिन्द कूडिदवरागि आराधिसुवरु. हीगॆ अवरु गळ आराध्य देवतॆगळिन्दलू अवरुगळ अनुष्ठान प्रक्रियॆयिन्दलू अवरुगळू मत्तु अवरुगळ श्रद्धॆयू सात्विकवे, राजसवे तामसवे ऎम्बुदन्नु तिळिय बहुदु ऎम्ब भाववु. इल्लि प्रेताराधनॆयु तामसवॆन्दु हेळिरुवदु, प्रेत गणवन्नु कुरितु हेळिदुदु; इदरिन्द प्रपन्ननादवनु मृतनाद तन्दॆगॆ माडुव प्रेत संस्कार कैरगळॆल्ला तामसवागि निन्द्यवॆन्दु भाविसतक्कद्दल्लवु. इदू कूड प्रपन्ननिगू आज्ञाङ्करवागि अवश्यकत्रव्यवादुदरिन्द भगवन्नु खोल्लासक्कागिये माडुवनादुदरिन्द सात्विकवे विना तामसवल्लवु. हागॆये सात्विकजनरू देवतॆगळन्नु यज्ञयागादिगळ मूलक आराधिस वदू सह भगवत्नि णनक्कागि माडुवदरिन्द ऒन्दु वेळॆ प्रसन्न नू माडिदुदादरॆ बन्धकवागुवदिल्लवु. आज्ञाङ्करवॆन्दे भाविसि सत्येश्वरनु प्रीतनागुवनु. ई अभिप्रायवु करयोगवन्नु कुरितु हेळुव सन्दर्भ दल्ले विदितवु.
 </details>
 </details>
 
@@ -93,21 +91,9 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु-श्रद्दॆयु करवासना रुचिगळिगनुसारवागि त्रिविधवॆंदु *२* मत्तु ३ नॆय श्लोकगळल्लि हेळि, अंतह श्रद्धॆगळिंद प्रवृत्ति भेदगळन्नू फलगळन्नू, प्रकटिसुत्तारॆ. तदनुगुणवागिये फलगळू ऎंदू तिळिसुत्तारॆ. सात्विका ऎंबदक्कॆ व्याख्यानवागि सत्वगुण प्रचुराः-सत्वगुणद प्राचुर वुळ्ळवरॆंदु हेळल्पट्टितु, एकॆंदरॆ देहवु त्रिगुणात्मकवादुदिंद सात्विकरु ऎंदरॆ सत्व प्राचरवुळ्ळवरॆंदु अर्थमाडल्पट्टितु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-4. Those who are characterised by the sattva guna worship the gods Those who are characterised by the rajo-guna worship the Yasas and the Räkfasas And other men who are characterised by the lamo-guna worship the dead and the hosts of spirits
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** chanye
-
-Those rich in saathvic quality worship gods with saathvic faith.
+भाष्यार्थवु-श्रद्दॆयु करवासना रुचिगळिगनुसारवागि त्रिविधवॆन्दु *२* मत्तु ३ नॆय श्लोकगळल्लि हेळि, अन्तह श्रद्धॆगळिन्द प्रवृत्ति भेदगळन्नू फलगळन्नू, प्रकटिसुत्तारॆ. तदनुगुणवागिये फलगळू ऎन्दू तिळिसुत्तारॆ. सात्विका ऎम्बदक्कॆ व्याख्यानवागि सत्वगुण प्रचुराः-सत्वगुणद प्राचुर वुळ्ळवरॆन्दु हेळल्पट्टितु, एकॆन्दरॆ देहवु त्रिगुणात्मकवादुदिन्द सात्विकरु ऎन्दरॆ सत्व प्राचरवुळ्ळवरॆन्दु अर्थमाडल्पट्टितु.
 </details>
 </details>
 
@@ -137,19 +123,9 @@ Slokas 17.5, 17.6
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अधिकारियन्नु सात्विक अथवा राजस अथवा तामसनॆंदु हेळुवदु आया गुणाधिक्यदिंद, सात्विकप्रचुरादि प्रयोगगळॆंदु भाविसतक्कद्दु. सात्विक्या श्रद्धया युक्ता-सात्विकश्रद्धॆयिंद कूडिदवरागि, देर्वायजने देवतॆगळन्नु यज्ञ यागादिगळिंद आराधिसुवरु, इदर - तात्पर वेनॆंबुदन्नु तिळिसुत्तारॆ दुःखासंभिन्नोष्ट सुखहेतुभूत देवगण विषया श्रद्धा-दुःख मिश्रवल्लद उत्कृष्टवाद सुखक्कॆ कारणवाद देवगणवन्नु आराधिसुव रूप वाद श्रद्धॆयु, सात्वकीत्यं-सात्विकवाददॆंदु हेळल्पट्टितु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Those who are full of the sattva guna and are associated with the faith characterised by the sattva guna, worship the gods (without desire for fruits and with the conviction that the Lord is the Internal Controller of the gods) What is said is that the faith in the worship of the gods. which is productive of pre-eminent joy unmixed with pain, is what is derived from the sattva-guna Those characterised by the rajo- guna worship the Yaksas and the Rakṣasus And other mon charac terised by the tamo-guna worship the dead and the hosts of spirits The meaning is that the faith derived from the rajo-guna gives rise only to slight happiness mingled with pain, while the faith derived from tamas is productive of very slight happiness and is almo-t pain 17
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Faith in such sacrifice which gives rise to supreme joy 'unmixed with sorrow' is of saathvic nature.
+अधिकारियन्नु सात्विक अथवा राजस अथवा तामसनॆन्दु हेळुवदु आया गुणाधिक्यदिन्द, सात्विकप्रचुरादि प्रयोगगळॆन्दु भाविसतक्कद्दु. सात्विक्या श्रद्धया युक्ता-सात्विकश्रद्धॆयिन्द कूडिदवरागि, देर्वायजने देवतॆगळन्नु यज्ञ यागादिगळिन्द आराधिसुवरु, इदर - तात्पर वेनॆम्बुदन्नु तिळिसुत्तारॆ दुःखासम्भिन्नोष्ट सुखहेतुभूत देवगण विषया श्रद्धा-दुःख मिश्रवल्लद उत्कृष्टवाद सुखक्कॆ कारणवाद देवगणवन्नु आराधिसुव रूप वाद श्रद्धॆयु, सात्वकीत्यं-सात्विकवाददॆन्दु हेळल्पट्टितु.
 </details>
 </details>
 
@@ -176,6 +152,23 @@ The Rajasika types worship Yaksas and Raksasas. And the others, i.e., the Tamasi
 अन्ये तु तामसाः जनाः प्रेतान् भूतगणान् यजन्ते – While others who are of tamasic nature perform sacrifices worshipping pretas (the departed spirit we can say or the body in which a departed ed soul is invested) and hosts of bhutas (ghosts) (ghosts) (ghosts).
 
 </details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+सात्विक श्रद्धॆ यिन्दुण्टागुव फलवु, देवगणाराधनॆयिन्द दुःख मिश्रवल्लद सुखानु भवक्कॆ हेतुवागुत्तदॆन्दु हेळल्पट्टितु, हागॆये राजसाकि-रजोगुण प्राचारवुळ्ळवरु रजोगुणयुक्तवाद श्रद्धॆयिन्द कूडिदवरागि, यक्ष रक्षांसिय जनेयक्ष राक्षसरन्नु आराधिसुवरु; अन्वेतु- इन्नु कॆलवरा दरॆ, तु शब्दवु ऎल्लरिगिन्तलू निकृष्ट श्रद्दा युक्तरागि निकृष्ण फलवन्नु वरॆन्दु हिन्दिनवरन्नु व्यावरिसि हेळुत्तदॆ, तावु साजनाः-तमोगुण प्राचुरवुळ्ळ जनरु, प्रर्ता भूतगर्णा-प्रेतरन्नू भूतगणवन आराधिसुवरु; हीगॆ आराधिसुव राजस तामस श्रद्धायुक्तरिगॆ फलवेनॆम्बु दन्नु मुन्दिन वाक्यदिन्द तिळिसुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Those who are characterised by the sattva guna worship the gods Those who are characterised by the rajo-guna worship the Yasas and the Räkfasas And other men who are characterised by the lamo-guna worship the dead and the hosts of spirits Those who are full of the sattva guna and are associated with the faith characterised by the sattva guna, worship the gods (without desire for fruits and with the conviction that the Lord is the Internal Controller of the gods) What is said is that the faith in the worship of the gods. which is productive of pre-eminent joy unmixed with pain, is what is derived from the sattva-guna Those characterised by the rajo- guna worship the Yaksas and the Rakṣasus And other mon charac terised by the tamo-guna worship the dead and the hosts of spirits The meaning is that the faith derived from the rajo-guna gives rise only to slight happiness mingled with pain, while the faith derived from tamas is productive of very slight happiness and is almo-t pain 17 Thus, there is distinction among the results, as arising from the gunas, only in the case of sacrifices and other rites which are prescribed in the fastras and performed with faith There is not even the slightest jot of happiness in penances,818 sacrifices and such other works which are not prescribed in the sastras, as being opposed to My command-ments On the other hand, there can only be disaster from them Making clear this, felt in His heart, He (Sri Krṣṇa) says
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Men of saathvika disposition worship gods; the Rajas type worship yakshaas and Raakshaas. And others of Tamas type, worship the spirits of the dead and hosts of ghosts (bhoothas).
+
+Those rich in saathvic quality worship gods with saathvic faith.
+</details>
 </details>
 
 दुःख-सम्भिन्नाल्प-सुख-जननी राजसी श्रद्धा;  
@@ -200,16 +193,14 @@ xed with sorrow.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-सात्विक श्रद्धॆ यिंदुंटागुव फलवु, देवगणाराधनॆयिंद दुःख मिश्रवल्लद सुखानु भवक्कॆ हेतुवागुत्तदॆंदु हेळल्पट्टितु, हागॆये राजसाकि-रजोगुण प्राचारवुळ्ळवरु रजोगुणयुक्तवाद श्रद्धॆयिंद कूडिदवरागि, यक्ष रक्षांसिय जनेयक्ष राक्षसरन्नु आराधिसुवरु ; अन्वेतु- इन्नु कॆलवरा दरॆ, तु शब्दवु ऎल्लरिगिंतलू निकृष्ट श्रद्दा युक्तरागि निकृष्ण फलवन्नु वरॆंदु हिंदिनवरन्नु व्यावरिसि हेळुत्तदॆ, तावु साजनाः-तमोगुण प्राचुरवुळ्ळ जनरु, प्रर्ता भूतगर्णा-प्रेतरन्नू भूतगणवन आराधिसुवरु ; हीगॆ आराधिसुव राजस तामस श्रद्धायुक्तरिगॆ फलवेनॆंबु दन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. दुःखासंभिन्ना सुख जननी राजसी
-
-श्रद्धा-दुःखमिश्रवागि अल्पसुखवन्नुंटुमाडुवदु राजसश्रद्धॆयु ; दुःख ; प्रायात्यल्प सुख जननी-दुःखरूपवे आगि अत्यल्प सुखवन्नुंटुमाडुवदु तामसश्रद्धॆयु, राजस श्रद्धॆयिंद दुःखदिंद सेरिद स्वल्प सुखवादरू उंटु ; तामस शद्दॆयिंदलादरो सुखवु अत्यल्पवागि सुखवॆंदु हेळिसिकॊळ्ळले अर्हतॆ यिल्लव, एकॆंदरॆ अदू दुःखप्रायवे ऎंब भावव हीगॆ सात्विक राजस तामस श्रद बेधदिंद आराध्य गणगळे बेरॆयागि फलगळू बेरॆ बेरॆ ऎंदु हेळल्पट्टितु.
+दुःखासम्भिन्ना सुख जननी राजसी हॊन्दु श्रद्धा-दुःखमिश्रवागि अल्पसुखवन्नुण्टुमाडुवदु राजसश्रद्धॆयु; दुःख; प्रायात्यल्प सुख जननी-दुःखरूपवे आगि अत्यल्प सुखवन्नुण्टुमाडुवदु तामसश्रद्धॆयु, राजस श्रद्धॆयिन्द दुःखदिन्द सेरिद स्वल्प सुखवादरू उण्टु; तामस शद्दॆयिन्दलादरो सुखवु अत्यल्पवागि सुखवॆन्दु हेळिसिकॊळ्ळले अर्हतॆ यिल्लव, एकॆन्दरॆ अदू दुःखप्रायवे ऎम्ब भावव हीगॆ सात्विक राजस तामस श्रद बेधदिन्द आराध्य गणगळे बेरॆयागि फलगळू बेरॆ बेरॆ ऎन्दु हेळल्पट्टितु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The Raajasika ones worship Yakshas Raakshasaas and the Taamasika ones the dead ancestors and groups of Bhoothas - the faith arising out of Rajas brings in limited joy coupled with pain and that of Tamas 'extremely limited joy' almost edging on pain (4).
+Faith in such sacrifice which gives rise to supreme joy 'unmixed with sorrow' is of saathvic nature.
 </details>
 </details>
 
@@ -224,23 +215,22 @@ The Raajasika ones worship Yakshas Raakshasaas and the Taamasika ones the dead a
 Therefore, there is difference in fruits according to the Gunas regarding sacrifices etc., which are enjoined in the Sastras and associated with faith. However, no happiness whatsoever will result from penances, sacrifices etc., not enjoined in the Sastras and therefore antagonistic to My ;ndment. On the contrary, calamity results from them. Sri Krsna proceeds to explain this more fully.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-श्लोकदल्लि आराध्य गणगळु मात्रवे हेळल्पट्टिरुवाग फलभेद हेळिदुदु हेगॆ ? ऎंदरॆ आराध्य गणगळु तमगॆ स्वामियिंदुंटाद शक्तिगॆ अनुगुणवागि फलवन्नु कॊडलु शक्तियुळ्ळवरॆंबुदु स्वतः सिद्दवादुदरिंद, देवगणगळू, यक्षराक्षसरू, प्रेतभूतगळू, सात्विक राजस तामस फलगळन्ने कॊडुवरॆंबुदु व्यक्तवु ॥ ४ ॥
+श्लोकदल्लि आराध्य गणगळु मात्रवे हेळल्पट्टिरुवाग फलभेद हेळिदुदु हेगॆ? ऎन्दरॆ आराध्य गणगळु तमगॆ स्वामियिन्दुण्टाद शक्तिगॆ अनुगुणवागि फलवन्नु कॊडलु शक्तियुळ्ळवरॆम्बुदु स्वतः सिद्दवादुदरिन्द, देवगणगळू, यक्षराक्षसरू, प्रेतभूतगळू, सात्विक राजस तामस फलगळन्ने कॊडुवरॆम्बुदु व्यक्तवु॥ ४॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Thus, there is distinction among the results, as arising from the gunas, only in the case of sacrifices and other rites which are prescribed in the fastras and performed with faith There is not even the slightest jot of happiness in penances,818 sacrifices and such other works which are not prescribed in the sastras, as being opposed to My command-
-
-ments
-
-On the other hand, there can only be disaster from them Making clear this, felt in His heart, He (Sri Krṣṇa) says
 
 **Notes:**  
 816 The bhula-ganas, according to Sri Sankara, are the seven mothors' and others according to TC, the rotinuo of Rudra  
 817. The results of worship consist of intimate union with or residence in the worlds of the objects of worship (T. C.)  
 818. Another reading, dänatapoyogaprabhrtig, requires the addition of 'gifts' before' penances'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The Raajasika ones worship Yakshas Raakshasaas and the Taamasika ones the dead ancestors and groups of Bhoothas - the faith arising out of Rajas brings in limited joy coupled with pain and that of Tamas 'extremely limited joy' almost edging on pain (4).
 </details>
 </details>
 </details>

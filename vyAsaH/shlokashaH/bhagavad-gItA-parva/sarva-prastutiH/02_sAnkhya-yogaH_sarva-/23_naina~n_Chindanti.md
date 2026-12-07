@@ -70,25 +70,21 @@ The first sloka is not commented upon separately as the aspects of Atman being u
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- एनं – ई आत्मनन्नु, शस्त्रगळु, न भिन्नंति - कत्तरिस लारवु, पावकः - अग्नियु, एनं - ई आत्मनन्नु, न दहति - सुडलारदु, आपः - उदकवु, एनं - ई आत्मनन्नु, न केदय - तोयिसलारदु, मारुत वायुवु, न शोषयति - शोषिसुवदिल्लवु. आदुदरिंद, अयं - ई आत्मनु, अच्छेद्यनु - कत्तरिसलु साध्यविल्लदवनु, अवाह्यः - सुडलू साद्यविल्लदवनु, अक्षेद्यः - तॊयिसलु साध्यविल्लदवनु, अशोग्य एवच - शोषिसल्पडलू साध्य नल्लवु, अथवा नैनं छिन्नंति शस्त्राणि - याव शस्त्रगळू ई आत्मनन्नु छेदिस लारवु, एकॆंदरॆ, अच्छेद्ययं - याव छेदनक्कॆ साधनभूतवाद आयुधवु ऒळहॊक्कु छेदिसलु साध्यविल्लदवनु ऎंबर्थवागलि आगबहुदु. हागॆये मिक्कवुगळिगॆ अन्वयिसबहुदु. आत्मा तुंबा सूक्ष्मवागि, अणुरूपनागिरुवद रिंद छेदनादिगळिगॆ साध्यविल्लदवनॆंब भाववु. हीगॆ याव विधदिंदलू नाश रहितनादुदरिंद अयं - ई आत्मनु नित्यनु. अदन्ने विवरिसि हेळुत्तारॆ. सत्व गतः - सर्ववन्नू प्रवेशिसुव स्वभाववुळ्ळवनु, इतररु माडिरुव हागॆ विभुवॆं बर्थवल्लवु. विभुवॆंदर्थ हेळिदरॆ जीवनु अणु ऎंदु हेळुव श्रुतिगळिगॆल्ला विरोध उंटागुत्तदॆ. सत्वगतवॆंदिरुवुदरिंद कॆलवरु परमात्मनन्नु कुरितु हेळल्पट्टितॆंदू हेळुवरु, प्रकरणवु जीवात्मनन्नु कुरितवादुदरिंद आतनु ऎल्ला अचित्र दार्थवन्नू प्रवेशिसुव स्वभाववुळ्ळवनॆंबर्थवु. नाना विधवाद देहगळुळ्ळवनॆंबर्थवु, अथवा सत्वगतत्व इन्नॊंदु विधवागियू उपपन्नवाग बहुदु, हेगॆंदरॆ, ईतन धरभूत ज्ञानवु ई देहसंबंधविरुवाग विभुवागि इल्ल दिद्दरू, कॊनॆगॆ प्रकृतिविमुक्ततॆयल्लि विभुवागि ऎल्लवन्नू प्रकाशपडिसुव शक्तियुळ्ळ दादुदरिंद सत्वज्ञतॆयिंद सत्वगतत्ववु. आदरॆ ई अर्थवु आत्मनित्यत्वक्कॆ साधक वागुवदिल्लवु. ई आत्मनु ऎल्लवन्नू प्रवेशिसुव शक्तियुळ्ळवनु; आदरॆ ईतनन्नु प्रवेशिसि नाशगॊळिसुवनक्कॆ यावुदक्कू योग्यतॆ इल्लवॆंबुदन्नु ई सर्वगत शब्दवु सूचिसुत्तदॆ. इदरिंद जीवात्मनु विभुवु ऎंब नैयायिकन सिद्धानवु सरियल्लवॆंदु हेळल्पट्टितु. हागॆ निळुवागिद्द पक्षदल्लि इतरर सुख दुःखगळ अनु भववु ननगॆ उंटागबेकागित्तु. श्रीमच्छंकराचारैरवरु आत्मा नित्यनादुद रिंद सत्वगतनॆंदू, सत्वगतनादुदरिंद स्वाणवॆंदू, स्थाणवादुदरिंद अचल नॆंदू, अचलनादुदरिंद सनातननॆंदू हेतु हेतुमद्भावगळन्नु हेळिरुत्तारॆ. नित्यत्ववु सत्वगतत्वक्कॆ हेगॆ हेतुवॊ तिळियलिल्लवु. नित्यसूरिगळु नित्यरु, अवरिगॆ सगतत्ववु हेगॆ ? श्रुतियल्लि विरजॆयु नित्यवॆंदु हेळिरुत्तदॆ. अदक्कॆ हेगॆ
-
-सत्वगतत्ववु कूडुत्तदॆ? कौषीतकी श्रुतियल्लि दिव्यवैकुंठादिगळु वर्णिसल्पट्टिवॆ ; इवुगळिगॆ सत्वगतत्ववु हेगॆ ? स्थाणु स्थिरस्वभाववुळ्ळवनु ऎंदरॆ नाशक्कॆ अयोग्यनॆंदागलि अथवा नाशक पदार्थक्कॆ अविषयनॆंदागलि अर्थवु, अचलः - अल्लाडिसलु साध्यविल्लदवनु, सनातनः - पूर्वदिंदलू इरुववनु, अनादियु
+मूलक्कॆ अर्थवु:- एनं – ई आत्मनन्नु, शस्त्रगळु, न भिन्नन्ति - कत्तरिस लारवु, पावकः - अग्नियु, एनं - ई आत्मनन्नु, न दहति - सुडलारदु, आपः - उदकवु, एनं - ई आत्मनन्नु, न केदय - तोयिसलारदु, मारुत वायुवु, न शोषयति - शोषिसुवदिल्लवु. आदुदरिन्द, अयं - ई आत्मनु, अच्छेद्यनु - कत्तरिसलु साध्यविल्लदवनु, अवाह्यः - सुडलू साद्यविल्लदवनु, अक्षेद्यः - तॊयिसलु साध्यविल्लदवनु, अशोग्य एवच - शोषिसल्पडलू साध्य नल्लवु, नैनं छिन्दन्ति शस्त्राणि - याव शस्त्रगळू ई आत्मनन्नु छेदिस लारवु, एकॆन्दरॆ, अच्छेद्ययं - याव छेदनक्कॆ साधनभूतवाद आयुधवु ऒळहॊक्कु छेदिसलु साध्यविल्लदवनु ऎम्बर्थवागलि आगबहुदु. हागॆये मिक्कवुगळिगॆ अन्वयिसबहुदु. आत्मा तुम्बा सूक्ष्मवागि, अणुरूपनागिरुवद रिन्द छेदनादिगळिगॆ साध्यविल्लदवनॆम्ब भाववु. हीगॆ याव विधदिन्दलू नाश रहितनादुदरिन्द अयं - ई आत्मनु नित्यनु. अदन्ने विवरिसि हेळुत्तारॆ. सत्व गतः - सर्ववन्नू प्रवेशिसुव स्वभाववुळ्ळवनु, इतररु माडिरुव हागॆ विभुवॆं बर्थवल्लवु. विभुवॆन्दर्थ हेळिदरॆ जीवनु अणु ऎन्दु हेळुव श्रुतिगळिगॆल्ला विरोध उण्टागुत्तदॆ. सत्वगतवॆन्दिरुवुदरिन्द कॆलवरु परमात्मनन्नु कुरितु हेळल्पट्टितॆन्दू हेळुवरु, प्रकरणवु जीवात्मनन्नु कुरितवादुदरिन्द आतनु ऎल्ला अचित्र दार्थवन्नू प्रवेशिसुव स्वभाववुळ्ळवनॆम्बर्थवु. नाना विधवाद देहगळुळ्ळवनॆम्बर्थवु, अथवा सत्वगतत्व इन्नॊन्दु विधवागियू उपपन्नवाग बहुदु, हेगॆन्दरॆ, ईतन धरभूत ज्ञानवु ई देहसम्बन्धविरुवाग विभुवागि इल्ल दिद्दरू, कॊनॆगॆ प्रकृतिविमुक्ततॆयल्लि विभुवागि ऎल्लवन्नू प्रकाशपडिसुव शक्तियुळ्ळ दादुदरिन्द सत्वज्ञतॆयिन्द सत्वगतत्ववु. आदरॆ ई अर्थवु आत्मनित्यत्वक्कॆ साधक वागुवदिल्लवु. ई आत्मनु ऎल्लवन्नू प्रवेशिसुव शक्तियुळ्ळवनु; आदरॆ ईतनन्नु प्रवेशिसि नाशगॊळिसुवनक्कॆ यावुदक्कू योग्यतॆ इल्लवॆम्बुदन्नु ई सर्वगत शब्दवु सूचिसुत्तदॆ. इदरिन्द जीवात्मनु विभुवु ऎम्ब नैयायिकन सिद्धानवु सरियल्लवॆन्दु हेळल्पट्टितु. हागॆ निळुवागिद्द पक्षदल्लि इतरर सुख दुःखगळ अनु भववु ननगॆ उण्टागबेकागित्तु. श्रीमच्छङ्कराचारैरवरु आत्मा नित्यनादुद रिन्द सत्वगतनॆन्दू, सत्वगतनादुदरिन्द स्वाणवॆन्दू, स्थाणवादुदरिन्द अचल नॆन्दू, अचलनादुदरिन्द सनातननॆन्दू हेतु हेतुमद्भावगळन्नु हेळिरुत्तारॆ. नित्यत्ववु सत्वगतत्वक्कॆ हेगॆ हेतुवॊ तिळियलिल्लवु. नित्यसूरिगळु नित्यरु, अवरिगॆ सगतत्ववु हेगॆ? श्रुतियल्लि विरजॆयु नित्यवॆन्दु हेळिरुत्तदॆ. अदक्कॆ हेगॆ सत्वगतत्ववु कूडुत्तदॆ? कौषीतकी श्रुतियल्लि दिव्यवैकुण्ठादिगळु वर्णिसल्पट्टिवॆ; इवुगळिगॆ सत्वगतत्ववु हेगॆ? स्थाणु स्थिरस्वभाववुळ्ळवनु ऎन्दरॆ नाशक्कॆ अयोग्यनॆन्दागलि अथवा नाशक पदार्थक्कॆ अविषयनॆन्दागलि अर्थवु, अचलः - अल्लाडिसलु साध्यविल्लदवनु, सनातनः - पूर्वदिन्दलू इरुववनु, अनादियु
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 23 Weapons do not cut this (self). fire does not burn it and water does not wet it, nor does the wind dry (st).
 
-24 Its incapable of being cut, it is incapable of being burnt, incapable of being wetted and indeed incapable of being dried. It is eternal present everywhere, fixed, free from movement, and perennal
+24 Its incapable of being cut, it is incapable of being burnt, incapable of being wetted and indeed incapable of being dried.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning (2.23):** Weapons cannot cut It (the self) into pieces, nor can fire burn It; waters do not wet It, nor can wind dry It.
-
-Sri Krishna, the Lord, reiterates for better understanding the indestructibility of self as in 2.17 'know that alone to be imperishable by which all this is pervaded'
 </details>
 </details>
 
@@ -114,9 +110,19 @@ Weapons, fire, water and air are incapable of cleaving, burning, wetting and dry
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- शस्त्र, अग्नि, उदक वायुवुगळु क्रमवागि छेदन, दहन, तोयिसोण, शोषिसोण इवुगळन्नु, आत्मानं प्रति - आत्मनन्नु कुरितु, करुं माडलु, नशक्कुवंति - समर्थवादवल्लवु ; एकॆंदरॆ, आत्मनः सगतत्वात्- आत्मनिगॆ सत्वगतत्वविरुवदरिंद ऎंदरॆ, सर तत्त्व व्यापन स्वभावतया - समस्त अचित्रवन्नू व्यापिसुव स्वभावविरुवदरिंद, सभ्यः तत्त्वः सूक्ष्म तात् - समस्त आ तत्वगळिगिंतलू सूक्ष्मवागि अणुवागिरुवदरिंद, अस्य - ई आत्मनिगॆ, तैति - आ तत्त्वगळिंद, व्याप्तनर्हत्वात् - व्याप्तिगॆ अनर्हनादुद रिंद, अवुगळॆल्ला आत्माविन मेलॆ तम्म काव्यभागगळन्नु साधिसलारवॆंब भाववु. श्री यामुनॆयरु आत्मलक्षणवन्नु हेळुव संदर्भदल्लि,
+भाष्यार्थवु:- शस्त्र, अग्नि, उदक वायुवुगळु क्रमवागि छेदन, दहन, तोयिसोण, शोषिसोण इवुगळन्नु, आत्मानं प्रति - आत्मनन्नु कुरितु, करुं माडलु, नशक्कुवन्ति - समर्थवादवल्लवु; एकॆन्दरॆ, आत्मनः सगतत्वात्- आत्मनिगॆ सत्वगतत्वविरुवदरिन्द ऎन्दरॆ, सर्वतत्त्वव्यापकस्वभावतया - समस्त अचित्रवन्नू व्यापिसुव स्वभावविरुवदरिन्द, सर्वेभ्यस् तत्त्वेभ्यः सूक्ष्मत्वाद् - समस्त आ तत्वगळिगिन्तलू सूक्ष्मवागि अणुवागिरुवदरिन्द, अस्य - ई आत्मनिगॆ, तैति - आ तत्त्वगळिन्द, व्याप्त्यनर्हत्वाद् - व्याप्तिगॆ अनर्हनादुद रिन्द, अवुगळॆल्ला आत्माविन मेलॆ तम्म काव्यभागगळन्नु साधिसलारवॆम्ब भाववु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+It is eternal present everywhere, fixed, free from movement, and perennal Weapons, fire, water and air are not able to effect cutting, burning, wetting and drying as against the self Because, the nature of the self being to pervade all elements (te, the material constituents of the universe), it is present everywhere because of its being subtler than all the elements, it is incapable of being pervaded by them, and because also cutting, burning, wetting and drying are all operations which can be carried out (only) by that which 18 pervaded (and 18 bence subtler than the pervader) 52 Therefore, the 'self' is eternal "It is fixed, free from motion, and perennial That is, by nature it is uncl auging, unshakable and unborn (lit ancient).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Sri Krishna, the Lord, reiterates for better understanding the indestructibility of self as in 2.17 'know that alone to be imperishable by which all this is pervaded' Weapons, fire, water, wind all these are incapable of effecting cleaving (chedhana), burning (dahana), wetting (kledhana), drying (shoshana) respectively, since it is 'nature of the self to pervade all elements'.
 </details>
 </details>
 
@@ -153,25 +159,12 @@ for, the nature of the self is to pervade all elements; It is present everywhere
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-“देहेन्द्रिय मनः प्राणधि: 'नन्य साधनः । नित्यो व्यापि प्रतिक्षेत्रं आत्म भिन्नः स्वतस्सुखी ॥” (आत्मसिद्धियु) ऎंबल्लि “व्यापि” ऎंदु हेळिरुवदु इल्लि हेळिरुव “सत्वगत' प्रयोगदल्लि प्रायवु. इदक्कॆ श्री भाष्यकाररु श्री भाष्यदल्लि प्रथमसूत्रदल्लि व्याख्यान माडिरुत्तारेनॆंदरॆ : “ अनन्य साधनः, स्वप्रकाशः, व्यापी - अति सूक्ष्मतया साचेतनान8 प्रवेशन स्वभावः” “व्याप्ति ऎंदरॆ अणुरूपदल्लि अति सूक्ष्म वागिरुवदरिंद समस्तगळाद अचेतन वस्तुगळ अंतः प्रवेश माडुव स्वभाव वुळ्ळवनु” महानुभावराद ज्ञानिगळाद यामुनेयरु, “आत्माभिन्न प्रति क्षेत्रं' ऎंदु बरॆदिरुवदरिंद जीवात्मनु अविद्यागृहीत परमात्मनॆंब वादवु सरियल्लवॆंदु तोरिसिरुत्तारॆ. आ छेदनदहनादिगळन्नादरो, व्याप्य कर त्याच्च आ तत्वगळु व्यापिसि माडबेकादुदरिंद, शस्त्रदिंद छेदनक्कू, अग्नियिंद दहन क्कू, उदकदिंद तॊयिसल्पडुवदक्कू, वायुविनिंद शोषणक्कू, (इवुगळु इन्नू इतर साधनगळिंद विनाशवन्नु हॊंदिसुवदक्कू सह उपलक्षणगळु) साध्य विल्लवॆंबुदक्कॆ इल्लि मूरु हेतुगळन्नु कॊट्टिरुत्तारॆ. (१) अणुवागि सूक्ष्मवागि रुवदरिंद, (२) आ कारणदिंद सर अचितुगळन्नू व्यापिसुव शक्तियिरुवदरिंदलू, (२) याव अचिद्वस्तुगळू इदन्नु व्यापिसि नाशपडिसलारवादुदरिंद ऎंबदागि, अतः - आ कारणदिंद, आत्मानित्यः - आत्मनु नित्यनु ; अदन्ने उपपादिसुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Weapons, fire, water and air are not able to effect cutting, burning, wetting and drying as against the self Because, the nature of the self being to pervade all elements (te, the material constituents of the universe), it is present everywhere because of its being subtler than all the elements, it is incapable of being pervaded by them, and because also cutting, burning, wetting and drying are all operations which can be carried out (only) by that which 18 pervaded (and 18 bence subtler than the pervader) 52 Therefore, the 'self' is eternal "It is fixed, free from motion, and perennial That is, by nature it is uncl auging, unshakable and unborn (lit ancient).
-
-""
-
-**Notes:**  
-52 What is stated under II 18 18 recalled here The subtler alone can destroy the grosser  
-53 The immortality of the self is indicated by the self being unlike any mortal thing Though it is known through perception in the mird, it is unlik all other perceived objects This unlikeness, T points out, is dissimilar from the unlikeness which certain logical reasonors find between the seeds in the granary and the seeds sown in the field Hence, inferences put forward by Buddhists to the effect that the self is momentary bocause whatever 18 existent 18 momentary are rejected The self is eternal and unchangeable, (1) because there is nothing to contradict what has been taught so far, or (11) because there is nothing to prove that it 18 changeable, as in the case of the nature of God and unlike in the case of the pot, or (111) because nothing can be taken to be of that kind for which there is no proof, even as what is blue cannot be taken to be yellow The immodifiability of the self 19 absolute and valid at all times
+श्री यामुनॆयरु आत्मलक्षणवन्नु हेळुव सन्दर्भदल्लि, “देहेन्द्रिय मनः प्राणधि: 'नन्य साधनः। नित्यो व्यापि प्रतिक्षेत्रं आत्म भिन्नः स्वतस्सुखी॥” (आत्मसिद्धियु) ऎम्बल्लि “व्यापि” ऎन्दु हेळिरुवदु इल्लि हेळिरुव “सत्वगत' प्रयोगदल्लि प्रायवु. इदक्कॆ श्री भाष्यकाररु श्री भाष्यदल्लि प्रथमसूत्रदल्लि व्याख्यान माडिरुत्तारेनॆन्दरॆ: “ अनन्य साधनः, स्वप्रकाशः, व्यापी - अति सूक्ष्मतया साचेतनानः प्रवेशन स्वभावः” “व्याप्ति ऎन्दरॆ अणुरूपदल्लि अति सूक्ष्म वागिरुवदरिन्द समस्तगळाद अचेतन वस्तुगळ अन्तः प्रवेश माडुव स्वभाव वुळ्ळवनु” महानुभावराद ज्ञानिगळाद यामुनेयरु, “आत्माभिन्न प्रति क्षेत्रं' ऎन्दु बरॆदिरुवदरिन्द जीवात्मनु अविद्यागृहीत परमात्मनॆम्ब वादवु सरियल्लवॆन्दु तोरिसिरुत्तारॆ. आ छेदनदहनादिगळन्नादरो, व्याप्य कर त्याच्च आ तत्वगळु व्यापिसि माडबेकादुदरिन्द, शस्त्रदिन्द छेदनक्कू, अग्नियिन्द दहन क्कू, उदकदिन्द तॊयिसल्पडुवदक्कू, वायुविनिन्द शोषणक्कू, (इवुगळु इन्नू इतर साधनगळिन्द विनाशवन्नु हॊन्दिसुवदक्कू सह उपलक्षणगळु) साध्य विल्लवॆम्बुदक्कॆ इल्लि मूरु हेतुगळन्नु कॊट्टिरुत्तारॆ. (१) अणुवागि सूक्ष्मवागि रुवदरिन्द, (२) आ कारणदिन्द सर अचितुगळन्नू व्यापिसुव शक्तियिरुवदरिन्दलू, (२) याव अचिद्वस्तुगळू इदन्नु व्यापिसि नाशपडिसलारवादुदरिन्द ऎम्बदागि, अतः - आ कारणदिन्द, आत्मानित्यः - आत्मनु नित्यनु; अदन्ने उपपादिसुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Weapons, fire, water, wind all these are incapable of effecting cleaving (chedhana), burning (dahana), wetting (kledhana), drying (shoshana) respectively, since it is 'nature of the self to pervade all elements'.
 
 Being subtler than all the elements, it is omnipresent and the effects of cleaving, burning etc can take place by pervading a substance.
 </details>
@@ -208,11 +201,16 @@ Therefore the self is eternal. It is stable, immovable and primeval. The meaning
 अत्र **नित्य**-शब्देन अनन्तत्वस्य उक्तत्वात् **सनातन**-शब्दो ऽनादित्व-परतया सङ्कोचनीय इति भावः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-पुरातन ॥ २३, २४ ॥
+“स्थाणु” ऎन्दरॆ स्थिरस्वभावो - यावुदरिन्दलू नाशहॊन्ददॆ स्थिरवागिरुववनु. अचलः ऎन्दरॆ अप्रकम्प्यः - कदलिसलसाध्यनु; सनातनः ऎन्दरॆ पुरातन हिन्दिनिन्दलू इरुववनु. इल्लि नित्र शब्ददिन्दले अन्तविल्लदवनॆम्बर्थ उण्टागु वदरिन्द अनादि ऎम्ब अर्थवन्नु मात्रवे सनातन शब्दक्कॆ हेळबेकागुत्तदॆ. इल्लि कॆलवरु सनातनु ऎम्बुदु छान्दस प्रयोगवु, सनादन ऎन्दिरबेकॆन्दु हेळि महर्षि प्रयोगक्कॆ दोष कल्पिसुवदक्कॆ, अन्तह प्रबलकारणवेनू तोरि बरुवदिल्लवु.॥ २४॥
+</details>
 
-“स्थाणु” ऎंदरॆ स्थिर स्वभावः - यावुदरिंदलू नाशहॊंददॆ स्थिरवागिरुववनु. अचलः ऎंदरॆ अप्रकंप्यः - कदलिसलसाध्यनु; सनातनः ऎंदरॆ पुरातन हिंदिनिंदलू इरुववनु. इल्लि नित्र शब्ददिंदले अ॰तविल्लदवनॆंबर्थ उंटागु वदरिंद अनादि ऎंब अर्थवन्नु मात्रवे सनातन शब्दक्कॆ हेळबेकागुत्तदॆ. इल्लि कॆलवरु सनातनु ऎंबुदु छांदस प्रयोगवु, सनादन ऎंदिरबेकॆंदु हेळि महर्षि प्रयोगक्कॆ दोष कल्पिसुवदक्कॆ, अंतह प्रबलकारणवेनू तोरि बरुवदिल्लवु. ॥ २४ ॥
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+52 What is stated under II 18 18 recalled here The subtler alone can destroy the grosser  
+53 The immortality of the self is indicated by the self being unlike any mortal thing Though it is known through perception in the mird, it is unlik all other perceived objects This unlikeness, T points out, is dissimilar from the unlikeness which certain logical reasonors find between the seeds in the granary and the seeds sown in the field Hence, inferences put forward by Buddhists to the effect that the self is momentary bocause whatever 18 existent 18 momentary are rejected The self is eternal and unchangeable, (1) because there is nothing to contradict what has been taught so far, or (11) because there is nothing to prove that it 18 changeable, as in the case of the nature of God and unlike in the case of the pot, or (111) because nothing can be taken to be of that kind for which there is no proof, even as what is blue cannot be taken to be yellow The immodifiability of the self 19 absolute and valid at all times
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

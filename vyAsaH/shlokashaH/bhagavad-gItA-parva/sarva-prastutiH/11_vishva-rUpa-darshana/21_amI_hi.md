@@ -106,33 +106,16 @@ told later about entering HIS mouth. Here another point Swamy Deshika points out
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- मुंदिन ऎरडु श्लोकगळिंदलू इन्नू तानु एनन्नु नोडुत्तेनॆंबुदन्नु पुनः अर्जुननु अरिकॆ माडिकॊळ्ळुत्तानॆ इल्लि नोडुत्तिद्दवर अवस्थॆ हेगॆ इत्तु ऎंदु हेळुव प्रकरणवागि तोरुत्तदॆ. हीगॆ भाविसिदरॆ, ई नोडुत्तिद्दवरु विश्व रूपदल्लि अंतर्गतरल्लवॆंदु हेळिदंतागुत्तदॆ. द्रोणंच भीष्मंच मत्तु दुर्योधनादिगळॆल्ल विश्वरूपदल्ले अंतर्गतरॆंदु हेळिरुवदरिंद, इवरुगळॆल्ला एकॆ अंतर्गतरल्लवॆंब प्रश्नॆयु उंटागुत्तदॆ. स्वामियु तन्न सानुसारवागि हागॆ नडॆसिदनॆंदु हेळबहुदु. इवरु
+मूलक्कॆ अर्थवु:- मुन्दिन ऎरडु श्लोकगळिन्दलू इन्नू तानु एनन्नु नोडुत्तेनॆम्बुदन्नु पुनः अर्जुननु अरिकॆ माडिकॊळ्ळुत्तानॆ इल्लि नोडुत्तिद्दवर अवस्थॆ हेगॆ इत्तु ऎन्दु हेळुव प्रकरणवागि तोरुत्तदॆ. हीगॆ भाविसिदरॆ, ई नोडुत्तिद्दवरु विश्व रूपदल्लि अन्तर्गतरल्लवॆन्दु हेळिदन्तागुत्तदॆ. द्रोणञ्च भीष्मञ्च मत्तु दुर्योधनादिगळॆल्ल विश्वरूपदल्ले अन्तर्गतरॆन्दु हेळिरुवदरिन्द, इवरुगळॆल्ला एकॆ अन्तर्गतरल्लवॆम्ब प्रश्नॆयु उण्टागुत्तदॆ. स्वामियु तन्न सानुसारवागि हागॆ नडॆसिदनॆन्दु हेळबहुदु. इवरु विश्वरूपवन्नु नोडुत्तिद्दवरॆन्दु हेळल्पट्टिरुवदरिन्द विश्वरूपक्कॆ सेरिदवरल्ल वॆम्ब भावनॆये सरियादुदु; हेगॆ ऎन्दरॆ सृष्टि क्रमवन्नु नित्यरू मुक्तरू नोडुत्तिद्दरु ऎन्दरॆ हेगॆ अवरु सृष्टि क्रमक्कॆ “ सर्गॆपि नोपजायने ” ऎन्दु हेळिरुवनहागॆ सेरिदवरल्लवो, हागॆ ऎन्दु भाविसतक्कद्दागिरुत्तदॆ. श्लोकदल्लि हेळिरुव सुरसङ्घवु श्री कृष्णावतारका लदल्लि सहायकरागि बन्द सुर सङ्घवॆन्दु व्याख्यानमाडलु एनॊन्दु कारणवू तोरिबरुवदिल्लवु. हिन्दॆ लोकत्रयं प्रव्यथितं ऎन्दु हेळिरुवदन्ने विवरणॆ माडि आ लोकत्रयवु यावुदु? अवरु प्रव्यथितं ऎन्दु हेळल्पट्टरल्ला अदु हेगॆ? ऎन्दरॆ अर्जुननु तिळिसुत्तानॆ. अमि- ई ऎन्दरॆ ईग नानु नोडुत्तिरुव सुरसङ्घ देवतॆगळ समूहवु, ता- निन्नन्नु, विशहि-शरणु हॊन्दुत्तिद्दारष्टे, केचित् अवरल्ले कॆलवरु, भीता-भय पट्टवरागि, भयवेनॆन्दरॆ सत्येश्वरनु इन्तह अद्भुत विश्वरूपवन्नु एकॆ धरिसिदनॆम्ब भीतियु, प्राञ्जलय- बद्धाञ्जलि पुट रागि, त्वां- निन्नन्नु, गृणन्ति-स्वीकरिसिरुत्तारॆ ऎन्दरॆ निनगॆ अञ्जलिमाडिकॊण्डु निन्तिरुत्तारॆ. इन्तह परमाश्चराद्भुतवागियू ई रूपवु एकॆ उण्टायितो ऎन्दु भीतरागि, स्वत्युका लोकक्कॆल्ला मक्कळ उण्टागलॆन्दु हेळि, महर्षि सिद्ध सङ्घयुद्धवन्नु नोडुवदक्कागि नॆरदिद्द महर्षिगळ मत्तु सिद्धर समूहक्कॆ सेरिदवरु, पुष्कलाभिस्तुतिभिः- यथेच्छगळाद स्तोत्रगळिन्द स्तुवन्ति स्तोत्र माडुत्तारॆ; इदन्नॆल्ला नोडुत्तिद्देनॆम्ब भाववु. हि-शब्द वन्नु ऎल्ला क्रियापदगळिगू सेरिसतक्कद्दु. हिशब्ददिन्द, इवॆल्ला निनगॆ वेद्य वाद विषयगळष्टे ऎम्ब भाववु.
 
-विश्वरूपवन्नु नोडुत्तिद्दवरॆंदु हेळल्पट्टिरुवदरिंद विश्वरूपक्कॆ सेरिदवरल्ल वॆंब भावनॆये सरियादुदु ; हेगॆ ऎंदरॆ सृष्टि क्रमवन्नु नित्यरू मुक्तरू नोडुत्तिद्दरु ऎंदरॆ हेगॆ अवरु सृष्टि क्रमक्कॆ “ सर्गॆपि नोपजायने ” ऎंदु हेळिरुवनहागॆ सेरिदवरल्लवो, हागॆ ऎंदु भाविसतक्कद्दागिरुत्तदॆ. श्लोकदल्लि हेळिरुव सुरसंघवु श्री कृष्णावतारका लदल्लि सहायकरागि बंद सुर संघवॆंदु व्याख्यानमाडलु एनॊंदु कारणवू तोरिबरुवदिल्लवु. हिंदॆ लोकत्रयं प्रव्यथितं ऎंदु हेळिरुवदन्ने विवरणॆ माडि आ लोकत्रयवु यावुदु ? अवरु प्रव्यथितं ऎंदु हेळल्पट्टरल्ला अदु हेगॆ ? ऎंदरॆ अर्जुननु तिळिसुत्तानॆ. अमि- ई ऎंदरॆ ईग नानु नोडुत्तिरुव सुरसंघ देवतॆगळ समूहवु, ता- निन्नन्नु, विशहि-शरणु हॊंदुत्तिद्दारष्टे, केचित् अवरल्ले कॆलवरु, भीता-भय पट्टवरागि, भयवेनॆंदरॆ सत्येश्वरनु इंतह अद्भुत विश्वरूपवन्नु एकॆ धरिसिदनॆंब भीतियु, प्रांजलय- बद्धांजलि पुट रागि, त्वां- निन्नन्नु, गृणंति-स्वीकरिसिरुत्तारॆ ऎंदरॆ निनगॆ अंजलिमाडिकॊंडु निंतिरुत्तारॆ. इंतह परमाश्चराद्भुतवागियू ई रूपवु एकॆ उंटायितो ऎंदु भीतरागि, स्वत्युका लोकक्कॆल्ला मक्कळ उंटागलॆंदु हेळि, महर्षि सिद्ध संघयुद्धवन्नु नोडुवदक्कागि नॆरदिद्द महर्षिगळ मत्तु सिद्धर समूहक्कॆ सेरिदवरु, पुष्कलाभिस्तुतिभिः- यथेच्छगळाद स्तोत्रगळिंद स्तुवंति स्तोत्र माडुत्तारॆ ; इदन्नॆल्ला नोडुत्तिद्देनॆंब भाववु. हि-शब्द वन्नु ऎल्ला क्रियापदगळिगू सेरिसतक्कद्दु. हिशब्ददिंद, इवॆल्ला निनगॆ वेद्य वाद विषयगळष्टे ऎंब भाववु.
-
-भाष्यार्थवु : -अमासुर संघ उतृष्टाः-ई उत्कृष्टराद देवतॆगळ समूहगळु, त्वां विश्वाश्रयं-समस्त विश्वक्कू आश्रयनाद निन्नन्नु, अव लोक्य-कंडु, कृष्ट मनसः-संतोषचित्तरागि, त्वत्स मापंविश-निन्न सामा वन्नु हॊंदुवरु, मूलदल्लि इल्लदे इरुव उतृष्टा-ऎंब व्याख्यानवु एतरिं दॆंदरॆ, सुरसंघगळु सुकृतिगळादुदरिंद उत्कृष्टरु ऎंब भावनॆयिंद ऎंदु भाविसतक्कद्दु. अदू अल्लदॆ ऎल्लासुरर संघगळिगू तोरलिल्लवु. अवरल्ल योग्यरादवरिगॆ मात्र तोरिसिदरॆंब भावदिंद उतृष्टाऎंब भाष्यवु हागॆये विशक्ति ऎंबुदक्कॆ तत्स माप॰विशक्ति ऎंब व्याख्यानदिंत स्वरूपैक्य भा ववन्नु निषेधिसिरुत्तारॆ, अथवा प्रलयवन्नु हॊंदुत्तारॆंब अर्थवन्नु निरा
-
-करिसि हेळुवदक्कागि ऎंदु भाविसतक्कद्दु, प्रलयवल्लवॆंदु तिळिसुवदक्कागि कृष्ट मनसः-ऎंब व्याख्यानवु, मुंदॆ २७ नॆय श्लोकदल्लि वाणि विशस्ति- ऎंबल्लिरुव विशक्ति ऎंबर्थवल्लवु. केचिद्दीता-ऎंदु मूलदल्लिरुवदरिंद विशन्ति हेळल्पट्टिरुववरु, भीतरल्लवॆंदु एर्पडुवदरिंद, विश्वरूपवन्नु नोडि, कृष्ट मनसः-संतोषचित्तरॆंदु व्याख्यान माडल्पट्टितु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-20 For this interspace between heaven and earth, and all the quarters are pervaded by You alone Seeing this wonderful and terrible form of Yours, the three worlds have become greatly agitated (and alarmed), O High-souled One
-
-The word, 'heaven', and the word, 'earth', are intended to point out all the upper and nether worlds The antara between heaven and earth is the space (between them) in which space stand
-
-551." With the blasing fire as the mouth", according to Sri Sankars Verse 21]
-
-all the worlds All this space and all the quarters are pervaded by You alone
+भाष्यार्थवु: -अमासुर सङ्घ उतृष्टाः-ई उत्कृष्टराद देवतॆगळ समूहगळु, त्वां विश्वाश्रयं-समस्त विश्वक्कू आश्रयनाद निन्नन्नु, अव लोक्य-कण्डु, कृष्ट मनसः-सन्तोषचित्तरागि, त्वत्स मापंविश-निन्न सामा वन्नु हॊन्दुवरु, मूलदल्लि इल्लदे इरुव उतृष्टा-ऎम्ब व्याख्यानवु एतरिं दॆन्दरॆ, सुरसङ्घगळु सुकृतिगळादुदरिन्द उत्कृष्टरु ऎम्ब भावनॆयिन्द ऎन्दु भाविसतक्कद्दु. अदू अल्लदॆ ऎल्लासुरर सङ्घगळिगू तोरलिल्लवु. अवरल्ल योग्यरादवरिगॆ मात्र तोरिसिदरॆम्ब भावदिन्द उतृष्टाऎम्ब भाष्यवु हागॆये विशक्ति ऎम्बुदक्कॆ तत्स मापंविशक्ति ऎम्ब व्याख्यानदिन्त स्वरूपैक्य भा ववन्नु निषेधिसिरुत्तारॆ, अथवा प्रलयवन्नु हॊन्दुत्तारॆम्ब अर्थवन्नु निरा करिसि हेळुवदक्कागि ऎन्दु भाविसतक्कद्दु, प्रलयवल्लवॆन्दु तिळिसुवदक्कागि कृष्ट मनसः-ऎम्ब व्याख्यानवु, मुन्दॆ २७ नॆय श्लोकदल्लि वाणि विशस्ति- ऎम्बल्लिरुव विशक्ति ऎम्बर्थवल्लवु. केचिद्दीता-ऎन्दु मूलदल्लिरुवदरिन्द विशन्ति हेळल्पट्टिरुववरु, भीतरल्लवॆन्दु एर्पडुवदरिन्द, विश्वरूपवन्नु नोडि, कृष्ट मनसः-सन्तोषचित्तरॆन्दु व्याख्यान माडल्पट्टितु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The whole lot of demigods are surrendering before You and entering You. Some with fear extol You with folded hands, chanting 'Hail' - all peace, the host of great sages and siddhas ( perfect ones ) are praising You with meaningful hymns
-
-The band of superior devatas are moving with joy towards You, the base of the Universe.
 </details>
 </details>
 
@@ -165,25 +148,19 @@ hands.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदुदरिंद विश ऎंबुदक्कॆ विनाशवन्नु हॊंदुवरॆंब अर्थवु समंजसवल्लवॆंदु तोर्पडि सिदरु. ई सुरसंघवू आ विश्वरूपद बायन्नु प्रवेशिसिदरॆंब अर्थवु सुत रां सरियल्लवॆंदु हेळिदंतायितु. आदुदरिंद निन्न शरण हॊंदुवुदक्कागि निन्न साम्राज्यवन्नु हॊंदुत्तारॆंबर्थवु अनुकूलिसुत्तदॆ. तेव अवरु गळल्ले केचित्-कॆलवरु अत्युग्रमद्भुतंच तवाकार मालोक्य-अति क्रूर वागियू अत्यद्भुतवागियू इरुव ई निन्न रूपवन्नु नोडि, भीताः-भय पट्ट वरागि, प्रांजलयः अंजलि बद्धरागि, स्वज्ञानानुगुणं अवर ज्ञानगळिगॆ अनुगुणवागि स्तुतिरूपगळाद वाक्यगळन्नु, गृण-ऎंदरॆ उच्चारय- उच्चरिसुत्तारॆ. अपराधिगळ अंजलियु स्वामिय निग्रह सल्पवन्नु निवारिसु वंताद्दु.
+आदुदरिन्द विश ऎम्बुदक्कॆ विनाशवन्नु हॊन्दुवरॆम्ब अर्थवु समञ्जसवल्लवॆन्दु तोर्पडि सिदरु. ई सुरसङ्घवू आ विश्वरूपद बायन्नु प्रवेशिसिदरॆम्ब अर्थवु सुत रां सरियल्लवॆन्दु हेळिदन्तायितु. आदुदरिन्द निन्न शरण हॊन्दुवुदक्कागि निन्न साम्राज्यवन्नु हॊन्दुत्तारॆम्बर्थवु अनुकूलिसुत्तदॆ. तेव अवरु गळल्ले केचित्-कॆलवरु अत्युग्रमद्भुतञ्च तवाकार मालोक्य-अति क्रूर वागियू अत्यद्भुतवागियू इरुव ई निन्न रूपवन्नु नोडि, भीताः-भय पट्ट वरागि, प्राञ्जलयः अञ्जलि बद्धरागि, स्वज्ञानानुगुणं अवर ज्ञानगळिगॆ अनुगुणवागि स्तुतिरूपगळाद वाक्यगळन्नु, गृण-ऎन्दरॆ उच्चारय- उच्चरिसुत्तारॆ. अपराधिगळ अञ्जलियु स्वामिय निग्रह सल्पवन्नु निवारिसु वन्ताद्दु. * अञ्जलिः परमामुद्रा क्षिप्रन्देव प्रसादिनी ” ऎन्दु कॊण्डाडल्पट्टिरुवदरिन्द अञ्जलियू, नमस्कारवू शरणागतभाववन्नु सूचि सुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Seeing this wonderful and terrible form of Yours, the form which 18 infinite in length and extent, extremely wonderful and extremely terrible, the three worlds are in a state of great agitation That is among those who have come with a desire to see the battle, such as the gods, the manes, the Siddhas, the Gandharvas, the Yaksas and the Raksasas, all the three worlds' (e, groups), consisting of those that are unfavourable, those that are favourable and those that are neutral, are extremely agitated, that is, extremely frightened "O High-souled One means "O Being the working of whose mind cannot be defined" 552
-
-To these also, as to Arjuna, the divine eye, which forms the means for directly seeing the form that is the support of the universe, was given by the Lord If it be asked for what purpose, this was done, (the answer 18 that) it was for the sake of showing all His sove- reignty to Arjuna 558 Hence it 18 said here Seeing this wonderful and terrible form of Yours, the three worlds are extremely agitated, O High-souled One"
-
-ant fe ear gengur faufa àfagtar memaì qufa 1 carnicycar #gfafucugar egafar car egfafa geft. 11
-
-21 These hosts of gods indeed enter You Some in fear praise You with folded hands And the hosts of great sages and Siddhas, saying "Hail to you", extol You with perfect eulogies
-
-These bosts of gods, who are exalted, seeing You as the support of the universe, become pleased in mind and enter Your vicinity Among them alone, some in fear at seeing Your extremely terrible and extremely wonderful form, speak, that is, pronounce sentences which are in the form of praise in proportion to their knowledge
+20 For this interspace between heaven and earth, and all the quarters are pervaded by You alone Seeing this wonderful and terrible form of Yours, the three worlds have become greatly agitated (and alarmed), O High-souled One The word, 'heaven', and the word, 'earth', are intended to point out all the upper and nether worlds The antara between heaven and earth is the space (between them) in which space stand 551." With the blasing fire as the mouth", according to Sri Sankars all the worlds All this space and all the quarters are pervaded by You alone Seeing this wonderful and terrible form of Yours, the form which 18 infinite in length and extent, extremely wonderful and extremely terrible, the three worlds are in a state of great agitation That is among those who have come with a desire to see the battle, such as the gods, the manes, the Siddhas, the Gandharvas, the Yaksas and the Raksasas, all the three worlds' (e, groups), consisting of those that are unfavourable, those that are favourable and those that are neutral, are extremely agitated, that is, extremely frightened "O High-souled One means "O Being the working of whose mind cannot be defined" 552 To these also, as to Arjuna, the divine eye, which forms the means for directly seeing the form that is the support of the universe, was given by the Lord If it be asked for what purpose, this was done, (the answer 18 that) it was for the sake of showing all His sove- reignty to Arjuna 558 Hence it 18 said here Seeing this wonderful and terrible form of Yours, the three worlds are extremely agitated, O High-souled One" ant fe ear gengur faufa àfagtar memaì qufa 1 carnicycar #gfafucugar egafar car egfafa geft. 11 21 These hosts of gods indeed enter You Some in fear praise You with folded hands And the hosts of great sages and Siddhas, saying "Hail to you", extol You with perfect eulogies These bosts of gods, who are exalted, seeing You as the support of the universe, become pleased in mind and enter Your vicinity Among them alone, some in fear at seeing Your extremely terrible and extremely wonderful form, speak, that is, pronounce sentences which are in the form of praise in proportion to their knowledge Others-hosts of great sages and hosts of Biddhas who know the truth about what is high and what 18 low-saying, "Hail to You"," extol (You) with eulogies which are perfect, that 18, fit and proper for the Lord.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The band of superior devatas are moving with joy towards You, the base of the Universe.
 
 Some however are scared looking at Your wonderful, terrrible all the same, form.
 </details>
@@ -220,14 +197,12 @@ Others, the bands of seers and Siddhas, knowers of the truth, higher and lower, 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-* अ॰जलिः परमामुद्रा क्षिप्रंदेव प्रसादिनी ” ऎंदु कॊंडाडल्पट्टिरुवदरिंद अंजलियू, नमस्कारवू शरणागतभाववन्नु सूचि सुत्तदॆ. श्री देशिकरवर “अंजलि वैभववन्नु परांबरिसि अपरे महर्षि संघः सिद्ध संघश्च-बेरॆयाद भग्यादि महर्षिगळ समूहवू सनकरे मॊद लाद सिद्धर समूहवू सह, परावरत याथात्मविदु- परतत्ववॆंदरॆ ईश्वर तत्व मत्तु अमरतत्व ऎंदरॆ जीवतत्व इवुगळ यथार्थवाद स्वरूप स्वभाव गळन्नु तिळिदवरागि, महर्षिगळू सिद्धरू ऎंदु हेळिदुदरिंद अवरु तुंबा ज्ञानिगळॆंब भाववु व्यक्तवॆंदु परावर याथात्मविदु ऎंब व्याख्यानवु ; स्वत्युक्ता “स्वस्ति प्रजाभ्यः” ऎंदु आरंभिसि “लोकास्समस्तास्सु खिनो भवन्नु” ऎंदु, देशक्कॆल्ला क्षेमवागलॆंदु, ईग एनो महोत्पातादिगळु टागि कोभॆयु प्राप्तवागुव हागॆ तोरुत्तदॆयादुदरिंद, देशक्कॆल्ला मंगळ वागलॆंदु प्रार्थिसिदवरागि, अथवा सर्वॆश्वरनन्नु कंडाग आतनिगेने “जितं ते पु॰डरीकाक्ष” ऎंदु मंगळाशासनवन्नु माडुव संप्रदायवुळ्ळवरॆंदा गलि अर्थमाडबहुदु. पॆरियाळ्वारवरू सह पल्लांडु पल्लांडु ऎंदल्लवे मंगळाशासनवन्नु माडिदरु. इवरुगळॆल्ला जितंत इति वादिनः ऎंब भाववु. राजाधिराजरन्नु कंडरॆ नृत्यनु मंगळाशासन सूचक पराकुगळन्नु हेळु वदु आतन स्वरूपक्कॆ योग्यवाद प्रवृत्ति ऎंबुदु तोरिबरुत्तदॆ. पुष्कलाभिः यथेच्छगळाद, भगवदनुरूपाभि-भगवंतनिगॆ योग्यगळाद, स्तुतिभिः-स्तोत्र गळिंद, स्तुवन्ति-स्तुतिसुत्तारॆ ॥ २१ ॥
+श्री देशिकरवर “अञ्जलि वैभववन्नु पराम्बरिसि अपरे महर्षि सङ्घः सिद्ध सङ्घश्च-बेरॆयाद भग्यादि महर्षिगळ समूहवू सनकरे मॊद लाद सिद्धर समूहवू सह, परावरतत्त्वयाथात्म्यविदः- परतत्ववॆन्दरॆ ईश्वर तत्व मत्तु अमरतत्व ऎन्दरॆ जीवतत्व इवुगळ यथार्थवाद स्वरूप स्वभाव गळन्नु तिळिदवरागि, महर्षिगळू सिद्धरू ऎन्दु हेळिदुदरिन्द अवरु तुम्बा ज्ञानिगळॆम्ब भाववु व्यक्तवॆन्दु परावर याथात्मविदु ऎम्ब व्याख्यानवु; स्वत्युक्ता “स्वस्ति प्रजाभ्यः” ऎन्दु आरम्भिसि “लोकास्समस्तास्सु खिनो भवन्नु” ऎन्दु, देशक्कॆल्ला क्षेमवागलॆन्दु, ईग एनो महोत्पातादिगळु टागि कोभॆयु प्राप्तवागुव हागॆ तोरुत्तदॆयादुदरिन्द, देशक्कॆल्ला मङ्गळ वागलॆन्दु प्रार्थिसिदवरागि, अथवा सर्वॆश्वरनन्नु कण्डाग आतनिगेने “जितं ते पुण्डरीकाक्ष” ऎन्दु मङ्गळाशासनवन्नु माडुव सम्प्रदायवुळ्ळवरॆन्दा गलि अर्थमाडबहुदु. पॆरियाळ्वारवरू सह पल्लाण्डु पल्लाण्डु ऎन्दल्लवे मङ्गळाशासनवन्नु माडिदरु. इवरुगळॆल्ला जितन्त इति वादिनः ऎम्ब भाववु. राजाधिराजरन्नु कण्डरॆ नृत्यनु मङ्गळाशासन सूचक पराकुगळन्नु हेळु वदु आतन स्वरूपक्कॆ योग्यवाद प्रवृत्ति ऎम्बुदु तोरिबरुत्तदॆ. पुष्कलाभिः यथेच्छगळाद, भगवदनुरूपाभि-भगवन्तनिगॆ योग्यगळाद, स्तुतिभिः-स्तोत्र गळिन्द, स्तुवन्ति-स्तुतिसुत्तारॆ॥ २१॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Others-hosts of great sages and hosts of Biddhas who know the truth about what is high and what 18 low-saying, "Hail to You"," extol (You) with eulogies which are perfect, that 18, fit and proper for the Lord.
 
 **Notes:**  
 552. The unfathomed mind of the Lord is as much a cause of fear as His terrible form (T C)  

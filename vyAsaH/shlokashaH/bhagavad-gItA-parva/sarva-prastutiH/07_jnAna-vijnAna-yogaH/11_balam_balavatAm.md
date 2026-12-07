@@ -63,7 +63,7 @@ Things are now viewed in another way :—
 **Translation:** Oh best among the descendants of bharatha! I am the strength of the strong [persons] which keeps them away from lust. I am the desire which is unconflicting with dharma (virtue) in all creatures.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[८-तमस्य व्याख्या दृश्या।]]
 </details>
