@@ -77,6 +77,11 @@ And they perform Yajnas being endowed with the demoniac nature as told next. Her
 They depend on their egoism in the form of 'I can do everything without the help of anyone';
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अहङ्कारम् - अहमेव करोमि इति बुद्धिं समाश्रिताः सम्यक् आश्रिताः निरपेक्षत्वेनाभिमन्यमाना इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्यापेक्षः अहम् एव सर्वं करोमि इति एवंरूपम् अहङ्कारम् आश्रिताः, - Having resorted to egoistic feeling that without anyone’s help I will do everything myself,
@@ -103,6 +108,11 @@ They depend on their egoism in the form of 'I can do everything without the help
 likewise, in performing everything they depend on their power, 'My power is sufficient';
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अनेन देवः प्रक्रमते इत्यस्यार्थस्य वैपरीत्यं सूचितम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तथा सर्वस्य करणे मब्दलम् एव पर्याप्तम् इति च बलम्, - in the same way depending on their own power thinking ‘my own strength is enough for achieving everything’, verything’,
@@ -117,6 +127,11 @@ likewise, in performing everything they depend on their power, 'My power is suff
 <details><summary>आदिदेवानन्दः</summary>
 
 hence pride takes the following form, 'There is nobody like myself.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तदा बलमाश्रिताः मष्टलमेव अत्र पर्याप्तमिति मन्यमानाः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -166,6 +181,11 @@ The Lord describes the way they perform the sacrifices : Depending on false ego 
 'Wrath consits in conceiving, 'I shall slay those who cause evil to me.'
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एतेन 'भगवतो बलेन' इत्यस्य वैपरीत्यं दर्शितं ; गर्वं तदुभयमूलं सर्वाज्ञाने हेतुभूतः मनोवृत्तिविशेषः तमाश्रिताः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मम ये अनिष्टकारिणः तान् सर्वान् हनिष्यामि' इति च क्रोधम्, - exhibiting anger of the form, ‘I will destroy everyone who cause evil to me’,
@@ -191,6 +211,11 @@ Thus, depending on themselves,
 
 **संश्रिताः** सम्यग् आश्रिताः -- निरपेक्ष-हेतुत्वेनाभिमन्यमाना इत्य् अर्थः।
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कामं क्रोधं - पूज्यपूजाप्रस्पर्धिनी कामक्रोधौ च संश्रिताः - आत्मपरदेहे तु आत्मशब्दः आत्मीय परः ।
+</details>
 </details>
 
 स्व-देहेषु **परदेहेषु** चावस्थितं सर्वस्य कारयितारं पुरुषोत्तमं **माम्**
@@ -214,6 +239,11 @@ Thus, depending on themselves,
 भगवतो बलेनेति — [[बलमन्त्रोकस्य|बलम् अत्रोक्तस्य]] ।
 
 देहेषु स्थितम् इत्य् अर्थ इति भावः ।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मीय्यानां परेषां च देहेषु यज्ञाद्यनुकूलेषु ऋत्विगादिदेहेषु तत्प्रतिकूलतस्करादिदेहेषु मां - सर्वस्य कारयितारं माम् - अभ्यसूयकाः प्रद्विषन्तः - कर्मणैव सर्वनिष्पत्तौ किमीश्वरेण इति कुयुक्तिदोषमाविष्कुर्वन्तः द्विषन्तष्टा यजन्त इत्यन्वयः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -428,6 +458,14 @@ Surrendering themselves to such passions, they evince malice towards Me, the Omn
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+१८. अहङ्कारवन्नू बलवन्नू दर्पवन्नू कामवन्नू क्रोधवन्नू आश्रयिसि तम्म मत्तु मिक्कवर देहगळल्लिरुव नन्नन्नु प्रद्वेषिसुत्ता असूयॆयुळ्ळवरागिरुवरु.
+
+**असुररिगॆ आगुव दुर्गति**
+
+अहङ्कारवन्नु : अहङ्कारवॆन्दरॆ नानु ऎन्दुकॊळ्ळुवदु.
+</details>
 </details>
 
   
@@ -448,6 +486,10 @@ Surrendering themselves to such passions, they evince malice towards Me, the Omn
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+इरुव मत्तु इल्लद गुणगळन्नु तन्नल्लि आरोपिसिकॊण्डु अवु तन्नल्लि असाधारणवागिरुववॆन्दु (अन्थवनु) नानु ऎन्दु तिळियुत्तानल्ल अदे अविद्यॆ ऎम्ब हॆसरिन अहङ्कारवु ; (इदु) बहळ कॆट्टद्दु, ऎल्ला दोष गळिगू अनर्थवन्नुण्टुमाडुव ऎल्ला प्रवृत्तिगळिगू मूलवु : अदन्नु हागू बलवन्नु ; मत्तॊब्बरन्नु कॆळक्कॆ तळ्ळुवदक्कॆ कारणवागुव कामराग गळिन्दॊडगूडिद (शक्तियन्नु) दर्पवन्नु : दर्पवॆन्दरॆ यावदु उण्टादरॆ धर्मवन्नु मीरुवनो आ अन्तःकरणवन्नाश्रयिसिरुव ऒन्दानॊन्दु दोषवु ; (अदन्नु).
+</details>
 </details>
 
   
@@ -475,6 +517,10 @@ Surrendering themselves to such passions, they evince malice towards Me, the Omn
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+कामवन्नु : हॆङ्गसरे मुन्ताद विषयद (आसॆयन्नु). क्रोधवन्नु : बेडवाद विषयदल्लि आगुव (सिट्टन्नु).
+</details>
 </details>
 
 किं च ते **माम्** ईश्वरम् **आत्म-पर-देहेषु**  
@@ -502,6 +548,12 @@ Surrendering themselves to such passions, they evince malice towards Me, the Omn
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+इवन्नू (इन्नू) बेरॆय दॊड्डदॊड्ड दोषगळन्नू अवलम्बिसिकॊण्डु (इरुत्तारॆ) मत्तु अवरु ईश्वरनाद नन्नन्नु आत्मपरदेहगळल्लि तम्म देहदल्लियू मत्तु मिक्कवर देहगळल्लियू अवर बुद्दिगळिगू कर्मगळिगू साक्षियागिरुव नन्नन्नु - प्रद्वेषिसुत्ता नन्न अप्पणॆयन्नु मीरुवदे नन्न प्रद्वेषवु. आ (प्रद्वेषवन्नु ) माडुत्ता अभ्यसूयकरागि, सन्मार्गदल्लिरुववर गुणगळल्लि सहनॆयिल्ल दवरागि (प्रद्वेषवन्नु माडुत्तिरुवरु).
+
+**टिप्पनी:** 1. यज्ञदल्लि माडबेकाद उपकर्मगळु मुन्तादवु अदर अङ्गगळु ; हीगॆ माडबेकॆम्ब कर्मवु इतिकर्तव्यतॆ. 2. 'विशिष्टात्मानम्' मै॥
+</details>
 </details>
 
 </details>
@@ -783,6 +835,12 @@ V. Abhyasūyaka: evil-minded, one who attributes evil to what is good. These sou
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 अहंकारं सर्वोत्तमतया आत्मनः परिज्ञानमहङ्कारस्तम् । बलं शरीरादिबलम् । दर्पं कामं क्रोधं च संश्रितास्तानाश्रित्य वर्तमाना आत्मपरदेहेषु स्वपरशरीरेषु सर्वत्र अंतर्यामितया वर्तमानं मां प्रद्विषन्तोऽपलपंतः । अभ्यसूयका असूयापरवशा एते दम्भेन नामयज्ञैर्यजंते इत्यनेनान्वयः ॥ १८ ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+
 </details>
 
 </details>

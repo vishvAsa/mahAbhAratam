@@ -75,6 +75,11 @@ title = "52 विविक्तसेवी लघ्वाशी"
 
 'vivikthasevi' meaning residing in a place having no hindrances to meditation, eating little, directing the operations - yatha vaak kaaya manasah - of body, speech and mind to enable Yoga of meditation constantly until death; developing aversion to all objects 'except the one entity to be meditated upon' and practising detachment to everything conscious of the imperfection of all objects (52).
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -116,6 +121,10 @@ title = "52 विविक्तसेवी लघ्वाशी"
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+बळिक विविक्तसेवियु : अरण्य, नदि, मळलॊट्टिलु, बॆट्टद गवि मुन्ताद एकान्तस्थलगळन्नु सेविसुव स्वभाववु इवनदाद्दरिन्द (इवनु) विविक्तवियु ; (अन्थवनू), लघ्राशियु : अल्पवागि आहारवन्नु तॆगॆदुकॊळ्ळुव स्वभावदवनू, विविक्त सेवित्व, लशन इवुगळु निद्रॆये मुन्ताद दोषवन्नु तॊलगिसुवदरिन्द चित्रवु तिळियागुवदक्कॆ कारणवागिरुवदरिन्द (अवन्नु इल्लि) हेळिदॆ. यत वाक्कायमानसनु : वाक्कु, काय, मनस्सु - इवु याव ज्ञाननिष्ठनिगॆ यतवागिरुववो बिगिहिडियल्पट्टिरुववो आ ज्ञाननिष्ठनाद यतियु यतवाक्कायमानसनागुवनु.
+</details>
 </details>
 
   
@@ -152,6 +161,10 @@ Having all his organs withdrawn thus, dhyana-yoga-parah nityam, one to whom medi
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ ऎल्ला करणगळू सुम्मनादवनागि ध्यानयोगपरनु : ध्यानवॆन्दरॆ आत्मस्वरूपवन्नु कुरितु चिन्तिसुवदु, योगवॆन्दरॆ आत्मविषयदल्लिये चित्रवन्नु एकाग्रवागि माडिकॊळ्ळु वदु ; ई ध्यानयोगगळे ऎल्लक्कू हॆच्चॆन्दु माडुत्तिरुवदु यावनिगू अवनु ध्यानयोगपरनु. 'नित्यवू (ध्यानयोगपरनागि)' ऎन्दु नित्यवॆम्ब (मातन्नु) उपयोगिसिरुवदु मन्त्रजपवे मुन्ताद मत्तेनन्नू माडबेकादद्दिल्लवॆम्बुदन्नु तिळिसुवदक्कॆ वैराग्यवॆन्दरॆ विरागद भाववु, कण्ड (ई लोकद) काणद (परलोकद) विषय गळल्लि बयकॆयिल्लदिरुवदु.
+</details>
 </details>
 
   
@@ -402,6 +415,12 @@ Dwelling in solitude, living upon small fare, exercising control over speech, bo
 <details><summary>केशव-काश्मीरी (तत्त्वप्रकाशिका)</summary>
 
 विविक्तसेवी । एकान्तदेशसेवनशीलः, लघ्वाशी शुद्धमितभोजी, यतवाक्कायमानसः वशीकृतशरीरेन्द्रियमनाः, ध्यानयोगपरो नित्यं अहरहः प्रतिसवनं ध्याननिरतः, तद्विरोधिपरिहाराय वैराग्यं समुपाश्रितः सम्यगुपाश्रितः सन् ।
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+[[५१-तमस्य व्याख्या दृश्या।]]
+
 </details>
 
 </details>

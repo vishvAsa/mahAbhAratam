@@ -77,6 +77,11 @@ I am the Self dwelling in the heart of all beings who constitute My body.
 आत्म-गुण-द्वय-मध्ये विग्रह-गुण-निवेशनस्यानुचितत्वाच् च ।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वभूताशयस्थितः - सर्वेषां भूतानां शरीरभूतानां आशये - हृदये स्थितः हेतुगर्भविशेषणमेतत् ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 यागिऱेऩ्।
@@ -342,6 +347,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 देशतः कालतो वा, आदि-मध्यान्तत्व-मात्रम् अनुचितम् इति तद्-उपचरितम् आह -- **तेषाम् उत्पत्ती**ति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+शरीरभूतसर्वभूतानां हृद्देशे नियन्तृत्वेन अवस्थानाद् अहं सर्वेषां आत्मा इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 तोषमिऩ्ऱि कल्याणगुणम् उडैयऩागै योग मॆऩ्बदुम् अव्वाऱे।
@@ -359,6 +369,11 @@ Thus, I am the Self of all beings and I am their beginning, the middle and also 
 <details><summary>आदिदेवानन्दः</summary>
 
 Thus, having explained that the Lord's immanence in all beings, which are His manifestations having Him, as their Self, is the ground for naming them in the manner of Samanadhikaranya or co-ordinate predication with Him (i.e., predication that they are He Himself), Sri Krsna proceeds to present some specific or distinguished manifestations in the same style of co-ordinate predication. As the Lord abides as the Self in all, the final significance of all terms culminates in Him. Terms such as god, man, bird, tree etc., though they signify the respective physical forms of those objects, they culminate through them in the selves in them as their final significance.
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+आत्मा हि शरीरस्य धारको नियन्ता भवति इति भावः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -413,6 +428,11 @@ To amplify, god, man, bird, tree etc while connoting physical forms end up in 's
 <details><summary>आदिदेवानन्दः</summary>
 
 Just like that here it is going to be stated in the conclusion of the account of the manifestations of the Lord, that the Lord's immanence in them all as their Self is the basis for describing them in such co-ordinate predication (as He Himself). The text 'There is nothing, moving or unmoving, apart from Me' (10.39) says that they are inseparable from Him, and this inseparability is the result of their being under His control. This has been initially declared in the words 'All proceed from Me' (10.8). \[This word Samanadhikaranya is translated by some also as 'grammatical co-ordination.' It is a context in which a number of words, usually having varying denotations, are used to signify an identical object. This kind of co-ordinate relation occurs in all the following verses in which Sri Krsna eates Himself with various objects having different denotations as Atman, Visnu among the Adityas, Indra, Marici, Sankara, Kubera, etc. Further explanation is given in the commentary.\]
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवमात्म भूतोऽहं भूतानाम् आदिर्मध्योन्तश्च उत्पत्तिस्थितिलयहेतुः इत्यर्थः ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -524,6 +544,10 @@ Thus having shown how the Lord abides in all His manifested beings as their Soul
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+नानु आत्मनु, ऒळगिरुव आत्मनु, गुडाकेशन गुडाका ऎन्दरॆ निद्रॆ ; अदर ईश ऎन्दरॆ ऒडॆयनु, निद्रॆयन्नु गॆद्दवनु ऎन्दर्थ.
+</details>
 </details>
 
   
@@ -550,6 +574,10 @@ And, by one who is unable to do so, I am to be meditated on through the followin
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+अथवा (गुडाकेशनॆन्दरॆ) दट्ट तलॆगूदलुळ्ळवनु (ऎन्दादरू अर्थ वन्नु माडबहुदु) सर्वभूतगळ आशयदल्लिरुव ऎन्दरॆ ऎल्ला प्राणिगळ आशयदल्लियू ऎन्दरॆ हृदयद ऒळगू इरुव आत्मनु नानु प्रत्यगात्मनु ऎन्दु यावागलू चिन्तिसुत्तिरबेकु. हीगॆ (चिन्तिसु)वदक्कॆ कैयल्लागदवनु मुन्दॆ हेळुव वस्तुगळल्लि नन्नन्नु चिन्तिसबेकु.
+</details>
 </details>
 
   
@@ -582,6 +610,12 @@ I am capable of being meditated on (through them) becasue aham, I; am verily the
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+एकॆन्दरॆ नाने भूतगळिगॆ आदियु, कारणवु ; मत्तु मध्यवु, स्थितिगॆ (आश्रय नादवनु) ; अन्तवु ऎन्दरॆ अडगुव स्थानवुकूड (नाने).
+
+**टिप्पनी:** 1. हिन्दॆ १६नॆय श्लोकदल्लि अर्जुननु केळिद्दन्तॆ ऎल्लवन्नू, 2. 'चित्तयितुं शक्यः अहम्' ऎम्ब नि! पाठक्किन्त ई पाठवे उत्तम.
+</details>
 </details>
 
   
@@ -595,6 +629,10 @@ I am capable of being meditated on (through them) becasue aham, I; am verily the
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+नन्नन्नु हीगू चिन्तिसबहुदु ::
+</details>
 </details>
 
 </details>
@@ -874,6 +912,23 @@ A. The Vibhûtirupa or the glorious forms of the Lord are of two-fold character.
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 तत्र तावत्प्रथममिदं सारभूतं मदीयं शक्तियोगं शृणु इत्यारभते भगवान् तदीयं वैभवं कथयितुम् । हे गुडाकेश निद्राविजेतः सर्वदा जाग्रत्स्वरूप अर्जुन सर्वभूताशयस्थितः सर्वेषां भूतानां आशये हृदये विद्यमानः आत्मा अन्तर्याम्यात्मा अहमेव । ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति सर्वस्य चाहं हृदि सन्निविष्टः इति भगवानेव वक्ष्यति । भूतानां सर्वेषां अहमेव आदिर्मूलकारणं मध्यं मध्यकाले स्थितिकारणं तथैव अन्तः प्रलयकारणं चास्मि । एवं सर्वेषां सृष्टिस्थितिप्रलयकारणं अहमेवेत्यर्थः ॥ २० ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+१०/२० ) रा॰ कृ॰ भा॰ सामान्यार्थ - इहश्लोके चत्वारो भावाः स्वचिन्तराधारतया पार्थाय परमात्मना प्रोक्ताः । गुडाकायाः निद्रायाः ईश: गुडाकेश: तत्सम्बोधने हे गुडाकेश ! निद्राजित् कुटिलकुन्तलो वा सवेषां भूतानाम्परायेषु शरीरेषु स्थितः अहमात्मा प्रत्यगात्मनि अहमेव चिन्त्यः, एवं सर्वेषाँभूतानाम् आदिः बाल्यकालः एषु त्रिस्वपि अहमेव चिन्त्य:- वार्धकेऽप्यहमात्मनि ।  
+मध्यस्तारूण्यकालः अन्तः बाल्ये वार्धक्यकाल च यौवने चैव चिन्तनीयश्चिदानन्दश्चेतसा चिन्मयेन च ॥ १॥  
+आत्मन्यादौ तथा मध्ये तथैवान्ते ह्यनन्यधीः ।  
+चिन्तयेत् चेतसा नित्यं चिदचिदभ्यां विलक्षणम् ॥ २ ॥ श्रीः
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (हि) (यान्त्रिक-पाठः)</summary>
+
+रां० कृ॰ भा॰ सामान्यार्थ - हे निद्रा को जीतने वाले कुटिल कुन्तल वाले अर्जुन ! सम्पूर्णभूतों के शरीरों में स्थित जीवात्मा में मैं ही चिन्तनीय हूँ, तथा प्राणियों के आदि अर्थात् बाल्यावस्था, मध्य युवावस्था, अन्त्यजरावस्था में मैं चिन्तनीय हूँ । व्याख्य
+
+**व्याख्या -**  इस श्लोक में भगवान ने अपने चिन्तन के आधार रूप में चार भाव अर्थात् अनुभव में आनेवाले आत्मा, शैशव, युवा, वृद्धावस्था इन चार पदार्थों की चर्चा की है। इन चारों में भगवान चिन्तनीय हैं । इस सम्बन्ध में मेरी दो श्लोक कारिकाएँ द्रष्टव्य हैंबाल्ये च यौवने चैव वार्धकेऽप्यहमात्मनि । चिन्तनीयश्चिदानन्दश्चेतसा चिन्मयेन हि । १॥ आत्मन्यादौ तथा मध्ये तथैवान्ते अनन्यधीः । चिन्तयेच्चेतसा नित्यं चिदचिद्भ्यां विलक्षणम् ॥ २ ॥ भावार्थआत्मा बाल जुवा जरा, सब महँ चिन्तन मोर । करहु निरन्तर चित्त दै वारथ पाण्डुकिशोर । । आदि मध्य अरू अन्त महँ आत्मा महँ चितचोर । चिन्तनीय चिदचिद् विगत नस्वट नन्दकिसोर ॥
+
+</details>
+
 </details>
 
 </details>

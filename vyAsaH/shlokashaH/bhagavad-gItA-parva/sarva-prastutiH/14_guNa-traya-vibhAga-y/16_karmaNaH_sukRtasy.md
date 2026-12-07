@@ -44,6 +44,11 @@ title = "16 कर्मणः सुकृतस्याहुः"
 Thus, the 'fruit of a good deed,' namely, disinterested work in the form of My worship, performed by one who dies when Sattva prevails - is birth in the family of those who know the self. There he acires more Sattva than before and the self becomes more pure, namely, devoid of the slightest vestige of suffering. So say those who know about the development of Sattva.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्मण इति । सुकृतस्य कर्मणः सत्त्वविवृद्धिकाले देहविरमं प्राप्य पुनः आत्मयाथात्म्यविदां कुले जाते न अनुष्ठितस्य मदाराधनात्मककर्मणा इत्यर्थः । सात्त्विकं पूर्वसत्त्वापेक्षयाऽभ्यधिकसत्त्वजनितं निर्मलं - निष्कल्मषं फलं प्राहुः - सत्त्वगुणपरिणाम विद इति शेषः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इव्वाऱु पिऱन्दवर्गळिळ् पिऩ्ऩे पॆऱुम् पलऩ्गळैक् कूऱुगिऱार्।
@@ -97,6 +102,11 @@ One who has excess of tamo guna cannot avoid births filled with ignorance and he
 But the 'fruit of Rajas,' dominating at the time of death, is 'suffering in Samsara.' In consists in successive births in families attached to actions for the sake of fruits. Rirth of this type increases Rajas further, resulting in actions for gaining their fruits. So say those who know about the developments of this Guna.
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अन्त्यकालप्रवृत्तस्य रजोगुणस्य फलं दुःखं फलसाधनकर्मानुष्ठातृकुले तत्र फलाभिसन्धिपूर्वककर्मारम्भः ततः तत्कर्मफलानुभवः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अन्त्यकालप्रवृद्धस्य रजसः तु फलं फलसाधनकर्मसङ्गिकुले जन्म, - While the fruits of increased quality of rajas at the time of death ath is birth in families who are involved in performance of karmas which yield various fruits,
@@ -128,6 +138,11 @@ When one dies with ascending Sattva involving 'worship to Me' without expecting 
 <details><summary>आदिदेवानन्दः</summary>
 
 'Ignorance' is the result of Tamas. The fruit of Tamas dominating at the time of death, is successive conditions of ignorance. What are the results derived from Sattva etc.; To this, He answers:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+पुनर्जन्म तत्रापि रजोविवृद्धिः इत्येवं दुःखप्रायमेव फलमिति तद्याथात्म्यविद आहुरिति अज्ञानं तमसः फलम् अन्त्यकालप्रवृद्धस्य तमसः फलमज्ञानपरम्परारूपमिति । तद्याथात्म्यविदः प्राहुः इत्यर्थः । उक्तानि फलानि तेभ्यः कथम् इत्याशङ्क्यपपादयति
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -212,6 +227,12 @@ What that pure (or happy) fruits born of Satva etc., are now stated:—
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+१६. सुकृतकर्मक्कॆ सात्विकवाद निर्मलवाद फलवन्नु वरु, रजस्सिगॆ दुःखवु फलवु, तमस्सिगॆ अज्ञानवु फलवु.
+
+सुकृतवाद ऎन्दरॆ सात्विकवाद ऎन्दर्थ ; (इन्थ) कर्मक्कॆ सात्विकवे आगिरुव निर्मलवाद फलवु (आगुवदु) ऎन्दु बल्लवरु हेळुवरु.
+</details>
 </details>
 
   
@@ -238,6 +259,10 @@ Tu, but; phalam, the result; rajasah, of rajas, i.e. of acts that have the alitt
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+रजस्सिगादरॆ दुःखवु फलवु. (रजस्सिगॆ ऎन्दरॆ) राजस कर्मक्कॆ ऎन्दे अर्थ ; एकॆन्दरॆ (इदु) कर्मद प्रकरणवागिदॆ. (इदक्कॆ) फलवू कारणक्कॆ अनुरूपवागिरुवदरिन्द राजसवे आगिरुव दुःखवे.
+</details>
 </details>
 
   
@@ -264,6 +289,12 @@ So also ajnanam, ignorance; is, as before, (the result) tamasah, of tamas, of un
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+हागू तमस्सिगॆ, तामसकर्मक्कॆ, अधर्मक्कॆ अज्ञानवु फलवु (ऎम्बुदु) हिन्दॆ हेळिदन्तॆ.1 गुणगळिन्दागुव बन्धद उपसंहार
+
+गुणगळिन्द मत्तू एनु आगुत्तदॆ ?
+</details>
 </details>
 
 </details>
@@ -549,6 +580,28 @@ A. The same is further explained.
 उक्तमर्थं संगृह्याय । सुकृतस्य पुण्यकर्मणः निर्मलं परिशुद्धं सात्त्विकं सत्त्वगुणसंबन्धिफलमाहुर्ज्ञानिनः । एवमेव रजसः रजोगुणस्य तु दुःखं
 
 फलमाहुः । तथैव तमोगुणस्य अज्ञानमेव तत्त्वाऽनभिज्ञानमेव फलमाहुः ॥ १६ ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+अथ गुणानां फलमाह
+
+**रा. कृ.भा.-**  सुकृतस्य सत्त्वगुणोद्रेकेण शोभनतया कृतस्य कर्मणः सात्त्विकं सत्त्वसम्बद्धं निर्मलं विमलं सुखं फलम्माहुः कथयन्ति । रजसः रजोगुणस्य दुःखं प्रतिकूलवेदनीयं, किन्तु तमसः तमोगुणस्याज्ञानं ज्ञानविरो: ज. फलमाहुः । । श्रीः ॥
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (हि) (यान्त्रिक-पाठः)</summary>
+
+**संगति —**  अब भगवान् गुणों का फल कह रहे हैं
+
+रा॰ कृ॰ भा॰
+- हे अर्जुन! सुकृत अर्थात् सत्त्वगुण के उद्रेक में शोभनरूप से किये हुए कर्म का विद्वान् लोग सात्त्विक और निर्मल सुख ही फल कहते हैं । रजोगुण का फल दुःख और तमोगुण का अज्ञान ही फल कहते हैं ।
+
+**व्याख्या -**  तृतीय और चतुर्थ चरण में दुःख और अज्ञान को रजोगुण तथा तमोगुण का फल कहा गया है । इसलिए सात्विक कर्म का भी कोई फल होना चाहिए । अतः सात्त्विक फल के अनुरोध से यहाँ सुख शब्द का अध्याहार कर लेना चाहिए । सात्त्विक की परिभाषा गीता १८ / ३७ में इस प्रकार की गयी सुख यत्तदग्रे तत्सुखं विषमिव परिणामेऽमृतोपमम् ।  
+सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम् । ।  
+
+अर्थ - जो आरम्भ काल मे यद्यपि विष के तुल्य है परन्तु परिणाम में अमृत के तुल्य हैं, इसलिए वह परमात्मा विषयक बुद्धि के प्रसाद से उत्पन्न होने वाला सुख सात्विक कहा गया है ।
+
+</details>
+
 </details>
 
 </details>

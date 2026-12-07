@@ -84,6 +84,11 @@ title = "04 बुद्धिर्ज्ञानमसम्मोहः"
 बुद्धि-ज्ञान-शब्दयोर् अध्यवसाय-मोक्ष-धी-विषयत्वेन व्याख्यानं शब्द-द्वय-सङ्कोचादि-प्रसङ्गाद् अनादृतम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+बुध्यते अनयेति बुद्धिः । इदमित्थमिति मनसा निरूपणसामर्थ्यमित्यर्थः । ज्ञानम् - चिदचिद्वस्तुविशेषविषयो निश्चयः । 'ज्ञा - अवबोधने' इति हि धातुः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवं स्वस्वभावानुसंधानेन भक्त्युत्पत्तिविरोधिपापनिरसनं, विरोधिनिरसनाद् एव अर्थतो भक्त्युत्पत्ति च प्रतिपाद्य स्वैश्वर्य-स्वकल्याणगुणगण-प्रपञ्चानुसंधानेन भक्तिविवृद्धिप्रकारम् आह -
@@ -122,6 +127,11 @@ Intellect – capability of the mind to determine, knowledge – firm understand
 इदं च स्मर्यमाणाध्यासोदाहरणम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+असम्मोहः समीकृत्य मोहस्सम्मोहः - विजातीयसजातीयता बुद्धिः इत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 असंमोहः – पूर्व-गृहीताद् रजतादेः विसजातीये शुक्तिकादिवस्तुनि सजातीयता बुद्धिनिवृत्तिः – Not having the wrong understanding that the conch and other substances that are recognized from the earlier cognized silver as belonging to same class.
@@ -158,6 +168,11 @@ Intellect – capability of the mind to determine, knowledge – firm understand
 तथा प्रबल-विवेकाख्य-प्रतिबन्धकेन कोप-सामग्र्या दुर्निवारायाः स्तम्भनाद् इति भावः।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तद्राहित्यम् असम्मोहः क्षमाक्रोधहेतौ वा क्रोशताडनादौ सत्यपि मनोविकाराभावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 क्षमा – This does not just say absence of anger. It indicates absence of anger when causes of anger are present. A question may arise here – when there is a cause there has to be an effect, how can that be avoided? The answer is that there is no such rule. When there is no obstruction effect will happen. So the instrument of anger is to be controlled through the obstruction of the form of विवेक or discriminatory knowledge and then it would be nullified. सत्यम् – Proper perception is also needed for truth. Even if one perceives wrongly, telling what is perceived as it is not wrong. But when something is perceived perfectly if it causes harm to some being, telling it as it is will not be called truth. It is said सत्यं भूतहितं प्रोक्तम् (व्या.स्मृ). So bhashya is भूतहितरूपम्. This is also about the act of mind. The sloka has भवन्ति भावाः and the word भाव is well known to indicate मनोवृत्ति – function of mind.
@@ -188,6 +203,11 @@ There is a story – some robbers are chasing one and he comes to the Ashrama of
 तथापि यथा-दृष्ट-वचन-मात्रे वक्तुर् नापराधः, भ्रमस्य दैवागतत्वाद् इत्य् अभिप्रायेण **यथा-दृष्ट-विषयम्** इत्य् एतावद् उक्तम्।  
 परमार्थत्वे ऽपि परानर्थ-हेतोः "सत्यं भूत-हितं प्रोक्तम्" इत्यादिभिः सत्यत्व-प्रतिक्षेपात् **भूत-हित-रूपे**ति विशेषितम्।  
 भाव-शब्दस्य मनो-वृत्तौ प्रसिद्धि-प्रकर्ष-बलम् अग्र्य-प्राय-नयं चाभिप्रेत्य सत्य-शब्दस्यात्र लाक्षणिकत्वम् आह -- **तद्-अनुगुणे**ति।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सत्यं यथा दृष्टविषयं भूतहितं वचनं भूतहितमप्ययथा दृष्टं सत्यम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -221,6 +241,11 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 "**तथा**" इति -- अनर्थ-विषयेभ्य एव।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यथा दृष्टमपि परान् अर्थकरं न सत्यमित्युभयोपादनं बाह्याकरणानाम् अनर्थविषयेभ्यो नियमनं दमः । अन्तःकरणस्य तथा नियमनं शमः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 दमः - बाह्य करणानाम् बाह्य करणानाम् अनर्थविषयेभ्यो नियमनम् । शमः - अन्तःकरणस्य तथा नियमनम् – दमः is r: is restraint of external senses from their tendencies to move towards sense objects which cause harm. शमः is: is Control Controlling the int ing the internal sense organ which is the mind in the same way. ernal sense organ which is the mind in the same way.
@@ -252,6 +277,11 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 
 अनुकूलत्व-मात्रं प्रतिकूलत्व-मात्रम् एव च सुख-दुःखयोर् लक्षणम्,  
 तथापि मनो-वृत्ति-रूपत्व-सिद्ध्य्-अर्थम् अनुभव-शब्दः।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सुखम् - मनोनुकूलानुभवः, दुःखं - प्रतिकूलानुभवः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -302,6 +332,11 @@ experience.
 इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भवः भवनम् उद्धर्ष इत्यर्थः । अभावः मनसः प्रतिकूलानुभवहेतुकोऽवसादः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भवः is: is भवनम् – happening or coming into being. The state of mind attained due to agreeable experiences.
@@ -331,6 +366,11 @@ experiences. अभाव is the depressed state of mind caused by disagreeable 
 सुख-दुःख-शब्दाभ्यां पौनरुक्त्य-व्युदासाय भयाभय-शब्दयोस् तद्-विशेष-विषयतां दर्शयति -- **आगामिन** इति।  
 आगामि-प्रत्यवायोत्प्रेक्षा भयम् इति लक्षणे ऽपि तस्यैव ज्ञान-विशेषस्य प्रतिकूल-रूपत्वाद् दुःखत्वम्,  
 न ह्य् अन्यो दुःखाख्यो गुणो ऽस्मद्-दर्शने।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+भयम् - आगामि दुःखहेतुदर्शनजं दुःखं, तन्निवृत्तिरभयम् ।
 </details>
 </details>
 
@@ -477,6 +517,11 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 शास्त्र-सिद्धस्यैव भोग-सङ्कोचस्य व्याध्यादि-वशाद् अक्लेशात्मकत्वे तपस्त्वं नास्तीति व्यञ्जनाय **काय-क्लेश** इत्य् उक्तम्।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अहिंसा - परदुःखहेतुत्वम्, समता द्वेषाद्यभावेन शत्रुमित्रादिसाम्यं, तुष्टिः - तोषस्वभावत्वम्, तप - शास्त्रीयो भोगसङ्कोच रूप: कायक्लेशः, दानं - स्वभोग्यानां परस्वस्यापादनम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तपः - शास्त्रीयो यो भोगसंकोचरूपः कायक्लेशः – तपस् is subjecting the body to hardship of the form of denied pleasures while following scriptural mandates.
@@ -526,6 +571,11 @@ So anywhere this kind of kartrutva etc are discussed, it has to be understood un
 अयशश्-शब्दे नञो विरोधि-परत्वं प्रयोग-प्रकर्ष-सिद्धम् आह -- **नैर्गुण्य-प्रथे**ति।  
 सदोषत्व-प्रथेत्य् अर्थः।  
 प्रथात्व-मात्रम् उभय-साधारणम्, अतो गुणवत्त्व-नैर्गुण्याभ्यां विशेषणम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+यशः अयशः गुणवत्ता प्रथा ।
 </details>
 </details>
 
@@ -599,6 +649,11 @@ All these mental faculties - these functioning of the mind - resulting either in
 "मैत्री करुणा मुदिता उपेक्षा" इति चत्वारि [[वित्तपरिकर्माणि|चित्त-परिकर्माणि]] [[यो|योगे]]
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+नैर्गुण्याप्रथा एवमाद्याभूतानां भावाः प्रवृत्तिनिवृत्तिहेतवो मनोवृत्ति विशेषाः । मत्त एव - मत्सङ्कल्पादेव भवन्ति । परस्परविरुद्धानाम् अपि अहमेक एव हेतुः इति बोधनाय पृथग्विधा इत्युक्तम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवमाद्याः सर्वेषां भूतानां भावाः प्रवृत्तिनिवृत्तिहेतवो मनोवृत्तयो मत्त एव - मत्संकल्पायत्ताः भवन्ति – All these and such states of mind of beings responsible for acting and withdrawal ings responsible for acting and withdrawal – are generated being controlled by MY WILLING.
@@ -618,6 +673,11 @@ All these mental faculties - these functioning of the mind - resulting either in
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of all beings, have their activity dependent on My Will.'
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सर्वभूतजातस्य सृष्टिस्थित्योः प्रवर्तयितारश्च मत्सङ्कल्पायत्तप्रवृत्तयो न स्वतन्त्रा इत्याह-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -678,6 +738,10 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+४-५. बुद्दियु, ज्ञानवु, सम्मोहविल्लदिरुवदु, क्षमॆ, सत्य, दम, शम, सुख, दुःख, भव, अभाव, भय, अभय, अहिंसॆ, समतॆ, तुष्टि, तपस्सु, दान, यशस्सु, अयशस्सु - (ई) बेरॆबेरॆय प्रकारद भावगळु भूतगळिगॆ नन्निन्दले आगुववु.
+</details>
 </details>
 
   
@@ -709,6 +773,10 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+बुद्धि ऎन्दरॆ अन्तःकरणक्किरुव सूक्ष्म (वस्तु)वे मुन्ताद पदार्थगळन्नु अरितुकॊळ्ळुव सामर्थ्यवु, आ (बुद्धि)यिरुववनन्ने बुद्धिवन्तनु' ऎन्दु करॆयुत्तारॆ. 'ज्ञान'वॆन्दरॆ आत्मने मॊदलाद पदार्थगळन्नु अरितुकॊळ्ळुवदु. असम्मोह ऎन्दरॆ तिळियबेकागि ऎदुरिगॆ बन्दिरुव (विषय)गळल्लि विवेकपूर्वकवागि प्रवर्तिसुवदु.
+</details>
 </details>
 
   
@@ -739,6 +807,10 @@ Sri Krsna declares: 'Thos agents who direct the creation, sustentation etc., of 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+क्षम ऎन्दरॆ (मत्तॊब्बरु तन्नन्नु बय्दरॆ अथवा हॊडॆदरॆ चित्रदल्लि एरुपेरिल्लदॆ इरुवदु. सत्यवु कण्डद्दन्नु कण्डन्तॆयू केळिद्दन्नु केळिदन्तॆयू तन्न अनुभववु मत्तॊब्बर बुद्दिगॆ हिडियलॆन्दु हागॆये (ऎन्दरॆ कण्डन्तॆये, केळिदन्तॆये) हेळुव वाक्यवन्नु सत्यवन्नुवरु. दम ऎन्दरॆ हॊरगिन इन्द्रियगळन्नु बिगिहिडियुवदु. शमवॆन्दरॆ ऒळगिन करणवाद मनस्सन्नु बिगिहिडियुवदु. सुख ऎन्दरॆ हिग्गुवदु ; दुःख ऎन्दरॆ मनस्सिनल्लि बेगुदिगॊळ्ळुवदु. भव ऎन्दरॆ हुट्टुवदु ; अभाव ऎन्दरॆ अदक्कॆ विरुद्धवादद्दु. भय ऎन्दरॆ हॆदरिकॆ ; अदक्कॆ विरुद्धवादद्दे अभयवु.
+</details>
 </details>
 
   
@@ -1035,6 +1107,22 @@ Buddhi (the inner sense, mind or discrimination,) perception, absence of wish to
 
 </details>
 
+</div>
+
+<div class="js_include" newlevelforh1="2" title="अन्याः टीकाः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/anyAH_TIkAH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md">
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+विभूतिर्द्विधा, अन्तरङ्गलक्षणा वहिरङ्गलक्षणा विभूयते परिभूयते तदितरत् यया सा विभूति: ( करणे क्तिच्) तत्र पूर्वं लक्षणाम् आह-(गीता १०/४/५ )
+
+रा॰ कृ॰ भा॰ - वुद्धिः भगवदीयविषयाणामवगमनं ज्ञानंसेव्यसेवकभावबोधः परमेश्वरविषयकः, असम्मोहः अहं दासः श्रीराघवाभिन्नकृष्णः स्वामी इत्याकरकः भावविशेष:, क्षमा शीतोष्णादिद्वन्द्व सत्यं भूतार्थभाषणं, यद्वा सते, हितं, सत्यं साधुहितैषित्वम्, दमः इन्द्रियाणां भगवतभागवत विरूद्धव्यापारनिग्रहः । शमः मनसो भगवन्नामरूपलीलाधाम - विरूद्धसङ्कल्पप्रशमनं सुखं भजनानन्दः दुःखं प्रत्यागात्मप्रतिकूलं वैष्णव विरूद्धावस्मरणादिकं, भव: हृदये भगवद्रसोत्पत्तिः, अभाव: श्री वैष्णव विरूद्धाचरणाभावः, भयं वेदभगवद्भागवतवेदविरूद्धेभ्यो विकर्मभ्यः, अभयं संसारसागरतः मृत्योर्वा निर्भीकता, अहिंसा श्रुत्याविहितप्राणिपीडावर्जनं, समता सर्वत्र समत्वेन ब्रह्मदर्शनन्तुष्टिः भगवद्भजनसञ्जातप्रसन्नता, तपः भगवदीयव्रतानां, एकादशी प्रभृतीनां शरीरक्लेशसहनपूर्वकं निर्जलपयआहारादि विधिना समनुष्ठानं, दानं द्रव्योत्सर्जनं ब्रह्मविद्यादिदानं वा, यश: वैष्णवोचित कार्येषुकीर्तिप्राप्तिः, अयशः अपकीर्ति शास्त्रविरूद्धकर्मजन्या । एवमादयः भूतानां यात्रेभ्यः सात्विकं भवनधर्मिणां प्राणिनां पृथग्विधाः अनेकप्रकाराः अनुकूलप्रतिकूलपरिणामाः भावा: मत्त एव मम सकाशादेव जायन्ते । ननु अपकीर्तिप्रभृतयः हेया भावाः कथं भगवत एवेति चेत्-ये खलु भगवच्चरणविमुखाः तेषां कृते इमे प्रतिकूलभावाः यथा रावणादीनां कैकेयीप्रभृतीनां कृते च ॥ श्रीः ॥
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (हि) (यान्त्रिक-पाठः)</summary>
+
+**संगति —**  विभूति अन्तरंग और बहिरंग भेद से दो प्रकार की होती है, “विभूयते इतरत् यया सा विभूति" जिसके द्वारा सामान्य वस्तु दबादी जाये उसे विभूति कहते हैं । अर्थात् जहाँ असाधारण चमत्कार का अनुभव हो, वह विभूति है । इन दोनों विभूतियों में पहले भगवान दो श्लोकों से अन्तरङ्ग विभूति की व्याख्या कर रहे हैंरा॰ कृ॰ भा॰ सामान्यार्थ - हे अर्जुन ! "बुद्धि" भगवद् विषय बोध, "ज्ञान" सेवकसेव्यभावका ज्ञान, ‘असंमोह' मै दास हूं भगवान स्वामी हैं इस प्रकार का निःसन्देह निश्चय, “क्षमा" शीतोष्णादि द्वन्द्वों की सहिष्णुता, "सत्य" यथर्थ भाषण, अथवा सन्तो के लिये हितकर आचरण, "दम" इन्द्रियों का भगवद् भागवत् विरुद्ध व्यापारों से हटाना, " शम" भगवान के नामरूपलीलाधाम से अतिरिक्त भावों का मन में प्रशमन, "सुख" भजनानन्द, “दुःख” भगवान के विस्मरण से उत्पन्न प्रतिकूलता, “भव” प्राणियों का जन्म, अथवा हृदय में भगवद् रसकी उत्पत्ति, "भब" प्राणियों का जन्म, अथवा हृदय में भगवद् “भव” प्राणियों का जन्म, रस की उत्पत्ति, "अभाव भगवद् विरुद्ध आचरणों का न होना, अथवा प्रलय, "भय" विकर्मों से डर, “अभय” मृत्यु के प्रति निर्भीकता, "अहिंसा" वेद से अविहित किसी प्राणी को पीड़ा न पहुँचाना, "समता" सबमें ब्रह्मदर्शन, "तुष्टि” भगवद् भजन से सन्तोष, “तप” एकादशी आदि कठोर निर्जल व्रतों का अनुष्ठान, "यश" वैष्णवोचित आचरण से उत्पन्न कीर्ति, “अयश” अपकीर्ति, इस प्रकार जीवों के बीस अन्तरंगभाव मुझ परमात्मा से अनेक विधावों के साथ उत्पन्न होते हैं । ख्याअब यहाँ प्रश्न है कि दुःखादि हेय भाव भगवान से कैसे उत्पन्न होते हैं ? उत्तर - जो भगवद् विमुख होते हैं, भगवान उन्हीं के लिये इन भावों का सर्जन हैं। जैसे कैकेयी, मन्थरा, रावण, शिशुपाल, पूतना आदि को इन भावों का साक्षात्कार हुआ ।
+
+</details>
+
+</details>
 </div>
 
 <div class="js_include" newlevelforh1="2" title="English" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/english/sarvASh_TIkAH/10_vibhUti-vistAra-yoga/04_buddhirjnAnamasam.md">

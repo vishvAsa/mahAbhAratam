@@ -54,6 +54,11 @@ title = "13 तत्रैकस्थञ्"
 'There', in that unie and divine body of the God of gods - infinite in length and breadth, with innumerable hands, stomachs, faces and eyes, of immeasurable splendour, eipped with innumerable divine weapons, adorned with innumerable divine ornaments appropriate to itself and with divine garlands and raiments, fragrant with celestial perfumes and full of wonders , there Arjuna beheld with the appropriate divine eyes granted by the grace of the Lord, the 'entire universe' consisting of Prakrti (material Nature) and the selves, all remaining in 'one single spot,' namely, at one single point. He beheld 'the whole universe' with all its sub-divisions, differentiated into varied and wonderful classes of experiencing beings like Brahma, gods, animals, men, immovables etc., and the places, objects and means of experiences such as earth, ether, Rasatala, Atala, Vitala, Sutala etc. He beheld thus the entire universe as depicted in such texts as those starting with 'I am the origin of all; from Me proceed everything' (10.8), 'Indeed I shall tell you, O Arjuna, My glorious self-manifestations' (10.9), 'I am the Self, O Arjuna, dwelling in the hearts of all beings' (10.20), and 'Of Adityas, I am Visnu' (10.21), and ending with 'Nothing that moves or does not move exists without Me' (10.39), and 'I remain, with a single fraction of Myself sustaining this whole universe' (10.42).
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तत्र पूर्वोक्तप्रकारे देवशरीरे एकस्थम् एकदेशस्थितमपि प्रविभक्तं - परस्परासङ्कीर्णावस्थानं पाण्डवः अर्जुनः अपश्यत् - दृष्टवान् कथं तदा येन रूपेण दर्शयामास तेनैकरूपेण इत्यर्थः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 इत्तगैय तिरुमेऩियैक् कण्णऩ् काण्बित्ताऩ् ऎऩ्ऱार्। अदऩाल् अर्जुऩऩ् कण्डाऩ् ऎऩ्ऱदायिऱ्ऱु। अम्मेऩियिल् उल किऩैक् कण्डाऩ् ऎऩ्गिऱार् मेले-
@@ -183,6 +188,12 @@ Pāṇḍava = Arjuna, saw all this with the Divine Eye vouchsafed to him by the
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+१३. अनेकप्रकारवागि विङ्गडवागिरुव जगत्तॆल्लवू अल्लि देवदेवन शरीरदल्लि एकस्थवागिद्दद्दन्नु आग पाण्डवनु कण्डनु.
+
+मत्तु अल्लि आ विश्वरूपदल्लि अनेक प्रकारवागि ऎन्दरॆ देवतॆगळु, पितृगळु, मनुष्यरु - इवे मुन्ताद भेदगळिन्द विङ्गडविङ्गडवागिरुव जगत्तॆल्लवू देवतॆगळिगॆल्ल देवनाद हरिय शरीरदल्लि एकस्थवागिरुवदन्नु ऎन्दरॆ ऒक्कडॆयल्लि इरुवदन्नु पाण्डवनु अर्जुननु, आग कण्डनु, नोडिदवनादनु. अर्जुननु कण्ड विशेषगळु, आडिद मातु ततः स विस्मयाविष्टू
+</details>
 </details>
 
 </details>
@@ -374,6 +385,22 @@ There the Pâṇḍava then beheld the whole world of distinct things standing t
 तत्र देवदेवस्य श्रीकृष्णस्य शरीरे पाण्डवोऽर्जुनः अनेकधा अनेकप्रकारेण प्रविभक्तं कृत्स्नं जगत् एकस्थं एकत्र स्थितं तदा अपश्यत् ।  
 चराचरात्मकमिदं जगत् सर्वमपि श्रीकृष्णप्रदर्शिते विश्वरूपे विभिन्नजीवास्तदानीं अखण्डविश्वात्मके लिङ्गरूपिण्यपरिच्छिन्ने सर्वव्यापिनि दिव्यदेहे संदृष्टा ह्यर्जुनेन । जगति यादृशो व्यवहारः विभिन्नसंस्कारैर्जनैर्यथा निरुह्यते तथैव परमात्मनो दिव्यरूपं परिदृष्टमर्जुनेन । अर्जुनः प्राक् चर्मचक्षुषा प्रपञ्चस्य पाञ्चभौतिकं रूपं पश्यन्नासीत् अधुना भगवदनुगृहीतेन दिव्यचक्षुषा तमेव प्रपञ्चं दिव्यतेजोविशिष्टमपश्यत् । सर्वदेहान्तर्गतं दिव्यतेजः प्रागव्यक्तं सत् अर्जुनेन न दृष्टम् । अत एव तस्य व्यामोहदृष्टिर्व्यवर्धत ।  
 तत्प्रभावादेव तस्य मनः संशयग्रस्तं बभूव । अधुना सः दिव्यचक्षुषा प्रणष्टसर्वसंशयः तदीयकार्यनिर्वाहाय विराजमानस्य परमेश्वरस्य दिव्यदर्शनमलभत । अधुना प्रपञ्चे यथा परमेश्वरोऽदृश्यत तथा प्राक् तत्र विद्यमानोऽपि न दृष्टस्तेन । एवं चेश्वरः दृष्टोऽदृष्टो वा सर्वत्र कार्यव्यापृतो वर्तत एव । परं तु तद्दर्शनाय दिव्यदृष्टिस्तावत् साधकैर्योगमार्गेणाभ्यासात्साधनीया ॥ १३ ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+पाण्डुपुत्रः अनेकधा अनेकैः प्रकारैः प्रविभक्तं एकस्थं एकीभूतं कृत्स्नं सम्पूर्णं चिदचिदात्मकं जगत् संसारं देवानां ब्रह्मादीनामपि देवः इति देवदेवः तस्य देवदेवस्य श्रीकृष्णस्य तत्र शरीरे अपश्यत् दिव्येन चत्सुषा व्यलोक्यत ॥श्री स्
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (हि) (यान्त्रिक-पाठः)</summary>
+
+**संगति —**  इस प्रकार भगवान के रूप का वर्णन करके अब अर्जुन के चरित्र की चर्चा करते हैं ।
+
+रा॰ कृ॰ भा॰ सामान्यार्थ - हे राजन् ! उस समय तृतीय पाण्डव श्री अर्जुन ने देवताओं के भी देवता भगवान श्रीकृष्ण के शरीर में अनेक प्रकार से प्रविभक्त विभक्त हैं 'देवदेवस्य' भगवान श्रीकृष्ण ब्रह्मादि देवताओं के भी चिचिदात्मक सम्पूर्ण जगत को देखा ।  
+
+**व्याख्या–**  'प्रविभक्तम्' – यह जगत चौरासी लाख योनियों और चार अकारों में
+
+</details>
+
 </details>
 
 </details>

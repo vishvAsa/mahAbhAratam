@@ -89,6 +89,11 @@ It is impossible for one who has a body and has to nourish it. 'to abandon actio
 **शक्यम्** इति त्यजन-परत्वान् नपुंसकत्वैकत्वे; सामान्य-रूप-विवक्षणाद् वा।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+देहभृता - देहधारणं कुर्वतेत्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न हि देहभृता - ध्रियमाणशरीरेण – dehabhrutaa means one who is supporting the body,
@@ -126,6 +131,11 @@ for eating, drinking etc., reired for nourshing the body and other acts connecte
 "तद्-अनुबन्धिनो ऽर्थार्जनादयो भवन्तु लौकिकानि किं शास्त्रीयैः" इत्य् अत्राऽऽह -- **तद्-अर्थं चेति**।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+अशेषतः कार्त्स्न्येन कर्माणि लौकिकानि वैदिकानि चेत्युक्तं नहि शक्यन्त इत्यर्थः । त्यजनपरत्वेन नपुंसकत्वैकत्वे देहधारणार्थाशनपानादीनां तदर्थत्वेन च पञ्चमहायज्ञादीनाम् अवर्जनीयत्वात् इति भावः ।
+</details>
+
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 ज्ञाऩत्तिले करुत्तु उळ्ळवऩुक्कु मऩम् सुत्तमायिरुक्क वेण्डुम्।
@@ -157,6 +167,11 @@ He who has given up the fruits of the five great sacrifices, is said to have ren
 
 श्रुति-स्वारस्य-हेतुकां स्वरूप-त्याग-शङ्कां परिहर्तुं "**यस् तु**" इत्यादिकम् उच्यत इत्य् अभिप्रायेणाऽऽह -- **यस् त्व्** इति।  
 **अभिधीयते** इत्य् अस्य "कैः" इत्य् आकाङ्क्षा-शमनाय "**त्यागेनैके**" इत्यादि-श्रुत्य्-उपपादनम्।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+तर्हि 'त्यागेनैके अमृतत्वमानशुः' इति ते उच्यन्तेऽत्राह यस्तु इति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -208,6 +223,11 @@ Renunciation of fruits of actions is illustrative; it implies much more. It impl
 प्रक्रान्त-निगमन-परत्वेन प्रदर्शनार्थतां द्रढयति -- **त्रिविध** इति।
 </details>
 
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+कर्मफलत्यागी फलशब्दः प्रदर्शक: कर्मसु फलत्यागी ममतात्यागी कर्तृत्वत्यागी ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 फलत्यागी इति प्रदर्शनार्थः, फलकर्तृत्वकर्मसङ्गानां त्यागी इति, ', 'त्रिविधः संप्रकीर्तितः' इति प्रक्रमात् – here what is said as phalatyaagi is just indicative. It implies renunciation of phala, kartrutva and sanga becau because it was begun as ‘tyaaga is explained as of three kinds‘. se it was begun as ‘tyaaga is explained as of three kinds‘.
@@ -239,6 +259,11 @@ Renunciation of fruits of actions is illustrative; it implies much more. It impl
 <details><summary>आदिदेवानन्दः</summary>
 
 This statement may be estioned in the following manner: 'Agnihotra, the full moon and new moon sacrifices, Jyotistoma etc., and also the five great sacrifices are enjoined by the Sastras only for the attainment of their results like heaven. They are not purposeless. Even the injunction with regard to obligatory and occasional ceremonies is enjoined because they yield results, as implied in the following passage: "For householders, Prajapatya ceremony" (V.P., 1.6.37). Therefore, as the performance of actions has to be understood as a means for attaining their respective results, the accruing of agreeable and disagreeable results is inevitable, even though they are performed without any desire for fruits, just as a seed sown must grow into a tree and bear fruit. Hence, actions ought not to be performed by an aspirant for release, because the results are incompatible with release. Sri Krsna answers such objections:
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+ननु वैदिककर्माण्यपि लौकिककर्मवत्फलेच्छाविरहेऽपि स्वशक्त्यनुरूपं फलं प्रयच्छन्ति ।
 </details>
 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
@@ -343,6 +368,10 @@ But, one may argue thus:—Are not all acts such as Agnihotra, Darṣa-pūrṇam
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१०-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
   
@@ -751,6 +780,21 @@ V. Complete inaction is impossible as already established in earlier chapters. T
 <details><summary>सिद्धप्पाराध्यः (वीरशैवभाष्यम्)</summary>
 
 पूर्णत्याग एव त्यागशब्दार्थः कुतो न स्यादित्यत्राह । देहभृता प्राणिमात्रेण अशेषतः पूर्णतः त्यक्तुं न हि शक्यम् । अन्ततः शरीररक्षणार्थं भोजनादीनां वा कर्मणामनिवार्यतैवेति सर्वानुभवसम्मतम् । अतो यस्तु कर्मफलत्यागी न तु कर्मत्यागी स एव त्यागित्यभिधीयते ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+**रा. कृ.भा.** परिणामे सन्न्यासत्यागयोरैक्येऽपि प्रारम्भे वैषम्यं तत्र च त्यागः श्रेयान् यतो हि देहं बिभर्ति धारयतीति देहभृत् तेन देहभृता शरीर धारिणा, अशेषत: सम्पूर्णतया कर्माणि क्रियास्त्यक्तुं न शक्यं शक्यमिति क्रिया विशेषणाम् । सा च त्यजनानुकूलव्यापाररूपा । तु इति पक्षान्तरे यः कर्मणां फलानि 20है देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः ।  
+त्यजति तच्छीलः यः स्वभावतः कर्मफलानि त्यजतिः स त्यागी स एव त्यागी इतीत्थमभिधीयते कथ्यते । एवं काम्य-कर्मणां न्यासः सन्न्यासः सर्वकर्मणां फलत्यागः, त्यागः इत्येवं सन्न्यासो व्याप्यः त्यागो व्यापकः । कर्मापेक्षया कर्मफलत्यागः श्रेयान् सुकरश्च ।
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (हि) (यान्त्रिक-पाठः)</summary>
+
+**संगति —**  अब भगवान कर्म त्याग रहे हैंरा॰ कृ॰ भा॰ सामान्यार्थ - हे अर्जुन ! क्योंकि शरीर धारण करने वाले प्राणी द्वारा पूर्णरूप से कर्मों का त्याग किया ही नहीं जा सकता । इससे विपरीत जो सम्पूर्ण कर्मों के फलों का सहजत: त्याग कर देता है वहीं त्याग इस प्रकार कहा जाता है ।
+
+**व्याख्या -**  परिणाम में संन्यास और त्याग के एक होने पर भी सन्यास की अपेक्षा याग श्रेष्ठ है। क्योंकि शरीर धारण करनेवाला सम्पूर्ण क्रियाओं का त्याग कर नहीं सकता । कोई कितना भी करे पर शरीर की क्रियाएँ सहजत: होंगी ही। फिर तो 'गुड़ खाओ गुलगुला छोड़ो' यही परिस्थिति बन गई । इससे विकल्प में कर्मफल सम्पूर्णतया त्यागे जा सकते हैं । इसलिए कर्मफल का त्याग करनेवाला ही त्यागी, कहलाता है । सारांश यह है किसन्यास व्याप्य है और त्याग व्यापक । सन्यास कठिन है और त्याग सरल । कि बहुना - कर्म संन्यास से कर्मयोग नामक त्याग श्रेष्ठ भी है ।
+
+</details>
+
 </details>
 
 </details>

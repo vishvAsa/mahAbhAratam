@@ -105,6 +105,11 @@ The rishis who know the high truth that You are the Supreme Brahman proclaim of 
 
 [[१२-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
@@ -142,6 +147,10 @@ The rishis who know the high truth that You are the Supreme Brahman proclaim of 
 
 </details>
 
+<details><summary>सच्चिदानन्देन्द्रः (क) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </details>
@@ -298,6 +307,12 @@ The rishis who know the high truth that You are the Supreme Brahman proclaim of 
 एवमेव शास्वतं नित्यं दिव्यमप्राकृतं परंज्योतिस्स्वरूपमादिदेवं सर्वदेवानामपि आदौ विद्यमानं देवं अजं
 
 उत्पत्तिरहितं विभुं सर्वव्यापकं च आहुः । स्वयं चैव मे मह्यमेवमेव त्वत्स्वरूपं ब्रवीषि । अतस्त्वं साक्षात् परमात्मैव ॥ १३ ॥
+</details>
+
+<details><summary>रामभद्राचार्यः - राघवकृपाभाष्यम् (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+
 </details>
 
 </details>
