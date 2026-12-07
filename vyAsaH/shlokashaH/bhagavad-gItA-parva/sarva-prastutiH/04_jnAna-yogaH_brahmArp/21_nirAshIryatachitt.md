@@ -143,6 +143,11 @@ The aspect of knowledge in karma was taught in sloka यस्य सर्व�
 इति वैजयन्ती।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+सर्वयः परिग्रहः सर्वपरिग्रहः । स च खकीयताभिनानः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 निराशीः निर्गतफलाभिसन्धिः – The meaning of निराशीः is not giving up every desire such as attaining कर्मपौष्कल्य that is abundance of karmayoga which is to be desired. So it is commented as निर्गतफलाभिसन्धिः – not having desire in fruits of karma which are done. यतचित्तात्मा यतचित्तमनाः, - The word यतचित्तात्मा indicates what is to be controlled and so the difference between what is controlled and the controller has to be highlighted. So the meaning of आत्मा is to be noted here. It means मनस् or mind here. चित्त means a particular state of the mind - अवस्थाविशेष. The same meaning can be seen in SriBhashya (2-4-5) while commenting on the sutra ‘हस्तादयस्तु स्थितेऽतो नैवम्’ where the Brihadaranyaka mantra ‘दशेमे पुरुषे प्राणाः आत्मा एकादशः (बृ. 5-9-4)’ the word आत्मा is given the meaning मनस्. Bhashyakarar comments there – ‘अध्यवसाय-अभिमान-चिन्तावृत्ति-भेदात् मन एव बुद्ध्यहङ्कार-चित्त-शब्दैः व्य पदिश्यते इति एकादशेन्द्रियाणि’. So the meaning is विषयान्तरचिन्तारहितमनाः - having a mind which does not think of anything other than the Self. In

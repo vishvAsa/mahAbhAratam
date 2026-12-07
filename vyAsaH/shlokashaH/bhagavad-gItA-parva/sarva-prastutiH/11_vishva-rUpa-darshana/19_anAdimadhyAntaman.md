@@ -298,6 +298,15 @@ How, in one divine body, can there be many stomachs etc.; This is possible in th
 **एकस्मिन् मुखे नेत्र-द्वयम्** इति -- एकैकस्मिन्न् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अत्रानेकशशिसूर्याभावादित्यर्थः । माभिमतमिति ।
+
+पृथगिति । अतोऽशानसारश्य-
+
+इतः - भत्र गीतायामुक्तात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एकस्मिन् दिव्य देहे दिव्य देहे अनेकोदरादिकं कथम्? – In one divine body how can many stomachs etc be present?

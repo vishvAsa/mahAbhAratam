@@ -157,6 +157,11 @@ Behold in this wonderful phenomena the lordly power inherent to Me, the son of V
 युज्यत इति व्युत्पत्त्या स्वाम्यादेर् अत्र योग-शब्दार्थतोक्ता।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+वैषम्यादुदालीनत्यं सम वैषम्यांशान्निवृत्तत्वम् । चैपम्यादबुदा सानत्वमिति पसको वा ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 10) इति – What was started in the fifth sloka न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम् is being taught here also and so Bhashya is मम ऐश्वरं योगं पश्य. And the bhashya वसुदेव सूनोः is according to what is going to be told in next sloka अवजानन्ति मां मूढाः. This indicates HIS अवतारस्वरूप which hides HIS nature of Supreme Lordship due to HIS unsurpassable सौलभ्य.

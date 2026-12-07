@@ -146,6 +146,15 @@ It is noted in Sattva. The idea is that it is rooted in the knowledge of the mea
 That Sattva generates the knowledge of things as they really are, has been taught in: 'From Sattva arises knowledge' (14.17), and it will be further declared: 'That reason by which one knows action and renunciation, what ought to be done and what ought not to be done, fear and fearlessness, bondage and release, O Arjuna, is Sattvika' (18.30).
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+इति ॥
+
+ननु यदिति कर्मविशेषणम्, एवं सति स इति कथं त्यागविशेषणमिति चेत्-स इत्यस्य तत्कर्मसंवन्धीत्यर्थः । यदित्यस्य त्यक्त्वेति त्यागक्रिया विशेषणत्वे तु न स क्लेशः ; दूरान्वयः स्यात् ।
+
+फलसङ्गकर्तृत्वत्यागो हि सात्विकः, अकरणे प्रत्यवायभिया नित्यानुष्ठाने प्रत्यवायानुवादरूपफलोदेशात् कथं फलत्याग इत्यवाह मदिति । आराधन धियैवानुष्ठानम्: प्रत्यवायानुत्पाद आनुषङ्गिकः । श्रीःजीराअ 18. 10
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 सत्त्वं हि यथावस्थितवस्तुज्ञानम् उत्पादयति इति उक्तम् – It was told that satva gives rise to knowledge of the true nature of objects,

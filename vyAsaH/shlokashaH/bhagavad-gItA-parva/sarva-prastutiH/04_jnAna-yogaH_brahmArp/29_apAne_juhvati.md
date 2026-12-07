@@ -185,6 +185,17 @@ All these, according to their liking and capacity are engaged in performing the 
 उपसंहार-स्थं **सनातनं ब्रह्म यान्तीत्य्** एतद् अपि व्याख्यातम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+ते इति । प्राणायामा] इत्यर्थः ।
+
+उक्तानां कर्मयोगानां नैतिकत्वं वक्तुप्रारम्भः । तोऽपि ततो मे सिद्धिः। अत एव
+
+सहयज्ञैरिति नित्यनैमिविवि अयोवादिधर्मानुष्ठायिनः। प्रसरस्य, यो भुण्टे स्तेन एव सः' इति आवश्यकत्वस्य अकरणे प्रत्यवायस्य च मत् । देशान् भानुवतीह इत्यदितश्च । काभ्यफलेककर्मीष्ठानाधिकारसम्पादने तदुपयोग इति व्यकमुतरलोके ।
+
+महायज्ञ पूर्वकेति । महावशप्रभृतिकेत्यर्थः । एवमुत्तरलोकेऽपि । सनातनं न यान्ति ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 प्राणायामपरेषु त्रिषु अपि अनुषज्यते नियताहारा इति – Since आहारनियम or controlled intake helps directly and indirectly, it is commonly applicable to all the three types of Pranayamas. niyata aahaara - controlling intake - aitareya upa (1-2-1 to 1-2-3) - after creation of humans, ashanaaya and pipaasa came and asked Brahman to show them a place where they both can

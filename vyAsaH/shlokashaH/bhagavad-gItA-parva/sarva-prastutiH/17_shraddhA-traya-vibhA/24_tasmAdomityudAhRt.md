@@ -121,6 +121,11 @@ Now the way in which the three words Om, Tat and Sat get associated with Veda No
 स्वर्ग-साधनत्वेनानुष्ठाने अपवर्ग-साधनत्वेनानुष्ठाने च प्रणवान्वयः साधारण इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+औतत्सदिति श्री मगवद्गीतासूपनिषत्सु इत्येवान्ते पाठ: प्राचीन इति इतो ज्ञायते ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विधानोक्ताः - vidhaana is the vaakya which is found in Veda and enjoins a karma. The fact that

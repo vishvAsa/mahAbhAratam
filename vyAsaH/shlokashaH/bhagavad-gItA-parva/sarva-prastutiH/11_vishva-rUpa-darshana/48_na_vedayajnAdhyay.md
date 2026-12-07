@@ -163,6 +163,11 @@ In this form, which represents My real nature, I cannot be realised by such mean
 इति श्रुत्या वेद-यज्ञादीनां भक्ति-द्वारा दर्शन-साधनत्व-प्रतीतेः कथमयं निषेध इति शङ्का-वारणाय **केवलैर्** इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अप्राकृतं रूपमिदं द्रष्टुमशक्यमित्युक्त कृष्णरूपस्त्यापि दृश्यमानत्वमनुपपन्नं स्यादिति भावः । श्रमगगीता- 11, 48-50.
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यथावदवस्थितः - Sloka says एवं रूपः न शक्य अहं नृलोके – If एवं रूपः is taken to mean अप्राकृतरूप, then HIS form being seen as such by all in Krishnavatara will not be reasonable. So यथावदवस्थितोऽहम् is the explanation with respect to Arjuna who has such bhakti. The form seen by Arjuna is

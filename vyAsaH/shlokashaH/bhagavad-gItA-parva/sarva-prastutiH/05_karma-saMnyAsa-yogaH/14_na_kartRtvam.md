@@ -87,6 +87,11 @@ When the world of embodied selves exists in conjunction with the Prakrti in the 
 **न सृजतीत्य्** अत्र "सृज विसर्गे" इति धातोस् त्यागार्थत्वे कर्तृत्वादि-त्रयं स्वीकरोतीति वाक्यार्थः स्याद् इति तद्-व्युदासायाह -- **नोत्पादयतीति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+स्थित कर्तृत्वापलापः कथमिति शङ्कायामिति आदिः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्य देवतिर्यङ्मनुष्यस्थावरात्मना प्रकृतिसंसर्गेण वर्तमानस्य लोकस्य – The word लोकस्य means the various types of people existing in this world and so to teach the varieties in this world it is said as देव, तिर्यक्, मनुष्य, स्थावर. देवाद्यसाधारणं कर्तृत्वं, तत्तदसाधारणानि कर्माणि तत्तत् कर्म जन्य - देवादिफलसंयोगं च, अयं प्रभुः अकर्मवश्यःस्वाभाविकस्वरूपेण अवस्थितः आत्मा न सृजति, नोत्पादयति; कर्तृत्व – Means प्रयत्न etc. effort. कर्माणि means activities of senses and body. If the doership and others were natural to the Atman (Self), it should have been identical in case all selves. But it is not so. That is indicated as देवादि-असाधारणं कर्तृत्वम्.
@@ -159,6 +164,15 @@ The meaning is that agency, etc., do not originate from the natural or pristine 
 वासना-हेतु-वैचित्र्य-सिद्ध्यर्थं **देवाद्याकारेत्य्** आद्य् उक्तम्।  
 यथा तप्तायः-पिण्डे वह्नि-संसर्गाद् वह्नित्व-बुद्धिः, तथा ऽत्रेति दर्शयितुं **संसर्ग-कृत**-शब्दः।  
 **वासना-कृतं** वासनाख्य-विशेष-हेतूपाधिकम् इत्य् अर्थः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+पुरे मास्ते इति शाङ्करान्वयनिरासावेवम् । क्रियाधिकरणत्वेन क्रिया कलेधि करणत्वेन ।
+
+एकरूपम् भगवा कैङ्कर्यैकरूपम् । अतो न नित्यमुक्तयोरिव नानारूपता स्यादिति शङ्क्यम् ।
+
+भन्न घातोः सृज बिसर्ग इत्युक्तत्यागार्थकत्वे इत्यन्वयः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

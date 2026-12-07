@@ -144,6 +144,13 @@ If the mind identifies the self with Prakrti and its Gunas, it is Sankalpa, i.e.
 एवं-विध-काम-सङ्कल्प-राहित्ये पण्डित-शब्दाभिप्रेतं हेतुम् आह -- **प्रकृति-वियुक्तेति**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+कम्। किञ्चित् वक्कन तान्तरसवात निर्वाहः स्यात्, यदि तु
+
+सम्भवत् कामान् 6-24 स्पोकन अस् विवित्साधारणम्, सङ्कल्पवर्जनं विदुषः । कर्मान्त वात्मयाथ. स्मशानादिना स्वरपद्यते । व्यवस्था कर्म निती चकवा | अ कर्मणो ज्ञानाकारएसए वृणोति-- पेचित् करोति सः ॥ अस्थिरप्रकृतौ
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तम् - एवं कर्म कुर्वाणं पण्डितं कर्मान्तर्गतात्मयाथात्म्यज्ञानाग्निना दग्धप्राचीनकर्माणम् आहुः तत्त्वज्ञाः – फ़्फ़्फ़्फ़्Such a knowledgeable one is told to be having all his sins burnt by the fire of the form of the knowledge of the real nature of the Self – by those well versed in the shastras.

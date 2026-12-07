@@ -197,6 +197,11 @@ The meaning is that by practising the knowledge of the self in this way, he beco
 इति विनष्टशब्देन स्मारितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रयोज्यकर्मेति । वीरणाः कटरूपेण कार्यन्ते इत्यत्र वीरणानामिव अवशस्य न कृतिकर्मकारकत्वम् । न हि बोरणानां कटभाववत् अवशस्थ कर्मभावः । अत एव कर्मेति द्वितीयन्तं कृत्वा प्रतिशब्दोऽध्याहृतः । शाङ्करे प्रतिशब्दो भ्रष्टः स्यात् । श्रीभगवद्रीता म. 3. 8.
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आत्मज्ञानायोद्युक्तो विपरी विपरीतो तो विनष्टो भवति इत्यर्थः – It is not that one simply gets a name that he is a मिथ्याचार but he will be completely lost. The words विपरीत and विनष्ट in Bhashya indicate that because of उपायवैपरीत्य that is what is done is contrary to the means, फलवैपरीत्य ensues, that is the result will also be contrary and one will be lost. This was also highlighted in second chapter starting with ध्यायतो विषयान् पुंसः… and ending with बुद्धिनाशात्प्रणश्यति. The word प्रणश्यति is told here as विनष्टो भवति.

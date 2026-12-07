@@ -140,6 +140,11 @@ Among them, some in fear, on seeing Your extremely terrible and wonderful form, 
 एतेनापि **केचिद्** इत्यस्य देव-विशेष-विषयत्वं सिद्धम्, अन्येषां तु भूतानां पलायनस्य वक्ष्यमाणत्वात्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मनेन विश्वरूपेस्यस्य विश्वाश्रयरूपेत्यर्थ उको भवति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तेषु एव केचिद् अति उग्रम् अति अद्भुतं च तव आकारम् आलोक्य भीताः प्राञ्जलयः स्वज्ञानानुगुणं स्तुतिरूपाणि वाक्यानि गृणन्ति - उच्चारयन्ति – Among them only some being extremely frightened on seeing your extremely scary and most marvelous form, utter sentences of the form of prayers according to their knowledge with folded hands.

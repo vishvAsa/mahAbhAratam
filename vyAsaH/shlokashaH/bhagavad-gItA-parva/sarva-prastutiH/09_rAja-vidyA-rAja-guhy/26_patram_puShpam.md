@@ -88,6 +88,13 @@ Whoever offers to Me with true devotion a leaf, or a flower, or a fruit or water
 इत्यादि।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+देवाद्यर्थयागादीनां श्रमसाध्यानामपि भगवदाराधनत्वमुक्तम्, अल्पार्चनादेरपि फलाधिपत्यमाह ।
+
+भूतानिति । भूतान् प्रेतगणाञ्चेति पुंलिङ्गप्रयोगोऽपि ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मद्याजिनाम् अयमपि विशेषोऽस्तीत्याह –

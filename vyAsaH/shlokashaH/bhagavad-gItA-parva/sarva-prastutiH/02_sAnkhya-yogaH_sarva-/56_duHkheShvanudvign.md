@@ -138,6 +138,11 @@ He is free from desire and anger; desire is longing for objects not yet obtained
 तदधीनो ज्ञान-विशेष इह तच्-छब्देनोपचर्यते।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रजातीत्यच प्रशब्ददर्शितवक्ष्यमाणावस्थाको बैलक्षण्यम् । स च समासमस्यागः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्तरं ज्ञाननिष्ठस्य ततः अर्वाचीना अदूरविप्रकृष्टावस्था उच्यते

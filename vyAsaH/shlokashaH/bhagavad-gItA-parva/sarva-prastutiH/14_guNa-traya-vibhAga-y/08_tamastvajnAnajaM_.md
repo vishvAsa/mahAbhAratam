@@ -49,6 +49,11 @@ title = "08 तमस्त्वज्ञानजं विद्धि"
 विपर्यय-ज्ञानस्य तमो-जनकत्वं पापानुष्ठानादि-द्वारा।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+जाया में स्यात् । प्रजायेय । 'वित्तं मे स्यात् । अथ कर्म कुर्वीयेत्युपनिषत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 भारत Hey Arjuna, तमः The quality of tamas अज्ञानजं विद्धि know that it causes ignorance. सर्वदेहिनां मोहनम् Know that it causes delusion to all embodied selves. तत् That quality of tamas प्रमादालस्य निद्राभिः निब᳔ाति binds the selves deeply through erroneous acts, indolence or laziness and sleep.

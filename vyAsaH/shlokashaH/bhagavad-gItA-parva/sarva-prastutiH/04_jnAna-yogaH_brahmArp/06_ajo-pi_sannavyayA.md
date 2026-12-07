@@ -99,6 +99,11 @@ Without forsaking any of the My special alities, as supreme rulership, birthless
 इत्यादिभिः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मत्रैवं समाधिश्लोक:- अनुज्झन्त्वनादो भवेत् शुद्धसस्थाकृतिः सत्य इच्छानुरूपोऽवतारः । सा धर्महान सतां जाणहेतोः दङ्गुप्तवित् स्यात् पुनर्जन्महीनः इति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अवतार प्रकारम्, देहयाथात्म्यम्, जन्महेतुं च आह-
@@ -197,6 +202,11 @@ Prakrti means one's own nature. The meaning is that by employment of My own Natu
 अस्यां योजनायां प्रकृति-शब्दो ऽवतारोपादान-भूत-दिव्य-विग्रहम् एवाह।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मायका रोम्नीतमर्जुनाभिप्रायम् उत्तरश्लोकस्थ पदमम्यतया दर्शितं विशदयति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 स्वां प्रकृतिमधिष्ठाय आत्ममायया सम्भवामि – Here the word प्रकृति does not mean matter made of त्रिगुणs as it is also seen being used in Gita itself such as ‘प्रकृति स्वामवष्टभ्य विसृजामि पुनः पुनः’ (गी. 9-8). Because during his अवतारs or manifestations, matter is not the cause of HIS divya mangala vigraha. This is told clearly in several places such as, ‘न भूतसङ्घसंस्थानो देहोऽस्य परमात्मनः’ (भा.), ‘न तस्य प्राकृता मूर्तिः मांसमेदोऽस्थिसम्भवा’ (वराह. पु.34-40) and so on. प्रकृतिः स्वभावः, - So the meaning of work प्रकृति has to be taken as that which is applicable in the context of HIS manifestation and that is स्वभावः. It is said in निघण्टु as ‘प्रकृतिः पञ्चभूतेषु स्वभावे मूलकारणे’ – so all these are possible meanings. It is also found in एकायनश्रुति as ‘नित्यलिङ्गा स् वभावसंसिद्धिः’ (रहस्याम्नायब्राह्मण). So as it is the extraordinary unique characteristic of paramatman alone and is without any limiting adjuncts (it is निरुपाधिक) it is said using स्वभाव shabda. स् वमेव स्वभावमधिष्ठाय – Though the word प्रकृति is taken in the sense of स्वभाव, Bhashya says स्वमेव in order to differentiate Paramatman from Jivatmans who may get associated with
@@ -292,6 +302,13 @@ The character of My own Nature becomes evident from the following Srutis: 'Him w
 इत्यादिनाऽऽकार-विशेषं चाभिधाय इति।  
 सर्वासु चासु श्रुतिषु विलक्षण-स्थान-विशिष्टत्व--वर्ण-विशेष--पुरुष-शब्दादिभिः  
 पूर्वोपात्त-पुरुष-सूक्त-वाक्यैकार्थत्वं सिद्धम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+स्यर्थः । स्वस्वरूपं हि 'आदित्यवर्णं तमसः परस्तात्' (पु.), 'क्षयन्तमस्य रजसा पराके' (सा. उ. १७.२.४. २), य एषोऽन्तरादित्ये हिरण्मयः पुरुषः' (छा. १. ६.६), 'तमिमयं पुरुषो त्रिगुणोपादानकत्वाभावात् ।
+
+सूक्तिरिय वक्यकारीया या द्रविडाचार्याणां वेति वेदार्थसङ्ग्रहान्ते अस्पष्टम् । सारे (1-1-21) पाक्यकारीयत्वं रूपम् । अत इह 'इति' इत्यस्य इत्यत्रेत्यर्थः । एवम्भूतवाक्यप्रन्थस्थळे मिडाचार्या आडुरित्यर्थः । तवत्यद्रमिड भाष्यतात्पर्यान्तरमेष यद्वेत्युच्यते । वापणकारका ब्रह्ममन्दी नतु बोधायनः । स तु वृत्तिकारः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
@@ -439,6 +456,11 @@ Hence, without abandoning My essential attributes which belong to Me the Lord of
 > देव-तिर्यङ्-मनुष्यादि-चेष्टावन्ति स्व-लीलया॥ (वि॰ पु॰ 6।7।70)  
 
 इत्यादि भगवत्-पराशर-वचनं स्मारितम्।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+माहारजनं कुसुम्भरागरखितम् ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

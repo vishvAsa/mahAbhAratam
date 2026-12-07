@@ -101,6 +101,11 @@ Of a person whose attachment to all objects is gone because of his mind being es
 धातोर् अश्लेषे कारणापत्तौ च प्रयोगात् तद्-व्युदासाय **क्षीयत** इत्य् उक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+धातोः अश्लेषे कारणापतौ च प्रयोगात् द्वघुदात्ताय श्रीयत इत्युक्तम् ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 आत्मविषयज्ञानावस्थितमनस्त्वेन – Due to giving up attachment etc consciously, such a person’s mind will be firmly established in the contemplation of the knowledge of the Self. So now there will be no need to control it any more.

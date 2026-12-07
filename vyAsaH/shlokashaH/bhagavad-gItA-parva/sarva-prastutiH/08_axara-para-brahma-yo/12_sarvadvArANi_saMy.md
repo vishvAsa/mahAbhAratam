@@ -358,6 +358,15 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 अतः प्रणवस्य भगवद्-वाचकत्वं समाध्य्-उत्क्रमणाद्य्-अवस्थासु तेनैव भगवद्-अनुस्मरणं च सिद्धम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मस्तरितं व्यवदितम् । रुद्रशरोरकपरमात्मविषयकमित्यर्थः ।
+
+अम्तकाले वागिन्द्रियशक्तिरस्ति चेत् ओमित्याह । न चेत्, मनसा गृह्यत इयर्थः ।
+
+ननु गीतायां स्थितं मामित्येतत् याशवल्क्यवचनेऽपि पतितमिव । तदनुस्मरेदित्येष स्यादित्यवाह अनेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ओम् इति एकाक्षरं ब्रह्मब्र ह्म मद्वाचकं व्याहरन्, - uttering the single syllable ‘Om’ which is Brahman which connotes ME (or which is my NAME),

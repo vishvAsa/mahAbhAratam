@@ -88,6 +88,11 @@ There is no restriction as to the time of My birth;
 मन्व्-अन्तर--महा-कल्पादि-रूपो वा काल-नियमो नास्तीत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+न कालनियमोऽस्मत्सम्भवस्य ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 न कालनियमः अस्मत्सम्भवस्य; - The fact of there being no limitation or restriction of Yuga is told in sloka itself. So the meaning of यदा यदा is told as no restriction of time within a Yuga. This means there is no restriction of the nature of – - It is not like a Jiva for whom when the fruits of punya and papa become mature - It is not that at a pre-determined time out of HIS own will Lord will manifest - It is not at the beginning of manvantara or during mahakalpa etc. There are no such time restrictions

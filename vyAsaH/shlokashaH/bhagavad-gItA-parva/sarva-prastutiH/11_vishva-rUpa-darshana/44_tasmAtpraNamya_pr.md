@@ -65,6 +65,11 @@ Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your
 **प्रणम्य प्रसादये** -- प्रसादार्थं प्रणमामीत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रणिधाय प्रकर्षेण भूमौ निधाय ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तस्मात् For that reason, अहं प्रणम्य I having bowed down to you in reverence, कायं प्रणिधाय and falling at your feet like a stick, ईशम् ईड्यं त्वां प्रसादये pray you who is All Controller, and worthy of being prayed to, to be pleased with me. देव O Lord, पिता पुत्रस्य सखा सख्युः इव just as a father tolerates the blunders of a son and a friend tolerates the mistakes of a friend, in the same way

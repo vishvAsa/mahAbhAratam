@@ -43,6 +43,11 @@ title = "13 यज्ञशिष्टाशिनः सन्तो"
 उत्तरार्धं तु "**तैर् दत्तान्**" इत्य्-आद्य्-उक्त-चोरत्व-प्रपञ्चन-रूपम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+कुण्डलितं तालेको मास्ति । शात्संव आत्मनः
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यज्ञशिष्टाशिनः सन्तः Those who carryon their living by partaking what is left over after offering to the Lord in sacrifices सर्वकिल्बुषैः मुच्यन्ते they will get rid of all blimishes that are being accumulated from beginningless time and which are opposed to attaining the vision of the Individual Self. ये पापाः आत्मकारणात् पचन्ति Those sinners who cook food (given by परमपुरुष for His worship through the Gods) for selfish needs and eat ते तु अघं भुञ्जते they eat sin only (meaning cook food for attaining hell only being turned away from realizing the Self). Gist: Gist: Those who live only by partaking what is left over after offering to the Lord will get rid of all their accumulated blemishes which is stopping them from realizing the Individual Self. But those use all things given to them for worshipping the Lord for their own selfish needs, will only go to hell being turned away from realizing the Self. They eat sins means they eat food not offered to the Lord and so it becomes the cause of sin and hence called as sin itself.
@@ -266,6 +271,11 @@ Sri Krsna says that, from the standpoint of the world as well as that of the scr
 
 इति वचनाभिप्रेतम् आह -- **नरकायैवेति**।  
 न पुनर् ऐहिकायामुष्मिकाय वा सुखायेति भावः।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+'पश्चसु सम्मार्ज बुली पेषण्युरस्करः । कण्डनी बोदकुम्भश्च इत्युकवघरथानामि । गृहस्थस्य प्रद्यातादिसाधनम् । कण्डनी
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

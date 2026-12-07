@@ -130,6 +130,11 @@ Know that all these are forms of Karma Yoga, which have been previoulsy defined 
 प्रति-दिवसं पाप-हरणेनोत्तरोत्तर-सत्त्वोन्मेष-हेतुत्वेनात्यन्तोपयुक्तत्वं च सूचितम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मनुष्ठेयत्वमिति । उपदिश्येत्यनुषङ्गः । मन्यथा अभिद्दिनमिति परीणामनीयम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तान् उक्तलक्षणान् उक्तभेदान् – The meaning of एवं बहुविधाः in mula sloka is explained thus. The meaning of उक्तलक्षण is as explained earlier – karmayoga has ज्ञानाकार as it has the knowledge of Self as an integral part. The word सर्वान् indicates all the varieties and sub-varieties everything

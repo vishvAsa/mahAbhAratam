@@ -254,6 +254,11 @@ That supreme light, reaching which they do not return any more is the self, whic
 तस्माद् अत्रात्यन्त-भिन्नयोर् जीव-परयोर् विभूति-तद्वद्-भावेन विशिष्टैक्याद् विशेषण-भूतो जीवो निष्कृष्य व्यपदिश्यमानः प्रधानापेक्षयांश इति व्यपदिश्यत इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+तमस इन्द्रियसम्बन्धप्रतिघातकत्वे तमोव्यवहितयस्तुसम्बन्धो न स्यात् । अतस्तपसो न घयाचारकत्वम् । अनुभवानुरोधात् तमोरहित वस्तुसम्बन्धरूपो विशिष्टेन्द्रियसम्बन्धः प्रत्यक्षहेतुरिति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः, - Having attained which one does not retun to samsara, that is exalted place, supreme light.

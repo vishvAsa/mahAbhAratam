@@ -231,6 +231,11 @@ some, caught between the teeth are seen with their heads crushed to powder.
 अर्वाचीनास् त्व् अविश्वसनीया इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+मे दहतु पात्तयतु इति यथाई पृथग्वा, याचतामिति सामान्यतो वा क्रियाभ्याहारः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्र केचित् चूर्णितैः उत्तमाङ्गैः दशनान्तरेषु विलग्नाः संदृश्यन्ते – and there some are seen caught in between teeth with their heads crushed to powder.

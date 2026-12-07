@@ -232,6 +232,11 @@ Thus, he who can see actions as included in contemplation on the reality of the 
 योग्य-पर्यायेण युक्त-शब्देनात्राभिधेयम् इत्य् अभिप्रेत्य **मोक्षायार्ह** इत्य् उक्तं -- "**स बुद्धिमान् स युक्त**" इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+बुनकर्मशिनेऽनुनेय ने ग्रीनफलयोग्यत्यमेव हि य नाभिधेयमित्य मोक्षापाई इत्युक्त
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 एवम् आत्मयाथात्म्यानुसन्धानगर्भं कर्म यः पश्येत् स बुद्धिमान् कृत्स्नशास्त्रार्थवित्, मनुष्येषु स युक्तः मोक्षायार्हः स एव कृत्स्नकर्मकृत् कृत्स्नशास्त्रार्थकृत् – In this way one who views karma which has in it the contemplation of the real nature of the Self is an intelligent one. He is the one who knows what is to be known from the entire shastras. He is a युक्त meaning one who deserves liberation. He is the one who performs all that is ordained in the shastras.

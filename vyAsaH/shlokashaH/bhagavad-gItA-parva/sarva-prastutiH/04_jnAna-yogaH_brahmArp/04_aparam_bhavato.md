@@ -391,6 +391,13 @@ Can the birth of the Lord of all, who is antagonistic to all that is evil and wh
 इत्य् अयम् आशय इत्य् अन्वयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+भ्यायपरिशु दं विस्तरेण द्रष्टव्यम् । अस्मदीयवैशेषिकरसायनेऽपि ।
+
+कदा च जन्म १ किमर्थं च जन्मेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Lord Krishna, whose nature is characterized by उभयलिङ्ग – that is being opposed to anything defiling and an abode to only innumerable auspicious qualities, who is सर्वेश्वर – overlord of all, सर्वज्ञ all-knowing, knowing,

@@ -89,6 +89,13 @@ Arjuna said To show favour to me, who is deluded by the misconception that the b
 **दूरतो निरस्त** इति संस्कारस्यापि तिरस्काराद् अपुनर्-अङ्कुरं विनष्ट इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+देवरपरम ईश्वरपदस्य सङ्ख्या रुद्रार्थकत्वात् तत्सम्बन्धरूपवरं स्यादिग्न प्रष्टुराशयः ।
+
+मादिपदेन यत्तदुभरश्लोकादिरूपस्याध्यर्जुनवाक्यस्य प्रहणच । प्रकृतिनिपूर्वलोकार्थ प्रति श्वित्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मदनुग्रहाय In order to grace me परमं गुह्यं the most secret teaching अध्यात्मसंज्ञितं known as aatma jnaana यत् वचः त्वया उक्तं that was taught by you, तेन मम अयं मोहः विगतः by that my delusion is destroyed.

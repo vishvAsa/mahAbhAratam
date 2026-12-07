@@ -142,6 +142,13 @@ Adhidaivata connotes Purusa. The Purusa is superior to divinities like Indra, Pr
 उपरि वर्तमानत्वम् इह न केवलं देशाद्य्-अपेक्षया, किन्तु भोग-प्रकर्षाद् अपीत्य् अभिप्रायेणेत्याह -- **इन्द्रेत्यादि पुरुष** इत्य् अन्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+विसर्गपदस्वारस्या देवमवर्णनेऽपि श्रद्धां जुह्वति सोभो राजा भवतीत्युक्तं देवशरीररूपभूतभवोद्भवकर होमादि सर्वे ग्राह्यमित्याशयेन अखिलं सानुबन्धमित्युक्तम् ।
+
+अधियज्ञशब्दवत् अधिभूतादिशब्दोऽपि नान्ययम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 पुरुषश्च अधिदैवतम् - अधिदैवतशब्दनिर्दिष्टः पुरुषः । अधिदैवतं - देवतोपरि वर्तमानः इन्द्रजापतिप्रभृति-कृत्स्नदेवतोपरि वर्तमानः, इन्द्रप्रजापतिप्रभृतीनां भोग्यजाताद् विलक्षणशब्दादेःभोक्ता पुरुषः । सा च भोक्तृत्वावस्था ऐश्वर्यार्थिभिः प्राप्यतया अनुसन्धेया – the one addressed by the word अधिदैवत is the पुरुष. अधिदैवतम् means one who is above what is related to the deities. He is above all deities such as Indra, Brahma and others. lated to the deities. He is above all deities such as Indra, Brahma and others. That means one who enjoys sense objects of shabda and others which are distinct compared to even the objects of experience enjoyed by deities such as Indra, Brahma and others. Such state of enjoyment is to be contemplated as to be attained by the ऐश्वर्यार्थिs.s.s.

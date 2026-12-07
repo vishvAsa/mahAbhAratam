@@ -439,6 +439,11 @@ By doing Upaasana to Him, he gets liberated (Purusha Sooktha); Brihadaaranyaka U
 अथर्वशिरः-प्रतर्दन-विद्यादिष्व् अपि रुद्रेन्द्राद्य्-अन्तर्यामि-परम-पुरुषोपासनम् एव विधेयम् इति स्थापितं शारीरके।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अत्पर्यप्रियस्मृतिसन्तान रूपमेवेति स्थितं स्यात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतः – For that reason – means, the word वेदन which is the means to liberation being of the form of भक्ति. 'तमेवं विद्वानमृत इह भवति, नान्यः पन्था अयनाय विद्यते' (पुरुषसूक्त), 'नाहं वेदैर्न तपसा न दानेन न चेज्यया । शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा ॥‘, ‘भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन । ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप ॥' (11-53, 54) इत्यनयोः एकार्थत्वं सिद्धं भवति । – By establishing that there is no other ‘upaya’ than परमात्मन् HIMSELF, it is also established according to shrutis that there is no other means than the knowledge of the nature of परमात्मन्. In स्मृति it is told that there is no other means than Bhakti towards HIM. Thus the words वेदन and भक्ति having same meaning is established. The other two aspects – that the upaya is not समुच्चित and that उपास्य is परमात्मन् only are अर्थतः सिद्ध – understood by these pramanas. By barring anything other than वेदन as the means, समुच्चयपक्ष is refuted and it also gets established that कर्म is only needed as अङ्ग or accessory. By treating the वाक्यs of श्वेताश्वतर उपनिषत् (तमेव विदित्वा अतिमृत्युमेति) and पुरुषसूक्त as addressing एकविषय, it gets established that the meanings of पुरुषसूक्त are inline with what is told in all other upanishats. Purushasukta is found in all four Vedas, that is its greatness.

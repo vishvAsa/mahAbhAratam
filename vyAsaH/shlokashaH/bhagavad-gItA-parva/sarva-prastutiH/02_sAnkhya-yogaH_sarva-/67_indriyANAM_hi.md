@@ -107,6 +107,17 @@ That mind, which is allowed by a person to be submissive to, i.e., allowed to go
 अनभिसंहित-देश-प्रापणं हि दृष्टान्तेऽभिप्रेतम् इति प्रदर्शयन् **हरतेर्** विनाशनार्थता-भ्रम-व्युदासाय चाह -- **विषय-प्रवणाम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+पूर्व बुद्धिनाशान् प्रणती अभियातिरुका तस्सुत्रमिति दष्टाप्राधिकच्यते ।
+
+अतिखरसम्लोष गूढार्थप्रकाशनम् अमेन सोकेनेत्यादिमा ।
+
+यन्मनः इत्यत्र एक द्वितीयान्तम अभ्यत् प्रथमान्तमिति स्वीकारे यदिति द्वितीयान्तं वेद, इन्द्रियमध्ये यदिन्द्रियमनु मरो विधीयते ये दोषमाह वाह्येन्द्रियानुविधाने इते । मनःपदं द्वितीयान्तं कृत्वा मनोऽनु यदिन्द्रिये विधीयप दोषमाह मनोनुविधाने इति । मनुस्मृतौ "इन्द्रियाणां हि सर्वेषां यद्येकं शन्द्रियमनेगाल क्षति प्रज्ञा तेः पादादिवोदकम् " इत्यका इन्द्रियमध्ये एकमिति प्रत्येकग्रहणात् तदैकरूप्यत्रापि युक्तवत्यवाह यद्येकमिति । अतो
+
+यदिति प्रथमान्तं प्रथमान्तमनोविशेषणमेवेति । मनुस्मृ यदुक्तम, तत् ज केवलेन्द्रियविषयम्, किन्तु मनोनुवृत्तेन्द्रियविषयमिति इतो ज्ञायत इति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इन्द्रियाणां विषयेषु चरतां विषयेषु वर्तमानानां – It is not mere स्पन्द (just a reaction etc) but actively engaged in the sense objects. The word वर्तमानानां indicates the औन्मुख्य or being agreeable to the sense objects. This is because all sense will not have विषयसञ्चार. This is also told later as ‘इन्द्रियाणि इन्द्रियार्थेषु वर्तन्ते कामकारतः’ (5-6). The words यत्, तत् used in this sloka are addressing the mind. Because that is the main thing responsible for losing knowledge. If the external sense organs follow the mind, there will not be प्रज्ञाहरण. This can also be seen in manu smruti as ‘इन्द्रियाणां तु सर्वेषां यद्येकं क्षरतीन्द्रियम् । तेनास्य क्षरति प्रज्ञा दृतेः पादादिवोदकम् ॥ (मनु.2-99) – Among all these senses, if one becomes slave to any one sense organ also such a person’s knowledge will drip away just like water from a torn skin-sack.

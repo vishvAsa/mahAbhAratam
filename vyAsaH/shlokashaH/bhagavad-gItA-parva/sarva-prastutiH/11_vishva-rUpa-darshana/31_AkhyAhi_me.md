@@ -42,6 +42,11 @@ title = "31 आख्याहि मे"
 भक्तस्य मे भयानक-रूप-प्रदर्शने को ऽभिप्राय इत्य् अज्ञानात् प्रश्न इत्याह -- **दर्शये**त्यादिना।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+समग्रान् सङ्गतं सेनामुखं यैस्तन् । न हि सर्वग्रह।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 उग्ररूपः भवान् कः Who are you having this most fierce form? मे आख्याहि Tell me. देववर O Lord, who is superior to all Goda, ते नमः अस्तु salutations to you. प्रसीद Be pleased. आद्यं भवन्तं विज्ञातुम् इच्छामि I would like to know you who is the aadipurusha. तव प्रवृत्ति न हि प्रजानामि I am unable to know this act of yours.

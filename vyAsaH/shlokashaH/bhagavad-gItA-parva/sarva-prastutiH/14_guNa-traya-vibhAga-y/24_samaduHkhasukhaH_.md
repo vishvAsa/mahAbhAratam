@@ -185,6 +185,11 @@ who, therefore, regards blame and praise as alike, namely, who treats with ealit
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+सुखदुःखयोः पृथगुक्तत्वात् प्रियाप्रियशब्दौ तद्धेतुविषयपराविति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत एव तुल्यनिन्दात्मसंस्तुतिः - आत्मनि मनुष्यत्वाद्यभिमानकृत गुणागुणनिमित्त स्तुतिनिन्दयोः स्वासंबन्धानुसंधानेन तुल्यचित्तः – And because of that discriminatory knowledge, he is equ And because of that discriminatory knowledge, he is equally disposed towards praise ally disposed towards praise or abuse – that means he understand that praise and disrespect towards self happen due to good and bad qualities that are due to identifying self with bodies such as human, god etc. and that they are not really related to the nature of Self, ature of Self,

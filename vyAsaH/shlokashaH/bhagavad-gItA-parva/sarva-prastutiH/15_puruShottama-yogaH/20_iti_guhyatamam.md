@@ -93,6 +93,11 @@ Thus, this Sastra, the most mysterious of all mysteries and which teaches My asp
 प्राग्-उक्त-शास्त्रानुवादता-भ्रम-व्युदासायाह -- **तवोक्तम्** इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+गीतार्थसङ्ग्रह रक्षायामेतदनुवादोऽस्ति (1) तत्र 'ये ते' इति, 'किमिवास्ति' इति च पाठः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 इति एतत् पुरुषोत्तमत्ववेदनं पूजयति –

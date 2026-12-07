@@ -138,6 +138,15 @@ The meaning is that they disregard Me, not knowing My higher nature which is an 
 **मनुष्यत्व-समाश्रयण-लक्षणम्** इति -- अजहत्-स्वस्वभावस्य अनितर-साधारणम् एवं-विध-मनुष्यत्वाश्रयणम् अपि वस्तुतः परत्वानुप्रविष्टम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+श्लोक हिशब्दद्योतितां प्रसिद्धि दर्शयितुं श्रुभ्युशहरणम् । सूयसे परिवर्तत इत्युभयत्र हीत्यस्यान्चयः । सूयत इति कर्तरि योगः । उत्पादयतीत्यर्थः ।
+
+अवजानन्तीत्यादि श्लोक मूढभाव प्रदर्शनव्याजेन मनुष्य वे परत्वप्रतिपादकम् ।
+
+मनुष्यत्व समाश्रयणहेतुभूत कारुण्यौदार्यादिकमन विवक्षितं स्यात् । उत्तरलोकमाध्यामे तथादर्शनात् । यद्वा परं भावम्-श्रेष्ठमाविर्भावमित्यर्थः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – If a question is raised is not Ishvara only the cause of ignorance? Answer is in Bhashya स्वकृतैः पापकर्मभिः it is due to ones’ own bad deeds. भूतमहेश्वरस्य मम अपार कारुण्यौदार्य-सौशील्यवात्सल्य निबन्धनं मनुष्यत्वसमाश्रयणलक्षणम् इमं परं भावम् अजानन्तो – परं भावम् अजानन्तः - The ignorant ones cannot know the difference between HIS Supremacy (परत्व) and ordinary human form (सामान्य मनुष्यरूप). So they get deluded when they see the same human form as found in all others here and that similarity in form makes them not perceive the Supreme nature of Bhagavan.

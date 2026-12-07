@@ -108,6 +108,15 @@ bliss. This is their specialty. Such noble ones are praised here. This is as tol
 प्रतीकोपासन-व्यवच्छेदार्थम् इदम् उक्तम् इत्य् अभिप्रायेणाह -- **अन्यूनम्** इति। अखण्डित-गुण-विभूतिकम् इत्य् अर्थः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+स्वर्गादिफलकाङ्क्षणायोगेपि देहयात्राचैहिकापेक्षा त्यागः कथमित्यवाह अनम्येति ।
+
+मध्ये प्रियेति, टीकायां सुखेति च शब्द मेदः ।
+
+आकृतिगणतुल्ये इति । भनिर्दिष्टशनामपि यत्र ग्रहणमिष्टं स माकृतिगणो व्याकरणशास्त्रे | अभ्यपदेश्ये इति यावत् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनन्यप्रयोजनाः not desiring for any other benefit and not able to support their very existence: not desiring for any other benefit and not able to support their very existence without contemplating on ME, having my contemplation as their sole benefit,

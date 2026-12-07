@@ -144,6 +144,11 @@ and even there into demoniac wombs. I hurl them into births, antagonistic to any
 ईदृशं प्रतिकूल-जन्म देवादि-चतुर्-विध-योनिष्व् अपि द्रष्टव्यम् इति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+असहमाना इत्यन्तेन लोकस्थ पदानि व्याख्यातानि । अथ वाक्शर्थमाह अहमिति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्र अपि आसुरीषु एव योनिषु क्षिपामि – Even there, I will throw them into births of demoniac nature only,

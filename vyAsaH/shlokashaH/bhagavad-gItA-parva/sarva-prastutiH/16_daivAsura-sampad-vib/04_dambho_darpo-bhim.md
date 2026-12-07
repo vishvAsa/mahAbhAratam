@@ -137,6 +137,11 @@ should not be च पार्थ Hey Arjuna, आसुरीं सम्पद
 इत्य् अस्योल्लङ्घनम् इहाभिप्रेतम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+स्वशब्दोऽयं धनवाचीति युक्तम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अतिमानः च – स्वविद्याभिजन-अननुगुणोऽभिमानः – Pride not suitable to one’s birth and education.

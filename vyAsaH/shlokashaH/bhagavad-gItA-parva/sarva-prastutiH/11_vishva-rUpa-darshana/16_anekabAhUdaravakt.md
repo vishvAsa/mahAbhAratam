@@ -135,6 +135,13 @@ As You are infinite, therefore, I see no end, no middle and no beginning for You
 आद्यन्त-रूपावच्छेदाभावात् तद्-उभय-निरूपणीय-मध्याभावो ऽपि सिद्धः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अनन्तरूपत्वमखशरीरत्वं विश्वरूपत्वादिति शाङ्करम्।
+
+द्वादशश्लोकप्रभृति षोडशइलो मागपर्यन्तः तात्पर्य चन्द्रिकाभागो नष्ट इति भाव्यम् । तावव्याख्यानासम्भवात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 नान्तं न मध्यम् – It does not mean that it is not visible even if present. Because Arjuna has दिव्य चक्षुस् and so it is because there is no end or beginning or middle to Lord’s form. This is also known from विश्वरूप. So देशतः and कालतः the absence of आदि, मध्य and अन्त is meant. Veda says विश्वतश्च क्षुरुत विश्वतो मुखो विश्वतो हस्त उत विश्वतस्पात् ।, परात्परं यन्महतो महान्तम् यदेकमव्य क्तमनन्तरूपम्. एकम्, अनन्तरूपम्. Everything is in it – उभे अस्मिन् द्यावापृथिवी अन्तरेव समाहिते उभावग्निश्च वायुश्च सूर्याचन्द्रमसावुभौ । And such wonderful form of Bhagavan cannot be understood or proved through logic – Vishnu Purana says अचिन्त्याः खलु ये भावाः न तान् तर्केण योजयेत्, Kathopanishat says नैषा तर्केण मतिरापनेया etc. Such is the wonderful form of Lord which Arjuna saw.

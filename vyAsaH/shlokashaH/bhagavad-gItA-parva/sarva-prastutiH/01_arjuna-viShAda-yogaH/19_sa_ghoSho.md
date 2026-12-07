@@ -183,6 +183,13 @@ Then, having heard that great tumult, Arjuna and Sri Krsna the Lord of all lords
 एवं भीमसेनादि-शङ्ख-चतुष्टय-विशेषे नाम-निर्देशो ऽपि।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+सिंहनादमिति । पार्क पचतीति प्रयोगे शके पाक्रामेदोन्वये व्युत्पत्यभावात् पच्यर्थो न विवक्षितः । ओमपार्क पचतीत्यत्र सामान्यविशेषरूपत्वेऽपि पाकत्वरूप सामान्यधर्मस्यापि मोदournपदेनैव ज्ञानत्शस् पच्यर्थाविवक्षैव युक्ता । पाकोद्देशेन ओनपाक विधानस्थले तु तद्विवक्षा स्यात् । अतः पचतोत्यस्य करोतीत्यत्रैव पवमानम् । अथ सिंहनादस्य पुरुषनादस्य च भिन्नत्वात् उपमाने कर्मणि चेति सूत्रात् णमुल् । तर कथं सिंह इव विद्येत्यनुकृत्वा सिंहनादं कृत्वेति विवरणमिति चेत् - ओदनपाकशब्दस्येव सिंहनादशन्दस्यापि पुरुषनादविशेषे भूरिप्रयोगसत्त्वात् नाल घटनादां न इत्यादाविष अमुल स्त्री य इति । तत्सूक्तपि सिंहनादमित्यस्य सिंह इवेत्येवार्थात् एकांश तुल्यम् ।
+
+शतुः -- शतृप्रत्ययस्य । हेत्वधैति । हेतुः प्रयोजनम्। फलम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Lord of Lords, Sri Krishna, who was charioteer of Arjuna and Arjuna sitting in that great chariot which was capable of winning over the three worlds, blew their divine conches Srimat Panchajanya and Devadatta shaking all the three worlds.

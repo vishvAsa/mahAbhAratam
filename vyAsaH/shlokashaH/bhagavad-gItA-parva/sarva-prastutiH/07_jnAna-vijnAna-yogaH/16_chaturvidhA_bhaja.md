@@ -196,6 +196,17 @@ Between them the difference is very little, as both of them seek wealth.
 ज्ञानम् इह शुद्धात्मानुभव-रूपं विवक्षितम् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+गोता जिवासोः पश्चात् अर्थार्थशब्दप्रयोगात् केवल्यभागपि कश्चित् भक्तपनुष्ठामौपयिकार्यार्थी बंसीति ।
+
+तयोरिति । एक एवाधिकार इति ममाध्यायगीतयाऽपि शाक्ते ।
+
+पदव्यास्थारूप भाष्यमवतारयति जिवासुशब्देनेत्यादिना ।
+
+मङ्गवानापि जिशापदप्रयोग दर्शयति यथेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 जिज्ञासुः – प्रकृतिवियुक्तात्मस्वरूपावाप्तीच्छुः; ज्ञानम् एव अस्य स्वरूपम् इति जिज्ञासुः इति उक्तम् – A A A जिज्ञासु is one who is desirous of attaining the pure nature of the Self dissociated with Prakruti. He is called such as the very nature of the Self is consciousness.

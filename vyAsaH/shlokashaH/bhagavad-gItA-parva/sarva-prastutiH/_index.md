@@ -995,6 +995,62 @@ The Lord, Sri Krishna that He is, bequeathed a unique treasure with the sole pur
 yathpaadhaambhoruha-dhyaana vidvasthaasheshakalmashaḥ | vastuthaamupayaathoḥ aham yaamuneyam namaami tham By meditation of whose holy Feet, I have all my blemishes erased and achieved the status of existence, to that Yaamunaachaarya I offer my salutation. The Bhashya's Arrival [Well-known for his auspicious beginning of all his works, Sri Ramanuja pictures the Bhagavaan in his mind before starting this work also. It may be mentioned that his monumental work Sri Bhashya started with the letter 'a' which is the zenith of holiness being the first letter of 'om', the pranava.] 1 Bhagavaan's Auspicious Qualities (Kalyaana Gunas) Sriman Naaraayana, the consort of Sri Mahalkshmi, is wholly auspicious and inimical to all that is evil; characterised by knowledge, bliss and infiniteness. He is known for His superiority to all other beings. He is the, mahodhadhi, the ocean of innumerable auspicious. attributes, like, knowledge, power, Lordship, energy, potency and splendour. 2 His Divine Form He is unimaginably divine, eternal, flawless and a rich storehouse of perfections such as radiance, beauty, redolence, tenderness, youthfulness etc. He is bedecked with divine jewelry, appropriate to Him and numerous, wondrous, flawless and divine. divine weaponry are innumerable, eternal, endowed with wondrous powers and exceedingly auspicious. 3 His Consort He is Sri Mahalakshmi's Beloved - Her eternal and faultless nature, Her attributes / glory / supremacy / traits which are countless and agreeagle, are all worthy of Him. GITA Text & Meaning 4 His Holy Feet His charana yugala - Holy Feet are continually praised by a large host of nitya sooris (perfected devotees), whose nature activities are in perfect consonance with His will and their qualities of knowledge / action / glory all faultless, eternal, unmatched and working gleefully, being totally subordinate to Him. 5 His Abode The Supreme and imperishable Heaven where He abides are full of wondrous objects and places of enjoyment. It is an abode worthy of Him with infinite glory. 6 His Sport His job description (!) reads origination, sustenance and dissolution of the entire universe which abounds in various countless 'objects and subjects of mundane existence'. Very briefly, the foregoing describes the Supreme Brahman, 'Sriman Naaraayana, the Supreme Lord that He 7 His Governance After creating the Universe comprising Chaturmukha Brahma down to immobile entities, He was not accessible in his supernatural / transcendent form for worship by beings created by Him, but owing to His qualities of compassion, generosity and paternal affection, He shaped His own 'figure resembling various types of creatures keeping in tact His Supreme nature. His incarnations responded to worship and granted "life's fulfillment" in the form of Dharma, Artha, Kaama and Moksha in keeping with their desire. Incarnation as Sri Krishna i) With the object of relieving the burden of evil elements and allow Himself to be taken as refuge by men, He incarnated Himself as Sri Krishna. Becoming an easily visible form he won countless hearts with His (leelas) divine sports; and demolished demons such as Poothanan, Shakata, twin Arjuna trees, Arishta, Kaaliya, Keshi, Kuvalayaapeeda, Chanoora, Kamsa etc. With His friendliness and compassion. He brought about soothing happiness to the entire world. Bewitched by His beauty and compassion, Akroora and Maalaakaara became His ardent devotees. ii) Just as though He was instilling in Paandu's sons the fighting spirit, He let us have the citadel of the Yoga of Bhakti tempered by jnaana and Karma promoted as the pathway for liberation by Vedaanta. iii) Assuming a mortal form and becoming a charioteer to Arjuna during the Kurukshetra war, He enabled one. and all to see Him. Dhrutharaashtra being blind in all respects, wished to hear from Sanjaya the victory of His son (Dhuryodhana) and queries him about it (page 4).
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+Source: Uttamūr Vīrarāghavācārya, Rasāsvāda (1972 Ubhaya-Vedānta-Granthamālā ed.)
+
+**श्रीकृष्णपरब्रह्मणे नमः — रसास्वादः**
+
+गीता सुधामुपनिषत्कलशाम्बुराशेरुद्धृत्य यो विबुधजीवनमाततान ।  
+वन्दे वेदवृपर्विधिकोज्ज्वलं तं देव प्रपन्नपरिरक्षणवद्धदोक्षम् ॥
+
+वन्दे धर्मज्ञानभक्तिप्रपत्ति श्री मद्रताव्याक्रिया रूढभूनः ।  
+क्षिप्तापार्थान् क्षान्तिकारुण्यसिन्धून् सौशील्याच्यान् सद्गुरून् कृष्णतुल्यान् ॥
+
+गीतार्थस्कुट सङ्ग्रह विशदयत् मूलार्थ सर्वस्वद्इयैतद्भाष्यमिति प्रदर्शयति नस्तात्पर्य सच्चद्रिका ।  
+कृष्ण-व्यासमुनीन्द्र यामुनमुनि श्रीयोगिरामानुजश्रीमद्वेदशिरोगुरून् प्रणिपतन् एतद्रस खादये ॥
+
+जननेत्यादिकमुसरा शतदुपपयां 34 बान्दे |
+
+अनुचितेत्यादिश्लोकः सङ्कल्पसूर्योदयेऽपि (214) तत्र सन्दर्भानुसारेण द्वितीये पादे पाठसेदः तृतीये च
+
+सन्तः सानुग्रहैरिव सैरिति पाठान्तरम् ।
+
+अविघ्नपरिपुरणं प्रखयगमनञ्च प्रकृतमाध्यस्य विवक्षितम् । अस्य चतुर्थ्यन्तन्य आचरतीत्याम्ययः । स्वाचार्य श्रीमहापूर्ण विहाय प्राचार्यविषयकमङ्गलाचरणं कुत इत्या परमेति । स्वगुरुप्रणामः गुरुपरम्पराप्रणामश्च सर्वत्रार्थसिद्धः । अतः ग्रन्थे निबन्धनीयस्य मङ्गलस्य परमिह प्रदर्शनम् । एतस्यात्र निबन्धनञ्च गीतार्थ सङ्ग्रहग्रन्थमनुसृत्येदं भाष्यं प्रणीयत इति व्यञ्जनाय । प्रायः शिष्याः प्राचार्य करुणापात्रताभाग्यविरहिणः स्वाचार्यानुग्रहमेकमेवोपजीवन्ति । केपादेिव यामुन - पति घर देशकादितुल्यानामाचार्य संश्रयण सम्पादनपर्यन्तः परमाचार्य- feosकटाक्षोऽपि सम्पद्यते। ततस्तन्पुरस्करणं मुख्यम् । केचित् गुरुपरम्परा निविष्टामात्रेण प्राचार्यादीन् मानयन्तोऽपि स्वाचार्य इव नत्र गौरवातिशयं न बद्दन्तीत्यपि लोके टुटम्। न तथा वर्तितव्यमिति शिक्षणमपि विधेयम् । इदमेव वक्ष्यति, 'परम्पराया अपि भजनमत्यादरेण करणीयम्' इति । श्रीयामुनाचार्य शिष्येषु बहुषु चरमश्लोकार्थं विशेषाद्युपदेश केषु प्रतिपतिवहनमपि साम्प्रतं साम्प्रतम् । अतः स्वपुरस्कार्यतावद्विशिष्टपरमाचार्यग्रहणमिहेष्टम् । तथा पदाम्भोरुहशब्दः शिष्यग्राह्यपि भवितुमर्हति । परमाचार्यध्यानं स्वस्याचार्य सम्बन्ध प्रतिबन्धककल्मष विध्वंसनेऽप्युपयुक्तमासीत् । अत एव स्वस्य तत्सम्बन्धात् वस्तुतस्यतोऽपि तत्पुरस्कार इत्यदिकमि मान्यम् ।
+
+एकव्यदृशन्तो यथासम्भवं द्रष्टव्यः । आचार्याणां शिष्य क्रियमाणध्यानाद्यज्ञानेऽपि तत् फलत्येवेत्यत्र भयं दृशन्तोऽत्यन्तमुपयुज्यते ।
+
+सन्दर्शनेनेत्यनेन केवलं धुतमात्रस्य ध्यानमिति न माचार्यस्यैतद्विषयकदर्शनाभावश्च न आचार्येनायें दूरात् सन्दृष्ट एष श्रीमति वरदे सिद्धान्तप्रवर्तकस्व सम्पत्तये समर्पितभग्ा । तत्सन्दर्शनमप्यस्य निर्वृत्तमेव न तु सम्भाषणादीत्येतावत् । पाम्भोरुहेत्यनेन दृष्टदिव्यविग्रह सौष्ठवानुभवाविष्करणञ्चेति शाप्यते ।
+
+सम्प्रदानुरोधेनेति । तत्र सङ्ग्रह लोके परं ब्रह्म प्राधान्येन निर्दिष्टम् । तत्प्रसतिहेतुतया च
+
+शोधकेत्यस्य व्यावर्तकाकारेत्यर्थः । घटकेत्यस्य शरीरात्मभावेत्यर्थः । अतः कारणादिपदैरसह विग्रहः सुग्रहः ।
+
+गुणत इत्यत्र यद्ब्रह्मणो गुणशरीरेति तत्त्वसारलोकः,
+
+त्रिमूर्ति साम्येत्यादी आत्मैक्यं देवतैक्यमिति श्लोकचानु सङ्घियः ।
+
+बहुलग्रहणेनेति । विशेषणविशेष्ण बहुमत सूत्र बहुलग्रहण नेत्यर्थः
+
+त्वया स्वकुक्षौ जगदिय, यैः षड्गुणैः अन्ये गुणाः स्वान्तनिवेशिताः इत्यर्थः । पण्णां गुणानां विततय दवान्ये गुणा इनि भावः । एवं ज्ञानं शक्तिरिति गुणइयात्रेतत्तय एव षड् गुणा इत्यपि ध्येयम् ॥
+
+आविर्भावविशेषाक्षिते । षाड्गुण्यात् वासुदेव पर इति भ्रमदान, मुकमोम्यो बलीयादिति श्लोकोऽयानुसंषेयः ।
+
+नित्यन्ति । परवासुदेवमूर्तिः नित्या अलिका - अनुमानागम्या | अलिस्येति च पाठः । स्वभावसंसिद्धिः--स्वाभाविक सशविशिश, इन्द्रियाकारा - बक्षुरादिसर्वेन्द्रिय संस्थानशोभिता । कथनं - पुंस्त्य प्रदर्शकाकारः 1 2 'यस्यास्ति तचा' इत्यत्र संहितायां सत्तापदस्थानै सकिरिति पाठो दृश्यते । तदानीमधें क्लेशो नास्ति ।
+
+तेज एवाद्भिरिति । शरीरगत तेजोवयवाः तत्तस्यजलशिर्मृदुता इत्यर्थः ।
+
+रामलक्ष्मणयोर्वानां समुचयात् बाहव इति बहुत्वम् ।
+
+सृष्ट्वेत्यस्य अवतीर्येत्य वाग्धयः न तु अवस्थित इत्यत्र ।
+
+यमलार्जुरेति । रमणिय बोर्यक्षः शाप अर्जुनृरूपेण गोकुले जन्म तच्चापविमोचनं कृष्णीमेति तदये ताभ्यां शीक्षा कृता गोकुलस्याश्च बहुविधमानेन ताभ्यां प्रीणिता इति हरिवंशे । अथापि यमलार्जुनयारसुरानादिव्यवधानुसारेण । तत्रासुरयोः प्रदेश नमः। गोपालवंश दिरेत कीर्तनं पक्षयोरसुरयोश्चानुसन्धानेनेति ध्येयम् ।
+
+श्रीङ्कुश दिव्यसूरि श्रीमुस्वसूक्त 7-5 9. देशमरियबोर सारथियाय् इति ।
+
+तन -- भक्तियोगावतारे निमित्ते इति प्रथमपक्षेऽर्थः । द्वितीये पक्षे तवेति युद्धविशेणं सामानाधिकरण्येन |
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 **दोष-समीक्षा॥**  

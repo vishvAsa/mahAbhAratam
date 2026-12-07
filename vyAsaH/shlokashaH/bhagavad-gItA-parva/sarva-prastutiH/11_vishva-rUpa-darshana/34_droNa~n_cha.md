@@ -198,6 +198,11 @@ You shall conqer your enemies in battle.
 तत्रानद्यतन-विवक्षापि नास्तीत्य् अभिप्रायेणाह -- **जेष्यसी**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+सपत्नानेव जेष्यसि ; न तु स्नेहकारुण्णपानीकर्तव्यान् । अतो न बुता । सब्जय उवाच-- पतच्छ्रुत्वा युक्ततामेवोपपादयति-
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 रणे सपत्नान् जेतासि – जेष्यसि – You will become one who has won over enemies – means you will win over them.

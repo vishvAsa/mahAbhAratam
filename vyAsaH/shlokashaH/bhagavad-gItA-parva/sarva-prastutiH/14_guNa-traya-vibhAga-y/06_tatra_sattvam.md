@@ -220,6 +220,13 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 "न काङ्क्षे विजयम्" \[1।31\] इत्यादिवद् अतस् तव न सङ्ग इत्य् अभिप्रायेणा**नघ**-शब्दः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+प्रकाशसुखयोरावरणेति तत्पुरुषः । लोके धूल्यन्धकारयोगे मालिन्यं भवति । तत्सादृश्याच गुणयोः रजस्तमोव्यवहारः ।
+
+हेत्वन्तरेति । सङ्गहेतोरन्यस्येत्यर्थः । भाष्ये लौकिकपदस्य योगं शङ्कते नन्विति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ज्ञानसुखयोः सङ्गे हि जाते तत्साधनेषु लौकिकवैदिकेषु प्रवर्तते – Because only when one gets attached to knowledge and happiness, one starts to engage in their means which are लौकिक-वैदिक कार्यs s - wordly and Vedic activities.

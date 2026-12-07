@@ -75,6 +75,11 @@ title = "29 समम् पश्यन्हि"
 अत्रापीश्वर-शब्दः पूर्वोक्त-न्यायेनावच्छिन्न-विषयो ऽनुसन्धेयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अत एव - उपसर्गयोरर्थस्य पृथगुक्तत्वादेव | श्रीमद्वांस. 18 28-80.
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** For , the Lord (self ) abiding equally in all, he does not injure the self by the self mind and thereby reaches the goal.

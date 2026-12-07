@@ -153,6 +153,13 @@ It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by al
 युद्धे मरणं तु तत एव स्वर्गाय स्याद् इति भावः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+इत्यादाविति । इति प्रथमवायदे इत्यर्थः ।
+
+यावदिति । धर्माकरणादि प्रयुक्तपापफलानुभवः कालविधिसमर्पकमिं वाक्यम् ॥
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 To a man who 1- honoured by all for courage, heroic prowess, valour and such other virtues, the disgrace arising from (the attribution to him of) the reverse of these (qualities) would be worse than (lit surpass) death That 14 for you death itself would become preferable to this kind of disgrace 61 To the question (of Arjuna), "How could disgrace fall on me, who am heroic, but have retired from the battle only out of mercy and love for my relatives ?"-He (Sri Krsna) here replies

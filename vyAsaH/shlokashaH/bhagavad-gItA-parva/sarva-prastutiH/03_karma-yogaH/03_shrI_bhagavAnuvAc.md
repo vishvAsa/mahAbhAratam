@@ -192,6 +192,13 @@ It is not possible for all people of the world in whom the desire for release ha
 इत्य् अत्राह — अनभिसंहितेति।  
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+निश्चिर बैङ्कं पति शाङ्करान्ययो न युक्तः
+
+अनघत्वे साक्षात् ज्ञानयोगानधिकारः कथमित्यभाशयमाह यथेति । इति भावः ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 द्विविधा निष्ठा ज्ञानकर्मविषया यथाधिकारम् असंकीर्णा एव मया उक्ता - What was told as प्रोक्ता meaning प्रकर्षेण उक्ता – is explained further. The प्रकर्ष is अधिकार-अनतिलङ्घन – so it is commented as यथाधिकारम्. मया – by ME who knows the difference in capability of respective persons and who is always thinking about their utmost good, who is far from any defect of the nature of confusion or cheating or accidental mistakes or incapability etc. (तत्तद्धितकामेन अस्पृष्ट-भ्रम-विप्रलम्भ-प्रमाद-अशक्तिगन्धेन मया). न हि सर्वो लौकिकः पुरुषः संजातमोक्षाभिलाषः तदानीम् एव ज्ञानयोगाधिकारे प्रभवति, अपि तु अनभिसंहितफलेनकेवलपरमपुरुषाराधनवेषेण अनुष्ठितेन कर्मणा विध्वस्तस्वान्तमलः अव्याकुलेन्द्रियो ज्ञाननिष्ठायाम् अधिकरोति – Even if desire for liberation arises, only those who have got all their impurities of mind destroyed through all the good acts done during hundreds of births are only eligible for jnaanayoga immediately (जन्मान्तरशत-सुचरित-मृदितकल्मषाणाम्). So the applicability of ज्ञान and कर्म is well established for the capable and the incapable. But that does not mean that ज्ञान is never applicable to the incapable. Because if one does निष्कामकर्म with the idea that it is परमपुरुषाराधनरूप, then the all capable(सर्वशक्ति), all knowing(सर्वज्ञ) compassionate (कारुण्यविशिष्ट) Bhagavan will bestow upon such a person the ability to practice ज्ञानयोग (through HIS अनुग्रहरूप-अदृष्ट).

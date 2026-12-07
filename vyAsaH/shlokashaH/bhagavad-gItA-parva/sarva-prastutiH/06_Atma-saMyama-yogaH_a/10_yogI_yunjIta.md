@@ -127,6 +127,11 @@ He must remain in a 'solitary place,' i.e., a place devoid of crowd and noise. A
 एतेन "**रहसि स्थितः एकाकी च** इति विशेषणात् सन्न्यासं कृत्वेत्य् अर्थः" इति शङ्करोक्तं प्रत्युक्तम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+युजसमाधी परस्मैपदी 12 लोके युज्यते । अत्रात्मनेपदात् भ भावाश युजिर योग इति पठनीयम्। यज्ञा साक्षात्काररूपमाघित्वेन रूपेणा इत्यत्र न स्यादिति भावेन तत्त्यागः । युक्तं कुर्वीत - इतर विषयनि निरपेक्षः अपरिप्रहः तव्यतिरिक्त कस्मिश्चिदपि ममतारहिता ॥
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 रहसि - जनवर्जिते निःशब्दे देशे स्थितः, एकाकी तत्रापि न सद्वितीयः, - If one choses a crowded place or a place where there are no people but there could be some noise etc. one would get disturbed.

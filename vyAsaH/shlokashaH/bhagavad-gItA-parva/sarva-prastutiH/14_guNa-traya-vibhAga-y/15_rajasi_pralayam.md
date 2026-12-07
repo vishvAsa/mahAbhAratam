@@ -66,6 +66,13 @@ title = "15 रजसि प्रलयम्"
 (a) Meeting with death when Rajas is preponderant, one is rorn in the families of those who act for the sake of fruits for themselves. Being rorn in such families, he becomes alified to perform auspicious acts which constitute the way for attaining heaven and the like.
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+श्लोके यदाशब्दः प्रलयप्राप्तिकालपरः ; भाष्ये यदाशब्दः सद्धिकालपरः । अतः सत्वेप्रवृद्धे इत्यस्य यदेत्यादि तदेत्यन्तं विवरणम् । अतो व्याख्येयस्य पूर्वनिर्देशेन पाठो युक्तः । श्लोकस्थयदाशब्दस्य भाष्ये चेदित्यनेन व्याख्यानम् । तेन मरणदशागतसयबुद्धेः उत्तमवित्कुलजन्मादिहेतुत्वस्य स्पष्टं लाभः ।
+
+तावेव तमस्त्वज्ञ नजमिति ग्लोकोक्तामेव रजसः स्वर्गादिफललो मकरत्वात् राजसाः फलसाधनभृतं कर्माद्वाय तत्फलननुभूय पुनरपि जनित्वा ......... 'नोच्यते । देवलोकशब्दो वा परब्रह्मलोकमपि सङ्गृह्णातीति .....
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 तत्र जनित्वा स्वर्गादिफलसाधन-कर्मसु अधिकरोति इत्यर्थः – That also means having born in such families he will be qualified to perform karmas which would lead to attaining svarga and other fruits. orm karmas which would lead to attaining svarga and other fruits.

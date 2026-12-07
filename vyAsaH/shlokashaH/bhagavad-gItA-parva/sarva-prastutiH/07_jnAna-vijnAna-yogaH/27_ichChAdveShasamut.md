@@ -199,6 +199,15 @@ The Jnanin, however, feels happiness when he is in union with Me and misery when
 इति सङ्ग्रहः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+ननु येवामिति श्लोको शानिमात्रपरोऽस्तु, उपरि अन्याधिकारिमास कथनादिति चेत्रपूर्वलोकस्य भगवद्प्रकाशहेतुतया प्रसक्तत्वात् इन्द्रमोहनर्मुक्तपदं भगवत्प्रकाशवत् पुरुषपरं युक्तम् । भजन्ते मामिति च चतुर्विधा भजन्त इति प्रत्यभिज्ञेति ।
+
+इदं शाङ्करम् ।
+
+इदं माध्यम् । दुःखस्य द्वेष्यत्थे को मोद इति । श्रीभगवट्रीतम 7.28.
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 ज्ञानी तु मत्संश्लेषवियोगैकसुखदुःखस्वभावः, न तत्स्वभावं किमपि भूतं जायते इति – While a Jnani is of the nature that he gets happiness only when he is in union with ME and feels misery only when separated ith ME and feels misery only when separated from ME. No being is born with such nature.

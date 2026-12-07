@@ -83,6 +83,13 @@ title = "15 यं हि"
 **त्वादृशः** -- अस्थान-स्नेहाद्याकुलः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+आगमापायिमस्ततः सर्वदाऽनुवर्तन्ते चेत् अमृतत्वं न भवेदिति कदाचिदुपरमावश्यकत्वं दर्शयति अनित्या इति । अपाविन्वेनापीति । आगमापायित्वोक्त्या एकैकव्यतिरपि सर्वेश न वर्तत इति विदितम् । सजातीयव्य कातर सद्भावनियमेनापि यद् वर्तनं तदपि न उपाये अनुष्ठिते पुनर्न भवतीति । निवर्तन्त इति शटोऽनन्वितः । अनित्या इति पदच्छेद एव मतये:: अद्यापि भाषवर्णनमत्रैव भाष्ये शोभनम् ।
+
+दुःखानुभव सह्यत्वेपि सत्त्वात् न व्यथयन्तीत्यस्य न 'चालयन्तीत्यर्थं एव मन्तत्र्यसम्मतः । व्यथ भयसञ्चलन यो रति पाठात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 Shloka 15: 15: Maatraasparshaas are aagamaapaayi so they have to be tolerated. When cold wind blows or hot sun is burning, sheeta, ushna etc happen as maatrasparsha happens. The wind and sun rays come into contact and cause this sukha and dukha etc. these are not u rays come into contact and cause this sukha and dukha etc. these are not under our control and nder our control and have to be tolerated. They come and go and are not nitya but anitya.

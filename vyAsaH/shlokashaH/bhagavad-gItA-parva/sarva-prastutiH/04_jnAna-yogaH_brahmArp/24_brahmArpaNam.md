@@ -222,6 +222,11 @@ All actions performed by an aspirant for release have the form of knowledge beca
 **साक्षाच्**-छब्देन **न ज्ञान-निष्ठा** इत्यादिना चैवकारार्थो विवृतः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+किं वक्षं कुर्वन् अर्पना मिथ्यात्वं भावयेत् उत मिथ्यात्वभावनमकरणमेव । नाद्यः, कर्मत्यागिनैव वेदान्तश्रवणात् तद्योगात् । नान्त्यः कृत्वा, आचरतः देवमित्यादिपूर्वोत्तरसन्दर्भ विरोधात् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 मुमुक्षुणा क्रियमाणं कर्म परब्रह्मात्मकम् एव इत्यनुसन्धानयुक्ततया ज्ञानाकारं – So the karma being performed by a Mumukshu (one who is desirous of attaining liberation) is ज्ञानाकार or of the form of knowledge of the Atman due to the contemplation that it is परब्रह्मात्मक. साक्षादात्मावलोकनसाधनम् – That is a direct means to attaining the vision of the individual Self.

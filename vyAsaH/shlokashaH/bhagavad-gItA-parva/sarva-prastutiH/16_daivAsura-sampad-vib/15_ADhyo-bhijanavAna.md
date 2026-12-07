@@ -86,6 +86,11 @@ Who else is there in this world like me gaining all glory with his own ability;
 इतिवद् भाव्यम्।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+सुखीत्यनेन पुनरुक्तये एवं व्याख्यानम् ''चेत् न' इति अनन्तिम् । चेतनेति स्यात् । अन्यथा वा । अहमिति हि चेतनविशेषवाची । स्वात्मकचे नगत स्वभावातिरिक्तमद्दशदिशा नेति भावः । चेत्पदेऽप्ययमर्थ आनेयश्चेत्-अस्तु ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अस्मिन् लोके मया सदृशः कः अन्यः स्वसामर्थ्यलब्ध-सर्वविभवो विद्यते? – In this world who else is there like me who has acquired all the wealth by his own capability?

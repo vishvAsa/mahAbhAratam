@@ -106,6 +106,15 @@ To show favour to them alone, abiding in their mental activity, i.e., establishe
 तथापि संस्कार-शेषाद् अनुवृत्तं सूक्ष्मं प्रावण्यम् इह भजन-विनाश्यतयोक्तम् इति नान्योन्याश्रयः।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+बुद्धियोगशब्दों दर्शनसमा वा कारध्यानपर । न तु परज्ञानपरः । तस्य ध्यानीयावस्थाविशेषरूपत्वाभावात् । येनं मानुष्यान्तीति बुद्धयोगस्योपाय वोकेश्च । अनन्तरश्लोकोकं fararaण्यावारकत्वमेतत्पूर्वस्थित विशदतमभजनस्यापि ।
+
+ननु कामिनास्मृति लेततेरिव स्वतश्व साक्षात्कारावस्थ सम्भवात् किं वि यात्र भगवत्प्रसादापेक्षयेत्याशं कायामन्यदाह परमेति । वस्तुः प्रसादोऽपि दृष्टया स्वतस्सम्बन् न हेतुश्वं जहाति ।
+
+अनुग्रहाथै तदधिगमाधि करणो का निपुनिवृत्ति समर्थ बुद्धियोगोत्पादनार्थम् ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अनुकम्पार्थम् – This indicates the अनुग्रहविशेष – अनुकम्पा indicates अनिष्टनिवृत्तिपूर्वकैष्टप्राप्तिहेतु - the special grace of Lord which leads to attainment of the ultimate goal through elimination of all evils. This is also going to be told as मदनुग्रहायपरमम् (11-1). So it is not mere सहजकारुण्य as अर्थ also is very meaningful. Hence the word अनुकम्पार्थम् is commented as अनुग्रहार्थम्. अहम् – The स्वरूप of Bhagavan having ज्ञान, शक्ति, कारुण्य, दिव्य मङ्गलविग्रह which are useful for अनुग्रह is indicated by this word.

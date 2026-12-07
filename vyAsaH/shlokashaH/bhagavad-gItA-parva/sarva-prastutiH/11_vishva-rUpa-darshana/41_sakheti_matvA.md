@@ -56,6 +56,11 @@ Infinite power, boundless valour, being the Inner Self of everything, being the 
 ॥11.41॥ इदं-शब्द-विशेषित-महिम-शब्दः प्रकृत-महिमानुवादीत्य् अभिप्रयन्न् आह -- **अनन्त-वीर्यत्वामित-विक्रमत्वेत्यादि**।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+अस्तवीर्यामितविक्रम इत्येकं पदं शाङ्करे ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 अच्युत Hey Achyuta, तव इमं महिमानम् अजानता not knowing this greatness of yours मया प्रमादात् प्रणयेन वापि by me either out of negligence or due to the feeling of friendship, हे कृष्ण हे यादव हे सखेति प्रसभं यदुक्तं whatever was told by me without courtesey as O Krishna, O Yadava, O Friend तत् all that and विहार शय्यासन भोजनेषु during sport, resting, sitting or eating एकः अथवा तत् समक्षम् when you were alone or in front of others अपहासार्थं यत् असत्कृतोऽसि whatever disrespect was shown to you in jest तत् अप्रमेयं त्वाम् अहं क्षामये I pray to you who is aprameya and seek your forgiveness for all that.
@@ -101,6 +106,11 @@ Being ignorant of this, and considering You only as a friend, and out of conseen
 इति श्रुति-प्रतिपन्न-सखित्व-बुद्धेर् मोहादि-जन्यत्वासम्भवेन "**सखेति मत्वा**" इत्य् एतल् लौकिक-वयस्यत्व-बुद्धि-परम् इत्याशयेनाह -- **मम वयस्य इति मत्वेति**।
 
 **हे कृष्ण** इत्यादिकं प्रसभोक्त्य्-आकार-समर्पकम् इत्याशयेनान्वयं दर्शयन् प्रकृतोचित-विनयाभाव-परत्वम् आह -- **हे कृष्णेत्यादि**।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+हे सखे इति सम्बुद्धिवादार्थः श्लाके सन्धिः।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

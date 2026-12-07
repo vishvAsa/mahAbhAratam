@@ -151,6 +151,11 @@ To Arjuna who, on hearing this, became alarmed and anxious about the classficati
 न हि देव-प्रकृतीनां धर्मोत्तराणाम् आसुराः पुत्राः सम्भवन्तीत्य् अभिप्रायेण **पाण्डव**-शब्द-सम्बुद्धिर् इत्याह -- **धार्मिकाग्रेसरस्ये**ति।
 </details>
 
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+
+कमेणेति । इदं बन्धान्मुक्तये इत्यतापि विवक्षितम् । क्रमेणेत्यनेन न अत्याधाचारविवक्षा तदाज्ञानुवृत्तिरूपत्वात् सम्पदः, तस्य सम्पत्पदोक्तत्वादित्याशयेन व्याख्याति आत्मेति ।
+</details>
+
 <details><summary>नरसिंहः (En)</summary>
 
 विमोक्षाय – Liberation culminates in attaining the desired goal and that is told as बन्धान्मुक्तये and this is not a direct means for liberation is indicated by क्रमेण मप्राप्तये भवति. That means through आत्मसाक्षात्कार and so on. निबन्धाय भवति - अधोगतिप्राप्तये भवति इत्यर्थः – निबन्ध means नियत बन्ध, Bondage that is bound to happen. That is explained in bhashya as अधोगतिप्राप्तये भवति as told earlier also अधोगच्छन्ति तामसाः (14-18). एतत् श्रुत्वा स्वप्रकृत्यनिर्धारणात् अतिभीताय अर्जुनाय एवम् आह – After learning about the distinguishing characteristics of दैव and आसुर प्रकृतिs, Arjuna got terribly scared not able to decide about his own nature. He was worried whether he was of demoniac nature.
