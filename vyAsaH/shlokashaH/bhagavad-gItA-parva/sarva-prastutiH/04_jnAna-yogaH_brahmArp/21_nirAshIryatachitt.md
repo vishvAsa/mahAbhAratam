@@ -143,9 +143,11 @@ The aspect of knowledge in karma was taught in sloka यस्य सर्व�
 इति वैजयन्ती।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-सर्वयः परिग्रहः सर्वपरिग्रहः । स च खकीयताभिनानः ।
+[[सर्वयः|सर्व-विषयः]] परिग्रहः सर्व-परिग्रहः ।  
+स च [[खकीयताभिनानः|स्वकीयताभिमानः]] ।
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

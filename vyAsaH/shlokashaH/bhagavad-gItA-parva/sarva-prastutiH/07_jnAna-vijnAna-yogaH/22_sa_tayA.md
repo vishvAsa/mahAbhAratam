@@ -96,9 +96,10 @@ Thence, i.e., from the worship of Indra and other divinities, who constitute My 
 इति तन्-निन्दा-प्रवृत्तत्वाद् इत्य् अभिप्रायेणोक्तं -- **तान् एव हि स्वाभिलषितान्** इति।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-शाङ्करमनुसरति यज्ञेति ।
+शाङ्करम् अनुसरति — यज्-ज्ञेति ।
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

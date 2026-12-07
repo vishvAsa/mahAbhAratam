@@ -103,9 +103,10 @@ Where is it told that buddhi is superior to karma? In the sloka ‘दूरे�
 इत्य्-आदिकम् आशङ्क्याह — एतद् उक्तम् इति। 
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-विवान बुद्धि मोहयतीव मे ।
+[[विवान|??]]  [[बुद्धि|बुद्धिं]] मोहयतीव मे ।
+
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

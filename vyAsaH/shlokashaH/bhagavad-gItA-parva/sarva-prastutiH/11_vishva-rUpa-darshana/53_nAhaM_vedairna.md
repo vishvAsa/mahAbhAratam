@@ -180,9 +180,9 @@ But by single-minded devotion i.e., by devotion characterised by extreme ardour 
 इति।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-श्रीपाञ्चराले उपासन विशेषात् विभवमात्रस्य पश्चादू व्यूहस्य च प्रातिरप्युकाऽस्ति ।
+[[श्रीपाञ्चराले|श्री-पाञ्चरात्रे]] उपासन-विशेषात् विभव-मात्रस्य, पश्चाद् व्यूहस्य च [[प्रातिरप्युकाऽस्ति|प्राप्तिर् अप्य् उक्ता ऽस्ति]] ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

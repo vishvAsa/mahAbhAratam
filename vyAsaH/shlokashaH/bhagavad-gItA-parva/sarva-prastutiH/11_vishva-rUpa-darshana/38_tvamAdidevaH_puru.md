@@ -142,7 +142,7 @@ You are the Primal God, the Ancient Person. You are the supreme resting place of
 एतेन निधान-शब्दस्यात्राव्यक्त-परत्वं कैश्चिद् उक्तं निरस्तम्।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
 प्रपितामहा ।
 </details>

@@ -74,9 +74,9 @@ What is the use to you of this detailed knowledge taught by Me;
 विभूति-पर्यवसान-ज्ञान-रूपं प्रयोजनं न सिध्येद् इत्य् अभिप्रायेणाह -- **किं प्रयोजनम्** इति।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-कस्यचिदंशस्य उद्धृत्योपदेशो निदेशो वा उद्देशः ।
+कस्यचिद् अंशस्य उद्धृत्योपदेशो निर्देशो वा उद्देशः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

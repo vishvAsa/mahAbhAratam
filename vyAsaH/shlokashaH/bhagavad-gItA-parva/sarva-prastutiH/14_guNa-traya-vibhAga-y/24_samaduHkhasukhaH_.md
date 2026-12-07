@@ -185,9 +185,9 @@ who, therefore, regards blame and praise as alike, namely, who treats with ealit
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-सुखदुःखयोः पृथगुक्तत्वात् प्रियाप्रियशब्दौ तद्धेतुविषयपराविति भावः ।
+सुख-दुःखयोः पृथग् उक्तत्वात् प्रियाप्रिय-शब्दौ तद्-धेतु-विषय-पराव् इति भावः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>
