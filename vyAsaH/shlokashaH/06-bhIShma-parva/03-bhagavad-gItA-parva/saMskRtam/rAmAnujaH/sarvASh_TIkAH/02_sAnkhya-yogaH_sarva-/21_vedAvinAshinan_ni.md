@@ -23,14 +23,9 @@ O Arjuna, that person who knows this indestructible, unborn, unchanging aatman a
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- यः – यावनु, अविनाशिनं - सावयवल्लदुदरिंद नाशविल्लदॆयू, आ कारणदिंदले, आजं - उत्पत्तियिल्लदॆयू अव्ययं - जनन मरणगळिल्लदॆ इतर परिणामगळाद वृ प्रासादिगळू कूड इल्लदॆयू इरुव, एनं - ई आत्मनन्नु, नित्यं - हीगॆ नित्यनन्नागि, वेद - तिळियुत्तानॆ, सः पुरुषः - अंतह देहियु, कं. याव आत्मनन्नु, कथं - हेगॆ, घातयति - नाशपडिसुवनु, मत्तु, कं - याव आत्मनन्नु, कथं - हेगॆ, हनि - कॊल्लुवनु ? ऎंदरॆ हागॆ कॊल्लिसुवनु अथवा कॊल्लुवनु ऎंदु हेगॆ शोकिसुवनु ? ऎंब भाववु. आत्मस्वरूपवु नित्यवादुदु ऎंदु तिळिदवनु आत्मनु कॊल्लल्पट्ट नॆंदु भाविसि ऎंदिगू शोकिसुवदिल्लवॆंब तात्पर्यवु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-21 He who knows this (self) to be destructible, unborn, immutable and (heme) eternal in what manner and whom, O Arjuna (Pārtha), does he cause to be killed, and whom does he hill
+मूलक्कॆ अर्थवु:- यः – यावनु, अविनाशिनं - सावयवल्लदुदरिन्द नाशविल्लदॆयू, आ कारणदिन्दले, आजं - उत्पत्तियिल्लदॆयू अव्ययं - जनन मरणगळिल्लदॆ इतर परिणामगळाद वृ प्रासादिगळू कूड इल्लदॆयू इरुव, एनं - ई आत्मनन्नु, नित्यं - हीगॆ नित्यनन्नागि, वेद - तिळियुत्तानॆ, स पुरुषः - अन्तह देहियु, कं. याव आत्मनन्नु, कथं - हेगॆ, घातयति - नाशपडिसुवनु, मत्तु, कं - याव आत्मनन्नु, कथं - हेगॆ, हनि - कॊल्लुवनु? ऎन्दरॆ हागॆ कॊल्लिसुवनु अथवा कॊल्लुवनु ऎन्दु हेगॆ शोकिसुवनु? ऎम्ब भाववु. आत्मस्वरूपवु नित्यवादुदु ऎन्दु तिळिदवनु आत्मनु कॊल्लल्पट्ट नॆन्दु भाविसि ऎन्दिगू शोकिसुवदिल्लवॆम्ब तात्पर्यवु.
 </details>
 </details>
 
@@ -61,16 +56,16 @@ Among them how will he injure anyone; who will he even kill and how? This also s
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :-एवं - ई प्रकारवागि, अविनाशितेन - निरवयवियादुद रिंद नाशविल्लदिरुवदरिंदलू, अजन - उत्पत्ति इल्लदुदरिंदलू, व्ययानर तेन च - क्षीणवागुवदे मॊदलाद परिणामगळिगॆ अर्हवल्लदुदरिंदलू कूड, नित्य मेनमात्मानं - ई आत्मनन्नु हीगॆ नित्यनन्नागि, यः पुरुषो वेद -
-
-याव पुरुषनु तिळियुत्तानो, सः पुरुषः - अंतह पुरुषनु, देव, मनुष्य, तिरक् - इतर प्राणिवरवु, स्थावर-वृक्ष मॊदलादवु, इवुगळ, शरीरावस्थितेषु - शरीरगळल्लिरुव, आत्मसु - आत्मरुगळल्लि, कमष्यात्मानं - याव आत्मनन्नेयागलि, कथं घातयति - हेगॆ हॊडिसुवनु ? कं वा - याव आत्मनन्नेयागलि, कथं हन्नि - हेगॆ कॊल्लुवनु ? ऎंदरॆ, कथं नाशयति - हेगॆ नाशमाडुवनु ? कथवा तत्पयोजको भवतीत्यर ः - हेगॆ ताने हागॆ कॊल्लुवदक्कॆ साधक वादवनागुवनु ऎंबर्थवु. ई श्लोकदल्लि अविनाशिनं, नित्यं, अजं, अव्ययं ऎंदु नाल्कु विशेषणगळु आत्मनिगॆ कॊट्टिवॆ. इवॆल्ला साधारणवागि ऒंदे तात्सरवुळ्ळवुगळादुदरिंद पुनरुक्ति दोष उंटॆंदु कॆलवरु भाविसबहुदु. अंतह दोषवेनू इल्लवॆंदु भाष्यदल्लि तोरिसिरुत्तारॆ. “आत्मानित्य' ऎंदु नित्यत्ववु साध्यवॆंदू, इदन्नु साधिसलु अविनाशितेन, अजन, व्ययानर तेन च ऎंदु ई मूरु हेतुगळु हेळल्पट्टवु. “कं घातयति” ऎंब मूलद व्याख्यानदल्लि “कं” ऎंबुदु आत्मवन्नु बोधिसुत्तदॆंदू, आ आत्मवु यावुदु ऎंब निर्धारणदल्लि, आत्मरुगळल्लि ऒंदु ऎंदु हेळुवदक्कागि “ देव मनुष्य तिरज् स्थावर शरीरावस्थितेषु आत्मसु” ऎंदु विवरिसल्पट्टितु.
+भाष्यार्थवु:-एवं - ई प्रकारवागि, अविनाशितेन - निरवयवियादुद रिन्द नाशविल्लदिरुवदरिन्दलू, अजन - उत्पत्ति इल्लदुदरिन्दलू, व्ययानर्हत्वेन च - क्षीणवागुवदे मॊदलाद परिणामगळिगॆ अर्हवल्लदुदरिन्दलू कूड, नित्यम् एनम् आत्मानं - ई आत्मनन्नु हीगॆ नित्यनन्नागि, यः पुरुषो वेद - याव पुरुषनु तिळियुत्तानो, स पुरुषः - अन्तह पुरुषनु, देव, मनुष्य, तिरक् - इतर प्राणिवरवु, स्थावर-वृक्ष मॊदलादवु, इवुगळ, शरीरावस्थितेष्व् - शरीरगळल्लिरुव, आत्मसु - आत्मरुगळल्लि, कमष्यात्मानं - याव आत्मनन्नेयागलि, कथं घातयति - हेगॆ हॊडिसुवनु? कं वा - याव आत्मनन्नेयागलि, कथं हन्ति - हेगॆ कॊल्लुवनु? ऎन्दरॆ, कथं नाशयति - हेगॆ नाशमाडुवनु? कथं वा तत्प्रयोजको भवतीत्य् अर्थः - हेगॆ ताने हागॆ कॊल्लुवदक्कॆ साधक वादवनागुवनु ऎम्बर्थवु. ई श्लोकदल्लि अविनाशिनं, नित्यं, अजं, अव्ययं ऎन्दु नाल्कु विशेषणगळु आत्मनिगॆ कॊट्टिवॆ. इवॆल्ला साधारणवागि ऒन्दे तात्सरवुळ्ळवुगळादुदरिन्द पुनरुक्ति दोष उण्टॆन्दु कॆलवरु भाविसबहुदु. अन्तह दोषवेनू इल्लवॆन्दु भाष्यदल्लि तोरिसिरुत्तारॆ. “आत्मानित्य' ऎन्दु नित्यत्ववु साध्यवॆन्दू, इदन्नु साधिसलु अविनाशितेन, अजन, व्ययानर तेन च ऎन्दु ई मूरु हेतुगळु हेळल्पट्टवु. “कं घातयति” ऎम्ब मूलद व्याख्यानदल्लि “कं” ऎम्बुदु आत्मवन्नु बोधिसुत्तदॆन्दू, आ आत्मवु यावुदु ऎम्ब निर्धारणदल्लि, आत्मरुगळल्लि ऒन्दु ऎन्दु हेळुवदक्कागि “ देवमनुष्यतिर्यक्स्थावरशरीरावस्थितेष्व् आत्मसु” ऎन्दु विवरिसल्पट्टितु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-He who knows the self to be eternal, on account of its being in- destructible, unborn and incapable of undergoing changes-how can that person cause any self whatever among the selves existing in the bodies of gods, men, animals and immovable things to be killed And whom again does he kill? That is, how does he destroy, and how does he become the instigator of such (killing)?
+21 He who knows this (self) to be destructible, unborn, immutable and (heme) eternal in what manner and whom, O Arjuna (Pārtha), does he cause to be killed, and whom does he hill He who knows the self to be eternal, on account of its being in- destructible, unborn and incapable of undergoing changes-how can that person cause any self whatever among the selves existing in the bodies of gods, men, animals and immovable things to be killed And whom again does he kill?
+
+That is, how does he destroy, and how does he become the instigator of such (killing)?
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -103,14 +98,9 @@ The meaning is this: the feeling of sorrow: 'I cause the slaying of these selves
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलदल्लिरुव “कथं” ऎंब पदवु ऎरडु वाक्यगळिगू अन्वयिसतक्कद्दॆंदु व्याख्यान माडिरुत्तारॆ. हीगॆ आत्मस्वरूपवन्नु नित्यवादुदागि तिळिदवनु याव आत्मवन्नु हेगॆ कॊल्लिसुवनु ? हेगॆ कॊल्लुवनु ? ऎंदु हेळिदुदरिंद, आत्म स्वरूप नित्यवल्लवॆंदु तिळियदवनु आत्मनन्नु कॊल्लिसलूबहुदु, कॊल्ललूबहुदु ऎंबर्थवुंटागुवदिल्लवु. हागॆ अभिप्रायवल्लवॆंदु तिळिसुवदक्कागि ई श्लोक तात्परवन्नु मुंदिन वाक्यदिंद तिळिसुत्तारॆ. एर्ता आत्मनः – ई आत्मरुगळन्नु, घातयामि - कॊल्लिसुवॆनु, हन्नि - कॊल्लुवॆनु, इत्यनु शोचनं - ऎंबदागि शोकिसोणवु, आत्मस्वरूपद, याथात्म - निजस्थितिय, अज्ञान मूलमेव अज्ञानद मूलकवागिये उंटादुदु, इत्यभिप्रायः - ऎंबभिप्रायवु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Hence the purport is that the feeling of sorrow, "I cause the destruction of these selves, I kill (these)", has its roots solely in igno- 1ance about the true nature of the self
+मूलदल्लिरुव “कथं” ऎम्ब पदवु ऎरडु वाक्यगळिगू अन्वयिसतक्कद्दॆन्दु व्याख्यान माडिरुत्तारॆ. हीगॆ आत्मस्वरूपवन्नु नित्यवादुदागि तिळिदवनु याव आत्मवन्नु हेगॆ कॊल्लिसुवनु? हेगॆ कॊल्लुवनु? ऎन्दु हेळिदुदरिन्द, आत्म स्वरूप नित्यवल्लवॆन्दु तिळियदवनु आत्मनन्नु कॊल्लिसलूबहुदु, कॊल्ललूबहुदु ऎम्बर्थवुण्टागुवदिल्लवु.
 </details>
 </details>
 
@@ -123,20 +113,17 @@ Hence the purport is that the feeling of sorrow, "I cause the destruction of the
 Let it be granted that what is done is only separation of the bodies from the eternal selves. Even then, when the bodies, which are instruments for the experience of agreeable pleasures, perish, there still exists reason for sorrow in their separation from the bodies. To this (Sri Krsna) replies:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आत्म स्वरूपद याथात्म ज्ञानवुळ्ळवनु हेगॆ आत्मनन्नु कॊल्लिसुवनु अथवा कॊल्लु वनु ? ऎंदरॆ, हागॆ कॊल्लिसुवनु अथवा कॊल्लुवनॆंदु शोकिसुवदिल्लवॆंब भाववु. ॥२१॥
+हागॆ अभिप्रायवल्लवॆन्दु तिळिसुवदक्कागि ई श्लोक तात्परवन्नु मुन्दिन वाक्यदिन्द तिळिसुत्तारॆ. एर्ता आत्मनः – ई आत्मरुगळन्नु, घातयामि - कॊल्लिसुवॆनु, हन्नि - कॊल्लुवॆनु, इत्यनु शोचनं - ऎम्बदागि शोकिसोणवु, आत्मस्वरूपद, याथात्म - निजस्थितिय, अज्ञान मूलमेव अज्ञानद मूलकवागिये उण्टादुदु, इत्यभिप्रायः - ऎम्बभिप्रायवु. आत्म स्वरूपद याथात्म ज्ञानवुळ्ळवनु हेगॆ आत्मनन्नु कॊल्लिसुवनु अथवा कॊल्लु वनु? ऎन्दरॆ, हागॆ कॊल्लिसुवनु अथवा कॊल्लुवनॆन्दु शोकिसुवदिल्लवॆम्ब भाववु.॥२१॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Let it be conceded that what is done (by way of killing) is only the separation of bodies from eternal selves. Even so, when bodies which are the means for the experience of pleasant enjoyments perish, (it may be argued) there still exists ause for sorrow in separation from these (bodies) To this He (Sri Krsna) replies here
+Hence the purport is that the feeling of sorrow, "I cause the destruction of these selves, I kill (these)", has its roots solely in igno- 1ance about the true nature of the self Let it be conceded that what is done (by way of killing) is only the separation of bodies from eternal selves.
 
-nerfa ifa e faşıu açıfa geıfa arisqenfor i
+Even so, when bodies which are the means for the experience of pleasant enjoyments perish, (it may be argued) there still exists ause for sorrow in separation from these (bodies) To this He (Sri Krsna) replies here nerfa ifa e faşıu açıfa geıfa arisqenfor i
 </details>
-
-
-
 </details>
 </details>
 

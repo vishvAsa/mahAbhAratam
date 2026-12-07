@@ -40,6 +40,11 @@ Even though you be the most sinful of all sinners,
 चेच्-छब्द-पर्यायो यदिर् अपिश् च सहितौ यद्-विषयौ तद्-विषयाव् अत्रापि **चेद्** इत्य् एताव् इति व्यञ्जनाय **यद्य् अपीत्य्** उक्तम्।  
 पाप-कृत्तम-शब्द-प्रतियोगित्वात् **पापेभ्य** इति शब्दः पाप-विशिष्ट-पुरुष-विषयः, पाप-मात्रे वा हेतौ पञ्चमी।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Even if you are the foulest of all sinners, this raft of knowledge alone will cross over all sins.
+</details>
 </details>
 
 
@@ -68,21 +73,17 @@ If it is taken in the sense of sin, then it would mean that due to the sins you 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- यपि........ पापकृत्त मोसि - समस्तवाद पापगळ दॆशॆ यिंद (हेत्वर्थदल्लि पंचमि) तुंबा पापिष्ठनागिद्दरू इरबहुदु, अथवा समस्त पापिगळिगिंत हॆच्चु पापिष्ठनागिद्दरू कूड, सर्व॰ - समस्यवाद ऎंदरॆ, पूर्वार्जितं - हिंदॆ संपादिसिद, व्यजिन रूपं समुद्रं - पाप रूप समुद्रवन्नु, आत्मविषयवाद ज्ञानरूपवाद नावॆयिंद संतरिष्यसि - दाटुवि, मूलदल्लि “ज्ञानप्लवेन “संतरिष्यसि” ऎंदु प्रयोगगळिरुवदरिंद, पापवॆंबुदु अनादियागि पूर्वार्जितवागि बॆळदु अपारवाद समुद्रदहागॆ दाट लसाध्यवागिदॆ ऎंब भाववु तोरि बरुवदरिंद मूलदल्लिल्लदिद्दरू वृजिनरूपं समुद्र' ऎंदु व्याख्यानमाडल्पट्टितु. अंतह दुस्तरवाद समुद्रवन्नु दाटिसुव माहात्रॆयुळ्ळदु, ई कर्मयोगदल्लि अंतर्गतवागि आत्मस्वरूपद यथार्थज्ञानवॆंब दोणि यु ऎंदु भाविसतक्कद्दु. इदन्ने ज्ञाननिष्ठॆ आचार निष्ठॆगळिरुव सद, रुगळ मूलक पदे पदे उपदेशमुखेन तिळियबेकॆंदू हेळल्पट्टितु. ॥ ३६ ॥
+भाष्यार्थवु:- यपि........ पापकृत्तमो ऽसि - समस्तवाद पापगळ दॆशॆ यिन्द (हेत्वर्थदल्लि पञ्चमि) तुम्बा पापिष्ठनागिद्दरू इरबहुदु, अथवा समस्त पापिगळिगिन्त हॆच्चु पापिष्ठनागिद्दरू कूड, सर्वं - समस्यवाद ऎन्दरॆ, पूर्वार्जितं - हिन्दॆ सम्पादिसिद, वृजिनरूपं समुद्रम् - पाप रूप समुद्रवन्नु, आत्मविषयवाद ज्ञानरूपवाद नावॆयिन्द सन्तरिष्यसि - दाटुवि, मूलदल्लि “ज्ञानप्लवेन “सन्तरिष्यसि” ऎन्दु प्रयोगगळिरुवदरिन्द, पापवॆम्बुदु अनादियागि पूर्वार्जितवागि बॆळदु अपारवाद समुद्रदहागॆ दाट लसाध्यवागिदॆ ऎम्ब भाववु तोरि बरुवदरिन्द मूलदल्लिल्लदिद्दरू वृजिनरूपं समुद्र' ऎन्दु व्याख्यानमाडल्पट्टितु. अन्तह दुस्तरवाद समुद्रवन्नु दाटिसुव माहात्रॆयुळ्ळदु, ई कर्मयोगदल्लि अन्तर्गतवागि आत्मस्वरूपद यथार्थज्ञानवॆम्ब दोणि यु ऎन्दु भाविसतक्कद्दु. इदन्ने ज्ञाननिष्ठॆ आचार निष्ठॆगळिरुव सद, रुगळ मूलक पदे पदे उपदेशमुखेन तिळियबेकॆन्दू हेळल्पट्टितु.॥ ३६॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-36 Even if you are the greatest sinner among all those who are sinful, you will completely cross over all sin solely with the help of the boat of knowledge
-
-Even if you are the greatest sinner among all those who are sin- ful, you will completely cross over the sea which is in the form of all sins previously accumulated, solely with the help of the boat consisting the knowledge relating to the self
+36 Even if you are the greatest sinner among all those who are sinful, you will completely cross over all sin solely with the help of the boat of knowledge Even if you are the greatest sinner among all those who are sin- ful, you will completely cross over the sea which is in the form of all sins previously accumulated, solely with the help of the boat consisting the knowledge relating to the self
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Even if you are the foulest of all sinners, this raft of knowledge alone will cross over all sins.
 
 With the raft of knowledge concerning the self, even if you are the foulest of all sinners, you will completely cross over the ocean of sins accumulated in the past (36).
 </details>

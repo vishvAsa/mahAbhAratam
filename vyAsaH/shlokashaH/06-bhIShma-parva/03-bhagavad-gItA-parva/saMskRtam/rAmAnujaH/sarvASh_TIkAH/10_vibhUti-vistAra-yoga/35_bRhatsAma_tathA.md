@@ -35,19 +35,9 @@ Vasanta.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु:-सामारि - सामवेदगळल्लि, बृहत्सानवु नाने, बृह तामक्कॆ श्रुतियल्ले माहात्रॆयु हेळल्पट्टिरुत्तदॆ. इदू रथन्तरवू अत्यु तम स्तोत्रवॆंदु हॊगळल्पट्टिरुत्तवॆ. छंदसां - वैदिक छंदस्सुगळल्लि, गायहम् - गायत्रिमंत्रविरुव छंद नाने. ब चोप निषत्तिनल्लि अग्रं वै छंदसारि गायत्रि ” ऎंदु गायत्रिगॆ महा
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-35 I am the Brhatsāman among the Saman hymns and the Gayatri among Vedic metres I am Mārgasirsa among months and the flowery spring among seasons
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Of the hymns in Saama Veda, I am the Brihathsaaman; and of the metrical poetry I am the Gayathri; of the twelve months, I am maargashirusha (Nov- Dec); and of seasons, I am the vernal season (of flowers).
+भाष्यार्थवु:-सामारि - सामवेदगळल्लि, बृहत्सानवु नाने, बृह तामक्कॆ श्रुतियल्ले माहात्रॆयु हेळल्पट्टिरुत्तदॆ. इदू रथन्तरवू अत्यु तम स्तोत्रवॆन्दु हॊगळल्पट्टिरुत्तवॆ. छन्दसां - वैदिक छन्दस्सुगळल्लि, गायहम् - गायत्रिमन्त्रविरुव छन्द नाने. ब चोप निषत्तिनल्लि अग्रं वै छन्दसारि गायत्रि ” ऎन्दु गायत्रिगॆ महा यु हेळल्पट्टिदॆ ऎन्दु श्रीदेशिकरु उदाहरिसुत्तारॆ.
 </details>
 </details>
 
@@ -66,14 +56,19 @@ Of meters, I am the Gayatri.
 यथा बह्वृचोपनिषदि -- "अग्रं वै छन्दसां गायत्री" इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-यु हेळल्पट्टिदॆ ऎंदु श्रीदेशिकरु उदाहरिसुत्तारॆ. शीर्षिहम् ऎंबल्लि धनुर्मास पूजा माहात्रॆयु सर्वरिगू वेद्या॰श वादुदरिंद अदक्कॆ व्याख्यानवन्नु बरॆयलिल्लवु.
+शीर्षिहम् ऎम्बल्लि धनुर्मास पूजा माहात्रॆयु सर्वरिगू वेद्यांश वादुदरिन्द अदक्कॆ व्याख्यानवन्नु बरॆयलिल्लवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Of metres I am
+35 I am the Brhatsāman among the Saman hymns and the Gayatri among Vedic metres I am Mārgasirsa among months and the flowery spring among seasons Of metres I am Of the Saman hymns, I am the Brhatsāman the Gayatri Kusumākara (the flowery season) is the spring
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Of the hymns in Saama Veda, I am the Brihathsaaman; and of the metrical poetry I am the Gayathri; of the twelve months, I am maargashirusha (Nov- Dec); and of seasons, I am the vernal season (of flowers).
 </details>
 </details>
 
@@ -100,14 +95,9 @@ Of seasons, I am the season of flowers (spring).
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ऋतूनां कुसुमाकर:- ऎंबुदक्कॆ अहमेव ऎंबुदन्नु सेरिसिकॊळ्ळतक्कद्दागिरुत्तदॆ. कुसुमाकरः- ऎंदरॆ वसंतर्तु ऎंदु व्याख्यान माडिरुत्तारॆ. आ कालदल्लि सर्वप्राणिगळिगू सुखातिशयवुंटॆंबुदु प्रत्यक्षसिद्धवॆंदु कुसुमाकरशब्दवु सूचिसुत्तदॆ. दवस धान्यगळ समृद्धियु ऒदगि, यज्ञयाग विवाहादि सर्व शुभ कर्मगळिगू वसंत ऋतुवु श्रेष्ठवाद कालवॆंबुदु “वस वसन्ने ज्योतिषा यजेत” ऎंब “वस दीक्षये द्विप्रं ग्रीष्म राजन्य मेवच” ऎंब उक्तिगळिंदलू व्यक्तवु ॥ ३५ ॥
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Of the Saman hymns, I am the Brhatsāman the Gayatri Kusumākara (the flowery season) is the spring
+ऋतूनां कुसुमाकर:- ऎम्बुदक्कॆ अहमेव ऎम्बुदन्नु सेरिसिकॊळ्ळतक्कद्दागिरुत्तदॆ. कुसुमाकरः- ऎन्दरॆ वसन्तर्तु ऎन्दु व्याख्यान माडिरुत्तारॆ. आ कालदल्लि सर्वप्राणिगळिगू सुखातिशयवुण्टॆम्बुदु प्रत्यक्षसिद्धवॆन्दु कुसुमाकरशब्दवु सूचिसुत्तदॆ. दवस धान्यगळ समृद्धियु ऒदगि, यज्ञयाग विवाहादि सर्व शुभ कर्मगळिगू वसन्त ऋतुवु श्रेष्ठवाद कालवॆम्बुदु “वस वसन्ने ज्योतिषा यजेत” ऎम्ब “वस दीक्षये द्विप्रं ग्रीष्म राजन्य मेवच” ऎम्ब उक्तिगळिन्दलू व्यक्तवु॥ ३५॥
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

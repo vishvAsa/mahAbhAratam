@@ -41,31 +41,16 @@ Those who 'do not know the whole truth' are those persons who are trying for the
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-हिंदिन श्लोकदल्लि आत्मज्ञानविरुववनिगू आत्मज्ञान विल्लदिरुववनिगू इरुव वैलक्षण्यवन्नु तिळिसि, ई श्लोकदिंद आत्मज्ञानियु आत्म ज्ञानविल्लदिरुववरिगॆ बुद्धि चंचलवन्नुंटुमाडकूडदॆंदू, ईतनिगिरुव कर्मश्रद्धॆयन्नु कॆडिस कूडदॆंदू, ईतनु हेगॆ शास्त्र रीत्या कर्मानु स्नानवन्नु माडुत्तु नो, हागॆये ज्ञानियू कूड कानुष्ठानवन्नु माड
+मूलक्कॆ अर्थवु:-हिन्दिन श्लोकदल्लि आत्मज्ञानविरुववनिगू आत्मज्ञान विल्लदिरुववनिगू इरुव वैलक्षण्यवन्नु तिळिसि, ई श्लोकदिन्द आत्मज्ञानियु आत्म ज्ञानविल्लदिरुववरिगॆ बुद्धि चञ्चलवन्नुण्टुमाडकूडदॆन्दू, ईतनिगिरुव कर्मश्रद्धॆयन्नु कॆडिस कूडदॆन्दू, ईतनु हेगॆ शास्त्र रीत्या कर्मानु स्नानवन्नु माडुत्तु नो, हागॆये ज्ञानियू कूड कानुष्ठानवन्नु माडतक्कद्दॆन्दु उपदेशिसुत्तारॆ- प्रकृतेः - शरीर रूपदल्लिरुव रूपदल्लिरुव प्रकृतिय, गुण समढा-रजस्तमोगुणगळिन्दुण्टाद भ्रमॆयिन्द कूडिदवरु, गुण करसु-आ कार्यरूपवाद कर्मगळल्लि, सन्तॆ - सम्बन्धविडुत्तारॆ ऎन्दरॆ अभिमानविडुत्तारॆ आ कारणदिन्दले मुमुक्षुगळाद गुण सम्मूढरु कर्मयो गदल्लि कूड अभिमानवुळ्ळवरागुत्तारॆम्ब भाववु. इवुगळल्ले अभिमानवुळ्ळव रादरॆ देहातिरिक्त आत्मस्वरूपवन्नु तिळियुवदरल्लि ऒडनॆये अभिमानवुळ्ळव रागुवदिल्लवॆन्दू अन्तवरु ज्ञानयोगक्कॆ अर्हरल्लवॆन्दू, कर्मयोग दल्लि मात्र इरलु अर्हरॆन्दू, इदरिन्द हेळिदन्तायितु, र्ता - अन्तह, अकृत्यविदु - आत्मज्ञानवु सम्पूर्णवागि इल्लदिरुव, मंर्दा - अल्पज्ञरन्नु, कृष्ण निक्, - आत्मविषयदल्लि पूर्ण ज्ञानविरुववनु, नविचालयेत् - बुद्धि चाञ्चल्यवन्नु हॊन्दुवहागॆ माडकूडदु. तानु ज्ञानयोगवन्ने अवलम्बिसु वदरिन्द, अन्तह अनधिकारिगळन्नु बरी ज्ञानयोगवन्नवलम्बिसुव हागू माड कूडदु, मत्तु कर्मयोगवल्लदॆ आत्मसाधनक्कॆ बेरॆ उपायवागि ज्ञानयोग उण्टॆम्बभ्रमवन्नुण्टुमाडि चित्त चाञ्चल्यवन्नुण्टुमाडकूडदॆम्ब भाववु॥२९॥
 
-तक्कद्दॆंदु उपदेशिसुत्तारॆ- प्रकृतेः - शरीर रूपदल्लिरुव रूपदल्लिरुव प्रकृतिय, गुण समढा-रजस्तमोगुणगळिंदुंटाद भ्रमॆयिंद कूडिदवरु, गुण करसु-आ कार्यरूपवाद कर्मगळल्लि, संतॆ - संबंधविडुत्तारॆ ऎंदरॆ अभिमानविडुत्तारॆ आ कारणदिंदले मुमुक्षुगळाद गुण सम्मूढरु कर्मयो गदल्लि कूड अभिमानवुळ्ळवरागुत्तारॆंब भाववु. इवुगळल्ले अभिमानवुळ्ळव रादरॆ देहातिरिक्त आत्मस्वरूपवन्नु तिळियुवदरल्लि ऒडनॆये अभिमानवुळ्ळव रागुवदिल्लवॆंदू अंतवरु ज्ञानयोगक्कॆ अर्हरल्लवॆंदू, कर्मयोग दल्लि मात्र इरलु अर्हरॆंदू, इदरिंद हेळिदंतायितु, र्ता - अंतह, अकृत्यविदु - आत्मज्ञानवु संपूर्णवागि इल्लदिरुव, मंर्दा - अल्पज्ञरन्नु, कृष्ण निक् , - आत्मविषयदल्लि पूर्ण ज्ञानविरुववनु, नविचालयेत् - बुद्धि चांचल्यवन्नु हॊंदुवहागॆ माडकूडदु. तानु ज्ञानयोगवन्ने अवलंबिसु वदरिंद, अंतह अनधिकारिगळन्नु बरी ज्ञानयोगवन्नवलंबिसुव हागू माड कूडदु, मत्तु कर्मयोगवल्लदॆ आत्मसाधनक्कॆ बेरॆ उपायवागि ज्ञानयोग उंटॆंबभ्रमवन्नुंटुमाडि चित्त चांचल्यवन्नुंटुमाडकूडदॆंब भाववु ॥२९॥
-
-भाष्यार्थवु :- हिंदॆ ज्ञानयोगारनू कर्मानुष्ठानवन्ने माडतक्क द्दॆंदुपदेशिसि, कर्मानुष्ठानप्रकारवन्नु इल्लिंद ऎरडु श्लोकगळ मूलक तिळि सुत्तारॆ. तनगॆ कर्तृत्वविल्लवॆंबदागियू, शरीर संबंधदिंद कर्मगळन्नॆसगुव दरिंद कर्मानुसारवागि प्रकृतियिंद कर्मगळु नडॆयुत्तवॆंदू, ई प्रकृ तिय कर्तृत्ववू कूड परम पुरुषायत्तवागि आतन सङ्कल्प नियमनगळ रीत्या नडॆयुत्तवॆंब अनुसंधानविरबेकॆंदू उपदेशिसुत्तारॆ. प्रथमतः “प्रकृते र्गुण समूथाः - ऎंबुदक्कॆ भाष्यवन्नु बरॆयुत्तारॆ :- अक्क विदस्तु - आत्मविषय संपूर्ण जानविल्लदवरादरो, आत्मदर्शनाय प्रवृत्ता ः - आत्म साक्षात्कारक्कागि प्रवरिसिदवरागि, प्रकृति संस्कृष्टतया - शरीर संबंधविरु वदरिंद, प्रकृतेर्गुणॆ 3 - शरीरद गुणगळाद सत्वरजस्तमोगुणगळिंद, यथा वस्थितात्मनि - यथावत्तागिरुव आत्मनल्लि, सत्कथाः - भ्रमॆयिंद सेरिद ज्ञान वुळ्ळवरु ऎंदरॆ आत्मस्वरूपवन्नु यथावत्तागि तिळियदवरु, गुणकरसु - आ गुणगळ कार्यरूपवाद कर्मगळल्लि ऎंदरॆ, क्रियाव - अंतह क्रियॆगळ लेने, इदरल्ले कनर् योग कर्मगळू सह सेरिदवु, सज्ज॰ते - स॰ब॰ध वन्नु हॊंदुवरागुत्तारॆ. सर्व वाक्यगळू अवधारणायुक्तवादवुगळे ; आदरॆ आ एवकारवन्नु याव पददॊंदिगॆ सेरिसतक्कद्दॆंबुदन्नु प्रकरणदिंद तिळिय तक्कद्दागिरुत्तदॆ. गुण समढरिगॆ संबंधवु गुणकर्मगळल्ले ऎंबुदु प्रस्तुत विषयवादुदरिंद, गुणकरव - ऎंदु व्याख्यानमाडिरुत्तारॆ. हागॆ एवका
-
-आत्मनः - तन्न आत्माविन, आकर्तृत्व मनुसंधानः - अकर्तृत्ववन्नु अनु स॰धानमाडि नवनागि, कर्मयोगवे आत्मवलोकनॆ - आत्मसाक्षात्कार विष यदल्लि, निरपेक्ष साधनमिति - इवु यावुदरपेक्षॆ इल्लदॆ साधनवॆंबदागि, दरयित्वा - तोरिसि, तान कृविद - आ आत्मजा नविल्लदवरन्नु, जोषये दित्यर्थ8 - कर्मयोगवन्ने प्रीतिसुवहागॆ माडतक्कद्दु ऎंब तात्पर्यवु. ई श्लोकदिंदलू हिंदिन श्लोकगळिंदलू तोरिबरुव ऒट्ट तात्पर्यवन्नु ई वाक्यदिंद व क्षगॊळिसिदरु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-29 Those who are led astray by the qunas of prakrts get attached to the actions done by the gunas He who knows the whole (truth) should not cause those dull persons who do not know the whole to move away (from karma-yoga)
-
-Those who do not know the whole truth are those who are striving to see the self and are led astray about the nature of the self as it is by the gunas of the prahrt on account of their contact with the prakrti, they become attached to the actions done by the gunas-that, 18, only to religious rites (constituting karma-yoga) and not to the real nature of the self which is different from it (e, the prakrt) Therefore, for the reason that they are not able to practice jñana-yoga, their quali- fication is only for karma-yoga One who knows the whole truth should not, by himself remaining engaged in jana-yoga, cause such men who are dull-witted and who do not know the whole to move away Those dull men who follow the practices of a great man, when they see him risen above karma-yoga, will have their minds led away from karma-yoga Therefore, the great man, while himself staying in karma-yoga, should, through his knowledge of the true nature of the self, meditate on the self not being the agent, and by showing that karma-yoga by itself is an independent means for seeing the self, satisfy those who do not know the whole (truth) This is the meaning
+भाष्यार्थवु:- हिन्दॆ ज्ञानयोगारनू कर्मानुष्ठानवन्ने माडतक्क द्दॆन्दुपदेशिसि, कर्मानुष्ठानप्रकारवन्नु इल्लिन्द ऎरडु श्लोकगळ मूलक तिळि सुत्तारॆ. तनगॆ कर्तृत्वविल्लवॆम्बदागियू, शरीर सम्बन्धदिन्द कर्मगळन्नॆसगुव दरिन्द कर्मानुसारवागि प्रकृतियिन्द कर्मगळु नडॆयुत्तवॆन्दू, ई प्रकृ तिय कर्तृत्ववू कूड परम पुरुषायत्तवागि आतन सङ्कल्प नियमनगळ रीत्या नडॆयुत्तवॆम्ब अनुसन्धानविरबेकॆन्दू उपदेशिसुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning (3.29):** Deluded by the Gunas of Prakriti, they are attached to those actions of the Gunas, but he who knows the whole truth should not unsettle the ignorant who do not know the whole truth.
-
-Gunakarma vibhaagayoḥ' meaning that the one who knows on the one hand the division of Gunas into satthva etc as also that of their respective functioning, realises that the Gunas like Satthva etc operate on their own products (Karmas), and is convinced that 'I (he is) am not the doer'.
-
-Those persons who not, knowing the whole truth, and 'deluded about the nature of the self' and being involved in Prakriti are not aware that actions proceed from its Gunas - that is, they are attached to actions of Karma Yoga and hence qualified for it. But a practitioner
 </details>
 </details>
 
@@ -85,6 +70,11 @@ They are therefore attached to the actions of the Gunas - i.e., only to actions 
 परिसङ्ख्या-परत्व-व्यक्त्य्-अर्थम् एव-कारः।  
 तत्-सूचितं व्यवच्छेद्यम् आह -- **न तद्** इति।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Gunakarma vibhaagayoḥ' meaning that the one who knows on the one hand the division of Gunas into satthva etc as also that of their respective functioning, realises that the Gunas like Satthva etc operate on their own products (Karmas), and is convinced that 'I (he is) am not the doer'.
+</details>
 </details>
 
 अतस् ते ज्ञान-योगाय न प्रभवन्तीति  
@@ -103,9 +93,9 @@ They are alified only for Karma Yoga.
 **न प्रभवन्ति** -- न समर्था इत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-श्रेष्ठनाद ज्ञानाधिकारिय कूड कर्मयोगदल्लि इद्दुकॊंडु ऎंदरॆ फलकर्तृत्वगळ संगविल्लदॆ स्ववर्णोचित कर्मगळन्नॆस गुत्ता, कर्मयोगवे आत्मावलोकनक्कॆ निरपेक्षसाधनवॆंदु इतर अल्पज्ञरिगॆ प्रकटिसुववनागि, अवरिगॆ कर्मयोगदल्ले प्रीतियन्नुंटुमाडतक्कद्दॆंबुदु मुख्याभिप्रायवु, आदुदरिंदले ज्ञानयोगक्किंतलू कर्मयोगवे श्रेष्ठ वॆंबुदु हिंदॆये “करज्यायोह्य करण” ऎंदु ८नॆय श्लोकदल्लि हेळल्प ट्टितु. इदन्ने मुंदिन वाक्यदिंदलू तिळिसुत्तारॆ:-ज्ञानयोगाधिकारिणोपि- र्ज्ञायोगक्कॆ अर्हरागिरुव अधिकारिगळिगू कूड, ज्ञानयोग: त्- ज्ञान योगक्किंतलू, अव .
+29 Those who are led astray by the qunas of prakrts get attached to the actions done by the gunas He who knows the whole (truth) should not cause those dull persons who do not know the whole to move away (from karma-yoga) Those who do not know the whole truth are those who are striving to see the self and are led astray about the nature of the self as it is by the gunas of the prahrt on account of their contact with the prakrti, they become attached to the actions done by the gunas-that, 18, only to religious rites (constituting karma-yoga) and not to the real nature of the self which is different from it (e, the prakrt) Therefore, for the reason that they are not able to practice jñana-yoga, their quali- fication is only for karma-yoga One who knows the whole truth should not, by himself remaining engaged in jana-yoga, cause such men who are dull-witted and who do not know the whole to move away Those dull men who follow the practices of a great man, when they see him risen above karma-yoga, will have their minds led away from karma-yoga Therefore, the great man, while himself staying in karma-yoga, should, through his knowledge of the true nature of the self, meditate on the self not being the agent, and by showing that karma-yoga by itself is an independent means for seeing the self, satisfy those who do not know the whole (truth) This is the meaning The superiority of this (karma-yoga,) indeed, over jñāna-yoga even for those who are qualified for pñana-yoga has already been stated Hence one who is renowned should follow this (karma-yoga) alone with a view to protect the people The method of performing duties and rituals after ascribing agency to the gunas by ascertaming the essential characteristics of the self as distinct from the prakrte is (thus) taught.
 </details>
 </details>
 
@@ -118,11 +108,6 @@ They are alified only for Karma Yoga.
 <details><summary>आदिदेवानन्दः</summary>
 
 One who knows the complete truth should not, by himself remaining a practitioner of Jnana Yoga, unsettle those persons who are ignorant and who do not know the complete truth.
-</details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-ई कम योगक्कॆ नॆ, ज्याय - परमहितवा दुदागिरुवदरिंद पा धानव, पूमेव उत्तम - हिंदॆये अनेक कारण गळॊंदिगॆ हेळल्पट्टितु.
 </details>
 </details>
 
@@ -146,11 +131,6 @@ Those, the ignorant, who tend to follow the behaviour of a great man, when they 
 अकृत्स्नवित्त्व-फलितं विचालनीयत्व-कारणम् अधैर्य-लक्षणम् अल्पत्वं वा।  
 "मूढाल्पापटुनिर्भाग्या मन्दाः" [अमरः 3।6।94] इति नैघण्टुकाः।
 </details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-इदर सपदेशक्कागि ३ ४नॆय पुटवन्नु परां बरिसि, लोक सहकागि कर्मयोगवन्ने जिनिय कूड माडतक्क द्दॆंदु हेळिदुदरभि प्रायव इष्टे ऎंदु हेळुत्तारॆ:- अतः - आ कारणदिंद, व्यपदेशः - प्रसिद्दनॆंदु हेळिसिकॊळ्ळुवनु, लोक सहाय - लोकसं रक्षणार्थवागि, एतमेद - ई कर्मयोगवन्नॆ, कुरत् - माडतक्कद्दु.
-</details>
 </details>
 
 अतः श्रेष्ठः स्वयम् अपि  
@@ -165,19 +145,16 @@ Those, the ignorant, who tend to follow the behaviour of a great man, when they 
 Thus, the great man, should himself remain established in Karma Yoga, while having the full knowledge of the true nature of the self and contemplating on the self as not being the agent.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-रवन्नु सेरिसिदरॆ, इन्नु यावुदरल्लि अवरुगळु संबंधवन्नु हॊंदुवदिल्लवॆं दरॆ तिळिसुत्तारॆ :-न तद्विविक्तात्मस्वरूपे आ प्रकृतियिंद बिडल्पट्ट आत्मस्वरू पदल्लि ऎंदरॆ आत्मस्वरूप ज्ञानदल्लि अवरिगॆ संबंधविरुवदिल्लवॆंब तात्पर्यवु अतः - आ कारणदिंद, ते - आ प्रकृतिय गुणदिंद सदृढरु, ज्ञानयो गाय - ज्ञानयोगानुष्ठानक्कॆ, न प्रभवति - समर्थरल्लवादुदरिंद, कर योग एवकर्मयोगदल्लि मात्रवे, अधिकारवु, सज्जने गुण कर्मसु ऎंदु हेळिरुवदरिंद अवरु जनयोगक्कॆ अनर्हरॆंदू, कर्मयोगक्कॆ मात्रवे अधिकारवॆंदू, इदरिंद हेळिदंतायितॆंब भाववु.
-
-ई
-- कर्मानुष्ठानदल्लि अनुसंधानएरबेकाद प्रकारवन्नु मुंदॆ हेळुत्तारॆ:- प्रकृति विविका भाव निरूपणॆन - प्रकृतिगिंतलू विलक्षणवागिरुव जीवात्मन स्वभाववन्नु हिंदॆ हेळिदुदर नलक, गुणेषु कत्वं आरोग्य- त्रिगुणगळुळ्ळ प्रकृतिगेनॆ कत्ववन्नु आरोपिसि हेळि, ऎंदरॆ, अणुवाद आत्मनु स्वरूपतः तुंबा संशुद्धवागि वदरिंद ईग आगंतकवागि बंदिरुव प्राचीन कर्मगळ मूलक श्री काशद देहसंबंधदिंद माडुत्तानॆ, आदुद रिंद प्रकृतियल्लि कत्ववन्नु रूपिसि ऎंदरॆ हागॆ आनुसंधान माडि, करानु ज्ञान प्रकार उक्त - आष्टिसुव प्रकारवू सह हिंदॆये २७-२८नॆय शेक गळल्ले हेळल्पट्टितु. प्रकृतियु बडव, ज्ञान, आशीर्षा, प्रयतनवे मॊद लादवुगळिंद शून्यवादुदु. हागॆ अनुसंधानवु हेगॆ ऎंदरॆ विशदीकरिसुत्तारॆ:-
-
-स्वरूप प्रयुक्त मिदं कर्तृत्व, अपितु गुण संपर्ककृति मिति प्राप्राप्राप्त विवेकन गुण कृतम् -- इत्यनुसंधानम्, ॥२९॥
+प्रकृतेर्गुणसम्मूढाः - ऎम्बुदक्कॆ भाष्यवन्नु बरॆयुत्तारॆ:- अक्क विदस्तु - आत्मविषय सम्पूर्ण जानविल्लदवरादरो, आत्मदर्शनाय प्रवृत्ताः - आत्म साक्षात्कारक्कागि प्रवरिसिदवरागि, प्रकृतिसंसृष्टतया - शरीर सम्बन्धविरु वदरिन्द, प्रकृतेर्गुणॆ 3 - शरीरद गुणगळाद सत्वरजस्तमोगुणगळिन्द, यथावस्थितात्मनि - यथावत्तागिरुव आत्मनल्लि, सत्कथाः - भ्रमॆयिन्द सेरिद ज्ञान वुळ्ळवरु ऎन्दरॆ आत्मस्वरूपवन्नु यथावत्तागि तिळियदवरु, गुणकरसु - आ गुणगळ कार्यरूपवाद कर्मगळल्लि ऎन्दरॆ, क्रियाव - अन्तह क्रियॆगळ लेने, इदरल्ले कनर् योग कर्मगळू सह सेरिदवु, सज्जन्ते - सम्बन्ध वन्नु हॊन्दुवरागुत्तारॆ. सर्व वाक्यगळू अवधारणायुक्तवादवुगळे; आदरॆ आ एवकारवन्नु याव पददॊन्दिगॆ सेरिसतक्कद्दॆम्बुदन्नु प्रकरणदिन्द तिळिय तक्कद्दागिरुत्तदॆ. गुण समढरिगॆ सम्बन्धवु गुणकर्मगळल्ले ऎम्बुदु प्रस्तुत विषयवादुदरिन्द, गुणकरव - ऎन्दु व्याख्यानमाडिरुत्तारॆ. हागॆ एवका रवन्नु सेरिसिदरॆ, इन्नु यावुदरल्लि अवरुगळु सम्बन्धवन्नु हॊन्दुवदिल्लवॆं दरॆ तिळिसुत्तारॆ:-न तद्विविक्तात्मस्वरूपे आ प्रकृतियिन्द बिडल्पट्ट आत्मस्वरू पदल्लि ऎन्दरॆ आत्मस्वरूप ज्ञानदल्लि अवरिगॆ सम्बन्धविरुवदिल्लवॆम्ब तात्पर्यवु अतः - आ कारणदिन्द, ते - आ प्रकृतिय गुणदिन्द सदृढरु, ज्ञानयोगाय - ज्ञानयोगानुष्ठानक्कॆ, न प्रभवति - समर्थरल्लवादुदरिन्द, कर योग एवकर्मयोगदल्लि मात्रवे, अधिकारवु, सज्जने गुण कर्मसु ऎन्दु हेळिरुवदरिन्द अवरु जनयोगक्कॆ अनर्हरॆन्दू, कर्मयोगक्कॆ मात्रवे अधिकारवॆन्दू, इदरिन्द हेळिदन्तायितॆम्ब भाववु. अन्तवरिगॆ कर्मयोगवन्नु त्यजिसि, ज्ञानयोगाधिकारियादवनु बुद्धि चाञ्चल्यवन्नुण्टुमाडबारदॆन्दु उत्त रार्धदिन्दुपदेशिसुत्तारॆ. एवम्भूर्ता-इन्तह, र्ता मंर्दा-आ अल्पज राद, अकृत्स्नविदः - सरियाद आत्मज्ञानविल्लदवरु, स्वयं ज्ञानयोगावस्थानेन - तावे ज्ञानयोगदल्लिरुवदरिन्द, न विचालयेत् कदलिसकूडदु ऎन्दरॆ बुद्धिचाञ्चल्यवन्नुण्टुमाडकूडदु. अवरु मन्दा अवरु मन्दाळि - ऎन्दु हेळल्पट्टितु, याव सन्दर्भदिन्द मन्दमतिगळॆन्दरॆ हेळुत्तारॆ. तावे स्वतन्त्रिसि तिळियुव सामर्थ्यवु अवरिगिल्लद द श्रेष्ठर आचारवन्नु अनुवर्तिसि नडॆयतक्कवरु; एकॆन्दरॆ अवरिगॆ आचारवन्नु तावे निर्णयिसिकॊळ्ळुव शक्तियू इल्लवु, इतररु नडॆ युवदन्नु सरियागि ग्रहिसुव शक्तियू यिल्लवु. अन्तह अल्पज्ञर विषयदल्लि श्रेष्ठनाद ज्ञानियु मनश्चाञ्चल्यवन्नुण्टुमाडदहागॆ जागरूकनागिर बेकॆम्ब भाववु. ते किल - अवरादरो, मन्दाः - मन्दमतिगळु अल्पज्ञरु, आकारणदिन्दले, श्रेष्ठजनाचारानुवर्तिनः - तावे स्वतन्त्रिसि तिळिदुकॊळ्ळुवशक्ति यिल्लदुदरिन्द श्रेष्ठराद जनगळ आचारानुगुणवागि नडॆयुववरु, करॆयो गादु तं-कर्मयोगवन्नु अनुष्ठिसदॆ बिट्टु बन्द, एनं-ई ज्ञानयोगियन्नु, दृष्टा. - नोडि, प्रचलितमनसो - चलिसिद मनस्सुळ्ळवरु ऎन्दरॆ तावू कर योगवन्नु त्यजिसि ज्ञानयोगवन्नवलम्बिसबहुदॆम्ब व्यत्यस्त बुद्धियुळ्ळवरु, भवेयुः - आगबहुदु. आदुदरिन्द ज्ञानयोगियु एनन्नु माडतक्कद्दॆन्दरॆ तिळिसुत्तारॆ; अतः - आकारणद दॆशॆयिन्द, श्रेष्ठः - ज्ञानयोगक्कू सामर्थ्य विरुव प्रसिद्धनु, स्वयमपि-तानू कूड, इदरिन्द तानु ज्ञानयोगार्हनॆम्ब हॆम्मॆयन्नु बिट्टु ऎम्ब भाववु, करॆयोगे तिर्ष्क-कर्मयोगदल्ले इरुवव नागि, आत्मयाथात्म्यज्ञानेन - तनगिरुव आत्मस्वरूपद निश्चयज्ञानदिन्द, व्यदे तसभा ऐ निरूप " न गुरु र्क मारोप, कानुषन आत्मनः - तन्न आत्माविन, ऽकर्तृत्वम् अनुसन्दधानः - अकर्तृत्ववन्नु अनु सन्धानमाडि नवनागि, कर्मयोग एव आत्मावलोकने - आत्मसाक्षात्कार विष यदल्लि, निरपेक्षसाधनम् इति - इवु यावुदरपेक्षॆ इल्लदॆ साधनवॆम्बदागि, दर्शयित्वा - तोरिसि, तान कृविद - आ आत्मजा नविल्लदवरन्नु, जोषयेद् इत्य् अर्थः - कर्मयोगवन्ने प्रीतिसुवहागॆ माडतक्कद्दु ऎम्ब तात्पर्यवु. ई श्लोकदिन्दलू हिन्दिन श्लोकगळिन्दलू तोरिबरुव ऒट्ट तात्पर्यवन्नु ई वाक्यदिन्द व क्षगॊळिसिदरु. श्रेष्ठनाद ज्ञानाधिकारिय कूड कर्मयोगदल्लि इद्दुकॊण्डु ऎन्दरॆ फलकर्तृत्वगळ सङ्गविल्लदॆ स्ववर्णोचित कर्मगळन्नॆस गुत्ता, कर्मयोगवे आत्मावलोकनक्कॆ निरपेक्षसाधनवॆन्दु इतर अल्पज्ञरिगॆ प्रकटिसुववनागि, अवरिगॆ कर्मयोगदल्ले प्रीतियन्नुण्टुमाडतक्कद्दॆम्बुदु मुख्याभिप्रायवु, आदुदरिन्दले ज्ञानयोगक्किन्तलू कर्मयोगवे श्रेष्ठ वॆम्बुदु हिन्दॆये “करज्यायोह्य करण” ऎन्दु ८नॆय श्लोकदल्लि हेळल्प ट्टितु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-the self, free from desire and selfishness, fight with the heat of excitement abated.
+Those persons who not, knowing the whole truth, and 'deluded about the nature of the self' and being involved in Prakriti are not aware that actions proceed from its Gunas - that is, they are attached to actions of Karma Yoga and hence qualified for it.
+
+But a practitioner the self, free from desire and selfishness, fight with the heat of excitement abated. of Jnaana Yoga, knowing the complete truth, should not unsettle those practising Karma Yoga as described before.
 </details>
 </details>
 
@@ -199,9 +176,9 @@ Thus he should demonstrate that Karma Yoga by itself is an autonomous means for 
 **न विचालयेद्** इत्य् एतत् पूर्वोक्त-जोषण-शेषम् इति दर्शयति -- **अत** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-अंतवरिगॆ कर्मयोगवन्नु त्यजिसि, ज्ञानयोगाधिकारियादवनु बुद्धि चांचल्यवन्नुंटुमाडबारदॆंदु उत्त रार्धदिंदुपदेशिसुत्तारॆ.
+141 Contemplation of agency in regard to the gunas is this fie, is to be understood thus) The agency of the self does not arise from the essential nature of the self, but 18 consequent upon its contact with the gunas constitutes the Soul of all, by showing that the character of the indi- vidual selves, on account of their constituting the body of the Supreme Person, is that of subservience to Him
 </details>
 </details>
 
@@ -228,14 +205,18 @@ What is told as न विचालयेत् is included in ‘जोषय�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-एवंभूर्ता-इंतह, र्ता मंर्दा-आ अल्पज राद, अकृत विदः - सरियाद आत्मज्ञानविल्लदवरु, स्वयं ज्ञानयोगाव नेन - तावे ज्ञानयोगदल्लिरुवदरिंद, न विचालयेत् कदलिसकूडदु ऎंदरॆ बुद्धिचांचल्यवन्नुंटुमाडकूडदु. अवरु मंदा अवरु मंदाळि - ऎंदु हेळल्पट्टितु, याव संदर्भदिंद मंदमतिगळॆंदरॆ हेळुत्तारॆ. तावे स्वतंत्रिसि तिळियुव सामर्थ्यवु अवरिगिल्लद द श्रेष्ठर आचारवन्नु अनुवर्तिसि नडॆयतक्कवरु ; एकॆंदरॆ अवरिगॆ आचारवन्नु तावे निर्णयिसिकॊळ्ळुव शक्तियू इल्लवु, इतररु नडॆ युवदन्नु सरियागि ग्रहिसुव शक्तियू यिल्लवु.
+इदन्ने मुन्दिन वाक्यदिन्दलू तिळिसुत्तारॆ:-ज्ञानयोगाधिकारिणोपि- र्ज्ञायोगक्कॆ अर्हरागिरुव अधिकारिगळिगू कूड, ज्ञानयोग: त्- ज्ञान योगक्किन्तलू, अव. ई कम योगक्कॆ नॆ, ज्याय - परमहितवा दुदागिरुवदरिन्द पा धानव, पूमेव उत्तम - हिन्दॆये अनेक कारण गळॊन्दिगॆ हेळल्पट्टितु. इदर सपदेशक्कागि ३ ४नॆय पुटवन्नु परां बरिसि, लोक सहकागि कर्मयोगवन्ने जिनिय कूड माडतक्क द्दॆन्दु हेळिदुदरभि प्रायव इष्टे ऎन्दु हेळुत्तारॆ:- अतः - आ कारणदिन्द, व्यपदेश्यो - प्रसिद्दनॆन्दु हेळिसिकॊळ्ळुवनु, लोक सहाय - लोकसं रक्षणार्थवागि, एतमेद - ई कर्मयोगवन्नॆ, कुरत् - माडतक्कद्दु.
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The superiority of this (karma-yoga,) indeed, over jñāna-yoga even for those who are qualified for pñana-yoga has already been stated Hence one who is renowned should follow this (karma-yoga) alone with a view to protect the people
+They tend to adopt the behaviour of a Jnaana Yogin transcending Karma Yoga and 'will have their minds shaken from Karma Yoga'.
+
+Therefore he should remain established in Karma Yoga knowing 'the true nature of self' and show that Karma Yoga as such is an independent means for 'the vision of the self' and create love amongst them for Karma Yoga.
+
+To those practising Jnaana Yoga it has already been shown how Karma Yoga excels Jnaana Yoga and a respected person should follow Karma Yoga as such for the 'good of the world'.
 </details>
 </details>
 
@@ -296,22 +277,13 @@ The अकर्तृत्व told here is not अकरण itself because act
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अंतह अल्पज्ञर विषयदल्लि श्रेष्ठनाद ज्ञानियु मनश्चांचल्यवन्नुंटुमाडदहागॆ जागरूकनागिर
-
-बेकॆंब भाववु. ते किल - अवरादरो, मंदा8 - मंदमतिगळु अल्पज्ञरु, आकारणदिंदले, श्रेष्ठ जनाचारानुवरिनः - तावे स्वतंत्रिसि तिळिदुकॊळ्ळुवशक्ति यिल्लदुदरिंद श्रेष्ठराद जनगळ आचारानुगुणवागि नडॆयुववरु, करॆयो गादु तं-कर्मयोगवन्नु अनुष्ठिसदॆ बिट्टु बंद, एनं-ई ज्ञानयोगियन्नु, दृष्टा .
-
-गुणेषु - सत्यादिगुणगळि॰द कूडिद प्रकृतियल्लि, कर्तृत्वानुसंधानं चकर्तृ तवुंटॆंबुदर अनुसंधानवादरो, इदम् ई मुंदॆ हेळुव प्रकारवादुदु :- आत्मनः - आत्माविगॆ, इदं कर्तृत्वं - “का शास्त्रार्थवात्” ऎंबदागि शास्त्रदल्लि हेळिरुव कर्तृत्ववु, न स्वरूपप्रयुक्तं - स्वरूपमूलकवादुदल्लवु, ईतन स्वरूपवु अणुव, शरीरविल्लदॆ याव कार्यवन्नू माडलारनादुदरिंद, न स्वरूप प्रयुक्तं - ऎंदु हेळल्पट्टितु, इन्नु यावुदरमूलक उंटादु दॆंदरॆ हेळुत्तारॆ:- असि तु. इन्नु यावुदर मूलकवॆंदरॆ-गुणसंपर्क कृतम् - तनगॆ सत्व रजस्तमो गुणगळ संपर्कदिंद उंटादुदु, प्राचीन कर्ममूलक प्राप्तवागिरुव शरीरदिंद उंटादुदु इति ऎंदु प्राप्ता प्राप्त विवेकेन - अन्वय व्यतिरेक सानंजस्य मूलकवागि, हेगॆंदरॆ, शरीरविद्दरॆ कर्म नडॆयु इदॆ, इदु अन्वयक्रमवु; शरीरविल्लदिद्दरॆ कर्मवु नडॆयुवदिल्लवु; इदु व्यतिरेक क्रमवु, हीगॆ ऎंब भाववु ; अथवा युक्तायुक्त निश्चयमूलकवागि, गुण कृतम् - त्रिगुणवाद प्रकृतियिंदुंटादुदु इति ऎंबदागि, अनुसंधानम् - अनुसंधानवु. प्रकृतियु जडवल्लवे, प्रकृतियु जडवल्लवे, अदरल्लि कर्तृत्वानुसंधान हेगॆ ऎंब मुंदिन श्लोकक्कॆ सण्णतियु एनॆंबुदु ई वाक्यदिंद तोरिबरुत्तदॆ. ई ऎरडू श्लोकक्कू संबंधवन्नेर्पडिसुवदक्कागि ई वाक्यवु हेळल्पट्टितॆंदु ग्रहि सतक्कद्दु. ऒ॰दु कार्यवु नॆरवेरुवदक्कॆ बरी आत्मस्वरूपवु सालदु. अदु शरीरेंद्रिय संबंधगळिगॆ अधीनवु ऎंदु हिंदॆ हेळल्पट्टितु. मुंदॆ परमा त्मन नियमनक्कू अधीनवॆंदु “परात्तु तज्ञते” ऎंब ब्रह्मसूत्रदल्लि हेळुव अभि प्रायवु मुंदॆ उपपादिसल्पडुत्तदॆ. आदुदरिंद ई चेतनन कर मूलक प्राप्तवाद बरानुगुणवाद कर्तृत्ववु, सर्वॆश्वर नियमनानुसार नडॆयुत्तदॆंब अनुसंधानवू इरतक्कद्दु. ई सर्वॆश्वरायत्तवॆंब विषयवु मुंदिन श्लोकदल्लि उपपादिसल्पडुत्तदॆ. हीगॆ ई श्लोकगळिगॆ सज्जतियु बहु स्पुटवागिरुवाग, कॆलवरु ई श्लोकदल्लि ज्ञानिगळु मंदबुद्धिगळन्नु तिद्दलु यत्निस कूडदॆंबभिप्रायवन्न हेळुवरु.
+ई
+- कर्मानुष्ठानदल्लि अनुसन्धानएरबेकाद प्रकारवन्नु मुन्दॆ हेळुत्तारॆ:- प्रकृतिविविक्तात्मस्वभावनिरूपणेन - प्रकृतिगिन्तलू विलक्षणवागिरुव जीवात्मन स्वभाववन्नु हिन्दॆ हेळिदुदर नलक, गुणेषु कर्तृत्वम् आरोप्य- त्रिगुणगळुळ्ळ प्रकृतिगेनॆ कत्ववन्नु आरोपिसि हेळि, ऎन्दरॆ, अणुवाद आत्मनु स्वरूपतः तुम्बा संशुद्धवागि वदरिन्द ईग आगन्तकवागि बन्दिरुव प्राचीन कर्मगळ मूलक श्री काशद देहसम्बन्धदिन्द माडुत्तानॆ, आदुद रिन्द प्रकृतियल्लि कत्ववन्नु रूपिसि ऎन्दरॆ हागॆ आनुसन्धान माडि, कर्मानुष्ठानप्रकार उक्तः - आष्टिसुव प्रकारवू सह हिन्दॆये २७-२८नॆय शेक गळल्ले हेळल्पट्टितु. प्रकृतियु बडव, ज्ञान, आशीर्षा, प्रयतनवे मॊद लादवुगळिन्द शून्यवादुदु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-The method of performing duties and rituals after ascribing agency to the gunas by ascertaming the essential characteristics of the self as distinct from the prakrte is (thus) taught.141 Contemplation
-
-of agency in regard to the gunas is this fie, is to be understood thus) The agency of the self does not arise from the essential nature of the self, but 18 consequent upon its contact with the gunas
-
-constitutes the Soul of all, by showing that the character of the indi- vidual selves, on account of their constituting the body of the Supreme Person, is that of subservience to Him
 
 **Notes:**  
 142 Hence by discriminating between what is acquired (by means of this contact) and not acquired (m the absence of such contact), it has to be concluded that (this agency) is due to the gunas Now is taught the necessity for the performance of work, after ascribing the agency due to the gunas, to the Supreme Person who  
@@ -321,8 +293,6 @@ constitutes the Soul of all, by showing that the character of the indi- vidual s
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-of Jnaana Yoga, knowing the complete truth, should not unsettle those practising Karma Yoga as described before. They tend to adopt the behaviour of a Jnaana Yogin transcending Karma Yoga and 'will have their minds shaken from Karma Yoga'. Therefore he should remain established in Karma Yoga knowing 'the true nature of self' and show that Karma Yoga as such is an independent means for 'the vision of the self' and create love amongst them for Karma Yoga. To those practising Jnaana Yoga it has already been shown how Karma Yoga excels Jnaana Yoga and a respected person should follow Karma Yoga as such for the 'good of the world'.
 
 Perceiving the nature of self as different from Prakriti, actions performed by attributing agency to the Gunas (of the Prakriti) and that such agency is not arising from the inherent nature of the self but only due to contact with the Gunas has been taught (29).
 </details>
@@ -359,13 +329,9 @@ The agency of the self is not produced by the inherent nature of the self, but b
 Now it is said that the agency of works, first attributed to Gunas, ultimately go to the Supreme Person who is the Self of all. It is done by discerning that the nature of the individual self is one of subservience to the Supreme Person, as they constitute His body:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-- नोडि, प्रचलित मनसः - चलिसिद मनस्सुळ्ळवरु ऎंदरॆ तावू कर योगवन्नु त्यजिसि ज्ञानयोगवन्नवलंबिसबहुदॆंब व्यत्यस्त बुद्धियुळ्ळवरु, भवेयुः - आगबहुदु. आदुदरिंद ज्ञानयोगियु एनन्नु माडतक्कद्दॆंदरॆ तिळिसुत्तारॆ ; अतः - आकारणद दॆशॆयिंद, श्रेष्ठः - ज्ञानयोगक्कू सामर्थ्य विरुव प्रसिद्धनु, स्वयमपि-तानू कूड, इदरिंद तानु ज्ञानयोगार्हनॆंब हॆम्मॆयन्नु बिट्टु ऎंब भाववु, करॆयोगे तिर्ष्क-कर्मयोगदल्ले इरुवव नागि, आत्मयाधात्म ज्ञानेन - तनगिरुव आत्मस्वरूपद निश्चयज्ञानदिंद,
-
-व्यदे तसभा ऐ निरूप " न गुरु र्क मारोप, कानुषन
-
-अप्रस्तुत विषयवागि पूरापर सण्ण ति यन्नु तिळिसद विषयवागुवदरिंद उपपन्न वल्लवु. ईग अर्जुननिगॆ अ॰तह उपदेशक्कॆ प्रकरणवेनु ऎंब प्रश्नॆयु निरुत्तरवादुदागुवदु. अर्जुननु संपूर्णवागि कृष्ण एत्तादरॆ ई उपदेशवॆल्ला एतक्कॆ ? १८नॆय अध्यायदल्ल कूड मोहज्ञानदिंदले प्रश्निसुत्तानॆ. सर्वॆश्वरनु परम कृपया होग लाडिसिदुदरिंद कॊनॆगॆ नमोहः (गी, १८.७३) ऎंदु हेळि कॊंडिरुत्तानॆ.
+हागॆ अनुसन्धानवु हेगॆ ऎन्दरॆ विशदीकरिसुत्तारॆ:- गुणेषु - सत्यादिगुणगळिन्द कूडिद प्रकृतियल्लि, कर्तृत्वानुसन्धानं चकर्तृ तवुण्टॆम्बुदर अनुसन्धानवादरो, इदम् ई मुन्दॆ हेळुव प्रकारवादुदु:- आत्मनः - आत्माविगॆ, इदं कर्तृत्वम् - “का शास्त्रार्थवात्” ऎम्बदागि शास्त्रदल्लि हेळिरुव कर्तृत्ववु, न स्वरूपप्रयुक्तम् - स्वरूपमूलकवादुदल्लवु, ईतन स्वरूपवु अणुव, शरीरविल्लदॆ याव कार्यवन्नू माडलारनादुदरिन्द, न स्वरूपप्रयुक्तम् - ऎन्दु हेळल्पट्टितु, इन्नु यावुदरमूलक उण्टादु दॆन्दरॆ हेळुत्तारॆ:- असि तु. इन्नु यावुदर मूलकवॆन्दरॆ-गुणसम्पर्क कृतम् - तनगॆ सत्व रजस्तमो गुणगळ सम्पर्कदिन्द उण्टादुदु, प्राचीन कर्ममूलक प्राप्तवागिरुव शरीरदिन्द उण्टादुदु इति ऎन्दु प्राप्ता प्राप्त विवेकेन - अन्वय व्यतिरेक सानञ्जस्य मूलकवागि, हेगॆन्दरॆ, शरीरविद्दरॆ कर्म नडॆयु इदॆ, इदु अन्वयक्रमवु; शरीरविल्लदिद्दरॆ कर्मवु नडॆयुवदिल्लवु; इदु व्यतिरेक क्रमवु, हीगॆ ऎम्ब भाववु; अथवा युक्तायुक्त निश्चयमूलकवागि, गुणकृतम् - त्रिगुणवाद प्रकृतियिन्दुण्टादुदु इति ऎम्बदागि, अनुसन्धानम् - अनुसन्धानवु. प्रकृतियु जडवल्लवे, प्रकृतियु जडवल्लवे, अदरल्लि कर्तृत्वानुसन्धान हेगॆ ऎम्ब मुन्दिन श्लोकक्कॆ सण्णतियु एनॆम्बुदु ई वाक्यदिन्द तोरिबरुत्तदॆ. ई ऎरडू श्लोकक्कू सम्बन्धवन्नेर्पडिसुवदक्कागि ई वाक्यवु हेळल्पट्टितॆन्दु ग्रहि सतक्कद्दु. ऒन्दु कार्यवु नॆरवेरुवदक्कॆ बरी आत्मस्वरूपवु सालदु. अदु शरीरेन्द्रिय सम्बन्धगळिगॆ अधीनवु ऎन्दु हिन्दॆ हेळल्पट्टितु. मुन्दॆ परमा त्मन नियमनक्कू अधीनवॆन्दु “परात्तु तज्ञते” ऎम्ब ब्रह्मसूत्रदल्लि हेळुव अभि प्रायवु मुन्दॆ उपपादिसल्पडुत्तदॆ. आदुदरिन्द ई चेतनन कर मूलक प्राप्तवाद बरानुगुणवाद कर्तृत्ववु, सर्वॆश्वर नियमनानुसार नडॆयुत्तदॆम्ब अनुसन्धानवू इरतक्कद्दु. ई सर्वॆश्वरायत्तवॆम्ब विषयवु मुन्दिन श्लोकदल्लि उपपादिसल्पडुत्तदॆ. हीगॆ ई श्लोकगळिगॆ सज्जतियु बहु स्पुटवागिरुवाग, कॆलवरु ई श्लोकदल्लि ज्ञानिगळु मन्दबुद्धिगळन्नु तिद्दलु यत्निस कूडदॆम्बभिप्रायवन्न हेळुवरु. अप्रस्तुत विषयवागि पूरापर सण्ण ति यन्नु तिळिसद विषयवागुवदरिन्द उपपन्न वल्लवु. ईग अर्जुननिगॆ अन्तह उपदेशक्कॆ प्रकरणवेनु ऎम्ब प्रश्नॆयु निरुत्तरवादुदागुवदु. अर्जुननु सम्पूर्णवागि कृष्ण एत्तादरॆ ई उपदेशवॆल्ला एतक्कॆ? १८नॆय अध्यायदल्ल कूड मोहज्ञानदिन्दले प्रश्निसुत्तानॆ. सर्वॆश्वरनु परम कृपया होग लाडिसिदुदरिन्द कॊनॆगॆ नमोहः (गी, १८.७३) ऎन्दु हेळि कॊण्डिरुत्तानॆ.
 </details>
 </details>
 </details>

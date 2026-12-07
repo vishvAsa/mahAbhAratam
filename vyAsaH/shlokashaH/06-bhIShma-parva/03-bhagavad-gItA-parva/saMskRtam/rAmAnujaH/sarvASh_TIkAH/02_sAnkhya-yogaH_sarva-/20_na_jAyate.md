@@ -26,11 +26,6 @@ This jeevaatman, at any point of time, is not born, and does not die. The aatman
 The sloka comes in कठोपनिषत् but in place of विपि त् we find here कदाचित् which is साभिप्राय that is according to the gist of the context here. This shows though Atman has different states, he does not have the changes/modifications such as found in the body.
 
 </details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-20 Neither as this (self) ever born, nor does (it) ever die It cannot be that it (re, this self), having been in existence (in the past), will not be in existence again (in the future) This (self), which is unborn eternal, constant and ancient (as well as new), is not slain when the body is slain
-</details>
 </details>
 
 उक्तैर् एव हेतुभिर् नित्यत्वाद् अपरिणामित्वाद् आत्मनो जन्म-मरणादयः सर्व एवाचेतन-देह-धर्मा न सन्तीत्य् उच्यते।
@@ -72,9 +67,9 @@ we see in this world that people are born and they die.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- उरेव हेतुभिः - मेलॆ हेळिद कारणगळिंद, नित्य नागिरुवदरिंद परिणामगळॊंदू इल्लदिरुवदरिंद, आत्मनः-जीवात्मनिगॆ, अचेतन धराः - अचेतन धरगळाद जननमरणादिगळू, स एव ऎल्लवू कूड नसत्युच्यते - इल्लवॆंदु ई श्लोकदल्लि हेळल्पडुत्तदॆ. तत्र - आ संदर्भदल्लि, “नजायते प्रियते” ऎंदु वर्तमान काल सूचक क्रियॆगळिंद, सत्येषु देहेषु - समस्त देहगळल्ल, समस्तरिंदलू, अनुभूयमाने जनन मरणे - अनुभविसल्पडुत्तिरुव जनन मरणगळु, कदाचिदपि - यावागलू कूड, आत्मानं नतत - जीवात्मनन्नु मुट्टुवदिल्लवु ऎंदरॆ आतनिगॆ ऎंदिगू संबंधिसुवदिल्लवॆंब भाववु. इल्लि जनन मरण शब्दगळ अभिप्रायवेनॆंदरॆ, जीवात्मनिगॆ कानुगुणवागि देह संयोग वियोगगळुंटा गुत्तवॆंब भाववु. आदरॆ ईग अर्जुननिगॆ तिळिसबेकादुदु आत्मनिगॆ देहसंयोग वियोग उंटागुत्तदॆंब अभिप्रायवल्लवु. ईग प्रत्यक्षदल्लि तोरुव जनन मरणादिगळॆल्ला देहक्कॆ सेरिदवे विना, आत्मक्कल्लवु; आत्मवु उत्पत्तियागुवदिल्लवु, आकारांतरवन्नु हॊंदुवदिल्लवु ऎंबुदु.
+भाष्यार्थवु:- उरेव हेतुभिः - मेलॆ हेळिद कारणगळिन्द, नित्य नागिरुवदरिन्द परिणामगळॊन्दू इल्लदिरुवदरिन्द, आत्मनः-जीवात्मनिगॆ, अचेतन धराः - अचेतन धरगळाद जननमरणादिगळू, स एव ऎल्लवू कूड नसत्युच्यते - इल्लवॆन्दु ई श्लोकदल्लि हेळल्पडुत्तदॆ. उपनिषत्तिन “विपश्चित् ऎम्ब शब्दद बदलागि कदाचित” ऎम्ब प्रयोगदिन्द तोरिबरुव अर्थ वन्नु उपपादिसि मुन्दिन वाक्यगळिन्द तिळिसुत्तारॆ. कदाचित्तॆम्बुदु पूर्वार्धद मध्यदल्लिरुवदरिन्द काकाक्षिन्याय प्रकार ऎरडु वाक्यगळिगू अन्वयिसिकॊळ्ळ बहुदु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -104,14 +99,19 @@ In this connection, as the statement, 'It is never born, It never dies' is in th
 तेन कल्पाद्य्-अन्त-व्यतिरिक्तः समस्तः कालः **कदाचिद्** इति सङ्गृहीत इति भावः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इल्लि “वर्तमानतया” ऎंदु एकॆ हेळल्पट्टितु ऎंदरॆ जनन मरणगळ अनुभववु वर्तमान कालदल्लियेयादु दरिंद हागॆ वर्तमान कालदल्लि हेळल्पट्टवु ऎंदु भाविसतक्कद्दु. “नायंभूत्वा भविताना नभूय” ऎंदरॆ अयं-ई जीवात्मनु, कल्पादियल्लि, भूत्वा उत्पन नागि, भूयः पुनः-कल्पांतदल्लि पुनः, न भवतीतिन-इल्लदे होगुवदिल्लवु ऎंद ल्लवु. मेलिन वाक्यवाद नजायते ऎंबुदर पुनरुक्तियु ई वाक्यवॆंदु भाविस कूडदु. हिंदॆ हेळिद वाक्यदिंद कल्पादि मॊदलुगॊंडु कल्पांतदवरॆगू प्राप्त वागुव जनन मरणगळु हेळल्पट्टवु. आदरॆ ब्रह्म रुद्ररु कप्पादियल्लि जनिसि
+तत्र - आ सन्दर्भदल्लि, “न जायते म्रियते” ऎन्दु वर्तमान काल सूचक क्रियॆगळिन्द, सर्वेषु देहेषु - समस्त देहगळल्ल, समस्तरिन्दलू, अनुभूयमाने जन्ममरणे - अनुभविसल्पडुत्तिरुव जनन मरणगळु, कदाचिद् अप्य् - यावागलू कूड, आत्मानं नतत - जीवात्मनन्नु मुट्टुवदिल्लवु ऎन्दरॆ आतनिगॆ ऎन्दिगू सम्बन्धिसुवदिल्लवॆम्ब भाववु. इल्लि जनन मरण शब्दगळ अभिप्रायवेनॆन्दरॆ, जीवात्मनिगॆ कानुगुणवागि देह संयोग वियोगगळुण्टा गुत्तवॆम्ब भाववु. आदरॆ ईग अर्जुननिगॆ तिळिसबेकादुदु आत्मनिगॆ देहसंयोग वियोग उण्टागुत्तदॆम्ब अभिप्रायवल्लवु. ईग प्रत्यक्षदल्लि तोरुव जनन मरणादिगळॆल्ला देहक्कॆ सेरिदवे विना, आत्मक्कल्लवु; आत्मवु उत्पत्तियागुवदिल्लवु, आकारान्तरवन्नु हॊन्दुवदिल्लवु ऎम्बुदु. इल्लि “वर्तमानतया” ऎन्दु एकॆ हेळल्पट्टितु ऎन्दरॆ जनन मरणगळ अनुभववु वर्तमान कालदल्लियेयादु दरिन्द हागॆ वर्तमान कालदल्लि हेळल्पट्टवु ऎन्दु भाविसतक्कद्दु. “न्नायं भूत्वा भविता वा न भूयः” ऎन्दरॆ अयं-ई जीवात्मनु, कल्पादियल्लि, भूत्वा उत्पन नागि, भूयः पुनः-कल्पान्तदल्लि पुनः, न भवतीतिन-इल्लदे होगुवदिल्लवु ऎन्द ल्लवु. मेलिन वाक्यवाद नजायते ऎम्बुदर पुनरुक्तियु ई वाक्यवॆन्दु भाविस कूडदु. हिन्दॆ हेळिद वाक्यदिन्द कल्पादि मॊदलुगॊण्डु कल्पान्तदवरॆगू प्राप्त वागुव जनन मरणगळु हेळल्पट्टवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+20 Neither as this (self) ever born, nor does (it) ever die It cannot be that it (re, this self), having been in existence (in the past), will not be in existence again (in the future) This (self), which is unborn eternal, constant and ancient (as well as new), is not slain when the body is slain It is (now) ponted out that, as the self is eternal for the reasons mentioned, and hence free from evolutionary changes, all the attri- butes of the insentient (body) like birth, death etc, do not exist (for it) There, as the statement, "Neither this (self) is ever born, nor does (it ever) die ", is in the present tense, (it is meant that) the birth and death, which are being experienced by all in all bodies, do not over 1 ouch the soul It cannot be that this (self) having been brought into existence (in the past) will not be in existence again (in the future) That is, this (self), having come into existence at the beginning of a kalpa, will not cease to be at the end of the kalpa The meaning is that birth at the beginning of a kalpa in bodies such as those of Prajapatis and others and death (therein) at the end of the kalpa, as made out from the scripture, do not at all concern the self bo Therefore, the soul, which is in all bodies, is unborn, and hence eternal It is constant, not involved, like matter, in indistinct muta- tions incessantly taking place (even in pralaya) It is (again) purana (ancient) This means that, though of the past, it is ever new and capable of being experienced always as surprisingly new Therefore, when the body is slain, the soul is not slain
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-[Although the killing referred above is in ethical sense, the text means the separation of self from the body in a metaphysical sense]
+[Although the killing referred above is in ethical sense, the text means the separation of self from the body in a metaphysical sense] For reasons stated above, all the aspects mentioned w.r.t. the insentient body viz birth, death, etc. do not refer to the self, that is, birth and death experienced by all in the bodies, 'do not touch the self.
 </details>
 </details>
 
@@ -164,33 +164,14 @@ The prakruti also does not get completely destroyed but gets into सूक्�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-उपनिषत्तिन “विपश्चित् ऎंब शब्दद बदलागि कदाचित” ऎंब प्रयोगदिंद तोरिबरुव अर्थ वन्नु उपपादिसि मुंदिन वाक्यगळिंद तिळिसुत्तारॆ.
+आदरॆ ब्रह्म रुद्ररु कप्पादियल्लि जनिसि केषु चित्रजापति प्रकृति देहेळ्ता गवेनोपलभ्य मानं कल्पादौ जननं कल्पान्तेक मरण मात्मानं नस्प अतीत्यर्थ, अतस्सत्व, देहगत आत्मा अज, अतएव नित्यः, शाश्वतः प्रकृतिवद विशद सतत परिणामैरसि नाष्ट्रीयते, पुराण - पुरापि नवः, सत्वदा अपूवदनुभाव्य इत्य‌ अतशरीरे हन्य माने नहन्यतेयं आत्मा॥ २०॥
 
-केषु चित्रजापति प्रकृति देहेळ्ता गवेनोपलभ्य मानं कल्पादौ जननं कल्पांतेक मरण मात्मानं नस्प अतीत्यर्थ, अतस्सत्व, देहगत आत्मा अज, अतएव नित्यः, शाश्वतः प्रकृतिवद विशद सतत परिणामैरसि नाष्ट्रीयते, पुराण - पुरापि नवः, सत्वदा अपूवदनुभाव्य इत्य‌ अतशरीरे हन्य माने नहन्यतेयं आत्मा ॥ २० ॥
-
-कल्पांतदल्लि मरण हॊंदुवरु. इवरुगळ जीवात्मरागिरुवदरिंद बिट्टु हो दरो ऎंदरॆ अवरुगळिगू कूड उत्पत्ति विनाशगळिल्लवु ऎंदु ई वाक्यदिंद हेळल्पट्टवु. ई अरवू कूड “कदाचिदपि” ऎंब शब्दद अनुवादवु. आदुदरिंद श्रुतिय “विकल्टिक्" ऎंब शब्दक्किंत ई भगवद्वाक्यदल्लिन “कदाचित्” ऎंब शब्दवु हॆच्चु अर्थगर्भितवादुदु. आदरॆ ई अर्थवू मॊदलिन वाक्यवाद “न जायते ऎंबुदरल्ले सूचितवल्लवो ? ऎंदरॆ, हागॆ विश्वदवल्लदुदरिंद विशदवागि उत्तर वाक्यवाद नायं भूत्वा” ऎंबुदरिंद तिळिसल्पट्टितॆंदु मुंदिन भाष्य वाक्य वाद “केषुचित् ऎंदारंभिसि तिळिसुत्तारॆ. केपु चित्रजापति प्रकृति देहेषु - कॆलवु चतुरुख ब्रह्मने मॊदलाद देहगळल्लि, प्रकृति शब्ददिंद रुद्रादिगळु हेळल्पट्टरु, अगमेनोपलभ्यमानं - वेदगळिंदले तोरिबरुव, कल्पादियल्लि जननवू, कल्पांत्यदल्लि मरणवू, आत्मानं नस्पृशतीत्यर्थ - आया जीवात्मरन्नु मुट्टुवदिल्लवु ऎंब भाववु. इदरिंदुंटाद फलितार्थवु हेळल्पडुत्तदॆ. अतः- आ कारणदिंद, सत्व देह गतः - समस्तदेहगळन्नू हॊंदिरुव, आत्मा, जीवात्मनु (जात्येक वचनवु अजः - उत्पत्तिरहितनु, आत एव नित्यः - आ उत्पत्ति इल्लदिरुव कारणदिंदले नाशवू इल्लदवनागि नित्यनु, शाश्वत ऎंदरॆ प्रकृतिवत् - प्रकृतिय हागॆ, अविशद सतत परिणामैरसि - कण्णिगॆ काणदिरुव निरंतर परिणामगळिंदलू कूड, नायते - संबंधिसिरुवदिल्लवॆंबर्थवु. आत्मनु नित्यनागियेनो इर बहुदु. आदरॆ प्रळयदल्लि ऎल्लवू सूक्ष्म दॆशॆयन्नु हॊंदुवदरिंद सूक्ष्मवाद जीवात्मनु सूक्ष्मतरनागि परिणमिसुवनो ऎंदरॆ, हागल्लवु, शाश्वतनागि एकरूपनागिरुववनॆंब भाववु. कॆलवरु भाविसुव हागॆ आनॆयल्लि आत्मनु आनॆय गात्रदल्ल, इरुवॆयल्लि आत्मनु इरुवॆय गात्रदल्लि इरुवनॆंबुदु ई शाश्वत शब्द दिंद निरसन माडल्पट्टितु. पुराण ऎंदरॆ पुरापि नवः - अनादि कालदिंदलू इद्दरू कूड, नवः - हॊसबनु, ऎंदरॆ, अपूवत् - पूर्वदल्लिल्लद हागॆ अपूर्ववादुदागि सदा, अनुभाव्य इत्यर्थक - आत्मरकरवागि अनुभविसल्पडुववनु ऎंबर्थवु. अतः - आ कारणदिंद, शरीरे हन्य माने - शरीरवु हॊडॆयल्पट्ट रू कूड, अयमाता - ई जीवात्मनु, न हन्यते - हॊडॆयल्पडुवदिल्लवु. इल्लि आत्मनु “नजायते” ऎंदु हेळल्पट्टिरुवदु श्रुतर्थगळिगॆ विरोधवल्लवे ? “सदेव सोम्मेदमग्र आसीत्' (छा॰, ६. २. १) ऎंबल्लि आत्मनॊब्बने इरुव नॆंदू, “तोयेन जीवान स स भूम्यां” (तै. नारायण १, ४) ऎ॰बल्लि,
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-It is (now) ponted out that, as the self is eternal for the reasons mentioned, and hence free from evolutionary changes, all the attri- butes of the insentient (body) like birth, death etc, do not exist (for it) There, as the statement, "Neither this (self) is ever born, nor does (it ever) die ", is in the present tense, (it is meant that) the birth and death, which are being experienced by all in all bodies, do not over 1 ouch the soul It cannot be that this (self) having been brought into existence (in the past) will not be in existence again (in the future) That is, this (self), having come into existence at the beginning of a kalpa, will not cease to be at the end of the kalpa The meaning is
-
-that birth at the beginning of a kalpa in bodies such as those of Prajapatis and others and death (therein) at the end of the kalpa, as made out from the scripture, do not at all concern the self bo
-
-Therefore, the soul, which is in all bodies, is unborn, and hence eternal It is constant, not involved, like matter, in indistinct muta- tions incessantly taking place (even in pralaya) It is (again) purana (ancient) This means that, though of the past, it is ever new and capable of being experienced always as surprisingly new
-
-Therefore, when the body is slain, the soul is not slain
-
-**Notes:**  
-50 B (11 20) has a parallel in Kath Up (II 18) which may be rendered thus "The (potentially) om scient one (, the individual self) is neither born, nor does (it) die It is not (produced) from something, and it did not become something It is unborn, immortal, eternal (without having an origin) and ancient It is not killed when the body is killed Here also Sri Ramanuja interprets the Gita verse so as to suit the context, making it refute the view that the individual selves perish in the dissolution of the universe and that the im mortality attributed to them only refers to their comparative longevity A kalpa is a period of time equal to 4,320 million solar years It is a day of the creating Brahma, and his night is also of equal duration At the beginning of each kalpa, the creation of the world 18 said to begin, and at the end of each kalpa happens the destruction of the whole world' (SB, Vol 1, p 211) For Prajapatis, see Glossary  
-51 The second line is a conclusion based on the first line The word, ⚫āśvala, rendered as constant, is interpreted by contrast with the changeful- ness of prakrit or matter even in the state of dissolution Even when the souls are promiscuously mixed up with matter in pralaya, they are not involved in the changes going on in matter
+कल्पान्तदल्लि मरण हॊन्दुवरु. इवरुगळ जीवात्मरागिरुवदरिन्द बिट्टु हो दरो ऎन्दरॆ अवरुगळिगू कूड उत्पत्ति विनाशगळिल्लवु ऎन्दु ई वाक्यदिन्द हेळल्पट्टवु. ई अरवू कूड “कदाचिद् अप्य्” ऎम्ब शब्दद अनुवादवु. आदुदरिन्द श्रुतिय “विकल्टिक्" ऎम्ब शब्दक्किन्त ई भगवद्वाक्यदल्लिन “कदाचित्” ऎम्ब शब्दवु हॆच्चु अर्थगर्भितवादुदु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-For reasons stated above, all the aspects mentioned w.r.t. the insentient body viz birth, death, etc. do not refer to the self, that is, birth and death experienced by all in the bodies, 'do not touch the self.
 
 The statement 'Having come once, it never ceases to be' is with reference to a kalpa or aeon (beginning of eternity).
 
@@ -213,9 +194,9 @@ Hence, the selves in all bodies, are unborn, and therefore eternal.
 **अत एव नित्य** इति उत्पत्ति-रहितत्वान् नाशित्व-रहित इत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-जीवात्मरु उत्पन्नरागि भूमियल्लि हाकल्पट्टरॆंदु हेळिरुवदरिंद उत्पन्नरॆ विना नित्यरल्ला ऎंब वूर्व पक्षवन्नु तरबहुदु.
+आदरॆ ई अर्थवू मॊदलिन वाक्यवाद “न जायते ऎम्बुदरल्ले सूचितवल्लवो? ऎन्दरॆ, हागॆ विश्वदवल्लदुदरिन्द विशदवागि उत्तर वाक्यवाद नायं भूत्वा” ऎम्बुदरिन्द तिळिसल्पट्टितॆन्दु मुन्दिन भाष्य वाक्य वाद “केषुचित् ऎन्दारम्भिसि तिळिसुत्तारॆ. केषुचित् प्रजापतिप्रभृतिदेहेष्व् - कॆलवु चतुरुख ब्रह्मने मॊदलाद देहगळल्लि, प्रकृति शब्ददिन्द रुद्रादिगळु हेळल्पट्टरु, आगमेनोपलभ्यमानं - वेदगळिन्दले तोरिबरुव, कल्पादियल्लि जननवू, कल्पान्त्यदल्लि मरणवू, आत्मानं न स्पृशतीत्य् अर्थः - आया जीवात्मरन्नु मुट्टुवदिल्लवु ऎम्ब भाववु. इदरिन्दुण्टाद फलितार्थवु हेळल्पडुत्तदॆ. अतः- आ कारणदिन्द, सर्वदेहगत - समस्तदेहगळन्नू हॊन्दिरुव, आत्मा, जीवात्मनु (जात्येक वचनवु अजः - उत्पत्तिरहितनु, अत एव नित्यः - आ उत्पत्ति इल्लदिरुव कारणदिन्दले नाशवू इल्लदवनागि नित्यनु, शाश्वत ऎन्दरॆ प्रकृतिवद् - प्रकृतिय हागॆ, अविशदसततपरिणामैर् - कण्णिगॆ काणदिरुव निरन्तर परिणामगळिन्दलू कूड, नायते - सम्बन्धिसिरुवदिल्लवॆम्बर्थवु. आत्मनु नित्यनागियेनो इर बहुदु. आदरॆ प्रळयदल्लि ऎल्लवू सूक्ष्म दॆशॆयन्नु हॊन्दुवदरिन्द सूक्ष्मवाद जीवात्मनु सूक्ष्मतरनागि परिणमिसुवनो ऎन्दरॆ, हागल्लवु, शाश्वतनागि एकरूपनागिरुववनॆम्ब भाववु. कॆलवरु भाविसुव हागॆ आनॆयल्लि आत्मनु आनॆय गात्रदल्ल, इरुवॆयल्लि आत्मनु इरुवॆय गात्रदल्लि इरुवनॆम्बुदु ई शाश्वत शब्द दिन्द निरसन माडल्पट्टितु. पुराण ऎन्दरॆ पुरापि नवः - अनादि कालदिन्दलू इद्दरू कूड, नवः - हॊसबनु, ऎन्दरॆ, अपूवत् - पूर्वदल्लिल्लद हागॆ अपूर्ववादुदागि सदा, अनुभाव्य इत्य् अर्थः - आत्मरकरवागि अनुभविसल्पडुववनु ऎम्बर्थवु. अतः - आ कारणदिन्द, शरीरे हन्यमाने - शरीरवु हॊडॆयल्पट्ट रू कूड, अयमाता - ई जीवात्मनु, न हन्यते - हॊडॆयल्पडुवदिल्लवु. इल्लि आत्मनु “नजायते” ऎन्दु हेळल्पट्टिरुवदु श्रुतर्थगळिगॆ विरोधवल्लवे? “सदेव सोम्मेदमग्र आसीत्' (छा॰, ६. २. १) ऎम्बल्लि आत्मनॊब्बने इरुव नॆन्दू, “तोयेन जीवान स स भूम्यां” (तै. नारायण १, ४) ऎम्बल्लि, जीवात्मरु उत्पन्नरागि भूमियल्लि हाकल्पट्टरॆन्दु हेळिरुवदरिन्द उत्पन्नरॆ विना नित्यरल्ला ऎम्ब वूर्व पक्षवन्नु तरबहुदु. इल्लि सट् ऎम्ब शब्दवु परमात्म नन्नु मात्रवे बोधिसदॆ तमस्सिनॊन्दिगॆ एकीभविसिद परमात्मनन्नु बोधिसुवद रिन्द सूक्ष्म चिदचिद्विशिष्ट परमात्मनु हेळल्पट्ट नु. “तोयेन जीर्वा'' ऎम्बल्लि “तोयेन सह जीर्वा” ऎम्बदागि अर्थवादुदरिन्द प्रकृतियिन्द सेरिद जीवात्मरन्नु ऎन्दरॆ शरीरगळिन्द सेरिद जीवात्मरन्नुण्टुमाडि भूमिगॆ कळुहिसिद नॆम्बर्थवादुदरिन्द एनॊन्दू विरोधविल्लवु. आदुदरिन्द जीवरुगळिगॆ देह संयोगवे जननरूप सृष्टि ऎन्दु हेळिदन्तायितु. इल्लि “जीर्वा” ऎम्ब बहुवचनविरुवदरिन्द जीवात्मरुगळ असङ्ख्यॆयत्ववू, हीगॆ जीवरू, “तोय” शब्ददिन्द प्रकृतियू, “व्यससर भूम्यां” ऎम्बल्लि ईश्वरनू, ई प्रकार तत्वत्र यवू, ईश्वरनु ई तोय जीवरुगळॊन्दिगॆ इरुवनॆन्दु मुन्दॆ हेळुवदरिन्द विशिष्टा दैत सिद्धान्तवू बोधिसल्पट्टितु. इदरिन्द परमात्मनॊब्बने सत्यवाद आत्मनॆन्दू, मिक्किद्दॆल्ला मिथ्य ऎन्दू हेळुव सिद्धान्तवु दूरीकृतवायितु. आदुदरिन्द इल्लि ई जीवात्मरॆल्ला कल्पादियल्लुण्टागि कल्पान्त्यदल्लि लय हॊन्दुव रॆम्ब सिद्धान्तवू निरस्तवु. अवतारिकॆ:-हत्तॊम्बत्तनॆय श्लोकदल्लि आत्मनु हॊडॆयल्पट्ट नॆन्दु तिळिद वनु अज्ञनॆन्दु हेळिदरु. आ अभिप्रायवन्ने ईग इन्नॊन्दु विधवागि हेळु तारॆ. आत्मा नित्यनॆन्दु तिळिदवनु ऎन्दिगू आत्म हॊडॆयल्पडुवनॆन्दु भाविस लारनॆन्दु तिळिसुत्तारॆ.
 </details>
 </details>
 
@@ -233,14 +214,11 @@ It is abiding, not connected, like matter, with invisible modifications taking p
 सृष्ट्य्-अवस्था-गत-स्थूल-परिणामानाम् आत्मनि निरस्तत्वात् प्रलयाद्य्-अवस्था-गत-सूक्ष्म-परिणाम-निरसन-परः **शाश्वत**-शब्द इत्य् अभिप्रायेणाह -- **प्रकृतिवद्** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-इल्लि सट् ऎंब शब्दवु परमात्म नन्नु मात्रवे बोधिसदॆ तमस्सिनॊंदिगॆ एकीभविसिद परमात्मनन्नु बोधिसुवद रिंद सूक्ष्म चिदचिद्विशिष्ट परमात्मनु हेळल्पट्ट नु. “तोयेन जीर्वा'' ऎंबल्लि “तोयेन सह जीर्वा” ऎंबदागि अर्थवादुदरिंद प्रकृतियिंद सेरिद जीवात्मरन्नु ऎंदरॆ शरीरगळिंद सेरिद जीवात्मरन्नुंटुमाडि भूमिगॆ कळुहिसिद नॆंबर्थवादुदरिंद एनॊंदू विरोधविल्लवु.
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Hence the selves are unborn, eternal, everlasting (no changes, unlike with matter taking place) and from times immemorial (primeval).
+**Notes:**  
+50 B (11 20) has a parallel in Kath Up (II 18) which may be rendered thus "The (potentially) om scient one (, the individual self) is neither born, nor does (it) die It is not (produced) from something, and it did not become something It is unborn, immortal, eternal (without having an origin) and ancient It is not killed when the body is killed Here also Sri Ramanuja interprets the Gita verse so as to suit the context, making it refute the view that the individual selves perish in the dissolution of the universe and that the im mortality attributed to them only refers to their comparative longevity A kalpa is a period of time equal to 4,320 million solar years It is a day of the creating Brahma, and his night is also of equal duration At the beginning of each kalpa, the creation of the world 18 said to begin, and at the end of each kalpa happens the destruction of the whole world' (SB, Vol 1, p 211) For Prajapatis, see Glossary  
+51 The second line is a conclusion based on the first line The word, ⚫āśvala, rendered as constant, is interpreted by contrast with the changeful- ness of prakrit or matter even in the state of dissolution Even when the souls are promiscuously mixed up with matter in pralaya, they are not involved in the changes going on in matter
 </details>
 </details>
 
@@ -271,11 +249,9 @@ It is primeval; the meaning is that It existed from time immemorial; It is even 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-कदाचित्तॆंबुदु पूर्वार्धद मध्यदल्लिरुवदरिंद काकाक्षिन्याय प्रकार ऎरडु वाक्यगळिगू अन्वयिसिकॊळ्ळ बहुदु.
-
-आदुदरिंद जीवरुगळिगॆ देह संयोगवे जननरूप सृष्टि ऎंदु हेळिदंतायितु. इल्लि “जीर्वा” ऎंब बहुवचनविरुवदरिंद जीवात्मरुगळ असंख्यॆयत्ववू, हीगॆ जीवरू, “तोय” शब्ददिंद प्रकृतियू, “व्यससर भूम्यां” ऎंबल्लि ईश्वरनू, ई प्रकार तत्वत्र यवू, ईश्वरनु ई तोय जीवरुगळॊंदिगॆ इरुवनॆंदु मुंदॆ हेळुवदरिंद विशिष्टा दैत सिद्धांतवू बोधिसल्पट्टितु. इदरिंद परमात्मनॊब्बने सत्यवाद आत्मनॆंदू, मिक्किद्दॆल्ला मिथ्य ऎंदू हेळुव सिद्धांतवु दूरीकृतवायितु.
+Hence the selves are unborn, eternal, everlasting (no changes, unlike with matter taking place) and from times immemorial (primeval).
 </details>
 </details>
 
@@ -297,11 +273,6 @@ Therefore, when the body is slain the self is not slain.
 
 अतः शरीरे हन्यमाने न हन्यते अयम् आत्मा – For these reasons the Atman does not get killed when the body gets killed.
 
-</details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-आदुदरिंद इल्लि ई जीवात्मरॆल्ला कल्पादियल्लुंटागि कल्पांत्यदल्लि लय हॊंदुव रॆंब सिद्धांतवू निरस्तवु. अवतारिकॆ :-हत्तॊंबत्तनॆय श्लोकदल्लि आत्मनु हॊडॆयल्पट्ट नॆंदु तिळिद वनु अज्ञनॆंदु हेळिदरु. आ अभिप्रायवन्ने ईग इन्नॊंदु विधवागि हेळु तारॆ. आत्मा नित्यनॆंदु तिळिदवनु ऎंदिगू आत्म हॊडॆयल्पडुवनॆंदु भाविस लारनॆंदु तिळिसुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

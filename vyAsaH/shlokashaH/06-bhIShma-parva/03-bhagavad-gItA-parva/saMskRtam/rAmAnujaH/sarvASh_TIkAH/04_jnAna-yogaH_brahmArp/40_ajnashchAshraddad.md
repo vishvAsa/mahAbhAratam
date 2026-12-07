@@ -24,11 +24,9 @@ The teaching of the previous sloka is repeated considering the negative aspects 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- हिंदिन श्लोकदल्लि गुरूपदेशदल्ल शास्रोपदेश दल्लि तुंबा नंबिकॆ आसक्तियुळ्ळवनागि गुरूपदेशविना अ विषयगळल्लि आसक्ति इल्लदॆ आत्म ज्ञानवन्नु वृद्धिगॊळिसुवदरल्लि त्वरॆयुळ्ळवनागि, आत्म साक्षात्काररूप परिपक्वदॆलॆयन्नु हॊंदिदवनु कॊनॆगॆ मुक्तियन्नु दॊंदुवनॆंदु हेळिदरु, ई श्लोकदल्लादरो गुरूपदेशदल्लि दृढवाद नंबिकॆ इल्लदॆयू, शास्त्रदल्लि विश्वास विल्लदॆयू, आ कारणदिंद आत्मज्ञानवन्नु वृद्धिगॊळिसुवदरल्लि त्वरॆयिल्लदॆयू, आकारणदिंद अंतह परिपक्वावस्थॆयन्नु हॊंदद अज्ञनिगादरो ई लोकद, स्वर्गलोकद, वैकुंतलोकद यावविध सुखवू इल्लवॆंदु हेळुत्तारॆ. अज्ञर हिंदिन श्लोकदल्लि हेळिदवनु ४ - ज्ञानयुक्तनु, हागल्लदॆ अ ऎ॰दरॆ ज्ञ सद्दु रूपदेश रूप संस्कारहॊंदिद ज्ञानविल्लदवनागियू, इल्लि अनॆंदरॆ सर्वज्ञान शून्यनॆंब अर्थवल्लवु गुरूपदेश रूप ज्ञानविल्लदवनॆ॰बर्थवु, याव कारणदिंद ऎंदरॆ, अश्रद धान - उपदिष्ट ज्ञानवन्नु वृद्धिपडिसि ळ्ळलु त्वरॆयिल्लदवनागियू, इदु एतरि॰दॆ॰दरॆ, संठयात्मा - सद्गुरुविन उप देशदल्लि दृढनंबिकॆ इल्लद संशय मनस्सनागिरुववनु, विनश्यति - नष्टनागुवनु ऎंदरॆ याव पुरुषार्थवन्नू हॊंदलारनु, तद्वि प्रणिपातेन ऎंबुदरिंद
-
-अदर मापात्रॆयन्नु कॊंडाडि, अदर लक्षणवन्नु हेळि अनंतर गुरूपदेशवु कार्यकारियागलु अदरल्लि नंबिकॆयू, इतर विषयदल्लि मनस्सु प्रवर्तिसदे इरुविकॆयू, आ ज्ञानाभिवृद्धियल्लि त्वरॆयू, आवश्यकवॆंदु हेळि, अ॰तवनिगॆ देहावसानदल्लि क्षिप्रदल्लि सद्धतियुंटॆंदु उपदेशिसि, हागॆ उपदेशदल्लि दृढनंबिकॆयिल्लदॆ, अ॰तह ज्ञानाभिवृद्धियल्लि त्वरॆयिल्लदवनागिरुव अज्ज सिगॆ याव पुरुषार्थवू इल्लवॆंदु हेळिदरु. अ॰तवन दुर्गति ऎ॰तादॆ॰ बुदन्नु उत्तरार्धदिंद उपपादिसुत्तारॆ. अ॰तवनिगॆ, आयं लोकः - ई लोकवे, नास्ति . इल्लवु ऎंदरॆ ई लोकद याव विध पुरुषार्थवू इल्लवु, हीगिरुवाग, न परः - स्वर्गादि भोगवागलि कैवल्यवागलि, मोक्षवागलि, इल्लवे इल्लवु ऎंब तात्पर्यवु. आदुदरिंद, संशयात्मनः - आत्मयाथात्म, विष यद उपदेशदल्लि संशयविरुववनिगॆ, न सुखं - ऐहिकामुस्मिक याव विधवाद सुखलेशवू इल्लवु. ॥४०॥
+मूलक्कॆ अर्थवु:- हिन्दिन श्लोकदल्लि गुरूपदेशदल्ल शास्रोपदेश दल्लि तुम्बा नम्बिकॆ आसक्तियुळ्ळवनागि गुरूपदेशविना अ विषयगळल्लि आसक्ति इल्लदॆ आत्म ज्ञानवन्नु वृद्धिगॊळिसुवदरल्लि त्वरॆयुळ्ळवनागि, आत्म साक्षात्काररूप परिपक्वदॆलॆयन्नु हॊन्दिदवनु कॊनॆगॆ मुक्तियन्नु दॊन्दुवनॆन्दु हेळिदरु, ई श्लोकदल्लादरो गुरूपदेशदल्लि दृढवाद नम्बिकॆ इल्लदॆयू, शास्त्रदल्लि विश्वास विल्लदॆयू, आ कारणदिन्द आत्मज्ञानवन्नु वृद्धिगॊळिसुवदरल्लि त्वरॆयिल्लदॆयू, आकारणदिन्द अन्तह परिपक्वावस्थॆयन्नु हॊन्दद अज्ञनिगादरो ई लोकद, स्वर्गलोकद, वैकुन्तलोकद यावविध सुखवू इल्लवॆन्दु हेळुत्तारॆ. अज्ञर हिन्दिन श्लोकदल्लि हेळिदवनु ४ - ज्ञानयुक्तनु, हागल्लदॆ अ ऎन्दरॆ ज्ञ सद्दु रूपदेश रूप संस्कारहॊन्दिद ज्ञानविल्लदवनागियू, इल्लि अनॆन्दरॆ सर्वज्ञान शून्यनॆम्ब अर्थवल्लवु गुरूपदेश रूप ज्ञानविल्लदवनॆम्बर्थवु, याव कारणदिन्द ऎन्दरॆ, अश्रद धान - उपदिष्ट ज्ञानवन्नु वृद्धिपडिसि ळ्ळलु त्वरॆयिल्लदवनागियू, इदु एतरिन्दॆन्दरॆ, संशयात्मा - सद्गुरुविन उप देशदल्लि दृढनम्बिकॆ इल्लद संशय मनस्सनागिरुववनु, विनश्यति - नष्टनागुवनु ऎन्दरॆ याव पुरुषार्थवन्नू हॊन्दलारनु, तद्वि प्रणिपातेन ऎम्बुदरिन्द अदर मापात्रॆयन्नु कॊण्डाडि, अदर लक्षणवन्नु हेळि अनन्तर गुरूपदेशवु कार्यकारियागलु अदरल्लि नम्बिकॆयू, इतर विषयदल्लि मनस्सु प्रवर्तिसदे इरुविकॆयू, आ ज्ञानाभिवृद्धियल्लि त्वरॆयू, आवश्यकवॆन्दु हेळि, अन्तवनिगॆ देहावसानदल्लि क्षिप्रदल्लि सद्धतियुण्टॆन्दु उपदेशिसि, हागॆ उपदेशदल्लि दृढनम्बिकॆयिल्लदॆ, अन्तह ज्ञानाभिवृद्धियल्लि त्वरॆयिल्लदवनागिरुव अज्ज सिगॆ याव पुरुषार्थवू इल्लवॆन्दु हेळिदरु. अन्तवन दुर्गति ऎन्तादॆं बुदन्नु उत्तरार्धदिन्द उपपादिसुत्तारॆ. अन्तवनिगॆ, आयं लोकः - ई लोकवे, नास्ति. इल्लवु ऎन्दरॆ ई लोकद याव विध पुरुषार्थवू इल्लवु, हीगिरुवाग, न परः - स्वर्गादि भोगवागलि कैवल्यवागलि, मोक्षवागलि, इल्लवे इल्लवु ऎम्ब तात्पर्यवु. आदुदरिन्द, संशयात्मनः - आत्मयाथात्म, विष यद उपदेशदल्लि संशयविरुववनिगॆ, न सुखं - ऐहिकामुस्मिक याव विधवाद सुखलेशवू इल्लवु.॥४०॥
 </details>
 </details>
 
@@ -76,27 +74,21 @@ Shankara says संशयात्मा तु पापिष्ठः सर
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाषार्थवु :- आज्ञश्च- ऎंदरॆ, एवमुपदेश लब्द ज्ञानरहितः - मेलॆ हेळिद रीतियल्लि सद्गुरुविन उपदेशदिंद प्राप्तवागुव ज्ञानविल्लदवनागियू मुंदॆ अश्रद्द धानश्च ऎंबुदक्कॆ व्याख्यान बरॆयुत्तारॆ, उपदिज्ञानवृद्दु, पाये च उपदेशिसल्पट्ट ज्ञानवन्नु वृद्धि माडुव उपायदल्लि, अश्रद्धधान:- ऎंदरॆ, अत्तरमाण - त्वरॆ इल्लदवनागियू, उपदिच ज्ञाने - उपदे शिसल्पट्ट ज्ञानदल्लि संशयात्मा ऎंदरॆ संशयमनाः - संशय मनस्सुळ्ळव नागियू इरुववनु, विनश्यति ऎंदरॆ नम्मॊभवति - नष्टनादवनागुवनु, उत्त रार्धवु हेगॆ नष्टनागुवनॆंबुदन्नु विवरिसुत्तदॆ. अंतवनिगॆ सर्व पुरुषार्थ गळू इल्लवॆंदु हेळुत्तारॆ. पुरुषार्थगळिल्लदिरोणवे नष्टनागुवनॆंबुदरभि प्रायव, अर्स्म उपदि - ज्ञानिगळिंद ई उपदेशिसल्पट्ट आत्म याथात्म विषयवाद ज्ञानदल्लि, संशयात्मन - संशय मनस्कनिगॆ, अयमसि प्राकृत लोकोनास्ति - ई प्राकृत लोकवू इल्लवु.
+भाषार्थवु:- आज्ञश्च- ऎन्दरॆ, एवम् उपदेशलब्धज्ञानरहित - मेलॆ हेळिद रीतियल्लि सद्गुरुविन उपदेशदिन्द प्राप्तवागुव ज्ञानविल्लदवनागियू मुन्दॆ अश्रद्द धानश्च ऎम्बुदक्कॆ व्याख्यान बरॆयुत्तारॆ, उपदिज्ञानवृद्दु, पाये च उपदेशिसल्पट्ट ज्ञानवन्नु वृद्धि माडुव उपायदल्लि, अश्रद्धधान:- ऎन्दरॆ, अत्तरमाण - त्वरॆ इल्लदवनागियू, उपदिष्टज्ञान - उपदे शिसल्पट्ट ज्ञानदल्लि संशयात्मा ऎन्दरॆ संशयमनाः - संशय मनस्सुळ्ळव नागियू इरुववनु, विनश्यति ऎन्दरॆ न सम्भवति - नष्टनादवनागुवनु, उत्त रार्धवु हेगॆ नष्टनागुवनॆम्बुदन्नु विवरिसुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 40 He who is of a doubting self (t.e., mind), being ignorant and lack- ing ardour, perishes.
-
-For him who has a doubting self, there is neither this world, nor the next, nor happiness
-
-He who is ignorant, that is, devoid of the knowledge thus received through instruction who has no ardour for the means for developing the knowledge taught, that is, who does not make efforts to progress quickly (in such knowledge) and who, in regard to the knowledge imparted to him, has a doubting self, that is, a doubting mind-such a man perishes, that is, is lost To him who has doubting mind about this knowledge concerning the real nature of the self which has been taught, even this material world does not exist, nor the next world The meaning is that the ends of human life consisting of virtue, wealth and desire, are not attained How then can moksa (be attained)?
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** He who lacks discrimination is faith- less and possessed of doubt , he , for the doubting there is neither this
 
-is not keen to develop and progress fast, and has doubts in Ajnah' meaning one bereft of knowledge from instruction, one who instruction received (samshayaathmaa), such a person perishes
-
-Arjuna, actions do not bind him who has renounced them through Karma Yoga and whose doubts have been torn to shreds by knowledge, and who therefore possesses steady mind.
+is not keen to develop and progress fast, and has doubts in Ajnah' meaning one bereft of knowledge from instruction, one who instruction received (samshayaathmaa), such a person perishes Arjuna, actions do not bind him who has renounced them through Karma Yoga and whose doubts have been torn to shreds by knowledge, and who therefore possesses steady mind.
 </details>
 </details>
 
@@ -130,20 +122,25 @@ When this knowledge taught to him about the real nature of the self is doubted, 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अयं ऎंदु प्रयोगिसिरुवद रिंद ऐहिकवॆल्ला कुद्रफलवुळ्ळद्दु ऎंबुदु सूचिसल्पट्टितु; अल्पार प्रयोजनवे इल्लवु. न च परः - अदक्कू उत्तमवादुदू इल्लवु ऎंदरॆ धर्मार्थकाम रूपनाद पुरुषार्थगळू कूड, न सिध्य - सिद्धिसुवदिल्लव, कुतोमोक्ष इरः - हीगिरुवाग मोक्षवॆल्लियदु ऎंब अर्थवु. हिंदॆ ४. ३१रल्लि “नायं लोकोस्त यज्ञस्य कन्यः कुरुसम” ऎंबल्लि लोकशब्दवु हेगॆ पुरु षार्थवाचियो हागॆये इल्लियू ऎंदु हेळुवदक्कागि “दद्दार्थ कामरूप
+अन्तवनिगॆ सर्व पुरुषार्थ गळू इल्लवॆन्दु हेळुत्तारॆ. पुरुषार्थगळिल्लदिरोणवे नष्टनागुवनॆम्बुदरभि प्रायव, अर्स्म उपदि - ज्ञानिगळिन्द ई उपदेशिसल्पट्ट आत्म याथात्म विषयवाद ज्ञानदल्लि, संशयात्मन - संशय मनस्कनिगॆ, ऽयम् अपि प्राकृतलोको नास्ति - ई प्राकृत लोकवू इल्लवु. अयं ऎन्दु प्रयोगिसिरुवद रिन्द ऐहिकवॆल्ला कुद्रफलवुळ्ळद्दु ऎम्बुदु सूचिसल्पट्टितु; अल्पार प्रयोजनवे इल्लवु. न च परः - अदक्कू उत्तमवादुदू इल्लवु ऎन्दरॆ धर्मार्थकाम रूपनाद पुरुषार्थगळू कूड, न सिध्य - सिद्धिसुवदिल्लव, कुतो मोक्ष इत्य् - हीगिरुवाग मोक्षवॆल्लियदु ऎम्ब अर्थवु. हिन्दॆ ४. ३१रल्लि “नायं लोकोस्त यज्ञस्य कन्यः कुरुसम” ऎम्बल्लि लोकशब्दवु हेगॆ पुरु षार्थवाचियो हागॆये इल्लियू ऎन्दु हेळुवदक्कागि “दद्दार्थ कामरूप वाद आत्मवन्तं न काणि निबद्धन्ति धनञ्जय॥
 
-आत्मवंतं न काणि निबद्धंति धनंजय ॥
+वॆन्दु व्याख्यानमाडिरुत्तारॆ. याव पुरुषार्थवू इल्लवॆन्दु हेळिदुदन्नु नम्बुवदु हेगॆ ऎन्दरॆ अदक्कॆ हेतुवन्नु हेळुत्तारॆ.
+</details>
 
-वॆंदु व्याख्यानमाडिरुत्तारॆ. याव पुरुषार्थवू इल्लवॆंदु हेळिदुदन्नु नंबुवदु हेगॆ ऎंदरॆ अदक्कॆ हेतुवन्नु हेळुत्तारॆ.
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+For him who has a doubting self, there is neither this world, nor the next, nor happiness He who is ignorant, that is, devoid of the knowledge thus received through instruction who has no ardour for the means for developing the knowledge taught, that is, who does not make efforts to progress quickly (in such knowledge) and who, in regard to the knowledge imparted to him, has a doubting self, that is, a doubting mind-such a man perishes, that is, is lost To him who has doubting mind about this knowledge concerning the real nature of the self which has been taught, even this material world does not exist, nor the next world The meaning is that the ends of human life consisting of virtue, wealth and desire, are not attained How then can moksa (be attained)?
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Therefore Arjuna, slash to pieces with the sword of knowledge, this doubt present in your heart, emanating from ignorance about the self. Practise this Yoga and stand up for the fight.
+Therefore Arjuna, slash to pieces with the sword of knowledge, this doubt present in your heart, emanating from ignorance about the self.
 
-(vinashyathi) and is lost. Such an one not only loses this material world but also the next world when he cannot achieve Dharma / Artha/Moksha fulfillments here how can he reach the Supreme (i.e get release). The purpose of human life, as enunciated by Shaastras through action prescribed, calls for firm conviction that 'self is distinct from the body'. One who has doubting mental disposition towards the self, cannot achieve even a little happiness (40).
+Practise this Yoga and stand up for the fight. (vinashyathi) and is lost.
+
+Such an one not only loses this material world but also the next world when he cannot achieve Dharma / Artha/Moksha fulfillments here how can he reach the Supreme (i.e get release).
 </details>
 </details>
 
@@ -186,14 +183,21 @@ Whom they ask ‘where is HE?’, that paramatman who is dreadful to His enemies
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-एकॆंदरॆ शास्त्रीय कर्म सिद्दि रूपताषां पुरुषार्थानां, समस्त पुरुषार्थगळू शास्त्रीय कर्मानुषानदिंदुंटागुवुदरि॰दलू, मत्तु शास्त्रीय कजन सिद्ध आ देहातिरिक्त आत्मनिश्चय पूकत्वात् - शास्त्रीय कर्मान स्नानदिंदुंटा गुव सिद्धियादरो देहक्किंत बेरॆयादुदु आत्मवु ऎंब निश्चयज्ञानपूर्वक वादुदरिंद ; ऎंदरॆ यावाग अज्ञनागि देहातिरिक्तवाद आत्मवुंटु ऎंब निश्चय ज्ञानविल्लवो आग शास्त्रीय कर्मानुष्ठानवू अदरिंदुंटागुव फलसिद्धि रूप पुरुषार्थवू इल्लवॆंब भाववु. देहक्किंतलू बेरॆयागि फलानुभवमाडुव ऒब्ब आत्मनुंटु ऎंब ज्ञानविद्दरॆ ताने पुरुषार्थगळु बेकॆंदु कर्मानुष्ठानवन्नु माडुवनु. अंतह ज्ञानविल्लदॆये इद्दरू अथवा आ विषयदल्लि निश्चयज्ञान विल्लदॆ संशयविरुवनादरू पुरुषार्थगळिगागि कर्मानुष्ठानवन्नू माडनु, याव पुरुषार्थवू अंतवनिगिल्लवॆंब भाववु. मुंदॆ निगमनमाडिहेळुत्तारॆ. आतः - आ कारणदिंद, सुखलन भागित्वं - ईषदपि सुखानुभववू, आत्मनि संश यात्मनः देहातिरिक्त आत्मावुंटु ऎंबुदरल्लि संशयपडुववनिगॆ, न संभवति - उंटागुवदिल्लवु. अंतवनिगॆ ऐहिकामुक अंतवनिगॆ ऐहिकामुक सर्वविध सुखवू इल्लवॆंदु हेळल्पट्टितु. देहातिरिक्तवाद ऒब्ब आत्मनिद्दानॆंदु ऒप्पिदरल्लवे स्वर्ग वैकुंठ लोकगळल्लि सुखवन्नु पडॆयबेकॆंदु यत्निसुवनु ; अदरल्ले संशयविद्दरॆ अदक्कागि प्रयत्नवॆल्लियदु ? आदुदरिंद गुरूपदेशदल्लि संपूर्णविश्वासविट्टु अवरुपदे शिसुव आत्म याथात्मज्ञानदल्लि संशयविल्लदॆ दृढनंबिकॆयुळ्ळवनागि, आ ज्ञाना भिवृद्धियल्लि त्वरॆयुळ्ळवनॆ' ऐहिकामुक सर्व विध सुखवन्नू हॊंदुवनु ऎंब भाववु॥
+एकॆन्दरॆ शास्त्रीय कर्म सिद्दि रूपताषां पुरुषार्थानां, समस्त पुरुषार्थगळू शास्त्रीय कर्मानुषानदिन्दुण्टागुवुदरिन्दलू, मत्तु शास्त्रीय कजन सिद्ध आ देहातिरिक्त आत्मनिश्चय पूकत्वात् - शास्त्रीय कर्मान स्नानदिन्दुण्टा गुव सिद्धियादरो देहक्किन्त बेरॆयादुदु आत्मवु ऎम्ब निश्चयज्ञानपूर्वक वादुदरिन्द; ऎन्दरॆ यावाग अज्ञनागि देहातिरिक्तवाद आत्मवुण्टु ऎम्ब निश्चय ज्ञानविल्लवो आग शास्त्रीय कर्मानुष्ठानवू अदरिन्दुण्टागुव फलसिद्धि रूप पुरुषार्थवू इल्लवॆम्ब भाववु. देहक्किन्तलू बेरॆयागि फलानुभवमाडुव ऒब्ब आत्मनुण्टु ऎम्ब ज्ञानविद्दरॆ ताने पुरुषार्थगळु बेकॆन्दु कर्मानुष्ठानवन्नु माडुवनु. अन्तह ज्ञानविल्लदॆये इद्दरू अथवा आ विषयदल्लि निश्चयज्ञान विल्लदॆ संशयविरुवनादरू पुरुषार्थगळिगागि कर्मानुष्ठानवन्नू माडनु, याव पुरुषार्थवू अन्तवनिगिल्लवॆम्ब भाववु. मुन्दॆ निगमनमाडिहेळुत्तारॆ. आतः - आ कारणदिन्द, सुखलवभागित्वम् - ईषदपि सुखानुभववू, आत्मनि संश यात्मनः देहातिरिक्त आत्मावुण्टु ऎम्बुदरल्लि संशयपडुववनिगॆ, न सम्भवति - उण्टागुवदिल्लवु. अन्तवनिगॆ ऐहिकामुक अन्तवनिगॆ ऐहिकामुक सर्वविध सुखवू इल्लवॆन्दु हेळल्पट्टितु. देहातिरिक्तवाद ऒब्ब आत्मनिद्दानॆन्दु ऒप्पिदरल्लवे स्वर्ग वैकुण्ठ लोकगळल्लि सुखवन्नु पडॆयबेकॆन्दु यत्निसुवनु; अदरल्ले संशयविद्दरॆ अदक्कागि प्रयत्नवॆल्लियदु? आदुदरिन्द गुरूपदेशदल्लि सम्पूर्णविश्वासविट्टु अवरुपदे शिसुव आत्म याथात्मज्ञानदल्लि संशयविल्लदॆ दृढनम्बिकॆयुळ्ळवनागि, आ ज्ञाना भिवृद्धियल्लि त्वरॆयुळ्ळवनॆ' ऐहिकामुक सर्व विध सुखवन्नू हॊन्दुवनु ऎम्ब भाववु॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 For in respect of all the ends of human life, their nature is such that they can be successfully attamed only by the rites prescribed in the sastras and the success arising from the rites prescribed in the sustras follows from the certain conviction that the self is distinct from the body Hence sharing in (even) a bit of happiness does not fall to the lot of the man who has a doubting mind about the self
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The purpose of human life, as enunciated by Shaastras through action prescribed, calls for firm conviction that 'self is distinct from the body'.
+
+One who has doubting mental disposition towards the self, cannot achieve even a little happiness (40).
 </details>
 </details>
 </details>

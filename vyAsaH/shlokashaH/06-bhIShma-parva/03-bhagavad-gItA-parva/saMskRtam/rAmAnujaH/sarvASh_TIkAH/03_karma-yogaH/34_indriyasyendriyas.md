@@ -12,6 +12,11 @@ title = "34 इन्द्रियस्येन्द्रियस्य�
 
 वासनायाः स्वानुरूप-चेष्टा-हेतुत्वे ऽवान्तर-व्यापारो ऽनन्तरम् उच्यत इत्य् अभिप्रायेणाह -- **प्रकृत्य्-अनुयायित्वे**ति।
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (3.34):** Each sense has fixed attachment to, and aversion for, its corresponding object. One should not come under their senses' sway; for they are his enemies.
+</details>
 </details>
 
 श्रोत्रादि-ज्ञाने**न्द्रियस्यार्थे** शब्दादौ, वाग्-आदि-कर्मे**न्द्रियस्य चार्थे** वचनादौ  
@@ -52,31 +57,17 @@ Such a doubt is cleared by Bhashya तदनुभवे प्रतिहत�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यारवु:- प्रोत्रादिज्ञानेंद्रियस्या‌ - इदु मॊदलिन इंद्रिय स्यारे ऎंबुदरर्थवु, किविये मॊदलाद ज्ञानेंद्रियद विषयवाद शब्दा दौ - शब्दादिगळल्लि मॊदलिन आदिसदवु मिक्क नाल्कु ज्ञानेंद्रियगळाद, कण्णु, मूगु, नालिगॆ, त्वक्कु, इवुगळन्नु सूचिसुत्तदॆ. कॆलवरु मनस्सन्नू सेरिसि आरु ज्ञानेंद्रियगळॆंदु हेळुवरु ; ऎरडनॆय आदिपददिंद ज्ञानेंद्रियगळ विषयगळु हेळल्पट्टवु; इवुगळु क्रमवागि, शब्द, रूप, गंध, रस, स्पर्श गळु ; नागादि कठेंद्रि यस्यचार् - मत्तु वाक्के मॊदलाद कर्म॰ द्रियगळिगॆ विषयवाद, वचनाद - वचनवे मॊदलादवुगळल्ल, मॊदलनॆय आदि पददिंद पाणि पाद पायपस्त्रगळु हेळल्पट्टवु, ऎरडनॆय आदिपददिंद इवुगळिगॆ विषयवाद शिल्प, संचरण, मलत्याग, आनंदगळु हेळल्पट्टवु; प्रा चीन वासना जनित तदनुबुभूषारूपो राग - बहुकालदिंद बंद वासनॆ यिंदुंटाद आ विषयवन्ननुभविसबेकॆंब इच्छॆये रागवॆनिसुत्तदॆ ; अदु, अवरॆ नीयो व्यवस्थितः - तप्पिद्दल्लवॆंबुदु निष्कर्षिसल्पट्टिरुत्तदॆ. मत्तु तदनुभवे- आ विषयानुभववु. प्रतिहते सतिच - निरोधिसल्पडलागि, अवर्जनीयद्वेषो व्यवस्थित8 - द्वेषवू तप्पिदल्लवॆंबुदु निर्णयवाद विषयवु ; ई चेतननिगॆ प्रा चीन कर्मवासनानुगुणवागि विषयानुभवदल्लियू, आ आशॆगॆ विघात उंटा दरॆ द्वेष, अदरिंदुंटागुव कलहवे मुंतादवुगळु प्राप्तवागुत्तवॆ. वासनॆ - यिंदले विषयानुभवदल्लि इच्छॆयुंटागुत्तदॆ. आ इच्छॆयिंद प्रवृत्तियू प्रवृत्तिगॆ विघात उंटादरॆ द्वेषवू प्राप्तवागुत्तवॆ. आदरॆ कर्मवासना ऎंता दॆंदरॆ अदू ज्ञानरूपवादुदे ; प्राचीन कर्मगळ मूलक विषयानुभव माडबेकॆंब इच्छॆयु संस्कार रूपदल्लि अनुसरिसि बरुत्तदॆंब तात्पर्यवु. आदुदरिंदले हिंदिन श्लोकदल्लि सदृशं चेष्टते स्वस्याः प्रकृतेः - ऎंबदागि हेळल्पट्टितु. आ कारणदिंदले प्रकृति शब्दक्कॆ प्रकृतियिंदुंटागुव, कर्म वासना ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. ई श्लोकद अवतारिकॆयल्लू कर्म वासनानुगुण प्रवृत्तियन्नु हेळुवदक्कागि, प्रकृत्यनुयायित्तवॆंब प्रयो गवु. रागो अवर्जनीय, दैपो अवर्जनीय वॆंदु व्याख्यानमाडलु
-
-कारणवेनॆंदरॆ, व्यवस्थितः ऎंब पददल्लि तोरुव उपसर्गदिंद व्यक्तवु. राग द्वेषगळु निष्कर्षिसल्पट्टवुगळु ऎंदरॆ अवुगळु तप्पिद्दल्लवॆंब भाववु, तौ - आ प्रबलवाद रागद्वेषगळु, ज्ञानयोगाय यतमानं - ज्ञानयोगव नारंभिसबेकॆंदु प्रयत्निसिरुववनन्नु, आ कारणदिंद, नियमित सर्वेंद्रि यं - समस्त इंद्रियगळन्नु नियमिसुववनादरू, अल्प काल इंद्रिय गळ निग्रहवन्नु माडिदवनादरू ऎंबर्थवु, एवं - हीगॆ कर्मवासनॆगॆ अनु सारवागि प्रवृत्ति हॊंदिदवनागि, स्ववशेकृत्वा - तम्म ऎंदरॆ रागद्वेषगळ वशवन्नु माडि, प्रसह्य बलात्करिसि, स्वकार्येषु तम्म ऎंदरॆ आ रागद्वेषगळ कार्यगळाद विषयानुभवगळल्लि मत्तु वचन आदानवॆंदरॆ स्वीकरिसोण इवे मॊदलाद कर्मगळल्लि, संयोजयतः - संबंध वुंटागुवहागॆ माडुत्तवॆ.
+भाष्यारवु:- श्रोत्रादिज्ञानेन्द्रियस्यार्थे - इदु मॊदलिन इन्द्रिय स्यारे ऎम्बुदरर्थवु, किविये मॊदलाद ज्ञानेन्द्रियद विषयवाद शब्दा दौ - शब्दादिगळल्लि मॊदलिन आदिसदवु मिक्क नाल्कु ज्ञानेन्द्रियगळाद, कण्णु, मूगु, नालिगॆ, त्वक्कु, इवुगळन्नु सूचिसुत्तदॆ. कॆलवरु मनस्सन्नू सेरिसि आरु ज्ञानेन्द्रियगळॆन्दु हेळुवरु; ऎरडनॆय आदिपददिन्द ज्ञानेन्द्रियगळ विषयगळु हेळल्पट्टवु; इवुगळु क्रमवागि, शब्द, रूप, गन्ध, रस, स्पर्श गळु; वागादिकर्मेन्द्रियस्य चार्थे - मत्तु वाक्के मॊदलाद कर्मं द्रियगळिगॆ विषयवाद, वचनाद - वचनवे मॊदलादवुगळल्ल, मॊदलनॆय आदि पददिन्द पाणि पाद पायपस्त्रगळु हेळल्पट्टवु, ऎरडनॆय आदिपददिन्द इवुगळिगॆ विषयवाद शिल्प, सञ्चरण, मलत्याग, आनन्दगळु हेळल्पट्टवु; प्राचीनवासनाजनिततदनुबुभूषारूपो रागो - बहुकालदिन्द बन्द वासनॆ यिन्दुण्टाद आ विषयवन्ननुभविसबेकॆम्ब इच्छॆये रागवॆनिसुत्तदॆ; अदु, ऽवर्जनीयो व्यवस्थितः - तप्पिद्दल्लवॆम्बुदु निष्कर्षिसल्पट्टिरुत्तदॆ. मत्तु तदनुभवे- आ विषयानुभववु. प्रतिहते सतिच - निरोधिसल्पडलागि, चावर्जनीयो द्वेषो व्यवस्थितः - द्वेषवू तप्पिदल्लवॆम्बुदु निर्णयवाद विषयवु; ई चेतननिगॆ प्रा चीन कर्मवासनानुगुणवागि विषयानुभवदल्लियू, आ आशॆगॆ विघात उण्टा दरॆ द्वेष, अदरिन्दुण्टागुव कलहवे मुन्तादवुगळु प्राप्तवागुत्तवॆ. वासनॆ - यिन्दले विषयानुभवदल्लि इच्छॆयुण्टागुत्तदॆ. आ इच्छॆयिन्द प्रवृत्तियू प्रवृत्तिगॆ विघात उण्टादरॆ द्वेषवू प्राप्तवागुत्तवॆ. आदरॆ कर्मवासना ऎन्ता दॆन्दरॆ अदू ज्ञानरूपवादुदे; प्राचीन कर्मगळ मूलक विषयानुभव माडबेकॆम्ब इच्छॆयु संस्कार रूपदल्लि अनुसरिसि बरुत्तदॆम्ब तात्पर्यवु. आदुदरिन्दले हिन्दिन श्लोकदल्लि सदृशं चेष्टते स्वस्याः प्रकृतेः - ऎम्बदागि हेळल्पट्टितु. आ कारणदिन्दले प्रकृति शब्दक्कॆ प्रकृतियिन्दुण्टागुव, कर्म वासना ऎन्दु भाष्यवन्नु बरॆदिरुत्तारॆ. ई श्लोकद अवतारिकॆयल्लू कर्म वासनानुगुण प्रवृत्तियन्नु हेळुवदक्कागि, प्रकृत्यनुयायित्तवॆम्ब प्रयो गवु. रागो अवर्जनीय, दैपो अवर्जनीय वॆन्दु व्याख्यानमाडलु कारणवेनॆन्दरॆ, व्यवस्थितः ऎम्ब पददल्लि तोरुव उपसर्गदिन्द व्यक्तवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-34 For every sense, attachment and aversion towards the object of Let not anyone come under the power of those
-
-the sense are well fixed
-
-two, for they are his foes
-
-An unavoidable attachment has been established for the organs of sense like the ear towards their objects like sound, and for organs
-
-of action like that of speech towards their objects like speech (This liking 18) in the form of a desire to enjoy these objects--(a desne) which is produced by ancient subtle impressions And when then enjoyment is obstructed, an unavoidable aversion is established
-
-Thus these two bring under their control the man who strives towards jana-yoga and who has subdued all his senses (forcibly and for the time being) and violently direct him towards their own (se., of the sense organs) activities. And then this person, losing interest in the exper- ence of the self, becomes completely lost. Let not one, by undertaking ñana-yoga, come under the power of attachment and aversion, and perish These two-attachment and aversion--are, indeed, his invin- cible enemies and prevent the practice of jñāna 151
+34 For every sense, attachment and aversion towards the object of Let not anyone come under the power of those the sense are well fixed two, for they are his foes An unavoidable attachment has been established for the organs of sense like the ear towards their objects like sound, and for organs of action like that of speech towards their objects like speech (This liking 18) in the form of a desire to enjoy these objects--(a desne) which is produced by ancient subtle impressions And when then enjoyment is obstructed, an unavoidable aversion is established Thus these two bring under their control the man who strives towards jana-yoga and who has subdued all his senses (forcibly and for the time being) and violently direct him towards their own (se., of the sense organs) activities.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning (3.34):** Each sense has fixed attachment to, and aversion for, its corresponding object. One should not come under their senses' sway; for they are his enemies.
 
 Until the end of this chapter, the Lord explains how hard Jnaana Yoga is and it is liable to lapses.
 
@@ -123,6 +114,18 @@ Thus, these two, attachment and aversion, bring under their control one who aspi
 **स्व-कार्येष्व्** इति विषयानुभवेषु वचनादानादिषु कर्मसु चेत्य् अर्थः।
 </details>
 
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+राग द्वेषगळु निष्कर्षिसल्पट्टवुगळु ऎन्दरॆ अवुगळु तप्पिद्दल्लवॆम्ब भाववु, तौ - आ प्रबलवाद रागद्वेषगळु, ज्ञानयोगाय यतमानं - ज्ञानयोगव नारम्भिसबेकॆन्दु प्रयत्निसिरुववनन्नु, आ कारणदिन्द, नियमितसर्वेन्द्रियं - समस्त इन्द्रियगळन्नु नियमिसुववनादरू, अल्प काल इन्द्रिय गळ निग्रहवन्नु माडिदवनादरू ऎम्बर्थवु, एवं - हीगॆ कर्मवासनॆगॆ अनु सारवागि प्रवृत्ति हॊन्दिदवनागि, स्ववशेकृत्वा - तम्म ऎन्दरॆ रागद्वेषगळ वशवन्नु माडि, प्रसह्य बलात्करिसि, स्वकार्येषु तम्म ऎन्दरॆ आ रागद्वेषगळ कार्यगळाद विषयानुभवगळल्लि मत्तु वचन आदानवॆन्दरॆ स्वीकरिसोण इवे मॊदलाद कर्मगळल्लि, संयोजयतः - सम्बन्ध वुण्टागुवहागॆ माडुत्तवॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+And then this person, losing interest in the exper- ence of the self, becomes completely lost.
+
+Let not one, by undertaking ñana-yoga, come under the power of attachment and aversion, and perish These two-attachment and aversion--are, indeed, his invin- cible enemies and prevent the practice of jñāna 151
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Of what avail are the shastraic controls to such beings who are dictated by Vaasanas?
@@ -154,31 +157,6 @@ Such an aspirant fails to get the experience of the self, and therefore becomes 
 Jnanayoga and coming under the sway of desire and hatred is the bhashya. That means it is not mere barring of desire and hatred. If so, that would then mean it is an accessory to Jnanayoga. So having started Jnanayoga one should not become slave to desire and hatred and so one should not start Jnanayoga itself is the meaning. In respect of Karmayoga, since actions are being practiced for a long time, the influence of राग and द्वेष is controllable.
 
 </details>
-
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-सेरिसुत्तवॆ ; तत - आ कारणदिंदले, अयं - ई ज्ञानयोगारंभदल्लिरुव वनु, आत्मस्वरूपद अनुभवदिंद विमुखनागि, निनभवति - हिंदॆ हेळिद कामदिंद क्रोध, क्रोधदिंद मोह, हीगॆ क्रमवागि “बुद्धिनाशात्मणश्यति' ऎंदु हेळिदहागॆ नम्मनागुवनु, पुनः पुनः संसारदल्ले बिद्दु नरळुवनु ऎंबर्थवु. मुंदॆ तयोर्नवर मागच्छेत् ऎंबुदर व्याख्यानवन्नु बरॆ युत्तारॆ :- ज्ञानयोगा रंभेण- ज्ञानयोगवन्नारंभिसुवदरिंद, रागद्वेष वशवाग म्य-रागद्वेषगळिगॆ वशनागि, आकारणदिंद नविनश्यत् कॆट्टु होगुवदु बेड; तौ रागद्वेष्‌हि - आ रागद्वेषगळादरो अस्य - ई कर्मयोगवन्नु बिट्ट ई ज्ञानयोगारंभकन, दुर्जय् शम्र- जयिसलसाध्यराद ऎरडु शत्रु गळागि ज्ञानाभ्यासं-ज्ञानयोगदल्लि अभ्यासरूपवाद आत्मस्वरूपानुभववन्नु, वारयतः-तप्पिसुत्तवॆ. इल्लि तयोरवशनागच्छे ऎंबुदरिंद सुम्मनॆ राग द्वेषगळ वशवागबेडवॆंदिष्टु मात्रवे हेळल्पट्टितॆंदु भाविसकूडदु. हागॆ अर्थ माडिदरॆ आर्जुननिगॆ उपदेशिसुत्तिरुव कर्मयोगवु यावागलू ज्ञान योगक्कॆ अण्णनॆंदु हेळिदंतागुवदु. नीनू ज्ञानयोगवन्नवलंबिसुवाग कामद्वेषगळिगॆ वशवागबेडवॆंबर्थवागुत्तदॆ. ईग अर्जुननिगॆ तिळिसबेकादु देनु ऎंदरॆ कर्मयोगवन्नु त्यजिसि, ज्ञानयोगवन्नु अवलंबिसुवदु साध्य वल्लवॆंदू अपायकरवॆंदू हेळबेकाद प्रकरणवु, आदुदरिंद कर्मयोगवे ज्ञानयोगक्किंत जार्या हितकरवादुदागि श्रेष्ठवु ऎंदू, आदुदरिंद ज्ञान योगवन्नु स्वतंत्रिसि आरंभिसुवदु सरियल्लवॆंदु उपदेशिसबेकादुदरिंद, तयोरवशवागत ऎंदरॆ नीनू अभ्यासविल्लद ज्ञानयोगदल्लि प्रवे
-
-शिसि आ रागद्वेषगळिगॆ तुत्तागबेडवॆंदे अर्थहेळतक्कद्दु युक्तवु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-**Notes:**  
-151 Sri Sankara picturesquely compares attachment and aversion to highway robbers on one's path to salvation  
-152 That 18, performed defectively All the essential features of karma-yoga may not have been gone through fully (TC)  
-153 Since Arjuna thinks of giving up war as his own duty, it is enough to point out to him that war is duty Well performed para-dharma and ill-performed sta-dharma can mean only juna-yoga and karma-yoga in the context. (T C)  
-154 In karma-yoga the senses are presented with experiences of the type they are accustomed to Therefore there cannot be a complete break See also II. 40 and VI 40 about the successful completion of karma yoga in future births. (T. C)
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Such desire stems from 'vaasanas' and 'when the experience is impeded, an inevitable aversion arises.
-
-The said attraction and consequent aversion wrest the aspirant of Jnaana Yoga under control
-
-and subject him to actions 'appropriate to them' despite his exercising some control over the senses - he will not get to experience the self and is totally lost.
-</details>
 </details>
 
 **तयोर् न वशम् आगच्छेत्** - ज्ञान-योगारम्भेण राग-द्वेष-वशम् आगम्य न विनश्येत्।
@@ -201,14 +179,23 @@ So no one practising Jnana Yoga should come under the sway of attachment and ave
 **आगम्य न विनश्येद्** इति विनाश-हेतु-भूतं तद्-वश-गमनं परिहरेद् इत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-हीगॆ ज्ञानयोगवन्नु मात्रवे आरंभिसुवनिगॆ रागद्वेषगळु प्राप्तवागुत्तवॆ ऎंदु हेळिदुदरिंद ज्ञानयोगप्रवेशदल्लि ई रागद्वेषगळ कैगॆ सिक्कुव अपाय उंटॆंदू भाविसतक्कदल्लवु. ज्ञानयोगवु तुंबा पवित्र करना दुदु. आ कारणदिंद ज्ञानयोगवु अनुपादेयवू ऎंदू, आदरॆ कर्म योगवन्नु अनुष्ठिसदे इरुवनादुदरिंद अनादियागि बंद पापसंचयगळु नष्ट वागदिरुवदरिंद प्रबल कर्मवासना इरुवदरिंद इंतह प्रबल परिपंथिगळु हतवागदिरुव प्रयुक्त ज्ञानयोगदल्लि अंतह शत्रुगळ कैयिगॆ सिक्कि नाशवा गुव संदर्भ उंटॆंब भाववु. आदरॆ ज्ञानयोगवु शक्तियिरुववनिगॆ ऒ ऒळ्ळॆय साधनवे ऎंबुदन्नु ज्ञापिसुवदक्कागिये “नियमित सत्येंद्रियं” ऎंब प्रयोगवु. इन्नू अर्जुननु आवश्यकवाद कर्मयोगवन्ने सरियागि अनुष्ठिस लिल्लवु. इंतह आवश्यकवाद कर्मयोगवन्नु चन्नागि अनुष्ठिसुवदक्कॆ मुंचॆ ये अदन्नु त्यजिसि अभ्यासविल्लद, कष्टवाद, आवश्यकवल्लद, सामर्थ्यविरुववनिगॆ मात्र उपादेयवाद, ज्ञानयोगवन्नारंभिसि, रागद्वेषगळिगॆ वशनागि कॆट्टु होगबेडवॆंब तात्पर्यवु. करयोगवन्नु त्यजिसि ज्ञानयोगदल्लि प्रवर्तिसुवनिगॆ इब्बरु प्रबल शत्रुगळु कादिरुत्तारॆ. मोक्षमार्गदल्लि होगुववनन्नु कादु कॊंडिद्दु आतन तलॆ ऒडॆयुव दरोडॆ कोररु ऎंदुपदेशिसिरुत्तारॆ. इल्लि ऒंदु शा उत्पन्नवागबहुदु ; ई भयवु कर्मयोगिगिल्लवो ऎंदरॆ, चिरकाल प्रवृत्ति रूपवाद अभ्यासविरुवदरिंद ई कर्मयोगवु प्रवृत्ति रूपवादुदरिंद अ॰तह प्रमाद भयगळिरुवदिल्लवु.
+सेरिसुत्तवॆ; तत - आ कारणदिन्दले, अयं - ई ज्ञानयोगारम्भदल्लिरुव वनु, आत्मस्वरूपद अनुभवदिन्द विमुखनागि, निनभवति - हिन्दॆ हेळिद कामदिन्द क्रोध, क्रोधदिन्द मोह, हीगॆ क्रमवागि “बुद्धिनाशात्मणश्यति' ऎन्दु हेळिदहागॆ नम्मनागुवनु, पुनः पुनः संसारदल्ले बिद्दु नरळुवनु ऎम्बर्थवु. मुन्दॆ तयोर्नवर मागच्छेत् ऎम्बुदर व्याख्यानवन्नु बरॆ युत्तारॆ:- ज्ञानयोगारम्भेण- ज्ञानयोगवन्नारम्भिसुवदरिन्द, रागद्वेष वशवाग म्य-रागद्वेषगळिगॆ वशनागि, आकारणदिन्द नविनश्यत् कॆट्टु होगुवदु बेड; तौ रागद्वेषौ ह्य् - आ रागद्वेषगळादरो अस्य - ई कर्मयोगवन्नु बिट्ट ई ज्ञानयोगारम्भकन, दुर्जय् शम्र- जयिसलसाध्यराद ऎरडु शत्रु गळागि ज्ञानाभ्यासं-ज्ञानयोगदल्लि अभ्यासरूपवाद आत्मस्वरूपानुभववन्नु, वारयतः-तप्पिसुत्तवॆ. इल्लि तयोरवशनागच्छे ऎम्बुदरिन्द सुम्मनॆ राग द्वेषगळ वशवागबेडवॆन्दिष्टु मात्रवे हेळल्पट्टितॆन्दु भाविसकूडदु. हागॆ अर्थ माडिदरॆ आर्जुननिगॆ उपदेशिसुत्तिरुव कर्मयोगवु यावागलू ज्ञान योगक्कॆ अण्णनॆन्दु हेळिदन्तागुवदु. नीनू ज्ञानयोगवन्नवलम्बिसुवाग कामद्वेषगळिगॆ वशवागबेडवॆम्बर्थवागुत्तदॆ. ईग अर्जुननिगॆ तिळिसबेकादु देनु ऎन्दरॆ कर्मयोगवन्नु त्यजिसि, ज्ञानयोगवन्नु अवलम्बिसुवदु साध्य वल्लवॆन्दू अपायकरवॆन्दू हेळबेकाद प्रकरणवु, आदुदरिन्द कर्मयोगवे ज्ञानयोगक्किन्त जार्या हितकरवादुदागि श्रेष्ठवु ऎन्दू, आदुदरिन्द ज्ञान योगवन्नु स्वतन्त्रिसि आरम्भिसुवदु सरियल्लवॆन्दु उपदेशिसबेकादुदरिन्द, तयोरवशवागत ऎन्दरॆ नीनू अभ्यासविल्लद ज्ञानयोगदल्लि प्रवे शिसि आ रागद्वेषगळिगॆ तुत्तागबेडवॆन्दे अर्थहेळतक्कद्दु युक्तवु. हीगॆ ज्ञानयोगवन्नु मात्रवे आरम्भिसुवनिगॆ रागद्वेषगळु प्राप्तवागुत्तवॆ ऎन्दु हेळिदुदरिन्द ज्ञानयोगप्रवेशदल्लि ई रागद्वेषगळ कैगॆ सिक्कुव अपाय उण्टॆन्दू भाविसतक्कदल्लवु. ज्ञानयोगवु तुम्बा पवित्र करना दुदु. आ कारणदिन्द ज्ञानयोगवु अनुपादेयवू ऎन्दू, आदरॆ कर्म योगवन्नु अनुष्ठिसदे इरुवनादुदरिन्द अनादियागि बन्द पापसञ्चयगळु नष्ट वागदिरुवदरिन्द प्रबल कर्मवासना इरुवदरिन्द इन्तह प्रबल परिपन्थिगळु हतवागदिरुव प्रयुक्त ज्ञानयोगदल्लि अन्तह शत्रुगळ कैयिगॆ सिक्कि नाशवा गुव सन्दर्भ उण्टॆम्ब भाववु. आदरॆ ज्ञानयोगवु शक्तियिरुववनिगॆ ऒ ऒळ्ळॆय साधनवे ऎम्बुदन्नु ज्ञापिसुवदक्कागिये “नियमितसर्वेन्द्रियं” ऎम्ब प्रयोगवु. इन्नू अर्जुननु आवश्यकवाद कर्मयोगवन्ने सरियागि अनुष्ठिस लिल्लवु. इन्तह आवश्यकवाद कर्मयोगवन्नु चन्नागि अनुष्ठिसुवदक्कॆ मुञ्चॆ ये अदन्नु त्यजिसि अभ्यासविल्लद, कष्टवाद, आवश्यकवल्लद, सामर्थ्यविरुववनिगॆ मात्र उपादेयवाद, ज्ञानयोगवन्नारम्भिसि, रागद्वेषगळिगॆ वशनागि कॆट्टु होगबेडवॆम्ब तात्पर्यवु. करयोगवन्नु त्यजिसि ज्ञानयोगदल्लि प्रवर्तिसुवनिगॆ इब्बरु प्रबल शत्रुगळु कादिरुत्तारॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+151 Sri Sankara picturesquely compares attachment and aversion to highway robbers on one's path to salvation  
+152 That 18, performed defectively All the essential features of karma-yoga may not have been gone through fully (TC)  
+153 Since Arjuna thinks of giving up war as his own duty, it is enough to point out to him that war is duty Well performed para-dharma and ill-performed sta-dharma can mean only juna-yoga and karma-yoga in the context. (T C)  
+154 In karma-yoga the senses are presented with experiences of the type they are accustomed to Therefore there cannot be a complete break See also II. 40 and VI 40 about the successful completion of karma yoga in future births. (T. C)
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Therefore no one practising Inaana Yoga' should be subject to attachment and aversion which are ruinous and his invincible enemies stopping him from the practice of Jnaana Yoga (34).
+Such desire stems from 'vaasanas' and 'when the experience is impeded, an inevitable aversion arises. The said attraction and consequent aversion wrest the aspirant of Jnaana Yoga under control and subject him to actions 'appropriate to them' despite his exercising some control over the senses - he will not get to experience the self and is totally lost. Therefore no one practising Inaana Yoga' should be subject to attachment and aversion which are ruinous and his invincible enemies stopping him from the practice of Jnaana Yoga (34).
 </details>
 </details>
 
@@ -237,9 +224,9 @@ These two, attachment and aversion, are indeed his unconerable foes that deter h
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अदू अल्लदॆ हिंदॆ ३१नॆय श्लोकदल्लि कर्म योगिगळु मुच्यंते तेषिकरभिः” ऎंदु हेळिरुवदरिंद क्षीण पापरागुवद रिंद अंतह प्रमादक्कॆ अवकाशविल्लवॆंदु भाविसतक्कद्दु. इंतह कर्मयोग वन्नु बिट्टु अभ्यासविल्लद ज्ञानयोगक्कॆ हारिदरॆ जारि बीळुवदरल्लि संदेहविल्ल वॆंब भावव. मुंदॆ हेळुव काम एष क्रोध एषः (३७नॆय श्लोकवु) ऎंबुदन्नु सूचिसुवदक्कागि इल्लि दुर्जय् शम्र ऎंदु व्याख्यान माड ल्पट्टितु. ॥ ३४ ॥
+मोक्षमार्गदल्लि होगुववनन्नु कादु कॊण्डिद्दु आतन तलॆ ऒडॆयुव दरोडॆ कोररु ऎन्दुपदेशिसिरुत्तारॆ. इल्लि ऒन्दु शा उत्पन्नवागबहुदु; ई भयवु कर्मयोगिगिल्लवो ऎन्दरॆ, चिरकाल प्रवृत्ति रूपवाद अभ्यासविरुवदरिन्द ई कर्मयोगवु प्रवृत्ति रूपवादुदरिन्द अन्तह प्रमाद भयगळिरुवदिल्लवु. अदू अल्लदॆ हिन्दॆ ३१नॆय श्लोकदल्लि कर्म योगिगळु मुच्यन्ते तेषिकरभिः” ऎन्दु हेळिरुवदरिन्द क्षीण पापरागुवद रिन्द अन्तह प्रमादक्कॆ अवकाशविल्लवॆन्दु भाविसतक्कद्दु. इन्तह कर्मयोग वन्नु बिट्टु अभ्यासविल्लद ज्ञानयोगक्कॆ हारिदरॆ जारि बीळुवदरल्लि सन्देहविल्ल वॆम्ब भावव. मुन्दॆ हेळुव काम एष क्रोध एषः (३७नॆय श्लोकवु) ऎम्बुदन्नु सूचिसुवदक्कागि इल्लि दुर्जय् शम्र ऎन्दु व्याख्यान माड ल्पट्टितु.॥ ३४॥
 </details>
 </details>
 </details>

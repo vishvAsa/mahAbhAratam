@@ -13,25 +13,13 @@ title = "21 बाह्यस्पर्शेष्वसक्तात्�
 ॥5.21॥ एवं हर्षोद्वेगाव् अकुर्वतः समदर्शित्व-प्रयुक्तं निरतिशय-सुखं स्वयम् आपततीत्य् उच्यते -- **बाह्य** इति श्लोकेन।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-हिंदिन श्लोकदल्लि बाह्य विषयगळ मूलक प्रिया प्रियगळु प्राप्तवादरू आत्म तत्ववन्नु अनुसंधानमाडुव कर्मयोगियु हर्ष शोकगळन्नु बिडतक्कदॆ दु हेळिदरु. ई शोकदल्लि मागि हर्ष सूक ई इन्नु बिट्टवनिगॆ आत्मस्वरूपा संधान माडुव कालदुंटागुव आनंदवु निर तिशयवादुदॆंदु हेळुत्तारॆ. बाह स्पर्शेषु - बाह्य विषयगळ अनुभवगळु, असक्तात - संबंधिसदे इरुव मनस्सुळ्ळवनागि, ययाव कर्मयोगियु आत्मनि - आत्मानुभवदल्ले, सुखं विंदति- सुखवन्नु हॊंदुत्तानॆ, स- आतनु ब्रह्मयोगयुक्तात्मा - आत्म समप्प बदियिंद तन्न आत्मस्वरूपवन्ने चीति सुवदरिंद आत्मसाक्षात्कारवुळ्ळ मनस्सुळ्ळवनागि, अक्षयं सुखं - नर वाद निरतिशयवाद सुखवन्नु, अक्कु ते - अनुभविसुवनु इल्लॆल्ला ब्रह्मकल्पव जीवात्म परवे विना इतररु अर्थ माडिरुवहागॆ प्रकरणविल्लदुदरिंद परमाण
+मूलक्कॆ अर्थवु:-हिन्दिन श्लोकदल्लि बाह्य विषयगळ मूलक प्रिया प्रियगळु प्राप्तवादरू आत्म तत्ववन्नु अनुसन्धानमाडुव कर्मयोगियु हर्ष शोकगळन्नु बिडतक्कदॆ दु हेळिदरु. ई शोकदल्लि मागि हर्ष सूक ई इन्नु बिट्टवनिगॆ आत्मस्वरूपा सन्धान माडुव कालदुण्टागुव आनन्दवु निर तिशयवादुदॆन्दु हेळुत्तारॆ. बाह्यस्पर्शेष्व् - बाह्य विषयगळ अनुभवगळु, असक्तात - सम्बन्धिसदे इरुव मनस्सुळ्ळवनागि, ययाव कर्मयोगियु आत्मनि - आत्मानुभवदल्ले, सुखं विन्दति- सुखवन्नु हॊन्दुत्तानॆ, स- आतनु ब्रह्मयोगयुक्तात्मा - आत्म समप्प बदियिन्द तन्न आत्मस्वरूपवन्ने चीति सुवदरिन्द आत्मसाक्षात्कारवुळ्ळ मनस्सुळ्ळवनागि, अक्षयं सुखं - नर वाद निरतिशयवाद सुखवन्नु, अक्कु ते - अनुभविसुवनु इल्लॆल्ला ब्रह्मकल्पव जीवात्म परवे विना इतररु अर्थ माडिरुवहागॆ प्रकरणविल्लदुदरिन्द परमाण पादरो हागॆ क्षयवागुवदिल्लवॆन्दु अक्षरु शब्ददिन्द हेळल्पट्टिरुत्तदॆ.॥२१॥
 
-रूप मक्षयं सुख स्वाप्पोति ॥२१॥
+52 इ स्पु - 2 - इवरु, 7 सिरगळु, विषयगळ वस्त्र स्पर्शवु इन्द्रियगळिगॆ आदरॆ आग अरुव बण्टागुत्तदॆयादुदरिन्द, हस्पत्ये स न्दरॆ, चिम्मडि वाषयनुभववु जीवात्मनिगिन्त बॆळॆयाद विषयानु भवगळल्लि, अस मना - सम्बन्धिकरे इरुव मनस्सुळ्ळवना, आ कात्मनेव ना ऒळ) र आस्ट्, विंय नुभव ऎन्दु राज्य कट्टक्कॆ प्रतियॊन्दि 03) इल्लि आ स्पष -1) प्रयो.. हीगॆ जै विषयानुभव ई मनस्स त्यजिसि ऒळगिरुव आत्मन अनुभवदिन्द याव कर्मयोगियु सुख अन्नु मदुवनो ऎम्ब तात्पर्यवु: सः - अन्तह कर्मयोगियु, प्रकृत्य 4. स द १ - प्राकृत शब्दादि विषयगळु भोग्यवादवु ऎन्दु अदरल्लि पुनः जीवात्मसाक्षात्कार जनितानन्दवु तुम्बा निरतिशयवादुदु ऎम्ब तात्पर्यवु॥२१॥
 
-पादरो हागॆ क्षयवागुवदिल्लवॆंदु अक्षरु शब्ददिंद हेळल्पट्टिरुत्तदॆ. ॥२१॥
-
-52 इ स्पु - 2 - इवरु, 7 सिरगळु, विषयगळ वस्त्र स्पर्शवु इंद्रियगळिगॆ आदरॆ आग अरुव बंटागुत्तदॆयादुदरिंद, हस्पत्ये स ंदरॆ, चिम्मडि वाषयनुभववु जीवात्मनिगिंत बॆळॆयाद विषयानु भवगळल्लि, अस मना - संबंधिकरे इरुव मनस्सुळ्ळवना, आ कात्मनेव ना ऒळ) र आस्ट्, विंय नुभव ऎंदु राज्य कट्टक्कॆ प्रतियॊ॰दि 03) इल्लि आ स्पष -1) प्रयो .. हीगॆ जै विषयानुभव ई मनस्स त्यजिसि ऒळगिरुव आत्मन अनुभवदिंद याव कर्मयोगियु सुख अन्नु मदुवनो ऎंब तात्पर्यवु : सः - अ॰तह कर्मयोगियु, प्रकृत्य 4. स द १ - प्राकृत शब्दादि विषयगळु भोग्यवादवु ऎंदु अदरल्लि पुनः
-
-जीवात्मसाक्षात्कार जनितानंदवु तुंबा निरतिशयवादुदु ऎंब तात्पर्यवु॥२१॥
-
-योगभाववन्नु तणिसतक्कदॆंदु हेळद कु. शुतियु भू भोग
-
-आदरॆ ई कर्मयोरिगॆ भोग्यवु निंदिसल्पट्टिरुत्तदॆ. हीगिरुवाग भा स्परष्ट सत्त तन्निन गिरबेकॆंदु हेळल्पट्टितल्ला, इदु साध्यवे ऎंब शस्त्रा
-
-सॆस्ट्: भोग - प्रकृति. संधवाद विषयोसलोगवन्नु प्र 3 सुतरवागि बिडबहुयियदन्नु, आह - केळुत्तारॆ. सु त्यज तां प॰चमाध्यायवु
-
-दा, आप्पवंतः - अब्बि) द स स संस्थॆ: ई केसु मा
+योगभाववन्नु तणिसतक्कदॆन्दु हेळद कु. शुतियु भू भोग आदरॆ ई कर्मयोरिगॆ भोग्यवु निन्दिसल्पट्टिरुत्तदॆ. हीगिरुवाग भा स्परष्ट सत्त तन्निन गिरबेकॆन्दु हेळल्पट्टितल्ला, इदु साध्यवे ऎम्ब शस्त्रा सॆस्ट्: भोग - प्रकृति. सन्धवाद विषयोसलोगवन्नु प्र 3 सुतरवागि बिडबहुयियदन्नु, आह - केळुत्तारॆ. सु त्यज तां पञ्चमाध्यायवु दा, आप्पवन्तः - अब्बि) द स स संस्थॆ: ई केसु मा
 </details>
 </details>
 
@@ -66,8 +54,6 @@ The fact that the unmatched joy of Self experience due to समदर्शि�
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 21 He whose mind is not bound by affection to external contacts and finds happiness in the self-(he) has his mind devoted to the attainment of the brahman and enjoys undecaying bliss.
-
-He who finds, that 18, obtains happiness247 only in the self within, his mind not being bound by affection in the manner already stated to external contacts, that is, to experiences of objects other than the self-such a person gives up repeated contemplation of the prakti (e, of the agreeableness of sense-objects); has his mind devoted to the attainment of the brahman, that is, has his mind constantly engaged in (contemplation of) the brahman, and attains the undecaying bliss which 18 of the form of the experience of the brahman
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -92,6 +78,11 @@ such a person abandoning the contemplation on Prakrti or bodily experiences, has
 **सुखम् अक्षयम् अश्नुते** इति तु साक्षात्कारानन्तर-भावि नित्यं सुखम् उच्यत इति विशेषं दर्शयितुं **ब्रह्मानुभव-रूपम्** इत्य् उक्तम्।
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+He who finds, that 18, obtains happiness247 only in the self within, his mind not being bound by affection in the manner already stated to external contacts, that is, to experiences of objects other than the self-such a person gives up repeated contemplation of the prakti (e, of the agreeableness of sense-objects); has his mind devoted to the attainment of the brahman, that is, has his mind constantly engaged in (contemplation of) the brahman, and attains the undecaying bliss which 18 of the form of the experience of the brahman He (Sri Krona) proceeds to speak of the pleasure arising from the prakrti as well worthy of rejection.
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Such an one finding happiness' in the self within himself' and renouncing thinking about Prakriti or bodily experiences, contemplates on Brahman (the Aathman).
@@ -107,11 +98,6 @@ In this way he attains permanent bliss in the form of 'experiencing Brahman' (th
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna speaks of the abandonment of material pleasure as easy:
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Sri Krona) proceeds to speak of the pleasure arising from the prakrti as well worthy of rejection.
 </details>
 </details>
 </details>

@@ -67,7 +67,7 @@ title = "15 कर्म ब्रह्मोद्भवम्"
 परमात्मनश् च जन्यत्वायोगाच् चेत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१४-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -137,9 +137,7 @@ The 'Brahman' arises from the imperishable self. Here the term, 'imperishable', 
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The physical body has self 'who is satisfied by the food and drink' to be fit for action, therefore the physical body, the instrument of activity, 'is said to be from
-
-the imperishable'.
+The physical body has self 'who is satisfied by the food and drink' to be fit for action, therefore the physical body, the instrument of activity, 'is said to be from the imperishable'.
 </details>
 </details>
 

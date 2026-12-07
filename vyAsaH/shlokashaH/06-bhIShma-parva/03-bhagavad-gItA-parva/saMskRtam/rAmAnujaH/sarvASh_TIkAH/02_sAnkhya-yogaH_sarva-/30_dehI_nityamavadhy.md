@@ -24,11 +24,9 @@ So you should not grieve on account of all the beings.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- भीष्म द्रोणादिगळन्नु कुरितु शोकिसतक्कदल्लवॆंदु हेळिदुदु सारत्रिकवागि हेळिदुदॆंदु तिळिदु नीनु यारन्नु उद्देशिसियू शोकिसतक्कद्दल्लवॆंदु उपदेशिसुत्तारॆ :- हे भारत - ओ भरत कुलोत्पने, सस्य - समस्कर, देहे - देहवु,
-
-(वध्रमानेसि - कॊल्लल्पट्टरू कूड ऎंदु अध्याहार माडिकॊळ्ळतक्कद्दु, मुंदॆ आत्मनु अवध्यः ऎंदिरुवदरिंद हागॆ अध्याहारमाडिकॊळ्ळबेकॆंबुदु सूचि तवु.) अयंदेही - ई देहवुळ्ळ आत्मनु, नित्यं - सदा, अवध्यः - वधिसल्प डुवनल्लवु, तस्मात् - आ कारणदिंद, साणि भूतानि - समस्त प्राणिगळन्नू कुरितु इल्लि भूतशब्दवु प्राणियन्नु बोधिसुत्तदॆ ; शोचितुं - दुःखिसलु, नारसि - योग्यनागुवदिल्लवु. ॥ २९ ॥
+मूलक्कॆ अर्थवु:- भीष्म द्रोणादिगळन्नु कुरितु शोकिसतक्कदल्लवॆन्दु हेळिदुदु सारत्रिकवागि हेळिदुदॆन्दु तिळिदु नीनु यारन्नु उद्देशिसियू शोकिसतक्कद्दल्लवॆन्दु उपदेशिसुत्तारॆ:- हे भारत - ओ भरत कुलोत्पने, सस्य - समस्कर, देहे - देहवु, (वध्रमानेसि - कॊल्लल्पट्टरू कूड ऎन्दु अध्याहार माडिकॊळ्ळतक्कद्दु, मुन्दॆ आत्मनु अवध्यः ऎन्दिरुवदरिन्द हागॆ अध्याहारमाडिकॊळ्ळबेकॆम्बुदु सूचि तवु.) अयन्देही - ई देहवुळ्ळ आत्मनु, नित्यं - सदा, अवध्यः - वधिसल्प डुवनल्लवु, तस्मात् - आ कारणदिन्द, सर्वाणि भूतान्य् - समस्त प्राणिगळन्नू कुरितु इल्लि भूतशब्दवु प्राणियन्नु बोधिसुत्तदॆ; शोचितुं - दुःखिसलु, नारसि - योग्यनागुवदिल्लवु.॥ २९॥
 </details>
 </details>
 
@@ -65,23 +63,19 @@ Shloka 31
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- सत्वस्य - देवादि देहिनः - सस्य ऎंदरॆ देवादि समस्त देहिगळ, देहे वध्यमानेपि - देहवु वधिसल्पट्टरू कूड, अयंदेही - ई देहदल्लिरुव आत्मनादरॆ, नित्यमवधेमंतः - सर्वकालदल्लि कॊल्लल्पड तक्कवनल्लवॆंदु तिळियतक्कद्दु; वध्य माने ऎंदु एकॆ अध्याहार माडिकॊंडरॆं दरॆ, हागिल्लदॆ अर्थमाडिदरॆ सस्यदेहे - समस्तर देहदल्लू इरुव, देही देहदल्लिरुव आत्मा ऎंदु अर्थ हेळबेकागुत्तदॆ, देही ऎंब शब्द दिंदले देह दल्लिरुव आत्मा ऎंबर्थ उंटागुवदरिंद, सर्वस्य देहे ऎंब प्रयोगवु आग निरर्थकवागुत्तदॆ, आदुदरिंद वध्यमानेपि ऎंदु अध्याहारमाडिकॊंडरॆ आग सर्वस्य देहे ऎंब प्रयोगवु सार्थक्यवन्नु हॊंदुत्तदॆ.
+भाष्यार्थवु:- सत्वस्य - देवादि देहिनः - सस्य ऎन्दरॆ देवादि समस्त देहिगळ, देहे वध्यमाने ऽप्य् - देहवु वधिसल्पट्टरू कूड, अयन्देही - ई देहदल्लिरुव आत्मनादरॆ, नित्यमवधेमन्तः - सर्वकालदल्लि कॊल्लल्पड तक्कवनल्लवॆन्दु तिळियतक्कद्दु; वध्य माने ऎन्दु एकॆ अध्याहार माडिकॊण्डरॆं दरॆ, हागिल्लदॆ अर्थमाडिदरॆ सस्यदेहे - समस्तर देहदल्लू इरुव, देही देहदल्लिरुव आत्मा ऎन्दु अर्थ हेळबेकागुत्तदॆ, देही ऎम्ब शब्द दिन्दले देह दल्लिरुव आत्मा ऎम्बर्थ उण्टागुवदरिन्द, सर्वस्य देहे ऎम्ब प्रयोगवु आग निरर्थकवागुत्तदॆ, आदुदरिन्द वध्यमानेपि ऎन्दु अध्याहारमाडिकॊण्डरॆ आग सर्वस्य देहे ऎम्ब प्रयोगवु सार्थक्यवन्नु हॊन्दुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-30 In the body of everyone, O Arjuna (Bharata), the embodied self is always indestructible Therefore, it is not proper for you to feel sorry for all beings
-
-In the body of everyone of the embodied beings such as the gods etc., this embodied self must be considered to be eternally indestructible Therefore, all beings, from the gods to the immovable things, even though they possess different forms, are all uniform and eternal in the essential nature, on account of the characteristic described before The inequality and perishability pertain only to the body Therefore, it is not proper for you to feel sorry in relation to all beings from the gods downwards, and not merely in relation to Bhisma and such others 57
+30 In the body of everyone, O Arjuna (Bharata), the embodied self is always indestructible Therefore, it is not proper for you to feel sorry for all beings In the body of everyone of the embodied beings such as the gods etc., this embodied self must be considered to be eternally indestructible Therefore, all beings, from the gods to the immovable things, even though they possess different forms, are all uniform and eternal in the essential nature, on account of the characteristic described before The inequality and perishability pertain only to the body Therefore, it is not proper for you to feel sorry in relation to all beings from the gods downwards, and not merely in relation to Bhisma and such others 57
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Some look upon this self as amazing, some speak of It as amazing and some others hear of It as amazing; and even after hearing of It, one knows It not.
-
-'Sarvasya' means that even if the bodies of all beings like gods etc get killed, the self within the body cannot be killed at all and
 </details>
 </details>
 
@@ -117,14 +111,14 @@ The वर्णाश्रमधर्मs are all told in 18th chapter – �
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-तस्मात् - आ कारणद दॆशॆयिंद, साणि ऎंदरॆ देवादि सामांतानि - समस्त देवादि सावरांतग ळाद, दॆद तिरज् मनुष्य स्थावरगळाद, भूतानि - प्राणिगळॆल्ला, विषवा कारा ऐपि - व कृस्मवाद शरीरगळन्नु हॊंदिद्दरू, उन सभावेन मेलॆ हेळ ल्पट्ट सूत्र, अच्छेद्यत्व मॊदलाद स्वभावदिंद, स्वरूपतः समानानि - स्वरूपमूलकवागि समानरु ; मत्तु नित्यानिच - नित्यरादवरु देहगतंतु वै षं - देहदल्लि तोरिबरुव व्यत्यासवादरो अनित्यत्वाच्च - देहद अनित्यत्व प्रयुक्तवादुदु.
+तस्मात् - आ कारणद दॆशॆयिन्द, साणि ऎन्दरॆ देवादिस्थावरान्तानि - समस्त देवादि सावरान्तग ळाद, दॆद तिरज् मनुष्य स्थावरगळाद, भूतानि - प्राणिगळॆल्ला, विषवा कारा ऐपि - व कृस्मवाद शरीरगळन्नु हॊन्दिद्दरू, उन सभावेन मेलॆ हेळ ल्पट्ट सूत्र, अच्छेद्यत्व मॊदलाद स्वभावदिन्द, स्वरूपतः समानानि - स्वरूपमूलकवागि समानरु; मत्तु नित्यानिच - नित्यरादवरु देहगतन्तु वै षं - देहदल्लि तोरिबरुव व्यत्यासवादरो अनित्यत्वाच्च - देहद अनित्यत्व प्रयुक्तवादुदु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-eternally imperishable. All beings from gods downwards are all 'uniform and eternal in their nature. Therefore it is not becoming
+'Sarvasya' means that even if the bodies of all beings like gods etc get killed, the self within the body cannot be killed at all and eternally imperishable.
 </details>
 </details>
 
@@ -169,16 +163,14 @@ Let God Savitaa take you there’. So what is told in अग्नीषोम�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-देवादि सन्निवेश वैषम्यवु देहगतवादुदु ; सुखदुःखादि गळु आत्मगतवादरू, आया देहगळॆंब उपाधिगळिंद व्यत्यस्तवाद धर्मभूत ज्ञानद अवस्था वैषम्य प्रयुक्तवादुवु.
+देवादि सन्निवेश वैषम्यवु देहगतवादुदु; सुखदुःखादि गळु आत्मगतवादरू, आया देहगळॆम्ब उपाधिगळिन्द व्यत्यस्तवाद धर्मभूत ज्ञानद अवस्था वैषम्य प्रयुक्तवादुवु.
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Notes:**  
-31 Again, seeing also (the nature of) your own duty, it does not become you to falter To a Ksatrya, indeed, there is nothing more auspicious than a righteous war Moreover, in regard to this war which has commenced, even though there is in it the slaying of life, it is not proper for you to falter, seeing your own duty (therein) as in the agnisomiya and other sac- fices To a Ksatriya indeed there is nothing more auspicious than a righteous war, (that is, a war) begun in a just cause It will indeed, be declared (later in the Gita) "Valour, glory, fortitude, skill as also not running away in battle, munificence and masterfulness---this is the function of the Ksatriya arising from his innate disposition' (XVIII 43) In the Agnisomiya and such other sacrifices, no injury is done to the animal sacrificed, because the Sruts declares that the giving up (by the sacrificial victim) of an inferior type of body such as that of the goat etc precedes the attainment of an auspicious body and of Svarga and such other happy results The teaching of the Śruti about  
-57 (1) The embodied selves are seen to be distinct not merely in respect of their bodies, but also in respect of the joy or misery which are felt by them and which appertain to the selves Nevertheless the distinctions in regard to joy, misery, etc, are based on the association of the selves with the bodies The selves are referred to as gods, men, or animals, because the bodies of gods, men etc cannot exist apart from the selves Hence it follows that all selves are equal and similar (11) With this verse onds the teaching intended to remove the misplaced pity and sorrow of Arjuna The next four verses seek to resolve his doubts on what his duty is and what is sin (T.C)
+All beings from gods downwards are all 'uniform and eternal in their nature.
 </details>
 </details>
 
@@ -205,16 +197,21 @@ So there also there is no हिसा at all because Manu smruti says ‘तस
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-चेतननन्ने मनुष्यनु देवनु ऎंदु हेळुवदु ई देहवु आतनिगॆ अप्प धक्किद्द विशेषणवादुदरिंद हागॆ व्यपदेशवु, ततः - आदुदरिंद, देवादीनि साणि भूतान्यदिश्य - देव मनुष्य मॊदलाद क्षेत्रज्ञरन्नु कुरितु, नचितु मत्ससि - नीनु शोकिसलु योग्यनल्लवु ; न के वलं भीवार्दीप्रति - केवलभीष्मादिगळन्नु कुरितु शोकिसतक्कद्दल्लवु ऎंबुदु
+चेतननन्ने मनुष्यनु देवनु ऎन्दु हेळुवदु ई देहवु आतनिगॆ अप्प धक्किद्द विशेषणवादुदरिन्द हागॆ व्यपदेशवु, ततः - आदुदरिन्द, देवादीनि सर्वाणि भूतान्य् उद्दिश्य - देव मनुष्य मॊदलाद क्षेत्रज्ञरन्नु कुरितु, नचितु मत्ससि - नीनु शोकिसलु योग्यनल्लवु; न केवलं भीष्मादीन् प्रति - केवलभीष्मादिगळन्नु कुरितु शोकिसतक्कद्दल्लवु ऎम्बुदु मात्रवे अल्लवु.
+</details>
 
-मात्रवे अल्लवु.
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+31 Again, seeing also (the nature of) your own duty, it does not become you to falter To a Ksatrya, indeed, there is nothing more auspicious than a righteous war Moreover, in regard to this war which has commenced, even though there is in it the slaying of life, it is not proper for you to falter, seeing your own duty (therein) as in the agnisomiya and other sac- fices To a Ksatriya indeed there is nothing more auspicious than a righteous war, (that is, a war) begun in a just cause It will indeed, be declared (later in the Gita) "Valour, glory, fortitude, skill as also not running away in battle, munificence and masterfulness---this is the function of the Ksatriya arising from his innate disposition' (XVIII 43) In the Agnisomiya and such other sacrifices, no injury is done to the animal sacrificed, because the Sruts declares that the giving up (by the sacrificial victim) of an inferior type of body such as that of the goat etc precedes the attainment of an auspicious body and of Svarga and such other happy results The teaching of the Śruti about  
+57 (1) The embodied selves are seen to be distinct not merely in respect of their bodies, but also in respect of the joy or misery which are felt by them and which appertain to the selves Nevertheless the distinctions in regard to joy, misery, etc, are based on the association of the selves with the bodies The selves are referred to as gods, men, or animals, because the bodies of gods, men etc cannot exist apart from the selves Hence it follows that all selves are equal and similar (11) With this verse onds the teaching intended to remove the misplaced pity and sorrow of Arjuna The next four verses seek to resolve his doubts on what his duty is and what is sin (T.C)
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-of you to grieve for anyone from gods downwards and not just for Bhishma and others (30).
+Therefore it is not becoming of you to grieve for anyone from gods downwards and not just for Bhishma and others (30).
 </details>
 </details>
 </details>

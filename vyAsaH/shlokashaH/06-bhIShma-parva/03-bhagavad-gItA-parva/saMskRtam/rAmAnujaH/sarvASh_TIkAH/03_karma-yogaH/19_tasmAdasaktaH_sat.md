@@ -40,24 +40,17 @@ Self)
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-17 But the man whose enjoyment is, indeed, in the self, who is satis- fied with the self, and who is delighted only with the self-for him nothing remains to be accomplished
+17 But the man whose enjoyment is, indeed, in the self, who is satis- fied with the self, and who is delighted only with the self-for him nothing remains to be accomplished 18 No objective whatever is to be gained for him by what is done, nor any by what is not done here in this world Nor for him is there anything to be attained as an objective among all things existing
+19.
 
-18 No objective whatever is to be gained for him by what is done, nor any by what is not done here in this world Nor for him is there anything to be attained as an objective among all things existing
-
-19. Therefore, perform always without attachment the work that ought to be done For the man who performs work without attachment attorns to the supreme
-
-But he is not in need of the means of jana-yoga and karma-yoga, who by himself funds enjoyment in the self, that is, is disposed to strive after the realisation of the self, who is satisfied by the self alone and not by food, drink, etc which are distinct from the self, who is delighted with the self alone and not by pleasure-gardens, garlands, sandal paste, vocal and instrumental music and dance and such other things,127 and to whom the self alone 18 sustenance, nourishment enjoyment and all such things - for him nothing remains to be done for seeing the self, because of his always seeing by himself the essential nature of the self
-
-Therefore, indeed, there is for him no objective, that is no kind of benefit from 'what is done' for seeing the self, that is, from the means for this (self-realisation) Nor is there any harm from 'what is not done, that is, (not practising) the means for seeing the self, because his seemg the self does not depend on any of the means To this person who is averse to all material things, which are distinct from the self, there is nothing acceptable as an objective to be gamed among such (material) elements as the other etc, with their products, all which elements form particular modifications of the prakṛti 128 This is because the adoption of the means is only for bringing about aver-ion to these He is indeed emancipated
-
-Because not pursuing the means for seeing the self is only for that person whose seeing of the self is not dependent on any moans and because karma-yoga certainly is better in bringing about the Vision of the self even to one who is engaged in some means (for seeing the self), on account of its being easy to do, its freedom from hability
+Therefore, perform always without attachment the work that ought to be done For the man who performs work without attachment attorns to the supreme But he is not in need of the means of jana-yoga and karma-yoga, who by himself funds enjoyment in the self, that is, is disposed to strive after the realisation of the self, who is satisfied by the self alone and not by food, drink, etc which are distinct from the self, who is delighted with the self alone and not by pleasure-gardens, garlands, sandal paste, vocal and instrumental music and dance and such other things,127 and to whom the self alone 18 sustenance, nourishment enjoyment and all such things - for him nothing remains to be done for seeing the self, because of his always seeing by himself the essential nature of the self Therefore, indeed, there is for him no objective, that is no kind of benefit from 'what is done' for seeing the self, that is, from the means for this (self-realisation) Nor is there any harm from 'what is not done, that is, (not practising) the means for seeing the self, because his seemg the self does not depend on any of the means To this person who is averse to all material things, which are distinct from the self, there is nothing acceptable as an objective to be gamed among such (material) elements as the other etc, with their products, all which elements form particular modifications of the prakṛti 128 This is because the adoption of the means is only for bringing about aver-ion to these He is indeed emancipated Because not pursuing the means for seeing the self is only for that person whose seeing of the self is not dependent on any moans and because karma-yoga certainly is better in bringing about the Vision of the self even to one who is engaged in some means (for seeing the self), on account of its being easy to do, its freedom from hability to interruption, and meditation on the true nature of the self being included in it, and on account of the fact that in the case of one pur- suing jñāna-yoga also the performance of work is necessary in a small measure:-therefore always perform work until the self is attained, 129 holding that it ( e., the work) has to be performed without attachment The man who performs work, looking upon himself as not being the agent, as set out in (the words)' without attachment' and 'that ought to be done',-(such a man) attains to the supreme by means of karma- yoga The meaning 18 that he attams the self 130
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -102,8 +95,6 @@ Therefore, considering that work has to be performed with detachment, you perfor
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-to interruption, and meditation on the true nature of the self being included in it, and on account of the fact that in the case of one pur- suing jñāna-yoga also the performance of work is necessary in a small measure:-therefore always perform work until the self is attained, 129 holding that it ( e., the work) has to be performed without attachment The man who performs work, looking upon himself as not being the agent, as set out in (the words)' without attachment' and 'that ought to be done',-(such a man) attains to the supreme by means of karma- yoga The meaning 18 that he attams the self 130
 
 **Notes:**  
 127 Three terms, rats', 'trpts' and 'tusfe', are used in verse 17 to describe the relationship between the person described there and his self' Ratı' 18 taken to mean a mere favourable disposition, trpt' is such liking as is due to a thing which offers nourishment and tusts the liking for an object of enjoyment  

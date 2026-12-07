@@ -21,15 +21,11 @@ title = "27 यावत्सञ्जायते"
 तद् इदं "**यावत् सञ्जायते**" इति श्लोकेनोच्यत इति सङ्गतिम् आह -- **अथेति**।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆयु- आथ - अनंतरदल्लि प्रकृति संस्कृष्ट स्य- प्रकृति संबंध वन्नु हॊंदिद, आत्मन - जीवात्मन, विवेकान संधान प्रकारं - प्रकृति तिगि॰त तानु हेगॆ विलक्षणनॆंबुदर अनुसंधानवन्नु, वक्कुं - हेळलु हॊरटु सं स्थावरं जण्ण मंच - समस्त स्थावरगळाद सस्यगळू, ज। मंच बण्ण मंच - ओडा डुव प्राणिगळाद देव, मनुष्य, तिर्यक्कुगळू सह, हीगॆ संसत् ऎल्ला प्राणिवर्गवू सह, चिदंसर्गज - चिदचित्तुगळू ऒट्टिगॆ सेरुवदरिंदुं टादवु, इत्याह - ऎंदु हेळुत्तारॆ. “समं सद्वेषु” ऎंदु २७नॆय श्लोक वन्नारंभिसि, प्रकृति पुरुषरिगिरुव विवेकानु संधानवु हेळल्पडुत्तदॆ. भोक्त इवु क्षेत्रनाद चेतननल्ल, भोगायत नत्ववु क्षेत्रवाद देहदल्ल, उंटॆंब भावनॆगॆ क्षेत्र क्षेत्रज्ञ संसर्गवु अनुसरिसि बंदिरुवदे कारणवादुदरिंद अ॰तह स॰सर्गवन्नु ई श्लोकदिंद तिळिसि, अनंतर विवेकानुसंधानवु हेळ ल्पडुत्तदॆ ऎंब भावदि॰द ई अवतारिकॆयन्नु दयपालिसिरुत्तारॆ ई लीला विभूतियल्लिरुव सत्व चरा चत्र रूपदल्लिरुव प्राणिवर्गवॆल्ला चिदचित्स॰योग दिंदले उंटादुदॆंदु हेळल्पडुत्तदॆ ; इल्लि स्थावरं जण्ण मंचसत्वं ऎंब प्रयोगदिंद कॆलवरु स्थावरवु प्राणिवर्गदल्लि सेरिदवल्लवॆंदु हेळुव वादवू
+भाष्यावतारिकॆयु- आथ - अनन्तरदल्लि प्रकृति संस्कृष्ट स्य- प्रकृति सम्बन्ध वन्नु हॊन्दिद, आत्मन - जीवात्मन, विवेकान सन्धान प्रकारं - प्रकृति तिगिन्त तानु हेगॆ विलक्षणनॆम्बुदर अनुसन्धानवन्नु, वक्कुं - हेळलु हॊरटु सं स्थावरं जण्ण मञ्च - समस्त स्थावरगळाद सस्यगळू, ज। मञ्च बण्ण मञ्च - ओडा डुव प्राणिगळाद देव, मनुष्य, तिर्यक्कुगळू सह, हीगॆ संसत् ऎल्ला प्राणिवर्गवू सह, चिदंसर्गज - चिदचित्तुगळू ऒट्टिगॆ सेरुवदरिन्दुं टादवु, इत्याह - ऎन्दु हेळुत्तारॆ. “समं सद्वेषु” ऎन्दु २७नॆय श्लोक वन्नारम्भिसि, प्रकृति पुरुषरिगिरुव विवेकानु सन्धानवु हेळल्पडुत्तदॆ. भोक्त इवु क्षेत्रनाद चेतननल्ल, भोगायत नत्ववु क्षेत्रवाद देहदल्ल, उण्टॆम्ब भावनॆगॆ क्षेत्र क्षेत्रज्ञ संसर्गवु अनुसरिसि बन्दिरुवदे कारणवादुदरिन्द अन्तह संसर्गवन्नु ई श्लोकदिन्द तिळिसि, अनन्तर विवेकानुसन्धानवु हेळ ल्पडुत्तदॆ ऎम्ब भावदिन्द ई अवतारिकॆयन्नु दयपालिसिरुत्तारॆ ई लीला विभूतियल्लिरुव सत्व चरा चत्र रूपदल्लिरुव प्राणिवर्गवॆल्ला चिदचित्संयोग दिन्दले उण्टादुदॆन्दु हेळल्पडुत्तदॆ; इल्लि स्थावरं जण्ण मञ्चसत्वं ऎम्ब प्रयोगदिन्द कॆलवरु स्थावरवु प्राणिवर्गदल्लि सेरिदवल्लवॆन्दु हेळुव वादवू मत्तु चैतन्यवु बरी प्रकृतियिन्दले पञ्चभूत सम्मेळनदिन्द उत्पन्नवागुत्तवॆ ऎम्ब चााकवादवू सह, निरवु. प्राणिगळे चैतन्य वुळ्ळवु; चिदचित्रुगळ संसर्गवुळ्ळवु ऎम्ब भाववु; इदु मुन्दिन श्लोकदल्लि व्यक्तवु. इल्लि स्थावर शब्ददिन्द सस्यवर्गवु हेळल्पट्टितु.
 
-मत्तु चैतन्यवु बरी प्रकृतियिंदले पंचभूत सम्मेळनदिंद उत्पन्नवागुत्तवॆ ऎंब चााकवादवू सह, निरवु. प्राणिगळे चैतन्य वुळ्ळवु; चिदचित्रुगळ संसर्गवुळ्ळवु ऎंब भाववु ; इदु मुंदिन श्लोकदल्लि व्यक्तवु. इल्लि स्थावर शब्ददिंद सस्यवर्गवु हेळल्पट्टितु.
-
-मूलक्कॆ अर्थवु-हॆ
-
-अर्थवु-हॆ: भरतर्षभ - भरत कुलराजरल्लि श्रेष्ठनाद अर्जुनने, स्थावर वॆंदरॆ ऒंदे कडॆयल्लिद्दु वृद्धि प्रासगळन्नु हॊंदुव सस्यादि गळु, जम वॆंदरॆ - ओडाडुव शक्तियुळ्ळ देवमनुष्य तिरक्कुगळू, इवु आ च च शब्दगळिंदल२ हेळल्पडुवदुंटु, हीगॆ ऎल्ला चराचरात्मकवाद, किंचित् सत्वं - याव प्राणिवर्गवागलि, यावत्सञायते - यावुदु उत्प तियन्नु हॊंदुत्तदॆ, तत् - अंतह प्राणि जन्मवु, क्षेत्र क्षेत्र ज्य संयो गात् - इवॆरडु सेरिद संयोगदिंदॆंदु, निद्दॆ - तिळि ; इदरिंद नावु ग्रहिसक्क मुख्य विषयवेनॆंदरॆ ; - ई जगत्तिनल्लिरुव सत्व प्राणिवग्गदल्लि आत्मनु क्षेत्र विल्लदे इरुवदे इल्लवु जीवात्मनु ई लीला विभूतियल्लि शरीरवन्नु हॊंदिये इरुत्तानॆये विना, शरीरवन्नु बिट्टिरलु साध्यवे इल्लवु. इल्लि “अनेन जीवे नात्मना नुप्रविश्य नामरूपे व्या करवाणि” ऎंब उपनिषद्वाक्यार्थवु उपपादि तवु. जीवनु तन्न देहवन्नु त्यजिसि इरलु साध्यविल्लवु, क्षेत्र क्षेत्रज्ञर ऒट्टिगे इरुत्तारॆ जीवंतरागिरुवाग स्कूलरूपदल्लि, मरणवाद नंतरवू सूक्ष्मदॆशॆयल्लि ऒट्टिगॆ इरुत्तारॆ. अल्लिंद मुंदक्कॆ पुनः “देहार प्राप्तिः” (गी, २. १३) ऎंदु हेळिरुवहागॆ पुनर्जन्मवुंटागबहुदु. इल्लि उपायानु ष्ठानवन्नु माडिदुदरिंद देहवन्नु कळॆदुकॊळ्ळलू बहुदु. ई लीलाविभूतियल्लि इरुवतनकवू ई संबंधवु तप्पिद्दल्लवु.
+मूलक्कॆ अर्थवु-हॆ अर्थवु-हॆ: भरतर्षभ - भरत कुलराजरल्लि श्रेष्ठनाद अर्जुनने, स्थावर वॆन्दरॆ ऒन्दे कडॆयल्लिद्दु वृद्धि प्रासगळन्नु हॊन्दुव सस्यादि गळु, जम वॆन्दरॆ - ओडाडुव शक्तियुळ्ळ देवमनुष्य तिरक्कुगळू, इवु आ च च शब्दगळिन्दल२ हेळल्पडुवदुण्टु, हीगॆ ऎल्ला चराचरात्मकवाद, किञ्चित्सत्त्वं - याव प्राणिवर्गवागलि, यावत्सञ्जायते - यावुदु उत्प तियन्नु हॊन्दुत्तदॆ, तत् - अन्तह प्राणि जन्मवु, क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि - इवॆरडु सेरिद संयोगदिन्दॆन्दु, निद्दॆ - तिळि; इदरिन्द नावु ग्रहिसक्क मुख्य विषयवेनॆन्दरॆ; - ई जगत्तिनल्लिरुव सत्व प्राणिवग्गदल्लि आत्मनु क्षेत्र विल्लदे इरुवदे इल्लवु जीवात्मनु ई लीला विभूतियल्लि शरीरवन्नु हॊन्दिये इरुत्तानॆये विना, शरीरवन्नु बिट्टिरलु साध्यवे इल्लवु. इल्लि “अनेन जीवे नात्मना नुप्रविश्य नामरूपे व्या करवाणि” ऎम्ब उपनिषद्वाक्यार्थवु उपपादि तवु. जीवनु तन्न देहवन्नु त्यजिसि इरलु साध्यविल्लवु, क्षेत्र क्षेत्रज्ञर ऒट्टिगे इरुत्तारॆ जीवन्तरागिरुवाग स्कूलरूपदल्लि, मरणवाद नन्तरवू सूक्ष्मदॆशॆयल्लि ऒट्टिगॆ इरुत्तारॆ. अल्लिन्द मुन्दक्कॆ पुनः “देहार प्राप्तिः” (गी, २. १३) ऎन्दु हेळिरुवहागॆ पुनर्जन्मवुण्टागबहुदु. इल्लि उपायानु ष्ठानवन्नु माडिदुदरिन्द देहवन्नु कळॆदुकॊळ्ळलू बहुदु. ई लीलाविभूतियल्लि इरुवतनकवू ई सम्बन्धवु तप्पिद्दल्लवु.
 </details>
 </details>
 
@@ -58,26 +54,19 @@ Whatever being is born, whether it be movable or stationary, it is born only fro
 विधेयांशं दर्शयितुं **संयोगाद् एवेत्य्** उक्तम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु-यावत्‌ स्थावरजण्ण मात्मना संजायते - वृक्षसस्या दिगळागियू देव मनुष्यतिरक् आगियू याववॆल्ला प्राणियु हुट्टु तदो, तावत् , आ प्राणि ऎनिसि जन्मवॆत्तिदुदॆल्ला, क्षेत्र क्षेत्रज्ञर इतरेतर संयोगादेव - परस्पर संयोगमात्रदिंदले, जायते - हुट्टुत्तदॆ. इवॆरडू सेरुवदरिंद मूरनॆयदु हुट्टुत्तदॆ ऎंदल्लवु, ऒट्टिगॆ सेरदुदे प्राणि ऎनिसुवनॆंदु हेळुत्तारॆ, संयुक्तमेव जायते - ऎरडू सेरिये प्राणि ऎरिसुत्तदॆ. मातापितृगळु सेरि पुत्र जननद अभिप्रायवु इल्लि हेळल्पडलिल्लवु. आत्मा मत्तु प्रकृति सेरिदुदे प्राणि ऎंदॆनिसुत्तदॆंब भाववु, इदु भूतशब्ददिंद लू व्यवहरिसल्पडुवदु. आदुदरिंद देव, मनुष्य, तिरज् पादपगळॆल्लवू प्रधान पुरुष इवुगळ संयोगरूपवॆंदु भाववु. इदन्ने व्यतिरेकरूपदल्लि हेळु
-
-तारॆ न तु इतरेतर नियुक्त मित्यर्थः-परस्परबिट्टिरुव स्थितियल्लि प्राणिवरवु हुट्टुवदिल्लवु ऎंबर्थवु; क्षेत्रवे बेरॆयागि, क्षेत्रज्ञने बेरॆयागिरलु, साध ऎल्लवॆंब भाववु. इल्लि मूलदल्लिरुव क्षेत्र क्षेत्रज्ञ संयोग ऎंबुदक्कॆ कॆलवरु विजातीयवागि अर्थमाडिरुत्तारॆ. क्षेत्रज्ञने चिदचिदात्मकनु ऎंदु व्याख्यान माडदॆ, स्थावर शब्दक्कॆ अचित्तॆ॰दु अवर व्याख्यानवु, स्थावरगळु बरी अचित्तॆ॰ब अवर अभिप्रायवन्नु निराकरिसुवदक्कागि ऎंदु भाविसतक्कद्दु.
+भाष्यार्थवु-यावत् स्थावरजङ्गमात्मना सत्त्वं जायते - वृक्षसस्या दिगळागियू देव मनुष्यतिरक् आगियू याववॆल्ला प्राणियु हुट्टु तदो, तावत्, आ प्राणि ऎनिसि जन्मवॆत्तिदुदॆल्ला, क्षेत्रक्षेत्रज्ञयोर् इतरेतरसंयोगाद् एव - परस्पर संयोगमात्रदिन्दले, जायते - हुट्टुत्तदॆ. इवॆरडू सेरुवदरिन्द मूरनॆयदु हुट्टुत्तदॆ ऎन्दल्लवु, ऒट्टिगॆ सेरदुदे प्राणि ऎनिसुवनॆन्दु हेळुत्तारॆ, संयुक्तम् एव जायते - ऎरडू सेरिये प्राणि ऎरिसुत्तदॆ. मातापितृगळु सेरि पुत्र जननद अभिप्रायवु इल्लि हेळल्पडलिल्लवु. आत्मा मत्तु प्रकृति सेरिदुदे प्राणि ऎन्दॆनिसुत्तदॆम्ब भाववु, इदु भूतशब्ददिन्द लू व्यवहरिसल्पडुवदु. आदुदरिन्द देव, मनुष्य, तिरज् पादपगळॆल्लवू प्रधान पुरुष इवुगळ संयोगरूपवॆन्दु भाववु. इदन्ने व्यतिरेकरूपदल्लि हेळु तारॆ न तु इतरेतर नियुक्त मित्यर्थः-परस्परबिट्टिरुव स्थितियल्लि प्राणिवरवु हुट्टुवदिल्लवु ऎम्बर्थवु; क्षेत्रवे बेरॆयागि, क्षेत्रज्ञने बेरॆयागिरलु, साध ऎल्लवॆम्ब भाववु. इल्लि मूलदल्लिरुव क्षेत्र क्षेत्रज्ञ संयोग ऎम्बुदक्कॆ कॆलवरु विजातीयवागि अर्थमाडिरुत्तारॆ. क्षेत्रज्ञने चिदचिदात्मकनु ऎन्दु व्याख्यान माडदॆ, स्थावर शब्दक्कॆ अचित्तॆन्दु अवर व्याख्यानवु, स्थावरगळु बरी अचित्तॆम्ब अवर अभिप्रायवन्नु निराकरिसुवदक्कागि ऎन्दु भाविसतक्कद्दु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-26 Whenever any creature is born, whether it 18 antinate or inanimale. know that this (birth), in each case, 18 on account of the association of the kgetra (the body) and the ketraja (the self), O Arjuna (Bharatar sabha)
+26 Whenever any creature is born, whether it 18 antinate or inanimale. know that this (birth), in each case, 18 on account of the association of the kgetra (the body) and the ketraja (the self), O Arjuna (Bharatar sabha) To whatever extent creatures are born, consisting of those which are animate and those which are inanimate, they are born only from the mutual association between the keetra and ketraja 687 The meaning is that they are born only from (this) association and not from (their) separation from each other 37 Who so sees the supreme ruler abiding in all embodiments to be (of) the same (nature), nor being destroyed in destructible things, he sees (the self as it is) Who so sees the self, in all embodiments which consist in what is different (namely, the body) being in association with what is different (namely, the self), as different from the varied forms of gods and others as remaining in each of these in the capacity of the supreme ruler in relation to the body, the senses and the mind, as being of the same nature (in all of them) on account of being the knower, and as not being destroyed, on account of being of a nature incapable of destruction, when those bodies perish-he sees, that is, he sees the self as it really is The intention is to teach that the who sees even the self as being of varied forms on account of the varied forms of gods and others and as associated with birth, death and such other conditions, is indeed endlessly involved in the cycle of births and deaths
+88.
 
-To whatever extent creatures are born, consisting of those which are animate and those which are inanimate, they are born only from the mutual association between the keetra and ketraja 687 The meaning is that they are born only from (this) association and not from (their) separation from each other
+For, seeing the ruler (i.e., the self) abiding (and exercising autho- rity) everywhere (in all bodies), he does not harm the self by his mind and thereupon reaches the highest goal The self abides everywhere, in the bodies of gods and others, as the ruler by reason of its being the support and the controller, in virtue of its being the proprietor in every case He who sees the self as devoid of the varied forms of gods and others and as being of the sole form of knowledge, by himself (dimana), that is, by his mind, he does not harm, that is, he protects his own self, frees it from samsara.
 
-37 Who so sees the supreme ruler abiding in all embodiments to be (of) the same (nature), nor being destroyed in destructible things, he sees (the self as it is)
-
-Who so sees the self, in all embodiments which consist in what is different (namely, the body) being in association with what is different (namely, the self), as different from the varied forms of gods and others as remaining in each of these in the capacity of the supreme ruler in relation to the body, the senses and the mind, as being of the same nature (in all of them) on account of being the knower, and as not being destroyed, on account of being of a nature incapable of destruction, when those bodies perish-he sees, that is, he sees the self as it really is The intention is to teach that the who sees even the self as being of varied forms on account of the varied forms of gods and others and as associated with birth, death and such other conditions, is indeed endlessly involved in the cycle of births and deaths
-
-88. For, seeing the ruler (i.e., the self) abiding (and exercising autho- rity) everywhere (in all bodies), he does not harm the self by his mind and thereupon reaches the highest goal
-
-The self abides everywhere, in the bodies of gods and others, as the ruler by reason of its being the support and the controller, in virtue of its being the proprietor in every case He who sees the self as devoid of the varied forms of gods and others and as being of the sole form of knowledge, by himself (dimana), that is, by his mind, he does not harm, that is, he protects his own self, frees it from samsara. Thereupon, that is, in consequence of this vision of the sameness of the form (of the self) everywhere as the knower, he reaches the highest gos! What is to be reached by going is the goal He reaches that which is supreme and is to be attained, that is, the self as it really is If he sees the self as varied everywhere on account of its being in association with the forms of gods and others, he harms the self, that is, throws it into the middle of the sea of samsära
+Thereupon, that is, in consequence of this vision of the sameness of the form (of the self) everywhere as the knower, he reaches the highest gos!
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -87,6 +76,8 @@ The self abides everywhere, in the bodies of gods and others, as the ruler by re
 'api' indicates different levels as above (25).
 
 (Touching on meditation on the separateness of the self in conjunction with Prakriti, he says that all entities, both moving and non-moving, are products of sentient and non-sentient).
+
+Any being, which is born, be it immovable trees and plants or mobile devas or men, does so through combination of Kshetra and Kshetrajna.
 </details>
 </details>
 
@@ -106,14 +97,14 @@ The sense is that it is born only from this combination, i.e., is born as a comp
 "**तद् विद्धि**" \[4।34\] इति तच्-छब्देन जन्मनः परामर्शः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ईग हेळबेकाद एवेकानुसंधान संदर्भदल्लि ई श्लोकवु हेगॆ प्रयुक्तवॆंद प्रश्निसबहुदु. हीगॆ परस्पर संक्लिष्टवागिवॆ ऎंबुदु चन्नागि मनस्सिगॆ हिडिदरॆ, देहवु नष्टवादरॆ, आत्मवु नष्टवागुवदिल्लवॆंब विवेक ज्ञानवु तोरिबरुत्त दॆ. शरीरक्कॆ नाशहॊंदुव स्वभाववू, आत्माविगॆ अंतह स्वभावविल्लदॆ अविनाशी ऎंब भाववू उंटागलु सहकारियागुत्तदॆंब भावनॆयि॰द हागॆ हेळल्पट्टितु, ई विषयवु ई विवेकानुसंधानक्कॆ प्रयोजकवादुदरिंद, हि॰दॆ इदु २नॆय अध्या यदल्लि “अन्यवन्न इव देहाः” ऎंब १८ नॆय श्लोकदल्ल, “वासा॰सि जीर्णानि” ऎंब २२नॆय श्लोकदल्लि हेळल्पट्टिद्दरू, अवुगळ परस्पर संयोगदिंदले जन्मादिगळु ऎंबुदु इल्लि व्यक्तवागि तिळिसल्पट्टितु
+ईग हेळबेकाद एवेकानुसन्धान सन्दर्भदल्लि ई श्लोकवु हेगॆ प्रयुक्तवॆन्द प्रश्निसबहुदु. हीगॆ परस्पर सङ्क्लिष्टवागिवॆ ऎम्बुदु चन्नागि मनस्सिगॆ हिडिदरॆ, देहवु नष्टवादरॆ, आत्मवु नष्टवागुवदिल्लवॆम्ब विवेक ज्ञानवु तोरिबरुत्त दॆ. शरीरक्कॆ नाशहॊन्दुव स्वभाववू, आत्माविगॆ अन्तह स्वभावविल्लदॆ अविनाशी ऎम्ब भाववू उण्टागलु सहकारियागुत्तदॆम्ब भावनॆयिन्द हागॆ हेळल्पट्टितु, ई विषयवु ई विवेकानुसन्धानक्कॆ प्रयोजकवादुदरिन्द, हिन्दॆ इदु २नॆय अध्या यदल्लि “अन्यवन्न इव देहाः” ऎम्ब १८ नॆय श्लोकदल्ल, “वासांसि जीर्णानि” ऎम्ब २२नॆय श्लोकदल्लि हेळल्पट्टिद्दरू, अवुगळ परस्पर संयोगदिन्दले जन्मादिगळु ऎम्बुदु इल्लि व्यक्तवागि तिळिसल्पट्टितु
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-agúa « «affo fameronfa adar i
+What is to be reached by going is the goal He reaches that which is supreme and is to be attained, that is, the self as it really is If he sees the self as varied everywhere on account of its being in association with the forms of gods and others, he harms the self, that is, throws it into the middle of the sea of samsära agúa « «affo fameronfa adar i
 
 **Notes:**  
 687. Sri Sankara says that the relationship between the kertra and the kpetrajna is governed by adhyasa (or superimposition giving rise to erroneous knowledge).  
@@ -122,10 +113,6 @@ agúa « «affo fameronfa adar i
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Any being,
-
-which is born, be it immovable trees and plants or mobile devas or men, does so through combination of Kshetra and Kshetrajna.
 
 That is, it is born never in its separateness but through combination only (26).
 </details>

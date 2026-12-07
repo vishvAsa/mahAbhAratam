@@ -25,7 +25,7 @@ ries.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -78,9 +78,7 @@ This is a 'royal science', the king among sciences; 'the royal mystery', the kin
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-2 This is a royal science, a royal mystery, the most purifying Its subject can be directly perceived It 18 accordant with dharma, very easy to be worked out in practice and inexhaustible
-
-(This 18) a royal science, the king among sciences a royal mystery, the king among mysteries. Alternatively, the royal science' may stand for the science of kings' And kings indeed are those who have wide-ranging and profound minds The meaning is that this is the science for those of great minds And this is indeed their secret, because those of great minds alone are skilled in preserving secrets It is the most purifying in the sense that it removes all the sins which stand in the way of attaining Me
+2 This is a royal science, a royal mystery, the most purifying Its subject can be directly perceived It 18 accordant with dharma, very easy to be worked out in practice and inexhaustible (This 18) a royal science, the king among sciences a royal mystery, the king among mysteries.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -149,7 +147,7 @@ It is realised by 'direct perception'. Avagama' is that which is apprehended - t
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Its subject can be directly perceived $14 Avagama' is that which is understood, the subject of knowledge That knowledge whose subject is realisation which has become direct perception- that (knowledge) 18 such that its subject can be directly perceived The meaning 18," I, when worshipped by worship in the form of loving devotion, attain even the state of being directly perceived by the worshipper"
+Alternatively, the royal science' may stand for the science of kings' And kings indeed are those who have wide-ranging and profound minds The meaning is that this is the science for those of great minds And this is indeed their secret, because those of great minds alone are skilled in preserving secrets It is the most purifying in the sense that it removes all the sins which stand in the way of attaining Me Its subject can be directly perceived $14 Avagama' is that which is understood, the subject of knowledge That knowledge whose subject is realisation which has become direct perception- that (knowledge) 18 such that its subject can be directly perceived The meaning 18," I, when worshipped by worship in the form of loving devotion, attain even the state of being directly perceived by the worshipper" Even so, it is accordant with virtue, that 18, not separated from virtue The characteristic of virtue (dharma) is that of beug the means for final beatitude The meaning is that though it is of it self of the nature of supreme bliss on account of its being capable of bring- ing about even then the vision of Myself, yet it is the means for fully and perfectly attaining Me, which attamment is unsurpassed and final beatitude Because of this, indeed, it is very easy to do, carried out with great ease, it is to be performed because of its being exceedingly dear It is inexhaustible, exempt from decay It does not waste away, even after bringing about the attainment of Myself The meaning 19 that with reference to one who carries out this kind of worship, even though the giving away of Myself (to him) is done, it appears to Me that nothing has been done by Me at all to hum
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -204,11 +202,6 @@ Even so, it is in 'accord with Dharma' or inseparable from Dharma. What is calle
 
 Sloka
 
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Even so, it is accordant with virtue, that 18, not separated from virtue The characteristic of virtue (dharma) is that of beug the means for final beatitude The meaning is that though it is of it self of the nature of supreme bliss on account of its being capable of bring- ing about even then the vision of Myself, yet it is the means for fully and perfectly attaining Me, which attamment is unsurpassed and final beatitude
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -275,8 +268,6 @@ It is 'abiding', imperishable. It does not perish even after leading to My attai
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Because of this, indeed, it is very easy to do, carried out with great ease, it is to be performed because of its being exceedingly dear It is inexhaustible, exempt from decay It does not waste away, even after bringing about the attainment of Myself The meaning 19 that with reference to one who carries out this kind of worship, even though the giving away of Myself (to him) is done, it appears to Me that nothing has been done by Me at all to hum
 
 **Notes:**  
 414. Avagama' being masculine, pratyakṣāvagamam' in neuter can only be a bakueriks compound qualifying 'janam'; hence' avagama' pound word cannot mean knowledge, but only its contents (T. C) takes the expression to stand for the means of knowing the Lord, Internal Ruler of every sense (or aksa)

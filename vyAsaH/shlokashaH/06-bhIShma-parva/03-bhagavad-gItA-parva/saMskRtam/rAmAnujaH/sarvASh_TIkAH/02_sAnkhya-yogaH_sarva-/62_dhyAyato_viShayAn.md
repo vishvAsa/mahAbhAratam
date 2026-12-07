@@ -29,7 +29,7 @@ One who is not get his deep desire in sense objects by not establishing the mind
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[६३-तमस्य व्याख्या दृश्या।]]
 </details>

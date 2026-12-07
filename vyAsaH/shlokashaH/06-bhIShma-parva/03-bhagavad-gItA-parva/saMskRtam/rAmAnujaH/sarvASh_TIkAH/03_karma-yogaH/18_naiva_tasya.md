@@ -24,7 +24,7 @@ Thus, for such a one there is no purpose, i.e., nothing to be gained from work d
 अर्थानर्थौ ह्य् आत्म-दर्शन--तद्-अभावौ; तत्र पूर्वस्य सिद्धत्वाद् न साध्यत्वम्, उत्तरस्य चात्यन्त-निवृत्तत्वाद् न निवर्तनीयत्वम् इत्य् अभिप्रायेणाह -- **असाधनायत्तात्म-दर्शनत्वाद्** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -37,8 +37,6 @@ Thus, for such a one there is no purpose, i.e., nothing to be gained from work d
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Such a self realised person has no purpose to fulfil by discharge of his duties, done or left undone, nor has he to rely on any creature.
-
-Again such an one gains nothing from work to obtain vision of the
 </details>
 </details>
 
@@ -84,9 +82,7 @@ For these reasons, Karma Yoga is better as a means for the vision of the Atman.
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-self which does not depend on outside means, nor any work left undone causes any calamity or evil; he has turned away from non - intelligent matter and nothing requires to be gained from Prakriti and its constituents; there would be such a need if he were to trace back and they serve as aid.
-
-But he is very much liberated.
+Again such an one gains nothing from work to obtain vision of the self which does not depend on outside means, nor any work left undone causes any calamity or evil; he has turned away from non - intelligent matter and nothing requires to be gained from Prakriti and its constituents; there would be such a need if he were to trace back and they serve as aid. But he is very much liberated.
 
 But for one who is pursuing the vision of the self, Karma Yoga is better, because, it being easier to perform, secure from the possible error and the vision of the self is included in it; Jnaana Yogin also needs to perfom 'minimum activity'.
 

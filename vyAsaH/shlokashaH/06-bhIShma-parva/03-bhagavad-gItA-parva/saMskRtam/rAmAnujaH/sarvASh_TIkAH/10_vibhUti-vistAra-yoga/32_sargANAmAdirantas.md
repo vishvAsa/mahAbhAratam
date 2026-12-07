@@ -48,33 +48,22 @@ Substances that are created are told as सर्गs here. I am their beginning
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-सराणां सृष्टियन्नु हॊंदुव वस्तुगळिगॆ, आदि- यारु यारु कारणवो, मध्य- यारु यारु मध्यस्थितियाद
+मूलक्कॆ अर्थवु:-सराणां सृष्टियन्नु हॊन्दुव वस्तुगळिगॆ, आदि- यारु यारु कारणवो, मध्य- यारु यारु मध्यस्थितियाद पालनवन्नुण्टुमाडुवरो, अन्तश्च यारु यारु नाशवन्नुण्टुमाडुवरो हे अर्जुन-ओ अर्जुनने, अहमेन नानॆये; अवरुगळिगॆल्ला आत्मावागिरुव वनू नाने सरि ऎम्ब भाववु. इदु विभूति अध्यायवागि सामानाधिकरण वन्नु हेळबेकागिरुवदरिन्दलू सृष्टि स्थितिलयादिगळिगॆ नाने कारणनॆन्दु अर्थ माडिदरॆ हिन्दॆ २०नॆय श्लोकदल्लि हेळिरुवदर पुनरुक्ति दोषवुण्टागुवद रिन्दलू, ई मेलिन अर्थवे उचितवु. विद्यानां श्रेयस्साधकवाद विद्यॆ गळ मध्यदल्लि, अध्यात्मविद्या- परब्रह्मप्राप्तियन्नुण्टुमाडुव ब्रह्मविद्यॆयू, अहम्-नाने; इतर विद्यॆगळु अल्पास्थिरश्रेयस्साधन भूतगळागिरबहुदु, ब्रह्मविद्यॆयादरू निरतिशयवागि शाश्वतवागिरुव परिपूर्ण ब्रह्मानुभववन्नु साधिसि कॊडुवदरिन्द अदक्कॆ माहात्मियु, आ कारणदिन्द ब्रह्मवित्तु सर्व प्राणिगळल्लि सर्वोत्कृष्टनु. प्रवदतां-विशेषवागि वितण्डादि वादमाडुव वर, मध्यदल्लि, वाद - जीव परमात्म याथात्म निर्णयरूपवादवू, अहनव-नाने
 
-पालनवन्नुंटुमाडुवरो, अंतश्च यारु यारु नाशवन्नुंटुमाडुवरो हे अर्जुन-ओ अर्जुनने, अहमेन नानॆये ; अवरुगळिगॆल्ला आत्मावागिरुव वनू नाने सरि ऎंब भाववु. इदु विभूति अध्यायवागि सामानाधिकरण वन्नु हेळबेकागिरुवदरिंदलू सृष्टि स्थितिलयादिगळिगॆ नाने कारणनॆंदु अर्थ माडिदरॆ हिंदॆ २०नॆय श्लोकदल्लि हेळिरुवदर पुनरुक्ति दोषवुंटागुवद रिंदलू, ई मेलिन अर्थवे उचितवु. विद्यानां श्रेयस्साधकवाद विद्यॆ गळ मध्यदल्लि, अध्यात्मविद्या- परब्रह्मप्राप्तियन्नुंटुमाडुव ब्रह्मविद्यॆयू, अहम्-नाने ; इतर विद्यॆगळु अल्पास्थिरश्रेयस्साधन भूतगळागिरबहुदु, ब्रह्मविद्यॆयादरू निरतिशयवागि शाश्वतवागिरुव परिपूर्ण ब्रह्मानुभववन्नु साधिसि कॊडुवदरिंद अदक्कॆ माहात्मियु, आ कारणदिंद ब्रह्मवित्तु सर्व प्राणिगळल्लि सर्वोत्कृष्टनु. प्रवदतां-विशेषवागि वितंडादि वादमाडुव वर, मध्यदल्लि, वाद - जीव परमात्म याथात्म निर्णयरूपवादवू, अहनव-नाने
-
-भाष्यार्थवु:-इदु निभूति विस्तर प्रकरणवागियू हिंदॆ २० नॆयश्लोक दल्लि अहमादिश्च मध्यं च भूतानामन एव च ऎंदु हेळल्पट्टिरुवदरिंद, नानु सृष्टि स्थितिलयगळिगॆ कारणभूतनॆंदु अर्थमाडुवदु समंजसवागुवदिल्ल वादुदरिंद, विभूति सामानाधिकरण्यवु उंटागुवहागॆ भाष्यवन्नु बरॆदिरु त्तारॆ. सृजन् इति सर्गा-सृष्टियन्नु हॊंदुवुवु यावुवो अवु सर्गगळन्न ल्पडुवुवु तेषां आदि ऎंदरॆ कारणम् अ॰तह भूतगळिगॆल्ला कारणवॆंब भाववु वाक्य तात्पर्यवन्नु तिळिसुत्तारॆ सर्गाणां ऎंदरॆ सदा सृज माना नां सद्वेषां प्राणिनां मूरु कालदल्लि उत्पत्तियन्नु हॊंदुव समस्यॆ प्राणिगळिगू, तत्रतत्र स्पष्टारः-आयाया संदर्भदल्लि सृष्टि कर्तारूपदल्लिरुव वरॆल्लरू, अहमेवेत्यर्थ:- नाने ऎंब तात्पर्यवु, तदात्मकनादवनु नाने ऎंब भाववु. “बीजं मां सत्वभूतानां” ऎंदु उपादान कारणवु मुंदॆ हेळुवदरिंद इल्लि निमित्तकारण मात्र विवक्षितवु. तान्न ऎंदरॆ सदा संप्रियमाणानां तत्र तत्र संहर्तारोप्य हनन ऎल्ला काल दल्लू अवस्थांतरवन्नु हॊंदुव प्राणिगळल्लि आयाया संदर्भदल्लि अव सांतरवन्नुंटुमाडुववनू स ह नाने, त था च-हागॆये, मध्यं ऎंदरॆ पालनॆयु, तात्पर्यवेनॆंदरॆ सत्व दा. ऎल्ला कालदल्लू, साल्य दा-ऎल्ला
-
-योग्यवाद प्राणिगळन्नु, पालयितार *-* रक्षिसुववरू सह, अहमेवेत्यर्थ - नाने ऎंब भाववु. इल्लि सर्ग शब्दक्कॆ सृष्टि ऎंबर्थ मात्रवे सरिहोगुवदिल्लवादुदरिंद सर्गाणां ऎंबुदक्कॆ सत्ववा सृज्य मानाना॰-ऎंदु भाष्यवन्नु बरॆदिरुत्तारॆ. आदि, मध्यं, अन्नत ऎंब पदगळु कालवन्नु सूचिसुत्तवॆंदु अर्थमाडलु मुंदॆ अहमेनाक्षयः कालः ऎंदु हेळल्पडुत्तदॆ. आदुदरिंद विभूति सामानाधिकरण्यवु समंजसवागुवदक्कागि सर्गाणां ऎंबुदक्कॆ सदा सृज्यमानानां सरेषां प्राणिनां ऎंदु व्याख्यानमाडिरुत्तारॆ. इल्लि नियमन रूपकारणत्ववे प्रकरणवादुदरिंद, सर्गाणां ऎंबुदक्कॆ क्रियापदवन्नु हेळि, सृष्टि स्थिति लयगळिगॆ सर्व विध कारणनु ताने ऎंदु हेळुवदु अप्रस्तुतवु. अदू अल्लदॆ तानु सर्वविध कार
-
-णवु ऎंदु, हिंदॆये हेळल्पट्टिरुत्तदॆ. आदुदरिंद निमित्तकारणभूतराद अधिकारिगळे उद्देशरॆंदु भाविसतक्कद्दु, जल्प वितंडादि कुरतां इदु प्रवद तां-ऎंबुदर व्याख्यानवु; ऎष्टु बेको अष्टु मात्रवे उपपादनॆयिल्लदॆ, हेतु हेतुमद्दानविल्लद मत्तु दुष्ट हेतुगळिंद कूडिद वादगळे मॊदलादवु गळ मध्यदल्लि, वादोहम् - ऎंदरॆ तत्वनिर्णयक्कागि प्रवृत्तवाद शास्त्र सम्मत वाद उपपादनॆयु, यः - यावुदो, सोहम् , अदू नाने, परमात्म जीवात्म तत्त्वगळ याथात्म, संबंध, प्राप्य प्रापक मॊदलाद भावगळन्नु तिळिसुव सर्करूपवादक्कॆ अतिशयवल्लदॆ मिक्कवादगळॆल्ला निष्पलवादवुगळु, ऎंब भाववु.
+भाष्यार्थवु:-इदु निभूति विस्तर प्रकरणवागियू हिन्दॆ २० नॆयश्लोक दल्लि अहमादिश्च मध्यं च भूतानामन एव च ऎन्दु हेळल्पट्टिरुवदरिन्द, नानु सृष्टि स्थितिलयगळिगॆ कारणभूतनॆन्दु अर्थमाडुवदु समञ्जसवागुवदिल्ल वादुदरिन्द, विभूति सामानाधिकरण्यवु उण्टागुवहागॆ भाष्यवन्नु बरॆदिरु त्तारॆ. सृजन् इति सर्गा-सृष्टियन्नु हॊन्दुवुवु यावुवो अवु सर्गगळन्न ल्पडुवुवु तेषां आदि ऎन्दरॆ कारणम् अन्तह भूतगळिगॆल्ला कारणवॆम्ब भाववु वाक्य तात्पर्यवन्नु तिळिसुत्तारॆ सर्गाणां ऎन्दरॆ सदा सृज माना नां सद्वेषां प्राणिनां मूरु कालदल्लि उत्पत्तियन्नु हॊन्दुव समस्यॆ प्राणिगळिगू, तत्रतत्र स्पष्टारः-आयाया सन्दर्भदल्लि सृष्टि कर्तारूपदल्लिरुव वरॆल्लरू, अहमेवेत्यर्थ:- नाने ऎम्ब तात्पर्यवु, तदात्मकनादवनु नाने ऎम्ब भाववु. “बीजं मां सत्वभूतानां” ऎन्दु उपादान कारणवु मुन्दॆ हेळुवदरिन्द इल्लि निमित्तकारण मात्र विवक्षितवु. तान्न ऎन्दरॆ सदा सम्प्रियमाणानां तत्र तत्र संहर्तारोप्य हनन ऎल्ला काल दल्लू अवस्थान्तरवन्नु हॊन्दुव प्राणिगळल्लि आयाया सन्दर्भदल्लि अव सान्तरवन्नुण्टुमाडुववनू स ह नाने, त था च-हागॆये, मध्यं ऎन्दरॆ पालनॆयु, तात्पर्यवेनॆन्दरॆ सत्व दा. ऎल्ला कालदल्लू, साल्य दा-ऎल्ला योग्यवाद प्राणिगळन्नु, पालयितार *-* रक्षिसुववरू सह, अहमेवेत्यर्थ - नाने ऎम्ब भाववु. इल्लि सर्ग शब्दक्कॆ सृष्टि ऎम्बर्थ मात्रवे सरिहोगुवदिल्लवादुदरिन्द सर्गाणां ऎम्बुदक्कॆ सत्ववा सृज्य मानानां-ऎन्दु भाष्यवन्नु बरॆदिरुत्तारॆ. आदि, मध्यं, अन्नत ऎम्ब पदगळु कालवन्नु सूचिसुत्तवॆन्दु अर्थमाडलु मुन्दॆ अहमेनाक्षयः कालः ऎन्दु हेळल्पडुत्तदॆ. आदुदरिन्द विभूति सामानाधिकरण्यवु समञ्जसवागुवदक्कागि सर्गाणां ऎम्बुदक्कॆ सदा सृज्यमानानां सरेषां प्राणिनां ऎन्दु व्याख्यानमाडिरुत्तारॆ. इल्लि नियमन रूपकारणत्ववे प्रकरणवादुदरिन्द, सर्गाणां ऎम्बुदक्कॆ क्रियापदवन्नु हेळि, सृष्टि स्थिति लयगळिगॆ सर्व विध कारणनु ताने ऎन्दु हेळुवदु अप्रस्तुतवु. अदू अल्लदॆ तानु सर्वविध कारणवु ऎन्दु, हिन्दॆये हेळल्पट्टिरुत्तदॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-38. In relation to creatures I am the beginning and the end, and also the middle, O Arjuna Among sciences, I am the science relating to the soul. 518 In relation to those who argue and discuss, I am fair discussion
+In relation to creatures I am the beginning and the end, and also the middle, O Arjuna Among sciences, I am the science relating to the soul.
 
-cause
+518 In relation to those who argue and discuss, I am fair discussion cause Those that are created are creatures.
 
-Those that are created are creatures. Their beginning 18 their The meaning is that, in relation to all living beings, which are being created at all times, I alone am the creator in the case of everyone of them Similarly, I alone am the end, that is, the destroyer in the case of everyone of those who are being destroyed at all times. Similarly, in the case of the middle, that is, protection The meaning 18 that I alone am the protector of those who are being protected at all times
+Their beginning 18 their The meaning is that, in relation to all living beings, which are being created at all times, I alone am the creator in the case of everyone of them Similarly, I alone am the end, that is, the destroyer in the case of everyone of those who are being destroyed at all times.
 
-Among those who indulge in one-sided arguments (jalpa), des- tructive criticism (vrtanda) and other modes of discussion, I am fair discussion which endeavours to determine the truth
-
-**Notes:**  
-518 That is, the individual self as well as the Supreme Self (T 0).  
-519. The quoted text goes on "It is this which, becoming manifest through plosives and spirants, grows abundant and takes many forms"  
-520. "If the first element in a compound word is more important, then we have the aryayibhava If the second is more important, then we have the tat-purupa compound. If both the elements are unimportant and derive their meaning from a word not in the compound, then we have the bahu-orth Finally, in the deandva, each word is equally important. It is for this reason that it is considered the most worthy among the compounds" (L G II, p 289). The deandva compound unites two words which, if uncompounded, would be in the same case and connected by the conjunction,' and'.
+Similarly, in the case of the middle, that is, protection The meaning 18 that I alone am the protector of those who are being protected at all times Among those who indulge in one-sided arguments (jalpa), des- tructive criticism (vrtanda) and other modes of discussion, I am fair discussion which endeavours to determine the truth
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -84,8 +73,6 @@ Among those who indulge in one-sided arguments (jalpa), des- tructive criticism 
 Creatures being created all the time is My work, for which their beginning is the cause.
 
 I am also their end as all things created undergo destruction.
-
-Similarly there is this middle which is sustentation - I am the sustainer of the sustained.
 </details>
 </details>
 
@@ -98,9 +85,22 @@ Similarly there is this middle which is sustentation - I am the sustainer of the
 **अध्यात्म-विद्या** जीव-परमात्म-याथात्म्य-विद्या; सा विषयतः फलतश् च विद्यान्तरेभ्य उत्कृष्टा।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इंतह तर्कगळॆल्ला तर्काजप्रतिष्ठानात् ” ऎंब सूत्रदल्लि निरा करिसल्पट्टिवॆ. इंतह सत्त र्कगळु शास्त्रगळ तळहदियन्नु हॊंदिदवादुदरिंद अचा ल्यगळु. मिक्कवुगळिगॆ अंतह बलविल्लदुदरिंद अरळॆयु प्रचंडवायुविनिंद पला यनवन्नु हॊंदुवहागॆ अंतह तरगळु ऎंदिगू बाळलारदॆ कुतर गळॆनिसुत्तवॆ आर्ष॰ धम्मोपदेशं च वेदशास्त्राविरोधिना ।
+आदुदरिन्द निमित्तकारणभूतराद अधिकारिगळे उद्देशरॆन्दु भाविसतक्कद्दु, जल्प वितण्डादि कुरतां इदु प्रवद तां-ऎम्बुदर व्याख्यानवु; ऎष्टु बेको अष्टु मात्रवे उपपादनॆयिल्लदॆ, हेतु हेतुमद्दानविल्लद मत्तु दुष्ट हेतुगळिन्द कूडिद वादगळे मॊदलादवु गळ मध्यदल्लि, वादोहम् - ऎन्दरॆ तत्वनिर्णयक्कागि प्रवृत्तवाद शास्त्र सम्मत वाद उपपादनॆयु, यः - यावुदो, सोहम्, अदू नाने, परमात्म जीवात्म तत्त्वगळ याथात्म, सम्बन्ध, प्राप्य प्रापक मॊदलाद भावगळन्नु तिळिसुव सर्करूपवादक्कॆ अतिशयवल्लदॆ मिक्कवादगळॆल्ला निष्पलवादवुगळु, ऎम्ब भाववु. इन्तह तर्कगळॆल्ला तर्काजप्रतिष्ठानात् ” ऎम्ब सूत्रदल्लि निरा करिसल्पट्टिवॆ. इन्तह सत्त र्कगळु शास्त्रगळ तळहदियन्नु हॊन्दिदवादुदरिन्द अचा ल्यगळु. मिक्कवुगळिगॆ अन्तह बलविल्लदुदरिन्द अरळॆयु प्रचण्डवायुविनिन्द पला यनवन्नु हॊन्दुवहागॆ अन्तह तरगळु ऎन्दिगू बाळलारदॆ कुतर गळॆनिसुत्तवॆ आर्षं धम्मोपदेशं च वेदशास्त्राविरोधिना।
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+518 That is, the individual self as well as the Supreme Self (T 0).  
+519. The quoted text goes on "It is this which, becoming manifest through plosives and spirants, grows abundant and takes many forms"  
+520. "If the first element in a compound word is more important, then we have the aryayibhava If the second is more important, then we have the tat-purupa compound. If both the elements are unimportant and derive their meaning from a word not in the compound, then we have the bahu-orth Finally, in the deandva, each word is equally important. It is for this reason that it is considered the most worthy among the compounds" (L G II, p 289). The deandva compound unites two words which, if uncompounded, would be in the same case and connected by the conjunction,' and'.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Similarly there is this middle which is sustentation - I am the sustainer of the sustained.
 </details>
 </details>
 
@@ -122,9 +122,9 @@ Of those who indulge in Jalpa (argument) and Vitanda (perverse criticism) etc., 
 **तत्त्व-निर्णयाय प्रवृत्त** इत्य् अनेन स्वल्प-फल-विजिगीषु-कथातो ऽतिशयितापवर्ग-पर्यवसित-फलत्वेन वादस्योत्कर्ष-प्रदर्शनम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-यणानुसंध सधरं वेद नेतरः ऎंदु नेतरु ऎंदु हेळिरुव स्थळदल्लि “जल्प वितंडादि वादगळु” हेळल्पट्टवु, इदे प्रवदतां ऎंबुदर अर्थवु. इदरिंद कुवादगळु हेळल्पट्टवु. बाह्य कुदृष्टिगळ वादवु इल्लि निंदिसल्पट्टवु. अयथार्थवादवु सरियल्लवॆंदु तिळिदु स्वामि देशिकरवरु, शतदूषणॆ, न्यायसिद्धांजन परमत भंग इत्यादि ग्रंथगळन्नु रचिसिरुत्तारॆ, असूयॆयिंद दूषिसलिल्लवु. सर्क मूलक वादिसुत्तारॆ. ई पदवि क्रूरवाक्कुगळु अवुगळल्लिरुवदिल्लवु. ज्ञान निधिगळु अवुगळन्नु अवलोकिसि, नादवु सम्मतवागिद्दरॆ अकरिसबहुदु.
+यणानुसन्ध सधरं वेद नेतरः ऎन्दु नेतरु ऎन्दु हेळिरुव स्थळदल्लि “जल्प वितण्डादि वादगळु” हेळल्पट्टवु, इदे प्रवदतां ऎम्बुदर अर्थवु. इदरिन्द कुवादगळु हेळल्पट्टवु. बाह्य कुदृष्टिगळ वादवु इल्लि निन्दिसल्पट्टवु. अयथार्थवादवु सरियल्लवॆन्दु तिळिदु स्वामि देशिकरवरु, शतदूषणॆ, न्यायसिद्धाञ्जन परमत भङ्ग इत्यादि ग्रन्थगळन्नु रचिसिरुत्तारॆ, असूयॆयिन्द दूषिसलिल्लवु. सर्क मूलक वादिसुत्तारॆ. ई पदवि क्रूरवाक्कुगळु अवुगळल्लिरुवदिल्लवु. ज्ञान निधिगळु अवुगळन्नु अवलोकिसि, नादवु सम्मतवागिद्दरॆ अकरिसबहुदु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

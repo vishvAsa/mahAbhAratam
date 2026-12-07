@@ -30,7 +30,7 @@ VikarNa (DhuryoDhana’s brother) and Saumadhaththi (also called BhuuriSrava, so
 **Translation:** Yourself (dhrONAchArya), bhIshma, karNa, the victorious krupAchArya, dhrONAchArya’s son aSvaththAmA, (my brother) vikarNa and sOmadhaththa’s son (are present).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>

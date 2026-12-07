@@ -36,19 +36,9 @@ perceiving everyone as equal due to their essential nature of consciousness was 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२४-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-25 The sages who are freed from dualism, whose minds are well directed, and who are devoted to the welfare of all beings, become cleansed of all sins and obtain the bliss of the brahman
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** The sages who are free from the pairs of opposites, whose minds are disciplined and who are actively engaged in the service of all beings become cleansed of all impurities and attain the bliss of Brahman.
 </details>
 </details>
 
@@ -93,7 +83,12 @@ perceiving everyone as equal due to their essential nature of consciousness was 
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-The sages are the seers who are intent on the vision of the self In their case dualism is destroyed that is, they are freed from pairs of opposites like cold and heat etc 254 They have their minds well directed that is, their minds are established in the self They are devoted to the welfare of all beings that is, they are intent on things which contribute to the welfare of all beings, as if in their own case Those who are like this have all sins opposed to the attamment of the self destroyed, and obtain the bliss of the brahman 255
+25 The sages who are freed from dualism, whose minds are well directed, and who are devoted to the welfare of all beings, become cleansed of all sins and obtain the bliss of the brahman The sages are the seers who are intent on the vision of the self In their case dualism is destroyed that is, they are freed from pairs of opposites like cold and heat etc 254 They have their minds well directed that is, their minds are established in the self They are devoted to the welfare of all beings that is, they are intent on things which contribute to the welfare of all beings, as if in their own case Those who are like this have all sins opposed to the attamment of the self destroyed, and obtain the bliss of the brahman 255 He (Sri Krsna) now teaches that for those having the charecter mentioned above, the brahman 1 easy of attrinment
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** The sages who are free from the pairs of opposites, whose minds are disciplined and who are actively engaged in the service of all beings become cleansed of all impurities and attain the bliss of Brahman.
 </details>
 </details>
 
@@ -164,8 +159,6 @@ Those persons who are like this have all their impurities, which are incompatibl
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Sri Krsna) now teaches that for those having the charecter mentioned above, the brahman 1 easy of attrinment
 
 **Notes:**  
 256 Those who do not agree that there 18 a recapitulation here of the teachings of V 20-25 adopt the reading, viditätmanim' for ujitätmanām (TC). Sri Sankara adopts it  

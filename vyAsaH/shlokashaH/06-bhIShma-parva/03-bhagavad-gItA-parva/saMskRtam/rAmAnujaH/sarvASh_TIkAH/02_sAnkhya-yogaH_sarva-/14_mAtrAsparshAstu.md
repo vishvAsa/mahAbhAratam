@@ -27,21 +27,11 @@ O Arjuna, the contact with objects of the senses give rise to cold, heat, happin
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆय अर्थवु :- इमम‌ं - ई अभिप्रायवन्नॆ ऎंदरॆ प्रार ब्ध कानुगुणवागि प्राप्तवागुवदन्नु सहिसतक्कद्दॆंबुदन्नु, अनंतरमेवाह - ऒडनॆये ऎंदरॆ ई मुंदिन श्लोकद मूलकवे, आह - तिळिसुत्तारॆ.
+भाष्यावतारिकॆय अर्थवु:- इमम‌ं - ई अभिप्रायवन्नॆ ऎन्दरॆ प्रार ब्ध कानुगुणवागि प्राप्तवागुवदन्नु सहिसतक्कद्दॆम्बुदन्नु, अनन्तरमेवाह - ऒडनॆये ऎन्दरॆ ई मुन्दिन श्लोकद मूलकवे, आह - तिळिसुत्तारॆ.
 
-मूलक्कॆ अर्थवु :- हे कौंतेय - ओ कुंतीपुत्रने, ओ भारत - ओ भरत कुलोत्पन्ननाद अर्जुनने, इदरिंद धीर क्षत्रिय कुलोतनॆंब भाववू अदरिंद विपदिधैय्यं ऎंदु हेळिरुव हागॆ विपत्तुंटाद कालदल्लि सहिसिकॊळ्ळुव धैय्य उंटॆंब भाववु ; मात्र स्पस्तु - मात्रा - पंचतन्मात्रॆगळ कार् रूपवाद शब्द स्पर्श रूप रस गंधगळू, अवुगळिगॆ आश्रयगळाद विषयगळू, इवुगळिगॆ, स्पास्तु - इंद्रियगळॊंदिगॆ संबंधगळादरो, शीतोष्णगळ मूलक सुखदुःखगळन्नु कॊडुवंथावुगळु, आगामापायिनः - बरतक्कवु, होगतक्कवु, आदुदरिंदले, अनित्यवादवुगळु, इल्लि नित्याः ऎंदू पदच्छेदवागुत्तदॆ. आग प्रवाहतः नित्याः ऎंदू अर्थ माडबेकागुत्तदॆ, एकॆंदरॆ आ अनुभवगळु अनित्य नादुदरिंद सदा संबंधवुळ्ळवुगळु ऎंदर्थमाडि, अवुगळु सहिसतक्कवु ऎंदू भाविसबहुदु, ई अर्थगळु मंदवु ऎंदु श्री देशिकरभिप्रायवु. मुक्तरल्लि इवुगळिल्लवादुदरिंद प्रवाहतः नित्यवॆंदू हेळुवदू कूड असाध्यवु. आदुद रिंद अनित्या ऎंब पदच्छेदवे श्री भाष्यकाररिगॆ अभिमतवू मत्तु युक्तवू, आवुगळन्नु, शीतोष्ण सुखदुःखगळन्नु, तितिक्ष - सहिसिकॊळ्ळतक्कद्दु. ई शीतोष्ण सुखगळु प्रारब्ध कफलगळु, जन्मकालदल्ले इवुगळु एर्पट्टवु. अवुगळन्नु सहिसिकॊळ्ळतक्कद्दु ऎंदु पदेशिसिदरु, एकॆंदरॆ अवु तप्पिद्दल्लवु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-11 Contacts with the material objects of the senses, O Arjuna (Kaun- teya), are the producers of cold and heat, and pleasure and pain (therefrom) They are transient, subject to coming and going Endure them patiently, O Arjuna (Bharata)'
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** son of Kunthi, the contact and their objects , gives rise to feelings of heat and cold pleasure and pain etc. They are transitory and endure them Arjuna.
+मूलक्कॆ अर्थवु:- हे कौन्तेय - ओ कुन्तीपुत्रने, ओ भारत - ओ भरत कुलोत्पन्ननाद अर्जुनने, इदरिन्द धीर क्षत्रिय कुलोतनॆम्ब भाववू अदरिन्द विपदिधैय्यं ऎन्दु हेळिरुव हागॆ विपत्तुण्टाद कालदल्लि सहिसिकॊळ्ळुव धैय्य उण्टॆम्ब भाववु; मात्र स्पस्तु - मात्रा - पञ्चतन्मात्रॆगळ कार् रूपवाद शब्द स्पर्श रूप रस गन्धगळू, अवुगळिगॆ आश्रयगळाद विषयगळू, इवुगळिगॆ, स्पास्तु - इन्द्रियगळॊन्दिगॆ सम्बन्धगळादरो, शीतोष्णगळ मूलक सुखदुःखगळन्नु कॊडुवन्थावुगळु, आगामापायिनः - बरतक्कवु, होगतक्कवु, आदुदरिन्दले, अनित्यवादवुगळु, इल्लि नित्याः ऎन्दू पदच्छेदवागुत्तदॆ. आग प्रवाहतः नित्याः ऎन्दू अर्थ माडबेकागुत्तदॆ, एकॆन्दरॆ आ अनुभवगळु अनित्य नादुदरिन्द सदा सम्बन्धवुळ्ळवुगळु ऎन्दर्थमाडि, अवुगळु सहिसतक्कवु ऎन्दू भाविसबहुदु, ई अर्थगळु मन्दवु ऎन्दु श्री देशिकरभिप्रायवु. मुक्तरल्लि इवुगळिल्लवादुदरिन्द प्रवाहतः नित्यवॆन्दू हेळुवदू कूड असाध्यवु. आदुद रिन्द अनित्या ऎम्ब पदच्छेदवे श्री भाष्यकाररिगॆ अभिमतवू मत्तु युक्तवू, आवुगळन्नु, शीतोष्ण सुखदुःखगळन्नु, तितिक्ष - सहिसिकॊळ्ळतक्कद्दु. ई शीतोष्ण सुखगळु प्रारब्ध कफलगळु, जन्मकालदल्ले इवुगळु एर्पट्टवु. अवुगळन्नु सहिसिकॊळ्ळतक्कद्दु ऎन्दु पदेशिसिदरु, एकॆन्दरॆ अवु तप्पिद्दल्लवु.
 </details>
 </details>
 
@@ -73,14 +63,14 @@ between is called तन्मात्रा). The शब्दतन्मा�
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- शब्द स्वर रूप रस गंधगळू, साश्रया8 अवुगळिगॆ आश्रयगळाद विषयगळू, तन्माताकार त्यार् - तन्मात्रॆगळ कारभूतवादवु गळादुदरिंद, मात्रा इत्युच्य-मात्राः ऎंबदागि हेळल्पडुत्तवॆ.
+भाष्यार्थवु:- शब्द स्वर रूप रस गन्धगळू, साश्रयाः अवुगळिगॆ आश्रयगळाद विषयगळू, तन्मात्राकार्यत्वान् - तन्मात्रॆगळ कारभूतवादवु गळादुदरिन्द, मात्रा इत्युच्य-मात्राः ऎम्बदागि हेळल्पडुत्तवॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The meaning of this is explained by the Lord in the next sloka : Sound, touch, form, taste and smell are known as 'maathraas' and they are the effects of subtle elements known as 'tanmaathraas'.
+**Gita Meaning:** son of Kunthi, the contact and their objects , gives rise to feelings of heat and cold pleasure and pain etc. They are transitory and endure them Arjuna.
 </details>
 </details>
 
@@ -116,21 +106,14 @@ The contact with these through the ear and other senses gives rise to feelings o
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-तेषां अवुगळिगॆ, क्षेत्रादि ४ - देहेंद्रियगळॊंदिगॆ, स्प8 - संबंधगळु, शीतो प्लादि - शीत, उष्ण, मृदुवागिरुविकॆ, कठिणवागिरुविकॆ, इवे मॊदलाद सुख दुःखगळन्नु कॊडुवंथावुगळागुत्तवॆ. शीतोष्ण शब्दवु, प्रदर नारः – इतर अनुभवगळन्नु सूचिसुव अर्थवुळ्ळदुदु. शीतोष्णादिगळु युद्ध प्रकरणदल्लिल्ल वादुदरिंद, शस्त्र पातादिगळु अल्लि मुख्यवागिरुवदरिंद अवुगळिगू कूड प्रदर्श नार्थवॆंब भाववु. ऎल्ला वर्णाश्रमादि काचरणॆगळल्लू उंटागुववुगळन्नु
-
-सामान्यन तिळिसुवदक्कागि हागॆ प्रयोगवु, अथवा बिसिलु मळॆ मूलक शीतो ज्ञगळुंटाग बहुदु. र्त - अवुगळन्नु ऎंदरॆ सुख दुःखादिगळन्नु, धैर दिंद, यावदित्यादि - युद्धवे मॊदलाद शास्त्रानुगुणवाद करवु मुगि युववरॆगू, तितिक्ष - सहिसिकॊळ्ळतक्कद्दु, तेच - अवुगळादरो, आगमा पायित्वात् -“सुखस्यानंतरं दुःखं दुःखस्यानंतरं सुखं” (मोक्ष, १७३. १९) ऎंदु हेळिरुव हागॆ बंदु होगुववुगळादुदरिंद, धैरवतां - धैश्य वुळ्ळवरिंद, कुं योग्या - सहिसतक्कवुगळागिवॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-As sound, touch, form taste and smell, along with their substrata are the products of tanmatras (or subtle elements), they are called (here) mātrās 39 Contact with these through the ear and other senses gives rise to (the feelings of) pleasure and pain in the form of (the sen- sations of) heat, cold, softness, hardness etc The expression, cold and heat', is illustrative (and intended to signify also other sensations like those felt when struck by weapons) Endure these with fortitude till the completion of war and such other works prescribed in the sastras
+तेषां अवुगळिगॆ, क्षेत्रादि ४ - देहेन्द्रियगळॊन्दिगॆ, स्पः - सम्बन्धगळु, शीतो प्लादि - शीत, उष्ण, मृदुवागिरुविकॆ, कठिणवागिरुविकॆ, इवे मॊदलाद सुख दुःखगळन्नु कॊडुवन्थावुगळागुत्तवॆ. शीतोष्ण शब्दवु, प्रदर्शनार्थः – इतर अनुभवगळन्नु सूचिसुव अर्थवुळ्ळदुदु. शीतोष्णादिगळु युद्ध प्रकरणदल्लिल्ल वादुदरिन्द, शस्त्र पातादिगळु अल्लि मुख्यवागिरुवदरिन्द अवुगळिगू कूड प्रदर्श नार्थवॆम्ब भाववु. ऎल्ला वर्णाश्रमादि काचरणॆगळल्लू उण्टागुववुगळन्नु सामान्यन तिळिसुवदक्कागि हागॆ प्रयोगवु, अथवा बिसिलु मळॆ मूलक शीतो ज्ञगळुण्टाग बहुदु. र्त - अवुगळन्नु ऎन्दरॆ सुख दुःखादिगळन्नु, धैर दिन्द, यावदित्यादि - युद्धवे मॊदलाद शास्त्रानुगुणवाद करवु मुगि युववरॆगू, तितिक्ष - सहिसिकॊळ्ळतक्कद्दु, तेच - अवुगळादरो, आगमापायित्वाद् -“सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखं” (मोक्ष, १७३. १९) ऎन्दु हेळिरुव हागॆ बन्दु होगुववुगळादुदरिन्द, धैरवतां - धैश्य वुळ्ळवरिन्द, कुं योग्या - सहिसतक्कवुगळागिवॆ. आदुदरिन्द, अनित्यवाद वुगळाद, ते - अवुगळु, ऎन्दरॆ इन्तह सुखदुःखानुभवगळु, बन्न हेळु भूत करनाशे सति - संसार बन्धक्कॆ कारणवाद करवु नाशवागलागि, आगमापायित्वेनापि - बन्दु होगुवन्थावुगळादाग, निवने - निवृत्तिसिहोगु इवॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The contacts with these through ear and other sense objects produce feelings of pleasure and pain, heat and cold, and softness/ hardness.
+The meaning of this is explained by the Lord in the next sloka : Sound, touch, form, taste and smell are known as 'maathraas' and they are the effects of subtle elements known as 'tanmaathraas'.
 </details>
 </details>
 
@@ -163,9 +146,19 @@ Just as in तपस्, याग etc. the effects of winds, heat, hunger, thir
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदुदरिंद, अनित्यवाद वुगळाद, ते - अवुगळु, ऎंदरॆ इंतह सुखदुःखानुभवगळु, बन्न हेळु भूत करनाशे सति - संसार बंधक्कॆ कारणवाद करवु नाशवागलागि, आगमा पायिनासि - बंदु होगुवंथावुगळादाग, निवने - निवृत्तिसिहोगु इवॆ. इल्लि धैरेण धैरवतां ऎंब पदगळल्लि तोरुव अर्थवु श्लोकदल्लिल्ल वल्ला ऎंदरॆ हिंदिन श्लोकगळल्लि हेळिद “रं”, “रस्वत नमुह्यति” इत्यादि प्रयोगगळन्नू मुंदिन श्लोकदल्लिरुव धीरशब्दवन्नू मनस्सिनल्लिट्टु हेळिदभिप्रा यवागिरुत्तदॆ. कौन्सॆय, भारत ऎंब संबोधनॆगळल्लू धीरनाद क्षत्रिय कुलद वनॆंब अभिप्रायवु सूचितवु. दुःखवन्नेनो सहिसिको ऎंदु हेळतक्कद्दु न्यायवु. सुखवन्नू सहिसिको ऎंदु केळिदुदरभिप्रायवेनॆंदरॆ, अदन्नू उपेक्षॆभावदिंद नोडतक्कद्दॆंब तात्परवु.
+इल्लि धैरेण धैरवतां ऎम्ब पदगळल्लि तोरुव अर्थवु श्लोकदल्लिल्ल वल्ला ऎन्दरॆ हिन्दिन श्लोकगळल्लि हेळिद “रं”, “रस्वत नमुह्यति” इत्यादि प्रयोगगळन्नू मुन्दिन श्लोकदल्लिरुव धीरशब्दवन्नू मनस्सिनल्लिट्टु हेळिदभिप्रा यवागिरुत्तदॆ. कौन्सॆय, भारत ऎम्ब सम्बोधनॆगळल्लू धीरनाद क्षत्रिय कुलद वनॆम्ब अभिप्रायवु सूचितवु. दुःखवन्नेनो सहिसिको ऎन्दु हेळतक्कद्दु न्यायवु. सुखवन्नू सहिसिको ऎन्दु केळिदुदरभिप्रायवेनॆन्दरॆ, अदन्नू उपेक्षॆभावदिन्द नोडतक्कद्दॆम्ब तात्परवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+11 Contacts with the material objects of the senses, O Arjuna (Kaun- teya), are the producers of cold and heat, and pleasure and pain (therefrom) They are transient, subject to coming and going Endure them patiently, O Arjuna (Bharata)' As sound, touch, form taste and smell, along with their substrata are the products of tanmatras (or subtle elements), they are called (here) mātrās 39 Contact with these through the ear and other senses gives rise to (the feelings of) pleasure and pain in the form of (the sen- sations of) heat, cold, softness, hardness etc The expression, cold and heat', is illustrative (and intended to signify also other sensations like those felt when struck by weapons) Endure these with fortitude till the completion of war and such other works prescribed in the sastras And as these are characterised by 'coming and going', they are fit to be borne patiently by the brave They are also 'transient 40 when the karma which is the cause of bondage is destroyed, they cease to be characterised even by coming and gomg (Sri Krsna) now explains for what purpose the forbearance of these 18 necessary
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The contacts with these through ear and other sense objects produce feelings of pleasure and pain, heat and cold, and softness/ hardness.
 </details>
 </details>
 
@@ -198,20 +191,16 @@ The brave must endure them patiently, as they 'come and go'. They are transient.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ई अभिप्रायवन्नु आत्मनित्यत्व वन्नु सपादिसुव प्रकरणवादमेलॆ हेळतक्क विषयवादरू, मध्यदल्लि ऒडनॆ हेळि रुवदु इदर प्रामुख्यतॆयन्नु मनस्सिनल्लिट्टु हेळिदुदॆंदु भाविसतक्कद्दु. आदुद रिंदले अवतारिकॆयल्लि अनंतरमेवाह ऎंब प्रयोगवु. मात्रा शब्दक्कॆ अभिर्मायंते ऎंब प्रवृत्तियिंद होत्रादि इंद्रियगळॆंदु अर्थ माडिरु त्तारॆ. इदु सरियल्लवॆंदु हेळुवदक्कागि “शब्द स्पर्शरूप” इत्यादि व्याख्यानवू तन्मात्रॆगळू कूड मात्रा शब्ददल्ले सेरिदवॆंदु भाविसतक्कद्दु. शास्त्रीयगळाद यज्ञयागादि करगळु समाप्तियागुववरॆगू अदरिंदुंटागुव क्षेशगळन्नॆल्ला सहिसिकॊंडिरुवदु हेगॆ आवश्यकवो, हागॆये क्षत्रियनिगू कूड दुष्ट राजरु शिक्षिसुवदक्कागि युद्धवू कूड शास्त्र विहित करवादुदरिंद अदरिंदुंटागुव शस्त्र पात शत्रुवधॆ मॊदलाद क्षेशगळन्नु सहिसिकॊळ्ळतक्कद्दॆंब भाववु. इंतह केशगळुंटागुत्तवॆ ऎंब शोकवु निरर्थकवादुदरिंद सहिसिकॊळ्ळुवदे युक्त वॆंब तात्पर्यवु.
+ई अभिप्रायवन्नु आत्मनित्यत्व वन्नु सपादिसुव प्रकरणवादमेलॆ हेळतक्क विषयवादरू, मध्यदल्लि ऒडनॆ हेळि रुवदु इदर प्रामुख्यतॆयन्नु मनस्सिनल्लिट्टु हेळिदुदॆन्दु भाविसतक्कद्दु. आदुद रिन्दले अवतारिकॆयल्लि अनन्तरमेवाह ऎम्ब प्रयोगवु. मात्रा शब्दक्कॆ अभिर्मायन्ते ऎम्ब प्रवृत्तियिन्द होत्रादि इन्द्रियगळॆन्दु अर्थ माडिरु त्तारॆ. इदु सरियल्लवॆन्दु हेळुवदक्कागि “शब्दस्पर्शरूप” इत्यादि व्याख्यानवू तन्मात्रॆगळू कूड मात्रा शब्ददल्ले सेरिदवॆन्दु भाविसतक्कद्दु. शास्त्रीयगळाद यज्ञयागादि करगळु समाप्तियागुववरॆगू अदरिन्दुण्टागुव क्षेशगळन्नॆल्ला सहिसिकॊण्डिरुवदु हेगॆ आवश्यकवो, हागॆये क्षत्रियनिगू कूड दुष्ट राजरु शिक्षिसुवदक्कागि युद्धवू कूड शास्त्र विहित करवादुदरिन्द अदरिन्दुण्टागुव शस्त्र पात शत्रुवधॆ मॊदलाद क्षेशगळन्नु सहिसिकॊळ्ळतक्कद्दॆम्ब भाववु. इन्तह केशगळुण्टागुत्तवॆ ऎम्ब शोकवु निरर्थकवादुदरिन्द सहिसिकॊळ्ळुवदे युक्त वॆम्ब तात्पर्यवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-And as these are characterised by 'coming and going', they are fit to be borne patiently by the brave They are also 'transient 40 when the karma which is the cause of bondage is destroyed, they cease to be characterised even by coming and gomg
-
-(Sri Krsna) now explains for what purpose the forbearance of these 18 necessary
-
 **Notes:**  
 40 The description as transient (antyah) is intended to allay the doubt that there may be a never ending stream of coming and going'  
-41 The tinge of irony behind the address as' () best of men' (purusarsabha) 18 here brought out Verse 16]
+41 The tinge of irony behind the address as' () best of men' (purusarsabha) 18 here brought out
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

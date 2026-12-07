@@ -13,12 +13,10 @@ title = "04 तत्क्षेत्रं यच्च"
 ॥13.4॥ शृण्वत एवार्जुनस्य "पुनः शृणु" इत्य् अवधानार्थम् उच्यते -- **तत् क्षेत्रम्** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अर्थवु :- हिंदॆ ई क्षेत्र क्षेत्रज्ञर स्वरूप स्वभाव वैलक्षण्य विषयवादुदे ज्ञानवॆंदु प्रशंशिसिहेळिदुदरिंद आ अचित्तु चित्तु ऎंदरॆ क्षेत्र क्षेत्रज्ञरुगळ विषय दल्लि एनन्नु तिळियुवदु आवश्यकवॆंबुदन्नु सङ्गहवागि तिळिसुत्तेनॆ सावधानदि॰द केळु ऎ॰द, हेळुत्तारॆ- तत् क्षेत्रं क्षेत्रवु, याव क्षेत्रवॆंदरॆ, हिंदिन श्लोक दल्लि क्षेत्र क्षेत्रज्ञयोर्ज्ञानवे ज्ञानवॆंदु श्लाघिसिदनो, आक्षेत्रवु, जीवात परमात्मरिगॆ आयतनं मह” ऎंदु श्रुति प्रसिद्धवाद क्षेत्रवु, यज्ञ-ऎंतह द्रव्यवो, इदरिंद जडत्ववू आकारणदिंद परावू हेळल्पट्टवु. याक ऎंतह स्वभाववुळ्ळदॆ,यद्दिकारि ऎंतह एकारास्पदवादुदॆ इदरिंद प्रकृति रूपवाद देहवु सततविक्रियवु ऎंब भाववु सूचिसल्पट्टितु. हीगॆ सतत विक्र यवादरू प्रवाहतः नित्यवादुदु, यतश्च - याव कारणदिंद ऎंदरॆ याव उद्देशदिंद, याव प्रयोजनक्कागि, इदरिंद क्षेत्रज्ञन करसानुभवक्कागि भोग्यवस्तुवॆंबुदु सूचितवु, यत्. हिंदॆ ऒंदु यज्ञ ऎंब शब्दविरुवद रिंद अल्लि माडिद अर्थवाद द्रव्यवॆंबरवल्लदॆ बेरॆयागियान स्वरूपवुळ्ळ दो तत्र - अदन्नू, ऎंबर्थव, मत्तु सच : क्षेत्रदॊंदिगॆ सेरिरुव अवनादरो
-
-तत्रम्, यज्ञ - यद्धव्य, यावृक्ष - षा मात्र
-- भूतं, यद्विकारि - चास्य निकारा, यतज्ञ - यतो हेतोरिद मुन्न, य प्रयोजनायोत्पन्न मित्यर्थ8, यत् - य रूपं चदम्, सच यः सच क्षेत्रज्ञः यरूप, यक्ष भावश्च येका प्रभाव, तत्त्व, सवासेन-सण्ण हण, मत्त: हृ: ३ ऎंदरॆ क्षेत्रज्ञनादरो बद्ध जीवनादरो ऎंबर्थवु, यः - ऎंतह स्वरूप वुळ्ळवनो, यत्न भावर - बद्ध दॆसॆ ऎंब दुरवस्थॆ इल्लदिद्दरॆ ऎंतह महिम युळ्ळवनो, इदु हिंदॆ हेळल्पट्टिद्दरू, इन्नू विशदवागि तिळिसतक्क विषयविरु वदरिंद, ऎंतह महिमॆयुळ्ळवनो, तत् - अदन्नॆल्ला समासेन - सह वागि, मे - नन्निंद, शृण - केळु : केळुत्ता इरुवनन्नु केळु ऎंदु हेळुवदु, सावधानदिंद केळु ऎंबभिप्रायदिंद ऎंदु तिळियतक्कद्दु, भ्रमॆ, शट्टागळिल्लदॆ हागॆ, उपदेशकनाद नन्नंतह लोकगुरु सिक्कुवदु अत्यंत दुर्लभवादुदरिंद शृणु चन्नागि सावधानदिंद केळु ; अथवा क्षेत्र क्षेत्रज्ञर वैलक्षण ज्ञानवे ज्ञानवॆंदु हिंदॆ हेळिदुदरिंद, इदु अवश्यकवागि तिळियतक्क विषयवादुव रिंदलू शृणु - सावधानदिंद केळु; अथवा युद्ध माडुवदिल्लवॆंदु गा परित्यागमाडिदवनादुदरिंद क्षेत्रक्षेत्रज्ञरल्लिरुव तत्वगळ यथार्थज्ञानव चन्नागि मनस्सिगॆ हिडिदरॆ नीने सम्मतिसि शोकवन्नु नीगि युद्ध माडुवॆ; आदुद रिंद शृणु - सावधानदिंद केळु ; इवुगळ विषयदल्लि नीनु तुंबा तिळियतक्कॆ द्दु॰टु आदरॆ युद्धारंभवागिरुवाग विस्तरिसि तिळिसलु अवकाशविल्लवादुद रिंद, समासेन मे शृणु - सज्जिहवागि हेळुवॆनु केळु.
+अर्थवु:- हिन्दॆ ई क्षेत्र क्षेत्रज्ञर स्वरूप स्वभाव वैलक्षण्य विषयवादुदे ज्ञानवॆन्दु प्रशंशिसिहेळिदुदरिन्द आ अचित्तु चित्तु ऎन्दरॆ क्षेत्र क्षेत्रज्ञरुगळ विषय दल्लि एनन्नु तिळियुवदु आवश्यकवॆम्बुदन्नु सङ्गहवागि तिळिसुत्तेनॆ सावधानदिन्द केळु ऎन्द, हेळुत्तारॆ- तत् क्षेत्रं क्षेत्रवु, याव क्षेत्रवॆन्दरॆ, हिन्दिन श्लोक दल्लि क्षेत्र क्षेत्रज्ञयोर्ज्ञानवे ज्ञानवॆन्दु श्लाघिसिदनो, आक्षेत्रवु, जीवात परमात्मरिगॆ आयतनं मह” ऎन्दु श्रुति प्रसिद्धवाद क्षेत्रवु, यज्ञ-ऎन्तह द्रव्यवो, इदरिन्द जडत्ववू आकारणदिन्द परावू हेळल्पट्टवु. याक ऎन्तह स्वभाववुळ्ळदॆ,यद्दिकारि ऎन्तह एकारास्पदवादुदॆ इदरिन्द प्रकृति रूपवाद देहवु सततविक्रियवु ऎम्ब भाववु सूचिसल्पट्टितु. हीगॆ सतत विक्र यवादरू प्रवाहतः नित्यवादुदु, यतश्च - याव कारणदिन्द ऎन्दरॆ याव उद्देशदिन्द, याव प्रयोजनक्कागि, इदरिन्द क्षेत्रज्ञन करसानुभवक्कागि भोग्यवस्तुवॆम्बुदु सूचितवु, यत्. हिन्दॆ ऒन्दु यज्ञ ऎम्ब शब्दविरुवद रिन्द अल्लि माडिद अर्थवाद द्रव्यवॆम्बरवल्लदॆ बेरॆयागियान स्वरूपवुळ्ळ दो तत्र - अदन्नू, ऎम्बर्थव, मत्तु सच: क्षेत्रदॊन्दिगॆ सेरिरुव अवनादरो तत्रम्, यज्ञ - यद्धव्य, यावृक्ष - षा मात्र
+- भूतं, यद्विकारि - चास्य निकारा, यतज्ञ - यतो हेतोरिद मुन्न, य प्रयोजनायोत्पन्न मित्यर्थः, यत् - य रूपं चदम्, सच यः सच क्षेत्रज्ञः यरूप, यक्ष भावश्च येका प्रभाव, तत्त्व, सवासेन-सण्ण हण, मत्त: हृ: ३ ऎन्दरॆ क्षेत्रज्ञनादरो बद्ध जीवनादरो ऎम्बर्थवु, यः - ऎन्तह स्वरूप वुळ्ळवनो, यत्न भावर - बद्ध दॆसॆ ऎम्ब दुरवस्थॆ इल्लदिद्दरॆ ऎन्तह महिम युळ्ळवनो, इदु हिन्दॆ हेळल्पट्टिद्दरू, इन्नू विशदवागि तिळिसतक्क विषयविरु वदरिन्द, ऎन्तह महिमॆयुळ्ळवनो, तत् - अदन्नॆल्ला समासेन - सह वागि, मे - नन्निन्द, शृण - केळु: केळुत्ता इरुवनन्नु केळु ऎन्दु हेळुवदु, सावधानदिन्द केळु ऎम्बभिप्रायदिन्द ऎन्दु तिळियतक्कद्दु, भ्रमॆ, शट्टागळिल्लदॆ हागॆ, उपदेशकनाद नन्नन्तह लोकगुरु सिक्कुवदु अत्यन्त दुर्लभवादुदरिन्द शृणु चन्नागि सावधानदिन्द केळु; अथवा क्षेत्र क्षेत्रज्ञर वैलक्षण ज्ञानवे ज्ञानवॆन्दु हिन्दॆ हेळिदुदरिन्द, इदु अवश्यकवागि तिळियतक्क विषयवादुव रिन्दलू शृणु - सावधानदिन्द केळु; अथवा युद्ध माडुवदिल्लवॆन्दु गा परित्यागमाडिदवनादुदरिन्द क्षेत्रक्षेत्रज्ञरल्लिरुव तत्वगळ यथार्थज्ञानव चन्नागि मनस्सिगॆ हिडिदरॆ नीने सम्मतिसि शोकवन्नु नीगि युद्ध माडुवॆ; आदुद रिन्द शृणु - सावधानदिन्द केळु; इवुगळ विषयदल्लि नीनु तुम्बा तिळियतक्कॆ द्दुण्टु आदरॆ युद्धारम्भवागिरुवाग विस्तरिसि तिळिसलु अवकाशविल्लवादुद रिन्द, तत्समासेन मे श्रृणु - सज्जिहवागि हेळुवॆनु केळु.
 </details>
 </details>
 
@@ -38,24 +36,14 @@ What the 'Field is' namely, what its substance is;
 इत्य् अपुनर्-उक्तिर् इत्य् अभिप्रायेणाह -- **यद्-द्रव्यम्** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु- तत् क्षेत्रं आ क्षेत्रवु, यावुदॆंदरॆ नानु याव क्षेत्र क्षेत्रज्ञद ज्ञानवे ज्ञानवु ऎंदु प्रशंसिसि हिंदॆ हेळिदॆनो आ क्षेत्रवु, निनगॆ ईग शरीरवागि संबंधिसिकॊंडिरुवदागि निनगॆ बंधकवागिरुव क्षेत्रवु, यच्च - ऎंदरॆ यल्ल व्यं-ऎंतह द्रव्यवो, यादृ-ऎंदरॆ,येषामाश्रय भूतं यावुगळिंद आश्रयवादुदो, याव इंद्रियादिगळिगॆ आश्रयवागिदॆयो ऎंब प्रायवन्नु ई भाष्यवु सूचिसुत्तदॆ ; यद्वि कारि ऎंदरॆ, येचास्यविकार यावुवु इदक्कॆ विकारगळू, यतक्क - ऎंदरॆ यतो हेतोरिद मुत्त ३० - याव कारणदिंद ई क्षेत्रवु उत्पन्नवायितो, इदरिंद पूरैकानु सारवागि तप्पलानु भवक्कागि उंटादुदॆंबुदु सूचितवु, इदर प्राय वन्नु सूचिसुत्तारॆ.
+भाष्यार्थवु- तत् क्षेत्रं आ क्षेत्रवु, यावुदॆन्दरॆ नानु याव क्षेत्र क्षेत्रज्ञद ज्ञानवे ज्ञानवु ऎन्दु प्रशंसिसि हिन्दॆ हेळिदॆनो आ क्षेत्रवु, निनगॆ ईग शरीरवागि सम्बन्धिसिकॊण्डिरुवदागि निनगॆ बन्धकवागिरुव क्षेत्रवु, यच्च - ऎन्दरॆ यल्ल व्यं-ऎन्तह द्रव्यवो, यादृ-ऎन्दरॆ,येषामाश्रय भूतं यावुगळिन्द आश्रयवादुदो, याव इन्द्रियादिगळिगॆ आश्रयवागिदॆयो ऎम्ब प्रायवन्नु ई भाष्यवु सूचिसुत्तदॆ; यद्वि कारि ऎन्दरॆ, येचास्यविकार यावुवु इदक्कॆ विकारगळू, यतक्क - ऎन्दरॆ यतो हेतोरिद मुत्त ३० - याव कारणदिन्द ई क्षेत्रवु उत्पन्नवायितो, इदरिन्द पूरैकानु सारवागि तप्पलानु भवक्कागि उण्टादुदॆम्बुदु सूचितवु, इदर प्राय वन्नु सूचिसुत्तारॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-3 What this setra 18, what it is like, what modifications it 18
-
-liable to, from what cause and (of) what (nature) it 18 hear this briefly from Me
-
-(1e, for what purpose) (it has sprung up) who he (the self) 18, and of what powers-
-
-What this kşetra 18, that 18, of what substance, what it is like, that is, of what it is the substratum, what modifications it 18 liable to, that is, what its modifications are; from what cause (it has sprung up), the meaning being for what purpose it has been produced, 43 and what that 18, of what nature it is. who he 18, that is, who the ketraja is, of what nature he is, of what powers, that is, what his powers are all this, briefly, that is, in a concise form, hear from Me
-
-fafadgan mici uzaifafafad qua, i
-
-awgaudsia ¿gufafafafart: 11 × 11
+3 What this setra 18, what it is like, what modifications it 18 liable to, from what cause and (of) what (nature) it 18 hear this briefly from Me (1e, for what purpose) (it has sprung up) who he (the self) 18, and of what powers-What this kşetra 18, that 18, of what substance, what it is like, that is, of what it is the substratum, what modifications it 18 liable to, that is, what its modifications are; from what cause (it has sprung up), the meaning being for what purpose it has been produced, 43 and what that 18, of what nature it is. who he 18, that is, who the ketraja is, of what nature he is, of what powers, that is, what his powers are all this, briefly, that is, in a concise form, hear from Me fafadgan mici uzaifafafad qua, i awgaudsia ¿gufafafafart: 11 × 11 1 Which has been declared (lt sung) variously by the sages, by the Vedas, varied (in modes of teaching) and differentiating (among the things taught), and likewise (dealt with) in the reasoned and conclusive words wchuh constitute the Brahma-sutras It is this truth about the Apetra and the Asetrajia that has been declared (ht sung) variously, that is, in manifold ways by Pari- sara and other sages For instance "I, you and so also others, O King, are borne (as by a flood) by material elements(taking the form of bodies) Fallen into the flowing stream of the gunas, even the collection of material elements (e, the body) moves (and acts in various ways) These qunes, the saltia and others, O ruler of the earth, are under the influence harma Karma is accumulated by nescience (which mistakes what is not the self for the self), and this (harma) is in all creatures without exception The self is pure, indestructible, immutably calm, devoid of the gunas and is lugher than the pakiti" (VP II 13 69-71) 644 Similarly "Because the body which is characterised by the head, the hands, and such other organs, is distinct from the purusa (or the individual self), which of these, O King, am I to designate by this name of 'I'" (Ibnd 11 13 89) And also "Are you this head, or (are you) indeed the chest, or similarly your stomach?
 </details>
 </details>
 
@@ -71,13 +59,6 @@ what it is 'like', namely, what things depend on it;
 <details><summary>वेङ्कटनाथः</summary>
 
 वक्ष्यमाणेन्द्रियाद्याश्रयत्वानुसारेण यादृक्-शब्दार्थम् आह -- **येषाम् आश्रय-भूतम्** इति।
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-1 Which has been declared (lt sung) variously by the sages, by the Vedas, varied (in modes of teaching) and differentiating (among the things taught), and likewise (dealt with) in the reasoned and conclusive words wchuh constitute the Brahma-sutras
-
-It is this truth about the Apetra and the Asetrajia that has been declared (ht sung) variously, that is, in manifold ways by Pari- sara and other sages For instance "I, you and so also others, O King, are borne (as by a flood) by material elements(taking the form of bodies) Fallen into the flowing stream of the gunas, even the collection of material elements (e, the body) moves (and acts in various ways) These qunes, the saltia and others, O ruler of the earth, are under the influence harma Karma is accumulated by nescience (which mistakes what is not the self for the self), and this (harma) is in all creatures without exception The self is pure, indestructible, immutably calm, devoid of the gunas and is lugher than the pakiti" (VP II 13 69-71) 644
 </details>
 </details>
 
@@ -95,6 +76,11 @@ what its 'modifications' are, namely, what its transformations are;
 ये विकारा अस्य कार्यतया सन्ति;  
 तद् **यद्विकारि**;  
 तत्र यच्-छब्द-निर्दिष्टे तात्पर्यम् इति प्रकाशनाय **ये चास्य विकारा** इत्य् उक्तम्।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Now listen to Me in brief what the Field of activity is and how it is constituted its changes , the purpose it serves and what it is finally who is that Field- knower (self) and what his influences are.
 </details>
 </details>
 
@@ -117,23 +103,11 @@ what the 'purpose' is for which it has been originated;
 प्रयुज्यते च -- "अध्ययनेन वसति" इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
-
-य प्रयोजनायोत्पन्न मित्यर्थ-याव प्रयो जनक्कागि उंटादुदो ऎंब भाववु, यत् - ऎंदरॆ, हिंदिन यत्- शब्ददॊंदिगॆ पुनरावरिदोष निवारणक्कागि, यरूपं चेदन - ऎंब भाष्यवु, इदु याव स्वरूपपुळ्ळदो ऎंदरॆ विविध जड द्रव्यद संघातवो इल्लवे ऒंदे द्रव्यवो, इवॆल्लवन्नू मत्तु, सच यः-ऎंदरॆ, स च क्षेत्रज्ञ : यरूपः ई क्षेत्रदॊंदिगेने इरुवनॆंदु हेळिद अवनादरो ऎंदरॆ क्षेत्रज्ञनादरो, याव स्वरूपपुळ्ळवनो, यत्पभावश्च ऎंदरॆ येचास्य प्रभावा यावुवु आ
-</details>
-
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Similarly "Because the body which is characterised by the head, the hands, and such other organs, is distinct from the purusa (or the individual self), which of these, O King, am I to designate by this name of 'I'" (Ibnd 11 13 89) And also "Are you this head, or (are you) indeed the chest, or similarly your stomach? Or are you indeed the feet and other limbs, or 18 (all) this yours, O King? You remain distinct from the parts of your body, King Become intelligent, O King, and consider, Who am I?" (Ibid, 11 13 102-3)64
+Or are you indeed the feet and other limbs, or 18 (all) this yours, O King?
 
-They declare that the two entities (the individual self and the prakrti), which are thus distinct, have Vasudeva for their Self "The senses, the faculty of attention, the faculty of intellection,
-
-vigour, splendour, strength, courage,-these, as well as the keetra and the ketrajña, they (s e., the sustras) say, have Vasudeva for their Self" (M.B XIII 149 113)
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Now listen to Me in brief what the Field of activity is and how it is constituted its changes , the purpose it serves and what it is finally who is that Field- knower (self) and what his influences are.
+You remain distinct from the parts of your body, King Become intelligent, O King, and consider, Who am I?" (Ibid, 11 13 102-3)64 They declare that the two entities (the individual self and the prakrti), which are thus distinct, have Vasudeva for their Self "The senses, the faculty of attention, the faculty of intellection, vigour, splendour, strength, courage,-these, as well as the keetra and the ketrajña, they (s e., the sustras) say, have Vasudeva for their Self" (M.B XIII 149 113) By the Vedas, varied and differentiating, that is, by the Vedas known as the Rk, Yajus, Saman and Atharvan, varied in their modes (of teaching), the nature of the body and that of the self have been declared so as to differentiate (them from one another) In the follow- ing passage, the nature of the body is thus set out "From that same Self, indeed, the ether of space was produced, from the ether, air, from air, fire, from fire, water, from water, the earth, and from the earth, plants; from plants, food, (and) from food, the purusa This same purupa, indeed, is made up of the essence of food" (Tartt Up II 1 2).
 </details>
 </details>
 
@@ -172,29 +146,16 @@ vigour, splendour, strength, courage,-these, as well as the keetra and the ketra
 तत्-परामर्श-भ्रम-व्युदासायाह -- **स च क्षेत्रज्ञ** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-क्षेत्रज्ञन प्रभावगळो, तत्सत्वं - हीगॆ इवॆल्लवन्नू, ऎंदरॆ ई अचित्ताद बड प्रकृतियेनु, चित्ताद चेतन प्रकृतियेनु इवुगळ स्वरूप स्वभावगळ परस्पर यथार्थ वैलक्षण्यवन्नु, समासेन ऎंदरॆ सण - सहवा, मत्त नन्न मूलकवागि, इदु मूलद मे ऎंबुदर अर्थवु, क्षण - साव धानदिंद केळु, इल्लि यादृक्कॆ ऎंबुदरिंद ई शरीरवु इंद्रियगळिगॆ आश्रयवागि चेतनन करानुगुणवागि आतनन्नु बुभुक्षुवन्नागलि मुमुक्षुवन्ना गलि माडबहुदॆंब तात्सरवु सूचितवु. यतप्प ऎंदरॆ ऎल्लिंद उत्पन्न वायितॆंदर्थमाडिदरॆ, हिंदॆ हेळिद उपादान कारणत्ववे बोधितवागुवदरि॰द अदन्नु व्यावरिसि हेळुवदक्कागि यतो हेतोरिद मुत्पन्नं ऎंब व्याख्यानवु; याव कारणदि॰द इदु उंटायितु ऎंबर्थवु.
+य प्रयोजनायोत्पन्न मित्यर्थ-याव प्रयो जनक्कागि उण्टादुदो ऎम्ब भाववु, यत् - ऎन्दरॆ, हिन्दिन यत्- शब्ददॊन्दिगॆ पुनरावरिदोष निवारणक्कागि, यरूपं चेदन - ऎम्ब भाष्यवु, इदु याव स्वरूपपुळ्ळदो ऎन्दरॆ विविध जड द्रव्यद सङ्घातवो इल्लवे ऒन्दे द्रव्यवो, इवॆल्लवन्नू मत्तु, सच यः-ऎन्दरॆ, स च क्षेत्रज्ञ: यरूपः ई क्षेत्रदॊन्दिगेने इरुवनॆन्दु हेळिद अवनादरो ऎन्दरॆ क्षेत्रज्ञनादरो, याव स्वरूपपुळ्ळवनो, यत्पभावश्च ऎन्दरॆ येचास्य प्रभावा यावुवु आ क्षेत्रज्ञन प्रभावगळो, तत् सर्वं - हीगॆ इवॆल्लवन्नू, ऎन्दरॆ ई अचित्ताद बड प्रकृतियेनु, चित्ताद चेतन प्रकृतियेनु इवुगळ स्वरूप स्वभावगळ परस्पर यथार्थ वैलक्षण्यवन्नु, समासेन ऎन्दरॆ सण - सहवा, मत्त नन्न मूलकवागि, इदु मूलद मे ऎम्बुदर अर्थवु, क्षण - साव धानदिन्द केळु, इल्लि यादृक्कॆ ऎम्बुदरिन्द ई शरीरवु इन्द्रियगळिगॆ आश्रयवागि चेतनन करानुगुणवागि आतनन्नु बुभुक्षुवन्नागलि मुमुक्षुवन्ना गलि माडबहुदॆम्ब तात्सरवु सूचितवु. यतप्प ऎन्दरॆ ऎल्लिन्द उत्पन्न वायितॆन्दर्थमाडिदरॆ, हिन्दॆ हेळिद उपादान कारणत्ववे बोधितवागुवदरिन्द अदन्नु व्यावरिसि हेळुवदक्कागि यतो हेतोरिद मुत्पन्नं ऎम्ब व्याख्यानवु; याव कारणदिन्द इदु उण्टायितु ऎम्बर्थवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-By the Vedas, varied and differentiating, that is, by the Vedas known as the Rk, Yajus, Saman and Atharvan, varied in their modes (of teaching), the nature of the body and that of the self have been declared so as to differentiate (them from one another) In the follow- ing passage, the nature of the body is thus set out "From that same Self, indeed, the ether of space was produced, from the ether, air, from air, fire, from fire, water, from water, the earth, and from the earth, plants; from plants, food, (and) from food, the purusa This same purupa, indeed, is made up of the essence of food" (Tartt Up II 1 2). Afterwards that which is inner than this (body) and which 18 made up of the prana (or the vital breath which maintains life), and that which is inner even than this and which is made up of the mind are spoken of And then the nature of the ketrajña is set out in the passage "Different from and inner than this which has been mentioned before and which is made up of the mind is that (individual self) which is made up of understanding, (it too 18) the Self" (Ibid II 4 2) Finally, in the passage, "Different from and inner than this which is made up of the understanding is that which has an abundance of bliss, the (Supreme) Self" (Ibid II 5 2), Is described the Highest Self having an abundance of bliss, as cons- tituting the Inner Self even of the keetrayña (or the individual self) 47 Similarly, in the Rg, Sama, and Atharvana Vedas also here and there the separate and independent existence of the ketra and the kşetraña and their having the Brahman for their Self are clearly declared 648
+Afterwards that which is inner than this (body) and which 18 made up of the prana (or the vital breath which maintains life), and that which is inner even than this and which is made up of the mind are spoken of And then the nature of the ketrajña is set out in the passage "Different from and inner than this which has been mentioned before and which is made up of the mind is that (individual self) which is made up of understanding, (it too 18) the Self" (Ibid II 4 2) Finally, in the passage, "Different from and inner than this which is made up of the understanding is that which has an abundance of bliss, the (Supreme) Self" (Ibid II 5 2), Is described the Highest Self having an abundance of bliss, as cons- tituting the Inner Self even of the keetrayña (or the individual self) 47 Similarly, in the Rg, Sama, and Atharvana Vedas also here and there the separate and independent existence of the ketra and the kşetraña and their having the Brahman for their Self are clearly declared 648 Likewise in the words which constitute the Brahma-sutras, in the words which are known as aphorisms treating of the Brahman, that 18, in the Sariraka-sutras for The Aphorisms on the Embodied), which are marked by reasoning and which are decisive, which are associated with logo and which end in settled conclusions.
 
-Likewise in the words which constitute the Brahma-sutras, in the words which are known as aphorisms treating of the Brahman, that 18, in the Sariraka-sutras for The Aphorisms on the Embodied),
-
-which are marked by reasoning and which are decisive, which are associated with logo and which end in settled conclusions. In the sutras beginning with, "The spatial ether is not (created), because there are no scriptural declarations to that effect" (Ved Sut II. 3. 1), 50 the determination of the attribute (of being impermanent) which belongs to the ketra 18 stated In the sutras beginning with. "The individual self has no origination because there are scriptural state- ments to that effect and because also that it 18 eternal is made out from them (e, the scriptures)" (Ibid., II. 3. 18), the determination 18 made of the true nature of the ketraja That it has the Lord for its Self because of its being under the control of the Lord is taught in the sutra That (ie, the power being the agent possessed by the individual self) 18, however, from the Supreme Being, because the scripture saye so" (Ibad II. 3 40)
-
-The purport (of this stanza) is Hear about the real nature of the Apetra and the Asetrayña, which, has been declared in manifold ways and which is being stated by Me concisely and very clearly
-
-**Notes:**  
-644 The sage, Bharata, known as Jada (the dull or the inert), is once forced to carry with others the palanquin of a king He walks too slowly for others The king asks him whether, in spite of his sturdy appearance, he is tired The sage replios that he is not sturdy and that there is no reason for getting tired, as he is not really carrying the palanquin How this can be is explained in the passage quoted above  
-645 The FP text generally reads' grivi' (or neck) in the place of uras' (er chest) in verso 102  
-646. The word, purupa', usually standing for the self', here means the body of the embodied person  
-647 This Upanisadic context is discussed at length in SB (I 1 13-18) The Self from which the other of space is produced is declared successively to be the Internal Ruler of the body, of the vital breath maintaining life, of the mind and of the individual self, and is finally identified as the Brahman having an abundance of bliss  
-648. T C. cites as examples Kaveh Up (III. 9), Ch Up (III. 14 4), Mund Up (II. 1. 2) and Svet. Up (I 9 and VI. 9).  
-649 Sri Sankara renders Brahma sutras' as sentences indicative of the Brahman' and catee Brh Up (I. 4. 7) in illustration  
-650 This aphorism sets out a view which is to be refuted The accepted conclusion is that the ether of space is created. The other aphorisms referred to here are II 3 2-8, 10-12.
+In the sutras beginning with, "The spatial ether is not (created), because there are no scriptural declarations to that effect" (Ved Sut II. 3. 1), 50 the determination of the attribute (of being impermanent) which belongs to the ketra 18 stated In the sutras beginning with. "The individual self has no origination because there are scriptural state- ments to that effect and because also that it 18 eternal is made out from them (e, the scriptures)" (Ibid., II. 3. 18), the determination 18 made of the true nature of the ketraja That it has the Lord for its Self because of its being under the control of the Lord is taught in the sutra That (ie, the power being the agent possessed by the individual self) 18, however, from the Supreme Being, because the scripture saye so" (Ibad II. 3 40) The purport (of this stanza) is Hear about the real nature of the Apetra and the Asetrayña, which, has been declared in manifold ways and which is being stated by Me concisely and very clearly
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -218,9 +179,9 @@ what Its 'powers', are, namely, what powers It possesses.
 प्रभावा आश्चर्य-भूताः प्रकृष्टाः स्वभाव-विशेषाः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-ई श्लोकगळल्लि हेळिरुवदक्कॆल्ला सहवागि 35-६नॆय श्लोकगळल्लि उत्तरवन्नु तिळिसुत्तारॆ. अल्लि हेळिरुवुदु याव प्रयोजनक्कागि ऎंदरॆ चेतनन प्रारब्ध कानुगुण सुखदुःखोपभोगक्कागियू मत्तु भोगपवर साधनक्कागियू ऎंबदागि, आदुदरिंद इदु आ श्लोकगळल्लि हेळिरुवदन्ननुसरिसिद भाष्यवागिरुत्तदॆ. क्षेत्रवन्नु यद्दि कारि ऎंदु हेळिरु वुदरिंद अदु स्वरूपस्वभावगळ विकार उळ्ळदॆंदू जडवॆंदू हेळल्पट्टितु ; स यत्नभावश्च यत्न भावश्च ऎंदु हेळिरुवदरिंद चीवात्मनु, ज्ञानस्वरूपनागि ज्ञान गुण कनागियू इद्दु अचित्तिगि॰तलू विलक्षण रूपवाद द्रव्यवॆंबभाववु सूचितवु.
+ई श्लोकगळल्लि हेळिरुवदक्कॆल्ला सहवागि 35-६नॆय श्लोकगळल्लि उत्तरवन्नु तिळिसुत्तारॆ. अल्लि हेळिरुवुदु याव प्रयोजनक्कागि ऎन्दरॆ चेतनन प्रारब्ध कानुगुण सुखदुःखोपभोगक्कागियू मत्तु भोगपवर साधनक्कागियू ऎम्बदागि, आदुदरिन्द इदु आ श्लोकगळल्लि हेळिरुवदन्ननुसरिसिद भाष्यवागिरुत्तदॆ.
 </details>
 </details>
 
@@ -233,6 +194,22 @@ what Its 'powers', are, namely, what powers It possesses.
 All this, briefly learn from Me.
 </details>
 
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+क्षेत्रवन्नु यद्दि कारि ऎन्दु हेळिरु वुदरिन्द अदु स्वरूपस्वभावगळ विकार उळ्ळदॆन्दू जडवॆन्दू हेळल्पट्टितु; स यत्नभावश्च यत्न भावश्च ऎन्दु हेळिरुवदरिन्द चीवात्मनु, ज्ञानस्वरूपनागि ज्ञान गुण कनागियू इद्दु अचित्तिगिन्तलू विलक्षण रूपवाद द्रव्यवॆम्बभाववु सूचितवु.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+644 The sage, Bharata, known as Jada (the dull or the inert), is once forced to carry with others the palanquin of a king He walks too slowly for others The king asks him whether, in spite of his sturdy appearance, he is tired The sage replios that he is not sturdy and that there is no reason for getting tired, as he is not really carrying the palanquin How this can be is explained in the passage quoted above  
+645 The FP text generally reads' grivi' (or neck) in the place of uras' (er chest) in verso 102  
+646. The word, purupa', usually standing for the self', here means the body of the embodied person  
+647 This Upanisadic context is discussed at length in SB (I 1 13-18) The Self from which the other of space is produced is declared successively to be the Internal Ruler of the body, of the vital breath maintaining life, of the mind and of the individual self, and is finally identified as the Brahman having an abundance of bliss  
+648. T C. cites as examples Kaveh Up (III. 9), Ch Up (III. 14 4), Mund Up (II. 1. 2) and Svet. Up (I 9 and VI. 9).  
+649 Sri Sankara renders Brahma sutras' as sentences indicative of the Brahman' and catee Brh Up (I. 4. 7) in illustration  
+650 This aphorism sets out a view which is to be refuted The accepted conclusion is that the ether of space is created. The other aphorisms referred to here are II 3 2-8, 10-12.
+</details>
 </details>
 </details>
 

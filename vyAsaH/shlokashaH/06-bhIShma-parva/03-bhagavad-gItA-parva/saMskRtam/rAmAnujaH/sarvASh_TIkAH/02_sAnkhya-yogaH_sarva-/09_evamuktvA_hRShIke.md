@@ -110,20 +110,14 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 **Translation:** sanjaya said – arjuna who makes his enemies tremble, after speaking thus to hrishIkESa, fell silent (with grief) saying to gOvindha “I will not fight”.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-[[१०-तमस्य व्याख्या दृश्या।]]
+[[७-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-SANJAYA SAID
-
-9 Having thus spoken to Sri Krsna (Hrsikeśa), Arjuna (Guda- kesa) the subduer of enemies, said (again to Sri Krsna (Govinda) "I will not fight", and, strangely enough became silent
-
-Thus, for the sake of Partha (Arjuna), whose natural character (of being brave) had been impaired by the oncoming of love and pity
-
-in an inopportune situation, who thought war to be unrighteous even though it was the highest duty of the Ksatriyas, and who sought refuge (with Sri Krsna) to know what (his) right duty was, the intro- duction to the science pertaining to the self was taught (hit made) by the Lord, the Supreme Person, holding that his (Arjuna's) delusion would not be brought to an end except through the knowledge of the real nature of the self and through the knowledge that (fighting in) war, when free from attachment to results, 1s the means for the realisation of the self It has been said (by Sri Yamunacharva) The intro- duction to the Sastra was made for sake of Partha (Arjuna), who had sought refuge (with Sri Kişna for instruction) and who, out of love and pity in an inopportune situation, had become troubled with the notion that what was righteous was anrighteous
+SANJAYA SAID 9 Having thus spoken to Sri Krsna (Hrsikeśa), Arjuna (Guda- kesa) the subduer of enemies, said (again to Sri Krsna (Govinda) "I will not fight", and, strangely enough became silent Thus, for the sake of Partha (Arjuna), whose natural character (of being brave) had been impaired by the oncoming of love and pity in an inopportune situation, who thought war to be unrighteous even though it was the highest duty of the Ksatriyas, and who sought refuge (with Sri Krsna) to know what (his) right duty was, the intro- duction to the science pertaining to the self was taught (hit made) by the Lord, the Supreme Person, holding that his (Arjuna's) delusion would not be brought to an end except through the knowledge of the real nature of the self and through the knowledge that (fighting in) war, when free from attachment to results, 1s the means for the realisation of the self It has been said (by Sri Yamunacharva) The intro- duction to the Sastra was made for sake of Partha (Arjuna), who had sought refuge (with Sri Kişna for instruction) and who, out of love and pity in an inopportune situation, had become troubled with the notion that what was righteous was anrighteous
 
 **Notes:**  
 25 There 14 a variant reading bhaya for dhiya' in dharmadharma- dhyakalam' in G S (5) Both readings are used by Sri Ramanuja-- bhaya' towards the end of Chapter 1 and dhya' here The teaching for the sake of Arjuna really means that Arjuna was a mere pretext for the Lord to teach the whole world  

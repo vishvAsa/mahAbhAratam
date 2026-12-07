@@ -33,23 +33,9 @@ The three kinds of knowledge were told. Now the three-fold nature of buddhi is g
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु-बुद्धि मत्तु धृतिगळु सात्विक, राजस, तामस भेद गळिंद मूरु विधगळु हेगॆंबुदन्नु हेळुत्तेनॆ, सावधानदिंद केळु ऎंदु प्रतिज्ञावाक्यवन्नु बोधिसुत्तारॆ- ई संदर्भदल्लि बुद्धि कृति गळ ड्रैविध्य हेळलु कारणवेनु ऎंदु प्रश्निसबहुदु. कानुष्ठानक्कॆ शास्त्रजन्य ज्ञानवु आवश्यकवु. आदुदरिंद हिंदॆ इंतह आगमदिंदुंटागतक्क ज्ञानवु सात्विक, राजस, तामसाधि कारिगळिगॆ मूरु विधवागिरुत्तदॆंदु हेळल्पट्टितु. अंतह ज्ञानवन्नु तन्न विवेक मूलक तिळियुवदु बुद्धियागि अदू मूरु विधवॆंदु हेळल्पडुत्तदॆ. हिडिद कॆलसवन्नु पूरैसुवदक्कॆ धृ ऎंदु हॆसरागि अदू मूरु विधवॆंदु हेळुवदू प्रकरणक्कॆ बेकादुदे. आदुदरिंदले ई बुद्दि धृतिगळ तैविध्यवन्नु बोधिसु तारॆ.- बद्दॆ ६६ - विवेक पूरैकवाद निश्चयज्ञानद मत्तु धृतेश् , प्रारंभिसिद कारवु निर्विघ्नवागि नडॆसुव सल्पद पृथन गुण तविधं - सात्विक राजस मूलक मूरु विधवागिरुवदन्नु बेरॆबेरॆयागिरुवदागि, प्रॊ: " प्रॊ : मानं - हेळल्पडुवुदन्नु, अशेषॆण - संपूर्णवागि, शृणु - केळु. सावधानदिंद केळु ऎंब भाववु.
-
-भाषॆ: र्थवु- बुद्धि मत्तु धृतिगळु मूरु विधगळॆंदू अवुगळ लक्षणगळु यावुदॆंदू विशदवागि सरियागि हेळुत्तेनॆ. सावधानदिंद केळु ऎन्नुत्तारॆ. ऒुद्दॆ ऎंदरॆ विवेक पूकं निश्चयरूपं ज्ञान-विवेक पूरैक वाद निश्चयवाद जैनवु, ध -ऎंदरॆ आरस्थायाः क्रियाया नित्योपनि पा तॆ.पि धार॰-प्रारंभिसल्पट्ट क्रियॆ गॆ विघ्नगळ हॊडॆतविद्दरू कूड हिडिदु नित्वहि सोणवु. तयो - आ ऎरडर ऎंदरॆ बुद्दि धृतिगळ, सत्यादिगुण स्त्रिविधं भॆ दं- सरजस्तमोगुणगळ मूलक मूरु विधवाद भेदवन्नु, सृथ कन - बेरॆ बेरॆयागि, प्रोच्वानं - चन्नागि उपपादिसि हेळल्पडुवदन्नु यथाव
-
-शृणु - यथावत्तागि केळु, इदु अविशे षेण श्रण ऎंबुदर अर्थवु, साव धानवागि संशय विपर्यगळिल्लदहागॆ शृणु ऎंब तात्सरवु. मूलदल्लि धनंजय ऎंब संबोधनॆयिंद तोरिबरुव अर्थवेनॆंदरॆ-अर्जुनने, नीनु दिग्विजय कालदल्लि देवतॆगळ मनुष्यर संपत्तन्नेनो जयिसि धनंजयनॆंबुदु सरिये हागॆये आंतरिंद्रिय बाहेंद्रियगळन्नु जयिसि अवुगळ धनवाद शमदमा दिगळन्नु संपादिसिकॊंडरॆ आग नीनु निश्चयवागियू धनंजयनु ऎंब भाववु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-29 Lasten (now), O Arjuna (Dhananjaya), to the threefold dasss- fication, according to the gunas, of the judgement and the will, which is being described completely and distinctly
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Now hear Arjuna, the three-fold division of Buddhi (reason) and Dhrithi, based on the predominance of the gunas, which is being told by Me in full as well as one by one.
+मूलक्कॆ अर्थवु-बुद्धि मत्तु धृतिगळु सात्विक, राजस, तामस भेद गळिन्द मूरु विधगळु हेगॆम्बुदन्नु हेळुत्तेनॆ, सावधानदिन्द केळु ऎन्दु प्रतिज्ञावाक्यवन्नु बोधिसुत्तारॆ- ई सन्दर्भदल्लि बुद्धि कृति गळ ड्रैविध्य हेळलु कारणवेनु ऎन्दु प्रश्निसबहुदु. कानुष्ठानक्कॆ शास्त्रजन्य ज्ञानवु आवश्यकवु. आदुदरिन्द हिन्दॆ इन्तह आगमदिन्दुण्टागतक्क ज्ञानवु सात्विक, राजस, तामसाधि कारिगळिगॆ मूरु विधवागिरुत्तदॆन्दु हेळल्पट्टितु. अन्तह ज्ञानवन्नु तन्न विवेक मूलक तिळियुवदु बुद्धियागि अदू मूरु विधवॆन्दु हेळल्पडुत्तदॆ. हिडिद कॆलसवन्नु पूरैसुवदक्कॆ धृ ऎन्दु हॆसरागि अदू मूरु विधवॆन्दु हेळुवदू प्रकरणक्कॆ बेकादुदे. आदुदरिन्दले ई बुद्दि धृतिगळ तैविध्यवन्नु बोधिसु तारॆ.- बद्दॆ ६६ - विवेक पूरैकवाद निश्चयज्ञानद मत्तु धृतेश्, प्रारम्भिसिद कारवु निर्विघ्नवागि नडॆसुव सल्पद पृथन गुण तविधं - सात्विक राजस मूलक मूरु विधवागिरुवदन्नु बेरॆबेरॆयागिरुवदागि, प्रॊ: " प्रॊ: मानं - हेळल्पडुवुदन्नु, अशेषॆण - सम्पूर्णवागि, शृणु - केळु. सावधानदिन्द केळु ऎम्ब भाववु. तामसगुणगळ भाषॆ: र्थवु- बुद्धि मत्तु धृतिगळु मूरु विधगळॆन्दू अवुगळ लक्षणगळु यावुदॆन्दू विशदवागि सरियागि हेळुत्तेनॆ. सावधानदिन्द केळु ऎन्नुत्तारॆ. ऒुद्दॆ ऎन्दरॆ विवेकपूर्वकं निश्चयरूपं ज्ञानम्-विवेक पूरैक वाद निश्चयवाद जैनवु, ध -ऎन्दरॆ आरब्धायाः क्रियाया विघ्नोपनिपतिम्.पि धारं-प्रारम्भिसल्पट्ट क्रियॆ गॆ विघ्नगळ हॊडॆतविद्दरू कूड हिडिदु नित्वहि सोणवु. तयो - आ ऎरडर ऎन्दरॆ बुद्दि धृतिगळ, सत्त्वादिगुणतस् त्रिविधं भेदं- सरजस्तमोगुणगळ मूलक मूरु विधवाद भेदवन्नु, सृथ कन - बेरॆ बेरॆयागि, प्रोच्यमानं - चन्नागि उपपादिसि हेळल्पडुवदन्नु यथाव शृणु - यथावत्तागि केळु, इदु अविशे षेण श्रण ऎम्बुदर अर्थवु, साव धानवागि संशय विपर्यगळिल्लदहागॆ शृणु ऎम्ब तात्सरवु. मूलदल्लि धनञ्जय ऎम्ब सम्बोधनॆयिन्द तोरिबरुव अर्थवेनॆन्दरॆ-अर्जुनने, नीनु दिग्विजय कालदल्लि देवतॆगळ मनुष्यर सम्पत्तन्नेनो जयिसि धनञ्जयनॆम्बुदु सरिये हागॆये आन्तरिन्द्रिय बाहेन्द्रियगळन्नु जयिसि अवुगळ धनवाद शमदमा दिगळन्नु सम्पादिसिकॊण्डरॆ आग नीनु निश्चयवागियू धनञ्जयनु ऎम्ब भाववु.
 </details>
 </details>
 
@@ -76,6 +62,11 @@ The three kinds of knowledge were told. Now the three-fold nature of buddhi is g
 
 विवेकपूर्वकम् – With the discriminatory knowledge – that means being enquired into fully with proper refutation of all other views.
 
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** Now hear Arjuna, the three-fold division of Buddhi (reason) and Dhrithi, based on the predominance of the gunas, which is being told by Me in full as well as one by one.
 </details>
 </details>
 
@@ -105,6 +96,16 @@ Sloka has – अशेषेण शृणु – means listen to it without any
 Sloka
 
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+29 Lasten (now), O Arjuna (Dhananjaya), to the threefold dasss- fication, according to the gunas, of the judgement and the will, which is being described completely and distinctly Judgement is knowledge which 18 in the form of settled con- clusions, based on discrimination The will is the determination to adhere to a work undertaken, even if obstacles arise Lasten (now) to the threefold classification, based on the sattva and other gunas, of these two, which is being desribed distinctly and truly
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Having explained the three-fold division based on Gunas regarding knowledge about the work that ought to be done, agent of work, the Lord now turns to the three-fold division of Buddhi and Dhrithi (fortitude) based on Gunas.
+</details>
 </details>
 
 तयोः सत्त्वादि-**गुणतस् त्रिविधं भेदं पृथक्त्वेन प्रोच्यमानं** यथावच् **छृणु।**
@@ -130,14 +131,7 @@ Of these two, hear now the threefold division according to Sattva and other Guna
 
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-Judgement is knowledge which 18 in the form of settled con- clusions, based on discrimination The will is the determination to adhere to a work undertaken, even if obstacles arise Lasten (now) to the threefold classification, based on the sattva and other gunas, of these two, which is being desribed distinctly and truly
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Having explained the three-fold division based on Gunas regarding knowledge about the work that ought to be done, agent of work, the Lord now turns to the three-fold division of Buddhi and Dhrithi (fortitude) based on Gunas.
 
 'These faculties inform in definite terms 1) Realities in existence (tattvas) and 2) Ends of human existence (Purushaarthaas).
 

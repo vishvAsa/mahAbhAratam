@@ -24,11 +24,10 @@ title = "36 असंयतात्मना योगो"
 ॥6.36॥ एवं मनसो ग्रहणोपाय उक्तः; ततश् च "एतस्याहं न पश्यामि" [6।33] इत्य् उक्तम् अर्थं विषय-विशेषे व्यवस्थापयति -- **असंयत** इति श्लोकेन।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३५-तमस्य व्याख्या दृश्या।]]
 </details>
-
 </details>
 
 **असंयतात्मना** अजित-मनसा महतापि बलेन **योगो दुष्प्राप** एव।
@@ -50,11 +49,6 @@ Yoga is hard to attain even in spite of great efforts by one of unrestrained sel
 इति भावः।  
 **मे मतिः** इत्य् अनेन निस्-सन्देहत्वं विवक्षितम् इत्याह -- **दुष्प्राप एवे**ति।
 </details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-35. Surely, O mighty-armed (Arjuna), the mind 18 hard to restraint and fickle But, O son of Kunti, it is brought under control by repeated practice and by freedom from attachment due to desire
-</details>
 </details>
 
 **उपायतस्** तु **वश्यात्मना** पूर्वोक्तेन मद्-आराधन-रूपेणान्तर्गत-ज्ञानेन कर्मणा जित-मनसा यतमानेनायम् एव सम-दर्शन-रूपो योगो **ऽवाप्तुं शक्यः।**
@@ -74,18 +68,9 @@ But the same Yoga which is of the form of sameness of vision can be attained by 
 **यतमानेन** योगम् अभ्यस्यतेत्य् अर्थः।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-36. It is My opinion that yoga is difficult to be attained by a person of uncontrolled mind it can, however, be attained through (surtable) means by him who strives for st and has a controllable mind.
-
-There is no doubt that the mind is certainly hard to restrain because of its fickle nature. But still it can be overpowered with difficulty by the favourable disposition generated towards the self by repeated con- templation of (its) being a mind of suspicious qualities 304 and by free- dom from desire brought on by discerning the possession of a host of evil qualities in what is other than the self. Yoga is indeed difficult to be attained even with the use of great force by one of uncontrolled atman, that is, by one whose mind is unconquered But this same yoga can be attained through suitable means by one who 18 striving
-
-and whose atman is controlled, that 18, by one whose mind is conquered by (the discipline of) karma which has already been taught to be of the form of My worship and which includes knowledge within it.
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-'Vashyaathmanaa' - as said before, nieaning Karma Yoga practised by one who has conquered his mind and which is of the nature of My worship also including within itself jnaana (knowledge); that one who is striving thus is able to attain this Yoga (36).
+**Gita Meaning:** It is my view that Yoga is difficult for achievement by a person.c of unrestrained mind, however, it can be attained through proper means by him, who ceaselessly strives for it and has the mind under control.
 </details>
 </details>
 
@@ -101,11 +86,18 @@ Then Arjuna puts estions in order to hear the greatness of Yoga, as it really is
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Then, Arjuna asks (questions) in order to hear about the greatness, as it really is, of yoga-(a greatness) which has already been heard by him at the beginning in the statement, "Here there is no loss of the initial effort" (II 40) There indeed the greatness of karma-yoga was taught as inclusive of the knowledge of the self within it and as having yoga (or the vision of the self) for its culmination 305 And this is really the greatness of yoga itself
+THE LORD SAID
+35. Surely, O mighty-armed (Arjuna), the mind 18 hard to restraint and fickle But, O son of Kunti, it is brought under control by repeated practice and by freedom from attachment due to desire
+36. It is My opinion that yoga is difficult to be attained by a person of uncontrolled mind it can, however, be attained through (surtable) means by him who strives for st and has a controllable mind. There is no doubt that the mind is certainly hard to restrain because of its fickle nature. But still it can be overpowered with difficulty by the favourable disposition generated towards the self by repeated con- templation of (its) being a mind of suspicious qualities 304 and by free- dom from desire brought on by discerning the possession of a host of evil qualities in what is other than the self. Yoga is indeed difficult to be attained even with the use of great force by one of uncontrolled atman, that is, by one whose mind is unconquered But this same yoga can be attained through suitable means by one who 18 striving and whose atman is controlled, that 18, by one whose mind is conquered by (the discipline of) karma which has already been taught to be of the form of My worship and which includes knowledge within it. Then, Arjuna asks (questions) in order to hear about the greatness, as it really is, of yoga-(a greatness) which has already been heard by him at the beginning in the statement, "Here there is no loss of the initial effort" (II 40) There indeed the greatness of karma-yoga was taught as inclusive of the knowledge of the self within it and as having yoga (or the vision of the self) for its culmination 305 And this is really the greatness of yoga itself
 
 **Notes:**  
 305 Though II 40 has primary reference to a variety of karma yoga which does not have the knowledge of the self included within it and which requires to pass through jääna-yoga before reaching the yoga of the self, there is no doubt that its culmination is the yoga of the self Moreover, what is said in II 40 can be applied to the barma-yoga taught in Chapters III to V also  
 306. Sri Sankara reads etat' for elam'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+'Vashyaathmanaa' - as said before, nieaning Karma Yoga practised by one who has conquered his mind and which is of the nature of My worship also including within itself jnaana (knowledge); that one who is striving thus is able to attain this Yoga (36).
 </details>
 </details>
 </details>

@@ -13,11 +13,11 @@ title = "56 दुःखेष्वनुद्विग्नमनाः"
 अथैकेन्द्रिय-सञ्ज्ञाख्य-तृतीयावस्थोच्यत इत्याह -- **ततो ऽर्वाचीनेति**।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकॆय अर्थवु:- अनरं - आमेलॆ, ई मुंदिन श्लोकदिंद ज्ञाननिष्ठस्य - हिंदॆ हेळिद संपूर्णज्ञानयोग निष्ठनिगॆ, ततोडर्वाचीन - अदक्कॆ पूर्वभावियागि, अदूर विप्रकृष्णावस्था-बहळ दूरवागि ऎळॆदुकॊंडु होगद ऎंदरॆ तुंबा सविापवाद अवस्थॆयु, ऎंदरॆ पराकाष्ठावस्थॆय हिंदिन अवस्थॆयु,उच्यते-हेळल्पडुत्तदॆ. इदक्कॆ एकेंद्रीयावस्थॆयॆंदु हॆसरु.
+भाष्यावतारिकॆय अर्थवु:- अनरं - आमेलॆ, ई मुन्दिन श्लोकदिन्द ज्ञाननिष्ठस्य - हिन्दॆ हेळिद सम्पूर्णज्ञानयोग निष्ठनिगॆ, ततो ऽर्वाचीन - अदक्कॆ पूर्वभावियागि, अदूर विप्रकृष्णावस्था-बहळ दूरवागि ऎळॆदुकॊण्डु होगद ऎन्दरॆ तुम्बा सविापवाद अवस्थॆयु, ऎन्दरॆ पराकाष्ठावस्थॆय हिन्दिन अवस्थॆयु,उच्यते-हेळल्पडुत्तदॆ. इदक्कॆ एकेन्द्रीयावस्थॆयॆन्दु हॆसरु.
 
-मूलक्कॆ अर्थवु :-दुःखेषु - दुःख कारणभूतगळु बंदॊदगिदरू, अनुद्विग्न मना8 - खेदविल्लद मनस्सुळ्ळवनागियू, सुखेषु - सुखकारणगळु ऒदगिदरू, निगतस्पृहः - अवुगळल्लि आलॆयिल्लदवनागियू, वीतराग भय क्रोधः, रागवॆंदरॆ इल्लदिरुवदरल्लि अपेक्षॆयु, भयवॆंदरॆ प्रियवादुदु नष्ट वागुव, अप्रियवादुदु प्राप्तवागुव, संदर्भदल्लुंटागुव चित्रविभ्रमवु, क्रोधवॆंदरॆ तनगॆ इष्टविल्लदुदन्नुंटुमाडिदवनिगॆ दुःखवन्नुंटुमाडुव चित्ता वेशवु, इवुगळिंद रहितनागियू इरुववनु, स्थितधीः हीगॆ स्थिरवादज्ञानवुळ्ळवनु, मुनिरुच्यते- मननशीलनॆंदु हेळल्पडुवनु. यावुदर मननवॆंदरॆ प्रकरणानु गुणवागि जीवात्म साक्षात्कारक्कॆ पूर्वभावियागि आत्मस्वरूपद मनन शीलनु ऎंब तात्पर्यवु. पराकाष्ठ दॆशॆयल्लि स्थितप्रज्ञनॆंदू, अदक्कॆ हिंदिनावस्थॆ यल्लि मुनियॆंदू हेळल्पडुवनॆंब भाववु ; मुनियादवने कॊनॆगॆ स्थितप्रज्ञ नागुवनु ऎंदु हेळल्पट्टितु.
+मूलक्कॆ अर्थवु:-दुःखेषु - दुःख कारणभूतगळु बन्दॊदगिदरू, अनुद्विग्नमनाः - खेदविल्लद मनस्सुळ्ळवनागियू, सुखेषु - सुखकारणगळु ऒदगिदरू, विगतस्पृहः - अवुगळल्लि आलॆयिल्लदवनागियू, वीतराग भय क्रोधः, रागवॆन्दरॆ इल्लदिरुवदरल्लि अपेक्षॆयु, भयवॆन्दरॆ प्रियवादुदु नष्ट वागुव, अप्रियवादुदु प्राप्तवागुव, सन्दर्भदल्लुण्टागुव चित्रविभ्रमवु, क्रोधवॆन्दरॆ तनगॆ इष्टविल्लदुदन्नुण्टुमाडिदवनिगॆ दुःखवन्नुण्टुमाडुव चित्ता वेशवु, इवुगळिन्द रहितनागियू इरुववनु, स्थितधीः हीगॆ स्थिरवादज्ञानवुळ्ळवनु, मुनिरुच्यते- मननशीलनॆन्दु हेळल्पडुवनु. यावुदर मननवॆन्दरॆ प्रकरणानु गुणवागि जीवात्म साक्षात्कारक्कॆ पूर्वभावियागि आत्मस्वरूपद मनन शीलनु ऎम्ब तात्पर्यवु. पराकाष्ठ दॆशॆयल्लि स्थितप्रज्ञनॆन्दू, अदक्कॆ हिन्दिनावस्थॆ यल्लि मुनियॆन्दू हेळल्पडुवनॆम्ब भाववु; मुनियादवने कॊनॆगॆ स्थितप्रज्ञ नागुवनु ऎन्दु हेळल्पट्टितु.
 </details>
 </details>
 
@@ -39,9 +39,14 @@ Even when there are reasons for grief like separation from beloved ones, his min
 भय-हेतु-व्यावृत्त्यर्थम् उक्तम् -- **उपस्थितेष्व्** इति -- दुःखोत्पादन-प्रवृत्तेष्व् इत्यर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- हिंदॆ ज्ञानयोगिय नाल्कनॆय पराकाष्ठादॆशॆयु हेळल्प ट्टितु, एकेंद्रिय संज्ञावस्थॆयाद ज्ञानयोगिय मूरनॆय अवस्थॆयु इल्लि हेळल्पडुत्तदॆ. प्रियविश्लेषादि दुःखनिमित्तेषु - प्रियवस्तुविन वियो गवे मॊदलाद दुःखक्कॆ कारणगळु, उपस्थितेषु - ऒदगिदरू, इल्लि आदि पददिंद अप्रियवादुदर आगमनवू सङ्गहिसल्पट्टितु, अनुद्विग्न मनाः ऎंदरॆ नदुःखी भवति - दुःखवुळ्ळवनागुवदिल्लवु. इल्लि दुःखवुळ्ळवनागुवदिल्लवॆंदु हेळिरुवद रिंद, अवु अवनिगॆ दुःखवे अल्लवादुदरिंद दुःखेषु ऎंबुदक्कॆ दुःख निमि तेषु ऎंबदागिये अर्थमाडबेकागिरुत्तदॆ.
+भाष्यार्थवु:- हिन्दॆ ज्ञानयोगिय नाल्कनॆय पराकाष्ठादॆशॆयु हेळल्प ट्टितु, एकेन्द्रिय सञ्ज्ञावस्थॆयाद ज्ञानयोगिय मूरनॆय अवस्थॆयु इल्लि हेळल्पडुत्तदॆ. प्रियविश्लेषादिदुःखनिमित्तेषु - प्रियवस्तुविन वियो गवे मॊदलाद दुःखक्कॆ कारणगळु, उपस्थितेषु - ऒदगिदरू, इल्लि आदि पददिन्द अप्रियवादुदर आगमनवू सङ्गहिसल्पट्टितु, अनुद्विग्न मनाः ऎन्दरॆ न दुःखी भवति - दुःखवुळ्ळवनागुवदिल्लवु. इल्लि दुःखवुळ्ळवनागुवदिल्लवॆन्दु हेळिरुवद रिन्द, अवु अवनिगॆ दुःखवे अल्लवादुदरिन्द दुःखेषु ऎम्बुदक्कॆ दुःख निमि तेषु ऎम्बदागिये अर्थमाडबेकागिरुत्तदॆ.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He whose mind is not disturbed by sorrows, who has no longing for pleasures and who is free from passion, fear and anger, he is called a sage of 'firm wisdom'
 </details>
 </details>
 
@@ -57,11 +62,6 @@ He has no longing to enjoy pleasures, i.e., even though the things which he like
 <details><summary>वेङ्कटनाथः</summary>
 
 दुःख-शब्दवद् एवात्र सुख-शब्दस्यापि हेतु-परतां तत्रापि पृथङ्-निर्दिष्ट-राग-विषयाद् विलक्षणतां चाह -- **प्रियेषु सन्निहितेष्व् अपीति**।
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-56 He whose mind is not distressed amidst painful experiences, who is free of the desire to enjoy pleasures and who is devoid of longing, fear and anger-he is called a sage of steady understanding
 </details>
 </details>
 
@@ -125,35 +125,23 @@ Also चेतनान्तर says क्रोध will not happen for ones o
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-हागॆये सुखेषु निगतस्पृहः ऎंदरॆ प्रियेषु सन्निहितेष्टपि निगतस्पृहः - प्रियवादवुगळु प्राप्तवाग व हागॆ इद्दरू, निगतस्पृहः- होद आशॆयुळ्ळवनु, नीतराग भयक्रोधः, अनागतेषु स्पहा राग - इल्लि रागवॆंदरॆ प्राप्तवागदे इरुवदरल्लि अपेक्षॆयु, स्महॆयादरो गोबलीवर्द न्यायप्रकार प्राप्तवागिरुवदरल्ले अपेक्षॆयु तद्रहितः - अंतह रागविल्लदिरुववनु, विगतस्पृहः, नीतराग ऎंब पदगळिंद पुनरुक्ति एनू इल्लवॆंदु तोरिसुवदक्कागि निगतस्सहः ऎंबुदक्कॆ प्रियेष सन्निहितेष्टपि निगतस्पृहः प्राप्तवागिरुवदरल्लि आसॆ यिल्लदवनागि ऎंदू, नीत राग: ऎंदरॆ अनागतेषु स्पहा राग ऎंदू प्राप्तवागदिरुवदरिंद आनॆयिल्ल दवनागि ऎंदू व्याख्यान माडिरुत्तारॆ, स्पहा - साधारणवाद आशॆयु, राग,
-
-विशेषवाद आशॆयु, प्रियविश्लेषा प्रियाग मन हेतु दर्शन निमित्त दुःख, भयं - प्रियवादवर अगलिकॆ मत्तु अप्रियवादुदर संभव, इवुगळ कारण ज्ञानदिंदुंटाद दुःखक्कॆ भयवॆंदु हॆसरु, इदरिंद शरीर कंपनादिगळु उंटा गबहुदु, तहितः - इदल्लदिरुववनु, प्रिय विश्लेषा........ क्रोधः - प्रियवादु दर अगलिकॆ, अप्रियवादुदर प्राप्ति इवुगळिगॆ कारण भूतनाद बेरॆ चेतननन्नु हॊंदिद दुःखक्कॆ कारणवाद तन्न मनोविकारक्कॆ क्रोधवॆंदु हॆसरु ; ऎंदरॆ ऒब्बनु तनगॆ प्रिय विश्लेषक्कागलि अप्रिय प्राप्तिगागलि कारणभूतनागिद्दनॆ, अद क्कागि आतनिगॆ दुःखवन्नुंटुमाडबेकॆंब तन्न चित्र विकारक्कॆ क्रोधः शिट्टॆंब हॆसरु तन्न हितः अदिल्लदवनु, इल्लि प्रियविश्लेषा प्रियाग मनक्कॆ हेतुभूतवाद चेत नाय्तरगत ऎंदु, कारणवाद बेरॆ चेतनन विषयदल्लि उंटागुव मनोविकार वॆंदु एकॆ व्याख्यानवु ऎंदरॆ, मुळ्ळु कालिगॆ तगलुवदु, कंभवु तलॆगॆ तगलुवदु, इत्यादि अचेतनगळ मूलकवू दुःखप्राप्तियुंटादरू अंतह अचेतनगळ विषय दल्लियारू कोपिसुवदिल्लवु; आदुदरिंदले चेतनांतरगत ऎंदु अचेतनवन्नु व्यावरिसुवदक्कागियू, चेतनन विषयदल्ले क्रोधवॆंदु तिळिसुवदक्कागियू, हागॆ व्याख्यानवु, अचेतन विषयदल्लि कोपिसुववनु ज्ञान शून्यनाद हुच्चनॆंदु हेळ ल्पडुवनु, चेतनास्तरवॆंदु हेळिरुवदरिंद बेरॆ चेतननिंद तनगॆ पीड प्राप्तवा गलि, अथवा इतर दुरारिय विषयदल्लागलि क्रोधवुंटागबहुदॆंदु सूचितवु. आदरॆ तन्न विषयदल्ले तनगॆ क्रोधविरुवदिल्लवो? ऎंदरॆ अदू क्रोधवागुवदिल्लवु, तन्न कॆट्ट प्रवृत्तिगागि तन्नन्ने निंदिसिकॊळ्ळबहुदु. आत्महत्यॆ माडिकॊळ्ळुववनु तन्न विषयद क्रोधदिंदल्लवो ऎंदरॆ अदू क्रोधवल्लवु, लोकापवाद, विशेष दुःख, अवमानादिगळन्नु सहिसदे इरोणदरिंद; आदुदरिंदले चेतनांतर वॆंब व्याख्यानवु.
+हागॆये सुखेषु निगतस्पृहः ऎन्दरॆ प्रियेषु सन्निहितेष्व् अपि निःस्पृहः - प्रियवादवुगळु प्राप्तवाग व हागॆ इद्दरू, विगतस्पृहः- होद आशॆयुळ्ळवनु, नीतराग भयक्रोधः, अनागतेषु स्पृहा रागः - इल्लि रागवॆन्दरॆ प्राप्तवागदे इरुवदरल्लि अपेक्षॆयु, स्महॆयादरो गोबलीवर्द न्यायप्रकार प्राप्तवागिरुवदरल्ले अपेक्षॆयु तद्रहितः - अन्तह रागविल्लदिरुववनु, विगतस्पृहः, नीतराग ऎम्ब पदगळिन्द पुनरुक्ति एनू इल्लवॆन्दु तोरिसुवदक्कागि निगतस्सहः ऎम्बुदक्कॆ प्रियेष सन्निहितेष्टपि निगतस्पृहः प्राप्तवागिरुवदरल्लि आसॆ यिल्लदवनागि ऎन्दू, नीत राग: ऎन्दरॆ अनागतेषु स्पहा राग ऎन्दू प्राप्तवागदिरुवदरिन्द आनॆयिल्ल दवनागि ऎन्दू व्याख्यान माडिरुत्तारॆ, स्पहा - साधारणवाद आशॆयु, राग, विशेषवाद आशॆयु, प्रियविश्लेषा प्रियाग मन हेतु दर्शन निमित्त दुःख, भयं - प्रियवादवर अगलिकॆ मत्तु अप्रियवादुदर सम्भव, इवुगळ कारण ज्ञानदिन्दुण्टाद दुःखक्कॆ भयवॆन्दु हॆसरु, इदरिन्द शरीर कम्पनादिगळु उण्टा गबहुदु, तहितः - इदल्लदिरुववनु, प्रिय विश्लेषा........ क्रोधः - प्रियवादु दर अगलिकॆ, अप्रियवादुदर प्राप्ति इवुगळिगॆ कारण भूतनाद बेरॆ चेतननन्नु हॊन्दिद दुःखक्कॆ कारणवाद तन्न मनोविकारक्कॆ क्रोधवॆन्दु हॆसरु; ऎन्दरॆ ऒब्बनु तनगॆ प्रिय विश्लेषक्कागलि अप्रिय प्राप्तिगागलि कारणभूतनागिद्दनॆ, अद क्कागि आतनिगॆ दुःखवन्नुण्टुमाडबेकॆम्ब तन्न चित्र विकारक्कॆ क्रोधः शिट्टॆम्ब हॆसरु तन्न हितः अदिल्लदवनु, इल्लि प्रियविश्लेषा प्रियाग मनक्कॆ हेतुभूतवाद चेत नाय्तरगत ऎन्दु, कारणवाद बेरॆ चेतनन विषयदल्लि उण्टागुव मनोविकार वॆन्दु एकॆ व्याख्यानवु ऎन्दरॆ, मुळ्ळु कालिगॆ तगलुवदु, कम्भवु तलॆगॆ तगलुवदु, इत्यादि अचेतनगळ मूलकवू दुःखप्राप्तियुण्टादरू अन्तह अचेतनगळ विषय दल्लियारू कोपिसुवदिल्लवु; आदुदरिन्दले चेतनान्तरगत ऎन्दु अचेतनवन्नु व्यावरिसुवदक्कागियू, चेतनन विषयदल्ले क्रोधवॆन्दु तिळिसुवदक्कागियू, हागॆ व्याख्यानवु, अचेतन विषयदल्लि कोपिसुववनु ज्ञान शून्यनाद हुच्चनॆन्दु हेळ ल्पडुवनु, चेतनास्तरवॆन्दु हेळिरुवदरिन्द बेरॆ चेतननिन्द तनगॆ पीड प्राप्तवा गलि, अथवा इतर दुरारिय विषयदल्लागलि क्रोधवुण्टागबहुदॆन्दु सूचितवु. आदरॆ तन्न विषयदल्ले तनगॆ क्रोधविरुवदिल्लवो? ऎन्दरॆ अदू क्रोधवागुवदिल्लवु, तन्न कॆट्ट प्रवृत्तिगागि तन्नन्ने निन्दिसिकॊळ्ळबहुदु. आत्महत्यॆ माडिकॊळ्ळुववनु तन्न विषयद क्रोधदिन्दल्लवो ऎन्दरॆ अदू क्रोधवल्लवु, लोकापवाद, विशेष दुःख, अवमानादिगळन्नु सहिसदे इरोणदरिन्द; आदुदरिन्दले चेतनान्तर वॆम्ब व्याख्यानवु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Even when there are causes for grief like separation from beloved persons, his mind is not distressed he is not afflicted by misery He is free of the desire to enjoy pleasures that is, even though the objects of his desire are near at hand, he has no desne (for them) He 18 devoid of longing, fear and anger Longing is the desire for thungs not yet attained he 18 devoid of this Fear is the misery ansing from
-
-the perception of causes which will bring about separation from what 18 beloved or meeting with what is undesirable: he is free of this Anger 18 an agitated state of one's mind which is productive of misery, and which is directed against another sentient being who has been instru- mental in bringing about separation from what is beloved or meeting with what is undesirable he (se, the sage of steady understanding) is free from this 82
-
-A sage of this description, who is given to constant meditation on the self, is said to be of steady understanding
-
-Then the next stage below (this) is mentioned
+56 He whose mind is not distressed amidst painful experiences, who is free of the desire to enjoy pleasures and who is devoid of longing, fear and anger-he is called a sage of steady understanding Even when there are causes for grief like separation from beloved persons, his mind is not distressed he is not afflicted by misery He is free of the desire to enjoy pleasures that is, even though the objects of his desire are near at hand, he has no desne (for them) He 18 devoid of longing, fear and anger Longing is the desire for thungs not yet attained he 18 devoid of this Fear is the misery ansing from the perception of causes which will bring about separation from what 18 beloved or meeting with what is undesirable: he is free of this Anger 18 an agitated state of one's mind which is productive of misery, and which is directed against another sentient being who has been instru- mental in bringing about separation from what is beloved or meeting with what is undesirable he (se, the sage of steady understanding) is free from this 82 A sage of this description, who is given to constant meditation on the self, is said to be of steady understanding Then the next stage below (this) is mentioned
 
 **Notes:**  
 82 This state is known as ekendriya, concerned with (the disciplining of) a single organ of sense, namely, the internal sense or the faculty of attention Other senses having been subdued, the internal impression left by previous experiences is still able to produce in the mind faint longing or regret Thus, says TC, desire and aversion still remain like fire hidden by ashes Some writers on the practice of yoga view this state as concerned with the efforts to control desire for honour, aversion towards dishonour and such other mental passions  
-83. What is described here corresponds to the vyalsreka stage, where un destroyed desiros are differentiated from destroyed desires The former are discerned when one rejoices in their accidental fulfilment or gets vexed at any hindrances thereto This leads to efforts towards their eradication Verse 60]
+83. What is described here corresponds to the vyalsreka stage, where un destroyed desiros are differentiated from destroyed desires The former are discerned when one rejoices in their accidental fulfilment or gets vexed at any hindrances thereto This leads to efforts towards their eradication
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** He whose mind is not disturbed by sorrows, who has no longing for pleasures and who is free from passion, fear and anger, he is called a sage of 'firm wisdom'
-
-'Anudvigna manaah' means with grief arising out of separation he is not disturbed; he has no longing for pleasures even though things he likes are in close proximity; he is free from longing for objects he is yet to get, and anger which is a disturbed state of one's mind aimed at another sentient being who is the cause of separation from the beloved; free from fear which is knowledge of factors like separation
-
-from the beloved or encountering that which is not desirable.
+'Anudvigna manaah' means with grief arising out of separation he is not disturbed; he has no longing for pleasures even though things he likes are in close proximity; he is free from longing for objects he is yet to get, and anger which is a disturbed state of one's mind aimed at another sentient being who is the cause of separation from the beloved; free from fear which is knowledge of factors like separation from the beloved or encountering that which is not desirable. He is free from all these.
 </details>
 </details>
 
@@ -176,16 +164,9 @@ A sage of this sort, who constantly meditates on the self, is said to be of firm
 चतुर्थावस्थातो विशेषः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-एवं भूतः - इंतह, मुनिः ऎंदरॆ आत्म मननशीलः - तन्न आत्मवन्नु कुरितु मनन माडुत्तिरुववनु, स्थितधीरितुच्यते - स्थितप्रज्ञनॆंदु हेळिसिकॊळ्ळुवनु. हिंदिन श्लोकदल्लि हेळिद वशीकार संज्ञा अवस्थॆयल्लि संपूर् वाद वैराग्यवु; इदु दुःख इदु सुखवॆंब ज्ञानवॆ इल्लद अवस्थॆयु; आत्म साक्षा ताररूपवाद आनंददल्लि मग्ननागि, सर्व कामगळन्नू सवासनवागि त्यजिसुव अव यु. ई श्लोकदल्लि हेळिरुव अदर हिंदिन अवस्थॆयाद ई एकेंद्रियावस्थॆ यल्लादरो वासना स्वल्प मट्टिगॆ अनुसरिसि बरुत्तदॆ.
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-He is free from all these.
-
-Such a sage who constantly meditates is said to be of firm wisdom (56).
+एवं भूतः - इन्तह, मुनिः ऎन्दरॆ आत्ममननशीलः - तन्न आत्मवन्नु कुरितु मनन माडुत्तिरुववनु, स्थितधीर्मुनिरुच्यते - स्थितप्रज्ञनॆन्दु हेळिसिकॊळ्ळुवनु. हिन्दिन श्लोकदल्लि हेळिद वशीकार सञ्ज्ञा अवस्थॆयल्लि सम्पूर् वाद वैराग्यवु; इदु दुःख इदु सुखवॆम्ब ज्ञानवॆ इल्लद अवस्थॆयु; आत्म साक्षा ताररूपवाद आनन्ददल्लि मग्ननागि, सर्व कामगळन्नू सवासनवागि त्यजिसुव अव यु. ई श्लोकदल्लि हेळिरुव अदर हिन्दिन अवस्थॆयाद ई एकेन्द्रियावस्थॆ यल्लादरो वासना स्वल्प मट्टिगॆ अनुसरिसि बरुत्तदॆ.
 </details>
 </details>
 
@@ -198,11 +179,14 @@ Such a sage who constantly meditates is said to be of firm wisdom (56).
 Then, the next state below this is described:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-इदु दुःखक्कॆ कारण, इदु सुखक्कॆ कारणवॆंब ज्ञानउंटागि, दुःखकारणदल्लि खेदविल्लदॆयू सुख कारणदल्लि अपेक्षॆयिल्लदॆयू, रागद्वेषादिगळिल्लदॆयू इरुव अवस्थॆयु
+इदु दुःखक्कॆ कारण, इदु सुखक्कॆ कारणवॆम्ब ज्ञानउण्टागि, दुःखकारणदल्लि खेदविल्लदॆयू सुख कारणदल्लि अपेक्षॆयिल्लदॆयू, रागद्वेषादिगळिल्लदॆयू इरुव अवस्थॆयु भाषावतारिकॆय अर्थवु:- ततो ऽर्वाचीनदशा - ई एकेन्द्रिया वगू हिन्दिन अवस्थॆयाद वृतिरेक सञ्ज्ञॆयुळ्ळ अवस्थॆयु हेळल्पडुत्तदॆ:-
+</details>
 
-भाषावतारिकॆय अर्थवु :- ततोर्वाचीन दशा - ई एकेंद्रिया वगू हिंदिन अवस्थॆयाद वृतिरेक संज्ञॆयुळ्ळ अवस्थॆयु हेळल्पडुत्तदॆ :-
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Such a sage who constantly meditates is said to be of firm wisdom (56).
 </details>
 </details>
 </details>

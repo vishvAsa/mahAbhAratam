@@ -32,7 +32,7 @@ Next is described the mode of meditation, to be adopted by the ātma-seeker (Kai
 **Translation:** … whosoever with bhakthi, with the strength of such [bhakthi] yOga and with the heart that is not chasing lowly pleasures, during the last moments, at the time of death, holding the vital life air in between the eye-brows, meditates well upon that divine supreme purusha (supreme lord) only, he attains that supreme purusha only (implies that he attains the wealth that is similar to that of such parama purusha).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[९-तमस्य व्याख्या दृश्या।]]
 </details>

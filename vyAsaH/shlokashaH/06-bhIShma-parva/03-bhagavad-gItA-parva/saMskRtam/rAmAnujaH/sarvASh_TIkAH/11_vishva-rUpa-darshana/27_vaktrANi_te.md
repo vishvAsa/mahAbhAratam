@@ -29,7 +29,7 @@ Duryodhana and others, these sons of Dhṛitarāshtra,—Bhīshma and Droṇa, a
 **Translation:** [all those (explained in previous SlOkam)] are entering in your mouths which are terrifying due to having curved teeth. Some of them are seen to be hanging in the gaps between the teeth with their heads severed.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२६-तमस्य व्याख्या दृश्या।]]
 </details>

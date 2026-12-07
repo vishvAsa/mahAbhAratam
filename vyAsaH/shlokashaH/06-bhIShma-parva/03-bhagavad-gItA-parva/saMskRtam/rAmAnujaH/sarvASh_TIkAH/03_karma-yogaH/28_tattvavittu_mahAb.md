@@ -19,7 +19,7 @@ title = "28 तत्त्ववित्तु महाबाहो"
 विभाग-शब्दो द्वन्द्वात् परत्वात् प्रत्येकम् अन्वितः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२७-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -27,6 +27,7 @@ title = "28 तत्त्ववित्तु महाबाहो"
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 27 Actions are being done in every way by the gunas of the prakrts He whose nature is led astray by egotism thinks, "I am the agent"
+28.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -65,11 +66,7 @@ But he who knows the truth about the divisions of the Gunas and their actions - 
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-28. But O mighty-armed (Arjuna), he who knows the truth about the distinctions in regard to the gunas and in regard to the actions (done by them) does not become attached, thinking that the gunas are operating in relation to (their) products
-
-With reference to actions which are being done by sattva and other gunas of the prakrts, in accordance with their own nature, he whose nature 18 led astray by egotism thinks, "I am the agent" He whose self is led astry by ahankära is (here spoken of as) 'ahankara-vimüḍhāt- man' Obviously, 'ahankara' is the feeling of "I" in regard to the prakrts which is not the thing denoted by "I"138 The meaning 18 that he who is ignorant of the real nature of the self on account of this (ahankara), thinks with reference to actions done by the gunas, "I am the doer (of them)"
-
-He who knows the truth about the distinctions in regard to the gunas and (their) actions, that is, about the distinctions among sattva and other gunas and the distinctions among their respective actiongi -he, thinking that sattva and other gunas are operating in relation to their own active modes, that is, their own products, 18 not attached to the actions of the gunas with the feeling, "I am the doer "140
+But O mighty-armed (Arjuna), he who knows the truth about the distinctions in regard to the gunas and in regard to the actions (done by them) does not become attached, thinking that the gunas are operating in relation to (their) products With reference to actions which are being done by sattva and other gunas of the prakrts, in accordance with their own nature, he whose nature 18 led astray by egotism thinks, "I am the agent" He whose self is led astry by ahankära is (here spoken of as) 'ahankara-vimüḍhāt- man' Obviously, 'ahankara' is the feeling of "I" in regard to the prakrts which is not the thing denoted by "I"138 The meaning 18 that he who is ignorant of the real nature of the self on account of this (ahankara), thinks with reference to actions done by the gunas, "I am the doer (of them)" He who knows the truth about the distinctions in regard to the gunas and (their) actions, that is, about the distinctions among sattva and other gunas and the distinctions among their respective actiongi -he, thinking that sattva and other gunas are operating in relation to their own active modes, that is, their own products, 18 not attached to the actions of the gunas with the feeling, "I am the doer "140
 
 **Notes:**  
 138 Ahankara here indicates dehatma-bhrama, mistaking the body for the soul (TC)  

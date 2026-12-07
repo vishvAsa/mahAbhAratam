@@ -13,11 +13,11 @@ title = "61 तानि सर्वाणि"
 तर्ह्य् अन्योन्याश्रय-दूषितेऽर्थे साध्य-साधन-भावः कथं पूर्वम् उपदिष्टः इत्य् अत्रोच्यते -- **तानि सर्वाणि** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अवतारिकॆयु :-मुंदिन श्लोकदल्लि इंतह दुष्टापवादुदू सह लभि सुव उपायवुंटो? ऎंदरॆ उंटु ऎंदु तिळिसुत्तारॆ. आ उपायदिंद इंद्रिय जयवू आत्मदर्शनवू परस्पर सहायकगळागि ऎरडू लभिसुत्तदॆंदु हेळुत्तारॆ.
+अवतारिकॆयु:-मुन्दिन श्लोकदल्लि इन्तह दुष्टापवादुदू सह लभि सुव उपायवुण्टो? ऎन्दरॆ उण्टु ऎन्दु तिळिसुत्तारॆ. आ उपायदिन्द इन्द्रिय जयवू आत्मदर्शनवू परस्पर सहायकगळागि ऎरडू लभिसुत्तदॆन्दु हेळुत्तारॆ.
 
-मूलक्कॆ अर्थवु :- तानि सर्वाणि - आ ऎल्ला इंद्रियगळन्नू, संयम्म- विषयगळल्लि प्रवर्तिसद हागॆ अवुगळ संबंधविल्ल दप्पगॆ निरोधिसि, मत्सर - नन्न दिव्यमच्चळविग्रहदल्लि सक्तमाद मनस्सन्नुळ्ळवनागि, युक्तः - समाधानचित्र नागियू, आसीत - इरतक्कद्दु, हीगॆ, इंद्रियाणि - इंद्रियगळॆल्ला, यस्य - यावनिगॆ, वश - वशदल्लिवॆयो, तस्य प्रज्ञा - आतन ज्ञानवु, प्रतिष्ठिताहि - स्थिरवादुदागुत्तदष्टॆ. ऎंदरॆ आत्मदर्शनक्कॆ समर्थवादुदागुत्तदॆंब भाववु. परमात्मन दिव्यवङ्गळ विग्रहदल्लि मनस्सु सक्तवादवनिगॆ हीगॆ परस्पर सहाय कगळाद इंद्रिय जयवू आत्मावलोकनवू ऎरडू सिद्धिसुत्तवॆ ऎंदु हेळल्प ट्टितु. ई संदर्भदल्लि “संसारार्णव मगा नां विषयाकंत चेतसाम्। विष्णु पोतम् विना नानंडिद परायणदु” ऎंब विष्णु धर्म श्लो कवु अनुसंधेयवु. संसारार्णवदल्लि मुळिगि विषयगळॆंब मॊसळॆगळिंद हिडि यल्पट्टवरिगॆ विष्णुवॆंब नावॆयिल्लदॆ बेरॆ गतियिल्लवु. ॥६१॥
+मूलक्कॆ अर्थवु:- तानि सर्वाणि - आ ऎल्ला इन्द्रियगळन्नू, संयम्म- विषयगळल्लि प्रवर्तिसद हागॆ अवुगळ सम्बन्धविल्ल दप्पगॆ निरोधिसि, मत्सर - नन्न दिव्यमच्चळविग्रहदल्लि सक्तमाद मनस्सन्नुळ्ळवनागि, युक्तः - समाधानचित्र नागियू, आसीत - इरतक्कद्दु, हीगॆ, इन्द्रियाणि - इन्द्रियगळॆल्ला, यस्य - यावनिगॆ, वश - वशदल्लिवॆयो, तस्य प्रज्ञा - आतन ज्ञानवु, प्रतिष्ठिताहि - स्थिरवादुदागुत्तदष्टॆ. ऎन्दरॆ आत्मदर्शनक्कॆ समर्थवादुदागुत्तदॆम्ब भाववु. परमात्मन दिव्यवङ्गळ विग्रहदल्लि मनस्सु सक्तवादवनिगॆ हीगॆ परस्पर सहाय कगळाद इन्द्रिय जयवू आत्मावलोकनवू ऎरडू सिद्धिसुत्तवॆ ऎन्दु हेळल्प ट्टितु. ई सन्दर्भदल्लि “संसारार्णव मगा नां विषयाकन्त चेतसाम्। विष्णु पोतम् विना नानण्डिद परायणदु” ऎम्ब विष्णु धर्म श्लो कवु अनुसन्धेयवु. संसारार्णवदल्लि मुळिगि विषयगळॆम्ब मॊसळॆगळिन्द हिडि यल्पट्टवरिगॆ विष्णुवॆम्ब नावॆयिल्लदॆ बेरॆ गतियिल्लवु.॥६१॥
 </details>
 </details>
 
@@ -58,29 +58,14 @@ senses under control, his ज्ञान will be steady and firm’ (वशे 
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थवु :- हिंदॆ आत्मदर्शन मत्तु इंद्रिय जयवॆरडू अन्नोन्या श्रमवुळ्ळद्दॆंदु हेळल्पट्टितल्ला, अदु हेगॆ ऎंदरॆ उपदेशिसुत्तारॆ:-अस्य सस्य- ई मेलॆ हेळिददुदन्नॆल्ला, परिहीर्षया- बिडबेकॆंब अपेक्षॆयिंद, विषयानु राग युक्त तया विषयगळल्लि आसक्तियन्नु हॊंदिरुवदरिंद, दुर्जयानि इंद्रि याणि संयम्य - जयिसलसाध्यवाद इंद्रियगळन्नु निग्रहिसि ऎंदरॆ अवुगळिगॆ विषयस्पर्श उंटागद हागॆ माडि, चेतसः - मनस्सिगॆ, शुभाश्रयभूते-पाप निवारकत्व मत्तु ध्यानविषयत्वगळुळ्ळ दिव्य मच्चळविग्रहयुक्तनाद, मयि-नन्नल्लि, मनोजवस्थाप्य - मनस्सन्निट्ट वनागि, युक्त ऎंदरॆ समाहितः - समाधान
-
-उळ्ळवनु, आसीत- इरतक्कद्दु; ईग मत्सरः ऎंदु हेळुव श्रीकृष्णनु दिव्यमण्णळ विग्रह युक्तनादुदरिंद हागॆ अर्थमाडिरुत्तारॆ. दिव्य मच्चळविग्रहवु शुभाश यवॆंदु हेळिदुदरिंद शुभ शब्ददिंद ब्रह्मादिगळ विग्रहद चिन्नवू मत्तु आश्रय शब्ददिंद आत्मस्वरूपद चिन्ननवू व्यावर्तिसल्पट्टवु. मत्सर ऎंबु दक्कॆ मयि मनो”वस्थाप्य ऎंदु श्री यतिवय्यरु अर्थमाडिरुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-61 After subduing them all, he should be in meditation, holding Me as supremu
-
-His knowledge is well established, whose senses are in
-
-subjection
-
-With a view to avoiding all this (difficulty of reciprocal dependence between the conquest of the senses and the vision of the self), he has to subdue the seneses, which are difficult to conquer on account of (their) attachment to sense-objects Then, having fixed the mind in Me, who am holy and auspicious and the only object fit for medi tation,80 he should remain calm and collected. When the nund has Me for its subject, then such a mund, purified by the burning away of all impurities and free of all attachment to the objects of the senses, brings the senses under 118 own control Then the mind, keeping the senses under its control, will be able to see the self What has been taught in (the passage), "In the manner in which fire united with the wind burns with 11sung flames a forest of dry trees, the All- Pervading Lord (Vishnu), enshrined in the hearts of the yegins, (burns away) all sins" (IP VI 774), the same He (S11 Krsna) teaches here (by declaring) His knowledge is well established whose senses are under subjection "87
+भाष्यार्थवु:- हिन्दॆ आत्मदर्शन मत्तु इन्द्रिय जयवॆरडू अन्नोन्या श्रमवुळ्ळद्दॆन्दु हेळल्पट्टितल्ला, अदु हेगॆ ऎन्दरॆ उपदेशिसुत्तारॆ:-अस्य सस्य- ई मेलॆ हेळिददुदन्नॆल्ला, परिजिहीर्षया- बिडबेकॆम्ब अपेक्षॆयिन्द, विषयानु राग युक्त तया विषयगळल्लि आसक्तियन्नु हॊन्दिरुवदरिन्द, दुर्जयानीन्द्रियाणि संयम्य - जयिसलसाध्यवाद इन्द्रियगळन्नु निग्रहिसि ऎन्दरॆ अवुगळिगॆ विषयस्पर्श उण्टागद हागॆ माडि, चेतसः - मनस्सिगॆ, शुभाश्रयभूते-पाप निवारकत्व मत्तु ध्यानविषयत्वगळुळ्ळ दिव्य मच्चळविग्रहयुक्तनाद, मयि-नन्नल्लि, मनोऽवस्थाप्य - मनस्सन्निट्ट वनागि, युक्त ऎन्दरॆ समाहितः - समाधान उळ्ळवनु, आसीत- इरतक्कद्दु; ईग मत्सरः ऎन्दु हेळुव श्रीकृष्णनु दिव्यमण्णळ विग्रह युक्तनादुदरिन्द हागॆ अर्थमाडिरुत्तारॆ. दिव्य मच्चळविग्रहवु शुभाश यवॆन्दु हेळिदुदरिन्द शुभ शब्ददिन्द ब्रह्मादिगळ विग्रहद चिन्नवू मत्तु आश्रय शब्ददिन्द आत्मस्वरूपद चिन्ननवू व्यावर्तिसल्पट्टवु. मत्सर ऎम्बु दक्कॆ मयि मनो”वस्थाप्य ऎन्दु श्री यतिवय्यरु अर्थमाडिरुत्तारॆ.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The man dwelling on sense objects develops attachment for them; from such attachment arises desire, and from desire
-
-The mutual dependence talked above between subduing the senses and the vision of self is difficult to overcome as the senses cannot be easily conquered.
 </details>
 </details>
 
@@ -103,12 +88,21 @@ When the mind is focussed on Me as its object, then such a mind, purified by the
 अत्र **प्रज्ञा**-शब्दस्य ज्ञान-निष्ठा-फल-पर्यन्तत्वम् **आत्म-दर्शन**-शब्देनोक्तम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-नन्नन्नु चिंतिसुववनागि ऎंबुदु सहजवाद अर्थवु. कॆलवरु अहं सर्व प्रत्यगात्मा परो यस्य सः ऎंदु माडिरुव अर्थवू, अहमेव सस्मादुत्त यस्य सः ऎंब अर्थवू प्रकरणक्कॆ बेकाद परमात्मनल्लि मनस्सन्नु इडबेकॆंब अर्थक्कॆ साधकवागुवदिल्लवु, इंतह प्रकरणवॆंदु बोधिसुवदक्कागिये मनसि मद्वि वये सति ऎंदु मत्सरशब्दार्थवन्नु पपादिसि इदरिंदले इंद्रियगळ वश्यता रूप फलवॆंदुपदेशिसिरुत्तारॆ. आ इंद्रियगळ संयमनदिंद प्रज्ञा प्रतिष्ठा प्राप्तियॆंदु हेळल्पट्टिरुत्तदॆ.
+नन्नन्नु चिन्तिसुववनागि ऎम्बुदु सहजवाद अर्थवु. कॆलवरु अहं सर्व प्रत्यगात्मा परो यस्य सः ऎन्दु माडिरुव अर्थवू, अहमेव सस्मादुत्त यस्य सः ऎम्ब अर्थवू प्रकरणक्कॆ बेकाद परमात्मनल्लि मनस्सन्नु इडबेकॆम्ब अर्थक्कॆ साधकवागुवदिल्लवु, इन्तह प्रकरणवॆन्दु बोधिसुवदक्कागिये मनसि मद्वि वये सति ऎन्दु मत्सरशब्दार्थवन्नु पपादिसि इदरिन्दले इन्द्रियगळ वश्यता रूप फलवॆन्दुपदेशिसिरुत्तारॆ. आ इन्द्रियगळ संयमनदिन्द प्रज्ञा प्रतिष्ठा प्राप्तियॆन्दु हेळल्पट्टिरुत्तदॆ. अदरिन्दुण्टागुवदु आत्मदर्शनवु ऎम्ब भाववु. मनसि मद्विषये सति - हीगॆ मनस्सु नन्न विषयवादुदे आगलागि, निर्दग्धाशेषकल्मषतया - समस्त पापगळू भस्मवागि होगुवदरिन्द, निर्मलीकृतं - रजस्तमोगुणगळिल्लदॆ निर्मलवागि माडल्पट्ट, विषयानुरागरहितं - आदुद रिन्दले विषयगळल्लि आसक्तियिल्लद, मनः - मनस्सु, इन्द्रियाणि - इन्द्रियग इन्नु, स्ववशानि करोति - तनगॆ वशवादवुगळन्नागि माडिकॊळ्ळुत्तदॆ.
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+61 After subduing them all, he should be in meditation, holding Me as supremu His knowledge is well established, whose senses are in subjection With a view to avoiding all this (difficulty of reciprocal dependence between the conquest of the senses and the vision of the self), he has to subdue the seneses, which are difficult to conquer on account of (their) attachment to sense-objects Then, having fixed the mind in Me, who am holy and auspicious and the only object fit for medi tation,80 he should remain calm and collected.
+
+When the nund has Me for its subject, then such a mund, purified by the burning away of all impurities and free of all attachment to the objects of the senses, brings the senses under 118 own control Then the mind, keeping the senses under its control, will be able to see the self What has been taught in (the passage), "In the manner in which fire united with the wind burns with 11sung flames a forest of dry trees, the All- Pervading Lord (Vishnu), enshrined in the hearts of the yegins, (burns away) all sins" (IP VI 774), the same He (S11 Krsna) teaches here (by declaring) His knowledge is well established whose senses are under subjection "87 He (Sri Krsna now) says "One who strives to conquer the senses, relying on the weight of his own exertions and without fixing his mind on Me in this manner, becomes lost 33
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The mutual dependence talked above between subduing the senses and the vision of self is difficult to overcome as the senses cannot be easily conquered.
 
 Hence only by fixing the mind on Me, the only auspicious object, let him remain resolute - such a mind alone, bereft of impurities and without attachment to senses, can control the senses; such a mind will be able to experience the self.
 </details>
@@ -140,23 +134,16 @@ As said in Visnu Purana, 'As the leaping fire fanned by the wind burns away a fo
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अदरिंदुंटागुवदु आत्मदर्शनवु ऎंब भाववु. मनसि मद्विषये सति - हीगॆ मनस्सु नन्न विषयवादुदे आगलागि, निर्दग्ला शेष कल्मषतया - समस्त पापगळू भस्मवागि होगुवदरिंद, निर्मलीकृतं - रजस्तमोगुणगळिल्लदॆ निर्मलवागि माडल्पट्ट, विषयानुराग रहितं - आदुद रिंदले विषयगळल्लि आसक्तियिल्लद, मनः - मनस्सु, इंद्रियाणि - इंद्रियग इन्नु, स्ववशानि करोति - तनगॆ वशवादवुगळन्नागि माडिकॊळ्ळुत्तदॆ. ततः - आ कारणदिंद अथवा अनंतर, वशेंद्रियं मनः - वशमाडिकॊंड इंद्रियगळ न्नुळ्ळ मनस्सु, आत्मदर्शनाय प्रभवति - तन्न आत्मदर्शन माडलु समर्थवा गुत्तदॆ, यथोक्तं - हागॆये हेळिरुत्तदॆ. हेगॆंदरॆ :-“उद्धत शिखः - दीप्त ज्वालॆयुळ्ळ, अग्नि - अग्नियु, सानिलः - वायुविनिंद सेरिदवनागि, यथा - हेगॆ, कक्षं - ऒणगिद काव्यवन्नु, दहति - दहिसुत्तदॆयो, तथा - हागॆये, चित्तस्थितोविष्णु : - मनस्सिनल्लिरुव विष्णुवु, योगिनां - ध्यानिसुववर, सर्व किषं - समस्त पापवन्नू, दहति - दहिसुत्तानॆ.” इति ऎंदु हेळल्पट्टिरुत्तदॆ, तदाह - ई अभिप्रायवन्ने ई श्लोकद उत्तरार्धवाद “वशेहि यंद्रि याणि” ऎंबुदरिंद श्री कृष्णनु हेळिरुत्तानॆ.
+ततः - आ कारणदिन्द अथवा अनन्तर, वश्येन्द्रियं मन - वशमाडिकॊण्ड इन्द्रियगळ न्नुळ्ळ मनस्सु, आत्मदर्शनाय प्रभवति - तन्न आत्मदर्शन माडलु समर्थवा गुत्तदॆ, यथोक्तं - हागॆये हेळिरुत्तदॆ. हेगॆन्दरॆ:-“उद्धतशिखः - दीप्त ज्वालॆयुळ्ळ, अग्नि - अग्नियु, सानिलः - वायुविनिन्द सेरिदवनागि, यथा - हेगॆ, कक्षं - ऒणगिद काव्यवन्नु, दहति - दहिसुत्तदॆयो, तथा - हागॆये, चित्तस्थितोविष्णु: - मनस्सिनल्लिरुव विष्णुवु, योगिनां - ध्यानिसुववर, सर्व किषं - समस्त पापवन्नू, दहति - दहिसुत्तानॆ.” इति ऎन्दु हेळल्पट्टिरुत्तदॆ, तदाह - ई अभिप्रायवन्ने ई श्लोकद उत्तरार्धवाद “वशेहि यन्द्रि याणि” ऎम्बुदरिन्द श्री कृष्णनु हेळिरुत्तानॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-He (Sri Krsna now) says "One who strives to conquer the senses, relying on the weight of his own exertions and without fixing his mind on Me in this manner, becomes lost 33
-
 **Notes:**  
 62 To the man who keeps on meditating on sense-objects there arises abundantly attachment to them From attachment desire is born, and from desire springs anger all around  
 63 From anger comes great confusum (about right and wrong) and from (this) great confusion loss of memory From loss of memory (there arises) the destruction of (the right disposition of) the mind and from the destruction of (the right disposition of) the mind, he is lost In the case of one, indeed, whose attachment to sense-objects 15 rooted out and whose mind is not fixed in Me, even though he remains in (some sort of) control over the senses, meditation on sense-objects is unavoidable by reason of the unconscious subtle impressions of sins (from times) without beginning Attachment again develops fully in "the man who keeps on me litating over sense-objects "From attachment desire is born What is known as desire (kāma) 18, indeed, nothing other than a developed state of attachment (sanga) That state, after reaching which it is not pos ible for a man to remai without enjoying sense-objects, is known as desire "From desire springs anger all around " When a desire exists but its object is not near, a feeling agair st persons near-by to the effect, "By these our desire is hindered," is anger "From anger comes great confusion " The great confusion is want of discrimination as regards what ought to be done and what ought not to be done. Under its influence, one does everything Thence there arises loss of memory, when an attempt is begun to subjugate the senses and do similar things. "From loss of memory (there arises) the destruction of (the right disposition of) the mind " That is, there will be destruction of whatever effort has been made to win the
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Vishnu Puraana declares: As fire aided by wind burns away a forest of dry trees, so also, Vishnu, abiding in Yogins' 'hearts destroys all the sins'.
 </details>
 </details>
 
@@ -182,6 +169,11 @@ Sri Krsna teaches the same here: 'He whose senses are under control, his knowled
 - By this the साध्यसाधनभाव which was told as आत्मदर्शनम् इन्द्रियजयाधीनम् also becomes reasonable.
 
 </details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Vishnu Puraana declares: As fire aided by wind burns away a forest of dry trees, so also, Vishnu, abiding in Yogins' 'hearts destroys all the sins'.
+</details>
 </details>
 
 
@@ -194,11 +186,9 @@ Sri Krsna teaches the same here: 'He whose senses are under control, his knowled
 Sri Krsna says: 'One who endeavours to subdue the senses, depending on one's own exertions, and does not focus the mind on Me in this way, becomes lost.'
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-यारु परमात्मन दिव्य मुच्चळ विग्रहदल्लि मनस्सन्निट्टु ध्यानिसुवरो अवर पापगळॆल्ला तॊलगुववु. इंद्रि
-
-यगळु विषयगळल्लि प्रवर्तिसदे इरुवदरिंद मनस्सु परिशुद्धवागि, इंद्रियग ळन्नु वशदल्लिट्टु कॊळ्ळुत्तदॆ. अंतवनिगॆ आत्मदर्शनवू लभिसुत्तदॆ ऎंब तात्प र्यवु, दुष्टापवादरू परमात्मनल्लि सक्तवाद मनस्सिनिंद साध्यवॆंदु उपपादिसल्पट्टितु. ॥६१॥
+यारु परमात्मन दिव्य मुच्चळ विग्रहदल्लि मनस्सन्निट्टु ध्यानिसुवरो अवर पापगळॆल्ला तॊलगुववु. इन्द्रि यगळु विषयगळल्लि प्रवर्तिसदे इरुवदरिन्द मनस्सु परिशुद्धवागि, इन्द्रियग ळन्नु वशदल्लिट्टु कॊळ्ळुत्तदॆ. अन्तवनिगॆ आत्मदर्शनवू लभिसुत्तदॆ ऎम्ब तात्प र्यवु, दुष्टापवादरू परमात्मनल्लि सक्तवाद मनस्सिनिन्द साध्यवॆन्दु उपपादिसल्पट्टितु.॥६१॥
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

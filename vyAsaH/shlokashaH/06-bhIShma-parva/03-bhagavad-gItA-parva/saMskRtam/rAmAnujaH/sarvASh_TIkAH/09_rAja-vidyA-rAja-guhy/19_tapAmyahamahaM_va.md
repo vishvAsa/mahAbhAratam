@@ -42,29 +42,11 @@ something which is not seen sofar. So Indra sends Agni, Vayu etc ….
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु : हागॆये इन्नू अनुकूल प्रतिकूल रूपदल्लि दैविक वागि प्राप्तवागुवदे मॊदलादवॆल्ला नाने ऎंदु विश्वात्मक ज्ञानवु ई ज्ञानिगॆ उंटॆंदु हेळुत्तारॆ. अहं - नानु, तपामि - सूराग्निये मॊदलादरूप नल्लि तप्पिसुवॆनु, अहं - नाने, वर्ष॰ - मळॆयन्नु, निकृष्णामि - बिसलु काल दल्लि तडॆयुवॆनु ; मत्तु मळॆगालदल्लि, उत्सजामिच - बिडुवॆनु, अमृतं - यावुदु इवन जीविकॆगॆ हेतुवो, मत्तु मृत्यु - मरणक्कॆ यावुदु हेतुवो, अवॆल्लवू नाने ; ओ अर्जुनने तुंबा हेळुवदेनु, सत् - ई इरु वदु यावुदो असत् - ईग इल्लदॆ हिंदॆ इद्दुद्दागलि, मुंदॆ इरुवदागलि यावुदो अदू सह नाने, यावुदु ऒळ्ळेदो यावुदु कॆट्टद्दू अवॆल्लवू नाने, बिसलु कायुवदू, वर्षिसुवदू, काल कालगळल्लि ईतनिगॆ ऒळ्ळेदु कॆट्टद्दु उंटागबहुदु, अवॆल्लवू नाने ऎंदरॆ अदक्कॆल्ला आत्मावागि विश्वशरीरक नागि नाने नडॆसतक्कवनॆंब भाववु.
+मूलक्कॆ अर्थवु: हागॆये इन्नू अनुकूल प्रतिकूल रूपदल्लि दैविक वागि प्राप्तवागुवदे मॊदलादवॆल्ला नाने ऎन्दु विश्वात्मक ज्ञानवु ई ज्ञानिगॆ उण्टॆन्दु हेळुत्तारॆ. अहं - नानु, तपामि - सूराग्निये मॊदलादरूप नल्लि तप्पिसुवॆनु, अहं - नाने, वर्षं - मळॆयन्नु, निकृष्णामि - बिसलु काल दल्लि तडॆयुवॆनु; मत्तु मळॆगालदल्लि, उत्सजामिच - बिडुवॆनु, अमृतं - यावुदु इवन जीविकॆगॆ हेतुवो, मत्तु मृत्यु - मरणक्कॆ यावुदु हेतुवो, अवॆल्लवू नाने; ओ अर्जुनने तुम्बा हेळुवदेनु, सत् - ई इरु वदु यावुदो असत् - ईग इल्लदॆ हिन्दॆ इद्दुद्दागलि, मुन्दॆ इरुवदागलि यावुदो अदू सह नाने, यावुदु ऒळ्ळेदो यावुदु कॆट्टद्दू अवॆल्लवू नाने, बिसलु कायुवदू, वर्षिसुवदू, काल कालगळल्लि ईतनिगॆ ऒळ्ळेदु कॆट्टद्दु उण्टागबहुदु, अवॆल्लवू नाने ऎन्दरॆ अदक्कॆल्ला आत्मावागि विश्वशरीरक नागि नाने नडॆसतक्कवनॆम्ब भाववु.
 
-भाष्यार्थवु :- मुंदॆ १०-१९रल्लि प्राधान्यतः ऎंदु तन्न विभूतिगळल्लि प्रधानवादुदन्नु हेळुवॆनु ऎंदु मुंदॆ उपपादिसि हेळुवहागॆ, हिंदॆयू प्रधानवादुवुगळ सत्तॆयल्ला तन्न अधीवादुदॆंदु हेळिदरु. अदु हेगॆ ऎंदरॆ अवुगळिगॆल्ला तानू आत्मवागिरुव विश्वतोमुखत्वदिंद ऎंदु तिळिसिदरु. ईश्लोक दल्लियादरो सत्व प्रवृत्तिगळू अनुकूल प्रतिकूल रूपदल्लिरुवुवुगळॆल्ला तन्न अधीनवे ऎंदु तिळिसुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-19 I send out heat I withhold and let out rain 1 alone am that which is opposed to death and (I am) (that which causes) death 0 Arjuna, (I am) that which exists and also that which does not exist
-
-ト
-
-It is
-
-It 14 I who, in the forms of fire, the sun, etc send out heat I who withhold rain at the commencement of summer
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** I radiate heat and withhold and send forth the rain. I am immortality as well as death personified. O Arjuna I am being and non-being both.
-
-Through Agni, sun, I produce heat, withhold rain during summer, pour out rain during rainy season.
+भाष्यार्थवु:- मुन्दॆ १०-१९रल्लि प्राधान्यतः ऎन्दु तन्न विभूतिगळल्लि प्रधानवादुदन्नु हेळुवॆनु ऎन्दु मुन्दॆ उपपादिसि हेळुवहागॆ, हिन्दॆयू प्रधानवादुवुगळ सत्तॆयल्ला तन्न अधीवादुदॆन्दु हेळिदरु. अदु हेगॆ ऎन्दरॆ अवुगळिगॆल्ला तानू आत्मवागिरुव विश्वतोमुखत्वदिन्द ऎन्दु तिळिसिदरु. ईश्लोक दल्लियादरो सत्व प्रवृत्तिगळू अनुकूल प्रतिकूल रूपदल्लिरुवुवुगळॆल्ला तन्न अधीनवे ऎन्दु तिळिसुत्तारॆ.
 </details>
 </details>
 
@@ -91,11 +73,19 @@ I am 'immortality as well as death' - I am both these conditions through which t
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अगादित्यादि रूपेणाहमेव तसामि - अग्नि सूर्यरे मॊदलाद रूपदिंद नाने तापवन्नुंटुमाडुववनु, ऎंदरॆ अग्नि - यिंदलू सूर्यादिगळिंदलू अनुकूल प्रतिकूलवॆल्लवू उंटागलु कारण
+अग्न्यादित्यादिरूपेणाहम् एव तपामि - अग्नि सूर्यरे मॊदलाद रूपदिन्द नाने तापवन्नुण्टुमाडुववनु, ऎन्दरॆ अग्नि - यिन्दलू सूर्यादिगळिन्दलू अनुकूल प्रतिकूलवॆल्लवू उण्टागलु कारण भूतनु नानु, अवुगळिगॆल्ला आत्मावागि नाने अवॆल्ला माडिसुववनु ऎम्बभाववु; तथा - हागॆये; वर्षासुच - वर्षाकालगळल्लू सह, अहमेव - नाने, उत्कृजामि - वर्षवन्नु बिडुववनू नाने; अमृतं चैव मृत्युश्च ऎन्दरॆ जीवति लोको, येन च प्रियते, तदुभय महमेव - यावु दरिन्द लोकद जनवु जीविसुत्तदो, यावुदरिन्द सायुत्तदो, आ ऎरडू नाने; किमत्र बहुनोन – ईग तुम्बा हेळुवदरिन्देनु?
+</details>
 
-भूतनु नानु, अवुगळिगॆल्ला आत्मावागि नाने अवॆल्ला माडिसुववनु ऎंबभाववु; तथा - हागॆये ; वर्षासुच - वर्षाकालगळल्लू सह, अहमेव - नाने, उत्कृजामि - वर्षवन्नु बिडुववनू नाने ; अमृतं चैव मृत्युश्च ऎंदरॆ एन जीवति लोको, येन च प्रियते, तदुभय महमेव - यावु दरिंद लोकद जनवु जीविसुत्तदो, यावुदरिंद सायुत्तदो, आ ऎरडू नाने ; किमत्र बहुनोन – ईग तुंबा हेळुवदरिंदेनु ?
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+19 I send out heat I withhold and let out rain 1 alone am that which is opposed to death and (I am) (that which causes) death 0 Arjuna, (I am) that which exists and also that which does not exist It is It 14 I who, in the forms of fire, the sun, etc send out heat I who withhold rain at the commencement of summer In the same way, it is who let out rain during the ramy season I alone am that which is opposed to death and am also death I alone am that by which the world lives and that by which it dies 49 Why say more (about this)?
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** I radiate heat and withhold and send forth the rain. I am immortality as well as death personified. O Arjuna I am being and non-being both.
 </details>
 </details>
 
@@ -137,21 +127,16 @@ Sloka
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-सदसच्चाह मेव - सत् असत्‌ ऎरडू नाने, ऎंदरॆ सद्यद्वा ते - ई वत्रमानकालदल्लि यावुदु इरुत्तदो अथवा असत्यततीतमनागत॰च - यावुदु ईगिल्लदॆ भूत कालदल्लागलि इद्द, भविष्यत्कालदल्लागलि इरुव सावस्थावस्थित चिद चिद्दस्तु शरीरतया - समस्तगळाद अवस्थॆगळल्लू इरुव समस्त चिद चिद्वस्तुगळन्नू शरीरवागि हॊंदिरुवदरिंद, तत्तप्प कारोहमेव - आया प्रकारवागिरुवनु नाने ; श्री पराशरु, “यदस्तियनास्ति च विप्रवर” ऎंबल्लि (वि. पु २-१२-३८) *आस्ति नास्ति” शब्दगळल्लि अ शब्ददिंद हेळल्पडुव स्वरूप पिकारविल्लदिरुव चिद्वर्गवॆल्लवू, नास्ति शब्द वाच्यवाद समस्त अचेनवर्गवू श्री महाविष्णुवे ऎंदु तम्म प्रिय शिष्यराद मैत्रेयरिगॆ उपदेशिसिरुत्तारॆ; इदू एतरिंद ऎंदरॆ विष्णुवु सत्व विश्वक्कू आत्मावादुदरिंद, हीगॆ विश्वतोमुख त्ववु अल्लियू उपपादितवु. किमत्रबहुनोन ऎंबुदरिंद, सदसच्चाह मेव ऎंदु सामानाधिकरण्यक्तियु निगमन माडल्पट्टितॆंदु तिळिसुव संदर्भ दल्लि, आहंक्रतुः ऎ॰दारंभि, सदसच्चाहं ऎंदु पूरैसिदुदर अभिप्राय वेनॆंबुदन्नु मुंदिन वाक्यदिंद स्पष्ट पडिसुत्तारॆ.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-In the same way, it is who let out rain during the ramy season I alone am that which is opposed to death and am also death I alone am that by which the world lives and that by which it dies 49 Why say more (about this)? It is I who am both that which exists and that which does not exist That which exists is what is in existence at the prescat time That which does not exist is what has already taken place and what has not yet taken place The morning is that, on accourt of (all) .telligent and non-intelligent tbmgs existing in all st. tes bemg My body, Lalone am existent, having all things for My mode: 440 In this way, they 441 too worlup Me, continuously meditating, through the realisation of (My) oneness, that because of the entire universe as differentiated mto names and form, marked by diversity in various ways, being My body, I alone exist having them for My mode, 442
+सदसच्चाह मेव - सत् असत्‌ ऎरडू नाने, ऎन्दरॆ सद् यद् वर्तते - ई वत्रमानकालदल्लि यावुदु इरुत्तदो अथवा असत्यततीतमनागतञ्च - यावुदु ईगिल्लदॆ भूत कालदल्लागलि इद्द, भविष्यत्कालदल्लागलि इरुव सावस्थावस्थित चिद चिद्दस्तु शरीरतया - समस्तगळाद अवस्थॆगळल्लू इरुव समस्त चिद चिद्वस्तुगळन्नू शरीरवागि हॊन्दिरुवदरिन्द, तत्तत्प्रकारो ऽहम् - आया प्रकारवागिरुवनु नाने; श्री पराशरु, “यदस्तियनास्ति च विप्रवर” ऎम्बल्लि (वि. पु २-१२-३८) *आस्ति नास्ति” शब्दगळल्लि अ शब्ददिन्द हेळल्पडुव स्वरूप पिकारविल्लदिरुव चिद्वर्गवॆल्लवू, नास्ति शब्द वाच्यवाद समस्त अचेनवर्गवू श्री महाविष्णुवे ऎन्दु तम्म प्रिय शिष्यराद मैत्रेयरिगॆ उपदेशिसिरुत्तारॆ; इदू एतरिन्द ऎन्दरॆ विष्णुवु सत्व विश्वक्कू आत्मावादुदरिन्द, हीगॆ विश्वतोमुख त्ववु अल्लियू उपपादितवु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-I am both the conditions, those by which men live and those by which they die; what is present is Myself and what existed and that yet to come are all Myself.
+Through Agni, sun, I produce heat, withhold rain during summer, pour out rain during rainy season.
 
-Sentient and non- sentient entities constitute My body.
+I am both the conditions, those by which men live and those by which they die; what is present is Myself and what existed and that yet to come are all Myself.
 </details>
 </details>
 
@@ -179,16 +164,14 @@ Bhagavan says in the 10th chapter that HE will tell about the primary ones among
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-एवं - ई प्रकारवागि ऎंदरॆ मेलॆ शरीरात्मभाव निमित्तवाद सामानाधिकरण्यदिंद हेळिरुव मेरिगॆ बहुधा - बहुविधवागि, पृथन बेरॆयागि तोरुवहागॆ, विभक्त नान रूपावस्थित क जगच्छरीरतया - विभागिसल्पट्टु व्यवहारक्कॆ योग्यवाद नामरूपगळिंद इरुव समस्त जगत्तन्नू शरीरवागि हॊंदिरुवदरिंद, तत्रकारः आ जगद्रूपवागिरुववनु ऎंदरॆ समस्त जगत्तू अपृथक्सिद्द विशेषणवागि, अहमे नावस्थित:-नाने इरुववनु, इति-ऎंदु, एकत्वज्ञानेन-ऒंदे ऎंब ज्ञानदिंद, ऎंदरॆ जगद्विशिष्टनागि ऒब्बने ऎंब विशिष्टाद्वितज्ञानदिंद अनुसंदधानात्म
-
-अनुसंधान माडुववरागि, मामुपासते - आ महात्मराद ज्ञानिगळु नन्नन्नु उपासनॆयन्नु माडुत्तारॆ. आदुदरिंद शरीरात्मभावदिंद एकत्वानुसंधानवे समंजसवाद एकत्ववे विना स्वरूपैक्य रूप एकत्वदिंद सामानाधिकरण्यवु सिद्दि सुवदिल्लवु.
+किमत्रबहुनोन ऎम्बुदरिन्द, सदसच्चाह मेव ऎन्दु सामानाधिकरण्यक्तियु निगमन माडल्पट्टितॆन्दु तिळिसुव सन्दर्भ दल्लि, आहङ्क्रतुः ऎन्दारम्भि, सदसच्चाहं ऎन्दु पूरैसिदुदर अभिप्राय वेनॆम्बुदन्नु मुन्दिन वाक्यदिन्द स्पष्ट पडिसुत्तारॆ. एवं - ई प्रकारवागि ऎन्दरॆ मेलॆ शरीरात्मभाव निमित्तवाद सामानाधिकरण्यदिन्द हेळिरुव मेरिगॆ बहुधा - बहुविधवागि, पृथन बेरॆयागि तोरुवहागॆ, विभक्तनामरूपावस्थितकृत्स्नजगच्छरीरतया - विभागिसल्पट्टु व्यवहारक्कॆ योग्यवाद नामरूपगळिन्द इरुव समस्त जगत्तन्नू शरीरवागि हॊन्दिरुवदरिन्द, तत्रकारः आ जगद्रूपवागिरुववनु ऎन्दरॆ समस्त जगत्तू अपृथक्सिद्द विशेषणवागि, अहमे नावस्थित:-नाने इरुववनु, इति-ऎन्दु, एकत्वज्ञानेन-ऒन्दे ऎम्ब ज्ञानदिन्द, ऎन्दरॆ जगद्विशिष्टनागि ऒब्बने ऎम्ब विशिष्टाद्वितज्ञानदिन्द अनुसन्दधानात्म नवध्याय अनुसन्धान माडुववरागि, माम् उपासते - आ महात्मराद ज्ञानिगळु नन्नन्नु उपासनॆयन्नु माडुत्तारॆ. आदुदरिन्द शरीरात्मभावदिन्द एकत्वानुसन्धानवे समञ्जसवाद एकत्ववे विना स्वरूपैक्य रूप एकत्वदिन्द सामानाधिकरण्यवु सिद्दि सुवदिल्लवु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-The wise worship Me realising that my essential unity in terms of the entire universe replete with names and forms and abounding in pluralities forming My body (19).
+Sentient and non- sentient entities constitute My body.
 </details>
 </details>
 
@@ -201,18 +184,19 @@ The wise worship Me realising that my essential unity in terms of the entire uni
 Thus, after depiciting the character of the noble-minded, whose enjoyment consists of only the experience of the Lord, and in order to bring into bolder relief their greatness, He describes the behaviour of ignorant men who covet the objects of desire.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-विशिष्टाद्रॆत भावक्कॆ मात्रवे गीता वाक्यगळु सर्वसमंज सवा गुत्तवॆंबुदन्नु इल्लियू इन्नू अनेक कडॆगळल्लू ऊहिसबहुदु. साक्षात्तागि स्वरूपैक्यवु ऎल्लियू बोधिसल्पडलिल्लवु. भेदवु ग्रंथादियल्लि ग्रंथ मध दल्लि अनेक कडॆगळल्लू उपसंहारदल्लि उपपादितवॆंदु हिंदॆये प्रदर्शिसिरु तेवॆ. हागादरॆ ऐक्य हेगॆ ऎंदरॆ शरीरात्मभावदिंदुंटागुव विशिष्टतॆयिंद ऐक्यवु. इदीग १५ नॆय श्लोकद एकन पृथन ऎंब पदगळ
-
-अर्थवॆंब भाववु.
+विशिष्टाद्रॆत भावक्कॆ मात्रवे गीता वाक्यगळु सर्वसमञ्ज सवा गुत्तवॆम्बुदन्नु इल्लियू इन्नू अनेक कडॆगळल्लू ऊहिसबहुदु. साक्षात्तागि स्वरूपैक्यवु ऎल्लियू बोधिसल्पडलिल्लवु. भेदवु ग्रन्थादियल्लि ग्रन्थ मध दल्लि अनेक कडॆगळल्लू उपसंहारदल्लि उपपादितवॆन्दु हिन्दॆये प्रदर्शिसिरु तेवॆ. हागादरॆ ऐक्य हेगॆ ऎन्दरॆ शरीरात्मभावदिन्दुण्टागुव विशिष्टतॆयिन्द ऐक्यवु. इदीग १५ नॆय श्लोकद एकन पृथन ऎम्ब पदगळ अर्थवॆम्ब भाववु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Thus, after having expounded the mode of life of the great-minded sages, whose enjoyments consist only of the experience of the Lord, and in order to demonstrate their greatness, He (Sri Krana) proceeds to
+It is I who am both that which exists and that which does not exist That which exists is what is in existence at the prescat time That which does not exist is what has already taken place and what has not yet taken place The morning is that, on accourt of (all) .telligent and non-intelligent tbmgs existing in all st. tes bemg My body, Lalone am existent, having all things for My mode: 440 In this way, they 441 too worlup Me, continuously meditating, through the realisation of (My) oneness, that because of the entire universe as differentiated mto names and form, marked by diversity in various ways, being My body, I alone exist having them for My mode, 442 Thus, after having expounded the mode of life of the great-minded sages, whose enjoyments consist only of the experience of the Lord, and in order to demonstrate their greatness, He (Sri Krana) proceeds to ate the mode of life of the ignorant who seek after objects of desire
+</details>
 
-ate the mode of life of the ignorant who seek after objects of desire
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+The wise worship Me realising that my essential unity in terms of the entire universe replete with names and forms and abounding in pluralities forming My body (19).
 </details>
 </details>
 </details>

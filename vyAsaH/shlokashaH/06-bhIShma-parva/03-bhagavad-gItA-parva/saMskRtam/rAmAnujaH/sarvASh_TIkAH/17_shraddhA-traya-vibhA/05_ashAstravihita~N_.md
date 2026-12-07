@@ -76,7 +76,7 @@ Sloka
 **Translation:** Those men who perform severe penances and sacrifices which are not ordained in SAsthram, and are with pride and ego, and the strength of lust, attachment …
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[६-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -88,7 +88,7 @@ Sloka
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** Men of saathvika disposition worship gods; the Rajas type worship yakshaas and Raakshaas. And others of Tamas type, worship the spirits of the dead and hosts of ghosts (bhoothas).
+**Gita Meaning:** Men who practise dire austerity not conforming to shaastras, full of hypo- crisy and ostentation, and obsessed with the force of sensual desires and passion,
 
 [[६-तमस्य व्याख्या दृश्या।]]
 </details>

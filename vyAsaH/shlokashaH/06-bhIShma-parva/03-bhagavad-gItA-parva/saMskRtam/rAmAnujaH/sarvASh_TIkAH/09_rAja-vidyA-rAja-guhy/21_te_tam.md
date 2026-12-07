@@ -77,7 +77,7 @@ title = "21 ते तम्"
 **अश्नन्ति** भुञ्जते; अनुभवन्तीत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२०-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -106,13 +106,9 @@ title = "21 ते तम्"
 **मर्त्य**-शब्देन भू-लोके ऽप्य् अस्थिरत्वं द्योतितम्।
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-20 Those who follow (merely) the three Vedas, who drink the soma (purce) and who are purified of (their) sins, worship Me by means of sacrifices and pray for being allowed to go to Scarga After going to the happy world of the chef of the gods, they enjoy in the celestial regions the celestial enjoyments of the gods
-
-21 After enjoying the extensive world of Svarga, they enter again the world of the mortals, on then merit disappearing through decrease In this manner the followers of the religious teachings of the three Vedas, who are desirous of attaining objects of desire, gain (only) the going and the
-
-coming
+**Gita Meaning:** But there are those always who worship Me with exclusive devotion; think of Me desiring eternal union with Me. I carry
 </details>
 </details>
 
@@ -148,22 +144,12 @@ Thus, lacking in the knowledge established in the Vedanta and desiring only the 
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-The triple science is made up of three sciences consisting of (the Vedas known as) the Rq Yapus and Saman Those who follow the triple science are those who are devoted merely to the triple science, but they are not devoted to the Vedanta (or Trayyanta) The great souls, 11 deed, who are devoted to the Vedanta, know Me in the manner des cribed earlier to be the only object to be krown from all the Vedas Holding Me to be the only object of attement, they worship Ma xclusively through reciting My nem and similar actions, induced by exce ding devotion to Me, and also through the sacrifice of know- ledge
-
-But the followers of the triple science drink the soma juice, constituting the consecrated remains of sacrifices m honu merely of Indra and other gods by themselves, as taught in the Vedas Purified of sms, that is, purified from the sins that stand in the way
-
-of the attainment of Starga, they, by means of sacrifices in which Indra and others by themselves are regards the gods (to be propitiated) really worship Me in their forms But they do not know that I exist
-
-in that way, and they pray for being allowed to go to Svarga After going to the world of the chief of the gods, which is happy that 1, not associated with misery, they enjoy everywhere there the celestial enjoyments of the gods After enjoying that extensive world of Svarqa, they enter again the world of the mortals, or then menit, which forms the cause of that experience (of Svarga), disappearing through decrease In this way, those who are devoid of the knowledge esta- blished in Vedanta and are desirous of atteming Scarga and sunlar objects of desire, follow the teaching of three Vedas by itself and gain (only) the going and the coming The meaning is that, after enjoying the triffling and evanescent Svarga and such other objects of desire they turn again and again (to birth)
+20 Those who follow (merely) the three Vedas, who drink the soma (purce) and who are purified of (their) sins, worship Me by means of sacrifices and pray for being allowed to go to Scarga After going to the happy world of the chef of the gods, they enjoy in the celestial regions the celestial enjoyments of the gods 21 After enjoying the extensive world of Svarga, they enter again the world of the mortals, on then merit disappearing through decrease In this manner the followers of the religious teachings of the three Vedas, who are desirous of attaining objects of desire, gain (only) the going and the coming The triple science is made up of three sciences consisting of (the Vedas known as) the Rq Yapus and Saman Those who follow the triple science are those who are devoted merely to the triple science, but they are not devoted to the Vedanta (or Trayyanta) The great souls, 11 deed, who are devoted to the Vedanta, know Me in the manner des cribed earlier to be the only object to be krown from all the Vedas Holding Me to be the only object of attement, they worship Ma xclusively through reciting My nem and similar actions, induced by exce ding devotion to Me, and also through the sacrifice of know- ledge But the followers of the triple science drink the soma juice, constituting the consecrated remains of sacrifices m honu merely of Indra and other gods by themselves, as taught in the Vedas Purified of sms, that is, purified from the sins that stand in the way of the attainment of Starga, they, by means of sacrifices in which Indra and others by themselves are regards the gods (to be propitiated) really worship Me in their forms But they do not know that I exist in that way, and they pray for being allowed to go to Svarga After going to the world of the chief of the gods, which is happy that 1, not associated with misery, they enjoy everywhere there the celestial enjoyments of the gods After enjoying that extensive world of Svarqa, they enter again the world of the mortals, or then menit, which forms the cause of that experience (of Svarga), disappearing through decrease In this way, those who are devoid of the knowledge esta- blished in Vedanta and are desirous of atteming Scarga and sunlar objects of desire, follow the teaching of three Vedas by itself and gain (only) the going and the coming The meaning is that, after enjoying the triffling and evanescent Svarga and such other objects of desire they turn again and again (to birth) He (Sri Krsna now) proceeds to pont out that because the great souls, engaging in meditation on Me than which nothing is, doarer, attam Me whose bliss is boundless and unsurpassed, nd do not return, therefore are they distinguished
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning:** But there are those always who worship Me with exclusive devotion; think of Me desiring eternal union with Me. I carry
-
 But after enjoying the heavenly pleasures until the results of their pious activities last they return to the mortal world.
-
-Desiring the heavenly pleasures alone and not having the Vedantic knowledge, they follow Vedic teachings about sacrificial rites, and keep retuning to samsaara once the temporary pleasures at the heaven end (21).
 </details>
 </details>
 
@@ -178,11 +164,14 @@ But the great souls meditating on Me, who am incomparably dear to them, attain b
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-He (Sri Krsna now) proceeds to pont out that because the great souls, engaging in meditation on Me than which nothing is, doarer, attam Me whose bliss is boundless and unsurpassed, nd do not return, therefore are they distinguished
-
 **Notes:**  
 443 Sri Sankara understands by punya the fruit of virtuous actions (punya phala) T C explains the term to indicate freedom from the misery caused by sins and removable by the effect of meritorious actions, or the state of abundant happiness to be gained by such actions  
 444 Ananyah '18 taken by Sri Madhva to refer to those who think of nothing other than the Lord and by Sri Sankara to mean those who have rt lised that they are one with the Lord
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Desiring the heavenly pleasures alone and not having the Vedantic knowledge, they follow Vedic teachings about sacrificial rites, and keep retuning to samsaara once the temporary pleasures at the heaven end (21).
 </details>
 </details>
 </details>

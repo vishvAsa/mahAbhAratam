@@ -28,76 +28,30 @@ Sanjaya continued: The high-minded Arjuna, extremely kind, deeply friendly, and 
 किं बहुना, सर्वेश्वरेश्वरेण मम हित-तमोपदेशिना भवतोक्तत्वे ऽपीति भावः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यार्थ-२६नॆय शोकदिंद अध्यायद कॊनॆयवरिगिन संग्रह तात्सरवन्न नुग्रहिसुत्तारॆ. सतु पार्थ-आ अर्जुननादरो, महामना- बहळ क्षेशगळन्नु कॊट्ट वास्तव शत्रुगळादरू बंधुगळादुदरिंद अवरु, त्रैलोक्याधिपत्यक्का गियू अवरन्नु कॊल्लॆनु ऎंदु हेळिदुदरिंद महत्ताद उदार मनस्सनाद, परम कारुणिक तन्न शत्रुगळॆंदु चन्नागि तिळिदरू, मूलदल्लि अप्रतीकारं ऎंबुदरिंद तोरिबरुव अर्थवु. अर्जुन मात्रवे अल्लदॆ आतन सहोदररू सह परम कारु णिकरे, भीमनू परम कारुणिकनो ऎंदरॆ अधर्मिगळिंद तॊंदरॆ पट्ट वर विषयदल्लि परम कारुणिकने सरि; बकासुर वृत्तांतदल्लि ब्राह्मण पुत्रनिगॆ बदलागि तानु सायलु यत्निसिदवनु, दौपदिय अवमानक्कॆ मरुगि दुर्योधन दुशा सनर नाशवन्नु संकल्पिसिदवनु, आकॆय कष्टक्कॆ मरुगि कीचकनन्नु वधिसिदवनु. दीर बंधुः - इवरु पितृगळु, इवरु पितामहरु, इवरु आचार्यरु इवरु बाल्यदल्लि साकिदवरु हीगॆल्ला भाविसुव दीर्घ बंधुवाद, अथवा इवरुगळॆल्ला ऎष्टु अपकारमाडिदरू तनगॆ अवरल्लिरुव बंधुभाववू स्नेहवू ऎंदिगू होगदे इरुववनु, परमधारिगळ - आततायिगळागिद्दरू इवरुगळन्नु कॊंदरॆ अधर्मवू, पापवू, नरकवू, कुलनाशवू, वर्णसंकरवू इत्यादि अनर्थगळुं टागुत्तवॆ ऎंदु भाविसिदुदरिंद परमधार्मिकनाद, सभात्मक - हीगॆ तन्न हागॆये गुणाढरागिरुव भ्रातृगळन्नु हॊंदिरुव, एकॆंदरॆ, “अर्ना” “नः” “वयं” “अस्माभिः” इत्यादि पदगळन्ने अर्जुननु उपयोगिसि हीगॆ बंदु
+भाष्यार्थ-२६नॆय शोकदिन्द अध्यायद कॊनॆयवरिगिन सङ्ग्रह तात्सरवन्न नुग्रहिसुत्तारॆ. सतु पार्थ-आ अर्जुननादरो, महामना- बहळ क्षेशगळन्नु कॊट्ट वास्तव शत्रुगळादरू बन्धुगळादुदरिन्द अवरु, त्रैलोक्याधिपत्यक्का गियू अवरन्नु कॊल्लॆनु ऎन्दु हेळिदुदरिन्द महत्ताद उदार मनस्सनाद, परम कारुणिक तन्न शत्रुगळॆन्दु चन्नागि तिळिदरू, मूलदल्लि अप्रतीकारं ऎम्बुदरिन्द तोरिबरुव अर्थवु. अर्जुन मात्रवे अल्लदॆ आतन सहोदररू सह परम कारु णिकरे, भीमनू परम कारुणिकनो ऎन्दरॆ अधर्मिगळिन्द तॊन्दरॆ पट्ट वर विषयदल्लि परम कारुणिकने सरि; बकासुर वृत्तान्तदल्लि ब्राह्मण पुत्रनिगॆ बदलागि तानु सायलु यत्निसिदवनु, दौपदिय अवमानक्कॆ मरुगि दुर्योधन दुशा सनर नाशवन्नु सङ्कल्पिसिदवनु, आकॆय कष्टक्कॆ मरुगि कीचकनन्नु वधिसिदवनु. दीर्घबन्धुः - इवरु पितृगळु, इवरु पितामहरु, इवरु आचार्यरु इवरु बाल्यदल्लि साकिदवरु हीगॆल्ला भाविसुव दीर्घ बन्धुवाद, अथवा इवरुगळॆल्ला ऎष्टु अपकारमाडिदरू तनगॆ अवरल्लिरुव बन्धुभाववू स्नेहवू ऎन्दिगू होगदे इरुववनु, परमधारिगळ - आततायिगळागिद्दरू इवरुगळन्नु कॊन्दरॆ अधर्मवू, पापवू, नरकवू, कुलनाशवू, वर्णसङ्करवू इत्यादि अनर्थगळुं टागुत्तवॆ ऎन्दु भाविसिदुदरिन्द परमधार्मिकनाद, सभात्मक - हीगॆ तन्न हागॆये गुणाढरागिरुव भ्रातृगळन्नु हॊन्दिरुव, एकॆन्दरॆ, “अर्ना” “नः” “वयं” “अस्माभिः” इत्यादि पदगळन्ने अर्जुननु उपयोगिसि हीगॆ बन्दु
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-26 Then, Arjuna saw standing there fathers, grandfathers, pre- ceptors, maternal uncles, brothers, sons, grandsons and also friends
+26 Then, Arjuna saw standing there fathers, grandfathers, pre- ceptors, maternal uncles, brothers, sons, grandsons and also friends 27 Fathers-in-law and entranate friends on both the armies Seeing all (his) kinsmen thus drawn up for battle, (Arjuna) that son of Kunts 28 Was on whelmed by supreme compassion and spoke grieving, as follows ARJUNA SAID Seeing these kinsmen, who have come here, eager for war 29 My limbs give away, my mouth dries up, my body trembles, and the hairs stand on end 30 (The bow) Gāndiva slaps away from my hand, and even my skcon burns everywhere I am unable to remain in any position, and my mind seems to whirl 31 I see evil omens also, O Krsna (Kesava), and do not forsee any good to follow killing my own people in battle 32 I do not wash for victory.
 
-27 Fathers-in-law and entranate friends on both the armies Seeing all (his) kinsmen thus drawn up for battle, (Arjuna) that son of Kunts
+O Krsnal nor for the kingdom, nor for pleasures Of what use to us, O Krsna (Govinda), is a kingdom, of what use are enjoyments or even life (itself)?
 
-28 Was on whelmed by supreme compassion and spoke grieving, as follows
-
-ARJUNA SAID
-
-Seeing these kinsmen, who have come here,
-
-eager
-
-for war
-
-29 My limbs give away, my mouth dries up, my body trembles, and the hairs stand on end
-
-30 (The bow) Gāndiva slaps away from my hand, and even my skcon burns everywhere I am unable to remain in any position, and my mind seems to whirl
-
-31 I see evil omens also, O Krsna (Kesava), and do not forsee any good to follow killing my own people in battle
-
-32 I do not wash for victory. O Krsnal nor for the kingdom, nor for pleasures Of what use to us, O Krsna (Govinda), is a kingdom, of what use are enjoyments or even life (itself)?
-
-33 Those for whose sake the kingdom, enjoyments and pleasures are desired by us, they themselves are arrayed for battle, queing up (ie, risking) their lives and wealth
-
-34 Preceptors, fathers, sons and similarly also grandfathers, maternal uncles, fathers-in-law and also other kinsmen.
+33 Those for whose sake the kingdom, enjoyments and pleasures are desired by us, they themselves are arrayed for battle, queing up (ie, risking) their lives and wealth 34 Preceptors, fathers, sons and similarly also grandfathers, maternal uncles, fathers-in-law and also other kinsmen.
 
 35 These I do not wish to kill, though assaulted, O Krsna (Madhu- sudana), even for the kingship of the three worlds How much less for the sake of the earth?
 
-36 What joy will come to us, O Krsna (Janardana), by killing the sons of Dhrtarastra? Only sin will come to us by halling these felons 18
+36 What joy will come to us, O Krsna (Janardana), by killing the sons of Dhrtarastra?
 
-37 Therefore, it is not meet for us to slay the sons of Dhrtarastra urth their kinsmen How, indeed, after killing our own people, can we become full of joy, O Krsna (Madhava)?
+Only sin will come to us by halling these felons 18 37 Therefore, it is not meet for us to slay the sons of Dhrtarastra urth their kinsmen How, indeed, after killing our own people, can we become full of joy, O Krsna (Madhava)?
 
-38 If these men whose minds are overwhelmed by greed, do not see the evil brought about by the destruction of the family and sin in trea- chery towards friends,
-
-39 Should it not be knowm, O Krsna (Janardana), by us who see well the evil brought about by the destruction of the family, how to recont from this sin?
+38 If these men whose minds are overwhelmed by greed, do not see the evil brought about by the destruction of the family and sin in trea- chery towards friends, 39 Should it not be knowm, O Krsna (Janardana), by us who see well the evil brought about by the destruction of the family, how to recont from this sin?
 
 40 If the family is destroyed, the eternal family virtues perish When righteousness is lost, unrighteousness indeed conquers the whole family.
 
-41 As a result of being dominated by unrighteousness, family women get defiled And when women are defiled, O Krona (Varsneya), the mizing up of custes will come about
-
-12 In regard to the destroyers of the family and the family (ruined by them), the mixing up (of castes) makes for hell The manes of their ancestors will, indeed, fall, deprived of the ceremonial offerings of food
-
-and water
-
-43 Caste-dutses and eternal family-virtues will be destroyed by these sins of the family-destroyers, which create the confusion of castes
-
-44 We hear, O Krsna (Janardana), that residence in hell becomes permanent for these men, whose family-virtues have been destroyed
-
-Alas, aluck, we are resolved on committing a great sin, ance, out of greed for the kingdom and (its) pleasures, we have set out to kill our own kinsmen
-
-46 If the sons of Dhrtarastra, with weaons in their hands, kill me. who am unarmed and have no desire to hit back, that would be far better for me
-
-SANJAYA SAID
-
-17 In the midst of (preparations for) war, thus saying, Arjuna, with his mind agitated by grief, threw down his bow, along with the arrows, and sank down on the floor of the chariot
-
-(Sanjaya continued)" But he, Arjuna (Partha), is highminded, extremely compassionate, wide-ranging and unshaken in his family affections and highly righteous 19 In spite of the fact that he, along with his brothers, was very often (sought to be) trapped by the burning of the lac-house20 and such other cruel murderous devices, when he saw your (ie Dhitarastra's) men who were about to be killed by him, with the aid of the Supreme Person Himself, he felt thoroughly prostrated in the whole body on account of affection for his kindred, his supreme compassion and tear of (failure to discriminate between) righteousness and unrighteousness and saying, "I shall not fight at all,' with his mind distracted by sorrow at the idea of losing his kindred, he threw down lus bow along with the arrows and sat down on the floor of the chariot "1
-
-**Notes:**  
-18 Atatayinah, translated as felons', refers to persons guilty of six kinds of crimes-arson, poisoning, murder by offensive weapons, robbery with Violence, forcible seizure of lands and kidnapping of married women To kill them is no crime, nor sin according to the Smrtis (Duryodhana and his brothers and friends were guilty of all the six kinds of crime)  
-19 Arjuna's reluctance to fight against men kinsmen only in name shows him to be high minded His compassion is seen in his unwillingness to hurt even enemies His regard for the moral law and fear of sin indicate his righteous. ness (7 (')  
-20 Among the attempts made by Duryodhana to trap and kill the Pandavas, one was to decoy them into a house made of inflammable lac which was later set on fire But they managed to escape (M BI 154-163)  
-21 Like one bent on prayoparesa, sitting down in expectation of death, adds the T C
+41 As a result of being dominated by unrighteousness, family women get defiled And when women are defiled, O Krona (Varsneya), the mizing up of custes will come about 12 In regard to the destroyers of the family and the family (ruined by them), the mixing up (of castes) makes for hell The manes of their ancestors will, indeed, fall, deprived of the ceremonial offerings of food and water 43 Caste-dutses and eternal family-virtues will be destroyed by these sins of the family-destroyers, which create the confusion of castes 44 We hear, O Krsna (Janardana), that residence in hell becomes permanent for these men, whose family-virtues have been destroyed Alas, aluck, we are resolved on committing a great sin, ance, out of greed for the kingdom and (its) pleasures, we have set out to kill our own kinsmen 46 If the sons of Dhrtarastra, with weaons in their hands, kill me. who am unarmed and have no desire to hit back, that would be far better for me SANJAYA SAID 17 In the midst of (preparations for) war, thus saying, Arjuna, with his mind agitated by grief, threw down his bow, along with the arrows, and sank down on the floor of the chariot (Sanjaya continued)" But he, Arjuna (Partha), is highminded, extremely compassionate, wide-ranging and unshaken in his family affections and highly righteous 19 In spite of the fact that he, along with his brothers, was very often (sought to be) trapped by the burning of the lac-house20 and such other cruel murderous devices, when he saw your (ie Dhitarastra's) men who were about to be killed by him, with the aid of the Supreme Person Himself, he felt thoroughly prostrated in the whole body on account of affection for his kindred, his supreme compassion and tear of (failure to discriminate between) righteousness and unrighteousness and saying, "I shall not fight at all,' with his mind distracted by sorrow at the idea of losing his kindred, he threw down lus bow along with the arrows and sat down on the floor of the chariot "1
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -141,6 +95,15 @@ So he threw away his bow and arrow and sat on the chariot as if to fast to death
 प्रायोपवेशादि-पर इव **रथोपस्थे** रथि-स्थानाद् विनिवृत्य रथोत्सङ्ग **उपाविशद्** इति भावः।
 
 इति कवि-तार्किक-सिंहस्य सर्व-तन्त्र-स्वतन्त्रस्य श्रीमद्-वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+18 Atatayinah, translated as felons', refers to persons guilty of six kinds of crimes-arson, poisoning, murder by offensive weapons, robbery with Violence, forcible seizure of lands and kidnapping of married women To kill them is no crime, nor sin according to the Smrtis (Duryodhana and his brothers and friends were guilty of all the six kinds of crime)  
+19 Arjuna's reluctance to fight against men kinsmen only in name shows him to be high minded His compassion is seen in his unwillingness to hurt even enemies His regard for the moral law and fear of sin indicate his righteous. ness (7 (')  
+20 Among the attempts made by Duryodhana to trap and kill the Pandavas, one was to decoy them into a house made of inflammable lac which was later set on fire But they managed to escape (M BI 154-163)  
+21 Like one bent on prayoparesa, sitting down in expectation of death, adds the T C
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

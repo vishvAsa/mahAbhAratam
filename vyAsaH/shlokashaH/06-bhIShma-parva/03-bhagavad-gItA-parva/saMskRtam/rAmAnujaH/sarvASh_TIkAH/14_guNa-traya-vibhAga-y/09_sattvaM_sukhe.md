@@ -51,31 +51,23 @@ One more thing explained by this is – even sushupti is an effect of tamas. Sin
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-भाष्यावतारिकय अर्थवु-हिंदॆ मूरु श्लोकगळल्लि मुख्यवागि ग्रहिसतक्क विषयगळन्नु सहिसि ई श्लोकदल्लि हेळुत्तारॆंदु अवतारिकॆ यन्नु पुनरुक्ति दोषविल्लवॆंबभावनॆयिंद अनुग्रहिसिरुत्तारॆ. सत्यादीनां- सत्वरजस्तमोगुणगळिंदुंटाद, बंधद्वारभूतेषु - पुनर्जन्मगळिगॆ मूल कारणवादवुगळल्लि, प्रधानान्याह - मुख्यवादवुगळन्नु हेळुत्तारॆ.
+भाष्यावतारिकय अर्थवु-हिन्दॆ मूरु श्लोकगळल्लि मुख्यवागि ग्रहिसतक्क विषयगळन्नु सहिसि ई श्लोकदल्लि हेळुत्तारॆन्दु अवतारिकॆ यन्नु पुनरुक्ति दोषविल्लवॆम्बभावनॆयिन्द अनुग्रहिसिरुत्तारॆ. सत्यादीनां- सत्वरजस्तमोगुणगळिन्दुण्टाद, बन्धद्वारभूतेषु - पुनर्जन्मगळिगॆ मूल कारणवादवुगळल्लि, प्रधानान्याह - मुख्यवादवुगळन्नु हेळुत्तारॆ.
 
-मूलक्कॆ अर्थवु ई गुणगळ विषयदल्लि मुख्यवागि ग्रहिसतक्क विषय गळु यावुवॆंदरॆ हेळुत्तारॆ. सत्वगुणवु सुखवन्नुंटुमाडुव प्रवृत्ति गळिगू, रजस्सु इंद्रियोपभोगगळिगॆ कारणवाद प्रवृत्तिगळिगू, तमस्सु ज्ञानविपर्यवन्नुंटुमाडि प्रमाद रूपप्रवृत्तिगळिगू कारणवागुत्तवॆंदु हेळुत्तारॆ. सत्य - सत्वगुणवु, सुखे - सुखवन्नुंटुमाडुवदरल्लि, संज यति - संबंधवन्नुंटुमाडुत्तदॆ ऎंदरॆ सुखवन्नु बयसुव हागॆ माडु इदॆ, हागॆये रजस्सु, करणि करणि - विषयोपभोगकरगळल्लि, संजयति - संबंधवन्नु अपेक्षिसुव हागॆ माडुत्तदॆ ; उत - मत्तु, हागॆये, तमः - तमस्सु, ज्ञानमानृत्य - यथार्थ ज्ञानक्कॆ आवरणवागि परिणमिसि, प्रमादे प्रमादवन्नुंटुमाडुवदरल्लि, संजयति - संबंधवन्नुंटुमाडुत्तदॆ. मुख्य वागि भ्रमज्ञानक्कॆ कारणवागुत्तदॆंब भाववु. "Fl
+मूलक्कॆ अर्थवु ई गुणगळ विषयदल्लि मुख्यवागि ग्रहिसतक्क विषय गळु यावुवॆन्दरॆ हेळुत्तारॆ. सत्वगुणवु सुखवन्नुण्टुमाडुव प्रवृत्ति गळिगू, रजस्सु इन्द्रियोपभोगगळिगॆ कारणवाद प्रवृत्तिगळिगू, तमस्सु ज्ञानविपर्यवन्नुण्टुमाडि प्रमाद रूपप्रवृत्तिगळिगू कारणवागुत्तवॆन्दु हेळुत्तारॆ. सत्य - सत्वगुणवु, सुखे - सुखवन्नुण्टुमाडुवदरल्लि, सञ्ज यति - सम्बन्धवन्नुण्टुमाडुत्तदॆ ऎन्दरॆ सुखवन्नु बयसुव हागॆ माडु इदॆ, हागॆये रजस्सु, करणि करणि - विषयोपभोगकरगळल्लि, सञ्जयति - सम्बन्धवन्नु अपेक्षिसुव हागॆ माडुत्तदॆ; उत - मत्तु, हागॆये, तमः - तमस्सु, ज्ञानमावृत्य - यथार्थ ज्ञानक्कॆ आवरणवागि परिणमिसि, प्रमादे प्रमादवन्नुण्टुमाडुवदरल्लि, सञ्जयति - सम्बन्धवन्नुण्टुमाडुत्तदॆ. मुख्य वागि भ्रमज्ञानक्कॆ कारणवागुत्तदॆम्ब भाववु. "Fl
 
-भाष्यार्थवु-सत्वं - सत्वगुणवु, सुखसण्ण प्रधानम् - सुख संबंधवे प्रधानवागिवुळ्ळद्दु ; इदु सत्वं सुख संजयति ऎंबुदर अभिप्रायवु ; संजयति ऎंब क्रियापदद अर्थवे सण्ण प्रधानव' ऎंबुदरिंद हेळल्प मृतु; सत्व गुणवु मुख्यवागि माडतक्कद्देनु ऎंदरॆ सुखवन्नुंटुमाडु वदु अदर कॆलसवु ; इल्लि सुख शब्ददिंद श्रेयस्सन्नुंटुमाडुव अनुकूल दॆशॆयु हेळल्पट्टितु. रजस्त्र मोगुणगळिंद इंतह दॆशॆयु उंटागुवुदिल्ल वॆंबुदु, इदरिंद ज्योतितवु. हिंदॆ ६नॆय श्लोकदल्लि ज्ञान संगवन्नू उंटुमाडुत्तदॆ ऎंदु हेळिदुदु, आ ज्ञानसङ्गवू कूड सुखसण्णवन्नुंटु माडुवुदक्कॆ योग्यवादुदागुत्तदॆंब भाववु. हीगॆ अनुकूल प्रवृत्ति युंटागुवदरिंदले, उत्तरोत्तर निरतिशय सुखक्कू कूड ई सत्ववु
-
-हेतुवागुत्तदॆंबुदे,
-
-* ऊर्ध्वं गच्छन्ति सत्व स्थाः” (गी, १४, १८) ऎंदु मुंदॆ हेळल्पडुत्तदॆ ; रजति करस प्रधानव - रजोगुणवु कर सण्णवे ऎंदरॆ विषयोप भोगप्रवृत्तिये प्रधानवागि उळ्ळदु, तमस्तु - तमोगुणवादरो, वस्तुयाथात्म ज्ञानमानृत्य - वस्तुविन यथार्थ स्वरूपद ज्ञानवन्नु मरॆसि, विपरीत ज्ञान हेतुतया - व्यत्यस्तवाद भ्रम रूप ज्ञानक्कॆ कारणवागिरुवदरिंद, करव्य विपरीत प्रवृत्ति सङ्ग प्रधानम् - कर व्यक्किंत व्यत्यस्तवाद प्रवृत्तिगळ संबंधवन्ने प्रधानवागि उळ्ळदु.
+भाष्यार्थवु-सत्वं - सत्वगुणवु, सुखसङ्गप्रधानम् - सुख सम्बन्धवे प्रधानवागिवुळ्ळद्दु; इदु सत्वं सुख सञ्जयति ऎम्बुदर अभिप्रायवु; सञ्जयति ऎम्ब क्रियापदद अर्थवे सण्ण प्रधानव' ऎम्बुदरिन्द हेळल्प मृतु; सत्व गुणवु मुख्यवागि माडतक्कद्देनु ऎन्दरॆ सुखवन्नुण्टुमाडु वदु अदर कॆलसवु; इल्लि सुख शब्ददिन्द श्रेयस्सन्नुण्टुमाडुव अनुकूल दॆशॆयु हेळल्पट्टितु. रजस्त्र मोगुणगळिन्द इन्तह दॆशॆयु उण्टागुवुदिल्ल वॆम्बुदु, इदरिन्द ज्योतितवु. हिन्दॆ ६नॆय श्लोकदल्लि ज्ञान सङ्गवन्नू उण्टुमाडुत्तदॆ ऎन्दु हेळिदुदु, आ ज्ञानसङ्गवू कूड सुखसण्णवन्नुण्टु माडुवुदक्कॆ योग्यवादुदागुत्तदॆम्ब भाववु. हीगॆ अनुकूल प्रवृत्ति युण्टागुवदरिन्दले, उत्तरोत्तर निरतिशय सुखक्कू कूड ई सत्ववु १८) ऎन्दु मुन्दॆ हेळल्पडुत्तदॆ; रजति करस प्रधानव - रजोगुणवु कर सण्णवे ऎन्दरॆ विषयोप भोगप्रवृत्तिये प्रधानवागि उळ्ळदु, तमस्तु - तमोगुणवादरो, वस्तुयाथात्म्यज्ञानम् आवृत्य - वस्तुविन यथार्थ स्वरूपद ज्ञानवन्नु मरॆसि, विपरीतज्ञानहेतुतया - व्यत्यस्तवाद भ्रम रूप ज्ञानक्कॆ कारणवागिरुवदरिन्द, कर्तव्यविपरीतप्रवृत्तिसङ्गप्रधानम् - कर व्यक्किन्त व्यत्यस्तवाद प्रवृत्तिगळ सम्बन्धवन्ने प्रधानवागि उळ्ळदु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-9 The sativa causes attachment to happiness, O Arjuna (Bhārata), (and) the rajas to action But the tamas, screening off knowledge, causes attachment, indeed, to heedlessness
-
-The sattva has attachment to happiness for its main effect, the rajas has for its main effect attachment to work But the tamas, screening off the knowledge of the truth about things, and being the cause of perverse knowledge, has for its main effect attachment to activities which are the very reverse of that which should be done
+9 The sativa causes attachment to happiness, O Arjuna (Bhārata), (and) the rajas to action But the tamas, screening off knowledge, causes attachment, indeed, to heedlessness The sattva has attachment to happiness for its main effect, the rajas has for its main effect attachment to work But the tamas, screening off the knowledge of the truth about things, and being the cause of perverse knowledge, has for its main effect attachment to activities which are the very reverse of that which should be done It may be asked thus.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Sattva conditions one to pleasure, Rajas to fruitive action, O Arjuna, but Tamas clouding knowledge incites one to error and negligence.
-
-Thus, O Arjuna, Sattva leads one to pleasure, Rajas to actions and Tamas, clouding knowledge of true things and leading to false knowledge attaches one to those actions which are quite contrary
 </details>
 </details>
 
@@ -89,24 +81,24 @@ Thus, O Arjuna, Sattva leads one to pleasure, Rajas to actions and Tamas, cloudi
 The Sattva and other alities evolve from the nature of Prakrti, developed into the form of the body. Owing to this fact that they have evolved out of the nature of Prakrti, they always co-exist in bodies at all time. How, then, can they cause effects which are mutually contrary; He replies:
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-आदुद रिंद सत्संगदिंद, साधुसमागम सल्लापगळिंदलू, गुरुजनोपदेशदिंदलू दोषरहित आहारगळिंदलू आ सत्व विवृद्धियन्नुंटुमाडिकॊळ्ळुवदु उचितवॆंब भाववन्नू, रजोगुण तमोगुणगळिगॆ अवकाश कॊडदॆयू इरतक्कद्दु उचितवॆंब भाववन्नू इदरिंद ग्रहिसबहुदु. ई अभिप्रायवे मुंदॆयू हेळल्पडुत्तदॆ.॥९॥
+आदुद रिन्द सत्सङ्गदिन्द, साधुसमागम सल्लापगळिन्दलू, गुरुजनोपदेशदिन्दलू दोषरहित आहारगळिन्दलू आ सत्व विवृद्धियन्नुण्टुमाडिकॊळ्ळुवदु उचितवॆम्ब भाववन्नू, रजोगुण तमोगुणगळिगॆ अवकाश कॊडदॆयू इरतक्कद्दु उचितवॆम्ब भाववन्नू इदरिन्द ग्रहिसबहुदु. ई अभिप्रायवे मुन्दॆयू हेळल्पडुत्तदॆ.॥९॥
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-It may be asked thus. The sattva and the other gunas arise from the essential nature of the prakrti which has evolved into the form of the body. On account of their arising from the essential nature (of the prakrts), they are present at all times (in every embodiment) How then can they cause effects which are contrary to one another? To this, He (Sri Krapa) answers
+The sattva and the other gunas arise from the essential nature of the prakrti which has evolved into the form of the body.
+
+On account of their arising from the essential nature (of the prakrts), they are present at all times (in every embodiment) How then can they cause effects which are contrary to one another? To this, He (Sri Krapa) answers
 
 **Notes:**  
-715. The gunas, being qualities of the prakrti, are in apṛthak-siddha relation with it: the prairis in the form of the body is in turn in such relationship with the self In this way, the sation and other gunas may be linked up with the essential nature of the self Verse 13]
+715. The gunas, being qualities of the prakrti, are in apṛthak-siddha relation with it: the prairis in the form of the body is in turn in such relationship with the self In this way, the sation and other gunas may be linked up with the essential nature of the self
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-to actions that must be executed.
-
-(9)
+Thus, O Arjuna, Sattva leads one to pleasure, Rajas to actions and Tamas, clouding knowledge of true things and leading to false knowledge attaches one to those actions which are quite contrary to actions that must be executed.
 </details>
 </details>
 </details>

@@ -66,7 +66,7 @@ title = "19 भूतग्रामः स"
 एवंविध-सृष्टि-प्रलय-कारण-विशेषं, तद्-अनुच्छेदाच् च सृष्टि-प्रलय-सन्तानानुच्छेदम्, अकृताभ्यागम-कृत-विप्रणाश-प्रसङ्ग-परिहारम्, उक्तस्यार्थस्य सर्वेष्व् अपि कल्पेष्व् अभिव्याप्तिं, यथा-पूर्व-कल्पनं च "**भूत-ग्रामः**" इति श्लोकः प्रतिपादयतीत्य् अभिप्रायेणाह -- **स एवायम्** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१७-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -87,22 +87,6 @@ title = "19 भूतग्रामः स"
 भूत-शब्दो ऽत्राचिद्-विशिष्ट-क्षेत्रज्ञ-परः।  
 सृज्यत्व-संहार्यत्व-हेतु-भूतम् अवशत्वं कर्म-निबन्धनम् एव हीत्य् अभिप्रायेण **कर्म-वश्य** इत्य् उक्तम्।  
 "**अहरागमे**" इति पदं "**भूत्वा**" इत्य् अत्राप्य् अनुवर्तनीयम् इत्य् अभिप्रायेण "**अहरागमे भूत्वे**"त्य् अन्वय उक्तः।
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-17 Those who know (My scheme) about day and night, understand that the day of Brahma 18 what ends with (a period of) a thousand yugas, and that (hrs) night ends with a thousand yugas
-
-18 All the manifested things arise out of the non-manifest at the approach of the day (of Brahma), and at the approach of (his) night they are absorbed (back) into that same thing which 18 called the non-manifest
-
-19 This same collection of (produced) beings, having been born again and again, 18, at the approach of the night (of Brahma), O Arjuna (Partha), irresistibly absorbed It (again) rises up at the coming of the day (of Brahma)
-
-These men who know the scheme of day and night as determined by My will in regard to all beings, starting with man and ending with the fourfaced (Creator)-they know that what constitutes the day of the four-faced (Creator) 18 a period ending with thousand intervals of four yugas, and that (his) night is also of like form
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** Arjuna, again and again, the same multitude comes into being at Brahma's day-break and dissolved at his nightfall. It rises again at his day-break.
 </details>
 </details>
 
@@ -145,18 +129,18 @@ Similarly, at the end of the life span of Brahma which consists of a hundred yea
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-There (in that scheme), at the time of the approach of the day of Brahma, the manifested tomgs which are within the universe of the three worlds and consist of bodies, senses, objects of enjoyment and places of enjoyment, rise forth from the non-manifest, which is in the condition of the body of the four-faced (Creator). At the time of the approach of the night (of Brahma), they are absorbed into that same particular condition of the non-manifest which constitutes the body of the four-faced (Creator)
+17 Those who know (My scheme) about day and night, understand that the day of Brahma 18 what ends with (a period of) a thousand yugas, and that (hrs) night ends with a thousand yugas 18 All the manifested things arise out of the non-manifest at the approach of the day (of Brahma), and at the approach of (his) night they are absorbed (back) into that same thing which 18 called the non-manifest 19 This same collection of (produced) beings, having been born again and again, 18, at the approach of the night (of Brahma), O Arjuna (Partha), irresistibly absorbed It (again) rises up at the coming of the day (of Brahma) These men who know the scheme of day and night as determined by My will in regard to all beings, starting with man and ending with the fourfaced (Creator)-they know that what constitutes the day of the four-faced (Creator) 18 a period ending with thousand intervals of four yugas, and that (his) night is also of like form There (in that scheme), at the time of the approach of the day of Brahma, the manifested tomgs which are within the universe of the three worlds and consist of bodies, senses, objects of enjoyment and places of enjoyment, rise forth from the non-manifest, which is in the condition of the body of the four-faced (Creator).
 
-This same collection of (embodied) beings, which is subject to karma, is born again and again at the approach of the day and suffers dissolution at the approach of the night Once again, at the time of the approach of the day, it rises forth Similarly, at the end of the thousand yugas which comes at the conclusion of the hundred years (of Brahma's life), it is in Me that the worlds upto the world of Brahma and Brahma himself are absorbed, according to the order whose beginning is described in the scriptural text, "The earth is absorbed (back) into the waters, the waters are absorbed (back) into light" (Sub. Up II), and up to the end (of the series of involutionary states ending with absorptions into) the avyakta, the aksara and tamas399 And because the association with origination and destruction 18 unavoidable for everything other than Myself, on account of birth from Me and absorption into Me according to a time-scheme, therefore the rotuin to birth cannot be averted in the case of those who have attained the objective of enjoyment and sovereign power But for those who have attained Mo, thore is no possibility of return again (to samsara)
+At the time of the approach of the night (of Brahma), they are absorbed into that same particular condition of the non-manifest which constitutes the body of the four-faced (Creator) This same collection of (embodied) beings, which is subject to karma, is born again and again at the approach of the day and suffers dissolution at the approach of the night Once again, at the time of the approach of the day, it rises forth Similarly, at the end of the thousand yugas which comes at the conclusion of the hundred years (of Brahma's life), it is in Me that the worlds upto the world of Brahma and Brahma himself are absorbed, according to the order whose beginning is described in the scriptural text, "The earth is absorbed (back) into the waters, the waters are absorbed (back) into light" (Sub. Up II), and up to the end (of the series of involutionary states ending with absorptions into) the avyakta, the aksara and tamas399 And because the association with origination and destruction 18 unavoidable for everything other than Myself, on account of birth from Me and absorption into Me according to a time-scheme, therefore the rotuin to birth cannot be averted in the case of those who have attained the objective of enjoyment and sovereign power But for those who have attained Mo, thore is no possibility of return again (to samsara) Then He (Sri Krapa) teaches that there is no rebirth even for those who have attained kaivalya
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
+**Gita Meaning:** Arjuna, again and again, the same multitude comes into being at Brahma's day-break and dissolved at his nightfall. It rises again at his day-break.
+
 This process of coming from unmanifest Brahma's body at daybreak and dissolving (undergo laya) at the night back into his (avyaktha) body goes on and on until Brahma finishes his hundred years, each 360 days.
 
 A Brahma's day comprises a thousand chaturyugas.
-
-At the end of his 100 years all the worlds including Brahma's 'dissolve into Me'.
 </details>
 </details>
 
@@ -185,10 +169,6 @@ Therefore, for every other entity except Myself, origination and annihilation ar
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-A
-
-Then He (Sri Krapa) teaches that there is no rebirth even for those who have attained kaivalya
-
 **Notes:**  
 398 Immense periods of time known as yugas and kalpus figure largely in ancient Hindu sporulations about the creation and dissolution of the universe The four yugas mentioned in the commentary are known respectively as Krta, Treti, Ds para aud Kali, lasting respectively for 1,728 000, 1,296,000, 864,000 and 432,000 your All the four together aggregate to 4,320,000 years thousand such periods constatute a day of Brahma, and a similar period consti tutes his night At the beginning of a day of Brahma there is creation, and at the end of such a day, there is a nainattika pralaya, an occasional dissolution It is stated that this dissolution affects only eleven out of the fourteen worlds all the seven nother worlds, the earth, the Bhuvarloka, the Starloka and the Maharkoka The worlds named Jana, Tapas and Satya, are unaffected by it The last namod of theso is the special world of the four faced Brahma, the Creator During the naimittika pralaya, the dissolved worlds enter into the body of Brahma, and they become manifest again in varied individuality at the next dawn of the day of Brahma One day and one night of Brahma constitute hie diurnal period A year of Brahma contains 360 such periods And Brahmā has a life of 100 such years Taking into account the junction periods at the beginning and end of each yuya, mantaniara and kalpo, it has been calculated that Brahma's life extends to 311,040,000,000,000 solar years At the end of a Brahma's life-period, a grand dissolution takes place In the universe, and even the elements are resolved into subtler states Finally, the whole universe with all its souls is absorbed into the Lord, and remains indistinguishable from Him, till another Brahmi is created As creation and dissolution are believed to be without beginning and without end, a series of Brahmãs are postulated, one succeeding another 310 For avyakta, aksara and tamas, soo Note 337 on p. 201  
 400 The point is that the self can be known only in vague and general torms by the various means of knowledge like inference, revelation, etc (7 C).
@@ -196,11 +176,9 @@ Then He (Sri Krapa) teaches that there is no rebirth even for those who have att
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-Subaalopanishad says "The earth is dissolved into waters, the waters into light etc'.
+At the end of his 100 years all the worlds including Brahma's 'dissolve into Me'.
 
-'Therefore for every entity excepting Myself' Shrushti and laya(dissolution) are unavoidable.
-
-But for those who attain Me there is no return to samsaara (19).
+Subaalopanishad says "The earth is dissolved into waters, the waters into light etc'. 'Therefore for every entity excepting Myself' Shrushti and laya(dissolution) are unavoidable.
 </details>
 </details>
 
@@ -211,6 +189,11 @@ But for those who attain Me there is no return to samsaara (19).
 <details><summary>आदिदेवानन्दः</summary>
 
 Now Sri Krsna teaches that there is no return to Samsara even for those who have attained Kaivalya (isolation of the self).
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+But for those who attain Me there is no return to samsaara (19).
 </details>
 </details>
 </details>

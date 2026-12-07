@@ -26,7 +26,7 @@ title = "52 विविक्तसेवी लघ्वाशी"
 **Translation:** … being in a secluded place (where there are no hurdles for dhyAna), with a light diet, engaging the mind, speech and action in dhyAna, practicing dhyAna yOga everyday until the end, nurturing detachment (in matters unrelated to AthmA) …
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[५१-तमस्य व्याख्या दृश्या।]]
 </details>

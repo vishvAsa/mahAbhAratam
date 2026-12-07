@@ -72,7 +72,7 @@ The purport (of the whole) is this: Paramātma grants the body and its organs, a
 **Translation:** For a man to engage in any act through his body, speech and mind, which is either established in SAsthram or forbidden in SAsthram, these five [explained in previous SlOkam] are the causes.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१४-तमस्य व्याख्या दृश्या।]]
 </details>

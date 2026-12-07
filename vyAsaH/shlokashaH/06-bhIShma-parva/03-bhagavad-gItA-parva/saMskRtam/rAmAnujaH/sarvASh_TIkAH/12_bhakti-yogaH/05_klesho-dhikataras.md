@@ -62,9 +62,14 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 उच्यते -- "अमृताक्षरं हरः" \[श्वे.उ.1।10\], "कूटस्थो ऽक्षर उच्यते" \[15।16\] इत्यादिषूक्तत्वाद् इत्याह -- **तथाक्षर-शब्द-निर्दिष्टाद्** इत्यादिना।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (12.5):** The strain is greater for those whose minds are thus attached to the unmanifest ; for atonement with unmanifest is hard to achieve by the embodied beings.
 </details>
 </details>
 
@@ -85,22 +90,6 @@ Greater is the difficulty of those whose minds are attached to the unmanifest.
 इत्य् उक्त-प्रकारेणाव्यक्त-जीवात्मासक्त-चेतसां **क्लेशस् त्व् अधिकतरः**;  
 मय्य् आवेशित-चेतस्त्वाभावात्।
 </details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-3 But those who meditate on the indestructible (self) which 18 incapable of verbal definition, unmanifested present everywhere un- thinkable common (to all things), immoral and fumly endurent
-
-4 Having subdued well all their senses aul looking alike on all, they, intent on the welfare of all beings, attain Me alone
-
-5 The difficulty is greater for those whose minds are attached to the unmanifested For the path relating to the unmanifested is reached with difficulty in those who are contundred
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning (12.5):** The strain is greater for those whose minds are thus attached to the unmanifest ; for atonement with unmanifest is hard to achieve by the embodied beings.
-
-Those who follow the path of Akshara (the Imperishable) and meditate on the pratyagaatma, the individual self which is 'anirdeshya' - being different from the body and cannot be described
-</details>
 </details>
 
 **अव्यक्ता हि गतिर्** अव्यक्त-विषया मनो-वृत्तिः
@@ -115,6 +104,11 @@ The path of the unmanifest is a psychosis of the mind with the unmanifest as its
 <details><summary>वेङ्कटनाथः</summary>
 
 **अव्यक्त-विषया मनो-वृत्तिः** सर्वेन्द्रियोपरति-रूपा।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Those who follow the path of Akshara (the Imperishable) and meditate on the pratyagaatma, the individual self which is 'anirdeshya' - being different from the body and cannot be described by terms like deva nor can be seen by sense organs like eyes and 'cannot be conceived in terms of bodies such as those of gods. It is common to all beings and is immovable (therefore it is 'dhruvam'), eternal. By virtue of their knowledge punctuated' by 'sameness of the nature of selves' look upon all beings as 'equal'.
 </details>
 </details>
 
@@ -135,36 +129,22 @@ It is accomplished with difficulty by embodied beings, who have misconceived the
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-Those who, having subdued well all the senses that is, having rest rained well the eyes and all other organs of sense from their finc- tions, looking ahke on all things, that is, on account of the selves being solely of the nature of knowledge looking like on all selves present everywhere in the bodies of gods and other beings who are different from one another in form and m consequence thereof intent on the welfare of all beings that is free from seeking pleasure in harm befalling all bongs, the pleasure in such harm to all beings being indeed due to the selves being mustaken for the varied forms of gods and other begs they who in this manner meditate on the indes- tructible, that is, on the nature of the individual self which is in- capable of verbal definition in the sense that by reason of its hang (in its essential natura) other than the body it cannot be defined by such words as 'god', etc 590 which because of this unded 16 not
+3 But those who meditate on the indestructible (self) which 18 incapable of verbal definition, unmanifested present everywhere un- thinkable common (to all things), immoral and fumly endurent 4 Having subdued well all their senses aul looking alike on all, they, intent on the welfare of all beings, attain Me alone 5 The difficulty is greater for those whose minds are attached to the unmanifested For the path relating to the unmanifested is reached with difficulty in those who are contundred Those who, having subdued well all the senses that is, having rest rained well the eyes and all other organs of sense from their finc- tions, looking ahke on all things, that is, on account of the selves being solely of the nature of knowledge looking like on all selves present everywhere in the bodies of gods and other beings who are different from one another in form and m consequence thereof intent on the welfare of all beings that is free from seeking pleasure in harm befalling all bongs, the pleasure in such harm to all beings being indeed due to the selves being mustaken for the varied forms of gods and other begs they who in this manner meditate on the indes- tructible, that is, on the nature of the individual self which is in- capable of verbal definition in the sense that by reason of its hang (in its essential natura) other than the body it cannot be defined by such words as 'god', etc 590 which because of this unded 16 not clearly manifest to the eyes and other such organs, which is present everywhere and unthinkable, that is, though existing everywhere. namely, in the bodies of gods and others incapable of being conceived by everyone of those forms, on account of its belonging to a different category of things altogether, which is therefore conumon, common to all things, the meaning being that it is not connected with any of the forms peculiar to gods and others,591 which 14 immovable in the sense that on account of its bemg not subject to modifications It does not deviate from its own particular form, and which is hone firmly enduring, that is, is eternal They who meditate on the indestructible self in this manner, they too attam Me alone The meaning is that even they assuredly realise the self as free from subject to birth and death and similar in form to Me Hereafter He (Sri Krsna) will refer to 46 those who have attamed the same qualties that characterise Me" (XIV 2) The Srutt also teaches "(The wise man) being untainted attains the highest degree of equality (with the Brahman) (Mund Up 111 1 3) Accordingly, He (Sri Kisna) will speak of the Supreme Brahman being different from the freed soul, which is incapable of mutation and is denoted by the word, indestructible' (or aksara), "That which is like something uniform and homogeneous - (namely the emancipated self) is called the indestructible The Highest Person 18 other (than the destructible' and indestructible' son)" (XV 16 7) But, in the teaching concerning the algara given in And that is the lugher (science) by which that Aksara is known (Mund Up 115) what is indicated by the word, Aksara', is the Supreme Brahman Hunself, because of His being the source of all created beings and possessing such other characteristics,593 The trouble is the greater for those whose minds are attached to the unmanifested The path leading to the unmanifested is the functioning of the mind with the unnianifested as its object.
 
-clearly manifest to the eyes and other such organs, which is present everywhere and unthinkable, that is, though existing everywhere. namely, in the bodies of gods and others incapable of being conceived by everyone of those forms, on account of its belonging to a different category of things altogether, which is therefore conumon, common to all things, the meaning being that it is not connected with any of the forms peculiar to gods and others,591 which 14 immovable in the sense that on account of its bemg not subject to modifications It does not deviate from its own particular form, and which is hone firmly enduring, that is, is eternal
-
-They who meditate on the indestructible self in this manner, they too attam Me alone The meaning is that even they assuredly realise the self as free from subject to birth and death and similar in form to Me Hereafter He (Sri Krsna) will refer to
-
-46 those who have attamed the same qualties that characterise Me" (XIV 2) The Srutt also teaches "(The wise man) being untainted attains the highest degree of equality (with the Brahman) (Mund Up 111 1 3)
-
-Accordingly, He (Sri Kisna) will speak of the Supreme Brahman being different from the freed soul, which is incapable of mutation and is denoted by the word, indestructible' (or aksara), "That which is like something uniform and homogeneous - (namely the emancipated self) is called the indestructible The Highest Person 18 other (than the destructible' and indestructible' son)" (XV 16 7) But, in the teaching concerning the algara given in And that is the lugher (science) by which that Aksara is known (Mund Up 115) what is indicated by the word, Aksara', is the Supreme Brahman Hunself, because of His being the source of all created beings and possessing such other characteristics,593
-
-The trouble is the greater for those whose minds are attached to the unmanifested The path leading to the unmanifested is the functioning of the mind with the unnianifested as its object. It is attened with difficulty by emboided beings, who have the erroneous view that the body is the self For embodied beings look upon the body alone as the self
-
-He (Srl Kisna) now teaches very clearly how the worshippers of the Lord are the best knowers of the way to realisation
-
-ये
-
-तु
-
-**Notes:**  
-501 The self 18 common in the sense that it is capable of entering into all kinds of bodies one after another Sri Sankara takes klastha, to mean Heated in maya' or remaining unchanging like a heap' Sri Madhva renders the word as presiding over space  
-592 Even though they seek something other than Myself (se, the state of kasvalya)  
-193 Vide note 347, and 8 B (1 2 22-24), where Mund Up (1) is discussed The Aksara mentioned in 1 1 5 18 described as the source of the universe in I 1 7-8 "Just as the spider sends out and withdraws its thread just as herbs spring out of the earth, just as the hair on the head and the body grow from a living person, even so this universe springs out of the Akeara The Brahman grows by tapas Material elements (anna) are born out of Him from material elements are born life, mind, embodied souls, various worlds and the immortality arising from ritualistic works"  
-594 Sa karanans 18 explained by T. C. as sandhyavan along with the twilight prayers' These foundational rituals qualify one for the performance of other rituals
+It is attened with difficulty by emboided beings, who have the erroneous view that the body is the self For embodied beings look upon the body alone as the self He (Srl Kisna) now teaches very clearly how the worshippers of the Lord are the best knowers of the way to realisation
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-by terms like deva nor can be seen by sense organs like eyes and 'cannot be conceived in terms of bodies such as those of gods. It is common to all beings and is immovable (therefore it is 'dhruvam'), eternal. By virtue of their knowledge punctuated' by 'sameness of the nature of selves' look upon all beings as 'equal'. They do not rejoice at the sufferings of others. Such people meditating on individual self also come to Me. They realise their essential self which not tied with samsaara is like 'My own self'. The text 14.2 will affirm this later 'participating in My nature'.
+They do not rejoice at the sufferings of others.
 
-However later He will say that the Supreme Brahman is 'distinct' from the self freed as above; it is imperishable (Akshara), unchanging (Kootastha), but the Highest Being is other than this Imperishable (Text 15. 16 - 17), although in Akshara Vidya, Parabrahman Himself is termed 'Akshara' (Mundaka Upanishad 1.1. 5) because it is qualified by the statement that He is the origin of all beings. It has been affirmed that those who follow the path of 'avyaktha', the unmanifest, find it difficult to achieve the goal being embodied beings and perceive that the body is 'self'.(3, 4 and 5).
+Such people meditating on individual self also come to Me.
+
+They realise their essential self which not tied with samsaara is like 'My own self'.
+
+The text 14.2 will affirm this later 'participating in My nature'.
+
+However later He will say that the Supreme Brahman is 'distinct' from the self freed as above; it is imperishable (Akshara), unchanging (Kootastha), but the Highest Being is other than this Imperishable (Text 15. 16 - 17), although in Akshara Vidya, Parabrahman Himself is termed 'Akshara' (Mundaka Upanishad 1.1. 5) because it is qualified by the statement that He is the origin of all beings.
 </details>
 </details>
 
@@ -175,6 +155,20 @@ However later He will say that the Supreme Brahman is 'distinct' from the self f
 <details><summary>आदिदेवानन्दः</summary>
 
 The superiority of those who adore the Supreme Being is now stated clearly:
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+501 The self 18 common in the sense that it is capable of entering into all kinds of bodies one after another Sri Sankara takes klastha, to mean Heated in maya' or remaining unchanging like a heap' Sri Madhva renders the word as presiding over space  
+592 Even though they seek something other than Myself (se, the state of kasvalya)  
+193 Vide note 347, and 8 B (1 2 22-24), where Mund Up (1) is discussed The Aksara mentioned in 1 1 5 18 described as the source of the universe in I 1 7-8 "Just as the spider sends out and withdraws its thread just as herbs spring out of the earth, just as the hair on the head and the body grow from a living person, even so this universe springs out of the Akeara The Brahman grows by tapas Material elements (anna) are born out of Him from material elements are born life, mind, embodied souls, various worlds and the immortality arising from ritualistic works"  
+594 Sa karanans 18 explained by T. C. as sandhyavan along with the twilight prayers' These foundational rituals qualify one for the performance of other rituals
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It has been affirmed that those who follow the path of 'avyaktha', the unmanifest, find it difficult to achieve the goal being embodied beings and perceive that the body is 'self'. (3, 4 and 5).
 </details>
 </details>
 </details>

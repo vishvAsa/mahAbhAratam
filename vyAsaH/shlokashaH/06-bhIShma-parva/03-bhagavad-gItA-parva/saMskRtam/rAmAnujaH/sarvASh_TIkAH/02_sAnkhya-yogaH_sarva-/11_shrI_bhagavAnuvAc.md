@@ -51,31 +51,14 @@ So all these are possible for one who has this knowledge of deha and atma bheda.
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु:-लक्ष्मियुक्तनागि हेय प्रत्यनीकनागि कल्याण गुणा करनाद श्रीकृष्णनु अर्जुननन्नु कुरितु, हेळुत्तानेनॆंदरॆ:-अर्जुननिगॆ भ्रमवु हेगॆ ऎंबुदन्नु तोरिसुत्तारॆ. अशो र्ब्या - शोकिसबारदवरन्नु कुरितु, त्वं- नीनु, अन्न शोचः - शोकिसुत्तियॆ, भूत क्रियॆयादरू वर्तमानार्थवु. दुश्यासन दुर्योधनादिगळु दुष्टरु, लोक कंटकरु, तुंबा अधर्मिगळु, भीष्मद्रोणादिगळु अंतह दुष्टरिगॆ सहायकरु, अंतवरन्नु कुरितु शोकिस बहुदो ? कुंती दौपदी युधिष्ठिररिगॆ प्राप्तवाद दुर्दशॆगागि शोकिसतक्कद्दु, न्यायवु, अवरन्नु कुरितु शोकिसुवदिल्लवु. आदुदरिंद, अशोर्चा अशो चंयावाग शोकिसबारदुदन्नु कुरितु शोकिसुत्ती ऎंदु हेळल्पट्टितो, आग शोकिसबेकादुदन्नु नीनु शोकिसुवदिल्लवॆंब भाववू सूचितवु. अधर्मवु लोक दल्लि हॆच्चि होयिते ; क्षत्रियनाद नन्न इति कर्तव्यतॆयन्नु परित्यागमाडिदॆने ऎंबिवे मॊदलादवुगळल्लि निनगॆ शोकविल्लवु. हागॆ क्षत्रियनु तन्न कर्तव्यवन्नु सरियागि माडदिरुवदरिंदल्लवे तानु अवतरिसबेकागि बंतु. इदन्नु बिट्टु अधर्मिगळु सायुत्तारल्ला ऎंदु शोकिसुत्तीये ऎंब भाववू द्योतितवु. मत्तु प्रज्ञा पादांश - विशेष ज्ञानवुळ्ळवर हागॆ वादगळ रू कूड, भाषसे-न्नू हेळुत्तीये; अदन्ने व्यक्तपडिसुत्तारॆ :- पंडिताः - तिळिदवरु, गतार्सू - प्राण विल्लदवुगळन्नू वॆंदरॆ देहगळन्नू, अगतासूंश - देहगळल्लद आत्मरुगळन्नू
-
-कुरितु, हीगॆ देहवेनु, आत्मरुगळेनु, इवॆरडन्नू कुरितु, गतार्सू आगतार्सू - ऎंबुदक्कॆ निल्दाणवादुदु सप्राणवादवु ऎंबदागि अर्थ माडिरु त्तारॆ. इदु सरियादुदल्लवु, इल्लि देह मत्तु आत्मा ऎंबर्थवे सरियादुदु. पंडिताः - ज्ञानिगळु, नानु शोचनि - ऎंदिगू लोकिसुवदिल्लवु. नश्वरवाद देहवन्नु कुरितागलि, शाश्वतवाद आत्मनन्नागलि कुरितु शोकिसुवदिल्लवु.
-
-भाष्यार्थवु:- अशोर्च्या प्रति-यावुगळन्नु कुरितु लोकिसलु कारणविल्लवो अवुगळन्नु कुरितु नीनु शोकिसुत्तीये, “पतन्ति पितरो हेषां” ऎंदु “इवरु गळु पितृगळु पिंडोदक क्रियॆगळिल्लदॆ नष्टरागुवरु” ऎंबिवे मॊदलाद देहद मत्तु आत्माविन स्वभावगळ सरियाद ज्ञान मूलकवाद वादगळन्नु हेळुत्तीये (इदु प्रज्ञा वादांश्च भाषसॆ ऎंबुदरर्थवु हागादरॆ देहात्मस्वभावगळ सरि याद ज्ञानवुळ्ळवरिगॆ (पंडित शब्द विवरणव) अत्र-ई संदर्भदल्लि किंचि चोक निमित्तं - स्वल्प वागलि शोकक्कॆ कारणवु, नास्ति - इरुवदिल्लवु ; गतार्सू - ऎंदरॆ देहगळन्नू कुरितु मत्तु आर्गा प्रति ऎंदरॆ आत्मरुगळन्नु कुरितु, तत्त्वभावयाथात्म विदः - अवुगळ स्वभावगळ निजस्थितियन्नु तिळिद पंडितर, नशोचनि - शोकिसुवदिल्लवु, अतः - आ कारणदिंद, एर्ता - ई धार्तराष्ट्रादि गळन्नु, हनिष्यामि - कॊल्लुत्तेनॆंब, यत् अनुशोचनु - याव शोकिसुवदु ऎंबुदुंटो, मत्तु दे परिक्रज्ञनकृतं - देहक्किंत आत्मनु बेरॆ ऎंब नदिंदुंटाद, धर्माधर्मगळ भाषणवू, इवॆरडू, त्वयि - निल्लि, प्रति सिद्दम् - विशेष परस्पर विरुद्ध वादॆवु, आत. आ कारणदिंद, देहभाववन्नू, नजानासि - नीनु तिळदिल्लवु, अदरि॰ - आ देहक्किंत बेरॆयाद, अत्मानंच नित्यं - आत्मवु नित्यवॆंबुदन्नू, तावु साय भूतं - आ आत्म साक्षात्कारक्कॆ साधनभूतवाद, युद्ध माडुवदे मॊदलादवु धर्मवॆंबुदन्नू सह, नजा नासि - नीनु तिळिदिल्लवु, ई युद वु फलाभिसंधि इल्लदॆ नडिसिदुदादरॆ, आत्मयाथात्मा पापु सायभूतं - निन्न आत्माविन निजवाद स्वरूपवन्नु तिळियुवदक्कॆ साधनभूतनादुवागुत्तदॆ, आत्माहि - जीवात्मनादरो, जन्मा
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-THE LORD SAID
-
-11 You grieve for those who do not deserve to be sorrowed for, and also speak arguments apparently wise. The wise do not feel sorry for the inanimate (bodies) or for those from whom the principle of life cannot depart (e, the souls)
-
-You are sorrowing for those who do not deserve to be sorrowed for And you also speak arguments based on wisdom about the nature of body and of the self, such as the following The manes of the ancestors of these will indeed fall, deprived of the ceremonial offerings of food and water "(I 42) For those who possess the know- ledge of the nature of the body and of the self, there is here no cause for grief
+मूलक्कॆ अर्थवु:-लक्ष्मियुक्तनागि हेय प्रत्यनीकनागि कल्याण गुणा करनाद श्रीकृष्णनु अर्जुननन्नु कुरितु, हेळुत्तानेनॆन्दरॆ:-अर्जुननिगॆ भ्रमवु हेगॆ ऎम्बुदन्नु तोरिसुत्तारॆ. अशो र्ब्या - शोकिसबारदवरन्नु कुरितु, त्वं- नीनु, अन्न शोचः - शोकिसुत्तियॆ, भूत क्रियॆयादरू वर्तमानार्थवु. दुश्यासन दुर्योधनादिगळु दुष्टरु, लोक कण्टकरु, तुम्बा अधर्मिगळु, भीष्मद्रोणादिगळु अन्तह दुष्टरिगॆ सहायकरु, अन्तवरन्नु कुरितु शोकिस बहुदो? कुन्ती दौपदी युधिष्ठिररिगॆ प्राप्तवाद दुर्दशॆगागि शोकिसतक्कद्दु, न्यायवु, अवरन्नु कुरितु शोकिसुवदिल्लवु. आदुदरिन्द, अशोर्चा अशो चंयावाग शोकिसबारदुदन्नु कुरितु शोकिसुत्ती ऎन्दु हेळल्पट्टितो, आग शोकिसबेकादुदन्नु नीनु शोकिसुवदिल्लवॆम्ब भाववू सूचितवु. अधर्मवु लोक दल्लि हॆच्चि होयिते; क्षत्रियनाद नन्न इति कर्तव्यतॆयन्नु परित्यागमाडिदॆने ऎम्बिवे मॊदलादवुगळल्लि निनगॆ शोकविल्लवु. हागॆ क्षत्रियनु तन्न कर्तव्यवन्नु सरियागि माडदिरुवदरिन्दल्लवे तानु अवतरिसबेकागि बन्तु. इदन्नु बिट्टु अधर्मिगळु सायुत्तारल्ला ऎन्दु शोकिसुत्तीये ऎम्ब भाववू द्योतितवु. प्रज्ञावादांश्च - विशेष ज्ञानवुळ्ळवर हागॆ वादगळ रू कूड, भाषसे-न्नू हेळुत्तीये; अदन्ने व्यक्तपडिसुत्तारॆ:- पण्डिताः - तिळिदवरु, गतार्सू - प्राण विल्लदवुगळन्नू वॆन्दरॆ देहगळन्नू, अगतासून् - देहगळल्लद आत्मरुगळन्नू कुरितु, हीगॆ देहवेनु, आत्मरुगळेनु, इवॆरडन्नू कुरितु, गतार्सू आगतार्सू - ऎम्बुदक्कॆ निल्दाणवादुदु सप्राणवादवु ऎम्बदागि अर्थ माडिरु त्तारॆ. इदु सरियादुदल्लवु, इल्लि देह मत्तु आत्मा ऎम्बर्थवे सरियादुदु. पण्डिताः - ज्ञानिगळु, नानुशोचन्ति - ऎन्दिगू लोकिसुवदिल्लवु. नश्वरवाद देहवन्नु कुरितागलि, शाश्वतवाद आत्मनन्नागलि कुरितु शोकिसुवदिल्लवु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The Lord said: Arjuna, while speaking learned words, you are grieving for those who should not be grieved for. Wise men do not lament either for the living or for the dead.
-
-"Those who do not deserve to be grieved for, you are grieving for them.
-
-And you also speak words of wisdom (as in 1.42) viz "The manes (ancestors) fall degraded deprived of shraaddha and tharpana".
 </details>
 </details>
 
@@ -158,16 +141,16 @@ For those who are not capable of doing all this, sharanagati is also taught here
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-With regard to the inammate (lit those whose lives are gone) and those from whom the principle of life cannot depart, that is, (with regard to both) bodies and souls, those who know the truth concerning their natures, do not feel sorry
+THE LORD SAID 11 You grieve for those who do not deserve to be sorrowed for, and also speak arguments apparently wise. The wise do not feel sorry for the inanimate (bodies) or for those from whom the principle of life cannot depart (e, the souls) You are sorrowing for those who do not deserve to be sorrowed for And you also speak arguments based on wisdom about the nature of body and of the self, such as the following The manes of the ancestors of these will indeed fall, deprived of the ceremonial offerings of food and water "(I 42) For those who possess the know- ledge of the nature of the body and of the self, there is here no cause for grief With regard to the inammate (lit those whose lives are gone) and those from whom the principle of life cannot depart, that is, (with regard to both) bodies and souls, those who know the truth concerning their natures, do not feel sorry Hence there is observable in you this contradiction -the feeling of sorrow at the thought, "I shall kill these," and the talk about what is righteous and what is unrighteous, which is the result of a knowledge of the self as distinct from the body You do not, therefore, know the nature of the body, nor the self which is distinct from it and eternal, nor the duties like war etc, which form the (natural) means for its (the self's) realisation And this war, when (waged) without any selfish desire for fruits, forms a means for the realisation of the true nature of the self The purport (of the teaching) 18 this The self, indeed, is not dependent on birth for its existence, nor on death for its destruction, as there is neither birth nor death in its case It is not therefore an object to be sorrowed for But the body is insentient, and by nature subject to change, its association with birth and destruction is natural, hence it is, too, not an object to be sorrowed for 28 Hear then first about the character of the souls
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
+"Those who do not deserve to be grieved for, you are grieving for them. And you also speak words of wisdom (as in 1.42) viz "The manes (ancestors) fall degraded deprived of shraaddha and tharpana".
+
 Those having knowledge of nature of the body and self need not grieve for the bodies from which the 'life has left' and also those who are alive.
 
-Neither for bodies nor for souls, do they grieve.
-
-'Gathaasoon' meaning bodies and 'agathaasoon' meaning souls - whoever knows their real nature do not grieve.
+Neither for bodies nor for souls, do they grieve. 'Gathaasoon' meaning bodies and 'agathaasoon' meaning souls - whoever knows their real nature do not grieve.
 </details>
 </details>
 
@@ -182,9 +165,9 @@ Neither for bodies nor for souls, do they grieve.
 Hence, in you this contradiction is visible - your grief at the thought 'I shall slay them;' and at the same time your talk about righteousness and unrighteousness, as if it were the result of knowledge of the self as distinct from the body.
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-Hence there is observable in you this contradiction -the feeling of sorrow at the thought, "I shall kill these," and the talk about what is righteous and what is unrighteous, which is the result of a knowledge of the self as distinct from the body You do not, therefore, know the nature of the body, nor the self which is distinct from it and eternal, nor the duties like war etc, which form the (natural) means for its
+भाष्यार्थवु:- अशोर्च्या प्रति-यावुगळन्नु कुरितु लोकिसलु कारणविल्लवो अवुगळन्नु कुरितु नीनु शोकिसुत्तीये, “पतन्ति पितरो ह्य् एषां” ऎन्दु “इवरु गळु पितृगळु पिण्डोदक क्रियॆगळिल्लदॆ नष्टरागुवरु” ऎम्बिवे मॊदलाद देहद मत्तु आत्माविन स्वभावगळ सरियाद ज्ञान मूलकवाद वादगळन्नु हेळुत्तीये (इदु प्रज्ञा वादांश्च भाषसॆ ऎम्बुदरर्थवु हागादरॆ देहात्मस्वभावगळ सरि याद ज्ञानवुळ्ळवरिगॆ (पण्डित शब्द विवरणव) अत्र-ई सन्दर्भदल्लि किञ्चि चोक निमित्तं - स्वल्प वागलि शोकक्कॆ कारणवु, नास्ति - इरुवदिल्लवु; गतार्सू - ऎन्दरॆ देहगळन्नू कुरितु मत्तु आर्गा प्रति ऎन्दरॆ आत्मरुगळन्नु कुरितु, स्वभावयाथात्म्यविदो - अवुगळ स्वभावगळ निजस्थितियन्नु तिळिद पण्डितर, नशोचनि - शोकिसुवदिल्लवु, अतः - आ कारणदिन्द, एर्ता - ई धार्तराष्ट्रादि गळन्नु, हनिष्यामि - कॊल्लुत्तेनॆम्ब, यत् अनुशोचनु - याव शोकिसुवदु ऎम्बुदुण्टो, मत्तु दे परिक्रज्ञनकृतं - देहक्किन्त आत्मनु बेरॆ ऎम्ब नदिन्दुण्टाद, धर्माधर्मगळ भाषणवू, इवॆरडू, त्वयि - निल्लि, प्रति सिद्दम् - विशेष परस्पर विरुद्ध वादॆवु, आत. आ कारणदिन्द, देहभाववन्नू, नजानासि - नीनु तिळदिल्लवु, अदरिं - आ देहक्किन्त बेरॆयाद, आत्मानं च नित्यं - आत्मवु नित्यवॆम्बुदन्नू, तावु साय भूतं - आ आत्म साक्षात्कारक्कॆ साधनभूतवाद, युद्ध माडुवदे मॊदलादवु धर्मवॆम्बुदन्नू सह, नजा नासि - नीनु तिळिदिल्लवु, ई युद वु फलाभिसन्धि इल्लदॆ नडिसिदुदादरॆ, आत्मयाथात्म्यावाप्त्युपायभूतम् - निन्न आत्माविन निजवाद स्वरूपवन्नु तिळियुवदक्कॆ साधनभूतनादुवागुत्तदॆ, आत्माहि - जीवात्मनादरो, जन्माधीनसद्भावो - जन्मक्कॆ अधीनवाद स्थितियन्नुळ्ळद्रू, न - अल्लवु, मरणाधीनविनाशश् च - मरणक्कॆ अधीनवाद नाशवुळ्ळद्रू, न - अल्लवु, अतः - आ कारणद दॆशॆ यिन्द, सः - आ आत्मनु, न शोकस्थानम् - शोकिसतक्कदुदल्लवु, देहस्तु - देहवा दरो अचेतनवु, परिणाम हॊन्दुव स्वभाववुळ्ळद्दु, तस्य - आ देहक्कॆ उत्पत्ति विनाशगळुण्टागुवदु स्वाभाविकवादुदु, इति-ऎन्दु, सोपि - आ देहवू कूड, न शोकस्थानम् - शोकिसतकदल्लवु, इत्य् अभिप्रायः - ऎम्बभिप्रायवु, पण्डिताः - ऊहापोहगळिगॆ होग्यवाद बुद्धि विशेषवुळ्ळवरु, इन्तवरु आत्मवन्नु कुरितु दुःखिसलू कारणविल्लवु. एकन्दरॆ आत्मा नित्यनु, आतनिगॆ जनन मरणादिगळिल्लवु. देहनादरो अचेतनवु, विकारहॊन्दुव स्वभाववुळ्ळद्दु, जन्मवृद्धि जरामरणग ळॆम्ब परिणामगळुळ्ळद्दागि नश्वरवु, अदर विषयदल्लू शोकिसलु कारणविल्लवु. अवनु हुट्टिदनु, सत्तनु ऎम्ब प्रयोगगळुण्टल्ला ऎन्दरॆ आत्मनिगॆ स्कूलदेह प्राप्ति, स्कूलदेहवियोग उण्टायितॆम्ब भाववे विना, आत्मनिगॆ उत्पत्ति विनाश गळिल्लवॆम्ब तात्परवु. हीगिद्दरू, कारण रहितवाद शोकवु नॆलगॊण्डिरुत्तदॆ. आदरॆ नीनु माताडुवदु नोडिदरॆ, देहात्म विवेकरूप प्रज्ञॆ इरुववरहागॆ तोरिसिकॊळ्ळुत्तीये, मूरु विषयदल्लि निनगॆ सरियाद ज्ञानविल्लवॆन्दु श्री कृष्णनु हेळुत्तानॆ: देहस्वभाववू तिळियदु, अदक्किन्तलू विलक्षणवागि बेरॆ यागि नित्यवादुदु आत्मा ऎम्बुदू तिळियदु, मत्तु युद्धवु निनगॆ धर्मवु अदु फलाभिसन्धिरहितवागि माडिदरॆ आत्मसाक्षात्कारक्कॆ साधनवागुत्तदॆम्बुदू तिळियदु ऎन्दु हेळल्पट्टितु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -241,16 +224,6 @@ The first shatka teaches the प्रत्यगात्मसाक्षा
 This sloka has been commented upon by Bhashyakarar at the beginning of 7th chapter.
 
 </details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-(the self's) realisation And this war, when (waged) without any selfish desire for fruits, forms a means for the realisation of the true nature of the self
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-Hence you neither know that difference, nor that unlike body, self is eternal, nor the duties as in war which lead to the attainment of self- nor the fact, that war fought without selfish motive is a means for obtaining knowledge of the 'true nature of the self.
-</details>
 </details>
 
 आत्मा हि न जन्माधीन-सद्-भावो न मरणाधीन-विनाशश् च, तस्य जन्म-मरणयोर् अभावात्; अतः स न शोक-स्थानम्।  
@@ -290,18 +263,12 @@ One who believes in the above and gets deep anxiety out of this are eligible for
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-धीन सद्भावः - जन्मक्कॆ अधीनवाद स्थितियन्नुळ्ळद्रू, न - अल्लवु, मरणाधीन विनाशश्च - मरणक्कॆ अधीनवाद नाशवुळ्ळद्रू, न - अल्लवु, अतः - आ कारणद दॆशॆ यिंद, सः - आ आत्मनु, नशोकस्थानं - शोकिसतक्कदुदल्लवु, देहस्तु - देहवा दरो अचेतनवु, परिणाम हॊंदुव स्वभाववुळ्ळद्दु, तस्य - आ देहक्कॆ उत्पत्ति विनाशगळुंटागुवदु स्वाभाविकवादुदु, इति-ऎंदु, सोपि - आ देहवू कूड, नशोकस्थानं - शोकिसतकदल्लवु, इत्यभिप्रायः - ऎंबभिप्रायवु, पंडिताः - ऊहापोहगळिगॆ होग्यवाद बुद्धि विशेषवुळ्ळवरु, इंतवरु आत्मवन्नु कुरितु दुःखिसलू कारणविल्लवु. एकंदरॆ आत्मा नित्यनु, आतनिगॆ जनन मरणादिगळिल्लवु. देहनादरो अचेतनवु, विकारहॊंदुव स्वभाववुळ्ळद्दु, जन्मवृद्धि जरामरणग ळॆंब परिणामगळुळ्ळद्दागि नश्वरवु, अदर विषयदल्लू शोकिसलु कारणविल्लवु. अवनु हुट्टिदनु, सत्तनु ऎंब प्रयोगगळुंटल्ला ऎंदरॆ आत्मनिगॆ स्कूलदेह प्राप्ति, स्कूलदेहवियोग उंटायितॆंब भाववे विना, आत्मनिगॆ उत्पत्ति विनाश गळिल्लवॆंब तात्परवु. हीगिद्दरू, कारण रहितवाद शोकवु नॆलगॊंडिरुत्तदॆ. आदरॆ नीनु माताडुवदु नोडिदरॆ, देहात्म विवेकरूप प्रज्ञॆ इरुववरहागॆ तोरिसिकॊळ्ळुत्तीये, मूरु विषयदल्लि निनगॆ सरियाद ज्ञानविल्लवॆंदु श्री कृष्णनु हेळुत्तानॆ: देहस्वभाववू तिळियदु, अदक्किंतलू विलक्षणवागि बेरॆ यागि नित्यवादुदु आत्मा ऎंबुदू तिळियदु, मत्तु युद्धवु निनगॆ धर्मवु अदु फलाभिसंधिरहितवागि माडिदरॆ आत्मसाक्षात्कारक्कॆ साधनवागुत्तदॆंबुदू तिळियदु ऎंदु हेळल्पट्टितु.
-
-भा. अव. अर्थवु-प्रथमं तावत् - मॊदलादरो, आत्मरुगळ स्वभाव वन्नु, तृण - केळु, परम पुरुषार्थवु यावुदु ?
+भा. अव. अर्थवु-प्रथमं तावद् - मॊदलादरो, आत्मरुगळ स्वभाव वन्नु, तृण - केळु, परम पुरुषार्थवु यावुदु?
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-The purport (of the teaching) 18 this The self, indeed, is not dependent on birth for its existence, nor on death for its destruction, as there is neither birth nor death in its case It is not therefore an object to be sorrowed for But the body is insentient, and by nature subject to change, its association with birth and destruction is natural, hence it is, too, not an object to be sorrowed for 28
-
-Hear then first about the character of the souls
 
 **Notes:**  
 28 Gatasun and agatasun are usually rendered as those who are dead' and those who are alive. The souls being immortal, there is no need for grief in regard to either Sri Ramanuja's interpretation links up this verse closely with the forthcoming teaching, differentiating the body from the soul As you know' is the force of' that' in the bhagya (TC)  
@@ -309,6 +276,8 @@ Hear then first about the character of the souls
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+Hence you neither know that difference, nor that unlike body, self is eternal, nor the duties as in war which lead to the attainment of self- nor the fact, that war fought without selfish motive is a means for obtaining knowledge of the 'true nature of the self.
 
 The self is not subject to cycle of birth and deaths and therefore it is not a matter for grieving, while the body is non-sentient and is subject to change; its origin and destruction are natural.
 
@@ -325,9 +294,9 @@ Therefore that too is not a subject for grieving (11).
 First listen about the nature of the self.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-अदन्नु हॊंदुव बगॆ हेगॆ ? इवॆल्ला तिळियतक्क विषयगळे, अवॆल्ला हागिरलि मॊदलु मनुष्यनिगॆ ज्ञातांशवु आत्म याथात्म ज्ञानवु, अदन्नु हेळुत्तेनॆ केळु ऎंदुपदेशवा दुदरिंद, प्रथमं तावत् ऎंब प्रयोगवु, केळुत्ता इरुववनिगॆ शृणु ऎंबवतारिकॆयिंद सिद्धांतद याथात्मवन्नु बोधिसुव श्लोकवॆंब प्राय दिंद सावधानवागि विमर्शिसि केळतक्कद्दॆंबुदन्नु सूचिसुवदक्कागि शृणु ऎंब प्रयोगवु.
+अदन्नु हॊन्दुव बगॆ हेगॆ? इवॆल्ला तिळियतक्क विषयगळे, अवॆल्ला हागिरलि मॊदलु मनुष्यनिगॆ ज्ञातांशवु आत्म याथात्म ज्ञानवु, अदन्नु हेळुत्तेनॆ केळु ऎन्दुपदेशवा दुदरिन्द, प्रथमं तावत् ऎम्ब प्रयोगवु, केळुत्ता इरुववनिगॆ शृणु ऎम्बवतारिकॆयिन्द सिद्धान्तद याथात्मवन्नु बोधिसुव श्लोकवॆम्ब प्राय दिन्द सावधानवागि विमर्शिसि केळतक्कद्दॆम्बुदन्नु सूचिसुवदक्कागि शृणु ऎम्ब प्रयोगवु.
 </details>
 </details>
 </details>

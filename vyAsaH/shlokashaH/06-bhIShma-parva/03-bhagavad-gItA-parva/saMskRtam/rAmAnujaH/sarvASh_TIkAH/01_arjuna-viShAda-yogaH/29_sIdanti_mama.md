@@ -27,7 +27,7 @@ Arjuna continued: “My body is much troubled (limbs are becoming weak), mouth i
 **Translation:** My limbs are becoming weak, my mouth is drying up, my body is shivering and my hair is bristling.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२८-तमस्य व्याख्या दृश्या।]]
 </details>

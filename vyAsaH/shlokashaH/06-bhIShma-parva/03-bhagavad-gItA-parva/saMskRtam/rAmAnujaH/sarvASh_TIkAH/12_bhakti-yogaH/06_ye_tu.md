@@ -18,9 +18,14 @@ title = "06 ये तु"
 **मत्-पराः** -- "अहं परः परम-प्राप्यं येषां ते मत्-पराः" इति हृदि निधाय **मद्-एक-प्राप्या** इत्य् उक्तम्।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[७-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (12.6):** For, those on the otherhand, who dedicate all their actions to Me considering Me as their ultimate goal, meditate on Me with single minded devotion .
 </details>
 </details>
 
@@ -63,18 +68,12 @@ That means having their mind focused on Paramatman only and with no other intere
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-6 But those who, making over all actums to Me and holding Me as the supreme (goal), worship Me meditating on Me with exclusive devotion
-
-7 Of these whose minds are fixed in Me I become before long the redeemer from the fatal sea of recurring births and deaths
-
-But those who, with a mind fixed on the Supreme Self and holding Me to be supreme, that is, having Me for their sole object of attain- ment, make over to Me all their works, consisting of secular actionь. such as eating which are intended for supporting the body and contri- bute to the maintenance of bodily life, and Vedi rites like sacrifices, gifts, fire-offerings, austerities, etc, along with their essential founda- tions and their purposes,5
+6 But those who, making over all actums to Me and holding Me as the supreme (goal), worship Me meditating on Me with exclusive devotion 7 Of these whose minds are fixed in Me I become before long the redeemer from the fatal sea of recurring births and deaths But those who, with a mind fixed on the Supreme Self and holding Me to be supreme, that is, having Me for their sole object of attain- ment, make over to Me all their works, consisting of secular actionь. such as eating which are intended for supporting the body and contri- bute to the maintenance of bodily life, and Vedi rites like sacrifices, gifts, fire-offerings, austerities, etc, along with their essential founda- tions and their purposes,5 1,594 and worship Me, meditating on Me with exclusive devotion that is, with devotion having no other object to serve, the meaning being that they worship Me, carrying on medita. taon, worship, prostration, praising (Me), uttering (My) names and similar acts of devotion which are by themselves extremely dear to them and are equal to the object of atteirment of these (devotees)- to them, I become before long the redeemer from the sea called samsara which, by reason of its being opposed to the attainment of Myself, 18 fatal
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-**Gita Meaning (12.6):** For, those on the otherhand, who dedicate all their actions to Me considering Me as their ultimate goal, meditate on Me with single minded devotion .
-
-Those who dedicate worldly actions like eating required for supporting the body, Vedic rituals like sacrifices, charities, austerities etc, to Me and worship Me with absolute devotion expecting no other results; undertake other acts like meditation, prostration, singing praises, chanting hymns which, besides being dear to them,
+Those who dedicate worldly actions like eating required for supporting the body, Vedic rituals like sacrifices, charities, austerities etc, to Me and worship Me with absolute devotion expecting no other results; undertake other acts like meditation, prostration, singing praises, chanting hymns which, besides being dear to them, O winner of wealth, Arjuna, if you cannot steadily fix your mind on Me, then seek to reach Me through the repeated practice of Yoga.
 </details>
 </details>
 
@@ -101,14 +100,9 @@ worship Me and meditate on Me with exclusive devotion, namely, with devotion wit
 
 </details>
 
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-1,594 and worship Me, meditating on Me with exclusive devotion that is, with devotion having no other object to serve, the meaning being that they worship Me, carrying on medita. taon, worship, prostration, praising (Me), uttering (My) names and similar acts of devotion which are by themselves extremely dear to them and are equal to the object of atteirment of these (devotees)- to them, I become before long the redeemer from the sea called samsara which, by reason of its being opposed to the attainment of Myself, 18 fatal
-</details>
-
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-O winner of wealth, Arjuna, if you cannot steadily fix your mind on Me, then seek to reach Me through the repeated practice of Yoga.
+If you are unable to pursue even such practice, then devote yourself to My service.
 </details>
 </details>
 
@@ -140,9 +134,7 @@ to these I become soon their saviour from the sea of Samsara which, on account o
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-If you are unable to pursue even such practice, then devote yourself to My service. You shall attain perfection by even performing actions for Me.
-
-synonymous with the ultimate goal, to such I become soon their saviour and deliver them from samsaara' which is an obstacle to reach Me (6, 7).
+You shall attain perfection by even performing actions for Me. synonymous with the ultimate goal, to such I become soon their saviour and deliver them from samsaara' which is an obstacle to reach Me (6, 7).
 </details>
 </details>
 </details>

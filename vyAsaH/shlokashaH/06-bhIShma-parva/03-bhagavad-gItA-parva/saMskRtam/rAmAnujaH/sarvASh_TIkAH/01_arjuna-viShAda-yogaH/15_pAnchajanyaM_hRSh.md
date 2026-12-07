@@ -42,9 +42,9 @@ Bhagavaan Sri-Krishna (HRushiikeSa, the inner controller of all senses) blew His
 **Translation:** hrushikESa (krishNa, the controller of senses) blew the great conch named pAnchajanyam. dhananjaya (arjuna, the conqueror of wealth) blew the great conch named dhEvadhaththam. bhImasEna who performs terrifying acts blew the great conch named pauNdram.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-[[१९-तमस्य व्याख्या दृश्या।]]
+ऊदिदरु. हृषीकेशो - समस्तर इन्द्रियगळिगू नियामकनाद श्री कृष्णनु, पाञ्चजन्यवॆम्ब शङ्खवन्नू, धनं जयः - राजसूयक्कागि धनवन्नु जयिसि तन्द अरुननु, देवदत्तवॆम्ब शङ्ख वन्नू, ऊदिदरु.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

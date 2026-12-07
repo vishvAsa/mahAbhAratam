@@ -27,7 +27,7 @@ Madhusūdana!footnote{The 74th name of God. one etymology is "Madhur-indriya nā
 **Translation:** Oh madhusUdhana! even if they set out to kill us, I will not kill them. When I don’t desire to kill them even to rule over the three worlds, what to speak of killing them for the earth alone?
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३३-तमस्य व्याख्या दृश्या।]]
 </details>

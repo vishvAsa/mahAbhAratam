@@ -24,14 +24,9 @@ title = "34 अकीर्तिञ् चापि"
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३३-तमस्य व्याख्या दृश्या।]]
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-34 Moreover, even all beings will speak of your everlasting disgrace and to a man of honour, disgrace is worse than death
 </details>
 </details>
 
@@ -88,7 +83,7 @@ It cannot be as हेय also – then it would become opposed to this प्�
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-To you there will be not merely the loss of unsurpassed happiness and glory, but also all beings, the competent and even the incompetent. will speak of your everlasting disgrace, extending over all times and places by saying "When the battle began, Arjuna (Partha) ran away" Suppose it were asked what if it be so ? To a man who 1- honoured by all for courage, heroic prowess, valour and such other virtues, the disgrace arising from (the attribution to him of) the reverse of these (qualities) would be worse than (lit surpass) death That 14 for you death itself would become preferable to this kind of disgrace 61
+34 Moreover, even all beings will speak of your everlasting disgrace and to a man of honour, disgrace is worse than death To you there will be not merely the loss of unsurpassed happiness and glory, but also all beings, the competent and even the incompetent. will speak of your everlasting disgrace, extending over all times and places by saying "When the battle began, Arjuna (Partha) ran away" Suppose it were asked what if it be so ?
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -132,6 +127,11 @@ It it be asked, 'What if it be so;", the reply is: 'To one who is honoured by al
 युद्धे मरणं तु तत एव स्वर्गाय स्याद् इति भावः।
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+To a man who 1- honoured by all for courage, heroic prowess, valour and such other virtues, the disgrace arising from (the attribution to him of) the reverse of these (qualities) would be worse than (lit surpass) death That 14 for you death itself would become preferable to this kind of disgrace 61 To the question (of Arjuna), "How could disgrace fall on me, who am heroic, but have retired from the battle only out of mercy and love for my relatives ?"-He (Sri Krsna) here replies
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 If the response to this is 'so what?', the reply would be "To the one having honour and courage, the opposite of these attributes would amount to dishonour which is worse than death" (34).
@@ -145,13 +145,6 @@ If the response to this is 'so what?', the reply would be "To the one having hon
 <details><summary>आदिदेवानन्दः</summary>
 
 If it is said, 'How could dishonour accrue to me, who am a hero, but have withdrawn from the battle only out of love and compassion for my relatives;' the reply is as follows:
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-To the question (of Arjuna),
-
-"How could disgrace fall on me, who am heroic, but have retired from the battle only out of mercy and love for my relatives ?"-He (Sri Krsna) here replies
 </details>
 </details>
 </details>

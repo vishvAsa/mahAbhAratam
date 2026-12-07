@@ -35,7 +35,7 @@ title = "39 एतन्मे संशयम्"
 **ब्रह्मणः पथि** -- ब्रह्म-प्राप्त्य्-उपाय-भूते योग इत्य् अर्थः।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[३७-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -62,9 +62,7 @@ You should remove this doubt altogether from my mind;
 
 38 Without any firm stand (in worship and ritual for selfish ends), bewildered on the way leading to the brahman (or the self), and (thus) fallen from both (supports), does he not become annihilated, O mighty- armed, like a (piece of) broken cloud?
 
-39 It is proper that You should cut off this doubt of mine306 com- pletely Surely, other than You, there can in reason be no remover of this doubt
-
-What position does he reach, who has undertak in yoga with faith, but who through insufficiency in diligent exertion in the form of stead- fast practice, does not attain success in yoga and who has his mind drifting from yoga? Does he not get annihilated even as a small frag- ment of cloud broken off earlier from an extensive cloud, becomes annihilated in between without reaching another extensive cloud?
+39 It is proper that You should cut off this doubt of mine306 com- pletely Surely, other than You, there can in reason be no remover of this doubt What position does he reach, who has undertak in yoga with faith, but who through insufficiency in diligent exertion in the form of stead- fast practice, does not attain success in yoga and who has his mind drifting from yoga?
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
@@ -97,7 +95,13 @@ for there is no other remover of this doubt than You, who always perceive direct
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-How is there falling off from both (supports)? He has no firm stand (and) 18 bewildered on the way leading to the self He is without any firm stand on the sense that karma (or ritual and worship) which by itself constitutes the means for such things as Svarga, does not offer a firm basis to stand upon for a person who is free of attachment to fruits for it (ie, karma) is the means for bringing about its own fruts (which he does not want) 307 On the way to the self on which he has already started, he is bewildered, he has (through the rise in him of ignorance) strayed from that way Does he then really got anti- hilated by his falling off from both supports, or does he not get an 1- hilated? It is proper that You should cut it off completely, that is, (out off completely) this doubt Surely, there can in reason be no remover of this doubt, other than Yourself, who by Yourself always perceive directly all things simultaneously 308
+Does he not get annihilated even as a small frag- ment of cloud broken off earlier from an extensive cloud, becomes annihilated in between without reaching another extensive cloud?
+
+How is there falling off from both (supports)?
+
+He has no firm stand (and) 18 bewildered on the way leading to the self He is without any firm stand on the sense that karma (or ritual and worship) which by itself constitutes the means for such things as Svarga, does not offer a firm basis to stand upon for a person who is free of attachment to fruits for it (ie, karma) is the means for bringing about its own fruts (which he does not want) 307 On the way to the self on which he has already started, he is bewildered, he has (through the rise in him of ignorance) strayed from that way Does he then really got anti- hilated by his falling off from both supports, or does he not get an 1- hilated?
+
+It is proper that You should cut it off completely, that is, (out off completely) this doubt Surely, there can in reason be no remover of this doubt, other than Yourself, who by Yourself always perceive directly all things simultaneously 308
 
 **Notes:**  
 307 Ritual and worship, carried on for selfish purposes, help one to achieve them But the yogis aiming at self realisation performs them, giving up their fruits, while expending the same effort on them as one who seeks their results If he fails in yoga, is he not worse off than the man who does not try yoga? This 18 Arjuna's doubt Sri Sankara thinks that the question here refers to one who has fallen from both karma yoga and the path of yoga The Doasta view appears to be that he is one who loses both Svarga and moksa  
@@ -108,11 +112,7 @@ How is there falling off from both (supports)? He has no firm stand (and) 18 bew
 
 Deprived of support from both sides, he is confused on the path leading to Brahman: firstly, he is not supported from Karma Yoga which entails rituals forming means pertaining to heaven, since one has to be devoid of attachment to fruits (38); and (secondly) he has lost his way, being confused in the path towards the Brahman which 'he has started to traverse'.
 
-Does this mean that he is lost on both the counts - failing to attain
-
-heaven, and liberation?
-
-Thus does he not perish?
+Does this mean that he is lost on both the counts - failing to attain heaven, and liberation? Thus does he not perish?
 
 Since there is no other destroyer of doubt, you should dispel my doubt thoroughly (39).
 </details>

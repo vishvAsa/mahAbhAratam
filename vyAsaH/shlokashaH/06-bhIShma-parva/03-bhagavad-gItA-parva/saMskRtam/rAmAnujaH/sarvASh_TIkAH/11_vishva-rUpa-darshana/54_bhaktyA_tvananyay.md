@@ -40,7 +40,7 @@ So chants the Śruti:
 **Translation:** Oh arjuna who torments the enemies! It is possible to truly (through SAsthram) know me, see me and attain me in this manner only by svayam prayOjana bhakthi (selfless exclusive bhakthi).
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[५३-तमस्य व्याख्या दृश्या।]]
 </details>

@@ -46,33 +46,23 @@ Nammalwar says - Kirpan killen anru ilan muna naaLaal..
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-मूलक्कॆ अर्थवु :- करगळ फलदल्लि आकॆयन्निट्टरॆ, आ फलगळु अल्पास्थि वादवुगळागि, पुनः पुनः संसार बंधक्कॆ कारणवागुत्तदॆंदू, हागॆ फलाभि संधि यिल्लदॆ कानुष्ठानमाडिदरॆ, संसार बंधदिंद बिडुगडॆयन्नु हॊंदि, मोक्ष वन्नु हॊंदुत्तीये ऎंदु हिंदॆ हेळल्पट्टितु. इंतह विवेक ज्ञान यावाग उंटायितो, आग नीनु, अल्पसिर फलगळल्लि मोहरूप कालष वन्नु दाटि, अय्यो, इष्टु विवेकविल्लदॆ होयिते ननगॆ ऎंदु नीने निन्नन्नु निंदिसिकॊळ्ळु
+मूलक्कॆ अर्थवु:- करगळ फलदल्लि आकॆयन्निट्टरॆ, आ फलगळु अल्पास्थि वादवुगळागि, पुनः पुनः संसार बन्धक्कॆ कारणवागुत्तदॆन्दू, हागॆ फलाभि सन्धि यिल्लदॆ कानुष्ठानमाडिदरॆ, संसार बन्धदिन्द बिडुगडॆयन्नु हॊन्दि, मोक्ष वन्नु हॊन्दुत्तीये ऎन्दु हिन्दॆ हेळल्पट्टितु. इन्तह विवेक ज्ञान यावाग उण्टायितो, आग नीनु, अल्पसिर फलगळल्लि मोहरूप कालष वन्नु दाटि, अय्यो, इष्टु विवेकविल्लदॆ होयिते ननगॆ ऎन्दु नीने निन्नन्नु निन्दिसिकॊळ्ळु वृत्तातिये, ऎम्ब भाववु. ऐहिकादि नश्वर फलगळिगॆ मनकॊट्टॆनु; निरतिशय सुखप्राप्तिगॆ मनस्सन्नु कॊडदे होदॆने ऎन्दु निदवु, निनगॆ स्वतः उण्टागुत्तदॆन्दु उप देशिसुत्तारॆ. यदा - यावाग, ते - निन्न, नीनु ऎन्तवनॆन्दरॆ, हिन्दॆ नानु हेळिद तॆरदि कर्मानुष्ठानदिन्द पुण्यपापगळन्नु कळॆदुकॊण्डिरुव निन्न, बुद्धिः – बुद्दियु, ऎन्दरॆ हिन्दॆ हेळल्पट्ट बुद्दि योगवु, मोहकलिलं - अल्पा स्थिर फलगळल्लि आशॆ ऎम्ब मोहरूप दोषवन्नु, व्यतितरिष्यति - दाटुत्तदो, तदा - आग, शोतव्यस्य मुन्दॆ नन्निन्द उपदेशरूपदल्लि केळुवुदर मूलक उण्टाद, श्रुतस्य - इदक्कॆ मॊदलु नन्निन्द केळिदुदर मूलक उण्टागुव, निदु - स्वरूपहानि प्रयुक्त उण्टाद खेदवन्नु, गन्यासि - हॊन्दुत्तीये, नीने निन्नन्नु निन्दिसिकॊळ्ळुत्तीये ऎम्ब तात्पर्यवु; एतक्कॆन्दरॆ हिन्दॆ केळिदुदरल्लि मुन्दॆ केळुवदरल्ल बिडतक्कद्दन्नु स्वीकरिसि, स्वीकरिसतक्कद्दन्नु त्यजि सिदुदरिन्द, मूढरागि हीगॆ माडिदॆने ऎम्बदागि निदवु. करत्व फलगळन्नु सम्पूर्णवागि त्यजिसबेकादुदन्नु अज्ञकरिसिदुदरिन्द निदवु; मत्तु क्षत्रिय धर्मवन्नु मुख्यवागि अवलम्बिसतक्कदुदन्नु त्यागमाडिदुदरिन्दलू निद वॆम्ब भाववु. अकृत्यकर इवर कृताकर इवर माडिदॆनॆ ऎम्ब रागि निदपु. नावु इदुवरॆगू बिडतक्कद्दॆन्दु हेळिदवरल्ल, मुन्दॆ उपादेयवॆन्दु हेळु वदरल्ल अनुष्ठानविरलिल्लवॆ ऎम्बदागि निदवु, निनगॆ स्वतः उण्टागुत्तदॆ ऎम्बुदु तात्पर्यवु मुख्य, तात्पर्यवेनॆन्दरॆ निनगॆ ई मेलॆ हेळिद बुदि योग यावाग उण्टायितो, आग अल्पास्सिर फलगळल्लि जि कासॆयु तानागिये उण्टागि वैराग्यवु जनिसुत्तदॆ ऎम्बुदु.
 
-भा, उक्तप्रकारेण करणि वर्तमानक्कॆ तन्न निरत कल्मषस्य ते बुद्धि र्यद) मोह कलितु अत्यल्प सु सहेतु भूतं मोह
+भाष्यार्थवु:- हिन्दॆ हेळिद उपदेशद सारांशवेनु ऎन्दरॆ कर्मानु स्नानगळल्लि संसार बन्धक्कॆ हेतुभूतवाद फलकामनॆ इरकूडदु ऎम्बुदु फलकामनॆयिल्लदॆ कर्मानुष्ठानगळु निरतिशय सुखरूप मोक्षक्कॆ हेतु भूतवु ऎम्बुदु, इन्तह ज्ञानवॆ? बुद्धियोगवु; इदु उण्टाद हॊरतु निनगॆ ईग मोहदिन्द माडुत्तिरुव कर्मगळ फलगळल्लि जि हालॆय ऎन्दरॆ निर्वॆदवू उण्टागुवदिल्लवु; मत्तु नानु उपदेशिसुत्तिरुवहागॆ कर्मानुष्ठानगळल्लि अनिर्वॆदवू उण्टागुवदिल्लवॆन्दु हेळुत्तारॆ. निर्वेदवॆल्लिरबेकॆन्दरॆ कर्मगळु कॊडुव अल्पास्सिरगळाद फलगळन्नुद्देशिसि माडुव कर्मानुष्ठानगळल्लि, अनि र्वेदवॆल्लिरबेकु ऎन्दरॆ कर्मगळु कॊडुव महत्ताद शाश्वतरूप फलगळन्नु मनस्सिनल्लिट्टु उक्तप्रकारेण - हिन्दॆ निनगॆ तिळिसिद प्रकारदिन्द, कणि वर्तम फलमाह.
 
-तिये, ऎंब भाववु. ऐहिकादि नश्वर फलगळिगॆ मनकॊट्टॆनु; निरतिशय सुखप्राप्तिगॆ मनस्सन्नु कॊडदे होदॆने ऎंदु निदवु, निनगॆ स्वतः उंटागुत्तदॆंदु उप देशिसुत्तारॆ. यदा - यावाग, ते - निन्न, नीनु ऎंतवनॆंदरॆ, हिंदॆ नानु हेळिद तॆरदि कर्मानुष्ठानदिंद पुण्यपापगळन्नु कळॆदुकॊंडिरुव निन्न, बुद्धिः – बुद्दियु, ऎंदरॆ हिंदॆ हेळल्पट्ट बुद्दि योगवु, मोहकलिलं - अल्पा स्थिर फलगळल्लि आशॆ ऎंब मोहरूप दोषवन्नु, वृतितरिष्यति - दाटुत्तदो, तदा - आग, शोतव्यस्य मुंदॆ नन्निंद उपदेशरूपदल्लि केळुवुदर मूलक उंटाद, श्रुतस्य - इदक्कॆ मॊदलु नन्निंद केळिदुदर मूलक उंटागुव, निदु - स्वरूपहानि प्रयुक्त उंटाद खेदवन्नु, गन्यासि - हॊंदुत्तीये, नीने निन्नन्नु निंदिसिकॊळ्ळुत्तीये ऎंब तात्पर्यवु ; एतक्कॆंदरॆ हिंदॆ केळिदुदरल्लि मुंदॆ केळुवदरल्ल बिडतक्कद्दन्नु स्वीकरिसि, स्वीकरिसतक्कद्दन्नु त्यजि सिदुदरिंद, मूढरागि हीगॆ माडिदॆने ऎंबदागि निदवु. करत्व फलगळन्नु संपूर्णवागि त्यजिसबेकादुदन्नु अज्ञकरिसिदुदरिंद निदवु ; मत्तु क्षत्रिय धर्मवन्नु मुख्यवागि अवलंबिसतक्कदुदन्नु त्यागमाडिदुदरिंदलू निद वॆंब भाववु. अकृत्यकर इवर कृताकर इवर माडिदॆनॆ ऎंब रागि निदपु. नावु इदुवरॆगू बिडतक्कद्दॆंदु हेळिदवरल्ल, मुंदॆ उपादेयवॆंदु हेळु वदरल्ल अनुष्ठानविरलिल्लवॆ ऎंबदागि निदवु, निनगॆ स्वतः उंटागुत्तदॆ ऎंबुदु तात्पर्यवु मुख्य, तात्पर्यवेनॆंदरॆ निनगॆ ई मेलॆ हेळिद बुदि योग यावाग उंटायितो, आग अल्पास्सिर फलगळल्लि जि कासॆयु तानागिये उंटागि वैराग्यवु जनिसुत्तदॆ ऎंबुदु.
-
-भाष्यार्थवु :- हिंदॆ हेळिद उपदेशद सारांशवेनु ऎंदरॆ कर्मानु स्नानगळल्लि संसार बंधक्कॆ हेतुभूतवाद फलकामनॆ इरकूडदु ऎंबुदु फलकामनॆयिल्लदॆ कर्मानुष्ठानगळु निरतिशय सुखरूप मोक्षक्कॆ हेतु भूतवु ऎंबुदु, इंतह ज्ञानवॆ? बुद्धियोगवु ; इदु उंटाद हॊरतु निनगॆ ईग मोहदिंद माडुत्तिरुव कर्मगळ फलगळल्लि जि हालॆय ऎंदरॆ निर्वॆदवू उंटागुवदिल्लवु ; मत्तु नानु उपदेशिसुत्तिरुवहागॆ कर्मानुष्ठानगळल्लि अनिर्वॆदवू उंटागुवदिल्लवॆंदु हेळुत्तारॆ. निर्वेदवॆल्लिरबेकॆंदरॆ कर्मगळु कॊडुव अल्पास्सिरगळाद फलगळन्नुद्देशिसि माडुव कर्मानुष्ठानगळल्लि, अनि र्वेदवॆल्लिरबेकु ऎंदरॆ कर्मगळु कॊडुव महत्ताद शाश्वतरूप फलगळन्नु मनस्सिनल्लिट्टु उक्तप्रकारेण - हिंदॆ निनगॆ तिळिसिद प्रकारदिंद, कणि वर्तम
-
-फलमाह.
-
-नस्य - कर्मदल्लिरुव ऎंदरॆ कानुष्ठानदल्लिरुव, मत्तु तयावृता -अंतह . अनुष्ठानदिंद निरत कल्मषस्य - कळॆदु होद पुण्यपापगळन्नुळ्ळ, ते - निन्न, बुद्दि8 - बुद्धियोगवु, यदा - यावाग, मोह कलिलं - ऎंदरॆ अत्यल्प फल सङ्ग हेतु भूतं मोहसं कलुषु - तुंबा अल्पवाद फलसंबंधक्कॆ कारणभूतवागि पुण्यपापरूप सांसारिक कर्मदिंदुंटागुव मोहरूपवाद दोषवन्नु, व्यतितरिष्यति - होगलाडिसुत्तदो, तदा-आग, अस्मतः-“प्रियो हि ज्ञानिनोत्यर्थं अहं” ऎंदू, “सर्वस्य शरणं सुहृत्” ऎंदू हेळिरुव हागॆ निनगॆ परम सुहृत्तागि आप्ततमनाद नन्निंद, इतःपूर्व॰ - इदक्कॆ पूर्व दल्लि, त्याज्य तयाश्रुतस्य फलादेः फलाभिसंधियन्नु बिडतक्कद्दॆंदु उपदेशिसल्प ट्टु दुदर, मत्तु इतः पश्चात् - इन्नु मेलॆ, शोतव्यस्यच-यावुदु त्याज्यवु यावुदु उपादेयवॆंदु उपदेशिसल्पडुवुदर, कते - विषयदल्लि, स्वय मेव - नीने ऎंदरॆ मुंदक्कॆ नन्न प्रयत्न बेकागदेने, निदं - हिंदिन निन्न अतिक्रम विषयक्कागि परितापवन्नु, गंतासि ऎंदरॆ गमिषसि-हॊंदुवि, इल्लि गंता असि ऎंदु पदवल्लवॆंदु तिळिसुवदक्कागि गंतासि ऎंदरॆ गमिष्यसि ऎंदु व्याख्यान माडिरुत्तारॆ.
+नस्य - कर्मदल्लिरुव ऎन्दरॆ कानुष्ठानदल्लिरुव, मत्तु तयावृता -अन्तह. अनुष्ठानदिन्द निरत कल्मषस्य - कळॆदु होद पुण्यपापगळन्नुळ्ळ, ते - निन्न, बुद्दिः - बुद्धियोगवु, यदा - यावाग, मोहकलिलं - ऎन्दरॆ अत्यल्पफलसङ्गहेतुभूतं मोहरूपं कलुषं - तुम्बा अल्पवाद फलसम्बन्धक्कॆ कारणभूतवागि पुण्यपापरूप सांसारिक कर्मदिन्दुण्टागुव मोहरूपवाद दोषवन्नु, व्यतितरिष्यति - होगलाडिसुत्तदो, तदा-आग, अस्मतः-“प्रियो हि ज्ञानिनोत्यर्थं अहं” ऎन्दू, “सर्वस्य शरणं सुहृत्” ऎन्दू हेळिरुव हागॆ निनगॆ परम सुहृत्तागि आप्ततमनाद नन्निन्द, इतःपूर्वं - इदक्कॆ पूर्व दल्लि, त्याज्य तयाश्रुतस्य फलादेः फलाभिसन्धियन्नु बिडतक्कद्दॆन्दु उपदेशिसल्प ट्टु दुदर, मत्तु इतः पश्चात् - इन्नु मेलॆ, शोतव्यस्यच-यावुदु त्याज्यवु यावुदु उपादेयवॆन्दु उपदेशिसल्पडुवुदर, कते - विषयदल्लि, स्वय मेव - नीने ऎन्दरॆ मुन्दक्कॆ नन्न प्रयत्न बेकागदेने, निदं - हिन्दिन निन्न अतिक्रम विषयक्कागि परितापवन्नु, गन्तासि ऎन्दरॆ गमिषसि-हॊन्दुवि, इल्लि गन्ता असि ऎन्दु पदवल्लवॆन्दु तिळिसुवदक्कागि गन्तासि ऎन्दरॆ गमिष्यसि ऎन्दु व्याख्यान माडिरुत्तारॆ.
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-52 When your intelligence gets beyond the turbid mass of delusion, then you will feel disgust for what is to be heard as well as for what has been (already) heard
-
-When the intelligence of yourself who are engaged in work in the aforesaid manner and are purified from sins through such conduct, gets beyond the turbid mass of delusion-the dense impurity of sin which Is of the nature of delusion and which is the cause of attachment to very insignificant fruits-then, towards fruits and such other things which have been heard from Us as worthy of rejection as well as towards what is to be heard (of similar things), you of your own accord will surely feel disgust, that is, will feel (disgust) at once
+52 When your intelligence gets beyond the turbid mass of delusion, then you will feel disgust for what is to be heard as well as for what has been (already) heard When the intelligence of yourself who are engaged in work in the aforesaid manner and are purified from sins through such conduct, gets beyond the turbid mass of delusion-the dense impurity of sin which Is of the nature of delusion and which is the cause of attachment to very insignificant fruits-then, towards fruits and such other things which have been heard from Us as worthy of rejection as well as towards what is to be heard (of similar things), you of your own accord will surely feel disgust, that is, will feel (disgust) at once He (Sri Krsna now) teaches the fruit known as self-realisation (yoga) and fornung the goal of the performance of duty, which is taught in the passage beginning with "Listen to this (other attitude) in regard to karma-yoga" (II 39), which is based on knowledge about the real nature of the self and is refined by a particular attitude of mind
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** When your intellect has fully crossed the mire of delusion, you will then grow indifferent to the enjoyments of this world, and what you shall hear and what you have already heard.
-
-If you perform actions thus and get purified thereon, your intellect will cross the mire of delusion which engenders attachment to immeasurably small results, of which a lot has been heard and more will be heard later.
 </details>
 </details>
 
@@ -108,6 +98,12 @@ of which you have already heard much from us and will hear more later on. You wi
 एवं **जेतासि** इति वक्ष्यमाणे ऽपि।  
 अनद्यतन-विहित-लुडन्तो ऽपि शब्दो **व्यतितरिष्यति** इत्य् एतत्-तुल्यतया भविष्यन्-मात्रार्थेन व्याख्यात इति।
 </details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+**Notes:**  
+78 The original has the expression, gantia, which Sri Ramanuja glosses as gamıyası, Gantas, it is pointed out by T C, should not be split up into 'ganta' (goer) and as' (you are) As it has to govern the noun, nirvedam', in the accusative case, the t/r suffix could not have been used The indication of future makes the trih suffix inappropriate Hence the nominal form 'ganta' from the verb qam could not have been constructed in the only two possible ways Taken as a single word, gantası 18 second person singular of the peri phrastic future, which is used to represent actions in the distant future But here only the simple future is intended, and no time lag is suggested between erossing the delusion and feeling disgust Hence Sri Ramanuja's gloss makes 'gantāss' equivalent to gaminya, second person singular of the simple future
+</details>
 </details>
 
 "योगे त्व् इमां शृण्व्" इत्यादिना उक्तस्य आत्म-याथात्म्य-ज्ञान-पूर्वकस्य बुद्धि-विशेष-संस्कृत-कर्मानुष्ठानस्य लक्षण-भूतं योगाख्यं फलम् आह --
@@ -125,20 +121,14 @@ Sri Krsna now teaches the goal called self-realisation (Yoga) which results from
 
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-सरियाद ज्ञान उंटादनंतर परितापक्कॆ कारणवेनॆं दरॆ हेयवादुदरल्लि मनस्सन्निट्टॆने, उत्कृष्टवादुदन्नु कै बिट्टॆने, ऎंबदागि निर्वेद उंटागुत्तदॆ. ई निर्वेदवु हुट्टदिरुवदक्कॆ कारणवु, कर्मगळन्नु फलाभि संधियॊंदिगॆ आचरिसोणवु. यावाग कर्मगळन्नु फलाभि संधिरहित वागि आचरिसुत्तीयो, आग कारणाभावात्कार्याभावः ऎंबहागॆ कारणवे इल्लदिद्दरॆ कार्यवु हेगॆ इल्लवो, हागॆ सांसारिक मोहरूप दोषवे इल्लवागि, इदुवरॆगू इंतह मोहरूप दोषयुक्त प्रवृत्तियन्नु अन्यायवागि हॊंदिद्दॆने ऎंब निर्वद उंटागुत्तदॆ. ई निर्वेदवे मोक्षक्कॆ तळहदि ऎंब भावदिंद ई निर्वेदवु तानागिये उंटागुत्तदॆंदु हेळिरुत्तारॆ. ई निर्वॆद यावाग उंटायितो आग साधनानुष्ठान विषयदल्लि अनिर्वेद उंटागु इदॆंबुदू सूचितवु.
-</details>
-
-<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
-
-He (Sri Krsna now) teaches the fruit known as self-realisation (yoga) and fornung the goal of the performance of duty, which is taught in the passage beginning with "Listen to this (other attitude) in regard to karma-yoga" (II 39), which is based on knowledge about the real nature of the self and is refined by a particular attitude of mind
-
-**Notes:**  
-78 The original has the expression, gantia, which Sri Ramanuja glosses as gamıyası, Gantas, it is pointed out by T C, should not be split up into 'ganta' (goer) and as' (you are) As it has to govern the noun, nirvedam', in the accusative case, the t/r suffix could not have been used The indication of future makes the trih suffix inappropriate Hence the nominal form 'ganta' from the verb qam could not have been constructed in the only two possible ways Taken as a single word, gantası 18 second person singular of the peri phrastic future, which is used to represent actions in the distant future But here only the simple future is intended, and no time lag is suggested between erossing the delusion and feeling disgust Hence Sri Ramanuja's gloss makes 'gantāss' equivalent to gaminya, second person singular of the simple future
+सरियाद ज्ञान उण्टादनन्तर परितापक्कॆ कारणवेनॆं दरॆ हेयवादुदरल्लि मनस्सन्निट्टॆने, उत्कृष्टवादुदन्नु कै बिट्टॆने, ऎम्बदागि निर्वेद उण्टागुत्तदॆ. ई निर्वेदवु हुट्टदिरुवदक्कॆ कारणवु, कर्मगळन्नु फलाभि सन्धियॊन्दिगॆ आचरिसोणवु. यावाग कर्मगळन्नु फलाभि सन्धिरहित वागि आचरिसुत्तीयो, आग कारणाभावात्कार्याभावः ऎम्बहागॆ कारणवे इल्लदिद्दरॆ कार्यवु हेगॆ इल्लवो, हागॆ सांसारिक मोहरूप दोषवे इल्लवागि, इदुवरॆगू इन्तह मोहरूप दोषयुक्त प्रवृत्तियन्नु अन्यायवागि हॊन्दिद्दॆने ऎम्ब निर्वद उण्टागुत्तदॆ. ई निर्वेदवे मोक्षक्कॆ तळहदि ऎम्ब भावदिन्द ई निर्वेदवु तानागिये उण्टागुत्तदॆन्दु हेळिरुत्तारॆ. ई निर्वॆद यावाग उण्टायितो आग साधनानुष्ठान विषयदल्लि अनिर्वेद उण्टागु इदॆम्बुदू सूचितवु.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+If you perform actions thus and get purified thereon, your intellect will cross the mire of delusion which engenders attachment to immeasurably small results, of which a lot has been heard and more will be heard later.
 
 On your own you will experience immediately 'a feeling of disgust for them all' (52).
 </details>

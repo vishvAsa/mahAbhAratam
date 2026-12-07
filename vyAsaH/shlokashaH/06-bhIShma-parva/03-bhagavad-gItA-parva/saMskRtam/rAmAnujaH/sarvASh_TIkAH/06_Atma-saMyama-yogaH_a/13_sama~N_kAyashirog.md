@@ -14,9 +14,14 @@ title = "13 समङ् कायशिरोग्रीवम्"
 अथान्तरान्तरतमयोः काय-मनसोः क्रमात् कर्तव्य-नियम-विशेषा उच्यन्ते -- **समम्** इत्यादि-श्लोक-द्वयेन।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[१४-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning (6.13):** Holding the trunk, head and neck straight and steady, remaining firm and gazing at the tip of the nose, without looking in other directions;
 </details>
 </details>
 
@@ -41,18 +46,10 @@ Keeping the trunk, head and neck erect and motionless; well seated in order to b
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-13 Keeping the body, head and neck erect,286 unshakable and firm, steadily looking at the tip of the nose, without casting glances in all direc-
+13 Keeping the body, head and neck erect,286 unshakable and firm, steadily looking at the tip of the nose, without casting glances in all direc-trons:
+14.
 
-trons:
-
-14. Exceedingly calm and happy in mind, rid of fear, observing the vow of celibacy, keeping his mind well under control, meditating on Me- he must be attentive in yoga, holding Me to be supreme
-
-Keeping, the body, head and neck erect and unshakablo, and (keeping them), on account of having a back-rest, firm, without casting glances in all directions but steadily looking at the tip of the nose,287 exceedingly calm in mind, that is, with the mind extremely happy, d of fear, observing the vow of celibacy,288 keeping the mind well under control, making the mind dwell on Me; he must be a yukta, that is, attentive (in yoga), holding Me to he supreme, that 14, he should remain thinking about Me only
-</details>
-
-<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning (6.13):** Holding the trunk, head and neck straight and steady, remaining firm and gazing at the tip of the nose, without looking in other directions;
+Exceedingly calm and happy in mind, rid of fear, observing the vow of celibacy, keeping his mind well under control, meditating on Me- he must be attentive in yoga, holding Me to be supreme Keeping, the body, head and neck erect and unshakablo, and (keeping them), on account of having a back-rest, firm, without casting glances in all directions but steadily looking at the tip of the nose,287 exceedingly calm in mind, that is, with the mind extremely happy, d of fear, observing the vow of celibacy,288 keeping the mind well under control, making the mind dwell on Me; he must be a yukta, that is, attentive (in yoga), holding Me to he supreme, that 14, he should remain thinking about Me only
 </details>
 </details>
 
@@ -142,7 +139,7 @@ holding the mind in check; and fixing his thoughts on Me - he should sit in Yoga
 286 Sri Sankara roads' sthira'' for athiram'  
 287 TC quote with approval Sri Sankara's suggestion that as it were' should be understood after looking steadily at' What is meant is that the oyos should be merely focussed on the tip of the nose while the mind is concon trated on the self The tip of the nose' here contrasts with the midpoint of the eyebrows' in V 27 TC is of the view that in both the places only the tip of the nose is meant  
 288 Sri Sankara interprets brahmacari-vrata as the dedicated life of the student in the first stage of life-doing service to his preceptor, eating food obtained by begging, ote  
-289 The two expressions, maccilla' and' mal-para' may be distinguished as respectively beginning the meditation on the Lord and thinking of none else but Him Alternatively, the former may refer to the Lord being enjoyable to the mind, and the latter to His being regarded as high and holy Verse 18]
+289 The two expressions, maccilla' and' mal-para' may be distinguished as respectively beginning the meditation on the Lord and thinking of none else but Him Alternatively, the former may refer to the Lord being enjoyable to the mind, and the latter to His being regarded as high and holy
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

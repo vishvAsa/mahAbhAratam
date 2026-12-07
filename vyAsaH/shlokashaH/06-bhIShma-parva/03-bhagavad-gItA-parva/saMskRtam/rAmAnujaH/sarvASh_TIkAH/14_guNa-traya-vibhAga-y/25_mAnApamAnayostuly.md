@@ -29,7 +29,7 @@ title = "25 मानापमानयोस्तुल्यस्तुल�
 पर-स्तुति-निन्दयोर् इव न प्रीत्यादि-सम्भव इत्याह -- **आत्मनी**ति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२४-तमस्य व्याख्या दृश्या।]]
 </details>
@@ -60,19 +60,14 @@ who is the 'same in honour and dishonour' because these are feelings based on th
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 24 He who is the same in grief and joy, who abudes in himself, to whom a clod of earth, a stone and gold are the same who regards alike the pleasant and the unpleasant, who is intelligent who regards alike blame and praise of himself
+25.
 
-25. Who is the same in honour and dishonour: whose equal in regard to the sides of friends and foes: who has given up all undertakings—such a person is said to have transcended the gunas
-
-He who is the same in grief and joy, that is, whose mental dis- position is the same towards grief and joy: who abides in himself, the meaning being, who abides in his own self on account of his own self being the sole object of his love, and whose mental disposition is the same towards joys and sorrows like those from the birth, death, etc.of sons and such others who are all distinct from it (se, the self), 75 to whom, certainly because of this, a clod of earth, a stone and gold are the same: who in consequence of this alone holds as equal the pleasant and the unpleasant, that is, who regards alike the objects of liking and dislike. who is intelligent,726 that 18, skilful in discriminating bet- ween the prakrts and the self: who therefore indeed regards alike blame and praise of himself, that is, who is equal-minded towards praise and blame, arising from the good and the bad qualities of human and such other states of existence, regarded as pertaining to the self, by bearing in mind their lack of connection with himself.
-
-Who 18 equal-minded towards the honour and dishonour arising from it (te, auch misapprehension of the body as the self) and towards the sides of friends and enemies arising therefrom, on account of the absence of any connection between these and himself, and who has accordingly given up all undertakings arising from his embodied existence he who 18 like this, he is said to have transcended the
+Who is the same in honour and dishonour: whose equal in regard to the sides of friends and foes: who has given up all undertakings—such a person is said to have transcended the gunas He who is the same in grief and joy, that is, whose mental dis- position is the same towards grief and joy: who abides in himself, the meaning being, who abides in his own self on account of his own self being the sole object of his love, and whose mental disposition is the same towards joys and sorrows like those from the birth, death, etc.of sons and such others who are all distinct from it (se, the self), 75 to whom, certainly because of this, a clod of earth, a stone and gold are the same: who in consequence of this alone holds as equal the pleasant and the unpleasant, that is, who regards alike the objects of liking and dislike. who is intelligent,726 that 18, skilful in discriminating bet- ween the prakrts and the self: who therefore indeed regards alike blame and praise of himself, that is, who is equal-minded towards praise and blame, arising from the good and the bad qualities of human and such other states of existence, regarded as pertaining to the self, by bearing in mind their lack of connection with himself.
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** He who is indifferent to honour and ignominy, alike to friend and foe, and who has renounced all enterprises - he is said to have risen above the Gunas.
-
-The one who remains same in both honour and ignominy as these are due to misconceptions of treating body as self; he looks at friend and foe equally differentiating self from the body; and understands.
 </details>
 </details>
 
@@ -96,9 +91,14 @@ and who has thus abandoned all entrprises in which embodied beings are involved 
 त एव च गुणात्ययोपाया इति प्रश्न-त्रयं प्रत्युक्तं भवति।
 </details>
 
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+Who 18 equal-minded towards the honour and dishonour arising from it (te, auch misapprehension of the body as the self) and towards the sides of friends and enemies arising therefrom, on account of the absence of any connection between these and himself, and who has accordingly given up all undertakings arising from his embodied existence he who 18 like this, he is said to have transcended the gunas He (Sri Krsna) mentions the principal cause in such transcendence
+</details>
+
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
-That there is connection between them and himself ; thus renouncing all enterprises wherein embodied beings are involved - the one who is as described here is said to have risen above the Gunas (25).
+The one who remains same in both honour and ignominy as these are due to misconceptions of treating body as self; he looks at friend and foe equally differentiating self from the body; and understands.
 </details>
 </details>
 
@@ -113,13 +113,14 @@ Now Sri Krsna states the main method (technie) for transcending such Gunas:
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-gunas
-
-He (Sri Krsna) mentions the principal cause in such transcendence
-
 **Notes:**  
 725 The point here is that devotion to the essential nature of the self makes for many kinds of equal-mindedness' (T. C.).  
 726 Both Sri Sankara and Sri Ramanuja understand 'dhira' here in the sense of one who is intelligent'
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+That there is connection between them and himself ; thus renouncing all enterprises wherein embodied beings are involved - the one who is as described here is said to have risen above the Gunas (25).
 </details>
 </details>
 </details>

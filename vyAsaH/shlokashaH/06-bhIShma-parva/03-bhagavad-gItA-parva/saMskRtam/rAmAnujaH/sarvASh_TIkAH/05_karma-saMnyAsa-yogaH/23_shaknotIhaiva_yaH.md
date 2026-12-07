@@ -14,11 +14,10 @@ title = "23 शक्नोतीहैव यः"
 तथा-भूतस्यात्म-साक्षात्कारे तदधीन-सुखे च योग्यताम् आह -- **शक्नोति** इति।
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 [[२४-तमस्य व्याख्या दृश्या।]]
 </details>
-
 </details>
 
 **शरीर-विमोक्षणात् प्राग् इहैव** साधनानुष्ठान-दशायाम् एवात्मानुभव-प्रीत्या
@@ -30,6 +29,11 @@ title = "23 शक्नोतीहैव यः"
 आशरीर-पातात् काम-क्रोधौ दुर्जयाव् इत्य् अभिप्रायेणाह -- **शरीर-विमोक्षणात् प्राग्** इति।  
 साक्षात्कार-दशायां काम-क्रोध-प्रसङ्गो न विद्यत इति तत्-प्रसङ्ग-निवारण-दशा-ज्ञापनाय **इहैव** इत्य् अनेन साधनानुष्ठान-दशोच्यते।  
 "विन्दत्य् आत्मनि यः सुखम्" \[5।21\] इति पूर्वोक्त-हेतुं स्मारयति -- **आत्मानुभव-प्रीत्येति**।
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+**Gita Meaning:** He alone who is able to stand even here, before casting off his body, the urges of lust and anger, he is a yogin (competent for self- realisation); he is a happy man.
 </details>
 </details>
 
@@ -74,14 +78,10 @@ equanimity of mind and so becomes eligible for vision of Self.
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
-He who is able, even here, before he is liberated from the body, to withstand the strong impulse springing from desire and anger, he is the fit man (for seeing the self), he is the happy man
-
-He who is able to withstand, that is, to check the strong impulse springing from desire and anger through his love of the experience of the self, (he who is able to do this) before he is liberated from the body, even here, that is, even during the stage of practising the means he is the fit man, one suited for the experience of the self He alone, during the time that succeeds his liberation from the body, becomes solely immersed in the bliss of the experience of the self
+He who is able, even here, before he is liberated from the body, to withstand the strong impulse springing from desire and anger, he is the fit man (for seeing the self), he is the happy man He who is able to withstand, that is, to check the strong impulse springing from desire and anger through his love of the experience of the self, (he who is able to do this) before he is liberated from the body, even here, that is, even during the stage of practising the means he is the fit man, one suited for the experience of the self He alone, during the time that succeeds his liberation from the body, becomes solely immersed in the bliss of the experience of the self
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
-
-**Gita Meaning:** He alone who is able to stand even here, before casting off his body, the urges of lust and anger, he is a yogin (competent for self- realisation); he is a happy man.
 
 Before release from the body, if one is able to put up (sodum) with the desire and anger through his 'longing for the experience of self', he becomes eligible for that experience and with that finds himself immersed in the bliss of the self after death (i.e. when Praarabhdha Karma ends) (it means that when one is still in the body neither jeevan mukthi nor complete liberation is possible.
 </details>

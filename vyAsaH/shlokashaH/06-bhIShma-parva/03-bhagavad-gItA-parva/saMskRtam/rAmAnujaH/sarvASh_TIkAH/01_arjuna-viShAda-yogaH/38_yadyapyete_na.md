@@ -27,9 +27,9 @@ Hearts overrun with greed, it is thus they fail to perceive the danger entailed 
 **Translation:** These dhuryOdhana et al having unintelligent mind due to greed for kingdom, have not realised about the sins acquired for vanquishing the race and for betraying friends.
 </details>
 
-<details><summary>सी. एम्. विजयराघवाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
-[[३७-तमस्य व्याख्या दृश्या।]]
+[[३९-तमस्य व्याख्या दृश्या।]]
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
