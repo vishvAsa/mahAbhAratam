@@ -112,9 +112,11 @@ Can there be anything more painful to you than this; You yourself will understan
 अत इदानीं निवृत्तो ऽपि तदा दुस्सह-तर-दुःख-प्रेरितो युद्धं करिष्यसीति हृदयम्।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-बहुयेन महत्त्वेन । इति त्वमेव मंस्यसे ॥
+[[बहुयेन|बहुत्वेन]] महत्त्वेन ।  
+इति त्वम् एव मंस्यसे ॥
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

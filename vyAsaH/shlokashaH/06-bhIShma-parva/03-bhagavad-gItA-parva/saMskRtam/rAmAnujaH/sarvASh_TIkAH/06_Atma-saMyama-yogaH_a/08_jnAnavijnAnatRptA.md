@@ -87,11 +87,12 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 पूर्व-श्लोकोक्त-जितेन्द्रियत्वादाव् हेतुर् अयम् उक्त इत्याह -- **तत एवेति**।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-समः इति शाङ्करे मुद्रितपाठः ।
+सम इति शाङ्करे मुद्रित-पाठः ।
 
-पूर्वमिति 2-61; 3-22, 4-1-9, 5-29.
+पूर्वम् इति 2-61, 3-22, 4-1-9, 5-29 ।
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

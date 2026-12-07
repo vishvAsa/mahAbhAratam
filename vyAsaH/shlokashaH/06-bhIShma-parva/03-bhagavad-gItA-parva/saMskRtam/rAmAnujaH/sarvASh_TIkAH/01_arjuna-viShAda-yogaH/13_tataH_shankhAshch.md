@@ -58,7 +58,8 @@ Then, many Sankha-s, trumpets, kettle-drums, tabors and blow-horns were sounded,
 [[१९-तमस्य व्याख्या दृश्या।]]
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-ततः श्वेतैईयैर्युक्तं मद्दति यन्दने स्थिती ।
+ततः [[श्वेतैईयैर्युक्तं मद्दति यन्दने स्थिती|श्वेतैर् हयैर् युक्ते महति स्यन्दने स्थितौ]] ।
+
 </details>

@@ -80,9 +80,9 @@ This is said to be beyond Tamas (darkness). The term Tamas denotes Prakrti in it
 **उच्यत** इति -- "**निर्गुणः प्रकृतेः परः**" इत्यादिष्व् इति शेषः।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-फलोपधायकसन्निकर्षत्यर्थः ।
+[[फलोपधायकसन्निकर्षत्यर्थः|फलोपधायक-सन्निकर्ष इत्य् अर्थः]] ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -116,9 +116,9 @@ Therefore, It is to be comprehended as knowledge, i.e., to be understood as of t
 पूर्ववद् वैधर्म्यानुसन्धान-शक्यतायां ज्ञेय-शब्दस्य तात्पर्यम्, अन्यथा पौनरुक्त्याद् इत्य् अभिप्रायेणाह -- **ज्ञानैकाकारम् इति ज्ञेयम्** इति।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-अन्तरितेति । व्यवहितेत्यर्थः ।
+अन्तरितेति । व्यवहितेत्य् अर्थः ।
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

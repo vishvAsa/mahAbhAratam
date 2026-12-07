@@ -39,9 +39,9 @@ But some, namely, those who are not alified for Karma Yoga etc., for realising t
 **ते ऽपि** इत्यादिना कर्म-योगोपक्रमे ऽप्य् असमर्था निर्दिश्यन्त इत्य् अभिप्रायेणाह -- **ते ऽप्य् आत्मेति**।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-योगः आत्मावलोकनयोगः शिरोभूतः ।
+योगः आत्मावलोकन-योगः शिरो-भूतः ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

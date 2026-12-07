@@ -120,13 +120,18 @@ It is noted in Sattva. The idea is that it is rooted in the knowledge of the mea
 That Sattva generates the knowledge of things as they really are, has been taught in: 'From Sattva arises knowledge' (14.17), and it will be further declared: 'That reason by which one knows action and renunciation, what ought to be done and what ought not to be done, fear and fearlessness, bondage and release, O Arjuna, is Sattvika' (18.30).
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
 इति ॥
 
-ननु यदिति कर्मविशेषणम्, एवं सति स इति कथं त्यागविशेषणमिति चेत्-स इत्यस्य तत्कर्मसंवन्धीत्यर्थः । यदित्यस्य त्यक्त्वेति त्यागक्रिया विशेषणत्वे तु न स क्लेशः ; दूरान्वयः स्यात् ।
+ननु यद् इति कर्म-विशेषणम्, एवं सति स इति कथं त्याग-विशेषणम् इति चेत् —  
+स इत्य् अस्य तत्-कर्म-[[संवन्धीत्यर्थः|सम्बन्धित्य् अर्थः]] ।  
+यद् इत्य् अस्य त्यक्त्वेति त्याग-क्रिया-विशेषणत्वे तु न स क्लेशः — दूरान्वयः स्यात् ।
 
-फलसङ्गकर्तृत्वत्यागो हि सात्विकः, अकरणे प्रत्यवायभिया नित्यानुष्ठाने प्रत्यवायानुवादरूपफलोदेशात् कथं फलत्याग इत्यवाह मदिति । आराधन धियैवानुष्ठानम्: प्रत्यवायानुत्पाद आनुषङ्गिकः । श्रीःजीराअ 18. 10
+फल-सङ्ग-कर्तृत्व-त्यागो हि सात्त्विकः,  
+अकरणे प्रत्यवाय-भिया नित्यानुष्ठाने प्रत्यवायानुवाद-रूप-[[फलोदेशात्|फलोद्देशात्]] कथं फल-त्याग [[इत्यवाह|इत्य् अत्राह]] — मद् इति ।  
+आराधन-धियैवानुष्ठानम्, प्रत्यवायानुत्पाद आनुषङ्गिकः ।  
+[[श्रीःजीराअ|श्री-गीता अ.]] 18. 10.
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

@@ -25,11 +25,14 @@ title = "03 मम योनिर्महद्ब्रह्म"
 In that great brahman forming my womb, I lay the germ. The non-conscient Prakrti is alluded to in the text 'Earth, water, fire, air, ether, Manas, Buddhi and Ahankara - thus My Prakrti is eightfold' (7.4-5). This Prakrti is designated here by the name 'the great brahman' by reason of its being the cause of modifications like the Mahat, the Ahankara etc. In the Srutis also, here and there, even the Prakrti is designated as brahman, as in: 'He who is all-knowing, all-wise, whose austerity consists of knowledge - from Him are produced this brahman as also food, i.e., the universe of name and form' (Mun. U., 1.1.9)
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-महदपेक्षया यत् ब्रह्म, तत् महदूद्ब्रह्मेत्यर्थस्फूर्तिरपि । वस्तुतः तासां ब्रह्म महद्योनिरित्यलेब महदिति पृथक्पदमेव ।
+महद्-अपेक्षया यत् ब्रह्म, तत् [[महदूद्ब्रह्मेत्यर्थस्फूर्तिरपि|महद्-ब्रह्मेत्य् अर्थ-स्फूर्तिर् अपि]] ।  
+वस्तुतः तासां ब्रह्म [[महद्योनिरित्यलेब|महद्-योनिर् इत्य् अत्रैव]] महद् इति पृथक्-पदम् एव ।  
 
-ननु कार्यावस्थब्रह्म तासां मूर्तीनां योनिः मूलप्रकृतिभूतं तु स्वयोनिरिति शङ्काय पूर्वोकमे मुखान्तरेण पुनर्ज्ञापयति तस्मिन्निति । अन्न "वैरस्यम् । तस्मिन् गर्भे दधाम्यहमित्यसामञ्जस्यञ्च” इति पाठे अनुपपन्नमित्यन्तपूर्ववाक्येन पुनरुक्तिः स्यात् । अत्न पाठे मुखान्तरेण पञ्चम्यन्तत्वान्न दोषः।
+ननु कार्यावस्थ-ब्रह्म तासां मूर्तीनां योनिः, मूल-प्रकृति-भूतं तु स्व-योनिर् इति [[शङ्काय|शङ्कायां]] [[पूर्वोकमे|पूर्वोक्तम् एव]] मुखान्तरेण पुनर् ज्ञापयति — तस्मिन्न् इति ।  
+[[अन्न|अत्र]] "[[वैरस्यम्|वैरस्यम् —]] 'तस्मिन् गर्भे दधाम्य् अहम्' इत्य् असामञ्जस्यं च" इति पाठे "अनुपपन्नम्" इत्य्-अन्त-पूर्व-वाक्येन पुनरुक्तिः स्यात् ।  
+[[अत्न|अत्र]] पाठे मुखान्तरेण पञ्चम्य्-अन्तत्वान् न दोषः ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

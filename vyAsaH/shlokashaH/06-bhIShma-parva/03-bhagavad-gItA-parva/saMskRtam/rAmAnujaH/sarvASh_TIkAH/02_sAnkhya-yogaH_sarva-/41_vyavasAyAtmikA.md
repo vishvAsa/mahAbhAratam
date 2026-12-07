@@ -540,9 +540,10 @@ The purport is: In performing obligatory and occasional rituals, all fruits, pri
 देशादि-वैगुण्य-कृतोत्तराननुष्ठान-परम् इति च दर्शितम्।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-मनापश्यावधेयमंशमाद - एतेनेति ।
+[[मनापश्यावधेयमंशमाद|मनाक् पश्यावधेयम् अंशम् आह]] — एतेनेति ।
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

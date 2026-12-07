@@ -56,9 +56,10 @@ There is no restriction as to the time of My birth;
 मन्व्-अन्तर--महा-कल्पादि-रूपो वा काल-नियमो नास्तीत्य् अर्थः।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-न कालनियमोऽस्मत्सम्भवस्य ।
+न काल-नियमो ऽस्मत्-सम्भवस्य ।
+
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

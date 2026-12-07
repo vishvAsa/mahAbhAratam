@@ -27,9 +27,9 @@ Therefore, bowing down and prostrating, I implore You, O adorable Lord, for Your
 **प्रणम्य प्रसादये** -- प्रसादार्थं प्रणमामीत्य् अर्थः।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-प्रणिधाय प्रकर्षेण भूमौ निधाय ।
+प्रणिधाय — प्रकर्षेण भूमौ निधाय ।
 </details>
 
 <details><summary>नरसिंहः (En)</summary>

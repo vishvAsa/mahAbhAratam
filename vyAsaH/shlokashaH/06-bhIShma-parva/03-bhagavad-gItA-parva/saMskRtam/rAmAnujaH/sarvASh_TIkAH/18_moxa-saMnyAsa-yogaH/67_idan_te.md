@@ -79,9 +79,9 @@ This should not be imparted by you to someone who has not practised austere disc
 प्रत्येक-परिहरणीयत्वाय च नञ्-प्रयोगावृत्तिः।
 </details>
 
-<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः (यान्त्रिक-पाठः)</summary>
+<details><summary>उत्तमूरु-वीरराघवः - रसास्वादः</summary>
 
-श्रीभगवङ्गीत:- म. 18. 67-69.
+[[श्रीभगवङ्गीत:- म.|श्री-भगवद्-गीता — अ.]] 18. 67-69.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
