@@ -315,6 +315,11 @@ Or:-When steadfastness in Knowledge and steadfastness in action become incapable
 [[२-तमस्य व्याख्या दृश्या।]]
 </details>
 
+<details><summary>मदनमोहन-अग्रवालः (हि) (यान्त्रिक-पाठः)</summary>
+
+[[२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामरायः - ३</summary>
 
 लोके इति।  

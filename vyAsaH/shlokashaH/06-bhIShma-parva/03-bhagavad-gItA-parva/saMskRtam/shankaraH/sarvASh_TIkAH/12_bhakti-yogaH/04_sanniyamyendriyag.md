@@ -137,6 +137,11 @@ It is certainly not proper to speak of being or not being the best among the yog
 [[३-तमस्य व्याख्या दृश्या।]]
 </details>
 
+<details><summary>मदनमोहन-अग्रवालः (हि) (यान्त्रिक-पाठः)</summary>
+
+[[३-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामरायः - ४</summary>
 
 संनियम्येति।  
