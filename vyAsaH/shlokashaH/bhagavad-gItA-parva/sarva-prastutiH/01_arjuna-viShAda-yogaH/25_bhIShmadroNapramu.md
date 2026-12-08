@@ -327,6 +327,11 @@ As all the great heroes Bhishma, DhroNa and other important kings are watching, 
 
 </details>
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[२४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

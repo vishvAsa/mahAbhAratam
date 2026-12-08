@@ -218,6 +218,11 @@ The heroic Uttamaujas, the dauntless Saubhadrafootnote{The son of Subhadra and A
 
 </details>
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[४-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

@@ -211,6 +211,11 @@ Drupada and the sons of Draupadî, O lord of earth, and the son of Subhadrâ, of
 
 </details>
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[१७-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>

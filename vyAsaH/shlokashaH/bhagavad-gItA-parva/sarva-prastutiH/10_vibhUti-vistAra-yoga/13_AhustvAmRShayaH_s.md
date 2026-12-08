@@ -215,6 +215,11 @@ The rishis who know the high truth that You are the Supreme Brahman proclaim of 
 ॥10.13॥ के त इत्यत आह **-- आहुरिति।** ऋषयः भृग्वादयः सर्वे देवर्षिर्नारदः असितश्च देवलश्च व्यासश्च स्वयं त्वमेव साक्षान्मे मह्यं ब्रवीषि।
 
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[१२-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 </div>
