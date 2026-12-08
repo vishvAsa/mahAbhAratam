@@ -106,3 +106,8 @@ Prince Yudhishthira, the son of Kuntî, blew the Anantavijaya, while Nakula and 
 
 </details>
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[१५-तमस्य व्याख्या दृश्या।]]
+</details>

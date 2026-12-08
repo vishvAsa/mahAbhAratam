@@ -96,3 +96,8 @@ Seeing these kinsmen, O Krishna, arrayed and desirous to fight, my limbs droop d
 
 </details>
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>

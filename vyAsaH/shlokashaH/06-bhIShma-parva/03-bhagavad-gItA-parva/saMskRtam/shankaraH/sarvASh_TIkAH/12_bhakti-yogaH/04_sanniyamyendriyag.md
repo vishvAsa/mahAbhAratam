@@ -206,3 +206,8 @@ It is certainly not proper to speak of being or not being the best among the yog
 ॥12.4॥ **संनियम्येति।** स्पष्टम्।
 
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[३-तमस्य व्याख्या दृश्या।]]
+</details>

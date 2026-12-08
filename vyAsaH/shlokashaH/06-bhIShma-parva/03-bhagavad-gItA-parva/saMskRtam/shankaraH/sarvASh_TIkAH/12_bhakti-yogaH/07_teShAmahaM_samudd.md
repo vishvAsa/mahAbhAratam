@@ -185,3 +185,8 @@ That itself is like a sea, being difficult to cross. I become their deliverer fr
 ॥12.7॥ **तेषामिति।** एवं मय्यावेशितं चेतो यैस्तेषां मृत्युयुक्तात्संसारसागरादहं सम्यगुद्धर्ता अचिरेणैव भवामि।
 
 </details>
+
+<details><summary>होसकॆरॆ चिदम्बरय्यः - गीतार्थचन्द्रिका (क) (यान्त्रिक-पाठः)</summary>
+
+[[६-तमस्य व्याख्या दृश्या।]]
+</details>
