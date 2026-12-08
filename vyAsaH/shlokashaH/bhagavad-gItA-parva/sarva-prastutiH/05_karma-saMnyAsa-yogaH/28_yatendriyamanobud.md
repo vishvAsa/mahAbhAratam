@@ -199,6 +199,11 @@ The easy mode of accomplishing Karma-yoga with its auxiliaries made up of the de
 [[२७-तमस्य व्याख्या दृश्या।]]
 </details>
 
+<details><summary>मदनमोहन-अग्रवालः (हि) (यान्त्रिक-पाठः)</summary>
+
+[[२७-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामरायः - २८</summary>
 
 यतेति।  

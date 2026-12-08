@@ -270,6 +270,11 @@ Why do the Vedas, then, which, more than a thousand mothers and fathers, are sup
 [[४२-तमस्य व्याख्या दृश्या।]]
 </details>
 
+<details><summary>मदनमोहन-अग्रवालः (हि) (यान्त्रिक-पाठः)</summary>
+
+[[४२-तमस्य व्याख्या दृश्या।]]
+</details>
+
 <details><summary>रामरायः - ४४</summary>
 
 भोगेति।  

@@ -114,6 +114,11 @@ Arjuna continued: “My body is much troubled (limbs are becoming weak), mouth i
 रोमहर्षः पुलकितत्वम्।  
 गाण्डीव-भ्रंशेनाधैर्य-लक्षणं दौर्बल्यम्।  
 त्वक्-परिदाहेन चान्तः-सन्तापो दर्शितः।
+
+<details><summary>मदनमोहन-अग्रवालः (हि) (यान्त्रिक-पाठः)</summary>
+
+[[२८-तमस्य व्याख्या दृश्या।]]
+</details>
 </details>
 
 <details><summary>रामरायः - २९</summary>
