@@ -215,7 +215,7 @@ Between them the difference is very little, as both of them seek wealth.
 
 <details><summary>नरसिंहः (En)</summary>
 
-जिज्ञासुः – प्रकृतिवियुक्तात्मस्वरूपावाप्तीच्छुः; ज्ञानम् एव अस्य स्वरूपम् इति जिज्ञासुः इति उक्तम् – A A A जिज्ञासु is one who is desirous of attaining the pure nature of the Self dissociated with Prakruti. He is called such as the very nature of the Self is consciousness.
+जिज्ञासुः – प्रकृतिवियुक्तात्मस्वरूपावाप्तीच्छुः; ज्ञानम् एव अस्य स्वरूपम् इति जिज्ञासुः इति उक्तम् – A जिज्ञासु is one who is desirous of attaining the pure nature of the Self dissociated with Prakruti. He is called such as the very nature of the Self is consciousness.
 
 </details>
 
@@ -268,7 +268,7 @@ Between them the difference is very little, as both of them seek wealth.
 
 <details><summary>नरसिंहः (En)</summary>
 
-ज्ञानी च - 'इतस्त्वन्यां प्रकृति विद्धि मे पराम्' (7 ' (7-5) इत्यादिना अभिहित भगवच्छेषतैकरसात्म-स्वरूपवित्; प्रकृतिवियुक्त केवलात्मनि अपर्यवस्यन् भगवन्तं प्रेप्सुः भगवन्तमेव परमप्राप्यं मन्वानः – A A A ज्ञानि is one has known the real nature of Self as blissful being subservient to only Paramatman as told in ‘This is my aramatman as told in ‘This is my अपराप्रकृति.
+ज्ञानी च - 'इतस्त्वन्यां प्रकृति विद्धि मे पराम्' (7 ' (7-5) इत्यादिना अभिहित भगवच्छेषतैकरसात्म-स्वरूपवित्; प्रकृतिवियुक्त केवलात्मनि अपर्यवस्यन् भगवन्तं प्रेप्सुः भगवन्तमेव परमप्राप्यं मन्वानः – A ज्ञानि is one has known the real nature of Self as blissful being subservient to only Paramatman as told in ‘This is my aramatman as told in ‘This is my अपराप्रकृति.
 
 Know my पराप्रकृति which is different from this’ (7-5) etc. He is desirous of attaining Paramatman and so does not stop with the realization of the pure Individual Self detached from Prakruti and he thinks only Paramatman is the ultimate goal to be attained.
 

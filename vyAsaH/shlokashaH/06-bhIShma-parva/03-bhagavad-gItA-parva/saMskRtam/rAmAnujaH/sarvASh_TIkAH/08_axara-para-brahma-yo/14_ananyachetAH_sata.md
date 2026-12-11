@@ -277,9 +277,7 @@ I Myself grant him the capacity to attain full maturity in devotional practice n
 
 ‘ (
 
-‘ (गी. 10. 10. 10-10, 11) इति – Does not shruti say this as ‘whoever this Paramatman choses, by HIM
-
-HIM only HE is attainable’. It will also be told later here as, ‘those who are नित्ययुक्तs, are worshipping ME with love, to such devotees I will grant that बुद्धियोग by which they can attain ME’. ‘To show MY compassion to them I will stay always in their very mind and with the shining Y compassion to them I will stay always in their very mind and with the shining light of knowledge I will dispel the darkness of the nature of indulgence in experience of sense objects which arises from ignorance’.
+‘ (गी. 10. 10. 10-10, 11) इति – Does not shruti say this as ‘whoever this Paramatman choses, by HIM only HE is attainable’. It will also be told later here as, ‘those who are नित्ययुक्तs, are worshipping ME with love, to such devotees I will grant that बुद्धियोग by which they can attain ME’. ‘To show MY compassion to them I will stay always in their very mind and with the shining Y compassion to them I will stay always in their very mind and with the shining light of knowledge I will dispel the darkness of the nature of indulgence in experience of sense objects which arises from ignorance’.
 
 नित्यशः मामुद्योगप्रभृति – From the time upasana is started. That means not desiring experience of individual self and others.
 

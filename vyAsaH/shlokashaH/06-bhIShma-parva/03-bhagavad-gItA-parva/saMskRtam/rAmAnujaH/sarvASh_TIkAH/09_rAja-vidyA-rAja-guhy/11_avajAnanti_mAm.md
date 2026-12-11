@@ -19,11 +19,7 @@ Sloka 9.11 9.11
 
 भूत महेश्वरं मम परं भावम् My Supremacy which is exercising OverLordship of all beings अजानन्तः not knowing that, मूढाः the ignorant ones मानुषीं तनुम् आश्रितं माम् अवजानन्ति reject ME who has taken the body of a human.
 
-– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all can take refuge in ME, n take refuge in ME, स् वकृतैःस्वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – The ignorant ones due to the bad deeds done by themselves know ME
-
-ME
-
-ME as similar to a human found in this world.
+– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all can take refuge in ME, n take refuge in ME, स् वकृतैःस्वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – The ignorant ones due to the bad deeds done by themselves know ME as similar to a human found in this world.
 
 Not knowing this Supreme Nature of ME who is the Overlord of all beings, who is endowed with unlimited compassion, generosity, quality of mingling with the lowly as though equal, nature of not seeing any defect in others, and due to such divine qualities having resorted to a form fect in others, and due to such divine qualities having resorted to a form having the characteristics of humans,
 

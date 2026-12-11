@@ -80,8 +80,6 @@ The following sloka says why Bhagavan’s such form is सुदुर्दर�
 
 यथावद् अवस्थितः अहं द्रष्टुं अशक्यः – I am impossible to realize ME directly as I AM.
 
-AM.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

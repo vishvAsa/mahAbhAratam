@@ -76,9 +76,7 @@ But, with your physical eye, which can see only limited and conditioned things, 
 
 त्वं तु अनेन नियत परिमित-वस्तु-ग्राहिणा प्राकृतेन स्वचक्षुषा, - But you with your material eyes which have determined vision and can view only limited objects,
 
-मां तथाभूतं सकलेतरविसजातीयम् अपरिमेयं द्रष्टुं न शक्ष्यसे - with such eyes you will not be able to see ME
-
-ME who is different and distinct compared to every other object, who is limitless and who has taken such form.
+मां तथाभूतं सकलेतरविसजातीयम् अपरिमेयं द्रष्टुं न शक्ष्यसे - with such eyes you will not be able to see ME who is different and distinct compared to every other object, who is limitless and who has taken such form.
 
 </details>
 

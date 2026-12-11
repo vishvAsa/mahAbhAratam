@@ -46,8 +46,6 @@ Sloka 10.12 10.12 10.12, 13, 13
 
 – By whom all these beings are born, by whom all the being By whom all these beings are born, by whom all the beings that are born are living, staying in
 
-WHOM
-
 WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 
 'ब्रह्मविदाप्नोतिब्र ह्मविदाप्नोति परम्' (तै. उ. 2-1) – One who meditates on Brahman and realizes HIM, attains that Parabrahman only.
@@ -473,11 +471,7 @@ So also divine sage Narada, Asita, Devala and Vyasa declare: 'This Narayana, Lor
 
 एवं सकलेतरविसजातीयं भगवदसाधारणं शृण्वतां निरतिशया निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यवितति च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच –
 
-Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय वस्तु standing in front of him and telling him about HIS greatness unique to HIM which is HIS
-
-HIS
-
-HIS nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
+Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय वस्तु standing in front of him and telling him about HIS greatness unique to HIM which is HIS nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
 
 The सङ्गति for seven slokas starting with परं ब्रह्म परंधाम and till शृण्वतो नास्ति मेऽमृतम् with the previous prakarana here and the prakarana afterwords is summarized in this avatarike. Arjuna knew that Bhagavan’s nature was सकलेतरविसजातीय when Lord taught him यो माम् अजमनादिं च वेत्ति लोकमहेश्वरम् and that the greatness of HIS auspicious qualities is most blissful to listeners as well
 

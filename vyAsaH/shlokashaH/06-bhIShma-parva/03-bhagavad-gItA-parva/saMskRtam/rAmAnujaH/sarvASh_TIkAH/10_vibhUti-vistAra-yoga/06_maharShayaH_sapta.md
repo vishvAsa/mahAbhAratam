@@ -205,23 +205,11 @@ These Bhrgu etc., and the Manus, derive their mental condition from Me. Their di
 
 <details><summary>नरसिंहः (En)</summary>
 
-च मद्भावाः - मम यो भावः स एव येषां भावः ते मद्भावाः, मन्मते स्थिताः, मत्संकल्पानुवर्तिन इत्यर्थः – are all मद्भावाः means – they function as per MY
-
-MY
-
-MY disposition as their willing also will be same as MY
-
-MY
-
-MY willing.
+च मद्भावाः - मम यो भावः स एव येषां भावः ते मद्भावाः, मन्मते स्थिताः, मत्संकल्पानुवर्तिन इत्यर्थः – are all मद्भावाः means – they function as per MY disposition as their willing also will be same as MY willing.
 
 willing.
 
-That means they act according to MY
-
-MY WILL
-
-WILL is the meaning.
+That means they act according to MY WILL is the meaning.
 
 In the Vishnu Purana all these are told in detail. Seven मानसपुत्रs were born of चतुर्मुखब्रह्म. They are told as – ब्रह्मणः सप्त वै पुत्राः महात्मानः स्वयम्भुवः । मरीचिः अत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः । वसिष्ठश्च
 

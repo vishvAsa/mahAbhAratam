@@ -50,7 +50,7 @@ Sloka 11.37 Sloka 11.37 – First half
 
 That appropriateness only is being justified.
 
-महात्मन् O Great one, गरीयसे the most exalted one, ब्रᳮोऽपि आदिकर्त्रे ते to you who is the cause of even chaturmukha Brahma कस्मात् न नमेरन् for what reason do they not prostrate unto you? महात्मन् ते - तुभ्यं गरीयसे ब्रह्मणःब्र ह्मणः - हिरण्यगर्भस्य अपि आदिभूताय कर्त्रे, हिरण्यगर्भादयः कस्माद् हेतोः न नमस्कुर्युः – O O
+महात्मन् O Great one, गरीयसे the most exalted one, ब्रᳮोऽपि आदिकर्त्रे ते to you who is the cause of even chaturmukha Brahma कस्मात् न नमेरन् for what reason do they not prostrate unto you? महात्मन् ते - तुभ्यं गरीयसे ब्रह्मणःब्र ह्मणः - हिरण्यगर्भस्य अपि आदिभूताय कर्त्रे, हिरण्यगर्भादयः कस्माद् हेतोः न नमस्कुर्युः – O
 
 Mahatman, Great One, ते means to you, who are the Supreme one, ब्रह्मणब्र ह्मणः means even for: means even for Hiranyagarbha, you who are the prime creator of even Hiranyagarbha, for what reason do hiranyagarbha and others do not prostrate unto you?
 

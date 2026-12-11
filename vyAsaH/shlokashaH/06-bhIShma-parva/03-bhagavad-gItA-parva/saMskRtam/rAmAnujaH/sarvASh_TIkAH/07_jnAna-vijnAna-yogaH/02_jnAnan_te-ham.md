@@ -130,11 +130,7 @@ I am distinguished from all things, animate and inanimate, as the only Being opp
 
 यथा अहं मद्व्यतिरिक्तात् समस्तचिदचिद्वस्तुजातात् निखिलहेयप्रत्यनीकतया नानाविध अनवधि अनवधिकातिशयासंख्येय-कल्याणगुणगणानन्त-महाविभूतितया च विविक्तः, - Like how I am distinct and different from everything other than ME that is the entire group of sentient and non-sentients by having a nature opposed to everything defiling and being an abode to infinite groups of innumerable auspicious inite groups of innumerable auspicious unsurpassed verieties of qualities of unlimited excellence and possessing infinite great glory
 
-तेन विविक्त-विषयज्ञानेन सह मत्स्वरूपविषयज्ञानं वक्ष्यामि – Along with that knowledge which differentiates and distinguishes ME from everything else, the knowledge of s ME from everything else, the knowledge of MY
-
-MY
-
-MY essential nature I will impart you.
+तेन विविक्त-विषयज्ञानेन सह मत्स्वरूपविषयज्ञानं वक्ष्यामि – Along with that knowledge which differentiates and distinguishes ME from everything else, the knowledge of s ME from everything else, the knowledge of MY essential nature I will impart you.
 
 you. किं बहुना; यद् ज्ञानं ज्ञात्वा मयि पुनः अन्यद् ज्ञातव्यं न अवशिष्यते – What more needs to be said, knowing which there will be nothing more left to be known about ME.
 

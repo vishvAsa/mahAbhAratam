@@ -20,19 +20,7 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>नरसिंहः (En)</summary>
 
-पार्थ Hey Arjuna, मयि आसक्तमनाः having a mind interested in ME only मदाश्रयः having taken ME as refuge असंशयं समग्रं without any doubt, complete with form, attributes, glory etc. माम् यथा ज्ञास्यसि with which knowledge you will know तत् श्रुणु listen to that knowledge. मयि आभिमुख्येन सक्तमनाः मत्प्रियत्वातिरेकेण मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या विश्लेषे सति तत्क्षणाद् एव विशीर्यमाण-स्वरूपतया मयि सुगाढं बद्धमनाः - Being favourable to ME
-
-ME
-
-ME, having his mind deeply interested in ME
-
-ME
-
-ME - meaning having fixed his mind in ME
-
-ME
-
-ME very firmly as his essential nature itself would completely be lost when there is the slightest separation from MY nature, attribute would completely be lost when there is the slightest separation from MY nature, attributes, s, divine acts and my glory.
+पार्थ Hey Arjuna, मयि आसक्तमनाः having a mind interested in ME only मदाश्रयः having taken ME as refuge असंशयं समग्रं without any doubt, complete with form, attributes, glory etc. माम् यथा ज्ञास्यसि with which knowledge you will know तत् श्रुणु listen to that knowledge. मयि आभिमुख्येन सक्तमनाः मत्प्रियत्वातिरेकेण मत्स्वरूपेण गुणैः च चेष्टितेन मद्विभूत्या विश्लेषे सति तत्क्षणाद् एव विशीर्यमाण-स्वरूपतया मयि सुगाढं बद्धमनाः - Being favourable to ME, having his mind deeply interested in ME - meaning having fixed his mind in ME very firmly as his essential nature itself would completely be lost when there is the slightest separation from MY nature, attribute would completely be lost when there is the slightest separation from MY nature, attributes, s, divine acts and my glory.
 
 </details>
 
@@ -136,11 +124,7 @@ the Supreme Person 2) concealment of that 'Bhagavath swaroopa' by Prakriti, 3) s
 
 <details><summary>नरसिंहः (En)</summary>
 
-तथा मदाश्रयः-स्वयं च मया विना विशीर्यमाणतया मदाश्रयो मदेकाधारः, -As else even his very existence would be lost without ME
-
-ME
-
-ME and so is fully dependant on ME and so having ME only as the support,
+तथा मदाश्रयः-स्वयं च मया विना विशीर्यमाणतया मदाश्रयो मदेकाधारः, -As else even his very existence would be lost without ME and so is fully dependant on ME and so having ME only as the support,
 
 </details>
 
@@ -217,11 +201,7 @@ The Lord said Listen attentively to My words imparting knowledge to you, by whic
 
 <details><summary>नरसिंहः (En)</summary>
 
-यथा ज्ञास्यसि-येन ज्ञानेन उक्तेन ज्ञास्यसि; तद् ज्ञानम् अवहितमनाः त्वं शृणु – by the instruction of which on of which knowledge you will know, that knowledge having a concentrated calm mind listen to ME
-
-ME
-
-ME.
+यथा ज्ञास्यसि-येन ज्ञानेन उक्तेन ज्ञास्यसि; तद् ज्ञानम् अवहितमनाः त्वं शृणु – by the instruction of which on of which knowledge you will know, that knowledge having a concentrated calm mind listen to ME.
 
 The real nature of Paramatman told as माम् - taught to be worshipped is told here. By this उपासना on the Lord would be possible.
 

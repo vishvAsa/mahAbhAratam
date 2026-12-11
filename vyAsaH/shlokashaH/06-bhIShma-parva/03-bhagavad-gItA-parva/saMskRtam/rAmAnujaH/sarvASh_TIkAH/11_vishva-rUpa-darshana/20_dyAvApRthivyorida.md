@@ -227,9 +227,7 @@ It has to be understood that like Arjuna, other beings also were granted by the 
 
 किमर्थम् इति चेत्? – And why did Bhagavan grant them such divine sight? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; - To reveal to Arjuna the entirety of Bhagavan’s sovereignty.
 
-अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति – That is why he says thus – O
-
-O mahatma, beholding this marvelous and frightful form of yours, all the people are extremely frightened.
+अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति – That is why he says thus – O mahatma, beholding this marvelous and frightful form of yours, all the people are extremely frightened.
 
 इदम् अन्तरम् – If the meaning is taken as ‘space in-between’, it will limit its scope as other things gets eliminated. So it is commented as अवकाशः. In which space the upper and lower worlds exist, all that space is pervaded by HIM alone is the bhaava. And that happens due to the extraordinary powers of Bhagavan. That means the general rule that two things cannot exist at the same place at the same time does not apply to Bhagavan’s pervasion.
 

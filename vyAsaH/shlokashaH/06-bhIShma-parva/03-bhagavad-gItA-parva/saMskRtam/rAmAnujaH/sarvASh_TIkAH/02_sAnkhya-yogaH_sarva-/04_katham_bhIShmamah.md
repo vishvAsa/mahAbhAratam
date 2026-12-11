@@ -39,8 +39,6 @@ Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking un
 
 Shlokas 4, 5: Arjuna said (Arjuna uvaacha):
 
-O
-
 O destroyer of enemies (arisoodana), O Madhusoodana (Madhusoodana), in this war (samkhye), how can I fight (katham pratiyotsyaami aham) with weapons (ishubhih), with Bheeshma, Drona (bheeshmam dronam cha) who need to be respected, worshipped (poojaarhou)? W (poojaarhou)? Without killing (ahatvaa) these persons deserving a lot of respect ithout killing (ahatvaa) these persons deserving a lot of respect (mahaanubhaavaan), and teachers (guroon) and others, in this world, (iha loke), even if I live by doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirou doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirous of s of wealth, (artha kaamaan tu) killing (hitvaa) these gurus (guroon), here itself (iha eva) how can I ever think of enjoying (bhunjeeya) the enjoyments (bhogaan), which are tainted with the blood of the gurus (rudhira pradigdhaan)?
 
 Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krshna, said as follows: 'How can I slay Bhishma, Drona and others worthy of reverence? After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them? For, it will be mixed with their blood.

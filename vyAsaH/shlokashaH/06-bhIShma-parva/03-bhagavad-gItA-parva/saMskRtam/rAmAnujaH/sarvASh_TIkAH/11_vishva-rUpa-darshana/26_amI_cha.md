@@ -98,8 +98,6 @@ All these sons of Dhrtarastra like Duryodhana and others like Bhisma, Drona, and
 
 राजवेषच्छद्म ना अवस्थितानां धार्त्तराष्ट्राणां यौधिष्ठिरेषु अनुप्रविष्टानां च असुरांशानां – all those of belonging to the side of धृतराष्ट्र and who were of demonic nature and were present in the guise of Kings and also those of demonis nature who had joined the side of युधिष्ठिर, संहारेण भूभारावतरणं स्वमनीषितं स्वेन एव करिष्यमाणं पार्थाय दर्शयामास – how Lord would achieve the reduction of भूभार by destroying all of them - which being HIS desire would be achieved by
 
-HIMSELF
-
 HIMSELF - Lord revealed to Arjuna.
 
 स च पार्थो भगवतः स्रष्टृत्वादिकं सर्वैश्वर्यं साक्षात्कृत्य – And that Arjuna beholding directly Bhagavan’s act of creation and others which show HIS Supreme Sovereignty,
