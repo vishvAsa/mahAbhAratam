@@ -16,8 +16,7 @@ title = "23 तत्सदिति निर्देशो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.23 17.23
-
+Sloka 17.23
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

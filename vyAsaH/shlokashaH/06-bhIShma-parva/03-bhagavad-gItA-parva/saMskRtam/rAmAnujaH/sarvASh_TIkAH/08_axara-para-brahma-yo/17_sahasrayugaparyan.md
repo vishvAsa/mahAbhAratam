@@ -111,7 +111,7 @@ title = "17 सहस्रयुगपर्यन्तमहर्यद्�
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.17 8.17 8.17, 18, 19 ब्र ह्मलोकपर्यन्तानांब्र ह्मलोकपर्यन्तानां लोकानां तदन्तर्वर्तिनां च परमपुरुषसङ्कल्पकृताम् उत्पत्तिविनाशकालव्यवस्थाम् आह -
+Sloka 8.17, 18, 19 ब्र ह्मलोकपर्यन्तानांब्र ह्मलोकपर्यन्तानां लोकानां तदन्तर्वर्तिनां च परमपुरुषसङ्कल्पकृताम् उत्पत्तिविनाशकालव्यवस्थाम् आह -
 
 The order of time duration for the creation and destruction of all the worlds upto and including he worlds upto and including Chaturmukha Brahmaloka and also everything existing inside them is as per the Willing of Parama Purusha is being told.
 
@@ -157,7 +157,6 @@ But for those who have attained ME, there is never the situation of returning in
 not denote महत्, अहङ्कार etc. because they are created from अव्य क्त in समष्टिसृष्टि while what is told here is व्य ष्टिसृष्टि that is done by Chaturmukha Brahma. During समष्टिसृष्टि even chaturmukha brahma would not have been born. And what is explained as त्रैलोक्यान्तर्वर्ति देहेन्द्रियादि – indicates that during every kalpa the Satyaloka and others do not get merged. And the entities such as deha and others are created from the body of Chaturmukha only. So the word अव्य क्त is not about मूलाव्य क्त or मूलप्रकृति but the material cause which is a present as part of Chaturmukha - ब्रह्मशरीर. स एव अयं कर्मवश्यो भूतग्रामः अहरागमे भूत्वा रात्र्यागमे प्रलीयते । पुनः अपि अहरागमे प्रभवति – The word भूत in भूतग्रामः indicates अचिद्विशिष्ट-क्षेत्रज्ञ. Individual self qualified by non-sentient matter (present as body etc). The meaning of अवशः is given as कर्मवश्यः - because karma only is responsible for सृज्यत्व, संहार्यत्व etc. The word अहरागमे is to be taken with भूत्वा and hence bhashya is as per that. This talks of दैनन्दिन प्रलय or नैमित्तिक प्रलय. This प्रलय happens when Chaturmukha Brahma sleeps and so it is नैमित्तिक. It is said in Bhagavata ‘एष नैमित्तिकः प्रोक्तः प्रलयो यत्र विश्वसृक् । शेतेऽनन्तासनो विश्वं आत्मसात्कृत्य चात्मभूः’ (भा. 12-4-4). तथा वर्षशतावसानरूपयुगसहस्रान्ते – This is about महाप्रलय or प्राकृतिकप्रलय. At that time the तत्त्वs such as प्रिथिवि etc themselves get merged and so no need to tell about everything created from them such as ब्रह्मलोक, ब्रह्मशरीर, ब्रह्माण्ड which get merged too. ब्र ह्मलोकपर्य्यन्ता लोकाः ब्रह्मा च, ‘पृथिवी अप्सु प्रलीयते, आपः तेजसि लीयन्ते’ (सुबाल-2) इत्यादिक्रमेण अव्य क्ताक्षरतमःपर्यन्तं मयि एव प्रलीयन्ते । एवं मद्व्यतिरिक्तस्य कृत्स्नस्य कालव्यवस्थया मत्त उत्पत्तेः मयि प्रलयात् च उत्पत्तिविनाश-योगित्वम् अवर्जनीयम् इति ऐश्वर्यगति प्राप्तानां पुनरावृत्तिः अपरिहार्या - When all these get merged in their causes and that unmanifest or अव्य क्त combines with अक्षर and they together will be present with Paramatman inseparably – it is called एकीभाव as though one. This is told as अव्य क्तम् अक्षरे लीयते, अक्षरं तमसि लीयते, तमः परेदेवे एकी भवति. And the cycle of creation of Brahma and again pralaya etc will happen as told ‘यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै’ (श्वे.6-18) and ‘एको ह वै नारायण आसीत् (महो. 1-1) etc. In all प्रकरणs which talk of creation and pralaya, it is to be understood in this way only. माम् उपेतानां तु न पुनरावृत्तिप्रसङ्गः ।
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

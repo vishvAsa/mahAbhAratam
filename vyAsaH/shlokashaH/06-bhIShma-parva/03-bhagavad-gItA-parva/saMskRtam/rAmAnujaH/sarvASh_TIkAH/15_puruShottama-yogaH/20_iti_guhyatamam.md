@@ -87,7 +87,7 @@ Thus, this Sastra, the most mysterious of all mysteries and which teaches My asp
 
 इति एतत् पुरुषोत्तमत्ववेदनं पूजयति –
 
-Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A doubt arises here – if the knowledge of Purushottamatva of Bhagavan gets one Bhagavan’s complete grace, what is the ue of Bhajane and others? Answer is that the knowledge that www.sadgopan.org Bhagavan is Purushottama as taught here is the cause of all further Jnana and Anushthanas. That is why it is praised as being equal to attaining everything. Hence having attained such knowledge one should be wise and become one who has done what ought to be done.
+Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A doubt arises here – if the knowledge of Purushottamatva of Bhagavan gets one Bhagavan’s complete grace, what is the ue of Bhajane and others? Answer is that the knowledge that Bhagavan is Purushottama as taught here is the cause of all further Jnana and Anushthanas. That is why it is praised as being equal to attaining everything. Hence having attained such knowledge one should be wise and become one who has done what ought to be done.
 
 अनघ O pure one, इति in this way, इदं गुह्य तमं शास्त्रं the meaning of this most secret shastra known as Purushottamatva मया उक्तम् was told by ME. भारत Hey Arjuna, एतद्बुद्ध्वा having known this बुद्धिमान् स्यात् you should become wise. कृतकृत्यश्च and one who has done what ought to be done.
 
@@ -96,7 +96,6 @@ Thus the knowledge of Bhagavan’s Purushottamatva is praised by Bhagavan. A dou
 सर्वेषां गुह्यानां गुह्य तमम् इदं शास्त्रं - The teaching of this chapter is concluded telling that it is the most secret teaching and hene has to be protected with utmost care as it begets the ultimate benefit one can aspire for with the sloka इति गुह्य तमं शास्त्रम्… त्वम् अनघतया योग्यतम इति कृत्वा – Addressing Arjuna as अनघ indicates that he is eligible to receive this instruction about Purushottamatva as he is sinless. Addressing Arjuna as भारत indicates that he is eligible by birth also belonging to such a noble clan.
 
 मया तव उक्तम् – The mula sloka इदं indicates that a very very rare one would receive such instruction as told in Kathopanishat – वक्ता श्रोता च दुर्लभः. And this shastra is more exalted than all others is also meant by this. That is as told by Acharyas, यस्मिन् प्रसादसुमुखे कवयोऽपि ते ते शास्त्राण्यशासुरिह तन्महिमाश्रयाणि । कृष्णेन तेन यदिह स्वयमेव गीतं शास्त्रस्य तस्य सदृशं किमिहास्ति शास्त्रम्. मया – means by ME who knowns what is the reality to be taught and who knows that you are eligible to receive this instruction and also by your friend.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -218,14 +217,13 @@ He gets all spiritual fulfilment by this knowledge, except the direct vision of 
 
 Purushottam that was told now in this sloka, though is acquired through shastra, will fulfill all these.
 
-न तु साक्षात्काररूपम् इति उच्यते – But it is not said to be that which causes direct vision of Lord. इत्थं मम पुरुषोत्तमत्वप्रतिपादनं – In order to show that this is not the end of the shastra as told by other commentators, Bhashyakarar says that in this chapter Purushottamatva is established in www.sadgopan.org this chapter. What is going to be taught next is that which is needed to make this knowledge stay firmly.
+न तु साक्षात्काररूपम् इति उच्यते – But it is not said to be that which causes direct vision of Lord. इत्थं मम पुरुषोत्तमत्वप्रतिपादनं – In order to show that this is not the end of the shastra as told by other commentators, Bhashyakarar says that in this chapter Purushottamatva is established in this chapter. What is going to be taught next is that which is needed to make this knowledge stay firmly.
 
-अनेन श्लोकेन अनन्तरोक्तं पुरुषोत्तमविषयं ज्ञानं शास्त्रजन्यम् एव एतत् सर्वं करोति, - So why not praise such knowledge or the object of such knowledge, why shastra is needed? And what is taught in this sloka is repetition of what was taught in previous sloka. The शास्त्रज्ञान with becomes fruitful is only taught as एतत् बुद्ध्वा – so what is taught is अर्थज्ञान only. The word शास्त्र is used to indicate www.sadgopan.org that even the knowledge that arises out of mere shAstra, it has to culminate in yielding the ultimate benefits.
+अनेन श्लोकेन अनन्तरोक्तं पुरुषोत्तमविषयं ज्ञानं शास्त्रजन्यम् एव एतत् सर्वं करोति, - So why not praise such knowledge or the object of such knowledge, why shastra is needed? And what is taught in this sloka is repetition of what was taught in previous sloka. The शास्त्रज्ञान with becomes fruitful is only taught as एतत् बुद्ध्वा – so what is taught is अर्थज्ञान only. The word शास्त्र is used to indicate that even the knowledge that arises out of mere shAstra, it has to culminate in yielding the ultimate benefits.
 
 Hey Arjuna, by knowing this, you have also become one who has done the required duties is the bhaava.
 
-ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे पुरुषोत्तमयोगो नाम पञ्चदशोऽध्यायः www.sadgopan.org
-
+ॐतत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे पुरुषोत्तमयोगो नाम पञ्चदशोऽध्यायः
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

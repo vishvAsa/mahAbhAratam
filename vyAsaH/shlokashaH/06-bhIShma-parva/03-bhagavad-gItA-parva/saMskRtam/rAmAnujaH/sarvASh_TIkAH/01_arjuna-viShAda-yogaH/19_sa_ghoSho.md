@@ -64,9 +64,7 @@ So the only reason can be, Duryodhana knew Bhima’s प्रतिज्ञा
 
 He had taken a vow to kill all the sons of Dhrutarashtra and he had the power to do the same. That is why Duryodhana mentions Bhima.
 
-Why Bhishma? He was समस्त-पाण्डुतनय-संरक्षणप्रवण – always interested in protecting the
-
-Pandavas.
+Why Bhishma? He was समस्त-पाण्डुतनय-संरक्षणप्रवण – always interested in protecting the Pandavas.
 
 From this, it becomes clear that Duryodhana had fear of opponents and also a doubt that His own commander might help them in some way.
 
@@ -107,7 +105,6 @@ Krishna (Hrusheekeshah) blew the conch Paanchajanya (paanchajanyam), Arjuna (dha
 Kunti's son (Kuntee putrah) King Yudhishthira (raajaa yudhishtirah) blew the conch Ananta Vijaya (no end to its victories) (Ananta vijayam), Nakula and Sahadeva (nakulah sahadevah cha) blew the Sughosha and Manipushpaka respectively (sughosha manipushpakou). Kaashi king with the great bow (Kaashyah cha parameshvaasah), Mahaaratha Shikhandi (mahaarathaah shikhandi cha), Drushtadyumna (drushtadyumno), Viraata (viraatah cha), Saatyaki, who can never be defeated (saatyaki cha aparaajitah), Drupada (drupadah), sons of Draupadi (droupadeyaah cha), son of Subhadra, Abhimanyu, the valiant one (mahaa baahuh soubhadrah), blew their conches (shankhaan dadhmuh) one after the other (pruthak pruthak).
 
 All the sounds (Sa ghoshah) sounded one after another, pierced through (vyadaarayat) the hearts (hrudayaani) of the sons of Dhritaraashtra (dhaartaraashtraanaam). These sounds (tumulo) booming and echoing filled (vyanunaadayan) the entire sky and earth (nabhah cha pruthiveem cha eva).
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

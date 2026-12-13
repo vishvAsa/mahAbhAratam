@@ -21,13 +21,12 @@ title = "11 अफलाकाङ्क्षिभिर्यज्ञो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.11 17.11
+Sloka 17.11
 
 अफलाकाङ्क्षिभिः By those adhikaris who do not expect any fruits यष्टव्य मेव इति yaaga has to be performed because it is a form of worship of Bhagavan मनः समाधाय thus having a proper conviction of mind यः विधिदृष्टः यज्ञ्ः इज्यते whichever yaaga that is ordained in shastra is performed सः सात्त्विकः that is saatvika yaaga. फलाकाᮗक्षारहितैः फलाकाᮗक्षारहितैः पुरुषैः विधिदृष्टः - शास्त्रदृष्टः मन्त्र क्रियादिभिः युक्तः, य म् यष्टव्य म् एव इति - भगवदाराधनत्वेन स् वयंप्रयोजनतयास्वयंप्रयोजनतया यष्टव्य म् यष्टव्य म् इति मनः समाधाय यो यज्ञ इज्यते सः सात्त्विकः ।  
 फलाकाᮗक्षारहितैः फलाकाᮗक्षारहितैः पुरुषैः विधिदृष्टः – It is vidhidrushta by those persons who do not expect any fruits,
 
 फलाकाᮗक्षारहितैः पुरुषैः – The sloka says अफलाकाङ्क्षिभिः - it is not अफल आकाङ्क्षिभिः - some liking aphala – that is not the meaning is made clear in bhashya as फलाकाᮗक्षारहितैः. That means they have no interest in anything other than परमात्मप्रीति – स्वप्रितये is what we say in sankalpa. विधिदृष्टः - शास्त्रदृष्टः – The word विधि also means brahma. It is also said that Chaturmukha Brahma oversees all yajnas. But performing Yajnas as being seen by Prajapati serves no specific purpose. So vidhi is taken as विधायकशास्त्र – hence शास्त्रदृष्टः – As per what is told in shastra. मन्त्र क्रियादिभिः युक्तः, - The Yajna and others are only to be understood from shastra. So what is the need to say that again? if asked – one should not perform Yajnas with deficiencies and hence should follow what is ordained in shastra. That is explained in bhashya as मन्त्र क्रियादिभिः युक्तः. य म् एव इति - भगवदाराधनत्वेन – As per the meaning of dhatu यज देवपूजायाम् – yaaga is performed as भगवदाराधनत्वेन.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -121,10 +120,7 @@ suhrut means those who have good feelings about us in their mind. In the way –
 
 Whatever saatvika is told thus – यष्टव्य मेवेति इज्यते, दातव्य मिति दीयते etc.
 
-==== additional point ======= One important observation to show how Bhashyakarar follows Alwars – esp Nammalwar in several places can be seen - ज्ञानविधि पिऴैयामे अच्युतन् तन्नै मेवितोऴऴुम् (5-2-9) Nammalwar Pashuram
-
-Sloka
-
+==== additional point ======= One important observation to show how Bhashyakarar follows Alwars – esp Nammalwar in several places can be seen - ज्ञानविधि पिऴैयामे अच्युतन् तन्नै मेवितोऴऴुम् (5-2-9) Nammalwar Pashuram Sloka
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -20,7 +20,7 @@ title = "06 यं यम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.6 8.6 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
+Sloka 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
 
 The nature of the knowledge which exists at the last moment is that it leads to a form which is of the same class as that of the object of his contemplation (स्वविषयसजातीयाकार). This is being told clearly now.
 
@@ -29,7 +29,6 @@ The nature of the knowledge which exists at the last moment is that it leads to 
 अन्ते means at the time of death whichever one thinks of and leaves the body, he attain a form according to that only after death. The thoughts whic according to that only after death. The thoughts which come at the time of death are about the h come at the time of death are about the very objects which were thought about earlier.
 
 It is not that the nature of final thought is such with respect to Bhagavan. It is the nature of final thought common to everything (सर्वसाधारणस्वभाव of अन्तिमस्मृति). The word अन्ते in mula means the same as what was told in previous sloka as अन्तकाले. The power of the final thought is reminded here.
-
 </details>
 </details>
 

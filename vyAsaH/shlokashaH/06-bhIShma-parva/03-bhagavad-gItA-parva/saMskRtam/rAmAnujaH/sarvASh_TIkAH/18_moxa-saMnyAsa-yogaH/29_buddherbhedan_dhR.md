@@ -19,7 +19,7 @@ title = "29 बुद्धेर्भेदन् धृतेश्चैव"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.29 18.29
+Sloka 18.29
 
 एवं कर्तव्य कर्मविषयज्ञाने कर्तव्य कर्मविषयज्ञाने कर्तव्ये च कर्मणि अनुष्ठातरि च गुणतः त्रैविध्यम्त्रै विध्यम् उक्तम्; इदानीं सर्वतत्त्व-सर्वपुरुषार्थ-निश्चयरूपाया यरूपाया बुद्धेः धृतेः च गुणतः त्रैविध्यम्त्रै विध्यम् आह – एवं कर्तव्य कर्मविषयज्ञाने कर्तव्य कर्मविषयज्ञाने कर्तव्ये च कर्मणि अनुष्ठातरि च गुणतः त्रैविध्यम्त्रै विध्यम् उक्तम्;
 
@@ -30,7 +30,6 @@ Thus the three varieties in the e three varieties in the knowledge of the karma 
 The three kinds of knowledge were told. Now the three-fold nature of buddhi is going to be told. The words buddhi and jnaana are synonyms. So is there not repetition (punarukti)? To make it clear that there is no repetition, the difference between the two is told as कर्तव्य कर्मविषयज्ञाने and सर्वतत्त्व-सर्वपुरुषार्थ-निश्चयरूपाया बुद्धेः. The need arises because buddhi means firm resolve - अध्यवसाय or निश्चय – which comes from study of shastra etc and which is needed prior to performance of karma. Such buddhi is different from the knowledge at the time of performing karma and is the cause of such anusandhaana. So it is present before कर्मानुष्ठान. Hence the three varieties in it also need to be understood.
 
 धनञ्जय Hey Arjuna, बुद्धेः of buddhi धृतेश्चै व and also of dhrti गुणतः त्रिविधं भेदं differences in the three types based on Gunas पृथक्त्वेन प्रोच्यमानम् being told separately अशेषेण शृणु listen to completely.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

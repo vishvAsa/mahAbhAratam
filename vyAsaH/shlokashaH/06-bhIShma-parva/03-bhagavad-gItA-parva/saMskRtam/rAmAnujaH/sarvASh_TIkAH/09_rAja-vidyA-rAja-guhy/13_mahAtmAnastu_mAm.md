@@ -20,10 +20,9 @@ title = "13 महात्मानस्तु माम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.13 9.13
+Sloka 9.13
 
 पार्थ Hey Partha, दैवीं प्रकृति आश्रिताः having resorted to daivee prakruti महात्मानस्तु the greatminded ones भूतादिम् अव्य यं मां ज्ञात्वा having known ME who is the cause of all beings and who is immutable अनन्यमनसः भजन्ते meditate on ME not thinking of anything else.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

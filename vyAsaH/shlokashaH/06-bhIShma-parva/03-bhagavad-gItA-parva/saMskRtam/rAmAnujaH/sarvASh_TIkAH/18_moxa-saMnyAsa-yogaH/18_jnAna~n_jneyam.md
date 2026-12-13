@@ -23,16 +23,15 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18 18 Sloka 18.18.18
+Sloka 18.18
 
 सर्वम् इदम् अकर्तृत्वाद्यनुसन्धानं सत्त्वगुणवृद्ध्या एव भवति इति सत्त्वत्वोपादेयताज्ञापनाय कर्मणि सत्त्वादिगुणकृतं वैषम्यं प्रपञ्चयिष्यन् कर्मचोदनाप्रकारं तावद् आह –
 
 All these - contemplation of aka ontemplation of akartrutva and others are possi rtrutva and others are possible only with increased satva guna ble only with increased satva guna and so Bhagavan is going to explain the differences that ensue in karmas due to satva and other gunas in order to teach the point that satva guna is very important and one should acquire that.
 
-that. For that Bhagavan first tells about कर्मचोदना - the way karmas are ordained.
+For that Bhagavan first tells about कर्मचोदना - the way karmas are ordained.
 
 The nature of saatvika tyaaga was examined earlier and going to be in future also. So next what should be researched in order is the importance of increasing satva guna as told earlier
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -175,8 +174,6 @@ Among these, action itself, which is the object of knowledge, is briefly describ
 
 कर्म - यागादिकम्, कर्ता - अनुष्ठाता इति - Karma is yaaga and such. And the kartaa is the doer – one who performs the karma.
 
-karma.
-
 कर्तव्य कर्मविषयम् – Though the words ज्ञान, ज्ञेय and ज्ञाता are in general meaning knowledge about something, object of knowledge and the knower in general, here according to context they are to be taken to mean as pertaining to karma. So ज्ञान is not शास्त्रज्ञान as told in other commentaries. The sloka says कर्मचोदना and चोदना is प्रवर्तकवचनरूप – चोदना is the vidhivakya ordaining performance of some karma – it impels one to act – yajeta means one should perform yaaga. So chodana vaakyas impel one to do something. As per the nature of such chodana, the
 
 ज्ञान, ज्ञेय, ज्ञातृ that are very specific to that are told here. That is explained as बोध, बोद्धव्य and
@@ -184,7 +181,6 @@ karma.
 बोद्धृ. त्रिविधः कर्मसङ्ग्रहः - The three types are not something new but the three aspects of karma itself which is told as ज्ञेय – कर्तव्यं कर्म – which is one of three aspects of chodanaa. कर्मसङ्ग्रहः means कर्मणः सङ्ग्रहः. करणम् – साधनभूतं द्रव्यादिकम् – karaNa means the material etc required for carrying out the karma. Karma itself is the means to fruit. So it is क्रियाकरण that is meant. As told व्रीहिभिर्यजेत (आप. श्रौ. 6- 31-24), द᳔ा जुहोति (आप. श्रौ. 6-25-10) etc. With what substances such as vrihi, dadhi and so on one should perform the karma. That is said as karaNa here. The word आदि includes जाति etc. One doubt may arise here – The first part of sloka says ज्ञानं, ज्ञेयं, परिज्ञाता and second line has करणं, कर्म, कर्ता. So should not करणम् be same as ज्ञानम् as per vyutpatti ज्ञायते अनेन. The next sloka also has ज्ञानं, कर्म, कर्ता. Swamy Deshikan makes this observation and clarifies – though the three are told again here the words do not give such meaning - शब्दस्वारस्याभावात् he says. And telling the same thing what was told in first part of sloka again in second part using different words does not serve any specific purpose. Whereas the interpretation given by Bhashyakarar is useful for acquiring discriminatory knowledge – अवान्तरविभजनस्य विवेकोपयुक्तत्वात्. So what is told in bhashya is proper is explained.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

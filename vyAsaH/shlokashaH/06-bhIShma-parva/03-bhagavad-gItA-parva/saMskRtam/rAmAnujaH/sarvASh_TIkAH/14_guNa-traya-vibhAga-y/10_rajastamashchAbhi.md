@@ -58,11 +58,7 @@ title = "10 रजस्तमश्चाभिभूय सत्त्वम�
 
 <details><summary>नरसिंहः (En)</summary>
 
-देहाकारपरिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः । ते च स्वरूपानुसंबन्धित्वेन सर्वदा सर्वे वर्तन्ते इति परस्परविरुद्धं कार्यं कथं जनयन्ति इत्यत्राह –
-
-The
-
-The प्रकृति which has modified as body, to its essential nature the qualities of satva and others h has modified as body, to its essential nature the qualities of satva and others are related. And those qualities, being related to the body, always follow the nature – meaning they are always present in the body. How can they cause mutually opposed effec they are always present in the body. How can they cause mutually opposed effects at the same ts at the same time is the doubt that is answered now.
+देहाकारपरिणतायाः प्रकृतेः स्वरूपानुबन्धिनः सत्त्वादयो गुणाः । ते च स्वरूपानुसंबन्धित्वेन सर्वदा सर्वे वर्तन्ते इति परस्परविरुद्धं कार्यं कथं जनयन्ति इत्यत्राह – The प्रकृति which has modified as body, to its essential nature the qualities of satva and others h has modified as body, to its essential nature the qualities of satva and others are related. And those qualities, being related to the body, always follow the nature – meaning they are always present in the body. How can they cause mutually opposed effec they are always present in the body. How can they cause mutually opposed effects at the same ts at the same time is the doubt that is answered now.
 
 This is a very interesting अवतारिका by Bhashyakarar. If all three qualities – satva, rajas and tamas starting working at the same time, what happens? They have different effects, mutually opposed to each other. One cause knowledge, one hides it. One leads to knowledge, one leads to action. So do these mutually opposed things happen at the same time as all of them are always present in the body becing the qualities of prakruti which is only modified as body. That is the question answered here.
 
@@ -73,7 +69,6 @@ This is a very interesting अवतारिका by Bhashyakarar. If all thre
 तथापि प्रचीनकर्मवशात् देहाप्यायनभूताहारवैषम्यात् च – even then, due to karma of yore and also the variations in food which is nourishing the body,
 
 सत्त्वादयः परस्पर समुद्भवाभिभव समुद्भवाभिभवरूपेण वर्तन्ते – the qualities of satva and others are present as prominent or subdued mutually.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -133,10 +128,7 @@ increase. This makes it clear that there is a definite reason for any one of the
 
 The karmas done earlier would lead to Bhagavan’s anugraha or nigraha – grace or punishment. When it is time for those karmas to yield the fruits, they cause increase of satva, rajas or tamas according to nature of deeds. That is explained as प्राचीनकर्मवशात्. आहारवैषम्याच्च – In the body we can observe that one of kapha, vaata or pitha icreases based on consuming substances which have more of those ingredients. That is told in आयुर्वेद. In the same way consuming food that is सात्विक or राजस or तामस (going to be told later), the समुद्भव, अभिभव of qualities happen. It is said in upanishat – अन्नमयं हि सोम्य मनः. Food affects the mind. So consuming good food is important to keep the quality of satva high and that is needed for everyone.
 
-Sloka says – सत्त्वं भवति – here the word भवति is explained as सत्त्वम् उद्रिक्तं वर्तते. So it means it preponderates. It is like ततो देवा अभवन् परासुराः (यजु. 5-3-3-11). And this teaching of उद्भव-अभिभव is mainly to get rid of rajas and tamas – observes Swamy
-
-Deshikan.
-
+Sloka says – सत्त्वं भवति – here the word भवति is explained as सत्त्वम् उद्रिक्तं वर्तते. So it means it preponderates. It is like ततो देवा अभवन् परासुराः (यजु. 5-3-3-11). And this teaching of उद्भव-अभिभव is mainly to get rid of rajas and tamas – observes Swamy Deshikan.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

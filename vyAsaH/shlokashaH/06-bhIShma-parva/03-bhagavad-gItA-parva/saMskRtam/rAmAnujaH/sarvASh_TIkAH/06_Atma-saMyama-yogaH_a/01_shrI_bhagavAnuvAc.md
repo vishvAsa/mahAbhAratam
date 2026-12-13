@@ -90,7 +90,7 @@ title = "01 श्री भगवानुवाच"
 
 कर्मफलं - स्वर्गादिकम् अनाश्रितः, कार्यं - कर्मानुष्ठानमेव कार्यं, सर्वात्मना अस्मत्सुहृद्भूत-परमपुरुषाराधनरूपतया कर्मैव मम प्रयोजनं न तत्साध्यं किंचिद्िं कचिद्िं कचिद् इति यः कर्म करोति, स संन्यासी च – ज्ञानयोगनिष्ठश्च; योगी च – कर्मयोगनिष्ठश्च; - One who is not desiring for fruits such as attaining heaven etc. performs Karma only with a sense of duty and with the idea that it is in every aspect the worship of our dearest friend, Parama Purusha and so mere performance is the benefit and nothing else is to be achieved rusha and so mere performance is the benefit and nothing else is to be achieved – with such idea – is a ज्ञानयोगनिष्ठ and also a कर्मयोगनिष्ठ – is established in Jnanayoga as well as Karmayoga.
 
-Karmayoga. Jnana here is Jivatma Jnana.
+Jnana here is Jivatma Jnana.
 
 आत्मावलोकन-योगसाधनभूतोभयनिष्ठ इत्यर्थः - That means he is established in both Jnana and Karmayogas which are means to achieving Yoga of the form of आत्मावलोकन. । न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य य तु उभयम् अस्ति इति अभिप्रायः - He is not a निरग्नि – means one who does not engage in karmas such as Yajna and others which are ordained in the Shastras. He is also not a mere Jananayoga nishtha. For a mere ज्ञानयोगनिष्ठ is only established in Jnanayoga while a Karmayoga nishthaa has both these aspects of Jnana and Karma.
 
@@ -101,7 +101,6 @@ Karmayoga. Jnana here is Jivatma Jnana.
 Bhashyakarar mentions योगाभ्यासविधि as the main teaching of sixth chapter. In sangraha, योगाभ्यास विधिः is told first and since all other aspects mentioned such as four types of Yogis, Yoga sadhanas such as अभ्यास, वैराग्य etc., Yoga siddhi (that is even for one who is योगभ्रष्ट there is no प्रत्यवाय or punishment and so on) and the greatness of स्वयोग (svayoga is performance as worship of Lord Vasudeva etc) mentioned and taught here are for that purpose only.
 
 तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुं - In this chapter, starting with अनाश्रितः कर्मफलम् (6-1) and till the 9th sloka, समबुद्धिः विशिष्यते (6-9) – the first nine slokas are repeated but they are not without use but do have a purpose is mentioned in Bhashya thus.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -205,14 +204,11 @@ Karmayoga as a means does not need the intervention of Jnanayoga to achive that 
 <details><summary>नरसिंहः (En)</summary>
 
 न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः ।  
-उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । -Karmayoga
+उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । -Karmayoga along with its accessories was taught. Now the योगाभ्यासविधि – the ordained way of performance of yoga which is of the form of achieving vision of the Self and is attained through Karmayoga and Jnanayoga is going to be told. । तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुंद्र ढयितुं ज्ञानाकारः कर्मयोगो योगशिरस्कः अनूद्यते; - In that, in order to confirm that Karmayoga which is ज्ञानाकार that is it is verily meditation on the Self and has Yoga as the final stage and so is not depending on anything else to achieve Yoga is going to be told again.
 
-Karmayoga along with its accessories was taught. Now the योगाभ्यासविधि – the ordained way of performance of yoga which is of the form of achieving vision of the Self and is attained through Karmayoga and Jnanayoga is going to be told. । तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुंद्र ढयितुं ज्ञानाकारः कर्मयोगो योगशिरस्कः अनूद्यते; - In that, in order to confirm that Karmayoga which is ज्ञानाकार that is it is verily meditation on the Self and has Yoga as the final stage and so is not depending on anything else to achieve Yoga is going to be told again.
-
-again. (Yoga in primary sense is आत्मपरमात्मनोर्योगः योग इत्यभिधीयते. Here it means making the. Here it means making the mind think of the nature of Individual Self – vision of self is attained thru that and vision is through Jnana as Jivatma cannot be seen with eyes ma cannot be seen with eyes – he is known through Jnana which is samadarshana etc).
+(Yoga in primary sense is आत्मपरमात्मनोर्योगः योग इत्यभिधीयते. Here it means making the. Here it means making the mind think of the nature of Individual Self – vision of self is attained thru that and vision is through Jnana as Jivatma cannot be seen with eyes ma cannot be seen with eyes – he is known through Jnana which is samadarshana etc).
 
 न निरग्निः न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः,- The word अग्नि indicates karmas associated with the use of sacred fire and so यज्ञादिकर्मसु is the Bhashya. The word निरग्निः does not mean सन्यासाश्रम here. अक्रियः - Since न निरग्निः already indicates such a one has karmas such as Yajna etc, न च अक्रियः is about being steadfast in something other than क्रिया which is ज्ञानयोग as per this chapter and so Bhashya is केवल ज्ञाननिष्ठः. न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः - OR, it can be that न निरग्निः, न चाक्रियः - these two negate श्रौत-स्मार्तक्रियाविशेषs and that can also be told as न केवल ज्ञाननिष्ठः. The gist is that one who is not engaged in karmas such as यज्ञ and others is not a उभयनिष्ठ and one who is only a ज्ञाननिष्ठ is also not उभयनिष्ठ. But a Karmayogi is उभयनिष्ठ as he has कर्मानुष्ठान as well as ज्ञाननिष्ठा. The word सन्यासि here is intending one who has sacred fire and is performing karmas. It is not about सन्यासाश्रम as told by Manu as अनग्निरनिकेतस्स्यात् or त्यक्त्वा द्रव्याग्नि साध्यानि कर्माणि (मनु. 6-25, 43). Etc. which are about an ascetic.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -31,7 +31,7 @@ To a man endowed with Sattva, foods preponderating in Sattva become dear. The fo
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.8 17.8
+Sloka 17.8
 
 आयुस्सत्वबलारोग्य सुख प्रीति विवर्धनाः Those that aid Longevity, knowledge, strength, being healthy without diseases, happiness, love, रस्याः and are made of sweet essences,स्निग्धाः made of ghee or oil, स्थिराः have permanent effect, हृद्याः are pleasing to the mind, आहाराः such food items सात्त्विकप्रियाः are liked by saatvikaas. सत्त्वगुणोपेतस्य सत्त्वमया आहाराः प्रिया भवन्ति । सत्त्वमयाः च आहारा आयुर्विवर्धनाः पुनः अपि सत्त्वस्य विवर्धनाः ।
 
@@ -40,7 +40,6 @@ Sloka 17.8 17.8
 सत्त्वगुणोपेतस्य सत्त्वमया आहाराः प्रिया भवन्ति – Saatvika food will be dear to one having abundance of satva guna.
 
 सत्त्वमयाः च आहारा आयुर्विवर्धनाः पुनः अपि सत्त्वस्य विवर्धनाः – Food which is saatvika promotes longevity. And again they help to enhanse satva.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

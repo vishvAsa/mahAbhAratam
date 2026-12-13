@@ -21,8 +21,7 @@ title = "22 पुरुषः स"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.22 8.22
-
+Sloka 8.22
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

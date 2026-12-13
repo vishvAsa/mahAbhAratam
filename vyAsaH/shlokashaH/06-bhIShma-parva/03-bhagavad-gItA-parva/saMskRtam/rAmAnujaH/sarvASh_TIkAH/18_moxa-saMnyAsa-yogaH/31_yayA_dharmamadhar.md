@@ -31,7 +31,7 @@ That Buddhi by which one does not know exactly the twofold Dharma previously men
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.31 18.31
+Sloka 18.31
 
 पार्थ Hey Arjuna, यया by which buddhi धर्मम् अधर्मं knows dharma as adharma च and कार्यम् अकार्यमेव and what ought to be done as that which should not be done अयथावत् प्रजानाति thus in a wrong way perceives सा बुद्धिः राजसी such buddhi is said to be raajasee buddhi. यया पूर्वोक्तं द्विविधं धर्मं तद्विपरीतं च तन्निष्ठानां देशकालावस्थादिषु कार्यं च अकार्यं च यथावत् न जानाति सा राजसी बुद्धिः ।
 
@@ -40,7 +40,6 @@ By which buddhi one knows the two types of dharmas told earlier in a wrong way a
 पूर्वोक्तं द्विविधं धर्मं – The word dharma denotes both pravrutti dharma and nivrutti dharma as per the vyutpatti धृतिसाधनं धर्मः. So bhashya is पूर्वोक्तं द्विविधं धर्मं.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

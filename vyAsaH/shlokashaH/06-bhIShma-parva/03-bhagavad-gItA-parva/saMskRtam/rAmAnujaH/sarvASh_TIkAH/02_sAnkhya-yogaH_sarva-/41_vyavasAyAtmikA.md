@@ -275,10 +275,7 @@ Here an objection may arise – With respect to स्वर्ग and अपव
 
 For a कामाधिकारि – He knows that स्वर्ग is a place without any दुःख from प्रमाणs and that is enough to desire such a world. The साधनानुष्ठान also can happen because he has body etc and knows he exists (आत्मास्तित्वज्ञान is there) and so just like a farmer who puts effort to grow paddy etc. he will also engage in those means. He also knows that if the means is executed without defects, the fruits would definitely come just like what we see in this world and so he would not need आत्मयाथात्म्यनिश्चयात्मकज्ञान – to enjoy those fruits. All these are summarized by संभवात् in bhashya. Also, there is no विधि that ‘आत्मानं तत्वतो जानीयात्’ just like ‘व्रीहीन् प्रोक्षति’. Vidhi exists for प्रोक्षण but not for आत्मयाथात्म्यज्ञान for a याग. What is ordained in वेदान्तs – उपनिषत्s is for gaining अतिशयितफल – मोक्ष and that is not शेष to कर्म and this is established in श्रीभाष्य etc. Even for those who do not know आत्मतत्व, स्वर्ग and other fruits are told as ‘प्लवा ते अदृढा यज्ञरूपाः अष्टादशोक्तमवरं येषु कर्म । एतत् श्रेयो येऽभिनन्दन्ति मूढाः’ (मु.उ.1-2- 7) etc.
 
-Even here ‘यामिमां पुष्पितां वाचं प्रवदन्ति अविपि तः’ is told. Also, for those who do not do upasane - स्वर्ग and others through धूममार्ग is told in upanishats. All these are summarized by Bhashyakarar as अविरोधाच्च. There is no
-
-शास्त्रविरोध.
-
+Even here ‘यामिमां पुष्पितां वाचं प्रवदन्ति अविपि तः’ is told. Also, for those who do not do upasane - स्वर्ग and others through धूममार्ग is told in upanishats. All these are summarized by Bhashyakarar as अविरोधाच्च. There is no शास्त्रविरोध.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

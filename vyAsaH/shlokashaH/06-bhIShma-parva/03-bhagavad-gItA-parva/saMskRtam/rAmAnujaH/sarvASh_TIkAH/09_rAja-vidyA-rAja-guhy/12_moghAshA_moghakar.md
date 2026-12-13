@@ -25,12 +25,11 @@ title = "12 मोघाशा मोघकर्माणो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.12 9.12
+Sloka 9.12
 
 राक्षसीं प्रकृतिम् Prakruti of demonic nature, आसुरीं मोहिनीं चैव प्रकृति and prakruti associated with evil and that which causes delusion, श्रिताः those who have resorted to मोघाशाः they have their desires wasted मोघ कर्माणः their actions do not yield any fruit मोघज्ञानाः they knowledge is meaningless विचेतसः and they become those who do not have the real knowledge. प्रकृति means स्वभाव here - nature मम मनुष्यत्वे परमकारुण्यादि परत्वतिरोधानकरीं राक्षसीम् आसुरीं च मोहिनीं प्रकृतिम् आश्रिताः, मेघाशाः - मोघवाञ्छिता ताः निष्फलवाञ्छिताः, मोघकर्माणः - मोघारम्भाः, मोघज्ञानाः - सर्वेषु मदीयेषु चराचरेषु अर्थेषु विपरीतज्ञानतया निष्फलज्ञानाः; विचेतसः तथा सर्वत्र विगतयाथात्म्यज्ञानाः, मां सर्वेश्वरम् इतरसमं मत्वा, मयि यत् कर्तुम् इच्छन्ति, यदुद्दिश्य आरम्भान् कुर्वते, तत् सर्वं मोघं भवति इत्यर्थः ।
 
 मोघाशाः – निष्फलचिन्ता – अभिद्या it is said. अनभिद्या is needed. One should give up nishphala chintaa. At the first instant, ‘Prathama Pravrutti’ one has to decide the right thing.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

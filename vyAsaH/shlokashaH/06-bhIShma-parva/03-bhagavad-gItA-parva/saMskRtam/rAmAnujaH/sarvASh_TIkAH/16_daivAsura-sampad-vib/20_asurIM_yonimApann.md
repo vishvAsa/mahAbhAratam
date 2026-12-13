@@ -20,11 +20,10 @@ title = "20 असुरीं योनिमापन्ना"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.20 16.20
+Sloka 16.20
 
 आसुरीं योनिम् आपन्नाः Those who have attained demoniac birth, जन्मजन्मनि मूढाः are born becoming more and more deluded progressively in further births, कौन्तेय Hey Arjuna, माम् अप्राप्यैव without attaining ME ततः from then on अधमां गति यान्ति reach the lowest state. मदानुकूल्यप्रत्यनीकजन्मापन्नाः पुनः अपि जन्मनि मूढा मद्विपरीतज्ञानाः माम् अप्राप्य एव - 'अस्ति भगवान् सर्वेश्वरो वासुदेवः' इति ज्ञानम् अप्राप्य ततः ततो जन्मनः अधमाम् एव गति यान्ति ।  
 मदानुकूल्यप्रत्यनीकजन्मापन्नाः – Having attained births that prevent one from being favourable to Bhagavan,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

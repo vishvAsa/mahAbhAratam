@@ -21,10 +21,9 @@ title = "20 सर्वभूतेषु येनैकम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.20 18.20
+Sloka 18.20
 
 विभक्तेषु Divided into brahmana, kshatriya, brahmachari and gruhastha, सर्वभूतेषु in all beings येन with what knowledge एकं भावम् the object Atman अव्य यम् is indestructible अविभक्तम् and indivisible ईक्षते one who perceives thus तत् ज्ञानं that knowledge सात्त्विकं विद्धि know as satvika jnaana. ब्राह्मण क्षत्रिय ब्रह्मचारिब्र ह्मचारि गृहस्थादिरूपेण विभक्तेषु सर्वेषु भूतेषु - कर्माधिकारिषु येन ज्ञानेन एकम् - आत्माख्यं भावं, तत्र अपि अविभक्तं - ब्राह्मणत्वाद्यनेकाकारेषु अपि भूतेषु सितदीर्घादिविभागवत्सु ज्ञाना ना नाकार आत्मानं विभागरहितम् । अव्य यं अव्य यं - व्य यस्वभावेषुव्य यस्वभावेषु अपि ब्राह्मणादिशरीरेषु अव्य यम् अव्य यम्, अविकृतं फलादिसङ्गानर्हं च कर्माधिकारवेलायाम् ईक्षते, तत् ज्ञानं सात्त्विकं विद्धि । ब्राह्मण क्षत्रिय ब्रह्मचारिब्र ह्मचारि गृहस्थादिरूपेण विभक्तेषु – Being classified as Bhaahmana, Kshatriya, ahmana, Kshatriya, Brahmachari and Gruhastha,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

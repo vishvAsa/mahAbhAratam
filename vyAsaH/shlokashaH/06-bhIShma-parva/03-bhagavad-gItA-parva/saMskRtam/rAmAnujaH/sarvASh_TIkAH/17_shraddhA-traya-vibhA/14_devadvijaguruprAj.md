@@ -21,8 +21,7 @@ F ऎऩ्ऱु सॊऩ्ऩवऱ्ऱिल् यज्ञम् मू
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.14 17.14
-
+Sloka 17.14
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -15,14 +15,13 @@ title = "07 तस्मात्सर्वेषु कालेषु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.7 8.7
+Sloka 8.7
 
 तस्मात् For that reason सर्वेषुकालेषु माम् अनुस्मर keeping remembering ME again and again all the time युध्य च and engage in war also. मय्यर्पित मनोबुद्धिः Having surrendered your mind and buddhi unto ME मामेव एष्यसि You will attain ME only. असंशयः There is no doubt in this aspect. यस्मात् पूर्वकालाभ्यस्तविषये एव अन्त्यप्रत्ययो जायते -तस्मात् सर्वेषु कालेषु आप्रयाणाद् अहरहः माम् अनुस्मर ।
 
 Because of what reason the knowledge at the time of death is only in the aspect of whatever was continuously practiced in the period before death, for that reason only you remember ME repeatedly all the time every single day till death.
 
 l death.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

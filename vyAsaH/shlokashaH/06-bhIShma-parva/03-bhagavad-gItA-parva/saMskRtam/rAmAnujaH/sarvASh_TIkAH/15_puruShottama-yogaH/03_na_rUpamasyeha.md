@@ -73,13 +73,13 @@ The form of this tree, having its origin above, i.e., in the four-faced Brahma a
 
 <details><summary>नरसिंहः (En)</summary>
 
-तत्संतानपरम्परया मनुष्याग्रत्वेन अधःशाखत्वं, - And it has its branches below having manushas at the tip with the continuing lineage, www.sadgopan.org
+तत्संतानपरम्परया मनुष्याग्रत्वेन अधःशाखत्वं, - And it has its branches below having manushas at the tip with the continuing lineage,
 
 मनुष्यत्वे कृतैः कर्मभिः मूलभूतैः पुनः अपि अधः च ऊर्ध्वं च प्रसृतशाखत्वम् इति – and the karmas done as humans only have become the roots and from that branches have spread downwards and come the roots and from that branches have spread downwards and upwards,
 
 यथा इदं रूपं निर्दिष्टं, न तथा संसारिभिः उपलभ्यते – in this way the nature of this as told earlier, samsaris or wordly beings are not able to know as such.
 
-संसारिभिः - Means those who do not have the knowledge useful to attain moksha. Only a rare one who knows it as told becomes similar to a liberated one. www.sadgopan.org
+संसारिभिः - Means those who do not have the knowledge useful to attain moksha. Only a rare one who knows it as told becomes similar to a liberated one.
 
 मनुष्यः अहम् इति – This indicates that the people of the world have the knowledge to accept the samsara which is disgusting while there is no one who has the knowledge to reject it.
 
@@ -92,14 +92,13 @@ Sloka 3 and first half of Sloka 4
 एनं सुविरूढमूलम् अश्वत्थं This tree of samsara which has grown its roots in several ways दृढेन firmly असङ्गशस्त्रेण with the weapon of the form of non-attachment in wordly aspects छित्त्वा having cut off, ततः and because of that reason यस्मिन् पदे गताः those who have gone in that path भूयः न निवर्तन्ते do not return to samsara again तत् पदं परिमार्गितव्य म् that path has to be searched. एनम् - उक्तप्रकारं सुविरूढमूलं - सुष्ठु विविधं रूढमूलम् अश्वत्थं सम्यग्ज्ञानमूलेन दृढेन गुणमयभोगासङ्गाख्येन शस्त्रेण छित्वा ततः - विषयासङ्गाद् हेतोः तत् पदं परिमार्गितव्य म् परिमार्गितव्य म् - अन्वेषणीयम् यस्मिन् गता भूयः न निवर्तन्ते ।  
 एनम् - उक्तप्रकारं सुविरूढमूलं - सुष्ठु विविधं रूढमूलम् अश्वत्थं – The tree of samsara which has many types of firm and deep roots as told,
 
-सम्यग्ज्ञानमूलेन दृढेन गुणमयभोगासङ्गाख्येन शस्त्रेण छित्वा – cutting it off with the weapon of nonattachment in the experience of o attachment in the experience of objects composed of the three qualities of satva and others, bjects composed of the three qualities of satva and others, firmly with true knowledge of discrimination, www.sadgopan.org
+सम्यग्ज्ञानमूलेन दृढेन गुणमयभोगासङ्गाख्येन शस्त्रेण छित्वा – cutting it off with the weapon of nonattachment in the experience of o attachment in the experience of objects composed of the three qualities of satva and others, bjects composed of the three qualities of satva and others, firmly with true knowledge of discrimination,
 
 ततः - विषयासङ्गाद् हेतोः तत् पदं परिमार्गितव्य म् परिमार्गितव्य म् - अन्वेषणीयम् यस्मिन् गता भूयः न निवर्तन्ते – for the very reason of having renounced sense experiences, es, es, that place should be sought. That place having attained which there is no return to samsara has to be sought.
 
 एनम् - उक्तप्रकारं सुविरूढमूलं - सुष्ठु विविधं रूढमूलम् – By एनम् – The wonderful nature of prakruti which causes attachment is meant here and that is indicated in bhashya as उक्त प्रकारम्. सुविरूढमूलम् – That which is impossible to cut off as it is made of वासनाs which are rooted firmly. विविधं रूढमूलम् - Different types of roots - means the samsara which is spread with its roots in various ways caused by wonderful unending activities performed through mind, speech and body – knowingly or unknowingly.
 
 दृढेन शस्त्रेण – Non-attachment can happen sometimes temporarily due to diseases etc. That is not firm or strong because when one becomes alright the attachment comes back. So it has to be cut off only through proper true knowledge told in bhashya as सम्यक् ज्ञानमूलेन. ततः - विषयासङ्गाद् हेतोः तत् पदं परिमार्गितव्य म् – This indicates that the असङ्ग or non-attachment should continue in the state of आत्मान्वेषणे also just as it should be present while renouncing the sense objects.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -270,8 +269,6 @@ Bhagavan said असङ्गशस्त्रेण दृढेन छित�
 
 Second half of Sloka 4
 
-www.sadgopan.org
-
 अज्ञानादिनिवृत्तये तम् एव च आद्यं - कृत्स्नस्य आदिभूतम्, - In order to get rid of ignorance that purush who is prayed to, that primeval cause of everything,
 
 'मयाध्यक्षेण प्रकृतिः सूयते सचराचरम् ।' (9 ' (9-10) 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ॥' (10 ' (10-8) 'मत्तः परतरं नान्यत्किचिदस्ति धनंजय ।' (7 ' (7-7) इत्यादिषु उक्तम् – praised as ‘the prakruti being presided by ME only creates movables and immovables’, and ‘I am the source of everything and everything functions because of ME only’, and ‘Hey Dhan because of ME only’, and ‘Hey Dhananjaya, there is nothing greater than ME’ and so on, anjaya, there is nothing greater than ME’ and so on,
@@ -286,14 +283,13 @@ www.sadgopan.org
 
 इति – This I have told earlier itself as ‘This daivi maayaa made of triguna is impossible to cross over. Only those who surrender unto ME they cross over this maaya’.
 
-'प्रपद्येयतः प्रवृत्तिः' इति वा पाठः – It can also be taken as प्रपद्येयतः. तम् एव च आद्यं पुरुषं प्रपद्य शरणमुपगम्य, - Having done prapatti in that primeval Purusha only, means having surrendered unto HIM only, www.sadgopan.org
+'प्रपद्येयतः प्रवृत्तिः' इति वा पाठः – It can also be taken as प्रपद्येयतः. तम् एव च आद्यं पुरुषं प्रपद्य शरणमुपगम्य, - Having done prapatti in that primeval Purusha only, means having surrendered unto HIM only,
 
 इयतः अज्ञाननिवृत्त्यादेः कृत्स्नस्य एतस्य साधनभूता – इयतः means that which is the means for getting rid of: means that which is the means for getting rid of ignorance and everything else needed,
 
 प्रवृत्तिः – that practice known as sharanagati,
 
 पुराणी - पुरातनी प्रसृता – Is in practice since very long time.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -376,10 +372,7 @@ This Asvattha, described above, firm-rooted, i.e., the roots of which are firm a
 
 अज्ञानादिनिवृत्तये – Considering the next sloka where it is said निर्मानमोहाः, bhashya says अज्ञानादिनिवृत्तये. तमेव चाद्यम् – By transgressing whose orders one is bound to samsara, the very same person when pleased will get us released from the bondage. That is indicated by the अवधारण तम् एव and Bhashyakarar picks the words of Bhagavan such as मया अध्यक्षेण, अहं सर्वस्य, मत्तः परतरम् etc. – one has to surrender unto HIM only – तमेव शरणं प्रपद्येत. यतः प्रवृत्तिः - To show that it is not mere creation related to creation of mahat and others, what all was told earlier in the prapattivakya is reminded as उक्तं हि. Here other words of Bhagavan such as ‘तेषामेवानुकम्पार्थम् अहमज्ञानजं तमः नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता’ (10-10), ‘मच्चित्तः सर्व दुर्गाणि मत्प्रसादात् तरिष्यसि’ (18-58), मामेकं शरणं व्रज (18-66) and so on would also be relevant. प्रपद्येद्य तः - Has another पाठ प्रपद्येयतः which has to be split as प्रपद्य इयतः and not प्रपद्ये यतः as that would be not proper to say प्रपद्ये in उत्तम पुरुष. And the usage प्रपद्येत् in parasmaipada is आर्षप्रयोग just as छान्दस (in Vedas) and in bhashya given as प्रपद्येत. The meaning of इयतः is explained as अज्ञाननिवृत्त्यादेः कृत्स्नस्य. Sharanagati is the साधन and elimination of ignorance and any other obstruction and anything to be achieved is the साध्य. Thus the doubt how can this विपरीतज्ञान be eliminated is answered by this directly.
 
-प्रसृता पुराणी – For ages, those desirous of liberation have surrecndered unto ME and got rid of the bondage. This also establishes शिष्टाचार which is very important.
-
-www.sadgopan.org An important thing to be noted here is that for this sloka, all acharyas have extolled the greatness of prapatti and that without prapatti at the lotus feet of Bhagavan, nothing can be achieved is being stressed.
-
+प्रसृता पुराणी – For ages, those desirous of liberation have surrecndered unto ME and got rid of the bondage. This also establishes शिष्टाचार which is very important. An important thing to be noted here is that for this sloka, all acharyas have extolled the greatness of prapatti and that without prapatti at the lotus feet of Bhagavan, nothing can be achieved is being stressed.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

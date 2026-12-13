@@ -394,9 +394,7 @@ Sri Krsna teaches the way of deliverance from Maya: (b) But those who take refug
 
 <details><summary>नरसिंहः (En)</summary>
 
-When Krishna says that the entire world does not know HIS wonderful nature due to the delusion caused by Prakruti, Arjuna would naturally ask ‘then what is way to escape this bondag bondage of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad e of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad Yamunacharya
-
-Yamunacharya – शरणागतिः.:.:.:.
+When Krishna says that the entire world does not know HIS wonderful nature due to the delusion caused by Prakruti, Arjuna would naturally ask ‘then what is way to escape this bondag bondage of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad e of prakruti?’ and that is answered in the second part of the sloka as told by Bhagavad Yamunacharya – शरणागतिः.:.:.:.
 
 Bhagavad Yamunacharya said प्रकृतास्य तिरोधिः शरणागतिः. Here Bhashyakarar shows that we:. Here Bhashyakarar shows that we have to add ‘ have to add ‘तन्निवृत्त्यर्थम्’ ’ ’ ’ शरणागतिः after: after तिरोधिः in the sangraha sloka and provides the अवतारिका for this sloka.
 
@@ -412,7 +410,6 @@ demonstrated this -
 These are as told in Ramavataara and Krishnavatara – these are very important avataras – Bhattar says if these avataras were not there, no one would have known clearly the path to liberation. He directly, very clearly expressed that HE is शरणागतरक्षणव्रति and gives refuge to whoever surrenders unto HIM without any distinction.
 
 In the Bhashya मदीयां गुणमयीं मायां तरन्ति – it also suggests मायाम् अपि तरन्ति. मायाम् उत्सृज्य माम् एव उपासत इत्यर्थः – Since this is उपासनाप्रकरण and this प्रपत्ति is equally applicable to all four bhaktas which is going to be told later, the प्रपत्ति told here is to be taken as अङ्गभूत or accessory to उपासना. That is shown in Bhashya as मायाम् उत्सृज्य मामेव उपासते.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

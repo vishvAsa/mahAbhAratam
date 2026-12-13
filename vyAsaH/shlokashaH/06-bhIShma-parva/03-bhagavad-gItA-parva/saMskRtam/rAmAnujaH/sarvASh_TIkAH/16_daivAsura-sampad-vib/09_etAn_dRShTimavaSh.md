@@ -33,12 +33,11 @@ title = "09 एतान् दृष्टिमवष्टभ्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.9 16.9
+Sloka 16.9
 
 एतां दृष्टिम् अवष्टभ्य Having taken resort in such views नष्टात्मानः having lost their selves, अल्पबुद्धयः having low intellect, अशुभाः being inauspicious, उग्रकर्माणः torturing everyone, जगतः क्षयाय प्रभवन्ति they become the cause of destruction of the world.
 
 एतां दृष्टिम् अवष्टभ्य - अवलम्ब्य, - Having firmly resorted to such contradicting views. Meaning of avashtabhya is avalambya and in this context it does not mean attacking etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

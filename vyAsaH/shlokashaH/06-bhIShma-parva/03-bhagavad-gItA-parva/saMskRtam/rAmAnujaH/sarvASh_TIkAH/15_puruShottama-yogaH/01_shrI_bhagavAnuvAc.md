@@ -169,9 +169,6 @@ It has its roots above since it has its roots in Brahma (the Creator otherwise k
 असङ्हेतुभूतात् आसम्यग् ज्ञानोदयात् प्रवाहरूपेण अच्छेद्यत्वेन अव्य यत्वम् अव्य यत्वम् – And because it cannot be cut off as it is continuing like a flood till the true knowledge arises from non on-attachment, it is said to be immutable,
 
 सप्तलोकोपरि निविष्ट चतुर्मुखादित्वेन तस्य ऊर्ध्वमूलत्वम् – The aspect of ऊर्ध्वमूलत्व and अधश्शाखत्व would apply if both व्य ष्टि and समष्टि are considered and that is indicated in bhashya as सप्तलोकोपरिनिविष्ट. In Bhashya, पृथिवीनिवासि includes all worlds below also. असङ्हेतुभूतात् आसम्यग् ज्ञानोदयात् प्रवाहरूपेण अच्छेद्यत्वेन अव्य यत्वम् – How can अच्छेद्यत्वेन and अव्य यत्वम् be possible is explained as असङ्हेतुभूतात् आसम्यग् ज्ञानोदयात्. And before the knowledge of realities arises also नाश happens during pralaya etc. and so it is justified as प्रवाहरूपेण.
-
-www.sadgopan.org
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -221,9 +218,7 @@ They say that the leaves of this Asvattha tree constitute the Vedas. 'The Vedas 
 
 छन्दांसि – श्रुतयः, 'वायव्यं श्वेतमालभेत भूतिकामः' (तै. सं. 2-1-1) 'ऐन्द्राग्नमेकादशकपालं निर्वपेत् प्रजाकामः' (तै. सं. 2-
 
-2-1) इत्यादिश्रुतिप्रतिपादितैः काम्यकर्मभिः वर्धते अयं संसारवृक्षः, इति छन्दांसि एव अस्य पर्णानि – Chandas
-
-Chandas means shrutis. As told by the shruti vakyas such as, ‘One who is desirous of amassing wealth should offer a white goat associated with the इष्टि of God Vayu and perform yajna’, ‘One who wants progeny should offer पुरोदाश in eleven kapalas to gods Indra and Agni’, this samsara grows through kamyakarmas told in shrutis and so these chandas are the leaves of the ashvattha tree.
+2-1) इत्यादिश्रुतिप्रतिपादितैः काम्यकर्मभिः वर्धते अयं संसारवृक्षः, इति छन्दांसि एव अस्य पर्णानि – Chandas means shrutis. As told by the shruti vakyas such as, ‘One who is desirous of amassing wealth should offer a white goat associated with the इष्टि of God Vayu and perform yajna’, ‘One who wants progeny should offer पुरोदाश in eleven kapalas to gods Indra and Agni’, this samsara grows through kamyakarmas told in shrutis and so these chandas are the leaves of the ashvattha tree.
 
 पर्णैः हि वृक्षो वर्धते – It is well known that a tree grows with its leaves only.
 
@@ -239,8 +234,7 @@ Answer is: वेदो हि संसारवृक्ष छेदोपा
 
 Vedas tell how this tree of samsara can be cut off. And the nature of samsara which has to be cut off is useful to knowing the means to cut it off. Hence such a one is called Vedavit here.
 
-Since later it is going to be said that this tree has to be cut off with असङ्गशस्त्र it does not relate to Pranava. It is also going to be said ततः परं तत् परिमार्गितव्य म् which does not apply to pranava also. For all these reasons, the ashvattha tree said to be known is the nature of samsara only. www.sadgopan.org
-
+Since later it is going to be said that this tree has to be cut off with असङ्गशस्त्र it does not relate to Pranava. It is also going to be said ततः परं तत् परिमार्गितव्य म् which does not apply to pranava also. For all these reasons, the ashvattha tree said to be known is the nature of samsara only.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -281,14 +275,11 @@ He who knows the Asvattha of such a nature 'knows the Vedas'. The Vedas also set
 
 यः तम् एवंभूतम् अश्वत्थं वेद, स वेदवित् – One who knows the ashvattha in this way knows the Vedas.
 
-www.sadgopan.org
-
 वेदो हि संसारवृक्ष छेदोपायं वदति; - Because, the Vedas only teach the means to cut off the tree of samsara.
 
 amsara.
 
 छेद्यवृक्षस्वरूपज्ञानं छेदनोपायज्ञानोपयोगि इति वेदवित् इति उच्यते – The knowledge of the nature of the tree of samsara which has to be cut off is useful to acquire the knowledge of the means to cut off the tree of samsara and so such a one is called a d a वेदवित् – a knower of Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

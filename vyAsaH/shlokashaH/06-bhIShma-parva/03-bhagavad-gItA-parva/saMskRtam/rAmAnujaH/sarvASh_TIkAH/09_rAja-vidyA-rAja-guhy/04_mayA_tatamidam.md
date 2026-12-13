@@ -22,8 +22,7 @@ title = "04 मया ततमिदम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.4 9.4 9.4, 9.5, 9.5
-
+Sloka 9.4, 9.5
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -95,29 +94,15 @@ The main teaching of this chapter is grestness of Upasana which is the means to 
 
 इदं सर्वं जगत् This entire world अव्य क्तमूर्तिना मया ततम् is pervaded by ME who has the nature which is not revealed. सर्वभूतानि All beings मत्स्थानि exist in ME. अहं तेषु न च अवस्थितः I am not in them, means I am not dependent on them for existence. भूतानि मत्स्थानि न च The beings are not in ME also. मे ऐश्वरं योगं पश्य See this state of my sovereignty. भूतभृत् I am supporting all beings consisting of sentient and non-sentients. न च भूतस्थः But I do not exist being supported by them. ममात्मा भूतभावनः My mere willing in the mind is only supporting all the beings.
 
-…
-
-… यमात्मा न वेद (बृ. 2. 2. 2-7-22 22
-
-…
-
-… यः पृथिवीम् अन्तरो यमयति’, ‘
+… यमात्मा न वेद (बृ. 2. 2. 2-7-22 22 … यः पृथिवीम् अन्तरो यमयति’, ‘
 
 ’, ‘
 
 ’, ‘यस्य आत्मा शरीरं …
 
-…
-
 इदं चेतनाचेतनात्मकं कृत्स्नं जगत्, अव्य क्तमूर्तिना अव्य क्तमूर्तिना – अप्रकाशित स्वरूपेण मया अन्तर्यामिणा ततम्. अस्य जगतो धारणार्थं नियमनार्थं च शेषित्वेन व्याप्तम् इत्यर्थः - This entire world which is seen directly consisting of sentient and non-sentient entities, is pervaded by ME who is t sentient entities, is pervaded by ME who is the in-dweller and having a nature which is ture which is not revealed.
 
-यथा अन्तर्यामि ब्राह्मणे ‘यः पृथिव्यां तिष्ठन्…यं पृथिवी न वेद (बृ. 3. 3. 3-7-3), ‘ 3), ‘ 3), ‘य आत्मनि तिष्ठन्…
-
-…
-
-… यमात्मा न वेद (बृ. 2. 2. 2-7- 22
-
-22 माध्यन्दिन) इति चेतनाचेतन वस्तुजातैः अदृष्टेन अन्तर्यामिणा तत्र तत्र व्याप्तिरुक्ता – As told in Antaryami Brahmana of Bruhadaranyakopanisht, ‘who being present in prithivi … whom prithivi does not know’, ‘who being present in the Self,… whom the Self does not know’ and so on know’, ‘who being present in the Self,… whom the Self does not know’ and so on that the pervasion by the antaryami (in-dweller) in all e dweller) in all entities sentient and non ntities sentient and non-sentient without being seen.
+यथा अन्तर्यामि ब्राह्मणे ‘यः पृथिव्यां तिष्ठन्…यं पृथिवी न वेद (बृ. 3. 3. 3-7-3), ‘ 3), ‘ 3), ‘य आत्मनि तिष्ठन्… … यमात्मा न वेद (बृ. 2. 2. 2-7- 22 माध्यन्दिन) इति चेतनाचेतन वस्तुजातैः अदृष्टेन अन्तर्यामिणा तत्र तत्र व्याप्तिरुक्ता – As told in Antaryami Brahmana of Bruhadaranyakopanisht, ‘who being present in prithivi … whom prithivi does not know’, ‘who being present in the Self,… whom the Self does not know’ and so on know’, ‘who being present in the Self,… whom the Self does not know’ and so on that the pervasion by the antaryami (in-dweller) in all e dweller) in all entities sentient and non ntities sentient and non-sentient without being seen.
 
 इदं चेतनाचेतनात्मकं कृत्स्नं जगत् – इदं सर्वम् in the sloka includes the entire sentient and non-sentient entities which are known through valid means. This is as told in Upanishads also – ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्.
 
@@ -126,7 +111,6 @@ The main teaching of this chapter is grestness of Upasana which is the means to 
 In this part of the sloka, there seems to be contradiction at the first look. That is clarified in detail in Bhashya. What is told as मया ततमिदं सर्वम् and न चाहं तेष्ववस्थितः - how is it possible? Is not न चाहं तेष्ववस्थितः telling something against the shruti यः पृथिव्यां तिष्ठन्? So that is clarified as ‘I am not having a state of dependence on them and there is no उपकार or help to me from them’. The relation told in न चाहं तेष्ववस्थितः is different from the kind of existence told in मत्स्थानि सर्वभूतानि. Shruti says HE exists in HIS own glory. In chandogya – Bhuma vidya, to the स भगवः कस्मिन् प्रतिष्ठितः? The answer given is ‘स्वे महिम्नि’ (छा. 7-24-1). न च मत्स्थानि भूतानि - न घटादीनां जलादेः इव मम धारकत्वम्, कथम्? मत्संकल्पेन – Similarly मत्स्थानि सर्वभूतानि and न च मत्स्थानि भूतानि – there is no contradiction here either. The aspect of supporting is not like मूर्तद्रव्य s – where water is supported by the pot and the supporter which is the pot is outside while water is inside. The relation is संयोग – physical contact and it can be separated – वियोग can happen. Here it is not so. It is something not seen in this world and so explained as मत्सङ्कल्पेन. The धारकत्वा or aspect of supporting of Paramatman is due to HIS own WILL – स्वेच्छाधीन. What
 
 is barred is that entities cannot exist by themselves independent of Bhagavan. So there is no contradiction here. Even for a King or for a magnet, the aspect of supporting that they do is not independent.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -187,27 +171,16 @@ Therefore 'all beings abide in Me'; all beings rest in Me who am their inner con
 
 ततो मत्स्थानि सर्व भूतानि – सर्वाणि भूतानि मयि अन्तर्यामिणि स्थितानि – For that reason, all entities are existing in ME – means all entities are existing in ME who is the antaryami.
 
-तत्रैव ब्राह्मणे, ‘, ‘, ‘, ‘यस्य पृथिवी शरीरं …
-
-…
-
-… यः पृथिवीम् अन्तरो यमयति’, ‘
+तत्रैव ब्राह्मणे, ‘, ‘, ‘, ‘यस्य पृथिवी शरीरं … यः पृथिवीम् अन्तरो यमयति’, ‘
 
 ’, ‘
 
-’, ‘यस्य आत्मा शरीरं …
-
-…
-
-… य् आत्मानम् अन्तरो यमयति’ ’ ’ ’ इति शरीरत्वेन नियाम्यत्व प्रतिपादनात् तदायत्ते स्थितिनियमने प्रतिपादिते, शेषित्वं च – In the same antaryami brahmana it is said, ‘for whom Prithivi is sharira … who brahmana it is said, ‘for whom Prithivi is sharira … who controls the prithivi being the in-dweller’, dweller’, ‘for whom Atman is sharira … who controls the Self being the in ‘for whom Atman is sharira … who controls the Self being the in-dweller’ dweller’ dweller’ – as it is told that everything being HIS body are controlled by HIM, the aspect of everything depending on HIM for existence and being controlled by HIM are told and along with Bhagavan’s Overlordship roo ontrolled by HIM are told and along with Bhagavan’s Overlordship roo – sheshitva.
-
-sheshitva.
+’, ‘यस्य आत्मा शरीरं … य् आत्मानम् अन्तरो यमयति’ ’ ’ ’ इति शरीरत्वेन नियाम्यत्व प्रतिपादनात् तदायत्ते स्थितिनियमने प्रतिपादिते, शेषित्वं च – In the same antaryami brahmana it is said, ‘for whom Prithivi is sharira … who brahmana it is said, ‘for whom Prithivi is sharira … who controls the prithivi being the in-dweller’, dweller’, ‘for whom Atman is sharira … who controls the Self being the in ‘for whom Atman is sharira … who controls the Self being the in-dweller’ dweller’ dweller’ – as it is told that everything being HIS body are controlled by HIM, the aspect of everything depending on HIM for existence and being controlled by HIM are told and along with Bhagavan’s Overlordship roo ontrolled by HIM are told and along with Bhagavan’s Overlordship roo – sheshitva.
 
 पश्य मम ऐश्वरं योगम् - अन्यत्र कुत्रचिद् असंभावनीयं मदसाधारणम् आश्च र्यं योगं पश्य – The word ऐश्वरम् indicates अनन्यसाधारणत्व – it is not present in anything or anyone else and it is unique to Bhagavn. The word योग here means सङ्कल्परूपध्यान. It is as per निघण्टु – योगस्सनहनोपायध्यानसङ्गतियुक्तिषु. कोऽसौ योगः? भूतभृन्न च भूतस्थो ममात्मा भूतभावनः - सर्वेषां भूतानां भर्ता अहं, न च तैः कश्चि द् अपि मम उपकारः ।  
 मम आत्मा एव भूतभावनः - मम मनोमयः संकल्प एव भूतानां भावयिता नियन्ता च – The words ममात्मा has मम and आत्मा in different vibhaktis – षष्ठि and प्रथमा – they are not in समानाधिकरण but व्य धिकरण – different vibhaktis and so bhashya is मम मनोमयसङ्कल्पः. The word आत्मा means सङ्कल्परूप मनस्, mind of the form of willing. So सङ्कल्प is said to be the कार्य of मनस्. It is said मनसैव जगत्सृष्टिम् – मनसा menas by willing HE creates the worlds. मनोऽकुरुत स्यामिति (बृ. 1-2-1) etc. So the meaning of ममात्मा भूतभावनः is as explained सङ्कल्प एव भूतानां भावयिता नियन्ता च. Here what is intended is to establish the aspects of धारण and नियमन of Bhagavan. Though HE is atman, there is no उपकार for him from the body. For us, who are individual selves and who are Atman to our body, there is some उपकार because without the body we cannot perform the means to attain the ultimate purpose. But for Bhagavan it is not so. It is said सामुद्रो हि तरङ्गः, न तारङ्गः समुद्रः. The waves of the ocean are identified as ocean while the ocean is not identified by the waves. So HIS mere willing is enough to support and control everything. And how does it happen is going to be explained in next sloka and creation is going to be told later. So examining all these, the bhashya explains the same.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -43,15 +43,12 @@ Of Saman hymns, I am the Brhatsaman.
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.35 0.35
+Sloka 10.35, 0.35
 
 साम्नां बृहत्साम Among Saamas I am the exalted Bruhatsaama. तथा छन्दसाम् अहं गायत्री In the same way, among Chandas I am the Gayatri Meter. मासानाम् अहं मार्गशीर्षः Among months I am Maargasheersha. ऋतूनां कुसुमाकरः Among seasons I am the Vasanta season (spring). साम्नां बृहत्साम अहम् । छन्दसां गायत्री अहम् । कुसुमाकरः वसन्तः ।  
-Among Saamas I am the Bruhatsaama. Among meters I am the Gayatri meter. कुसुमाकर means
-
-Vasanta.
+Among Saamas I am the Bruhatsaama. Among meters I am the Gayatri meter. कुसुमाकर means Vasanta.
 
 साम्नां बृहत्साम अहम् – Among Saamas, the Bruhatsaama is well known to be superior from the shrutis. Aitareya Brahmana says बृहच्च वा इदमग्रे रथन्तरं च आस्तां वाक् च etc. Saama is singing of Ruk mantras. As told, ऋचि अध्यूढं साम (छा.1-6-1), गीतिषु सामाख्या. There are seven notes or swaras in saama called कृष्ट, प्रथमा, द्वितीया, तृतीया, चतुर्थ, मन्द्र, अतिस्वार. There are many types of saamas called Bruhat, Rathantara, Gayatra, Vaamadevya, Vairupa, Shakvaree, Yajnaa-yajniya etc. These are all dealt with in Chandogya Upanishat which belongs to the Saama Veda for various types of upasanas and fruits etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

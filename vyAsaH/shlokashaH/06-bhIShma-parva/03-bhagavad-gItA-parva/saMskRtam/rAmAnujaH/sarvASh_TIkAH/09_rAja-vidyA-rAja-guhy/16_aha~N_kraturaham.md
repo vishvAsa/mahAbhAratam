@@ -17,8 +17,7 @@ title = "16 अहङ् क्रतुरहम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.16 9.16
-
+Sloka 9.16
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

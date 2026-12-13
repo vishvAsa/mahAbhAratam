@@ -34,7 +34,7 @@ Serenity of mind, viz., absence of wrath etc., practice of benevolence, viz., th
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.16 17.16
+Sloka 17.16
 
 मनःप्रसादः Pleasantness of mind सौम्यत्वं celebrating others gains मौनम् controlling speech through mind आत्मविनिग्रहः focusing the mind on the object of meditation भावसंशुद्धिः purity of thoughts and emotions इत्येतत् all these मानसं तप उच्यते are said to be tapas related to the mind. मनः प्रसादः - मनसः क्रोधादिरहितत्वम्, सौम्यत्वं - मनसः परेषाम् अभ्युदयप्रावण्यम्, मौनं - मनसा वाक्प्रवृत्तिनियमनम्, आत्मविनिग्रहः - मनोवृत्तेः ध्येयविषये अवस्थापनम्, भावसंशुद्धिः - आत्मव्य तिरिक्तविषयचिन्तारहितत्वम् आत्मव्य तिरिक्तविषयचिन्तारहितत्वम्, एतत् मानसं तपः ।
 
@@ -45,7 +45,6 @@ Pleaseantness of mind leaseantness of mind – means absence of anger etc, saumy
 By सौम्यत्वम् - Associating the mind with good thoughts about others is told. In Yoga also सन्तोष is told as a quality needed for Yogis and that is feeling elated on seeing others prosper. In Vishnu Purana – Maitreya asks Paraashara – what should one do in order not to get into the clutches of Yama. Shri Parashara says this was taught to Nakula by Bhishma and I will tell you the same. Then he describes the discusson between Yama and his kinkaras – the famous sloka स् वपुरुषमभिवीक्ष्य पाशहस्तं वदति यमः किल तस्य कर्णमूले । परिहर मधुसूदनप्रपन्नान् प्रभुरहं अन्यनृणामवैष्णवानाम् । -
 
 Yama says secretly in his ears that he is the lord of only those who are not Vishnu bhaktas and asks his kinkara not to go near Vishnu bhaktas etc. In the dialogue between Yama and his kinkara, Yama explains the signs of a Vishnu bhakta which is wonderful – सममतिरात्मसुहृत्विपक्षपक्षे etc. and विमलमतिरमत्सरः प्रशान्तः शुचिचरितः अखिलसत्त्वमित्रभूतः, प्रियहितवचनः अस्तमानमायो वसति सदा हृदि तस्य वासुदेवः and so on. There is a sloka which Swamy Deshikan quotes here in this context – वसति हृदि सनातने च तस्मिन् भवति पुमान् जगतोऽस्य सौम्यरूपः - such a person is pleasing in his form also to the world. That kind of आकरसौम्यत्व is the result of मनःसौम्यत्व. मौन – isa said to be मानसतपस् because it involves also the mind. आत्मविनिग्रहः - Preventing the mind from wandering about अप्राप्तविषयs – those which should not be thought of and establishing it intently in the object of meditation.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

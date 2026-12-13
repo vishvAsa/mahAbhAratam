@@ -35,18 +35,13 @@ title = "23 नैनञ् छिन्दन्ति"
 
 Sh Shlokas 23, 24: lokas 23, 24:
 
-पुनरपि 'अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् '। (गीता 2।17) इति पूर्वोक्तम् अविनाशित्वं सुखग्रहणाय व्य ञ्जयन्व्य ञ्जयन् द्र ढयतिद्र ढयति – नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः । न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ 23
-
-23
-
-23 ॥
+पुनरपि 'अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् '। (गीता 2।17) इति पूर्वोक्तम् अविनाशित्वं सुखग्रहणाय व्य ञ्जयन्व्य ञ्जयन् द्र ढयतिद्र ढयति – नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः । न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ 23 ॥
 
 For the aatman (enam) weapons (shastraani) cannot cut (na chindanti). Fire (paavakah) for the aatman (enam) cannot burn (na dahati). Water (aapah), for the aatman (enam) cannot wet it (na kledayanti). Air (maarutah) cannot dry it (na shoshayati). Weapons cannot cut the aatman. Fire cannot burn the aatman. Water cannot wet the aatman. Ari cannot dry it.
 
 This aatman (ayam) cannot be cut (acchedyah). This aatman cannot be burnt (ayam adaahyah). This aatman cannot be wetted (akledyah). And it cannot be dried (ashoshya eva cha). This aatman (ayam) is eternal (nityah), is existing at all places (sarva gatah), is unshakeable (sthaanuh) and is always existing (sanaatanah). By nature, this aatman cannot be cut, cannot be burnt, cannot be wetted, and cannot be dried, because the aatman is eternal, existing at all places, is unshakeable, and is always existing. Whatever was told earlier is being told again for firm understanding and easy grasping.
 
 The first sloka is not commented upon separately as the aspects of Atman being ungraspable by sense organs, not being an object of knowing by senses etc are all included in the second sloka explanation itself.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

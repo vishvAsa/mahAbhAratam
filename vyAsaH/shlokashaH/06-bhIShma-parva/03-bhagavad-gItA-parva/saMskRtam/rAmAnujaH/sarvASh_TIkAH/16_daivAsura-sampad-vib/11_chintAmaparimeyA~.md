@@ -15,10 +15,9 @@ title = "11 चिन्तामपरिमेयाञ् च"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.11 16.11
+Sloka 16.11
 
 अपरिमेयां That which cannot be estimated as this much only, प्रलयान्तां about what is going to be achieved till pralaya चिन्ताम् उपाश्रिताः they resort to such thoughts. कामोपभोगपरमाः They think sensual enjoyment is the highest purushartha to be attained. एतावदिति निश्चि ताः Thus they are very sure that this is only purushartha.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -179,9 +179,6 @@ Doubt -
 In this sloka, reflection on non-doership is mainly stressed. So one may get a doubt – what if I have desire in fruits but reflect that ‘I am not doing’?
 
 at ‘I am not doing’? That is answered in the 10 th thth sloka.
-
-sloka.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

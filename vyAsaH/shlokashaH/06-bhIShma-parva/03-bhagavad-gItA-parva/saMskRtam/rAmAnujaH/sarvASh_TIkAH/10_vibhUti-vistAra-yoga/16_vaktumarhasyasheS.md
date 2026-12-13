@@ -46,11 +46,10 @@ Whatever manifestations there be that are divine, unie to Yourself - You alone a
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.16 10.16
+Sloka 10.16
 
 याभिः विभूतिभिः By means of whichever of your glories त्वम् इमान् लोकान् व्याप्य तिष्ठसि you are present pervading all these worlds दिव्या आत्मविभूतयः such divine glories of yours अशेषेण वक्तुम् अर्हसि please tell me about all of them without leaving anything. दिव्याःाः - त्वदसाधारण्यो विभूतयो याः, ताः त्वम् एव अशेषेण वक्तुम् अर्हसि - त्वम् एव व्य ञ्जयव्य ञ्जय इत्यर्थः । याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि ।  
 दिव्याःाः - त्वदसाधारण्यो विभूतयो याः, ताः त्वम् एव अशेषेण वक्तुम् अर्हसि - त्वम् एव व्य ञ्जयव्य ञ्जय इत्यर्थः – दिव्याः means: means whichever groups are controlled by you about all of them you please tell me e tell me – enlighten me is the meaning.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -113,9 +112,7 @@ With these innumerable Vibhutis, these instances of your manifestation indicatin
 
 <details><summary>नरसिंहः (En)</summary>
 
-याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि - Please
-
-Please enlighten me with all the infinite glories of yours - means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
+याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि - Please enlighten me with all the infinite glories of yours - means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
 
 आत्मविभूतयः - The word आत्म indicates that it is not subordinated to any one else. So bhashya is त्वदसाधारण्यः - unique to you only. अर्हसि – This word which denotes योग्यत्व actually is used in the sense of prayer. Arjuna prays
 
@@ -126,7 +123,6 @@ Arjuna’s bhagya is so great that Bhagavan is directly teaching him about HIS d
 याभिः विभूतिभिः - Bhagavan says later in this chapter itself नास्त्यन्तो विस्तरस्य मे (10-19) and so bhashya is अनन्ताभिः विभूतिभिः. Meaning of विभूतिभिः is explained as नियमन विशेषैः. And the नियमनविशेष is well established in shrutis and the pervasion is not like ether and others and so bhashya is नियन्तृत्वेन व्याप्य. The shrutis says अन्तः प्रविष्टः शास्ता जनानाम् (य.आ.3-10), अन्तरो यमयति (बृ.3-7) and so on. व्याप्य तिष्ठसि – These words remind the shruti vakya अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -228,8 +228,6 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 
 ज्ञानसुखयोः सङ्गे हि जाते तत्साधनेषु लौकिकवैदिकेषु प्रवर्तते – Because only when one gets attached to knowledge and happiness, one starts to engage in their means which are लौकिक-वैदिक कार्यs s - wordly and Vedic activities.
 
-activities.
-
 ततः च तत्फलानुभव-साधनभूतासु योनिषु जायते – Because of engaging in such activites, one is born in births which are means to experience those fruits.
 
 इति सत्त्वं सुखज्ञानसङ्गद्वारेण पुरुषं ब᳔ाति ब᳔ाति ब᳔ाति – thus satva binds the purusha through attachment to usha through attachment to happiness and knowledge.
@@ -251,7 +249,6 @@ Swamy Deshika clarifies one doubt here – bhashya says ज्ञानसुख
 Even in respect of Rajas, it is going to be told in next sloka as ता पुण्यपापरूपाः. That is how it is clarified here.
 
 Satva causes knowledge and happiness and also attachment towards them - ज्ञानसुखजननं पुनः अपि तयोः सङ्गजननं च सत्त्वम् इति उक्तं भवति. That is how it binds one. How to increase satva without getting bound is going to be tod later – निवर्तनप्रकार. First how these gunas bind one is being told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

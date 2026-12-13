@@ -144,8 +144,6 @@ Here the word हि shows प्रसिद्धि – that it is already we
 
 देहः तु अचेतनः परिणामस्वभावः, तस्य उत्पत्तिविनाशयोगः स्वाभाविकः, इति सोऽपि न शोकस्थानम् इति अभिप्रायः ।
 
-11
-
 11 ।  
 Here the word तु shows वैलक्षण्य with respect to Atman – That देह is प्रत्यक्षादिसिद्ध. Since it grows as देह and deteriorates as शरिर etc. and it is अचेतन (is not ज्ञानाश्रय), it undergoes changes just like a pot etc. (घटादिवत् परिणामस्वभावः). देह – has षड्भावविकार – six types of vikaras – अस्ति, जायते, वर्धते, विपरिणमते, अपक्षीयते, नश्यति. While Atman does not have such vikaras. The अस्तित्व of Atman is also very different from that of Deha – Atman is nitya. The primordial matter (मूल प्रकृति) is nitya and it undergoes modifications during सृष्टि and from it पञ्चभूत, इन्द्रिय, देह are all formed and during pralaya, they all merge in their causes in the reverse order. So deha’s astitva is when body is created from pancha bhutas. Atmans are all the time existing in the same form in their essential nature and it is only its attributive nature that changes (svabhava).
 
@@ -158,7 +156,6 @@ From karma yoga, one will get jnaana yoga and after that आत्मावल�
 आत्मयाथात्म्यज्ञान, he becomes eligible to start Bhakti Yoga. From Bhakti Yoga he gets Moksha.
 
 For those who are not capable of doing all this, sharanagati is also taught here. The main aspect of Gita Shastra is,
-
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

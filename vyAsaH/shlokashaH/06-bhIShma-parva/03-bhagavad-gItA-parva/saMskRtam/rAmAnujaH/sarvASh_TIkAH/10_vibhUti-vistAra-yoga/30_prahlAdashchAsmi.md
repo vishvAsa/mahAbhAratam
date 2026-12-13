@@ -19,12 +19,11 @@ title = "30 प्रह्लादश्चास्मि"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.30 0.30
+Sloka 10.30, 0.30
 
 दैत्यानां Among daityas, प्रह्लादः च अस्मि I am Prahlada. कलयताम् Among those who count with intention to cause something bad अहं कालः I am Mrutyu. मृगाणाम् Among animals, अहं मृगेन्द्रः I am their king, the Lion. पक्षिणां वैनतेयश्च
 
 Among birds, I am Garuda.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

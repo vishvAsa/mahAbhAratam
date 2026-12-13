@@ -15,10 +15,9 @@ title = "24 तस्माच्छास्त्रम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.24 16.24
+Sloka 16.24
 
 तस्मात् For that reason, कार्याकार्यव्यवस्थितौ while deciding what ought to be done and what ought not to be done, ते शास्त्रं प्रमाणम् shastra only is the authority for you. शास्त्रविधानोक्तं ज्ञात्वा Knowing what is taught as per the commands of Shastra इह कर्मकर्तुम् अर्हसि you should engage in the performance of karmas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -54,8 +53,6 @@ Hence, the Sastra is to be the only authority for you in determining what should
 
 शास्त्रम् एव तव प्रमाणम् – shastra only is the authority for you.
 
-you.
-
 तस्मात् – For that reason – means for all the reasons told in this entire chapter. कार्यकार्यव्यवस्थितौ – उपादेयानुपादेयव्यवस्थायां – Here the words कार्य and अकार्य do not mean that which is created or that which is not created as that is not proper in this context. Here it gives the meaning of तत्त्व, अतत्त्व – what is reality and what is not reality. Wrong performance of karmas and wrong knowledge of reality are in the nature of those of aasura svabhaavas. Hence they are explained as उपादेय and अनुपादेय. The meaning of upaadeya here is accepting the authority of shastra whole heartedly. Yajnyavalkya Smruti says श्रुतिःस्मृतिस्सदाचारः (याज्ञ. 1-1-7) – so even dharmashastra, smruti, itihasa and purana are valid as they supplement Vedas. That is also
 
 सत्सम्प्रदाय. The word आदि in पुराणादि includes आचार. यद् एव पुरुषोत्तमाख्यं परं तत्त्वं – Here यद् एव eliminates what was told as यजन्त्यविधिपूर्वकम् (9-23), न तु मामभिजानन्ति (९-२४) etc. All shastras ordain that all karmas should be performed as worship of Parama Purusha only – either directly or indirectly. Bhagavan has taught what is परमतत्त्व as वेदैश्च सर्वैः अहमेव वेद्यः. अवबोधयन्ति – Indicates what Vedas do - अज्ञातज्ञापनरूपविधान. They remind one what is not known.
@@ -69,7 +66,6 @@ Vedas – it is Narayana is paratatva. And the means to attain Parama Purusha, w
 इह – In this world where there is कर्माधिकार. Or it could mean in the state of being कर्मवश्य.
 
 ===== additional notes =====
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

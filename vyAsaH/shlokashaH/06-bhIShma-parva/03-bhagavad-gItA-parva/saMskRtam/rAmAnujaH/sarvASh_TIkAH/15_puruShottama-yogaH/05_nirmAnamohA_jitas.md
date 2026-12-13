@@ -216,8 +216,7 @@ when they have 'turned away from desires' other than this self-knowledge;
 
 <details><summary>नरसिंहः (En)</summary>
 
-विनिवृत्तकामाः - विनिवृत्त तदितरकामाः,:,:, - not having desire in anything other than the Atman, ving desire in anything other than the Atman, www.sadgopan.org
-
+विनिवृत्तकामाः - विनिवृत्त तदितरकामाः,:,:, - not having desire in anything other than the Atman, ving desire in anything other than the Atman,
 </details>
 </details>
 
@@ -240,12 +239,11 @@ when they are liberated from 'dualities called pleasure and pain' -
 
 सुखदुःखसंज्ञै खसंज्ञैः द्वन्द्वैश्च विमुक्ताः,:,:, - having got rid of dualities known as sukha es known as sukha-dukha, ukha,
 
-द्वन्द्वैः विमुक्ताः सुखदुःखसंज्ञैः - Means favourable and unfavourable things. During उपायदशा one should tolerate the dualities and during the फलदशा all grief will be completely destroyed. अमूढाः - Is explained as आत्मानात्म स्वभावज्ञाः - They know the nature of आत्म and अनात्म. The मोह told as त्रिभिर्गुणमयैर्भावैः एभिः सर्वमिदं जगत् । मोहितं नाभिजानाति (8-13) of the nature of देहात्मभ्रमे – its www.sadgopan.org
+द्वन्द्वैः विमुक्ताः सुखदुःखसंज्ञैः - Means favourable and unfavourable things. During उपायदशा one should tolerate the dualities and during the फलदशा all grief will be completely destroyed. अमूढाः - Is explained as आत्मानात्म स्वभावज्ञाः - They know the nature of आत्म and अनात्म. The मोह told as त्रिभिर्गुणमयैर्भावैः एभिः सर्वमिदं जगत् । मोहितं नाभिजानाति (8-13) of the nature of देहात्मभ्रमे – its
 
 elimination is already told as निर्मानमोहाः. So what is meant by अमूढाः is different than that –
 
 knowing the nature of what is atman and what is not atman thus eliminating all kinds of delusions. Or it can also be taken to mean elimination of causes of delusion. By knowing the unique and different characteristics of Atma and what is not Atma, the moha of the nature of
-
 </details>
 </details>
 

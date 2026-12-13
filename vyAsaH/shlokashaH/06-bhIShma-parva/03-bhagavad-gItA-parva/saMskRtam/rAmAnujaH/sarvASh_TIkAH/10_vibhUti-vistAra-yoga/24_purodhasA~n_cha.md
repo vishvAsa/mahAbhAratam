@@ -27,12 +27,9 @@ title = "24 पुरोधसाञ् च"
 
 पार्थ Hey Arjuna, पुरोधसां Among the Purohits of Kings मुख्यं बृहस्पति मां विद्धि know ME as Bruhaspati who is the foremost. सेनानीनाम् Among generals अहं स्कन्दः I am skanda. सरसां सागरः अस्मि Among reservoirs I am the ocean. पुरोधसाम् उत्कृ उत्कृष्टो बृहस्पतिः यः सः अहम् अस्मि । सेनानीनां सेनापतीनां स्कन्दः अहम् अस्मि । सरसां सागरः अहम् अस्मि ।
 
-Among
-
 Among राजपुरिहितs or the priests of kings, one who is paramount, I am that Bruhaspati. Among generals I am Skanda. Among reservoirs I am the ocean.
 
 Meaning of बृहस्पति is बृहतां पतिः. By this his excellence is known. He is also the lord of speech – वाक्पति. सेनानीनाम् – This is about सेनापतिs who are कर्मवश्यs. Skanda is Kumaraswamy who is the General of Gods and so has excellence.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

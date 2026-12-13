@@ -201,10 +201,7 @@ Because this is about varieties of Karmayoga, the word Yoga does not mean Karmay
 
 So the attainment or प्राप्ति of पुण्यस्थान etc is meant. This is also indicated by Yamunacharya in Gitartha Sangraha as ‘कर्मयोगः तपस्तीर्थदानयज्ञादिसेवनम्’ (गी.सं.23). In स्वाध्याय ज्ञानयज्ञाश्च – meaning of ज्ञानयज्ञ is तदर्थज्ञानाभ्यास – being involved regularly in the study of meanings of Vedas. For अनुष्ठान, अर्थज्ञान is needed and hence bhashya. आत्मज्ञानानुसन्धान is common to all karmayoga varieties and hence this is how the word is commented.
 
-Meaning of संशितव्रताः is दृढसङ्कल्पाः - Here व्रत means सङ्कल्प which is needed for performance of
-
-Karmayoga.
-
+Meaning of संशितव्रताः is दृढसङ्कल्पाः - Here व्रत means सङ्कल्प which is needed for performance of Karmayoga.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

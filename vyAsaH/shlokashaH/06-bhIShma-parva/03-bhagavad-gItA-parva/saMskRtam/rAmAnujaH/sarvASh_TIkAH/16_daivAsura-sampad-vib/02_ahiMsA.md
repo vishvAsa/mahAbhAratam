@@ -74,9 +74,6 @@ Either in vak, manas or kaa Either in vak, manas or kaaya ya –Injury caused by
 <details><summary>नरसिंहः (En)</summary>
 
 सत्यं - यथादृष्टार्थगोचरभूतहितवाक्यम् – Satyam means words that do good to other beings and that are known through valid means. (सत्यं भूतहितं प्रोक्तम्) अक्रोधः - परपीडाफलचित्तविकाररहितत्वम् – Not having a negative mindset of finding benefit only in making others suffer.
-
-suffer.
-
 </details>
 </details>
 

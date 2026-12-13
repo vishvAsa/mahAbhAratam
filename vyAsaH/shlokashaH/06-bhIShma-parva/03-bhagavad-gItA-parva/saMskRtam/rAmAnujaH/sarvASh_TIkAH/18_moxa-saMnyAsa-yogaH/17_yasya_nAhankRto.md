@@ -15,10 +15,9 @@ title = "17 यस्य नाहङ्कृतो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.17 18.17
+Sloka 18.17
 
 यस्य For whom अहंकृतो भावः न the feeling that I am the doer does not exist यस्य बुद्धिः one whose intellect न लिप्यते is not tainted by the ideas of possessiveness and desire in fruits सः इमान् लोकान् हत्वापि such a person, even if he kills all in this world न हन्ति he does not kill. न निबध्यते he does not get bound by the fruits.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

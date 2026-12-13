@@ -317,8 +317,6 @@ Because these sloka follow what was told as ध्यानात् कर्�
 
 तेषु द्विषत्सु अपकुर्वत्सु च सर्वभूतेषु मैत्रीं मति कुर्वन् मैत्रः, - with respect to all those who hate him or do wrong to him, he has a friendly disposition.
 
-disposition.
-
 तेषु एव दुःखितेषु करुणां कुर्वन् करुणः, - Is compassionate about them only who are suffering,
 
 निर्ममः - देहेन्द्रियेषु तत्सम्बन्धिषु च निर्ममः, - Is with any selfish feeling with respect to body, senses and everything related to them – has no feeling of possession.
@@ -333,7 +331,6 @@ ahankara and mamakara and so explained as साङ्कल्पिकयो�
 
 स एवं भूतो मद्भक्तः – एवं कर्मयोगेन मां भजमानो यः, स मे प्रियः ।  
 एवं कर्मयोगेन मां भजमानः - The भजन told here is of a karmayogi. This explanation in bhashya clearly states that. Because the context here is to suggest the means to one who is incapable of adopting bhaktinishtha straight away, this is about karmayogi.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

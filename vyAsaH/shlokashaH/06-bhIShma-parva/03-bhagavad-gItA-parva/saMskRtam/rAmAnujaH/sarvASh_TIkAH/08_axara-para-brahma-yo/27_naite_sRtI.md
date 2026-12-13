@@ -19,14 +19,13 @@ title = "27 नैते सृती"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.27 8.27
+Sloka 8.27
 
 पार्थ Hey Arjuna, एते सृती these two paths जानन् having known clearly कश्च न योगी न मुह्य ति any Yogi will not get deluded. तस्मात् अर्जुन So, hey Arjuna, सर्वेषु कालेषु at all times योगयुक्तो भव become one who is associated with such contemplation.
 
 Any Yogi who has known about these paths will not get deluded at the time of departure from the body. On the other hand, he will depart by the अर्चिरादिमार्ग told for him. For that reason only,. For that reason only, every day, involve in the contemplation on the अर्चिरादिगति or perform the Yoga known as
 
 Though the contemplation on the path (मार्गचिन्तन) is for attaining the ultimate goal (परमपुरुषार्थ) just like the means, it is well known in the world that it is to aid the departing Self to depart without getting perturbed at the time of departure. Because such contemplation is useful, it should not be left out.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

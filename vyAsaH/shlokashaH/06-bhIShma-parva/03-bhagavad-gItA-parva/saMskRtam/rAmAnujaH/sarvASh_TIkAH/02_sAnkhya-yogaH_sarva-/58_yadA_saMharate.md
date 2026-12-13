@@ -78,9 +78,7 @@ When one is able to draw the senses away from the sense-objects on every side wh
 
 – Says at that Instant only and not after enjoying them for some time.
 
-– This shows the control of senses told here is through a
-
-सङ्कल्पविशेष.
+– This shows the control of senses told here is through a सङ्कल्पविशेष.
 
 सर्वशः - This includes everything such as seeing, speaking and all those things.
 
@@ -95,7 +93,6 @@ The second stage is
 राग-द्वेष which are still not mature or पक्व with औदासीन्य and not having अभिनन्दन etc. The third stage is एकेन्द्रियसंज्ञा – Due to वासना which remains due to the experiences that have happened from beginningless time, the आत्मानुभवज्ञान may get blocked. Then one has to keeping showing the joyous nature of the atman again and make it get interested in the atman. By this the net or trap of sense objects which has continued due to वासना has to be slowly got rid of by such continued joy in the experience of the atman.
 
 The last stage is वशीकारसंज्ञा – In this state the entire वासना is dissolved and there is not even any curiosity औत्सुक्य and one will get परमवैराग्य. This state will lead one to the आत्मावलोकन called योग. So, the four questions asked in the sloka स्थितप्रज्ञास्य का भाषा, किं प्रभाषेत, किमासीत, व्रजेत किम् – are answered thus: आत्मरतित्वं तस्य स्वरूपम्, 2. तस्य तदेकभाषणम्, 3. तदनुसन्धानरूपं तदासनम्, and 4. तत् प्राप्त्यर्थ-प्रवृत्तिरूपं तस्य व्रजनम्.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

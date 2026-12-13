@@ -140,9 +140,6 @@ And that is of this nature -
 – स्वरूप and दिव्य मङ्गलविग्रहद्वारा. आनन्त्य is in स्वरूप. And because this word appears among the attributes of the divine form of Lord, it applies to the divine form only. दृष्ट्वाद्भुतं रूपमुग्रम् (गी. 11-
 
 20) is going to be told later by Arjuna. So it becomes clear that what is told as अनन्तायामविस्तार, अद्भुत and अत्युग्र are all applicable to the Form of Lord. Here the सर्वाश्रयत्व is not to be understood as through अस्त्रभूषणs because it is clearly stated as देव देवस्य शरीरे where the अनन्तायामविस्तार is told as an attribute of शरीर. These slokas are to be taken along with दर्शयामास told the previous sloka.
-
-Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

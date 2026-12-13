@@ -15,10 +15,9 @@ title = "10 यातयामङ् गतरसम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.10 17.10
+Sloka 17.10
 
 यातयामं Cooked food kept for a long time गतरसं that which has lost its natural taste पूति food that has started to smell bad पर्युषितम् food which has become old उच्छिष्टं food that is left over after consumption यत् अमेध्यं च that which is not fit for yaagas भोजनं तामस प्रियम् such food is liked by those of taamasa svabhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

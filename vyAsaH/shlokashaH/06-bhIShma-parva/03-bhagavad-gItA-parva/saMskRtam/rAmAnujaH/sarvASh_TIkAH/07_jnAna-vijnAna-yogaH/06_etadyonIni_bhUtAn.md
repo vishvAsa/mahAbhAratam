@@ -194,15 +194,11 @@ It is proved on the basis of the Srutis and Smrtis that these two, Prakrti and P
 
 चिदचिद्समष्टि – collectivity of the orders of sentient and the non-sentient. sentient.
 
-'महानव्य क्ते महानव्य क्ते लीयते अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते । अक्षरं तमसि लीयते । तमः परे देवे एकीभवति' (सु. उ. 2), 2), 2),- The
-
-The महत् तत्व merges into अव्य क्त अव्य क्त, अव्य क्त अव्य क्त merges into अक्षर, अक्षर merges into तमस्. तमस् unites into परमात्मन्. 'विष्णोः स्वरूपात्परतोदिते द्वे रूपे प्रधानं पुरुषश्च
+'महानव्य क्ते महानव्य क्ते लीयते अव्य क्तमक्षरे अव्य क्तमक्षरे लीयते । अक्षरं तमसि लीयते । तमः परे देवे एकीभवति' (सु. उ. 2), 2), 2),- The महत् तत्व merges into अव्य क्त अव्य क्त, अव्य क्त अव्य क्त merges into अक्षर, अक्षर merges into तमस्. तमस् unites into परमात्मन्. 'विष्णोः स्वरूपात्परतोदिते द्वे रूपे प्रधानं पुरुषश्च
 
 ' (वि.पु. 1-2-24) – ”Hey Maitreya, two forms ”Hey Maitreya, two forms
 
 ”Hey Maitreya, two forms प्रधान and पुरुष were born of the form of Vishnu’.
-
-’The
 
 ’The प्रकृति which was told by me as having the nature of व्य क्तव्य क्त and अव्य क्त अव्य क्त, that, that, that प्रकृति and पुरुष, both these unite into Paramatman. That Paramatman is the support of all and is the Overlord परमेश्वर. He is. He is called विष्णु and is being prayed to in Vedas and Vedantas’ – and so on are such pramanas found in shrutis and smrutis.
 
@@ -217,7 +213,6 @@ The sloka विष्णोः स्वरूपात् परतोदि�
 If it is taken as परतो and दिते – the meaning of दिते which is from the root दो अवखण्डने – it would mean पृथग्भूते – being separate. Then it gets established that even in the state of प्रलय, there exists difference in the essential nature of the three namely प्रधान or प्रकृति, पुरुष and परमात्मा. Or, it can also be taken as परतो अदिते. अदिते means अपृथक्भूते. Then it would mean the kind of union where the different elements cannot be separated but exist together in their own nature. Bhash Bhashyakarar adds one more aspect to yakarar adds one more aspect to प्रभवः प्रलयः which is: which is शेषी इति उपधारय.
 
 Now we agree that Paramatma is the creator, sustainer etc and also owns the two prakrutis. But is there anyone above him? That aspect is also made clear next.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

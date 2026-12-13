@@ -25,16 +25,11 @@ title = "17 उत्तमः पुरुषस्त्वन्यः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-www.sadgopan.org
-
-उत्तमः पुरुषस्तु But the most exalted Purusha अन्यः is other than the Kshara and Akshara purusha. परमात्मा इति उदाहृतः He has been told as Paramatma. यः Who लोकत्रयम् the three types of realities namely acetana, baddha and mukta आविश्य having pervaded them as inner-controller or antaryami अव्य यः being immutable ईश्वरः being Ruler of all बिभर्ति supports them, HE is Uttama
-
-Purusha.
+उत्तमः पुरुषस्तु But the most exalted Purusha अन्यः is other than the Kshara and Akshara purusha. परमात्मा इति उदाहृतः He has been told as Paramatma. यः Who लोकत्रयम् the three types of realities namely acetana, baddha and mukta आविश्य having pervaded them as inner-controller or antaryami अव्य यः being immutable ईश्वरः being Ruler of all बिभर्ति supports them, HE is Uttama Purusha.
 
 उत्तमः पुरुषः तु ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम् अन्यः – But the Uttama Purusha is different from the two namely the bound selves and the liberated selves addressed by the word und selves and the liberated selves addressed by the word Kshara and Akshara,
 
 उत्तमः पुरुषः तु ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम् अन्यः – Sloka says अन्यः but does not specify from whom is HE different. That is made clear in Bhashya as ताभ्यां.. अर्थान्तरभूतः परमात्मा इति उदाहृतः सर्वासु श्रुतिषु – Sloka has परमात्मा इति उदाहृतः - by whom is it told – all the shrutis. Which are they – तस्याश्शिखाया मध्ये परमात्मा व्यवस्थितः (ना), आत्मा नारायणः परः (ना) – and so on.. clearly say HE is परमात्मा. परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते । कथम्? – By the word Paramatma itself how it is known that HE is different is explained in second half of sloka.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -81,12 +76,9 @@ All Srutis call Him the Supreme Self. But by that very designation as the Suprem
 
 <details><summary>नरसिंहः (En)</summary>
 
-Here
-
 Here अन्यः means: means अर्थान्तरभूतः - is different and has been told as the Supreme Self in all shrutis.
 
 परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते – By the very designation of Paramatma itself it is known that The Uttama Purusha is a different entiry distinct from the two - bound and liberated Purushas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -155,20 +147,17 @@ How; 'Entering the threefold world,' supports it. 'Loka' (world) is that which i
 
 अचेतनं तत्संसृष्टः चेतनो मुक्तः च – The non-sentient matter, the Self associated that matter and the liberated self.
 
-www.sadgopan.org
-
 Thus this triad which is known from valid means is lokatraya. These. These three,
 
 आत्मतया आविश्य बिभर्ति – HE supports or bears pervading them as their Self.
 
-Lokatraya can have multiple meanings – if it is taken as three worlds – svarga, martya, paataala www.sadgopan.org
+Lokatraya can have multiple meanings – if it is taken as three worlds – svarga, martya, paataala
 
 – even then सर्वात्मत्व, परमात्मत्व etc can be said but that aspect of paramatman being different from kshara purusha and akshara purusha will not be clear. So Bhashyakarar explains meaning of lokatraya this way. Here लोकत्रयम् is explained as लोक्यते इति लोकः that which is perceived – but the Self is cannot be seen with out eyes etc so that is made clear as प्रमाणावगम्यम्. यो लोकत्रयम् आविश्य बिभर्ति - The shruti vakyas अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा (तै. आ. 3-11), भर्ता सन् भ्रियमाणो बिभर्ति (तै. आ. 3-14), पति विश्वस्यात्मेश्वरम् and such pramanas establish that Paramatman is pervading everything, supporting everything and is the Lord. HE is शेषि is told as पति in shrutis.
 
 Thus HE is different and distinct from everything else. So these aspects of Paramatman pervading, supporting and being Lord of everythng establish that HE is different through
 
 कर्मकर्तृभाव. Karma is object – everything else is supported by HIM, HE is pervading – is the kartaa here. Rules over everything.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -288,12 +277,9 @@ Similarly, He is the Lord of these 'three worlds,' a category distinct from thos
 
 And this is mentioned in the avatarika of ext chapter observes swamy Deshikan here. Or the word ईश्वर itself can mean शेषि.
 
-www.sadgopan.org
-
 Bhagavan said earlier मयि सर्वमिदं प्रोतं, मे भिन्ना प्रकृतिरष्टधा अपरेयम् इतस्त्वन्यां प्रकृति विद्धि मे पराम् – etc. that both prakrutis are HIS or HE is the master, that aspect of शेषित्व is meant by the word ईश्वर here.
 
 All these Bhagavan said in third person –as though HE is talking about some one else as Purushottam. In order make it clear that the Purushottam told thus is none other than HIMSELF, Bhagavan continues..
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

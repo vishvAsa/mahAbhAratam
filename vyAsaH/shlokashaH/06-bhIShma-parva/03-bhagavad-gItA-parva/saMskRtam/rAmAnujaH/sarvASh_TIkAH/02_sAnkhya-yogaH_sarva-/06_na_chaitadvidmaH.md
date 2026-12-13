@@ -19,20 +19,15 @@ After killing whom (yaan eva hatvaa) we don't even want to live (na jijeevishaam
 
 If you say, ‘After beginning the war, if you withdraw from the battle, the sons of Dhrtarashtra will slay you all forcibly', be it so. I think that even to be killed by them, who do not know tlte difference between righteousness and unrighteousness is better for us than gaining unrighteous victory by killing them. After saying so, Arjuna surrendered himself at the feet of the Lord, overcome with dejection, saying, 'Teach me, your disciple, who has taken refuge in you, what is decidedly good for me.'
 
-एवं युद्धम् आरभ्य नि निवृत्तव्यापारान् भवतो धार्तराष्ट्राः प्रसह्य हन्युः इति चेत्, अस्तु – The doubt Arjuna is expressing in the slokas starting with ‘न च एतद्विद्मः’ is indicated as एवम् भवतः - Arjuna’s fear that his relatives will get killed will only lead to destruction of his own dear brothers धर्मसुत, भीम, नकुल and others. This is indicated by भवतः in bhashya. If so, let it be, says
+एवं युद्धम् आरभ्य नि निवृत्तव्यापारान् भवतो धार्तराष्ट्राः प्रसह्य हन्युः इति चेत्, अस्तु – The doubt Arjuna is expressing in the slokas starting with ‘न च एतद्विद्मः’ is indicated as एवम् भवतः - Arjuna’s fear that his relatives will get killed will only lead to destruction of his own dear brothers धर्मसुत, भीम, नकुल and others. This is indicated by भवतः in bhashya. If so, let it be, says Arjuna.
 
-Arjuna.
-
-तल्लब्धविजयात् अधर्म्याद् अस्माकं धर्माधर्मौ अजा अजानद्भिः तैः हननम् एव गरीयः इति मे प्रतिभाति - Here आस्माकं, विद्मः all these show that all the Pandavas are shishyas to Bhishma, Drona and others. We do not want to live killing them and if they, who do not have धर्माधर्म-विवेक, kill us that itself is better is what I think. Here प्रतिभाति shows that he is not really sure if they (dhartarashtras) can kill
-
-Pandavas.
+तल्लब्धविजयात् अधर्म्याद् अस्माकं धर्माधर्मौ अजा अजानद्भिः तैः हननम् एव गरीयः इति मे प्रतिभाति - Here आस्माकं, विद्मः all these show that all the Pandavas are shishyas to Bhishma, Drona and others. We do not want to live killing them and if they, who do not have धर्माधर्म-विवेक, kill us that itself is better is what I think. Here प्रतिभाति shows that he is not really sure if they (dhartarashtras) can kill Pandavas.
 
 यत् मह्यं श्रेयः इति निश्चि तं निश्चि तं तत् शरणागताय तव शिष्याय मे ब्रूहिब्रू हि इति अतिमात्रकृपणो भगवत्पादौ उपससाद – The गुणसंपत्ति of a shishya who is उपदेश्योग्य is told in bhashya as यत् मह्यं श्रेयः इति निश्चि तं. शिष्य is शासनीय, so bhashya says शिष्याय मे ब्रूहि – mula ‘शिष्यस्तेऽहं शाधि माम्’ अतिमात्रकृपणः - उपहत स्वभावः - स्वभाव is धैर्य here. Arjuna says ‘I have lost all courage as I am not aware of any means by which I can get rid of my grief’. It is a state which generates pity in others – दयाजनकदीनवृत्तिनिरतत्वम्. कार्पण्य is an anga to sharanagati and it means आकिञ्चन्य or अनन्यगतित्व. It also means he did not know what is त्याज्य and what is उपादेय श्रेयः - कठोपनिषत् says श्रेयश्च प्रेयश्च मनुष्यमेतः तं संपरीत्य विविनक्ति धीरः,(considering deeply the two, the good and the pleasant, a wise man knows to discrimate)
 
 श्रेय आददानस्य साधु भवति हीयते अर्थात् य उ प्रेयो वृणीते ॥ - since he said whatever is definitely shreyas for me, tell me that. He did not ask about only yuddha but says what is definitely shreyas s what is definitely shreyas –
 
 reality principle as opposed to pleasure principle. Like shruti ‘यद्भद्रं तन्म आसुव’ भगवत्पादौ उपससाद – शिष्यस्ते … प्रपन्नम् – is summarized here. Upanishat says परीक्ष्य लोकान् कर्मचितान् ब्राह्मणो निर्वेदमायात् । तद्विज्ञानार्थं स गुरुमेव अभिगच्छेत् । - that shastraartha is becoming fruitful here. Arjuna who had निर्वेद is now doing sharanagati at the feet of Krishna. One has to approach a guru and for what – knowing only Brahman – तद्विज्ञानार्थमेव, one HAS to approach a guru, and ONLY a guru.
-
 </details>
 
 <details><summary>कृष्ण-देशिक-जीयर् (En)</summary>

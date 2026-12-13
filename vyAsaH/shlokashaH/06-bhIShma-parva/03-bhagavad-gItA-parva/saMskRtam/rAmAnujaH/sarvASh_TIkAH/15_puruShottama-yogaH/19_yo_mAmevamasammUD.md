@@ -16,9 +16,7 @@ title = "19 यो मामेवमसम्मूढो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-भारत Hey Arjuna, यः One who असंमूढः being without any delusion एवं पुरुषोत्तमं मां जानाति knows ME who is Purushottama as told earlier सः he सर्ववित् having known everything needed to attain ME सर्वभावेन मां भजति worships ME in every way prescribed such as devotion etc. य़ः एवम् - उक्तेन प्रकारेण पुरुषोत्तमं माम् असंमूढो जानाति - क्षराक्षरपुरुषाभ्याम् अव्य यस्वभावतया अव्य यस्वभावतया व्यापनभरणैश्वर्यादियोगेन च विसजातीयं जानाति, स सर्ववित् - मत्प्राप्त्युपायतया यद् वेदित वेदितव्यं तत् सर्वं वेद । भजति मां सर्वभावेन - ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते । सर्वैः मद्विषयैः वेदनैः मम या प्रीतिः या च मम सर्वैः मद्विषयैः भजनैः उभयविधा सा प्रीतिः अनेन वेदनेन मम जायते ।  
-www.sadgopan.org
-
+भारत Hey Arjuna, यः One who असंमूढः being without any delusion एवं पुरुषोत्तमं मां जानाति knows ME who is Purushottama as told earlier सः he सर्ववित् having known everything needed to attain ME सर्वभावेन मां भजति worships ME in every way prescribed such as devotion etc. य़ः एवम् - उक्तेन प्रकारेण पुरुषोत्तमं माम् असंमूढो जानाति - क्षराक्षरपुरुषाभ्याम् अव्य यस्वभावतया अव्य यस्वभावतया व्यापनभरणैश्वर्यादियोगेन च विसजातीयं जानाति, स सर्ववित् - मत्प्राप्त्युपायतया यद् वेदित वेदितव्यं तत् सर्वं वेद । भजति मां सर्वभावेन - ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते । सर्वैः मद्विषयैः वेदनैः मम या प्रीतिः या च मम सर्वैः मद्विषयैः भजनैः उभयविधा सा प्रीतिः अनेन वेदनेन मम जायते ।
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -246,8 +244,7 @@ This is like the फलश्रुति for knowing Bhagavan’s purushottamat
 
 Bhagavan teaching HIS Purushottamatva as told, is for one to meditate upon HIM in this way. Hence Bhagavan praises such knowledge as capable of bestowing everything.
 
-Shloka says जानाति पुरुषोत्तमम् – if this is taken to mean पुरषोत्तमत्वेन जानाति, then the word असंमूढः will be futile. Hence bhashya explains as पुरुषोत्तमम् माम् असंमूढो जानाति as the anvaya meaning without any भ्रम if one knows my purushottamatva as that is what is told here. एवमुक्तेन प्रकारेण – Means knowing AS HE IS, different and distinct – अन्यत्व from kshara and aksharapurushas due to the distinguishing characteristics told. www.sadgopan.org
-
+Shloka says जानाति पुरुषोत्तमम् – if this is taken to mean पुरषोत्तमत्वेन जानाति, then the word असंमूढः will be futile. Hence bhashya explains as पुरुषोत्तमम् माम् असंमूढो जानाति as the anvaya meaning without any भ्रम if one knows my purushottamatva as that is what is told here. एवमुक्तेन प्रकारेण – Means knowing AS HE IS, different and distinct – अन्यत्व from kshara and aksharapurushas due to the distinguishing characteristics told.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

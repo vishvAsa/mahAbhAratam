@@ -39,10 +39,7 @@ The steps are as noted by Swamy Deshika, हर्षोद्वेगनिव
 
 In whichever body and whichever state one is, in that body and state, whatever is exper In whichever body and whichever state one is, in that body and state, whatever is experienced ienced as favourable or unfavourable due to the age old reminiscent impressions, during such times one should not be overjoyed or be agitated. How is it possible not to be under the sway of joy or being agitated? स्थिरबुद्धिः - means स्थिरे आत्मनि बुद्धिः यस्य सः - one whose mind is established in the Self who is steadfast or stable. असंमूढः - संमोह means misconception or delusisisision of the nature on of the nature of perceiving the Self who is stable as identical or one with the body which is not stable. How is even that possible?
 
-ible?
-
 ible? ब्रह्मवित्ब्र ह्मवित् ब्रह्मणिब्र ह्मणि स्थितः - having acquired the knowledge of the nature of the Self through the teachings of a preceptor, being firmly established in the continuous contemplation of such nature of the Self.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -209,14 +206,11 @@ Because the things by themselves are not प्रिय or अप्रिय b
 
 असंमूढः - अस्थिरेण शरीरेण स्थिरम् आत्मानम् एकीकृत्य मोहः संमोहः, तद्रहितः – The उपसर्ग सम् here is in the sense of unity or एकीभाव. Having the misconception that the Self who is immutable is the same as the body which is ever changing. Not having such misconception is असंमूढः. तत् च कथम्? ब्रह्मविद् ब्रह्मणि स्थितः - उपदेशेन ब्रह्मवित् सन् तस्मिन् ब्रह्मणि अभ्यासयुक्तः – How are these possible is answered here. The meaning of ब्रह्मवित् is explained as acquiring knowledge through
 
-the instruction of a preceptor and ब्रह्मणि स्थिति is through अभ्यास and not mere वाक्यार्थज्ञान. So what is ordained (विधि) here is the विशिष्टज्ञान which is of the nature of continuous contemplation – अभ्यासरूप of the knowledge acquired through a preceptor. ब्रह्म is also referring to Individual
-
-Self.
+the instruction of a preceptor and ब्रह्मणि स्थिति is through अभ्यास and not mere वाक्यार्थज्ञान. So what is ordained (विधि) here is the विशिष्टज्ञान which is of the nature of continuous contemplation – अभ्यासरूप of the knowledge acquired through a preceptor. ब्रह्म is also referring to Individual Self.
 
 So what was told ealier विद्याविनयसंपन्ने etc – the knowledge, humility and such qualities or size and form of the body or conduct or occupation and so on are all either related to the प्रकृति (matter) or धर्मभूतज्ञान and not स्वरूपज्ञान. The substantive consciousness of the Self remains same all the time and the svarupa of all selves is equal in the sense that it is ज्ञानाकार and does not undergo any change and so all are equal in their essential nature.
 
 एतद् उक्तं भवति - तत्त्वविदाम् उपदेशेन आत्मयाथात्म्यविद् भूत्वा तत्र एव यतमानो देहात्माभिमानं परित्यज्य स्थिररूपात्मावलोकन-प्रियानुभवे व्यवस्थितः अस्थिरे प्राकृते प्रियाप्रिये प्राप्य हर्षोद्वेगौ न कुर्याद् इति – What was explained so far is summarized in a महावाक्य giving the link of cause-effect among the aspects told. First one acquires the knowledge of the reality of Self through instruction of a preceptor, then keeps contemplating on it and gets rid of the idea of body as the Self and then gets established in the joyous experience of the vision of the Self – such a person should not get joy or grief on account of any pleasant or unpleasant experience related to material things (प्राकृत). The word तत्त्वविदाम् – shows one should acquire the right knowledge about the realities and not get mislead by views which are opposed or outside of those of the Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

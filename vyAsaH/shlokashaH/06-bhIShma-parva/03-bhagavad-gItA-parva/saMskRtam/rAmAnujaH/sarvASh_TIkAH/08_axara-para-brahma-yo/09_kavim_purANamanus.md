@@ -39,7 +39,7 @@ title = "09 कविम् पुराणमनुशासितार"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.9 8.9 8.9, 8.10, 8.10
+Sloka 8.9, 8.10
 
 प्रयाणकाले At the time of death भक्त्यायुक्तः being full of devotion योगबलेन चैव also being endowed with the power of Yoga भ्रुवोर्मध्ये प्राणमावेश्य fixing the prana firmly between the eyebrows अचलेन मनसा with steady unwavering mind, कवि sarvajna or omniscient पुराणम् puraatana - very old अनुशासितारम् one who controls everything अणोरणीयांसं who is more subtle than the Jivatman who is atomic सर्वस्य धातारम् onw who is the creator of everything अचिन्त्यरूपम् having a form which is beyond thought आदित्यवर्णं who is of the colour of Aditya तमसः परस्तात् that Purusha who is present beyond Tamas यः अनुस्मरेत् one who contemplates on repeatedly such Purusha सः तं दिव्यं परं पुरुषम् उपैति he attains that divine Parama Purusha means he attains a state similar to HIM. कवि – सर्वज्ञं, पुराणं – पुरातनम्, अनुशासितारं - विश्वस्य प्रशासितारम्, अणोः अणीयांसं - जीवाद् अपि सूक्ष्मतरं, सर्वस्य धातारं - सर्वस्य स्रष्टारम्, अचिन्त्यरूपं सकलेतरविसजातीयस्वरूपम्, आदित्यवर्णं तमसः परस्तात् – अप्राकृत-स्वासाधारण-दिव्य रूपम् दिव्य रूपम्, तम् एवंभूतम् अहरहः अभ्यस्यमान-भक्तियुक्त-योगबलेन आरूढसंस्कारतया अचलेन मनसा प्रयाणकाले भ्रुवोः मध्ये प्राणम् आवेश्य – संस्थाप्य; तत्र भ्रूमध्ये दिव्यं पुरुषं यः अनुस्मरेत्; स तम् एव उपैति - तद्भावं याति, तत्समानैश्वर्यो भवति इत्यर्थः ।
 
@@ -48,7 +48,6 @@ Sloka 8.9 8.9 8.9, 8.10, 8.10
 अनुशासितारम् means one who controls the entire world, अणोः अणीयंसम् means one who is more subtle than Jivatma, सर्वस्य धातारम् – one who ic the creator of everything, अचिन्त्यरूपम् means one who has a different and distinct nature compared to everything other him, आदित्यवर्णं तमसः परस्तात्
 
 – one who has divine brilliant form unique to HIMSELF,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

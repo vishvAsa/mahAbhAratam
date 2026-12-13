@@ -384,8 +384,6 @@ and who 'worships Me,' i.e., serves Me with devotion and meditates on Me - Me wh
 
 अस्पृष्टाशेषदोषानवधिकातिशय-ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय-कल्याणगुणगणनिधि – ME who is an abode to countless groups of auspicious qualities such as ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति, तेजस् etc.
 
-etc.
-
 and untouched by any defect, ct, ct, स् वाभिमतानुरूपस्वाभिमतानुरूप-अचिन्त्य-दिव्याद्भुत-नित्यनिरवद्य-निरतिशयौᲰवल्य निरतिशयौᲰवल्य निरतिशयौᲰवल्य-सौन्दर्य सौगन्ध्य सौकुमार्य लावण्य यौवनाद्यनन्तगुण-निधिदिव्य रूपं निधिदिव्य रूपं – Having a divine auspicious form (
 
 Having a divine auspicious form (
@@ -399,7 +397,6 @@ Having a divine auspicious form (दिव्य मङ्गलविग्र�
 Brahman are shown in Krishna who is at the moment charioteer to Arjuna. Mention of
 
 Paramatman’s कारणत्व shows HE is the Lord of लीलाविभूति also. By this the common words such as सत्, ब्रह्म, आत्मा etc which are found in the shruti end up ultimately in the specific word नारायण establishing the जगत्कारणत्व and also told as the object of meditation in the sutras and shruti vakyas such as यतो वा इमानि भूतानि and others are all culminating in Krishna, the Paramatman. अस्पृष्टाशेषदोषानवधिकातिशय-ज्ञानबलैश्वर्यवीर्यशक्तितेजःप्रभृत्यसंख्येय-कल्याणगुणगणनिधि, - Lord’s उभयलिङ्गत्व as established in the शोधक वाक्यs of shruti is known from this. स् वाभिमतानुरूप-अचिन्त्य-दिव्याद्भुत-नित्यनिरवद्य-निरतिशयौᲰवल्य-सौन्दर्य सौगन्ध्य सौकुमार्य लावण्य यौवनाद्यनन्तगुण-निधिदिव्य रूपं – That the Paramatman has a divine auspicious form दिव्य मङ्गलविग्रह is shown by this. By this it is also to be understood that HE has divine weapons, divine ornaments, consorts, retinue, place and so on and by these the Lordship of नित्यविभूति is established. वाङ्मनसापरिच्छेद्य स्वरूप-स्वभावम्, - This shows the परत्व of Paramatman who is the overlord of both the विभूतिs and has उभयलिङ्गत्व. Here स्वरूप indicates ईश्वरत्व and others or आनन्दत्व. स्वभाव is निरूपित स्वरूप or some say सौलभ्य is स्वभाव. अपार कारुण्य सौशील्य वात्सल्यौदार्य महोदधिम् – These attributes are essential for अवतार and सौलभ्य. It is to be understood that he is an ocean of each one of there, that is HE is कारुण्यमहोदधि, सौशील्यमहोदधि, वात्सल्यमहोदधि and औदार्यमहोदधि etc. अनालोचित-विशेषाशेषलोक-शरण्यं – The विशेषs include जाति, गुण, वृत्त etc. that is caste, qualities, conduct and so on. Without seeing any of those he protects those who take refuge in HIM and that is due to the exceptional qualities of कारुण्य and others told above. This can be seen in येऽपि स् युः पापयोनयः.. तेऽपि यान्ति परां गतिम् (गी.9-32), अभयं सर्वभूतेभ्यो (रा.यु.18-35), सर्वलोकशरण्याय (17-25), यदि वा रावणस्स्वयम् (18-36) and so on.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

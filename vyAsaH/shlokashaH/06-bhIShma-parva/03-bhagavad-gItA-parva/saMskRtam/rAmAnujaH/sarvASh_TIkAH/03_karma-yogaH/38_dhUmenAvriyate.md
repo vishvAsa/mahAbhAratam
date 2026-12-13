@@ -76,9 +76,7 @@ As a fire is enveloped by smoke, as a mirror by dust and as an embryo by the mem
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 38 So
-
-So काम was told as enemy for Jnanayoga. How is it an enemy, what does it do to be called an enemy is explained with three examples next:
+Sloka 38 So काम was told as enemy for Jnanayoga. How is it an enemy, what does it do to be called an enemy is explained with three examples next:
 
 यथा Just as वन्हिः धूमेन आव्रियते fire gets covered by smoke यथा च and just as आदर्शः मलेन यथा mirror gets covered by dirt गर्भः उल्बेन आवृतः just as embryo is covered by membrane sack तथा तेन इदम् आवृतम् in the same way this entire group of sentients is enveloped by desire. यथा धूमेन वह्निः आव्रियते, यथा च आदर्शो मलेन, यथा च उल्बेन आवृतो गर्भः तथा तेन कामेन इदं जन्तुजातम् आवृतम् ।
 
@@ -87,7 +85,6 @@ Just as fire is enveloped by smoke, just as mirror is blocked by dirt, and just 
 यथा धूमेन वह्निः आव्रियते, यथा च आदर्शो मलेन, यथा च उल्बेन आवृतो गर्भः तथा तेन कामेन इदं जन्तुजातम् आवृतम् ।
 
 How desire is the enemy is explained here. In the previous sloka it was told that hatred is another state of desire only. Here also the word तेन is interpreted as तेन कामेन only inline with what is told in the next slokas as कामरूपेण, कामरूपम् etc. इदम् आवृतम् – Though the word इदम् is generic, Bhashya is इदं जन्तुजातम् as there is no possibility of addressing non-sentients here and according to prakarana, all the beings are addressed. It is according to Vishnu Purana pramana – यथा क्षेत्रज्ञशक्तिस्सा वेष्टिता पुरुषर्षभ (वि.पु.6-7-62) and so the आवरण is told for all क्षेत्रज्ञs. This covering by desire is natual due to its association with अनादिवासना – impressions which are beginningless. So the example of fire is given. The second example of mirror is given to show that even if it is eliminated, it keeps appearing again according to circumstances. The third example of embryo is given to show that it is impossible to get rid of by ones’ own willing.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

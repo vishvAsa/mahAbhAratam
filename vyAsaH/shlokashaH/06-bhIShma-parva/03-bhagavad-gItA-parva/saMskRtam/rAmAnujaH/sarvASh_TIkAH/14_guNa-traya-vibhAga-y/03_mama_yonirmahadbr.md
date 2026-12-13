@@ -247,9 +247,7 @@ From that conjunction between the two Prakrtis, brought about by My will is brou
 
 श्रुतौ अपि क्वचित् प्रकृतिः अपि ब्रह्मब्र ह्म इति निर्दिश्यते – Even in the shruti in some places Prakruti is addressed as Brahma.
 
-'यः सर्वज्ञः सर्ववित्, यस्य ज्ञानमयं तपः । तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते' (मु. उ. 1-1-9) इति । - As
-
-As ‘One who is omniscient and knower of all modes of all substances, w, w, whose sankalpa or willing is of the hose sankalpa or willing is of the form of knowledge, from such Paramatman, this achit or the non-sentient united with the sentient and called by the word anna, and name and forms through that are created’.
+'यः सर्वज्ञः सर्ववित्, यस्य ज्ञानमयं तपः । तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते' (मु. उ. 1-1-9) इति । - As ‘One who is omniscient and knower of all modes of all substances, w, w, whose sankalpa or willing is of the hose sankalpa or willing is of the form of knowledge, from such Paramatman, this achit or the non-sentient united with the sentient and called by the word anna, and name and forms through that are created’.
 
 'इतस्त्वन्यां प्रकृति विद्धि मे पराम् । जीवभूताम्' (7 ' (7-5) – ’Know the Jivatman as the prakruti which is superior to this lower prakruti’
 
@@ -261,11 +259,7 @@ As ‘One who is omniscient and knower of all modes of all substances, w, w, who
 
 अचेतनप्रकृत्या भोगक्षेत्रभूतया भोक्तृवर्गपुञ्जभूतां चेतनप्रकृति संयोजयामि इत्यर्थः – That means with the inert prakruti which is the place of experience, I will associate the sentient prakruti which is made of the collectivity of the experiencers.
 
-ततः तस्मात् प्रकृतिद्वयसंयोगात् मत्संकल्पकृतात् सर्वभूतानां ब्रह्मादिस्तम्बपर्यन्तानांब्र ह्मादिस्तम्बपर्यन्तानां सम्भवो भवति – So from that union of the two prakrutis which is formed by my WIL,L
-
-WIL,L
-
-WIL,L the creation of all beings starting with
+ततः तस्मात् प्रकृतिद्वयसंयोगात् मत्संकल्पकृतात् सर्वभूतानां ब्रह्मादिस्तम्बपर्यन्तानांब्र ह्मादिस्तम्बपर्यन्तानां सम्भवो भवति – So from that union of the two prakrutis which is formed by my WIL,L the creation of all beings starting with
 
 चतुर्मुखब्रह्म upto a grass blade happens.
 
@@ -274,7 +268,6 @@ WIL,L the creation of all beings starting with
 Bhagavat sankalpa.
 
 Meaning of word सर्व in सर्वभूतानाम् is explained as ब्रह्मादिस्तम्बपर्यन्तानां according to pramanas - आब्रह्मस्तम्बपर्यन्ता जगदन्तव्य वस्थिताः । प्राणिनः कर्मजनितसंसारवशवर्तिनः (वि.ध. 104-23), ब्रह्माद्याः सकला देवा मनुष्याः पशवस्तथा । विष्णुमायामहावर्तमोहान्धतमसावृताः (वि.पु. 5-30-17) – which say that even brahma, rudra and others are subjected to this cycle of samsara. Not only devas, even the creation that happens through Chaturmukha Brahma are created by Paramatman only who is antaryami in brahma. That is told as अबुद्धिपूर्वकस्सर्गः प्रादुर्भूतस्तमोमयः (वि. 1-5-4). So not only Hiranyagarbha but all those created by Hiranyagarbha till a blade of grass – for all Paramatman is the creator is clear.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

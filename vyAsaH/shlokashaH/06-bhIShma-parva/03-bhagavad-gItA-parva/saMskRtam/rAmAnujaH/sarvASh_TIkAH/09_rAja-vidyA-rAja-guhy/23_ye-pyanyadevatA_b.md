@@ -110,14 +110,11 @@ they also as per what was told earlier worship ME only in reality. Because every
 
 अपि तु अविधिपूर्वकं यजन्ते – But they worship ME not according to what is ordained in the Vedas. E not according to what is ordained in the Vedas.
 
-Here
-
 Here विधिपूर्वक means with the knowledge taught in Vedas that everything is my body and I am the antaryami and all words in reality have their connotation in ME only and so on. And
 
 अविधिपूर्वकम् means without such knowledge.
 
 ut such knowledge.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -192,13 +189,9 @@ For all Vedanta texts lay down that the Supreme Person alone is to be worshipped
 
 वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधत् आत्मभूतस्य परमपुरुषस्य एव साक्षात् आराध्यत्वं विदधाति – The entire group of Vedanta Vakyas while establishing the aspect of Indra and other Gods, who are existing as the sharira (body) of Paramapurusha, being objects of worship in Karmas actually establish that Paramapurusha who is the inner stablish that Paramapurusha who is the inner-self of all is the one worshipped directly. When one performs those karmas with such knowledge that Bhagavan is the Atman and all karmas are for worshipping HIM only, it becomes विधिपूर्वक and when karmas are not done with such knowledge they becomes t done with such knowledge they becomes अविधिपूर्वक – अज्ञानपूर्वक without
 
-भगवदात्मकज्ञान. चतुर्होतारः – अग्निहोत्र-दर्शपूर्णमासादीनि कर्माणि, यत्र - परमात्मनि आत्मतया अवस्थिते सति एव तच्छरीरभीतैः इन्द्रादिदेवैः, संपदं गच्छन्ति, इन्द्रादिदेवतानाम् आराधनानि एतानि कर्माणि इति इमां संपदं गच्छन्ति इत्यर्थः – The
+भगवदात्मकज्ञान. चतुर्होतारः – अग्निहोत्र-दर्शपूर्णमासादीनि कर्माणि, यत्र - परमात्मनि आत्मतया अवस्थिते सति एव तच्छरीरभीतैः इन्द्रादिदेवैः, संपदं गच्छन्ति, इन्द्रादिदेवतानाम् आराधनानि एतानि कर्माणि इति इमां संपदं गच्छन्ति इत्यर्थः – The meaning of the Aranyaka Veda Vakya is explained here – चतुर्होतारः means karmas such as: means karmas such as
 
-The meaning of the Aranyaka Veda Vakya is explained here – चतुर्होतारः means karmas such as: means karmas such as
-
-अग्निहोत्र, दर्श, पूर्णमास and others. यत्र means only because Paramatman is present as their inner Self,
-
-Self, तच्छरीरभीतैः इन्द्रादिदेवैः - by the respective deities such as Indra and others who are the body of Paramatman संपदं गच्छन्ति – get to become known that these are all the karmas having Indra and other deities as objects of worship. Indra and other detities are wo and other deities as objects of worship. Indra and other detities are worshipped and performers rshipped and performers of such yagas receive the benefits and these are all possible only because Paramatman is present as the inner-self of all these deities who are HIS body – supported and controlled by HIM and HE is the Lord and everything becomes Bhagavan’s worship only. gavan’s worship only.
+अग्निहोत्र, दर्श, पूर्णमास and others. यत्र means only because Paramatman is present as their inner Self, तच्छरीरभीतैः इन्द्रादिदेवैः - by the respective deities such as Indra and others who are the body of Paramatman संपदं गच्छन्ति – get to become known that these are all the karmas having Indra and other deities as objects of worship. Indra and other detities are wo and other deities as objects of worship. Indra and other detities are worshipped and performers rshipped and performers of such yagas receive the benefits and these are all possible only because Paramatman is present as the inner-self of all these deities who are HIS body – supported and controlled by HIM and HE is the Lord and everything becomes Bhagavan’s worship only. gavan’s worship only.
 
 A doubt may arise here – Because paramatman is the inner-self of all deities, worshipping any deity is actually worshipping Paramatman only and this Bhagavan knows very well. So even if the worshipper is not aware of this, because Bhagavan knows this, why not HE bestow the
 
@@ -210,7 +203,6 @@ While performing sacrifices with the knowledge that only those respective deitie
 
 Indra means Paramatman through the root इदि परमैश्वर्ये – one who has paramaishvarya. Agni is अग्रं नयति इति अग्निः and so on. इन्द्रादीनां देवातानां कर्मसु आराध्यतया अन्वयं यथा वेदान्तवाक्यानि 'चतुर्होतारो यत्र संपदं गच्छन्ति देवैः' (तै.आ. 3-11-
 21) इत्यादीनि विदधति; न तत्पूर्वकं यजन्ते । वेदान्तवाक्यजातं हि परमपुरुषशरीरतया अवस्थितानाम् इन्द्रादीनाम् आराध्यत्वं विदधत् आत्मभूतस्य परमपुरुषस्य एव साक्षात् आराध्यत्वं विदधाति । चतुर्होतारः – अग्निहोत्र-दर्शपूर्णमासादीनि कर्माणि, यत्र - परमात्मनि आत्मतया अवस्थिते सति एव तच्छरीरभीतैः इन्द्रादिदेवैः, संपदं गच्छन्ति, इन्द्रादिदेवतानाम् आराधनानि एतानि कर्माणि इति इमां संपदं गच्छन्ति इत्यर्थः – The संपत् or glory or benefit that is obtained through Karmas having Devatas as objects of worship is the excellence of the form of worshipping Bhagavan only.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

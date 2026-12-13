@@ -22,7 +22,7 @@ title = "11 न हि"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.11 18.11
+Sloka 18.11
 
 तद् आह –
 
@@ -31,7 +31,6 @@ Bhagavan explains that further.
 Explaing further what was told as नियतस्य तु संन्यासः कर्मणो नोपपद्यते (18-7), what was established logically earlier, Bhagavan says that three types of saatvika tyaaga are denoted by phalatyaaga in the next sloka. That is indicated in the भाष्यावतारिका as तदाह. न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः ।  
 यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते ॥ 11 ॥  
 देहभृता By the embodied one कर्माणि karmas अशेषतः त्यक्तुं to be give up completely न हि शक्यम् is not possible? तु यः But he who कर्मफलत्यागी renounces the fruits of karmas सः त्यागी इति अभिधीयते he is said to be one who has renounced.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

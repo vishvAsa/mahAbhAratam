@@ -29,8 +29,7 @@ title = "20 परस्तस्मात्तु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.20 8.20 8.20, 21, 21
-
+Sloka 8.20, 21
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

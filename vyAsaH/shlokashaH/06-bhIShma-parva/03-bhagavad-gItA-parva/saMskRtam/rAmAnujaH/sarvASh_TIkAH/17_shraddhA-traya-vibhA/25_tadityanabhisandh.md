@@ -34,14 +34,13 @@ title = "25 तदित्यनभिसन्धाय फलम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.25 25
+Sloka 17.25, 25
 
 अथ एतेषां 'तत्' इतिशब्दान्वयप्रकारम् आह –
 
 In the next sloka, the relation of the word Tat as applicable to all three varnas is going to be told.
 
 The अन्वय or association of Pranava in all vaidika kriyas whether for attaining svarga or apavarga (moksha) was told. Now the usage of words, tat and sat, in moksha saadhana and trivarga saadhanas is going to be told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

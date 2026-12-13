@@ -50,7 +50,7 @@ Of the world consisting of mobile and immobile entities, I alone am the father, 
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.17 9.17
+Sloka 9.17
 
 अस्य जगतः पिता अहं I am the father of this world माता I am the mother, धाता one who supports and nurtures (dhaaraka/poshaka) पितामहः I am the pitamaha वेद्यं पवित्रम् the purifying knowledge which arises from Vedas ओङ्कारः the Omkara ऋक् साम यजुरेव च अहमेव I am only the Vedas consisting of Rig, Saama and Yajus.
 
@@ -69,7 +69,6 @@ Whatever is purifying knowledge to be acquired from ge to be acquired from the V
 There exists always a father or mother in a chain. All of them are I only is the bhaava. Meaning, I am only the antaryami for all.
 
 अत्र धातृशब्दो मातापितृव्य तिरिक्ते उत्पत्तिप्रयोजके चेतनविशेषे वर्तते – Here the word धाता does not mean चतुर्मुख ब्रह्म as in this context it is not told along with रुद्र, इन्द्र etc. The meaning of the धातु is in the sense of धारण, पोषण. Because it is told along with पिता and माता, it means other people who support, nurture etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

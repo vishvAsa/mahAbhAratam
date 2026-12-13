@@ -57,14 +57,11 @@ Any doubt that whether Bhagavan is teaching something different here is set asid
 
 One cannot cross over the three gunas merely by contemplating on the differences between prakruti e differences between prakruti and atma as told in slokas नान्यं गुणेभ्यः कर्तारं यदा द्रष्टाऽनुपश्यति etc.
 
-etc.
-
 तस्य अनादिकालप्रवृत्त-विपरीतवासनाबाध्यत्वसंभवात् – Because there is a possibility of the contrary reminiscent impressions which are continuing from beginningless time would thwart it.
 
 प्रकृत्यात्मविवेकानुसंधानमात्रेण न गुणात्ययः संपत्स्यते – There can be several obstructions – प्रतिबन्धकs due to अनादिकर्मवासना. How can Bhagavan help – HE has all qualities needed to get us rid of the प्रबलप्राचीनकर्मवासना. That is told as सत्यसङ्कल्पम् etc. It is told in the Brahma Sutra पराभिध्यानात्तु तिरोहितं ततोह्यस्य बन्धविपर्ययौ (वे.सू.3-2-4). Just as HIS willing only causes bondage and release from bondage also happens due to HIS WILL or sankalpa.
 
 Even if HE is सत्यसङ्कल्प what if he is उदासीन? Disinterested? That is ruled out by the attribute परमकारुणिकम्. Where is the scope for compassion towards us samsaris who have been transgressing HIS commands all the time? Because HE is आश्रितवात्सल्यजलधि. HE is an ocean of motherly love towards those who take refuge in HIM. Though Bhagavan does निग्रह and अनुग्रह, HIS अनुग्रह is greater and is shown with the attributes कारुण्य and वात्सल्य. अव्य भिचारेण – This is देवतान्तरपरित्यागरूप – indicated in bhashya as ऐकान्त्यविशिष्टेन. भक्तियोगेन च यः सेवते – The word च indicates the accessories to Bhaktiyoga told earlier. Because Paramatman only is worshipped even through the अङ्गs or accessories of Bhaktiyoga.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

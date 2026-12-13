@@ -22,10 +22,7 @@ title = "11 यतन्तो योगिनश्चैनम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-www.sadgopan.org
-
 आत्मन्यवस्थितम् Being present in the body, एनं this self, यतन्तः योगिनः पश्यन्ति the Yogis who put effort through Karmayoga and others perceive. यतन्तोऽपि But even putting effort through karmayoga and others, अकृतात्मानः those who do not have the mind purified by taking refuge in Bhagavan, अचेतसः being devoid of the knowledge of discrimination एनं न पश्यन्ति do not perceive this Atman.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -174,10 +171,9 @@ Thus, it has been said that the self, whether released or not, is a manifestatio
 
 यतन्तो योगिनः - What was told earlier is reminded here. Those told as यतन्तः here are कृतात्मानः.
 
-They take refuge in Bhagavan and then put effort towards realization. www.sadgopan.org
+They take refuge in Bhagavan and then put effort towards realization.
 
 आत्मनि – This word denotes body here. Other meanings would not be proper in this context. असंस्कृतमनसः - Those who have not done sharanagati in Bhagavan are addressed thus. Though they have a mind, it is as if they do not have it as it is of no use for them.
-
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

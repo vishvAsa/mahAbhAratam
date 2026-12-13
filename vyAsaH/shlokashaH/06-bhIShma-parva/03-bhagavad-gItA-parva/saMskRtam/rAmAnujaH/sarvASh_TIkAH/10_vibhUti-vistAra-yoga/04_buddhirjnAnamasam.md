@@ -258,12 +258,9 @@ Forbearance – being undisturbed in mind even when causes of disturbace are pre
 
 Grief is experience which is not agreeable.
 
-सुखम् दुःखम् – The meaning of सुख is अनुकूलत्व or being agreeable and दुःख is प्रतिकूलत्व or being disagreeable. Since the context is about functions of mind, the bhashya indicates it as अनुभव -
-
-experience.
+सुखम् दुःखम् – The meaning of सुख is अनुकूलत्व or being agreeable and दुःख is प्रतिकूलत्व or being disagreeable. Since the context is about functions of mind, the bhashya indicates it as अनुभव - experience.
 
 भवः is commented as अनुकूलानुभवहेतुकं मनसो भवनम् – Since it is juxtaposed with अभाव it means हर्ष here. State of mind caused by experiencing joy.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -309,8 +306,7 @@ experience.
 
 भवः is: is भवनम् – happening or coming into being. The state of mind attained due to agreeable experiences.
 
-experiences. अभाव is the depressed state of mind caused by disagreeable experiences.
-
+अभाव is the depressed state of mind caused by disagreeable experiences.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -440,9 +436,7 @@ Definitions thus: Reason - mind's power to determine; knowledge - ability to ide
 
 The gist is that Bhagavan says HE is only responsible for all these mutually opposed aspects. When HE is responsible for the states of mind which make one act or withdraw, it is understood that for the action or inaction also HE is only responsible. Means everything functions being ruled by HIS WILL.
 
-===== additional notes related to agency of Jivatman etc. ======== Here
-
-Here मत्त एव – everything is controlled by ME. I am the support, controller, ruler o everything is controlled by ME. I am the support, controller, ruler of everything f everything including the mental dispositions etc is told. This is to be understood inline with all other pramanas – सर्वश्रुतिसामञ्जस्य – is the uniqueness of our sidhanta.
+===== additional notes related to agency of Jivatman etc. ======== Here मत्त एव – everything is controlled by ME. I am the support, controller, ruler o everything is controlled by ME. I am the support, controller, ruler of everything f everything including the mental dispositions etc is told. This is to be understood inline with all other pramanas – सर्वश्रुतिसामञ्जस्य – is the uniqueness of our sidhanta.
 
 First it was told that attribute doership to Gunas of prakruti – अहङ्कारविमूढात्मा कर्ताहमिति मन्यते –
 
@@ -461,7 +455,6 @@ We have the freedom and this freedom is also given by Bhagavan out of HIS स्
 There is no contradiction here.
 
 So anywhere this kind of kartrutva etc are discussed, it has to be understood under such framework.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

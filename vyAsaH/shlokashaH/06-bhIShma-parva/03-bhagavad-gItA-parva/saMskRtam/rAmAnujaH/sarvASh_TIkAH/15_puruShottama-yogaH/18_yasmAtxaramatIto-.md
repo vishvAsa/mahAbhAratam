@@ -107,9 +107,8 @@ Inasmuch as I transcend the perishable (i.e., bound) Person of the aforesaid nat
 
 अतः अहं लोके वेदे च पुरुषोत्तमः इति प्रथितः अस्मि – for those reasons I am well known in the smrutis and Vedas as Purushottama.
 
-अक्षरात् – Similarly, the word अक्षर is used in the sense of prakruti and Ishvara also as in अक्षरात् परतः परः, एतस्य वा अक्षरस्य प्रशासने गार्गि etc. To show that in this context it means what was told earlier is made clear in bhashya as अक्षरात् मुक्तात् inline with कूटस्थोऽक्षर उच्यते. उक्तैर्हेतुभिः उत्कृष्टतमः - Mukta is superior to baddha – bound self. Bhagavan is superior to Mukta also due to सर्वान्तरात्मत्व and other reasons told. So the use of superlative उत्कृष्टतमः for उत्तमः. (उत्, उत्तर, उत्तम). लोके वेदे च – Explained as smruti and Vedas. Because the word लोके is used along with the word वेद, it is taken to mean Smruti. Shruti means श्रूयते नित्यमिति श्रुतिः - so it is without the defects that come due to authorship etc. It is being passed on thru oral tradition for ever in guru-shishya parampara. वक्तृदोषप्रसङ्ग अभावात् अशिथिलसंप्रदायाच्च says swamy Deshikan. So it is verbal www.sadgopan.org testimony which is most valid. Manu, vyasa, parashara and others who are most trust-worthy have explained the meanings of Veda vakyas in detail and with more clarity without any contradiction and so their words are pramanas. Gauthama smruti says वेदो धर्ममूलं तद्विदां च स् मृतिशीले. One has to understand Vedas with the help of smrutis only it is said. They are called उपबृह्मणs – meaning they detail the meanings of Vedas. इतिहासपुराणाभ्यां वेदं समुपबृह्मयेत् ।  
+अक्षरात् – Similarly, the word अक्षर is used in the sense of prakruti and Ishvara also as in अक्षरात् परतः परः, एतस्य वा अक्षरस्य प्रशासने गार्गि etc. To show that in this context it means what was told earlier is made clear in bhashya as अक्षरात् मुक्तात् inline with कूटस्थोऽक्षर उच्यते. उक्तैर्हेतुभिः उत्कृष्टतमः - Mukta is superior to baddha – bound self. Bhagavan is superior to Mukta also due to सर्वान्तरात्मत्व and other reasons told. So the use of superlative उत्कृष्टतमः for उत्तमः. (उत्, उत्तर, उत्तम). लोके वेदे च – Explained as smruti and Vedas. Because the word लोके is used along with the word वेद, it is taken to mean Smruti. Shruti means श्रूयते नित्यमिति श्रुतिः - so it is without the defects that come due to authorship etc. It is being passed on thru oral tradition for ever in guru-shishya parampara. वक्तृदोषप्रसङ्ग अभावात् अशिथिलसंप्रदायाच्च says swamy Deshikan. So it is verbal testimony which is most valid. Manu, vyasa, parashara and others who are most trust-worthy have explained the meanings of Veda vakyas in detail and with more clarity without any contradiction and so their words are pramanas. Gauthama smruti says वेदो धर्ममूलं तद्विदां च स् मृतिशीले. One has to understand Vedas with the help of smrutis only it is said. They are called उपबृह्मणs – meaning they detail the meanings of Vedas. इतिहासपुराणाभ्यां वेदं समुपबृह्मयेत् ।  
 बिभेत्यल्पश्रुतात् वेदः मामयं प्रतरिष्यति । it is said. उत्तमः पुरुषः - One who is endowed with unparalleled brilliance attained by Mukta. उपसम्पत्ति means स् पर्श of paramatman. He is said to be uttama purusha in shruti as स उत्तमः पुरुषः. That is explained in upabruhmana as उत्तमः पुरुषस्त्वन्यः and hence Bhashyakarar refers the shruti vakya परंज्योतिरुपसम्पद्य.. The two words उत्तमः, पुरुषः are separated in usage and similar usage in shruti is picked as स उत्तमः पुरुषः. What is told as प्रथितः पुरुषोत्तमः is justified with the smruti pramana which explains it as, अंशावतारं पुरुषोत्तमस्य. Here the two words are combined into पुरुषोत्तमः. Other usages are also well known न च तेन विना निद्रां लभते पुरुषोत्तमः (रा.बा. 18-29), कः पुण्डरीकनयनः पुरुषोत्तमः कः (स्तोत्ररत्नम्. 12).
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -162,10 +161,7 @@ The Smrti is called Loka by reason of its leading to the meaning of the Vedas. T
 
 वेदार्थावलोकनात् लोक इति स्मृतिः इह उच्यते – Because smruti examines and explains the meanings told in the Vedas, the word loka here means smruti.
 
-www.sadgopan.org
-
 श्रुतौ स्मृतौ च इत्यर्थः – So the meaning of लोक and वेद is smruti and Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

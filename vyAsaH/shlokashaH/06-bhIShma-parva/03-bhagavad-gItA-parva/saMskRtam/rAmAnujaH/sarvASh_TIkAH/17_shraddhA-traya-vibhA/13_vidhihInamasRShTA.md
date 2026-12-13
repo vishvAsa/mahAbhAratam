@@ -50,7 +50,7 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.13 17.13
+Sloka 17.13
 
 विधिहीनम् Not having permission of learned Brahmins असृष्टान्नं performed with substances not permitted by Shastra मन्त्रहीनम् with mantras not ordained for yajnas अदक्षिणं bereft of proper dakshinaa or gifts श्रद्धाविरहितं यज्ञं तामसं परिचक्षते such Yajna performed without shraddhaa is said to be taamasa.
 
@@ -63,7 +63,6 @@ Sloka 17.13 17.13
 – Performed with dravyas or substances which are not enjoined by shastra.
 
 विधिहीनम् – This does not mean अयथाशास्त्रत्व because that is told by मन्त्रहीनमदक्षिणम् etc. So this means lack of something else which is necessary for Yajna – and that is explained as - ब्राह्मणोक्तिहिनं, सदाचारयुक्तैः विधिविद्भिः ब्राह्मणैः यजस्व इति उक्तिहीनम् – that means what is ordained in shastra only is to be performed with the permission of learned Brahmins. For any shastriya karma, before starting we seek permission from sadas – नमः सदसे नमः सदसस्पतये etc There should be some learned Brahmins forming the sadas for any karma. It is said सदस्यं सप्तदशं समामनन्ति. We request them in order to perform this karma मम योग्यतासिद्धिमनुग्रहाण – they say तथास्तु, योग्यतासिद्धिरस्तु – with such explicit permission we should start the yajna. If such permission is absent, such yajna becomes taamasa.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

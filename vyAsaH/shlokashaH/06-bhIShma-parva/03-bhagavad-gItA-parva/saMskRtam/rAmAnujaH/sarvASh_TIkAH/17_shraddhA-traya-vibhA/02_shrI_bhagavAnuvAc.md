@@ -35,12 +35,11 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.2 17.2
+Sloka 17.2
 
 एवं पृष्टो भगवान् अशास्त्रविहितश्रद्धायाः तत्पूर्वकस्य च यागादेः निष्फलत्वं हृदि निधाय शास्त्रीयस्य एव यागादेः गुणतः त्रै विध्यंत्रै विध्यं प्रतिपादयितुं शास्त्रीयश्रद्धायाः त्रैविध्यंत्रै विध्यं तावद् आह -
 
 Thus asked by Arjuna, keeping in mind that there is no use in having shraddhaa in something opposed to what is ordained in shastra and such yaaga and others performed with shraddha, ha, Bhagavan starts to teach that shaastreeya yaga and other karmas are of three types according to the Gunas and for that starts to explain that there are three types of shastreeya shraddha. Though Arjuna did not ask about how many types of shraddhaa are there, Krishna started to teach about them and what is the purpose of that is told in this avataarikaa. The meaning is that Arjuna’s question is contradicting what was taught earlier.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

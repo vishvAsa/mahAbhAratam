@@ -21,10 +21,9 @@ title = "10 न द्वेष्ट्यकुशलम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.10 18.10
+Sloka 18.10
 
 त्यागी One who has all three types of tyaagas सत्त्वसमाविष्टः and is endowed with satva guna, मेधावी and has knowledge of reality, छिन्नसंशयः has got all his doubts cut off, अकुशलं कर्म न द्वेष्टि such a one does not hate karma which gives unwanted fruits. कुशले न अनुषज्जते and does not get attached to karma which gives fruits such as svarga and others.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -253,12 +252,9 @@ Here 'sinful acts having undesirable fruits' are only such acts as are inadverte
 
 अनिष्टफलं पापं कर्म अत्र प्रामादिकम् अभिप्रेतम्, - By papa karma or sinful acts which give undesirable fruits, those that are performed inadvertently (praamaadika) are meant here.
 
-'नाविरतो दुश्च रितान्नाशान्तोश्च रितान्नाशान्तो नासमाहितः । नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥' (कठ. उ. 1
-
-1 1-2-24) इति– It is said in shruti that ‘who has not ceased from bad deeds, is not calm, is not composed (means is not able to focus his mind on Bhagavan), does not have equ equanimity of mind cannot attain HIM by superior knowledge’.
+'नाविरतो दुश्च रितान्नाशान्तोश्च रितान्नाशान्तो नासमाहितः । नाशान्तमानसो वापि प्रज्ञानेनैनमाप्नुयात् ॥' (कठ. उ. 1 1-2-24) इति– It is said in shruti that ‘who has not ceased from bad deeds, is not calm, is not composed (means is not able to focus his mind on Bhagavan), does not have equ equanimity of mind cannot attain HIM by superior knowledge’.
 
 दु रिताविरतेः दुश्च रिताविरतेः ज्ञानोत्पत्तिविरोधित्वश्रवणात् – that not being away from bad conduct is opposed to producing right knowledge.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

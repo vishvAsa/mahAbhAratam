@@ -37,11 +37,10 @@ title = "28 अयुक्तः प्राकृतः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.28 18.28
+Sloka 18.28
 
 अयुक्तः Not eligible for performing shaastreeya karmas प्राकृतः who is asamskruta – uninstructed स् तब्धः not motivated or rigid शठः causes harm secretly, interested in abhicaara karmas नैकृतिकः is deceitful अलसः is lazy विषादी gets very depressed दीर्घसूत्री च plots for a long time to cause misery to others कर्ता तामसः उच्यते such an agent is said to be taamasa. अयुक्तः - शास्त्रीयकर्मायोग्यः विकर्मस्थः, प्राकृतः - अनधिगतविद्यः, स्तब्धः - अनारम्भशीलः, शठः - अभिचारादिकर्मरुचिः, नैकृतिकः - वञ्चनपरः, अलसः - आरब्धेषु अपि कर्मसु मन्दप्रवृत्तिः, विषादी - अतिमात्रावसादशीलः, दीर्घसूत्री - अभिचारादिकर्म कुर्वन् परेषु दीर्घकालवर्त्यनर्थ-पर्यालोचनशीलः, एवंभूतो यः कर्ता स तामसः ।  
 अयुक्तः - शास्त्रीयकर्मायोग्यः वि विकर्मस्थः, - ayuktah means one who is not eligible to perform shaastreeya karmas and is engaged in karmas opposed to that,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

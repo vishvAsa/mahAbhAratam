@@ -50,7 +50,7 @@ title = "07 आहारस्त्वपि सर्वस्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.7 17.7
+Sloka 17.7
 
 भाष्यावतारिका - अथ प्रकृतम् एव शास्त्रीयेषु यज्ञादिषु गुणतो विशेषं प्रपञ्चयति । तत्र आहारमूलत्वात् सत्त्वादिवृद्धेः, आहारत्रैविध्यं प्रथमम् उच्यते । 'अन्नमयं हि सोम्य मनः' (छा. उ. 6-5-4) 'आहारशुद्धौ सत्त्वशुद्धिः' (छा. उ. 7-26
 
@@ -59,7 +59,6 @@ Sloka 17.7 17.7
 Now Bhagavan starts to explain in detail the differences based on satva and other gunas in va and other gunas in respect of what is being taught in this section, namely sacrifices and others as ordained in shastra. In that first the three varieties in aahaara are going to be told as aahaara is the cause of increase in satva and other gunas. This is also told in shruti as ‘Hey somya, mind gets modified based on food taken’ and ‘when the food is pure, mind will be pure’ in chandogya upanishat.
 
 Arjuna actually asked Krishna to tell about the differences of the form of satva and others in what is अशास्त्रीय – karmas done in a way opposed to what is ordained in shastra. In answer to that, Bhagavan started to tell the differences of the form of satva etc in what is shaastreeyaa only. Now Bhagavan starts to teach the three types of food, daana, tapas etc just as Yaaga and others are of three kinds. So what is taught from now on is the three divisions of satva etc in aahaara, yajna, daana and tapas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

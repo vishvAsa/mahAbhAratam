@@ -21,11 +21,10 @@ title = "03 त्याज्यन् दोषवदित्येके"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.3 18.3
+Sloka 18.3
 
 एके Some मनीषिणः knowledgeable ones दोषवत् because of being defective कर्म त्याज्यम् इति प्राहुः said that all karmas such as Yajna and others should be given up. अपरे च While others said यज्ञदानतपःकर्म karmas such as Yajna, Daana and Tapas न त्याज्यम् इति should not be renounced. एके - मनीषिणः कापिला वैदिकाः च तन्मतानुसारिणो रागादिदोषवत् बन्धकत्वात् सर्वं यज्ञादिकं कर्म मुमुक्षुणा त्याज्यम् इति आहुः । अपरे पण्डिता यज्ञादिकं कर्म न त्याज्यम् इति प्राहुः ।  
 एके - मनीषिणः कापिला वैदिकाः च तन्मतानुसारिणो – Some means the followers of kapila rushi and the vaidikas who follow the mata of kapila which is sankhya mata,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

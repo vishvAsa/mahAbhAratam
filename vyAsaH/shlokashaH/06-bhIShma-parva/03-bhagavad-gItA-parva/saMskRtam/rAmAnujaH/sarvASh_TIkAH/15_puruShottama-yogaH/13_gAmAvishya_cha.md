@@ -64,11 +64,7 @@ Entering the earth I uphold all beings by My strength, namely, by My irresistibl
 
 <details><summary>नरसिंहः (En)</summary>
 
-भाष्यावतारिका पृथिव्याःाः च भूतधारिण्या धारकत्वशक्तिः मदीया इत्याह –
-
-The
-
-The धारकत्वशक्ति or power of Earth to support all beings is also due to ME only is told by Bhagavan.
+भाष्यावतारिका पृथिव्याःाः च भूतधारिण्या धारकत्वशक्तिः मदीया इत्याह – The धारकत्वशक्ति or power of Earth to support all beings is also due to ME only is told by Bhagavan.
 
 Now Bhagavan says that all other objects and the special powers that they have to create various effects are all due to HIM only.
 
@@ -79,14 +75,11 @@ Now Bhagavan says that all other objects and the special powers that they have t
 
 सर्वाणि भूतानि – Means the entirety of movable and immovable beings. अहं धारयामि – The power of Pruthivi or earth to support everything is given by ME Bhagavan says. HE says I am the support of everything through Pruthivi. I am the support in two ways – स् वरूपतः, सङ्कल्पतः - I physically support their activities etc and through my willing I make some eternal, some impermanent and so on.
 
-www.sadgopan.org
-
 ओजसा – The meaning of Ojasa is through my unique power to support – असाधारण धारकशक्ति.
 
 Without HIM, the power of pruthivi to support will not exist.
 
 Shruti says, येन द्यौरुग्रा पृथिवी च दृढे (तै. सं. 4-1-8-5), स दाधार पृथिवीं द्यामुतेमां कस्मै देवाय हविषा विधेम (4- 2-8-2), येनेमे विधृते उभे, विष्णुना विधृते भूमी (तै. आ. 1-8-2), एतस्य वा अक्षरस्य प्रशासने गार्गि द्यावापृथिव्यौ विधृते तिष्ठतः (बृ. 5-8-9)- thus extolling the power of Bhagavan to support and bear everything. सोमो भूत्वा – This means having Soma as MY body – सोमशरीरकः सन्. रसात्मकः - The form of Soma is qualified by being रसात्मक. The meaning is रसैः पुष्णामि – I nourish them with nectarine essence. And having Moon as my body, I am only responsible for the growth of plants, trees etc is the bhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -46,14 +46,9 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 
 सूर्यः The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांकः न Neither can the Moon पावकः न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory, means it is the Jivatman or Individual Self who is my inseparable attribute.
 
-www.sadgopan.org
-
 तद् आत्मज्योतिः न सूर्यो भासयते, न शशाङ्को न पावकः च – Sun does not illumine that Light of the Self.
 
 तद् आत्मज्योतिः – To illumine the Self there is no need for any other light is indicated by interpreting the word तत् as अत्मज्योतिः. And this sloka is clearly about जीवात्मन् only because in previous sloka पदमव्य यं तत् was told as परिशुद्धात्मस्वरूप and the next sloka says ममैवांशो जीवलोके जीवभूतः also is about Jivatman only. So the Jivatma svarupa which is well established in shruti as स्वयंज्योति is only meant here also.
-
-www.sadgopan.org
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -275,10 +270,9 @@ That supreme light, reaching which they do not return any more is the self, whic
 
 यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः,- Here गत्वा means प्राप्य. धाम means the Atmajyoti. That is why anvaya for अद्धाम परमं मम is तत् परमं धाम मम. मम - मदीयं मद्विभूतिभूतो ममांश इत्यर्थः – Meaning of मम is explained clearly – मद्विभूतिभूतः - and the विभूति or wealth or glory is not like a house for a owner but it is being तदपृथक्सिद्धविशेषणांशत्वेन as explained by Swamy Deshikan in tatparyachandrika. Jivatman is told as अंश or part of Paramatman in sutra – अंशो नानाव्य पदेशात् अन्यथा चापि दाशकितवादित्वमधियत एके – There are two parts in an object – विशेष्यांश and विशेषणांश. Visheshya is the substratum and visheshana is the attribute. In that way Jivatma is विशेषणांश of Bhagavan. And that is again being an inseparable attribute. This is a very important aspect in our sidhanta.
 
-The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभावः. Otherwise questions such as who is अंश and who is www.sadgopan.org
+The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभावः. Otherwise questions such as who is अंश and who is
 
 अंशि will arise – he himself cannot be his own part and it cannot be भेदाभेद etc as all shruti pramanas are against it. So as per the pramanas, पदोऽस्य विश्वा भूतानि (पु.सू.), तस्यावयवभूतैस्तु व्याप्तं सर्वमिदं जगत् (श्वे, 4-10), यथाऽग्नेः क्षुद्रा वुष्पुलिङ्गा (tiny sparks) व्यु च्चरन्ति (fly) एवमेव अस्मादात्मनः सर्व एवात्मानो व्यु च्चरन्ति (बृ. 4-1-20) – from all such innumerable pramans what is known is that it is विशेषणांश of a विशिष्टवस्तु. That is established in sutra प्रकाशादिवत्तु नैवं परः (वे.सू. 2-3-45) where it is established that प्रकाशादिवत् जीवः परमात्मनः अंशः. Just as the brightness of the form of rays of the sun is an अंश of the Sun. And the class such as cowness of a cow is also an attribute and अंश. And for a human, body is अंश. All these are established clearly and in detail in sribhashya and other works according to shruti, smruti and sutra pramanas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

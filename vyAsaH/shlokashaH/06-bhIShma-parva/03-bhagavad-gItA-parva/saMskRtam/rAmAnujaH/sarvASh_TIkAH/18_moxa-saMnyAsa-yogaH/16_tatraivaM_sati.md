@@ -27,10 +27,9 @@ title = "16 तत्रैवं सति"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.16 18.16
+Sloka 18.16
 
 एवं सति Thus Jivatma’s doership being given by Paramatman, तत्र in karma यः one who केवलम् आत्मानं तु कर्तारं पश्यति thinks that only his self is the doer सः दुर्मतिः such a one with the wrong understanding अकृतबुद्धित्वात् because of not having the true understanding न पश्यति does not see the doer as should be seen.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

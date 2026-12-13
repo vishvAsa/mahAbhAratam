@@ -25,8 +25,7 @@ title = "12 दिवि सूर्यसहस्रस्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 11.12 11.12
-
+Sloka 11.12
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

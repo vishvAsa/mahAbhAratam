@@ -25,7 +25,7 @@ That Dhrti by which a person who, desirous of fruits, i.e., through intense atta
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.34 18.34
+Sloka 18.34
 
 तु यया धृत्या But by which dhruti फलाकाङ्क्षी one who is desirous of enjoying the fruits प्रसङ्गेन being greatly attached धर्मकामार्थान् धारयते supports functions that are means to achieving dharma, kaama and artha, सा धृतिः that dhruti अर्जुन राजसी Hey Arjuna, is raajasee dhruti. फलाकाङ्क्षी पुरुषः प्रकृष्टसङ्गेन धर्मकामार्थान् यया धृत्या धारयते, सा राजसी । धर्मकामार्थ-शब्देन तत्साधनभूता मनःप्राणेन्द्रियक्रिया लक्ष्यन्ते । ' 'फलाकाङ्क्षी' इति अत्र अपि फलशब्देन राजसत्वाद् धर्मकामार्था एव विवक्षिताः । अतो धर्मकामार्थापेक्षया मनःप्रभृतीनां क्रियाः यया धृत्या धारयते, सा राजसी इति उक्तं भवति ।  
 फलाकाङ्क्षी पुरुषः प्रकृष्टसङ्गे प्रकृष्टसङ्गेन – A person who is desirous of fruits, with strong attachment,
@@ -35,7 +35,6 @@ Sloka 18.34 18.34
 सा राजसी – that dhruti is raajasee dhruti.
 
 फलाकाङ्क्षी – The word phala in general includes all fruits. Apavarga is also phala which is attained thru saatvika tyaaga etc. But that is not meant here. In this context as applicable to raajasa dhruti, the meaning of phala is limited to dharma, kaama and artha only.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

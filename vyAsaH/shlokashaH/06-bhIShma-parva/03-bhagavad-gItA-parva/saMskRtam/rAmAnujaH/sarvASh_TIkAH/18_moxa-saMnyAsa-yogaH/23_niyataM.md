@@ -21,8 +21,7 @@ title = "23 नियतं"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.23 18.23
-
+Sloka 18.23
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

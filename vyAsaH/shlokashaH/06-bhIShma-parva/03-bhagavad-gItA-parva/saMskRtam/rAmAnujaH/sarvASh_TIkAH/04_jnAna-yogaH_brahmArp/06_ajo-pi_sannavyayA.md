@@ -342,16 +342,13 @@ The character of My own Nature becomes evident from the following Srutis: 'Him w
 
 ’ (
 
-’ (यास्क निघण्टु धर्मवर्ग-22) इति ज्ञानपर्यायोऽत्र मायाशब्दः । तथा चाभियुक्तप्रयोगः - ‘मायया सततं वेत्ति प्राणिनां च शुभाशुभम्’ ’ ’ ’ इति । आत्मीयेन ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थः । - The
-
-The meaning of माया here is ज्ञानम् as per nighantu. Bhashyakarar also quotes an Acharya as ‘Paramatman always knows from his omniscience or सर्वज्ञता what is good and bad for all beings’. Here also Maayaa is us beings’. Here also Maayaa is used in the sense of knowing. So meaning of ed in the sense of knowing. So meaning of आत्ममायया is
+’ (यास्क निघण्टु धर्मवर्ग-22) इति ज्ञानपर्यायोऽत्र मायाशब्दः । तथा चाभियुक्तप्रयोगः - ‘मायया सततं वेत्ति प्राणिनां च शुभाशुभम्’ ’ ’ ’ इति । आत्मीयेन ज्ञानेन – आत्मसङ्कल्पेनेत्यर्थः । - The meaning of माया here is ज्ञानम् as per nighantu. Bhashyakarar also quotes an Acharya as ‘Paramatman always knows from his omniscience or सर्वज्ञता what is good and bad for all beings’. Here also Maayaa is us beings’. Here also Maayaa is used in the sense of knowing. So meaning of ed in the sense of knowing. So meaning of आत्ममायया is
 
 ‘तस्मिन्नयं पुरुषो मनोमयः अमृतो हिरण्मयः’ (तै. 1-6-1) – This shruti says He only resides in the heart also. The word मनोमयः means परिशुद्धमनोग्राह्यः. This shows HE resides in the heart for purposes of उपासना. सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि’ (तै.ना.6-1-8) – The fact of paramatman having a form is also seen in कारणवाक्यs – those which tell HIS being the cause of this universe. विद्युतः means having the colour of lightening – which again shows HE has a form.
 
 ‘भारूपः सत्यसङ्कल्पः आकाशात्मा सर्वकार्मा सर्वकामः सर्वगन्धः सर्वरसः’ (छा. 3-14-2) – These qualities are told to be meditated upon and along with that HIS form is also established by भारूपः etc. – meaning brilliant form. This mantra is extension of सर्वं खल्विदं ब्रह्म तज्जलानिति शान्त उपासीत. ‘महारजनं वासः’ (बृ. 4-3-6) – This is from मूर्तामीर्तब्राह्मण of Bruhadaranyaka. While commenting on sutra ‘वृद्धिह्रासभाक्त्वम्…’ in उभयलिङ्गाधिकरण (3-2), Bhashyakarar quotes this shruti as – महारजनं वासः इत्यादिना आकारविशेषं चाभिदाय.
 
 We can find in all these shrutis paramatman’s having a unique special place, colour, name Purusha etc and are inline with the Purusha Sukta shruti quoted earlier.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

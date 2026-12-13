@@ -58,7 +58,7 @@ title = "01 ये शास्त्रविधिमुत्सृज्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.1 17.1
+Sloka 17.1
 
 अर्जुन उवाच
 
@@ -66,7 +66,6 @@ Sloka 17.1 17.1
 
 इत्यर्थः ।  
 शास्त्रविधिम् उत्सृज्य श्रद्धयान्विता ये यजन्ते, - Leaving aside the injunction of the shastra, those who perform yaga and others with lot of shraddha – faith/urgency, faith/urgency,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

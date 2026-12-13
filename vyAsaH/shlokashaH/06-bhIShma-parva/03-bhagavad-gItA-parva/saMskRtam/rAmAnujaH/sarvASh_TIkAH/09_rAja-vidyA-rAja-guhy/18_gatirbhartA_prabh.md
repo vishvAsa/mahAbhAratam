@@ -30,20 +30,17 @@ title = "18 गतिर्भर्ता प्रभुः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.18 9.18
+Sloka 9.18
 
 गतिः I am the place to be attained भर्ता supporter प्रभुः controller साक्षी one who sees everything directly निवासः place of residence शरणं the means सुहृत् well wisher प्रभव प्रलय स्थानं place where creation and dissolution happens निधानम् that which is created and withdrawn unto and अव्य यं बीजम् I am only the immutable cause. गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः । भर्ता धारयिता, प्रभुः - शासिता, साक्षी - साक्षाद् द्रष्टा, निवासः - वासस्थानं वेश्मादि, शरणम् - इष्टस्य प्रापकतया अनिष्टस्य निवारणतया च समाश्रयणीयः चेतनः शरणम्, स च अहम् एव । सुहृत् - हितैषी, प्रभवप्रलयस्थानं - यस्य कस्यचित् यत्र कुत्रचित् उत्पत्तिप्रलययोः यत् स्थानं, तद् अहम् एव । निधानं निधीयत इति निधानम्, उत्पाद्यम् उपसंहार्यं च अहम् एव इत्यर्थः । अव्य यं अव्य यं बीजं - तत्र तत्र व्य यरहितंव्य यरहितं यत् कारणं तद् अहम् एव ।
 
 Th The place e place which is attained is gati. Whatever is the place to be attained from where ever. This can be स्वर्ग, पृथिवी etc.
 
-etc.
-
 Prabhu means one who commands or rules. साक्षी is one who sees everything directly and immediately.
 
-immediately. निवासः means place o: means place of f residence such as house etc. I am only all these.
+निवासः means place o: means place of f residence such as house etc. I am only all these.
 
 गम्यत इति गतिः - तत्र तत्र प्राप्यस्थानम् इत्यर्थः – गति word has several meanings such as गमनम्, अवसान, स् थान and so on and here according to context whatever is the place of attainment through any means, I am only that is what Krishna is telling.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

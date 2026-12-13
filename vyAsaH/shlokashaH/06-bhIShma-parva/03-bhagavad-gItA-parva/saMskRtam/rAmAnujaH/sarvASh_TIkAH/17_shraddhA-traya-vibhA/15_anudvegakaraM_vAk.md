@@ -45,7 +45,7 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.15 17.15
+Sloka 17.15
 
 यत् वाक्यम् Speech which अनुद्वेगकरं does not cause stress to others सत्यं is truthful प्रियहितं is pleasing and does good that स्वाध्यायभ्यसनं च and that which involves study of Vedas वाङ्मयं तपः उच्यते such tapas is said to be vaangmaya – austerity of speech. परेषाम् अनुद्वेगकरं सत्यं प्रियहितं च यद् वाक्यं स्वाध्यायाभ्यसनं च इति एतद् वाङ्मयं तप उच्यते ।
 
@@ -60,7 +60,6 @@ they attain brahmaloka of Supreme it is said.
 प्रियहितम् – Pleasing words which lead to some good to others. It is said सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रू यात् सत्यमप्रियम् । प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः ॥ Welcome with pleasant words, supporting dharma etc are all said to be priyavacana. One should not praise things which are irrelevant or unconnected – that is not hitavacana. Hita vacana is said to be that which is पुरुषार्थपर्यवसायि – leads to some good. स् वाध्यायाभ्यसनम् – This is वेदाभ्यास as prescribed – यथाविधि. It applies to only those who are eligible. This is said to be जपयज्ञ्.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

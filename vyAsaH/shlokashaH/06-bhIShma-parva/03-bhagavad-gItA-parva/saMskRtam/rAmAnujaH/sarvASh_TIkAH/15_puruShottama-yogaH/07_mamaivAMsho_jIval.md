@@ -49,18 +49,15 @@ That self, whose nature has been described thus, though constituting an everlast
 
 इत्थम् उक्तस्वरूपः सनातनो मम अंश एव सन् – Thus being of the ng of the nature as told, the eternal who exists as an inseparable attribute to ME being my body,
 
-कश्चि त् अनादिकर्मरूपाविद्यावेष्टितो जीवभूतो – one being covered by ignorance of the form of beginningless karma, the Jivatman, www.sadgopan.org
+कश्चि त् अनादिकर्मरूपाविद्यावेष्टितो जीवभूतो – one being covered by ignorance of the form of beginningless karma, the Jivatman,
 
 जीवलोके वर्तमानो – being present in the world of bound selves, t in the world of bound selves,
 
 देवमनुष्यादि प्रकृतिपरिणामविशेष शरीरस्थानि मनःषष्ठानि इन्द्रियाणि कर्षति – attracts the six sense organs including the mind which are present in the bodies of deva, manushya and others, and the body being a modification of prakruti, rakruti,
 
-जीवलोके – means मनुष्यलोके here. कश्चि त् अनादिकर्मरूपाविद्यावेष्टितो जीवभूतो, कश्चि त् च पूर्वोक्तेन मार्गेण अस्या अविद्याया मुक्तः – two types of
+जीवलोके – means मनुष्यलोके here. कश्चि त् अनादिकर्मरूपाविद्यावेष्टितो जीवभूतो, कश्चि त् च पूर्वोक्तेन मार्गेण अस्या अविद्याया मुक्तः – two types of Atmans.
 
-Atmans.
-
-Their forms are – देवमनुष्यादि, जीवभूतः तु अतिसंकुचितज्ञानैश्वर्यः while मुक्तः स्वेन रूपेण अवतिष्ठते – छा. एवमेवैष संप्रसादः अस्मात् शरीरात् समुत्थाय परंज्योतिरुपसम्पद्य स्वेनरूपेण अभिनिष्पद्यते । अष्टगुण आविर्भाव – अपहतपाप्मा etc. Both are told as मम परमं धाम and ममैवांशः. Both are Bhagavan’s विभूति or शेषभूतs and told as अंश of Bhagavan. ममैवांशः - Amsha as explained earlier is not mere ‘part’ of an object but the attributive part – विशेषणांश here. If a part of the substratum of an object is told as amsha, the defects of the part www.sadgopan.org would touch the object too. It is also not a cut portion of the object as the substratum is partless here. So it is to be understood as an attributive part of an object associated inseparably with the object and being an object by itself in the case of Jiva and not mere quality like form or colour etc. So this amsha cannot exist without the amshi and the existence, functioning etc are under the control of the amshi who is the sheshi. This अंश-अंशिभाव only is told severally as शरीर-शरीरिभाव, प्रकार-प्रकारिभाव etc.
-
+Their forms are – देवमनुष्यादि, जीवभूतः तु अतिसंकुचितज्ञानैश्वर्यः while मुक्तः स्वेन रूपेण अवतिष्ठते – छा. एवमेवैष संप्रसादः अस्मात् शरीरात् समुत्थाय परंज्योतिरुपसम्पद्य स्वेनरूपेण अभिनिष्पद्यते । अष्टगुण आविर्भाव – अपहतपाप्मा etc. Both are told as मम परमं धाम and ममैवांशः. Both are Bhagavan’s विभूति or शेषभूतs and told as अंश of Bhagavan. ममैवांशः - Amsha as explained earlier is not mere ‘part’ of an object but the attributive part – विशेषणांश here. If a part of the substratum of an object is told as amsha, the defects of the part would touch the object too. It is also not a cut portion of the object as the substratum is partless here. So it is to be understood as an attributive part of an object associated inseparably with the object and being an object by itself in the case of Jiva and not mere quality like form or colour etc. So this amsha cannot exist without the amshi and the existence, functioning etc are under the control of the amshi who is the sheshi. This अंश-अंशिभाव only is told severally as शरीर-शरीरिभाव, प्रकार-प्रकारिभाव etc.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -36,12 +36,11 @@ They are held in 'high esteem by themselves'; the meaning is they are full of th
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.17 16.17
+Sloka 16.17
 
 आत्मसम्भाविताः Praising themselves, स्तब्धाः thinking they are paripoornas or complete धनमानमदान्विताः being filled with arrogance due to the feeling of greatness of their wealth, birth etc. ते नामयज्ञैः engaged in sacrifices which have only fame that ‘they have performed such yagas’ as the benefit, दम्भेन for mere fame अविधिपूर्वकं यजन्ते they perform sacrifices in a way opposed to what is ordained in shastras.
 
 आत्मनैवात्मानम् – The defect of the nature of self-praise is meant by this. The virtuous ones feel ashamed even when others praise them while the asuras praise themselves. आत्मप्रशंसा is a दोष – the is present in them Bhagavan says. स् तब्धाः - When Shvetaketu returns after complting studies, Uddalaka addresses him – श्वेतकेतो स् तब्धोऽसि । उत तमादेशमप्रक्ष्यः येन अश्रुतं श्रुतं भवति etc. Shvetaketu was having a look of one who feels he is complete. Then he realizes he does not know and being of good nature requests his father to teach him about that aadesha. But those of asura svabhava do not even respect their gurus because they think they are complete in all aspects.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -117,14 +116,13 @@ How; They are 'possessed of the intoxication of wealth and pride,' viz., they ar
 
 आत्मना एव सम्भाविताः - आत्मना एव आत्मानं सम्भावयन्ति इत्यर्थः – They praise themselves is the meaning.
 
-meaning. स् तस्तब्धाः - परिपूर्णं मन्यमाना न किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in anything.
+स् तस्तब्धाः - परिपूर्णं मन्यमाना न किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in anything.
 
 कथम्? – How do they think they are complete.
 
 They are intoxicated by wealth, wealth, knowle knowledge and clan in which they are born, dge and clan in which they are born,
 
 विद्याभिजनाभिमानेन – It is said विद्यामदो धनमदः तृतीयोऽभिजनो मदः (भा.उ. 34-46). Accordingly, though in the sloka धन is mentioned, मान is taken as अभिमान out of vidyaa and आभिजन्य as explained in bhashya.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

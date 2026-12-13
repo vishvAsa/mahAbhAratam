@@ -20,10 +20,9 @@ title = "10 मयाऽध्यक्षेण प्रकृतिः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.10 9.10
+Sloka 9.10
 
 कौन्तेय Hey son of Kunti, अध्यक्षेण मया by ME who has the power to control and who has willed, प्रकृतिः सचराचरं जगत् सूयते the prakruti gives birth to this world consisting of movables and the immovables. अनेन हेतुना जगत् परिवर्तते हि Having this as the cause the world is revolving.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

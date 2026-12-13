@@ -46,10 +46,7 @@ because of all the reasons explained so far to say that duties are to be perform
 
 यस्मात् च साधने प्रवृत्तस्य अपि सुशकत्वाद् अप्रमादत्वात् अन्तर्गतात्मयाथात्म्यानुसन्धानत्वाद् च, ज्ञानयोगिनः अपि मात्रया (to some extent) कर्मानुवृत्त्यपेक्षत्वात् च (performance of duties is required - for these three reasons)
 
-कर्मयोग एव आत्मदर्शननिर्वृत्तौ श्रेयान्, (karmayoga is only superior in the attainment of the vision of the
-
-Self)
-
+कर्मयोग एव आत्मदर्शननिर्वृत्तौ श्रेयान्, (karmayoga is only superior in the attainment of the vision of the Self)
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

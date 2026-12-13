@@ -300,10 +300,7 @@ Bhagavan is not responsible for the differences in class etc just as it is going
 
 Brahmasutras. The doubt that during Pralaya, jivatmas do not have body, senses etc and how can karma exist? The sutra ‘न कर्म अविभागादिति चेन्न अनादित्वात् उपपद्यते च उपलभ्यते च’ (ब्र.सू. 2-1-35) says since karmas are अनादि, the karmas did exist even during srushti. It is also said ‘नाभुक्तं
 
-क्षीयते कर्म कल्पकोटिशतैरपि’ (ब्रह्मकैवर्त). The karmas done by individual selves during one kalpa continue to exist and can give fruits in some other kalpa also. The meaning of वस्तु in वस्तुवस्तुताम् is क्षेत्रज्ञवस्तु according to context here. So the sloka which says स्वशक्त्या नीयते वस्तु वस्तुतां – clearly means अवस्थान्तरं नीयते. That अवस्थान्तर according to context again is देवादिवस्तुभावम् as per
-
-Bhashya.
-
+क्षीयते कर्म कल्पकोटिशतैरपि’ (ब्रह्मकैवर्त). The karmas done by individual selves during one kalpa continue to exist and can give fruits in some other kalpa also. The meaning of वस्तु in वस्तुवस्तुताम् is क्षेत्रज्ञवस्तु according to context here. So the sloka which says स्वशक्त्या नीयते वस्तु वस्तुतां – clearly means अवस्थान्तरं नीयते. That अवस्थान्तर according to context again is देवादिवस्तुभावम् as per Bhashya.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

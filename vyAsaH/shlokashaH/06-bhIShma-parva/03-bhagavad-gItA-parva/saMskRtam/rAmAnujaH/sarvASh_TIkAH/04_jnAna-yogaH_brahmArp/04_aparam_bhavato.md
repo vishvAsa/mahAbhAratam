@@ -266,9 +266,7 @@ Arjuna had heard repeatedly from Bhisma and others during the Rajasuya sacrifice
 
 <details><summary>नरसिंहः (En)</summary>
 
-(गी. 10. 10. 10-12, 13) इति । And
-
-And, not that this Arjuna does not know this son of Vasudeva who is teaching him as सर्वेश्वर – Lord of all. Because he himself is going to tell ‘O Krishna, you are
+(गी. 10. 10. 10-12, 13) इति । And, not that this Arjuna does not know this son of Vasudeva who is teaching him as सर्वेश्वर – Lord of all. Because he himself is going to tell ‘O Krishna, you are
 
 परब्रह्म, you are परन्धाम, you are परमपवित्र. All sages, even. All sages, even देवर्षि नारद, and, and, and असित, देवल, व्यास and others also say that you are eternal पुरुष, divine, you are आदिदेव, you are without birth, विभु – you are omnipresent and you are also telling me the same thing’ ( are omnipresent and you are also telling me the same thing’ (गी.10.10.10-12 12 12-13). 13).
 
@@ -287,7 +285,6 @@ also indicates that it is स्वाभाविक as per pramana दास�
 क्रान्त्वा निगीर्य पुनरुद्गिरति त्वदन्यः कः केन वैष परवानिति शक्यशङ्कः ॥ स्तो. 14 ॥
 
 Here a purvapaksha arises - having known all these, why should Arjuna to get such a doubt? That is answered thus:
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -329,12 +326,9 @@ This apparent contradiction may be explained as follows: Arjuna surely knows the
 
 अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - This is how it is explained satisfactorily here. Partha or Arjuna definitely knows that the son of Vasudeva is e. Partha or Arjuna definitely knows that the son of Vasudeva is Bhagavan only. Inspite of knowing thus, the purpose of raising this question as though he does not know is this:
 
-अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । - The purvapaksha is accepted that Arjuna is indeed knowledgeable and knows that Krishna, who is the son of Vasudeva, is साक्षात् भगवान्. The अवधारण एव indicates there is no dispute in this aspect. The word अयम् indicates what was told earlier in respect of Arjuna that he is knowledgeable one. The words वसुदेवसूनु and पार्थ indicate the relation in this world between Arjuna and Krishna and just like for others the fact of Krishna being the Ishvara is hidden, Arjuna knows Krishna as Sarveshvara because of his सुकृत and also from आचार्योपदेश. जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - Then there should be no doubt? Bhashya says even though he knows, he is asking this doubt as though he does not know. Meaning, he wants to know some other specific aspects related to this. And he is asking question with great respect and
-
-विनय.
+अत्रोच्यते – जानात्येवायं भगवन्तं वसुदेवसूनुं पार्थः । - The purvapaksha is accepted that Arjuna is indeed knowledgeable and knows that Krishna, who is the son of Vasudeva, is साक्षात् भगवान्. The अवधारण एव indicates there is no dispute in this aspect. The word अयम् indicates what was told earlier in respect of Arjuna that he is knowledgeable one. The words वसुदेवसूनु and पार्थ indicate the relation in this world between Arjuna and Krishna and just like for others the fact of Krishna being the Ishvara is hidden, Arjuna knows Krishna as Sarveshvara because of his सुकृत and also from आचार्योपदेश. जानतोऽपि अजानत इव पृच्छतोऽयमाशयः - Then there should be no doubt? Bhashya says even though he knows, he is asking this doubt as though he does not know. Meaning, he wants to know some other specific aspects related to this. And he is asking question with great respect and विनय.
 
 A doubt arises that the birth and other things of Bhagavan can be Mithyaa-false. So His attributes are examined to clear this doubt. The words ending in षष्ठि vibhakti are all explaining HIS essential nature स्वरूप.
-
 </details>
 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>

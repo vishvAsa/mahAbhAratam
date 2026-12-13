@@ -16,8 +16,7 @@ title = "07 सर्वभूतानि कौन्तेय"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.7 9.7
-
+Sloka 9.7
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -16,10 +16,9 @@ title = "06 एतान्यपि तु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.6 18.6
+Sloka 18.6
 
 पार्थ Hey Arjuna, एतान्यपि कर्माणि these karmas also सङ्गं फलानि च त्यक्त्वा कर्तव्यानि are to be performed renouncing attachment and fruits इति मे निश्चि तम् उत्तमं मतम् that is my definitive and superior view.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

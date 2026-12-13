@@ -38,9 +38,7 @@ title = "37 अयतिः श्रद्धयोपेतो"
 अथ 'नेहाभिक्रमनाशोऽस्ति' (गीता 2।40) इत्यादौ एव श्रुतं योगमाहात्म्यं यथावत् श्रोतुम् अर्जुनः पृच्छति ।  
 अन्तर्गतात्माज्ञानतया योगशिरस्कतया च हि कर्मयोगस्य माहात्म्यं तत्रोदितं, तच्च योगमाहात्म्यम् एव –
 
-Now Arjuna wants to know properly the greatness of Yoga which was taught earlier as
-
-नेहाभिक्रम…
+Now Arjuna wants to know properly the greatness of Yoga which was taught earlier as नेहाभिक्रम…
 
 … … - ‘there is no danger of not getting benefited by Karmayoga which was started’ and so on. It was taught earlier so d so on. It was taught earlier so due to its embedding the knowledge of the nature of the Self and ue to its embedding the knowledge of the nature of the Self and also due to its leading one to attain the fruit of Yoga. Even that in fact is the greatness of Yoga only.
 
@@ -65,7 +63,6 @@ This is told as ‘अप्रतिष्ठो विमूढो ब्र�
 ’ meaning he becomes अप्रतिष्ठ – the karmas which are means to gaining the benefits of the form of Svarga and others in a proper way will not be established in him or will not bestow the fruits to one who is not interested in gaining such fruits and so he will be अप्रतिष्ठ. He will also be. He will also be विमूढ or slipped from the path of meditation on the Self in which he had started to traverse. That is he will neither gain the fruits of the form of svarga and others nor will he be in the path of gaining vision of the Self and so will he be lost both ways? Or is it that he will not perish?
 
 तम् एनं संशयम् अशेषतः छेत्तुम् अर्हसि, - This doubt of mine you should clarify and remove from my mind altogether.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

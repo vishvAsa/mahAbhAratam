@@ -489,7 +489,7 @@ Distinctive are the functions of this fivefold vital air which sustains the body
 
 <details><summary>नरसिंहः (En)</summary>
 
-18.14, 18.14, 18.15.15
+18.14, 18.15
 
 Bhagavan tells that decision in accordance with the shrutis. The next two slokas are not repetitions but they explain in detail what was told earlier. It also indicates that what is being told is as per what is established in the shruti and other views are opposed to this.
 
@@ -498,7 +498,6 @@ Bhagavan tells that decision in accordance with the shrutis. The next two slokas
 दैवं च एव अत्र पञ्चमम् - अत्र - कर्महेतुकलापे दैवं पञ्चमम् – atra means in the collectivity of causes, the fifth eans in the collectivity of causes, the fifth is daiva,
 
 परमात्मा अन्तर्यामी कर्मनिष्पत्तौ प्रधानहेतुः इति अर्थः – daiva means Paramatman who is the innercontroller or antaryaami is the prime cause in the fulfillment of karma – that is the meaning.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -544,10 +543,7 @@ It has been already affirmed: 'I am seated in the hearts of all. From Me are mem
 
 उक्तं हि ' 'सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च ।' (15 ' (15-15) इति – That was told already as ‘I am present in everyone’s heart. Because of ME only remembrance, knowledge and loss of knowledge happen’,
 
-वक्ष्यति च - ' 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥' (18 ' (18-61) इति – And
-
-And also, it is going to be told as, ‘Hey Arjuna, Ishvara is present in the heart of all beings. He spins all beings with his maaya as if they are mounted on a wheel’.
-
+वक्ष्यति च - ' 'ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ॥' (18 ' (18-61) इति – And also, it is going to be told as, ‘Hey Arjuna, Ishvara is present in the heart of all beings. He spins all beings with his maaya as if they are mounted on a wheel’.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -595,10 +591,7 @@ The agency of the individual self is dependent on the Supreme Self as establishe
 
 <details><summary>नरसिंहः (En)</summary>
 
-परमात्मायत्तं च जी जीवात्मनः कर्तृत्वम् - ' 'परात्तु तच्छुतेः' (ब्र. सू. 2
-
-2 2-3-41) इति उपपादितम् – The fact that the doership of Jivatman is under the control of Paramatman is established in the sutra, ‘that doership of Jivatman is given by Paramatman. Because shruti says so’.
-
+परमात्मायत्तं च जी जीवात्मनः कर्तृत्वम् - ' 'परात्तु तच्छुतेः' (ब्र. सू. 2 2-3-41) इति उपपादितम् – The fact that the doership of Jivatman is under the control of Paramatman is established in the sutra, ‘that doership of Jivatman is given by Paramatman. Because shruti says so’.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -647,8 +640,6 @@ Now an objection may be raised in this way: If the agency of the individual self
 
 ननु एवं, परमात्मायत्ते जीवात्मनः कर्तृत्वे जीवात्मा कर्मणि अनियोज्यो भवति – If that is so, a doubt would arise – If the doership of Jivatman is dependent on Paramatman, it would not be possible for shastras to impose responsibility of performan man mance of karma on ce of karma on Jivatman’.
 
-Jivatman’.
-
 इति विधिनिषेध-शास्त्राणि अनर्थकानि स्युः – then the shastra which contain injunctions (that which ought to be done) and prohibitions (that which ought not to be done) would become meaningless.
 
 अनियोज्यो भवति इति विधिनिषेध-शास्त्राणि अनर्थकानि स्युः । इदम् अपि चोद्यं सूत्रकारेण एव परिहृतम् - 'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (ब्र. सू. 2-3-42) इति कर्ता – Panini says स्वतन्त्रः कर्ता as the लक्षण of doer. Here also क्षेत्रज्ञा is told as kartaa. So is he independent means his doership is under the control of Paramatman is told as परमात्मायत्तं जीवात्मनः कर्तृत्वम्. It has been established in शारीरकशास्त्र that Jivatman’s कर्तृत्व and स्वातन्त्र्य are not contradicting. And that the shatra which has विधि and निषेध is not purposeless as Bhagavn makes Jivatman engage in action as per the effort or प्रयत्न of Jivatman. For Jivatman to engage in any karma, first ज्ञान, चिकीर्षा and प्रयत्न should happen. That is itself under the control of Paramatman – so it is परायत्त कर्तृत्व. An objection is rasied that shruti says एष एव साधुकर्म कारयति तं यमुन्निनीषति एष एव असाधु कर्म कारयति तं यमधोनिनीषति – Bhagavan only makes one do good and bad deeds – how can Jivatman have any doership/ Bhashyakarar explains this in Shribhashya as एतन्न सर्वसाधारणम् । यस्तु अतिमात्र परमपुरुषानुकूल्ये व्यवस्थितः प्रवर्तते तमनुगृण्हन् भगवान् स् वयमेव स्वप्राप्त्युपायेषु अतिकल्याणेषु कर्मसु रुचि जनयति । यशातिमात्रप्रातिकूल्ये व्यवस्थितः प्रवर्तते तं निगृण्हन् स् वप्राप्तिविरोधिषु अधो गतिसाधनेषु कर्मसु रुचि जनयति.
@@ -656,7 +647,6 @@ Jivatman’.
 Here a doubt is raised – if Jivatman’s kartrutva is under the control of Paramatman, why should shastra ordain anything? If he is pulled by some force to perform Jyotishtima etc, there is no need for any vidhi. In the same way if Paramatman is stopping him from doing, no one can stop him and so shastra nishedha does not have any purpose. These apparent contradictions are set to naught by Bhagavan Badarayana in brahma sutra - 'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' –
 
 vidhi and nishedha have purpose. Paramatman expects Jivatman to do prayatna for which HE has given him the freedom along with deha, indriya, buddhi, shakti, icchaa and all that. Hence Paramatman expects Jivatman to put effort and after Jivatman puts effort, Paramatman takes him forward through अनुमतिदान. By this the kartrutva of Jivatman is not negated. That is summarized by Bhashyakarar as:
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -717,10 +707,7 @@ The objection is disposed off by the author of the Vedanta-Sutras in the aphoris
 
 इदम् अपि चोद्यं सूत्रकारेण एव परिहृतम् – This objection is also resolved by sutrakara (bhagavan tion is also resolved by sutrakara (bhagavan badarayana) himself as,
 
-'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (ब्र. सू. 2
-
-2 2-3-42) इति – ‘Paramapurusha expects effort on the part of JIvatman. Because the shastra which imposes injunctions and pro. Because the shastra which imposes injunctions and prohibitions hibitions should not be purposeless.
-
+'कृतप्रयत्नापेक्षस्तु विहितप्रतिषिद्धावैयर्थ्यादिभ्यः' (ब्र. सू. 2 2-3-42) इति – ‘Paramapurusha expects effort on the part of JIvatman. Because the shastra which imposes injunctions and pro. Because the shastra which imposes injunctions and prohibitions hibitions should not be purposeless.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

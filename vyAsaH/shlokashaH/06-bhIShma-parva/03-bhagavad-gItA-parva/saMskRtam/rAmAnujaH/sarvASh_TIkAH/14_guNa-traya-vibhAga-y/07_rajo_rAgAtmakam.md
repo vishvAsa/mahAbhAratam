@@ -31,14 +31,11 @@ title = "07 रजो रागात्मकम्"
 <details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय Hey Arjuna, रजो the quality of rajas, रागात्मकं विद्धि know that as the desire which is the cause of experience of sense objects. तृष्णासङ्ग समुद्भवं Know that as the origin of desire and attachment which never get satiated. तत् That कर्मसङ्गेन through attachment to action which is the means to desire देहिनं निब᳔ाति binds the Atman firmly. रजो रागात्मकं – रागहेतुभूतम् । रागो योषित्पुरुषयोः अन्योन्यस्पृहा । तृष्णासङ्गसमुद्भवं - तृष्णासङ्गयोः उद्भवस्थानं, तृष्णासङ्गहेतुभूतम् इत्यर्थः । तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा । तथा देहिनं कर्मसु क्रियासु स्पृहाजननद्वारेण निब᳔ाति निब᳔ाति निब᳔ाति; क्रियासु हि स्पृहया याः क्रिया आरभते देही, ताः च पुण्यपापरूपा इति तत्फलानुभव-साधनभूतासु योनिषु जन्महेतवो भवन्ति । अतः कर्मसङ्गद्वारेण रजो देहिनं निबधनाति । तद् एवं रजो रागतृष्णासङ्गहेतुः कर्मसङ्गहेतुः च इति उक्तं भवति ।  
-रजो रागात्मकं – रागहेतुभूतम् – The quality of Rajas is of the nature of raga or desire means the cause of desire. The
-
-The कारण or cause itself is told as कार्य or effect here in secondary sense.
+रजो रागात्मकं – रागहेतुभूतम् – The quality of Rajas is of the nature of raga or desire means the cause of desire. The कारण or cause itself is told as कार्य or effect here in secondary sense.
 
 condary sense.
 
 रागो योषित्पुरुषयोः अन्योन्यस्पृहा – raaga means mutual desire between man and woman.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -83,11 +80,7 @@ condary sense.
 
 तृष्णासङ्गहेतुभूतम् इत्यर्थः – that means the rajo guna is the cause of such craving and attachment.
 
-तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा – तृष्णा means passion towards all sense objects such as shabda, sparsha, rupa, rasa and gandha. That is विषय-स्पृहा – deep craving in those sense object experiences. It is said तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता. And
-
-And
-
-And सङ्ग is deep desire to be always in the company of children, friends and other relatives.
+तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा – तृष्णा means passion towards all sense objects such as shabda, sparsha, rupa, rasa and gandha. That is विषय-स्पृहा – deep craving in those sense object experiences. It is said तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता. And सङ्ग is deep desire to be always in the company of children, friends and other relatives.
 
 रागात्मकम् – Means the cause of raaga or desire. The cause of raaga itself is told as raaga here. तृष्णासङ्गसमुद्भवं – Rajas does not originate from तृष्णा and सङ्ग. But due to रजोगुण, passion and attachment which are born become binding and so it is said to be the place of origin of trushnaa and sanga. Here तृष्णा and सङ्ग are आत्मधर्मs. So only Atman is the place of origin for them. How can rajas be the place of origin? That is explained as तृष्णासङ्गहेतुभूतम् इत्यर्थः. It is the cause of them. तृष्णा has everything which is सांस्पर्शिक as its object. सङ्ग has as its object everything आभिमानिक – egoistic – explained as पुत्रमित्रादिषु. In order to show there is no repetition between
 
@@ -96,7 +89,6 @@ And सङ्ग is deep desire to be always in the company of children, friends
 When one gets attached to knowledge and happiness (ज्ञान, सुख), he would be prompted to engage in acts which are the means to acquire them. That would lead to attachment to action –
 
 कर्मसङ्ग. So what is it that differentiates rajas and satva? Is the question that arises. The difference is explained thus – the quality of satva has happiness as the main objective and to attain that it leads to attachment in other things. While the quality of rajas has those respective substances and actions themselves as the main objects and is indifferent to small or excess happiness. Rajas makes one desire for even small happiness and engage in acts to achieve it is the bhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

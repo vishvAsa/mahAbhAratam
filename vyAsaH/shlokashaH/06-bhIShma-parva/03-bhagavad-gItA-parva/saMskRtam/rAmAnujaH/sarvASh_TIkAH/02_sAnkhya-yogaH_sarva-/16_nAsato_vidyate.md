@@ -288,12 +288,9 @@ That objection is answered by this part of the Bhashya. The words अचिद�
 If an objection is raised that how can the words सत् and असत् be having the same meaning as सत्य and असत्य which have परमार्थ and अपरमार्थ as विषय? This is answered by quoting a sloka where the words परमार्थ and अपरमार्थ are used in the sense of नाश and अनाश as in: ‘अनाशी परमार्थश्च प्राज्ञैरभ्युपगम्यते । तत्तु नाशि न सन्देहो नाशिद्रव्योपपादितम्’ (वि.पु.2-14-24), ‘The आत्मतत्त्व which does not have नाश is accepted as परमार्थ by ज्ञानिs. The अचित् which is made of नाशिद्रव्य
 - material which gets destroyed is subjected to नाश, there is no doubt in this aspect.’. The परिणाम, वृद्धि etc which are indicated by the word विनाश, getting a different name and state by leaving the previous state is called by अवस्तुशब्द. Absence of such a thing is known by वस्तुशब्द. This is seen in the pramana below: ‘यत्तु कालान्तरेणापि नान्यसंज्ञामुपैति वै। परिणामादि संभूतां तद्वस्तु नृप तच्च किम्’ (वि.पु.2-13-100) इति । The meaning of this sloka is ‘That which does not get a different name which comes due to changes at any point of time that is the आत्मवस्तु. And, which is that? (means it is not anything among those which can be seen).
 
-(the matter takes different names and forms such as river, sea, hill, etc while the atman is always same. The same mud becomes pot, kapaala, churna, anu etc. and does not retain same name and form always. Each state has different kaala, form, name, vyavahaara-use etc. while atman is always jnaana svarupa and never gets a different name or form. Different name and form is obtained by prakruti – it gets vruddhi etc. Atman is same – ekaroopa always, he does not have sthoola, madhyama avasthaas etc.) Mula prakruti is nitya only but get modified into different forms and names and is not ekaroopa always – get modifications all the time –
-
-सततपरिणामि.
+(the matter takes different names and forms such as river, sea, hill, etc while the atman is always same. The same mud becomes pot, kapaala, churna, anu etc. and does not retain same name and form always. Each state has different kaala, form, name, vyavahaara-use etc. while atman is always jnaana svarupa and never gets a different name or form. Different name and form is obtained by prakruti – it gets vruddhi etc. Atman is same – ekaroopa always, he does not have sthoola, madhyama avasthaas etc.) Mula prakruti is nitya only but get modified into different forms and names and is not ekaroopa always – get modifications all the time – सततपरिणामि.
 
 This the same told in Gita also is shown by:
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

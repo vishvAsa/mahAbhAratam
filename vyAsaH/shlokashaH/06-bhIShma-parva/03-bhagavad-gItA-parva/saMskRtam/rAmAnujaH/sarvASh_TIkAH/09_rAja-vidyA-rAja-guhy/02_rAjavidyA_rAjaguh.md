@@ -20,14 +20,13 @@ title = "02 राजविद्या राजगुह्यम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.2 9.2
+Sloka 9.2
 
 राजविद्या This is like the King among vidyas राजगुह्य म् most eminent among those which are to be protected इदम् उत्तमं पवित्रं being superior it is the most excellent among the sacred प्रत्यक्षावगमं can be perceived directly धर्म्यं never deviates from dharma कर्तुं सुसुखम् it is pleasant to practice अव्य यम् by nature it does not perish, such is this knowledge of the form of devotion.
 
 - गुह्यानां राजा – It is the King among vidyas means it is the most eminent knowledge. It is the king among myste eminent knowledge. It is the king among mysteries.
 
 ries.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -293,8 +292,7 @@ Because of this, it is 'pleasurable' to practise; its adoption is a matter of su
 
 अत एव सुसुखं कर्तुं – सुसुखोपादानम् । अत्यर्थप्रियत्वेन उपादेयम् – For that reason only it is most enjoyable to perform.
 
-perform. It is to be done because it is indescribably lovable. It is said Bhakti starts with Love, progresses with love and cultimates in Love.
-
+It is to be done because it is indescribably lovable. It is said Bhakti starts with Love, progresses with love and cultimates in Love.
 </details>
 </details>
 

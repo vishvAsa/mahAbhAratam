@@ -46,7 +46,7 @@ title = "24 तस्मादोमित्युदाहृत्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.24 17.24 17.24 त्र याणाम्त्र याणाम् 'ॐ तत् सत्' इति शब्दानाम् अन्वयप्रकारो वर्ण्यते । प्रथमम् 'ओम्' इति शब्दस्य अन्वयप्रकारम् आह –
+Sloka 17.24 त्र याणाम्त्र याणाम् 'ॐ तत् सत्' इति शब्दानाम् अन्वयप्रकारो वर्ण्यते । प्रथमम् 'ओम्' इति शब्दस्य अन्वयप्रकारम् आह –
 
 Now the way in which the three words Om, Tat and Sat get associated with Veda Now the way in which the three words Om, Tat and Sat get associated with Vedas and in vaidika karmas such as Yajnas is going to be explained in the next four slokas. First the way Om is related is going to be told.
 
@@ -57,7 +57,6 @@ Now the way in which the three words Om, Tat and Sat get associated with Veda No
 – For that reason, Brahmavaadinaam – means those of three varnas who have adhikaara for vedaadhyayana, the kriyas such as yajna, daana and tapas which they perform, vidhaanoktaah – means told by vedic vidhis.
 
 – Are always started by pronouncing Om in the beginning.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

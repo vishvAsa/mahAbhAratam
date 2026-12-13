@@ -52,7 +52,7 @@ title = "13 पञ्चैतानि महाबाहो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.13 18.13
+Sloka 18.13
 
 इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसंधानेन आत्मनि अकर्तृत्वानुसंधानप्रकारम् आह - तत एव फल फलकर्मणोः अपि ममतापरित्यागो भवति इति । परमपुरुषो हि स्वकीयेन जीवात्मना स्वकीयैः च करणकलेवरप्राणैः स् वलीलाप्रयोजनायस्वलीलाप्रयोजनाय कर्माणि आरभते; अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव – इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि
 
@@ -83,7 +83,6 @@ Here हि indicates something that is well known.
 The fact that everything is subservient to Paramatman and that he engages everything in action through sense oragans which are subservient to HIM for this own purpose known as Leela through Jivatman who is also subservient to HIM is told in many places
 
 त्वं न्यञ्चद्भिरुदञ्चद्भिः कर्मसूत्रोपपादितैः । हरे विहरसि क्रीडाकन्दुकैरिव जन्तुभिः (शेषधर्म), ‘बालः क्रीडनकैरिव’ (भा. स. 61-31), ‘कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम्’ (भा. स. 41-23) etc. स् वकीयैः च करणकलेवरप्राणैः - Paramapurusha is told as स कारणं करणाधिपाधिपः - master of the master of senses. So even when senses are subservient to Jivatman, their subservience to Paramatman still exists.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -162,11 +161,7 @@ The fact that everything is subservient to Paramatman and that he engages everyt
 
 Paramapurusha, one has to always contemplate on the idea that everything till the fruits in all acts belong to Paramapurusha. The षष्ठीविभक्ति परमपुरुषस्य एव – indicates स्व-स्वामिभावसम्बन्धविशेष. पञ्चैतानि महाबाहो कारणानि निबोध मे ।  
 साङ्ख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम् ॥ 13 ॥  
-महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes प्रोक्तानि are told. मे निबोध Know them from ME. संख्या – बुद्धिः; सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या, अनुसंहिते निर्णये सर्वकर्मणां सिद्धये – उत्पत्तये, प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे - मम सकाशात् अनुसंधत्स्व । वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति । ' 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14
-
-14 14-5-30) 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
-
-3 3-11 11 11-3) इत्यादिषु ।  
+महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes प्रोक्तानि are told. मे निबोध Know them from ME. संख्या – बुद्धिः; सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या, अनुसंहिते निर्णये सर्वकर्मणां सिद्धये – उत्पत्तये, प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे - मम सकाशात् अनुसंधत्स्व । वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति । ' 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14 14-5-30) 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3 3-11 11 11-3) इत्यादिषु ।  
 संख्या – बुद्धिः; - sankhyaa means buddhi or intellect.
 
 सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या,- So saankhye krutaante means with the intellect which is inline with what is established in Vedas in respect of the true nature of realities,
@@ -178,7 +173,6 @@ Paramapurusha, one has to always contemplate on the idea that everything till th
 प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे – the five causes that were told ses that were told – know from ME,
 
 - मम सकाशात् अनुसंधत्स्व – means know and dwell on them.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -230,20 +224,15 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 
 वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति – The buddhi which is vaidikee – that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides firmly that Paramatman only is the doer rmly that Paramatman only is the doer having body, senses, praana and Jivatman as instruments.
 
-'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः (श. प. 14
+'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः (श. प. 14 14-5-30) – ‘One who resides in the Atman, is the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
 
-14 14-5-30) – ‘One who resides in the Atman, is the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
-
-'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
-
-3 3-11 11 11-3) इत्यादिषु – HE who has entered inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3 3-11 11 11-3) इत्यादिषु – HE who has entered inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
 
 सांख्ये कृतान्ते – Here the saankhya siddhanta is not intended. Because they do not accept Ishvara.
 
 They do not accept kartrutva to Jivatman etc. So sankhya darshana is opposed to what is taught in the Vedas, there is no possibility of mentioning it here as example. So parts of Veda only which establish the true nature of realities are meant by ‘saankhye krutaanta’.
 
 मे निबोध – The word दैव in next sloka indicates that the meaning here मत्सकाशात् अनुसन्धत्स्व. वैदिकी हि बुद्धिः - The यौगिकार्थ is taken to explain the meaning of saankhye krutaante. That also establishes the fact that this prakarana is not conducive to sankhya sidhanta which accepts only 25 tattvas and in which doership is imposed on Jivatman. So doer is one who has sharira, indriyas, praana and Jivatman as instruments is explained here. Instrument or उपकरण is that which is used to execute an act that is intended to be performed. Slokas 18.14, 18
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

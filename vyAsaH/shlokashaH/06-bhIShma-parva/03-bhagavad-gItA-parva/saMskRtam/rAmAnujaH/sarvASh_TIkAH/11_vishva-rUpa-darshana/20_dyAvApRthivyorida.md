@@ -90,18 +90,9 @@ The 'Antara', or that between heaven and earth, denotes the space between them i
 
 एवंभूतम् त्वाम् – Means you who are having such frightful form. According to the usage प्रव्य थितम्, the word लोक has to be understood as people. So अवतारिका has देवादयः. And the bhashya अहं च is as per what is going to be told later दृष्ट्वा लोकाः प्रव्य थिताः तथाहम्. द्यावापृथिव्योरिदमन्तरंद्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः ।
 
-महात्मन् O Mahatman, द्यावापृथिव्योः अन्तरं all the space between the dyuloka and antarikshaloka दिशश्च सर्वाः and all the directions त्वया एकेन व्याप्तं are pervaded by YOU alone. तव अद्भुतम् उग्रम् इदं रूपं दृष्ट्वा Having seen such wonderful and frightening form of yours लोकत्रयं प्रव्य थितम् all the people of three categories – those who are favourable, who are opposed and who are disinterested are all frightened. द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ । द्यावापृथिव्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति । सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः । दृष्ट्वा अद्भुतं रूपम् उग्रं तव इदम् - अनन्तायामविस्तारम् अत्यद्भुतम् अति उग्रं च रूपं दृष्ट्वा लोकत्रयं प्रव्य थितम् प्रव्य थितम् - युद्धदिदृक्षया आगतेषु ब्रह्मादिब्र ह्मादि देवासुर पितृगणसिद्धगन्धर्व-यक्ष-राक्षसेषु प्रतिकूलानुकूलमध्यस्थरूपं लोकत्रयं सर्वं प्रव्य थितम् प्रव्य थितम् – अत्यन्तभीतम् । महात्मन् - अपरिच्छेद्यमनोवृत्ते । एतेषाम् अपि अर्जुनस्य इव विश्वाश्रयरूप साक्षात्कारसाधनं दिव्यं चक्षुः भगवता दत्तम् । किमर्थम् इति चेत्? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति । द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ – The
-
-The
-
-The द्युशब्दद्यु शब्द and पृथिवीशब्द are both indicative of all worlds above and worlds below. द्यावापृथिव्योःद्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति – And
-
-And
-
-And अन्तरम् means space where all the worlds exist.
+महात्मन् O Mahatman, द्यावापृथिव्योः अन्तरं all the space between the dyuloka and antarikshaloka दिशश्च सर्वाः and all the directions त्वया एकेन व्याप्तं are pervaded by YOU alone. तव अद्भुतम् उग्रम् इदं रूपं दृष्ट्वा Having seen such wonderful and frightening form of yours लोकत्रयं प्रव्य थितम् all the people of three categories – those who are favourable, who are opposed and who are disinterested are all frightened. द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ । द्यावापृथिव्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति । सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः । दृष्ट्वा अद्भुतं रूपम् उग्रं तव इदम् - अनन्तायामविस्तारम् अत्यद्भुतम् अति उग्रं च रूपं दृष्ट्वा लोकत्रयं प्रव्य थितम् प्रव्य थितम् - युद्धदिदृक्षया आगतेषु ब्रह्मादिब्र ह्मादि देवासुर पितृगणसिद्धगन्धर्व-यक्ष-राक्षसेषु प्रतिकूलानुकूलमध्यस्थरूपं लोकत्रयं सर्वं प्रव्य थितम् प्रव्य थितम् – अत्यन्तभीतम् । महात्मन् - अपरिच्छेद्यमनोवृत्ते । एतेषाम् अपि अर्जुनस्य इव विश्वाश्रयरूप साक्षात्कारसाधनं दिव्यं चक्षुः भगवता दत्तम् । किमर्थम् इति चेत्? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति । द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ – The द्युशब्दद्यु शब्द and पृथिवीशब्द are both indicative of all worlds above and worlds below. द्यावापृथिव्योःद्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति – And अन्तरम् means space where all the worlds exist.
 
 सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः – This entire space and all quarters are all pervaded tire space and all quarters are all pervaded by you alone.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

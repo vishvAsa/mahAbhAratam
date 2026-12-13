@@ -201,11 +201,7 @@ It is further declared: 'And I am seated in the hearts of all; from Me are memor
 
 श्रूयते च - 'यः सर्वेषु भूतेषु तिष्ठन् सर्वेभ्यो भूतेभ्योऽन्तरो यं सर्वाणि भूतानि न विदुः। यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतान्यन्तरो यमयति । एष त आत्मान्तर्याम्यमृतः' (बृ. उ. 5-7-15) इति, - Shruti also declares ‘One who residing in all beings, is different from all beings, whom all be residing in all beings, is different from all beings, whom all beings do not know, for whom all ings do not know, for whom all beings are body, who rules all beings staying inside, HE only is your inner-controller, HE is the Self without blemish’.,
 
-'य आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्य आत्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (श. प. 14
-
-14 14-5-30) इति च – And also, ‘He who Residing in the Self, being different from Self, whom the Self does not know, for whom the Self is the body, who rules over the Self being inside, HE is only your inner-controller, the Self without any blemi controller, the Self without any blemish’ ( sh’ ( sh’ (शतपथ- 14
-
-14 14-5-30). 30).
+'य आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्य आत्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः' (श. प. 14 14-5-30) इति च – And also, ‘He who Residing in the Self, being different from Self, whom the Self does not know, for whom the Self is the body, who rules over the Self being inside, HE is only your inner-controller, the Self without any blemi controller, the Self without any blemish’ ( sh’ ( sh’ (शतपथ- 14 14-5-30). 30).
 
 एवं सर्वभूतानाम् आत्मतया अवस्थितः अहं तेषाम् आदिः मध्यं च अन्तः च, तेषाम् उत्पत्तिस्थितिप्रलयहेतुः इत्यर्थः –
 
@@ -224,7 +220,6 @@ Supreme Self through the Individual Self.
 Sri Rangaramanuja Bhashya.
 
 कठोपनिषत् – तं दुर्धर्षं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम्, एष सर्वेषु भूतेषु गूढोऽत्मा न प्रकाशते मुण्डकोपनिषत् – स एषोऽन्तश्च रते बहुधा जायमानः, पश्यत्स्विहैव निहितं गुहायाम् माण्डूक्योपनिषत् – एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य प्रभवाप्ययौ हि भूतानाम्
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -67,7 +67,7 @@ But that knowledge which clings to a 'single type of act' as what ought to be do
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.22 18.22
+Sloka 18.22
 
 तु But एकस्मिन् कार्ये in a lowly act कॄत्स्नवत् as though it is everything अहेतुकं सक्तम् got involved without proper reason अतत्त्वार्थवत् is about unreal objects अल्पं has very meager fruits तत् such knowledge तामसम् उदाहृतम् is said to be taamasa. यत् तु – ज्ञानम्, एकस्मिन् कार्ये - एकस्मिन् कर्तव्ये कर्मणि प्रेतभूतगणाद्याराधनरूपे अत्यल्पफले कृत्स्नफलवत् सक्तम्, अहेतुकं - वस्तुतः अकृत्स्नफलवत्तया तथाविधसङ्गहेतुरहितम्, अतत्त्वार्थवत् - पूर्ववद् एव आत्मनि पृथक्त्वादियुक्ततया मिथ्याभूतार्थविषयम्, अत्यल्पफलं च प्रेतभूताद्याराधन विषयत्वाद् अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।  
 यत् तु – ज्ञानम्, But that knowledge which is attached to or clings to, ich is attached to or clings to,
@@ -97,7 +97,6 @@ Mula sloka has कार्ये सक्तम् – the word कार्�
 पूर्ववदेव in bhashya means रजसवत् – just like raajasa jnaana told earlier. It was told earlier सत्त्वात् सञ्जायते ज्ञानम् (14-17) – that means raajasa and taamasa are अज्ञानs compared to saatvika. That was also told as अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् । एतत् ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा (13-11). अतत्त्वार्थवत् - पूर्ववद् एव आत्मनि पृथक्त्वादियुक्ततया मिथ्याभूतार्थविषयम्, अत्यल्पफलं च प्रेतभूताद्याराधन विषयत्वाद् अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

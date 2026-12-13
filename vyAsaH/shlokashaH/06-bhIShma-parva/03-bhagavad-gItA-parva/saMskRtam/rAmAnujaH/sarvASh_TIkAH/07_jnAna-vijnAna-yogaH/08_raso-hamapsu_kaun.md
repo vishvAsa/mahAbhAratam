@@ -94,11 +94,7 @@ ordination.
 
 Thus by the slokas भूमिरापोऽनलो वायुः etc. the meanings of the भेदश्रुतिs were explained in detail. By the sloka मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव – the meanings of घटकश्रुतिs was explained. Now having known these two meanings, the meanings of अभेदश्रुतिs and in turn by that the meanings to be understood by the statements declaring concomitant co-ordination of Paramatman with everything become clear. And that is indicated by the bhashya part here अतः. Here
 
-Bhashyakarar makes a clear statement सर्वस्य परमपुरुषशरीरतया – to negate the view of some who say in the sloka मयो सर्वमिदम् indicates रसादिविशिष्टे मयि and in order to explain that रसोऽहमप्सु etc is told. But that limits the scope of आधार-आधेयभाव and so Bhashya makes it clear as सर्वस्य. The entire universe is the mode of Paramatman. And so all words which indicate the mode indicates the प्रकारि or the one who has all these as HIS mode. So all words mean Paramatman only in the primary sense. अभिधान shows अभिधा वृत्ति or primary sense. The word प्रकार is used to indicate that normally the words which indicate the prakara also mean the प्रकारि even when जाति, गुण are used. We say a man is coming. The word indicating मनुष्यजाति implies the person only.o
-
-11
-
-11 ॥॥॥॥  
+Bhashyakarar makes a clear statement सर्वस्य परमपुरुषशरीरतया – to negate the view of some who say in the sloka मयो सर्वमिदम् indicates रसादिविशिष्टे मयि and in order to explain that रसोऽहमप्सु etc is told. But that limits the scope of आधार-आधेयभाव and so Bhashya makes it clear as सर्वस्य. The entire universe is the mode of Paramatman. And so all words which indicate the mode indicates the प्रकारि or the one who has all these as HIS mode. So all words mean Paramatman only in the primary sense. अभिधान shows अभिधा वृत्ति or primary sense. The word प्रकार is used to indicate that normally the words which indicate the prakara also mean the प्रकारि even when जाति, गुण are used. We say a man is coming. The word indicating मनुष्यजाति implies the person only.o 11 ॥॥॥॥  
 कौन्तेय Hey Arjuna, अहम् अप्सु रसः I am ‘rasa’ or essence in the waters. शशिसूर्ययोः In the Sun and Moon, प्रभा अस्मि I am the brightness. सर्ववेदेषु प्रणवः I am the pranava in all Vedas. खे शब्दः I am the sound in ether. नृषु पौरुषं In the Jivas I am the creative power. पृथिव्यां च पुण्यो गन्धः In the earth I am the pleasant fragrance. विभावसौ तेजश्च अस्मि I am also the burning power in fire. सर्व भूतेषु जीवनं In all beings I am the form of prana. तपस्विषु तपश्चास्मि I am also the penance in ascetics. पार्थ Hey Partha, सर्व भूतानां सनातनं बीजं मां विद्धि Know me as the primeval seed for the creation of all beings. बुद्धिमतां बुद्धिः अस्मि I am the intelligence in the intelligent ones. तेजस्विनां तेजः अहं I am the valiance in the valiant ones. बलवतां च कामरागविवर्जितं बलम् अहं I am the power without the blemish
 
 of passion and desire in the powerful ones. भरतर्षभ Hey Arjuna, the praiseworthy of Bharata vamsha, भूतेषु धर्माविरुद्धो कामः अस्मि I am the love that is not opposed to dharma in beings. एते सर्वे विलक्षणा भावाः मत्त एव उत्पन्नाः, मच्छेषभूताः,:,:, मच्छरीरतया मयि एव अवस्थिताः । अतः तत्प्रकारः अहम् एव अवस्थितः ।
@@ -126,7 +122,6 @@ By this bhashya एते – it is made clear that all things other than Parama
 The bhashya मत्त एव उत्पन्नाः also indicates that the सामानाधिकरण्य is according to the respective objects as applicable. Like in पुरुष सूक्त it is said ब्राह्मणोऽस्य मुखमासीत् –Brahmin was HIS face. The samanadhikaranya there is कार्य-कारण bhava. Similarly here also the co-ordination told should be understood for each accordingly.
 
 The bhashya मय्येवावस्थिताः - indicates that the cause of co-ordination which ensues in गुण, जाति, शरीर etc told here is अपृथक्सिद्धि. That is the aspect of everything being inseparably associated with Paramatman. They are in ME only means they are inseparably associated with ME.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

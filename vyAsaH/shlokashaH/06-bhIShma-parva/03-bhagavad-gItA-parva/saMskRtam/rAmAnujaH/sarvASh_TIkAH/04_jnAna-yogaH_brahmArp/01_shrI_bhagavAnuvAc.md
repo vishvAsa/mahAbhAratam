@@ -35,14 +35,11 @@ The Lord said This Karma Yoga declared to you should not be considered as having
 - प्रामाणिकत्वप्रसङ्गः - उत्पत्ति प्रलयं चैव भूतानामागति गति । वेत्ति विद्यामविद्यां च स वाच्यो भगवानिति ।  
 श्री भगवानुवाच इमं विवस्वते योगं प्रोक्तवानहमव्य यम् प्रोक्तवानहमव्य यम् । विवस्वान् मनवे प्राह मनुरिक्ष्वाकवेऽब्रवीत् ॥ 1
 
-1
-
 अव्य यम् इमं योगं This karmayoga which gives everlasting fruit अहम् विवस्वते प्रोक्तवान् I taught to Surya (vivasvaan) विवस्वान् Surya मनवे प्राह taught this to Manu मनुः इक्ष्वाकवे अब्रवीत् Manu told this to Ikshvaaku परंतप Hey Arjuna, एवं in this way, परंपराप्राप्तं इमं this Karmayoga which is being taught in continued tradition राजर्षयः विदुः the Rajarshi’s knew. महताकालेन सः योगः इह नष्टः That is now lost over a long period of time.
 
 मे भक्तोऽसि You are my devotee. सखा च also my friend. इति स एव पुरातनः अयं योगः Because of that, the same karmayoga which is very old अद्य ते मया प्रोक्तः was taught by me to you. एतत् उत्तमं रहस्यं हि This is the most exalted secret knowledge. योऽयं तवोदितो योगः,:,:, स केवलं युद्धप्रोत्साहनाय इदानीम् उदित इति न मन्तव्य म् मन्तव्य म् - This yoga which was taught to hich was taught to you, do not be under the impression that it was taught only to encourage you to engage in this war.
 
 योऽयं तवोदितो योगः, स केवलं युद्धप्रोत्साहनाय इदानीम् उदित इति न मन्तव्य म् – The parampara of upadeshas (teachings being continued through the line of succession of masters and desciples) told in the mula sloka starting with इमम् – is explained here. Yoga is karmayoga here. The meaning of yoga is taken as Jnanayoga by other commentators and that is not inline with the prakarana. Also for the reason that it is going to be told later as कुरु कर्म. मन्वन्तरादावेव – Because it was taught to Vivasvan who is the father of Manu. Also Arjuna is going to ask आदौ in next sloka, it is told as मन्वन्तरादौ.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

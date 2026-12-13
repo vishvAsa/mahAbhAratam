@@ -23,18 +23,13 @@ title = "19 य एनम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-19
-
 19 ॥
 
 That person (yah), this aatman (enam), considers as a cause fo killing (hantaaram vetti), and that person (yah cha), this aatman (enam) thinks as the one killed (hatam manyate), both of them (ubhou tou) are not knowledgeable in this matter (na vijaaneetah). Because he does not kill (ayam na hanti), nor does he get ki kill (ayam na hanti), nor does he get killed (na hanyate). lled (na hanyate).
 
 That person who considers this aatman as a cause for killing, and that person who thinks of this aatman as the one killed - both of them are not knowledgeable in this matter. The reality is that the aatman does not kill, nor does he get killed.
 
-killed.
-
 What was told in अविनाशि तु तद्विद्धि and what is going to be told later as नैनं छिन्दन्ति शस्त्राणि.. that शस्त्रs cannot kill and Atmans can not get killed is being told here by way of condemning those who know it otherwise.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

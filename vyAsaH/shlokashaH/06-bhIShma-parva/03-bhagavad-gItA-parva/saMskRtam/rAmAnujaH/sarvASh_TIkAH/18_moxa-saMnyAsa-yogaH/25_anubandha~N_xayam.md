@@ -21,7 +21,7 @@ title = "25 अनुबन्धङ् क्षयम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.25 18.25
+Sloka 18.25
 
 अनुबन्धं The pain that comes along when a karma is performed क्षयं and loss of wealth हिसां च and injury caused to living beings पौरुषम् अनवेक्ष्य without considering one’s capability मोहात् out of delusion यत् कर्म आरभ्यते whatever karma is started तत् तामसम् उच्यते that is said to be taamasa karma.
 
@@ -30,7 +30,6 @@ Sloka 18.25 18.25
 क्षयः - कर्मणि क्रियमाणे अर्थविनाशः, - loss of wealth while performing the karma,
 
 अनुबन्धम् – The उपसर्ग अनु means following… as related to karma it indicates the pains thet follow while performing karma. Similarly क्षय indicates the defect in such karmas of the nature of loss of wealth.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

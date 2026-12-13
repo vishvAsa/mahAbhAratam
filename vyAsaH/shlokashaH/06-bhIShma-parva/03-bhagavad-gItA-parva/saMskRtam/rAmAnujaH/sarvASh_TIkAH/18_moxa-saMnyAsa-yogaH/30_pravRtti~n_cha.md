@@ -33,7 +33,7 @@ title = "30 प्रवृत्तिञ् च"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.30 18.30
+Sloka 18.30
 
 या बुद्धिः That buddhi which प्रवृत्ति knows the dharma which is the means to wordly prosperity, निवृत्ति च and means to liberation, कार्याकार्ये and what ought to be done and what is prohibited भयाभये fear that comes on transgressing shastra and being fearless when following shastra बन्धं मोक्षं च the true nature of samsara and true nature of getting rid of samsara वेत्ति knows all these सा पार्थ सात्त्विकी know that buddhi as saatvika buddhi.
 
@@ -44,7 +44,6 @@ Sloka 18.30 18.30
 तौ उभौ यथावस्थितौ या बुद्धिः वेत्ति, - that buddhi which knows these two as they are,
 
 प्रवृत्ति च निवृत्ति च – As told, प्रवृत्तिलक्षणं धर्मं प्रजापतिरथाब्रवीत् । निवृत्ति लक्षणं धर्मं ऋषिर्नारायणोऽब्रवीत्’ (भा. मो. 219-4,2) – these two words denote the primary karmas. That is also dharma – आज्ञनुज्ञाविभागेन द्विधा शास्त्रीय पद्धतिः it is said. आज्ञा is that which has to be done. If that is not performed, there will be pratyavaaya. So these are nitya naimittikas which have to be done. There is no fruit other than avoiding Bhagavan’s nigraha. अनुज्ञा is that which is permitted but need not be done. That is for some fruits such as svarga, long life and so on. If not done also there is no problem. If done, a mumukshu has to do without desire in fruits else it will bind one.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

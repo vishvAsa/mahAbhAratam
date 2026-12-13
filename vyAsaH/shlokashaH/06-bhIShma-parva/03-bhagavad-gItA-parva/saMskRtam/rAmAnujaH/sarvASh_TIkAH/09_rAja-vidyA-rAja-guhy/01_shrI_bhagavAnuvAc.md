@@ -56,7 +56,7 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.1 9.1
+Sloka 9.1
 
 यत् ज्ञात्वा Knowing which अशुभात् मोक्ष्यसे you will be released from all evil गुह्य तमं that utmost secret or confidential teaching विज्ञानसहितं along with specifics ज्ञानम् that knowledge which is of the form of devotional meditation अनसूयवे ते प्रवक्ष्यामि I will teach in detail to you who is without any jealousy.
 
@@ -77,7 +77,6 @@ The main teaching of this chapter is nature of Upasana.
 The terms राजविद्या, राजगुह्य म् etc praise and extol Bhaktiyoga and that is it is अर्थवाद which means प्रशंसावाक्यs. And the reasonableness of all these is justified which is उपपत्ति. By all these, it is concluded that the main teaching of this chapter is deciding the nature of Bhakti.
 
 इदं तु – The word तु indicates this is superior to Karmayoga and Jnanayoga. ते गु तमं – The word गुह्य तमम् is in superlative. It conveys several meanings – that it has been kept high confidential or it is the most secret teaching and that one should acquire this knowledge with utmost concentration, faith and devotion. It attracts one’s immediate attention. It is a great secret and so should be protected very carefully. One should not teach this to anyone and everyone. In the end also Krishna says – इदं ते नातप्स्काय नाभक्ताय कदाचन । न च अशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥ (18-67). It is very very valuable and capable of getting utmost benefits. All these are meant by the word गुह्य तमम्. भक्तिरूपम् उपासनाख्यं ज्ञानं विज्ञानसहितम् – उपासनगत-विशेषज्ञान-सहितम् – Here ज्ञानं in mula sloka means भक्तिरूपम् उपासनाख्यं ज्ञानम्. It is not mere knowledge but knowledge of the form of devotional meditation. विज्ञानसहितम् is commented as उपासनगतविशेषज्ञानसहितम् – the special knowledge of the various aspects or specifics of upasana. The words ज्ञन and विज्ञान told here are to be taken as per context. Earlier also it was told ज्ञानं तेऽहं सविज्ञानं इदं वक्ष्यामि अशेषतः (7-2) where ज्ञानम् means the knowledge of the essential nature of Paramatman and विज्ञानम् means the various unique attributes of Paramatman. Here it is about upasana.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

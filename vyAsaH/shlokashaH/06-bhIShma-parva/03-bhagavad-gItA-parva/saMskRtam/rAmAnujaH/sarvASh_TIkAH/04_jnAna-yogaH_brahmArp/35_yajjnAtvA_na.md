@@ -180,10 +180,7 @@ Sri Krsna will later on instruct that the nature of the self, dissociated from t
 
 This will be taught in next chapter as 'निर्दोषं हि’….
 
-’….
-
 ’…. ब्रह्मब्र ह्म means Atman there. The आत्मस्वरूप which is निर्दोषं is ब्रह्मशब्दवाच्यब्र ह्मशब्दवाच्य – addressed as Brahma. So they meditate upon the nature of Self which ma. So they meditate upon the nature of Self which is pure as equal to that of all other Individual Selves. If one आत्मस्वरूप is known all the आत्मस्वरूपs s are known because they are all having similar nature.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -240,10 +237,7 @@ And then you will see all beings without any exception in Me, because of the sim
 
 अथो मयि सर्वभूतानि अशेषेण द्रक्ष्यसि, मत्स्वरूपसाम्यात् परिशुद्धस्य सर्वस्य आत्मवस्तुनः – So you will see all sentients as equal to me. Because the nature of Self which is pure is equal to my nature which is also consciousness. The equality is in both being of the nature of consciousness.
 
-'इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः' (गीता 14
-
-14 14-2) इति हि वक्ष्यते; - This will be told as ‘Resorting to such knowledge they attain similarity with me’.
-
+'इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः' (गीता 14 14-2) इति हि वक्ष्यते; - This will be told as ‘Resorting to such knowledge they attain similarity with me’.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

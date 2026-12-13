@@ -40,11 +40,10 @@ Therefore, I deem all this to be a statement of facts as they are in reality, an
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.14 10.14
+Sloka 10.14
 
 केशव Hey Keshava, यत् मां वदसि whatever you are telling me एतत् सर्वम् all these ऋतं मन्ये I believe as true. भगवन् Hey Bhagavan, ते व्य क्ति the mode of your manifestation देवाः न विदुः the Gods to not know. दानवाः न Even the Danavas do not know. अतः सर्वम् एत एतत् यथावस्थितवस्तुकथनं मन्ये, न प्रशंसाद्यभिप्रायम् । यन्मां प्रति अनन्यसाधारणम् अनवधिकातिशयं स् वाभाविकंस्वाभाविकं तव ऐश्वर्यं कल्याणगुणानन्त्यं च वदसि । अतो भगवन् - निरतिशय ज्ञानशक्तिबलैश्वर्यवीर्यतेजसां निधे, ते व्य क्तिव्य क्ति – व्य ञ्जनप्रकारंव्य ञ्जनप्रकारं; न हि परिमितज्ञाना देवा दानवाः च विदुः ।  
 अतः सर्वम् एतत् यथावस्थितवस्तु यथावस्थितवस्तुकथनं मन्ये, न प्रशंसाद्यभिप्रायम् । यन्मां प्रति अनन्यसाधारणम् अनवधिकातिशयं स् वाभाविकंस्वाभाविकं तव ऐश्वर्यं कल्याणगुणानन्त्यं च वदसि - For that reason, whatever you are telling ME such as it is unique to yourself and not found in anyone else, is excellence unsurp it is unique to yourself and not found in anyone else, is excellence unsurpassed, your assed, your sovereignty is natural to you and your auspicious qualities are infinite, all these I believe is about reality told as it is and not told for praising oneself or other reasons.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

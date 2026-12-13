@@ -48,7 +48,7 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.3 17.3
+Sloka 17.3
 
 भारत Hey Arjuna, सर्वस्य श्रद्धा for everyone shraddhaa सत्वानुरूपा भवति would be as per their respective mind. अयं पुरुषः This embodied soul kshetrajna, श्रद्धामयः is a form of modification of shraddhaa. यः यत् श्रद्धः whatever is one’s shraddhaa सः स एव he will be verily according to that only.
 
@@ -59,7 +59,6 @@ For all persons shraddha will be just like their mind.
 सत्त्वानुरूपा – Here the word satva does not mean satva guna. Because sloka says सत्त्वानुरूपा सर्वस्य श्रद्धा भवति – if the word सत्त्व here means satva guna then there will no scope for division of shraddhaa into satva, rajas and tamas. It is not even that satva assists in all other types also. Because that would equally apply to qualities of rajas and tamas also. Then those two also would influence everything else. So these three would be existing in the form of main and accessory – अङ्ग-अङ्गि भाव. Hence for all these three types of shraddhaa what is commonly told as satva here in this sloka can only be अन्तःकरण as explained in bhashya and it is also indicative of देह, इन्द्रिय etc. श्रद्धामयः अयं पुरुषः - here the मयट् pratyaya is in विकारार्थ. The मयट् प्रत्यय has three applications – स् वार्थ, प्राचुर्यार्थ, and विकारार्थ. Like in अन्नमय it is विकारार्थ, in प्राणमय it is in स्वार्थ, and in आनन्दमय it is in प्राचुर्यार्थ. Here it is in विकारार्थ because other two do not make in this context. After telling in general that fruits are as per shraddhaa for all, the specific फलविशेष for those who have specific kind of shraddhaa is told as यो यत् श्रद्धः स एव सः. The reason why तादृशध्रद्धापरिणामः was told in bhashya – modification of shraddhaa – that if one performs punya karmas, one attains good fruits and so the fruits are primarily dependent on the nature of shraddhaa one has. Arjuna wanted to know what is the difference in the fruits obtained by people having different kinds of shraddhaa is the bhaava.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -191,8 +190,7 @@ Of whatever faith he is, viz., with whatever faith a man is possessed, that veri
 
 स एव सः - स तादृश श्रद्धापरिणामः – he will be that only. Means he will become according to that shraddha.
 
-shraddha. This is explained further r -
-
+This is explained further r -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

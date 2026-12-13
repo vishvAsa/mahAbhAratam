@@ -180,8 +180,6 @@ ivided devotion.
 
 तथा च श्रुतिः - 'नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यः तस्यैष आत्मा विवृणुते तनूं स् वाम्स्वाम् ।' (कठ. 2-23) इति – Shruti says, ‘This paramatman cannot be gained by meditation; HE cannot be realized either by continuous contemplation or by much hearing. Whoever this Paramatman choses, by him Paramatman can be attained. This paramatman reveals HIS OWN FORM to such a person’.
 
-person’.
-
 नाहं वेदैः - Vedas by their nature cannot be means and so it is explained as Vedas are objects of hearing, meditation, contemplation etc.
 
 न दानेन न चेज्यया – दान and इज्या include होम also and hence bhashya is याग दान होम तपोभिः. मद्भक्तिविरहितैः केवलैः – Shruti vakyas such as तमेतं वेदानुवचनेन ब्राह्मणा यज्ञेन दानेन तपसा (बृ. 6-4-22) etc clearly ordain that these are means only through bhakti and hence bhashya is मद्भक्तिविरहितैः केवलैः. अहम् एवं विधः - Bhagavan is telling about HIS form and it is not मनुष्यत्व in which he has manifested now because even then HE is अप्राकृत. So bhashya is यथावदवस्थितः अहम्.
@@ -195,7 +193,6 @@ So it is not to merely praise Bhakti but to stress that it is a necessity for ev
 So what is negated is mere श्रवण, मनन and निदिध्यासन because all these combined with Bhakti are ordained as means. The shruti यमेवैष वृणुते establishes that the quality that is necessary for
 
 Bhagavan to choose one is Bhakti only.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

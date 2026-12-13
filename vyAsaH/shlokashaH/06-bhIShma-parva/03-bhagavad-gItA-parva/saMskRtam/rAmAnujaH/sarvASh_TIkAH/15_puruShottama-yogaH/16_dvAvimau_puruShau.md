@@ -53,12 +53,11 @@ For that reason, listen to the quintessence of all Vedas from ME only Bhagavan s
 
 Bhaga Bhagavan said वेदैः च सर्वैः अहम् एव वेद्यः HE is only known from all Vedas and how is HE known is going to be told now.
 
-In Vedartha Sangraha, Bhashyakarar starts उपसंहार – conclusion in the end as follows: www.sadgopan.org
+In Vedartha Sangraha, Bhashyakarar starts उपसंहार – conclusion in the end as follows:
 
-लोके – As per the व्यु त्पत्ति, लोक्यते अनेन, the word लोक here denotes प्रमाण – valid testimony such as shruti, smruti and others. The meaning ‘in the world’ would not be appropriate in this context www.sadgopan.org because the Muktas or liberated selves are not in this world. And the pramanas meant here are,
+लोके – As per the व्यु त्पत्ति, लोक्यते अनेन, the word लोक here denotes प्रमाण – valid testimony such as shruti, smruti and others. The meaning ‘in the world’ would not be appropriate in this context because the Muktas or liberated selves are not in this world. And the pramanas meant here are,
 
 ‘अजो को जुषमाणोऽनुशेते जहात्येनां भुक्तभोगाम् अजोऽन्यः (ना) and others. तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Atman who is told as पुरुष does not undergo modifications in his essential nature and so the word क्षर is applicable only through body. That is explained thus. The bound selves only are called Jivas while the liberated selves are called Atmas only – muktatma.
-
 </details>
 </details>
 
@@ -112,7 +111,7 @@ One is the bound Self called as Kshara अक्षर एव च and the other 
 
 stras.
 
-तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Of them, the Purusha denoted by the word Kshara is called by the word Jiva www.sadgopan.org
+तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Of them, the Purusha denoted by the word Kshara is called by the word Jiva
 
 ब्रह्मादिस्तम्बपर्यन्तब्र ह्मादिस्तम्बपर्यन्त क्षरणस्वभाव-अचित्संसृष्ट-सर्वभूतानि – and including all the beings which are associated with matter and are of the nature of undergoing modification and includes beings all starting with d are of the nature of undergoing modification and includes beings all starting with Chaturmukha brahma and extending till the lowest of insects.
 
@@ -123,7 +122,6 @@ stras.
 association with body of brahma and such. That means when liberated he will of extraordinary form of असङ्कुचितज्ञानैकाकार – consciousness that never contracts as told in shruti स्वेन रूपेण अभिनिष्पद्यते (छा. 8-12-2). So the vyutpatti for word कूटस्थ can also be taken as कूटवत् तिष्ठति. So the meaning given here is अचित्संसर्गवियुक्तः for कूटस्थ who is told as अक्षरपुरुष. Here also for the word in singular it means all the liberated souls are having the same adjunct of the nature of
 
 अचित्संसर्गवियोग. That is explained with reason also as ‘नहि इतः पूर्वमनादौ काले मुक्तः एक एव’ along with Bhagavan’s own words mentioning multiplicity of liberated souls.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

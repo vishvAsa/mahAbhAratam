@@ -40,7 +40,7 @@ title = "12 परम् ब्रह्म"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.12 10.12 10.12, 13, 13
+Sloka 10.12, 13
 
 'यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति, तद्विजिज्ञासस्व, तद्ब्रह्मेति' (तै. उ. 3-1)
 
@@ -53,7 +53,6 @@ WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 'स यो ह वै तत्परमं ब्रह्मब्र ह्म वेद ब्रह्मैवब्र ह्मैव भवति' (मु. उ. 3-2-9) इति – One who does upasane on Brahman and asane on Brahman and perceives HIM, attains similarity with Brahman. Thus say the shrutis.
 
 यतो वा इमानि – This indicates the Brahman who is उपास्य – the object of meditation. In order to show that the Brahman who is the object of meditation is the one to be attained also and is
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -494,9 +493,7 @@ as to those who tell as told तुष्यन्ति च रमन्ति 
 
 28 28-32)
 
-कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (म. सभा. 38
-
-38 38-33)3) इति । तथा स् वयम्स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (म. सभा. 38 38-33)3) इति । तथा स् वयम्स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
 
 ऋषयः च सर्वे परावरतत्त्वयाथात्म्यविदः त्वाम् एव शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः । तथा एव देवार्षिः नारदः असितो देवलो व्यासः च – All the sages who know as is the real nature of the higher and the her and the lower order of reality have told that you are the Eternal, you are the one having the Vaikuntha as your abode, you are called by the word Purusha, you are the primeval god, the Immutable, and you are all pervading. And Narada who is a Devarshi and Asita, Deval and Asita, Devala and Vyasa also say the same.
 
@@ -512,29 +509,19 @@ as to those who tell as told तुष्यन्ति च रमन्ति 
 
 ‘ (म. अरण्य. 86. 86. 86-28,25), 28,25), 28,25), - The
 
-द्वारवतीक्षेत्र where Sri Krishna who is मधुसूदन lives is most sacred. He is the very same parama Purusha. This पुराणपुरुष is the embodiment of सनातनधर्म. ‘ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् ॥ पवित्राणां हि गोविन्दः पवित्रं परमुच्यते । पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम् ॥ त्रैलोत्रै लोक्यं पुण्डरीकाक्षो देवदेवः सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76
-
-76 76-24 24 24-28) – The learned Brahmins who know the Vedas and those who have the knowledge of the Atman or know the अध्यात्मविद्या – they all say that the great Krishna is an embodiment of सनातनधर्म. Govinda is t. Govinda is the most pure among whatever is pure.
+द्वारवतीक्षेत्र where Sri Krishna who is मधुसूदन lives is most sacred. He is the very same parama Purusha. This पुराणपुरुष is the embodiment of सनातनधर्म. ‘ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् ॥ पवित्राणां हि गोविन्दः पवित्रं परमुच्यते । पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम् ॥ त्रैलोत्रै लोक्यं पुण्डरीकाक्षो देवदेवः सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76 76-24 24 24-28) – The learned Brahmins who know the Vedas and those who have the knowledge of the Atman or know the अध्यात्मविद्या – they all say that the great Krishna is an embodiment of सनातनधर्म. Govinda is t. Govinda is the most pure among whatever is pure.
 
 he most pure among whatever is pure.
 
 He is the sacred among all that is sacred. The most auspicious among all that is auspicious. All the three worlds are this पुण्डरीकाक्ष who is the God of Gods and is सनातन. One who has a nature. One who has a nature beyond grasp, who is Madh beyond grasp, who is Madhusudana, that Hari lives there only. usudana, that Hari lives there only.
 
-तथा 'यत्र नारायणो देवः परमात्मा सनातनः । तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च ॥ तत्पुण्यं तत्परं ब्रह्मब्र ह्म तत्तीर्थं तत्तपोवनम् । तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः ।…
-
-…
-
-… आदिदेवो महायोगी यत्रास्ते मधुसूदनः । पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै ॥' (म. वन. 90
-
-90 90-28 28 28-32) – In the same way, where ever is Narayana who is सनातन, परमात्मा and देव, hey Arjuna, there lies the entire world, all the पुण्यतीर्थs (sacred waters), पुण्यक्षेत्रs s (holy shrines), that only is the sacred place. That place only is परब्रह्म. That is. That is तपोवन. All the. All the
+तथा 'यत्र नारायणो देवः परमात्मा सनातनः । तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च ॥ तत्पुण्यं तत्परं ब्रह्मब्र ह्म तत्तीर्थं तत्तपोवनम् । तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः ।… … आदिदेवो महायोगी यत्रास्ते मधुसूदनः । पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै ॥' (म. वन. 90 90-28 28 28-32) – In the same way, where ever is Narayana who is सनातन, परमात्मा and देव, hey Arjuna, there lies the entire world, all the पुण्यतीर्थs (sacred waters), पुण्यक्षेत्रs s (holy shrines), that only is the sacred place. That place only is परब्रह्म. That is. That is तपोवन. All the. All the
 
 देवर्षिs, s, s, सिद्धs, s, s, तपोधनाs all dwell there. Where ever dwells Madhusudana who is आदिदेव and
 
 महायोगि, that place is most sacred among all sacred places. You shall not have any doubt in thi, that place is most sacred among all sacred places. You shall not have any doubt in this s aspect.
 
-कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (महा. सभा. 38
-
-38 38-33) इति –
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (महा. सभा. 38 38-33) इति –
 
 Krishna only is the cause of the creation and delusion of all worlds. This world of movables and. This world of movables and immovables is created only for HIS Krishna’s sake.
 
@@ -547,7 +534,6 @@ The sloka त्रिलोक्यं पुण्डरीकाक्षः
 is explained in Vedartha Sangraha by Bhashyakarar as गम्भीराम्भस्समुद्भूत-सुमृष्टनाल-रविकरविकसित-पुण्डरीकदलामलायतेक्षणः. The smruti vakya – एष नारायणः श्रीमान् क्षीरार्णव निकेतनः - Indicates the meanings of नारायणानुवाक. The words श्रीमान्, क्षीरार्णवनिकेतनः give the meanings of the shruti vakyas – ह्रीश्च ते लक्ष्मीश्च प᳁यौ (पु.सू.), अम्भस्य पारे (ना), यमन्तस्समुद्रे (ना) etc. स् वयमेव ब्रवीषि – You who are स्वतः सर्वज्ञ and for Brahma and other also you are the गुरु and you are also telling me. The slokas भूमिरापोऽनलो etc quoted in Bhashya indicate Bhagavan’s सर्वशेषित्व, सर्वकारणत्व, सर्वशरीरित्व and others.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -623,12 +609,9 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन ।  
 परं ब्रह्मब्र ह्म परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि भवान् – You are the one extolled as परंब्रह्म, परंधाम, परमंपवित्रम् etc by shrutis.
 
-shrutis.
-
 तथा स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
 
 इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन – In the same way you also say, starting with ‘My prakruti is of eight-fold – earth, waters, fire, air, aakasha, mind, mahat mahat-tatva tatva and ahankaara-tatva tatva’ and ending with ‘I am the origin of the entire world and everything is made to ’ and ending with ‘I am the origin of the entire world and everything is made to function by ME only’.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

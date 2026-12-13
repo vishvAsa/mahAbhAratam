@@ -37,13 +37,11 @@ That gift which is given to unworthy recipients at wrong place and time, without
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.22 17.22
+Sloka 17.22
 
 अदेशकाले In a place and at a time against what is prescribed by shastra अपात्रेभ्यः यत् दानं दीयते daana that is given to unworthy recipients असत्कृतम् and daana given without due respect अवज्ञातं and uncourteously, तत् तामसमुदाहृतम् that is said to be taamasa daana. अदेशकाले अपात्रेभ्यः च यत् दानं दीयते, असत्कृतं - पादप्रक्षालनादिगौरवरहितम्, अवज्ञातं - सावज्ञम्, अनुपचारयुक्तम् यत् दीयते तत् तामसं उदाहृतम् ।
 
 Daana given in a place and at a time not prescribed by shastra and also to undeserving ones is taamasa daana. Also asatkrutam – means without respect like paada prakshaalana etc.
-
-etc.
 
 etc., and अवज्ञातम् – means with contempt or without the courtesy as ordained in shastra – what ever daana is given is said to be taamasa daana.
 
@@ -54,7 +52,6 @@ etc., and अवज्ञातम् – means with contempt or without the cou
 अवज्ञातम् – One should utter nice words – like ‘we are really blessed that you are receiving this daana, it is our bhagya that we have such a person as you receiving daana and so on’. If one thinks he is superior to the one receiving and neglects him while giving daana, it is taamasa daana. So even in proper place and time, सत्कार etc are necessarily to be followed.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

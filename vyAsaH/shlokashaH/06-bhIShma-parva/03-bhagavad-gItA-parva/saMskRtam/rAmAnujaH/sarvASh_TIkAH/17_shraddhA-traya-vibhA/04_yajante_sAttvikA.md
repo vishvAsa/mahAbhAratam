@@ -21,7 +21,7 @@ title = "04 यजन्ते सात्त्विका"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.4 17.4
+Sloka 17.4
 
 तद् एव विवृणोति –
 
@@ -31,7 +31,6 @@ After telling that Shraddhaa is of three types, saatvika, raajasa and taamasa an
 
 सात्त्विकाः Those who have abundance of satva guna देवान् यजन्ते worship the devas. राजसाः Those who have excess of rajo guna यक्षरक्षांसि worship yaksha and rakshasas अन्ये तामसा जनाः Others who have excess of taamasa gunas प्रेतान् भूतगणांश्च यजन्ते worship pretas and bhutas. सत्त्वगुणप्रचुराः सात्त्विक्या श्रद्धया युक्ता देवान् यजन्ते । दुःखासंभिन्नोत्कृष्टसुखहेतुभूतदेव-यागविषया श्रद्धा सात्त्विकी इति उक्तं भवति । राजसा यक्षरक्षांसि यजन्ते । अन्ये तु तामसाः जनाः प्रेतान् भूतगणान् यजन्ते । दुःखसंभिन्नाल्पसुखजननी राजसी श्रद्धा, दुःखप्राया अत्यल्पसुखजननी तामसी इत्यर्थः ।  
 सत्त्वगुणप्रचुराः सात्त्वि सात्त्विक्या श्रद्धया युक्ता देवान् यजन्ते – Those who have abundance of satvaguna will be endowed with saatvika shraddhaa and they worship the Devas through sacrifices etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

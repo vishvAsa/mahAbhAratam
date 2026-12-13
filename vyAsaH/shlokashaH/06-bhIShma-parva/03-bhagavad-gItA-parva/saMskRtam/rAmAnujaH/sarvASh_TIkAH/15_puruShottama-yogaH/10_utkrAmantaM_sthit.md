@@ -85,14 +85,11 @@ The deluded do not perceive the Atman (self) as a form of knowledge separate fro
 
 कदाचिद् अपि प्रकृतिपरिणामविशे प्रकृतिपरिणामविशेष मनुष्यत्वादि पिण्डात् विलक्षणं ज्ञानैकाकारं विमूढा न अनुपश्यन्ति – whatever state he is in, this Self is a sentient being very different from the bodies such as manushyatva and others which are nothing but modifications of prakruti and the Self is of the nature of only e nature of only consciousness – all these those who are deluded.
 
-www.sadgopan.org
-
 विमूढाः – मनुष्यत्वादि पिण्डा(कारा)त्माभिमानिनः – विमूढाः means those who are egoistic about the: means those who are egoistic about the bodies of manushyatva and others.
 
 गुणान्वितम् – This is the cause of everything else and hence has been told first. कदाचिदपि – उत्क्रमण and others told here denote all other states also. Considering that bhashya is कदाचिदपि न अनुपश्यन्ति – the deluded ones do not realize the existence of Atman in any state is the bhaava.
 
 मनुष्यत्वादि पिण्डाद्विलक्षणम् – All know themselves as अहम्. So how can it be said that they do not see Atman as the vyavahara is I eat, I see etc addressing Atman as differently only. The answer is they do not perceive the Self of the nature of only consciousness and as different from bodies of human and others.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

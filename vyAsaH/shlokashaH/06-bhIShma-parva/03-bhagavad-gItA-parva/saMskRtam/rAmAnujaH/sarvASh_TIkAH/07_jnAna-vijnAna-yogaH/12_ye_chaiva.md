@@ -76,9 +76,7 @@ title = "12 ये चैव"
 
 ये चैव सात्विका भावाः All those feelings known as सात्विक भावs which arise due to abundance of satva तामसाश्च and all those feelings which are taamasa तान् मत्त एव इति विद्धि know that all of them are caused by ME. अहं तु तेषु न But I am not in them. ते मयि they are in ME. किं विशिष्य अभिधीयते? सात्त्विकाः राजसाः तामसाः च जगति देहत्वेन इन्द्रियत्वेन भोग्यत्वेन तत्तद्धेतुत्वेन अवस्थिता ये भावाः तान् सर्वान् मत्त एव उत्पन्नान् विद्धि । ते मच्छरीरतया मयि एव अवस्थिता इति च । न तु अहं तेषु - न अहं कदाचिद् अपि तदायत्तस्थितिः, अन्यत्र आत्मायत्तस्थितित्वे अपि शरीरस्य, शरीरेण आत्मनः स्थितौ अपि उपकारो विद्यते, मम तु तैःन कश्चि द् कश्चि द् तथाविध उपकारः; केवल लीला एव प्रयोजनम् इत्यर्थः ।
 
-What is the need to say qualifying each and everything specifically? Being the forms of सात्विक, राजस, तामस being body, being senses, being the sense objects of enjoyment and being the causes of the respective objects, whichever object exists in this world, know that all those object are created by ME. Also know that being my body they are resid are created by ME. Also know that being my body they are residing in ME. ing in ME. न तु अहं तेषु – means I am never in a state dependent on them. With respect to other things however, though the body is under the control of the Self, the Self also has some dependence on the body for existence and that way the body is useful to the Self. But for ME however, there is no such use from them. Mere
-
-Mere लीला is only the benefit.
+What is the need to say qualifying each and everything specifically? Being the forms of सात्विक, राजस, तामस being body, being senses, being the sense objects of enjoyment and being the causes of the respective objects, whichever object exists in this world, know that all those object are created by ME. Also know that being my body they are resid are created by ME. Also know that being my body they are residing in ME. ing in ME. न तु अहं तेषु – means I am never in a state dependent on them. With respect to other things however, though the body is under the control of the Self, the Self also has some dependence on the body for existence and that way the body is useful to the Self. But for ME however, there is no such use from them. Mere लीला is only the benefit.
 
 किं विशिष्य अभिधीयते? - What was told in four slokas starting with रसोऽहमप्सु is concluded here as िं क विशिष्य अभिधीयते. The bhashya तत्तद्धेतुत्वेन indicates that the state of समष्टि is also included in this.
 
@@ -99,7 +97,6 @@ Krishna that HE is the sole efficient and material cause of everything.
 न तु अहं तेषु - न अहं कदाचिद् अपि तदायत्तस्थितिः – This may seem to indicate that HE is not present in them. But that would be against the fact that HE exists everywhere as inner controller or
 
 अन्तर्यामि. So the explanation is नाहं कदाचिदपि तदायत्तस्थितिः.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -167,10 +164,7 @@ To say it is not so, it is commented as केवल लीला एव प्�
 
 - a ruler is called so only because he has something to rule over. If nothing exists he cannot be called a ruler. In that way प्रमाणाधीन सत्ता of Paramatman – establishing HIM from pramanas for which one has to resort to Vedas and brahmasutras etc. and that becomes difficult. But that does not harm HIS very existence स्वाधीन सत्ता - as HE exists even without anything. Everything
 
-is his अधीन and HE is not under the control of anything else. This aspect is made clear here by
-
-Bhashyakarar.
-
+is his अधीन and HE is not under the control of anything else. This aspect is made clear here by Bhashyakarar.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

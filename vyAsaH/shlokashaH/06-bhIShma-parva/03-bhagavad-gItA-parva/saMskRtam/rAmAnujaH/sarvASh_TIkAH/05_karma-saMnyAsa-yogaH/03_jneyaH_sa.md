@@ -79,10 +79,7 @@ Because the desire that is obstructed leads to hatred. So when desire is absent,
 
 not be present. So the mula sloka has न द्वेष्टि first but according to meaning Bhashya explains न काङ्क्षति first and then न द्वेष्टि as तत एव न द्वेष्टि. The dualities cannot be totally eliminated, they have to be only tolerated. So Bhashya is द्वन्द्व सहः. This also implies that one who has राग and द्वेष cannot tolerate dualities. One who is not having काङ्क्षा and so द्वेष only can tolerate the pairs of opposites. The meaning of सुख in सुखं बन्धात् प्रमुच्यते is सौकर्य ease of practicing.
 
-The
-
 The सौकर्य or ease of practice of Karmayoga was told and now karmayoga and Jnanayoga are compared from the point of end result and karmayoga’s a’s a’s शैᯚय शैᯚय शैᯚय is going to be taught in the next few slokas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

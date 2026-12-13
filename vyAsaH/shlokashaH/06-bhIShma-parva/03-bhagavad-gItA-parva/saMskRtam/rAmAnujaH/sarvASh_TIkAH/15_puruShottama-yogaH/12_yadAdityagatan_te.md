@@ -21,14 +21,9 @@ title = "12 यदादित्यगतन् तेजो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-एवं रविचन्द्राग्नीनाम् इन्द्रियसन्निकर्ष-विरोधि-संतमसनिरसनमुखेन इन्द्रियानुग्राहकतया प्रकाशका प्रकाशकानां ज्योतिष्मताम् अपि प्रकाशक ज्ञानज्योतिः आत्मा मुक्तावस्थो जीवावस्थः च भगवद्विभूतिः इति उक्तम् - 'तद्धाम परमं मम ।' (15 ' (15-6) 'ममैवांशो जीवलोके जीवभूतः सनातनः ॥' (15 ' (15-7) इति । इदानीम् अचित्परिणामविशेषभूतम् आदित्यादीनां ज्योतिष्मतां ज्योतिः अपि भगवद्विभूतिः इत्याह – एवं रविचन्द्राग्नीनाम् इन्द्रियसन्निकर्ष-विरोधि-संतमसनिरसनमुखेन
-
-Thus
-
-Thus as told so far, sun, m sun, moo oo oon, fire and n, fire and others who help in removing the darkness which is obstructing the sense organs and the object sensed,
+एवं रविचन्द्राग्नीनाम् इन्द्रियसन्निकर्ष-विरोधि-संतमसनिरसनमुखेन इन्द्रियानुग्राहकतया प्रकाशका प्रकाशकानां ज्योतिष्मताम् अपि प्रकाशक ज्ञानज्योतिः आत्मा मुक्तावस्थो जीवावस्थः च भगवद्विभूतिः इति उक्तम् - 'तद्धाम परमं मम ।' (15 ' (15-6) 'ममैवांशो जीवलोके जीवभूतः सनातनः ॥' (15 ' (15-7) इति । इदानीम् अचित्परिणामविशेषभूतम् आदित्यादीनां ज्योतिष्मतां ज्योतिः अपि भगवद्विभूतिः इत्याह – एवं रविचन्द्राग्नीनाम् इन्द्रियसन्निकर्ष-विरोधि-संतमसनिरसनमुखेन Thus as told so far, sun, m sun, moo oo oon, fire and n, fire and others who help in removing the darkness which is obstructing the sense organs and the object sensed,
 
 इन्द्रियानुग्राहकतया प्रकाशकानां – ev even these sources of light, which assist the sense organs by en these sources of light, which assist the sense organs by illumin illuminat at ating objects, ing objects,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -96,8 +91,6 @@ That brilliance of the sun and other luminaries which illumines the whole univer
 
 इदानीम् अचित्परिणामविशेषभूतम् आदित्यादीनां ज्योतिष्मतां ज्योतिः अपि भगवद्विभूतिः इत्याह – Now the light of even Sun and other sources of light which are modifications of matter, that jyoti is also the s of matter, that jyoti is also the vibhuti of Bhagavan – means it is sheshabhuta to Bhagavan is being told.
 
-www.sadgopan.org
-
 After telling that that आत्मज्योति is the vibhuti of Bhagavan, the material sources of light which were told as different from Atmajyoti as they do not have the capacity to illumine the Atma Jyoti, even they are Bhagavan’s vibhuti is being told now.
 
 यत् आदित्यगतं तेजः That radiance which is in the Sun, अखिलं जगत् भासयते which illumines the entire world, चन्द्रमसि यत् that radiance which is in the Moon, अग्नौ यत् and the radiance in Fire, तत् तेजः that radiance मामकं विद्धि know as Mine. अखिलस्य जगतो भासकम् एतेषाम् आदित्यादीनां यत्तेजः तत् मदीयं तेजः - तैः आराधितेन मया तेभ्यो दत्तम् इति विद्धि ।  
@@ -107,12 +100,11 @@ After telling that that आत्मज्योति is the vibhuti of Bhagava
 
 तैः आराधितेन मया तेभ्यो दत्तम् इति विद्धि – that that that means, it was bestowed upon them by ME who was worshipped by them.
 
-How can the radiance of Sun be that of Bhagavan? How can one’s brilliance be others? Does it now show identity of Bhagavan and Sun and others? This doubt is answered as तैः तैः आराधितेन मया तेभ्यो दत्तम् – they have a worshipped ME and being pleased with their worship, I have bestowed this power unto them is the meaning. To attain any position such as that of agni, indra, vayu, surya, chaturmukha brahma and so on one has to worship Bhagavan and with his grace only it is possible to attain them. It is said युगकोटिसहस्राणि विष्णुमाराध्य पद्मभूः. Shrutis declare this as येन सूर्यस्तपति तेजसेद्धः (कठ. 3-9), न तत्र सूर्यो भाति न चन्द्रतारकम् नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति । (कठ. 5-15) and so on. Here the word तेजस् does not mean चैतन्यज्योति – that is the Atmasvarupa of the chetana in aditya, because it is said जगद्भासयतेऽखिलम्. The चैतन्य present in Aditya and others cannot www.sadgopan.org
+How can the radiance of Sun be that of Bhagavan? How can one’s brilliance be others? Does it now show identity of Bhagavan and Sun and others? This doubt is answered as तैः तैः आराधितेन मया तेभ्यो दत्तम् – they have a worshipped ME and being pleased with their worship, I have bestowed this power unto them is the meaning. To attain any position such as that of agni, indra, vayu, surya, chaturmukha brahma and so on one has to worship Bhagavan and with his grace only it is possible to attain them. It is said युगकोटिसहस्राणि विष्णुमाराध्य पद्मभूः. Shrutis declare this as येन सूर्यस्तपति तेजसेद्धः (कठ. 3-9), न तत्र सूर्यो भाति न चन्द्रतारकम् नेमा विद्युतो भान्ति कुतोऽयमग्निः । तमेव भान्तमनुभाति सर्वं तस्य भासा सर्वमिदं विभाति । (कठ. 5-15) and so on. Here the word तेजस् does not mean चैतन्यज्योति – that is the Atmasvarupa of the chetana in aditya, because it is said जगद्भासयतेऽखिलम्. The चैतन्य present in Aditya and others cannot
 
 illumine घट and others to us. Hence तेजः is explained as प्रकाशकत्वशक्तिः - power to illumine objects
 
 – means by removal of darkness in between.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

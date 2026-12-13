@@ -35,14 +35,13 @@ That sacrifice, performed to gain fruits, full of ostentation and with fame as i
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.12 17.12
+Sloka 17.12
 
 भरतश्रेष्ठ Hey Arjuna, फलम् अभिसन्धाय Desiring to attain meager and impermanent fruits अपिच and दम्भार्थं to get praised that he is performing such Yajna यः यज्ञः इज्यते whichever Yajna is performed, तं राजसं विद्धि know that as raajasa yajna. फलाभिसन्धियुक्तैः दम्भगर्भो यशःफलः च यः यज्ञ इज्यते, तं यज्ञं राजसं विद्धि – By those who desire some se who desire some benefits and associated with dambha and performed for the purpose of attaining fame only d with dambha and performed for the purpose of attaining fame only – whichever yajna is performed thus – know that as raajasa.
 
 दम्भार्थम् – Indicates दम्भहेतुकत्व – explained as दम्भगर्भम् – filled with dambha – which is desire in getting fame of the nature ‘this person performed such and such yajna’. Dambha is the cause of performing Yajna and not the fruit. They have desire in ऐहिकामुष्मिकफल – benefits attained here and other worlds. Raajasatva is due to this desire in ऐहिकामुष्मिकफल.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

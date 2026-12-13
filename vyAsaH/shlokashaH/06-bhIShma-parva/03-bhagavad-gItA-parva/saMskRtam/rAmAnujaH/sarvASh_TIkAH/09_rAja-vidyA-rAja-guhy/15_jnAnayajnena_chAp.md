@@ -15,10 +15,9 @@ title = "15 ज्ञानयज्ञेन चाप्यन्ये"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.15 9.15
+Sloka 9.15
 
 अन्येऽपि Some other upaasakas ज्ञानयज्ञेन च यजन्तः worshipping ME with the sacrifice of the form of knowledge बहुधा पृथक्त्वेन विश्वतो मुखं मां एकत्वेन उपासते – meditate on ME who is present as many separate entities in the form of this world having it as my mode as ONE who is qualified by the world.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

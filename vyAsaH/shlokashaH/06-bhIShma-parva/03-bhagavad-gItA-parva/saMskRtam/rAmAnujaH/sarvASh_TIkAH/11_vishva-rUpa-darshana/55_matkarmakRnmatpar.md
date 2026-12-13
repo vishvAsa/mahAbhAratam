@@ -17,10 +17,7 @@ title = "55 मत्कर्मकृन्मत्परमो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-यः One who मत्कर्मकृत् performs all karmas for my sake only मत्परमः has ME only as the ultimate goal मद्भक्तः and has bhakti in ME only सङ्गवर्जितः has detached himself from all other things सर्वभूतेषु निर्वैरः has no enemity with all beings सः such a person पाण्डव माम् एति Hey Arjuna, attains
-
-ME.
-
+यः One who मत्कर्मकृत् performs all karmas for my sake only मत्परमः has ME only as the ultimate goal मद्भक्तः and has bhakti in ME only सङ्गवर्जितः has detached himself from all other things सर्वभूतेषु निर्वैरः has no enemity with all beings सः such a person पाण्डव माम् एति Hey Arjuna, attains ME.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

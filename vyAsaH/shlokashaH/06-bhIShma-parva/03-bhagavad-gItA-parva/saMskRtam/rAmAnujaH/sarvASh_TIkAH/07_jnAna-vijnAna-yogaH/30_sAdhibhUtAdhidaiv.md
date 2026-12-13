@@ -34,16 +34,13 @@ Here, other alified persons distinct from those already mentioned (i.e., those w
 
 Here, because there is an addressing ये again, it can be inferred that these are di again, it can be inferred that these are different from the fferent from the
 
-अधिकारिs told earlier. What is told as – ‘those ‘those
-
-‘those ऐश्वर्यार्थिs (ones who are seeking wealth) who know ME along with अधिभूत and अधिदैव’ ’ ’ ’ – though this looks like a re-statement, it is to be taken as a
+अधिकारिs told earlier. What is told as – ‘those ‘those ऐश्वर्यार्थिs (ones who are seeking wealth) who know ME along with अधिभूत and अधिदैव’ ’ ’ ’ – though this looks like a re-statement, it is to be taken as a
 
 विधि or injunction. That is because this aspect has not been told earlier and is found newly here.
 
 In the same way, the aspect of साधियज्ञं is also ordained for all three categories of seekers without any distinction. Because the अर्थस्वभाव or nature of the object addressed is such. For all these three categories of seekers, the daily and occasional duties of the nature of महायज्ञs are ordained and are to be followed without fail. ते च - means they also will know ME in accordance to what they seek even at the time of leaving their body. Because of the words ते च, it means that those seekers after जरामरणमोक्ष told earlier are also included along with these in respect of knowing ME at the time leaving their body.
 
 And according to the nature of object addressed it is to be understood that even ज्ञानिs with know ME along with अधियज्ञ and they will also know ME in accordance to their final goal at the time of leaving their body.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

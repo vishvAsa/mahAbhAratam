@@ -22,7 +22,7 @@ title = "05 अन्तकाले च"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.5 8.5
+Sloka 8.5
 
 5 ।  
 5 ॥  
@@ -33,7 +33,6 @@ This is also common to all the three categories of seekers or hree categories of
 आदिभरत was thinking of the deer at the time of leaving the body and he attained the form similar to a deer. Similarly it is to be understood here also.
 
 इदमपि त्रयाणां साधारणम् - This is the brief answer to the question प्रयाणकाले च कथं ज्ञेयोऽसि? (8-2). So this is not just for a Jnanai but applicable equally to all the three categories of seekers. Four types of devotees were told आर्त, अर्थार्थि, जिज्ञासु and ज्ञानि and they were grouped into three categories – ऐश्वर्यार्थि, कैवल्यार्थि and भगवदर्थि. They all have to contemplate on different aspects and even at the time of death think of different aspects according to whatever they want to attain.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -81,12 +81,9 @@ Your might is infinite, of unsurpassed excellence. Here the term 'might' is used
 
 अनादिमध्यान्तम् – आदिमध्यान्तरहितम् – Means without beginning or middle or end. अनन्तवीर्यम् – अनवधिकातिशयवीर्यम् – one whose valour is of unlimited excellence; वीर्यशब्दः प्रदर्शनार्थः – The word
 
-वीर्य is indicative of all other attributes. अनवधिकातिशय ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधिम् इत्यर्थः – An
+वीर्य is indicative of all other attributes. अनवधिकातिशय ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधिम् इत्यर्थः – An abode of unsurpassable knowledge, strength, sovereignty, valour, power, brilliance is the meaning.
 
-An abode of unsurpassable knowledge, strength, sovereignty, valour, power, brilliance is the meaning.
-
-meaning. अनन्तबाहुम् – असंख्येयबाहुम्; - Infinite arms – means one who has innumerable arms.
-
+अनन्तबाहुम् – असंख्येयबाहुम्; - Infinite arms – means one who has innumerable arms.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

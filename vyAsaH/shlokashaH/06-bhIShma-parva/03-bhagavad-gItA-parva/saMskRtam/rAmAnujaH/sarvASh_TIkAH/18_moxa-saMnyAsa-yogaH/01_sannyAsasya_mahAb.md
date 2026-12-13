@@ -34,12 +34,11 @@ title = "01 सन्न्यासस्य महाबाहो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.1 18.1
+Sloka 18.1
 
 महाबाहो Hey Krishna, mahaabaaho, केशिनिषूदन one who destroyed the demon Keshi, संन्यास्य त्यागस्य च तत्त्वं the true nature of sanyaasa and tyaaga पृथक् वेदितुं हृषीकेश इच्छामि hey Paramatman,
 
 I would like to know separately.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -95,15 +94,11 @@ I would like to know separately.
 
 <details><summary>नरसिंहः (En)</summary>
 
-त्यागसंन्यासौ हि मोक्षसाधनतया विहितौ - ' 'न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः' (महाना. 8
-
-8 8-14)
+त्यागसंन्यासौ हि मोक्षसाधनतया विहितौ - ' 'न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः' (महाना. 8 8-14)
 
 त्यागसंन्यासौ हि मोक्षसाधनतया विहितौ – tyaaga and sanyaasa are enjoined as means to attaining liberat liberation as told in, ion as told in,
 
-'न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः' (महाना. 8
-
-8 8-14) – ‘Moksha cannot be attained by mere karma or through progeny or wealth. But some attained liberation only through tyaaga’,
+'न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः' (महाना. 8 8-14) – ‘Moksha cannot be attained by mere karma or through progeny or wealth. But some attained liberation only through tyaaga’,
 
 'वेदान्तविज्ञानसुनिश्चि तार्थाः वेदान्तविज्ञानसुनिश्चि तार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः । ते ब्रह्मलोकेब्र ह्मलोके तु परान्तकाले परामृतात् परिमुच्यन्ति सर्वे ॥' (म. ना) इत्यादिषु – Those who have clear understanding about the knowledge of Brahman and who have pure mind through sanyaasa yoga, such sages, at the end of Pralaya kaala, attain Paramatman who is superior to the liberated souls, and get liberated from the bondage’ and aramatman who is superior to the liberated souls, and get liberated from the bondage’ and such vedic statements.
 
@@ -111,7 +106,6 @@ I would like to know separately.
 
 We can recall the भाष्यावतारिका of sloka 25 of 9th chapter – देवान् देवयजो यान्ति पितॄन् यान्ति पितृव्रताः ।  
 भूतेज्या यान्ति भूतानि मद्भक्ता यान्ति मामपि. Bhashyakarar writes in avataarikaa – अहो महदिदं वैचित्र्यं, यदेकस्मिन्नेव कर्मणि वर्तमानाः सङ्कल्पमात्रभेदेन केचित् अत्यल्पफलभागिनः च्यवनस्वभावाश्च भवन्ति, केचन अनवधिकातिशयानन्द-परमपुरुष प्राप्तिरूप फलभागिनो अपुनरावर्तिनश्च भवन्ति । We have to note the word सङ्कल्पमात्रभेदेन. Karma is same. When one performs a yaaga offering Havis to Indra keeping in mind Indra only as the devataa who is being worshipped, and desiring to attain indraloka, he will get such fruit only which is impermanent and meager. While the yaaga is done with the idea that the devataa worshipped is ParamapuruSha who is antaryaami to Indra and without any desire in fruits, one gets unlimited incomparable and permanent benefits. It is just the sankalpa that is different in the same karma.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

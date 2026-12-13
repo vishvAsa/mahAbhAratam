@@ -138,8 +138,6 @@ But those who meditate on the un- -manifested, imperishable, that beyond sense-p
 
 तेषाम् उभयेषां के योगवित्तमाः - के स्वसाध्यं प्रति शीघ्रगामिनः इत्यर्थः – Among these two types of meditators who attains the goal the earliest? Is the meaning.
 
-meaning.
-
 'भवामि न चिरात्पार्थ मय्यावेशितचेतसाम् ॥' (12 ' (12-7) इति उत्तरत्र योगवित्तमत्वं शैघ्ᮬविषयम् शैघ्ᮬविषयम् शैघ्ᮬविषयम् इति हि व्य ञ्जयिष्यतेव्य ञ्जयिष्यते –
 
 ‘Hey partha, I will uplift them who are have fixed their mind on ME very soon’ – is told later meaning योगवित्तमत्व is about how soon they attain the goal.
@@ -159,7 +157,6 @@ end of that he will only attain जीवात्मसाक्षात्क
 additional notes For Yogavittamaah… Advaitis – The question raised here is whether saguna upasane is superior or nirguna upasane? Shankara says without sagunopasane one cannot do nirgunopasane at all. Nirgunopasane is better they say.
 
 Madhva – avyaktam etc is lakshmi upasane. Question here is whether bhagavadupasane is superior or lakshmi upasane. No where in gita so far there is any mention of lakshmi and hence it cannot be justified.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

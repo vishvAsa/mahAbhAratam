@@ -37,10 +37,7 @@ Bhashya for this sutra.
 
 Just as the Praanavayu is one though acting in several ways, Paramatman also being the support, controller and master of everything, the concomitant co-ordination of the form of ‘I am everything’ is because HE is pervading everything is told now.
 
-www.sadgopan.org
-
 अहं सर्वस्य च हृदि सन्निविष्टः I am residing in the heart of the entirety of the group of beings. मत्तः By ME only, means through ME only, स्मृतिः Remembrance, ज्ञानम् knowledge which arises out of direct perception and other valid means, अपोहनं absence of memory, all these happen. सर्वैः वेदैः By all Vedas, अहमेव I am only वेद्यः to be known. वेदान्तकृत् I am the one who bestows the fruits for all karmas ordained in the Vedas, वेदविदेव चाहम् and I am only the one who knows the essence of the Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -219,12 +216,9 @@ Therefore, the memory of all beings springs from Me alone. 'Memory' is knowledge
 
 पूर्वानुभूतविषयम् and अनुभव-संस्कारमात्रजं. In order to refute the argument that बाह्य विषयs or external objects are not related, पूर्वानुभूतविषयम् is used. In order to refute the argument of direct perception of remembering past things – प्रत्यभिज्ञानप्रत्यक्ष, अनुभव-संस्कारमात्रजम् the word मात्र is used to indicate that. Samskara is reminiscent impression – of previous experiences – knowledge arising from that is defined as smruti here.
 
-www.sadgopan.org
-
 ज्ञानम् - इन्द्रियलिङ्गागमयोगजो वस्तुनिश्चयः, - Bhashya mentions four प्रमाणs here or valid testimonies. Whether योगप्रत्यक्ष is accepted as separate testimony is clarified by swamy Deshika in his work न्यायपरिशुद्धि as – तत्रापि योगजप्रत्यक्षस्य प्राधान्यात् पृथक् व्य पदेशः । अन्तर्भावं च वक्ष्यामः. स्मृति is also यथार्थ प्रमाण but has its roots in direct perception. Taittiriya Aranyaka says स्मृतिः प्रत्यक्षमैतिह्य म् अनुमानश्च तुष्टयम् – etc. These are all analysed and finally three valid testimonies are established in our darshana as प्रत्यक्ष, अनुमान and शब्द. All others such as उपमान, उपलब्धि, अर्थापत्ति, ऐतिह्य etc.
 
 seen in other darshanas are all included in these only.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -315,8 +309,7 @@ l the Vedas.
 
 <details><summary>नरसिंहः (En)</summary>
 
-सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – The reason why हृदि सन्निविष्टः is told is explained thus. That is the place where knowledge which is the source of all functions originates. www.sadgopan.org
-
+सकलप्रवृत्तिनिवृत्तिमूल-ज्ञानोदयदेशे हृदि – The reason why हृदि सन्निविष्टः is told is explained thus. That is the place where knowledge which is the source of all functions originates.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -368,15 +361,11 @@ Indeed 'I am to be known from all the Vedas,' for I am the inner ruler of Agni, 
 
 सर्वं मत्संकल्पेन नियच्छन् अहम् आत्मतया सन्निविष्टः - Sloka says सन्निविष्टः - residing. In order to show it is not like आकाश or ether, bhashya is आत्मतया सन्निविष्टः. Ether also resides but Paramatman is residing as the Self. That आत्मत्व is established as सर्वं मत्संकल्पेन नियच्छन्. तथा आहुः श्रुतयः – तथा आहुः means in order to control HE entered into all and stays as Self of all. 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3-11) – This shruti indicates that he did अन्तःप्रवेश for the purpose of शासन of all – HE is self of all. 'यः पृथिव्यां तिष्ठन्' (बृ. उ. 3-7-3) 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो… यमयति ।' (बृ. उ. 3-7-22) – Establishes that HE resides within everything, he controls and he is the Atman, अन्तर्यामी - controls all from within. 'पद्मकोश प्रतीकाशं हृदयं चाप्यधोमुखम् ।' (तै. ना. 11) 'अथ यदिदमस्मिन् ब्रह्मपुरे दहरं पुण्डरीकं वेश्म' (छा. उ. 8।1।1) इत्याद्याः – These are pramanas that HE resides in the heart. =========== स् मृतयःस्मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17
 
-17 17-20) 'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12
-
-12 12-122) 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92) इत्याद्याः । स् मृतयःस्मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17
+17 17-20) 'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12 12-122) 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92) इत्याद्याः । स् मृतयःस्मृतयः च 'शास्ता विष्णुरशेषस्य जगतो यो जगन्मयः ।' (वि. पु. 1-17
 
 17 17-20) – Even the smrutis declare thus, ‘Vishnu who has become the whole world, and is residing in the heart rules over the entire world’
 
-'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12
-
-12 12-122) – ‘One who controls everyone and is more subtle than the most subtle ones’,
+'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12 12-122) – ‘One who controls everyone and is more subtle than the most subtle ones’,
 
 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92) इत्याद्याः – ’One who is the Controller, punisher, king and is residing in your heart’, and such others.
 
@@ -387,10 +376,7 @@ eart’, and such others. स् मृतयः च 'शास्ता वि�
 अतः अग्निसूर्यवायुसोमेन्द्रादीनां मदन्तर्यामिकत्वेन मदात्मकत्वात् तत्प्रतिपादनपरैः अपि सर्वैः वेदैः अहम् एव वेद्यः, ।  
 What is told in sloka as सर्वस्य चाहं हृदि सन्निविष्टः establishing HIS सर्वान्तरात्मत्व is only the reason why HE is known from all Vedas is indicated in bhashya here as अतः अग्नि etc. वेदैः च सर्वैः अहम् एव वेद्यः – Primarily I am only to be known from all Vedas which is declared loud and clear in veda vakyas such as नारायणं महाज्ञेयं (ना), वचसां वाच्यमुत्तमम् (जितन्ता) etc.
 
-www.sadgopan.org
-
 देवमनुष्यादिशब्दैः जीवात्मा इव – The Atman only is to be known mainly from words which denote sharira. Swamy Deshika picks pramanas for this from Manusmruti – देवत्वं गच्छन्ति, याति स्थावरतां नरः, वाचिकैः पक्षिमॄगताम् and so on. By these it is clear that the words manushya and others primarily mean Atman.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -459,11 +445,7 @@ I bring about the fruition of the Veda. 'Vedanta', here means the end, namely, t
 
 'प्रशासितारं सर्वेषामणीयांसमणीयसाम् ।' (मनु. 12-122) 'यमो वैवस्वतो राजा यस्तवैष हृदि स्थितः ।' (मनु. 8-92) इत्याद्याः – यमो वैवस्वतो रजा..तेन चेदविवादस्ते मा गङ्गां मा कुरून् गमः.
 
-www.sadgopan.org
-
 अतो मत्तः एव सर्वेषां स्मृतिः जायते, - Because of these, remembrance in all happens by MY grace only.
-
-nly.
 
 nly. स् मृतिःस्मृतिः - पूर्वानुभूतविषयम् अनुभव संस्कारमात्रजं ज्ञानम् – Knowledge arising out of the impressions or samskara of experiences of objects already experienced earlier is smruti.
 
@@ -490,10 +472,7 @@ nd am only the bestower of fruits as well’.
 
 वेदान्तकृत् वेदानाम् - 'इन्द्रं यजेत' (शत. ब्रा. 5-1-6) 'वरुणं यजेत' (शत. ब्रा. 2-3-37) इति एवमादीनाम् अन्तः – फलं – For the word वेदान्त, meanings such as उपनिषत् or ‘destruction of Vedas’ etc. would not be appropriate here and hence अन्तः is explained as वेदानां फलम्. The reason why the word अन्तः is interpreted this way is further explained as फले हि ते सर्वे वेदाः पर्यवस्यन्ति. This is also as per what Bhagavan said earlier 'अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।' (9-24).
 
-www.sadgopan.org
-
 'इन्द्रं यजेत' (शत. ब्रा. 5-1-6) 'वरुणं यजेत' (शत. ब्रा. 2-3-37) इति एवमादीनाम् – ऐन्द्रं दध्मावास्यायाम् (यजु. 2-5-4- 1), ऐन्द्रं पयोऽमावास्यायाम्, वारुणांश्च तुष्कपालान्निर्वपेत् (यजु. 2-3-12-1) and such vaakyas specifically ordaining sacrifices for Indra, varuna and others.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

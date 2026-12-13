@@ -100,7 +100,7 @@ You are only the pitamaha – grand father.
 
 Words give meaning in several senses. अभिधा वृत्ति is the literal sense. लक्षणा वृत्ति is secondary sense.
 
-sense. ध्वनि is suggestive meaning. Finally we say अपर्यवसान वृत्ति – complete sense. The other ways of interpreting meaning of words takes the meaning in limited sense. When we understand the meaning of words not limiting the connotation to the entity known such as vayu, tree, man yu, tree, man etc but extend the connotation till the inner-self अन्तर्यामि who is the self of all, it is अपर्यवसानवृत्ति and in that sense every word denotes Bhagavan who is self of all. That is told in this section.
+ध्वनि is suggestive meaning. Finally we say अपर्यवसान वृत्ति – complete sense. The other ways of interpreting meaning of words takes the meaning in limited sense. When we understand the meaning of words not limiting the connotation to the entity known such as vayu, tree, man yu, tree, man etc but extend the connotation till the inner-self अन्तर्यामि who is the self of all, it is अपर्यवसानवृत्ति and in that sense every word denotes Bhagavan who is self of all. That is told in this section.
 
 प्रपितामहः - Since it is not specifically told to who Bhagavan is prapitamaha, bhashya is सर्वेषां प्रपितामहः. च – This word indicates the Bhagavan only is the पितामहs. How is it possible that he is the great grand father to all is explained as सर्वासां प्रजानां पितरः प्रजापतयः, प्रजापतीनां पिता हिरण्यगर्भः, प्रजानां पितामहः, हिरण्यगर्भस्य अपि पिता त्वं प्रजानां प्रपितामहः. The प्रजापतिs are दक्षप्रजापति and others.
 
@@ -111,7 +111,6 @@ Sloka 11.39 (second half), 40 (first half)
 ते सहस्रकृत्वः नमः अस्तु I salute you a thousand times. नमः पुनश्च Salutation to you again. भूयः अपि नमः Again salutation to you. नमस्ते पुरस्तात् I salute you from the front. नमः अथ पृष्ठतश्च
 
 I salute you at the back. सर्व Hey Sarvaatmaka, the inner self of all, ते सर्वत एव नमः अस्तु I do namaskara to you from all sides.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

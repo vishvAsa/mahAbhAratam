@@ -28,8 +28,7 @@ title = "02 श्री भगवानुवाच"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.2 18.2
-
+Sloka 18.2
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -297,9 +296,7 @@ Likewise, the decisive teaching is about Tyaga alone in the statement: 'Hear My 
 
 ‘अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् । भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥ (18-12) इति परस्पर पर्यायता दर्शनात् च तयोः एकार्थत्वमङ्गीकृतम् इति निश्चीयते ।
 
-‘अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् । भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥ (18-12) इति – ‘Those
-
-‘Those who do not do tyaaga or do not renounce, for them three types of fruits of karmas will ensue after departing from here – undesirable, desirable, and mixed. While for those who have done sanyaasa, that never happens’ - thus
+‘अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् । भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥ (18-12) इति – ‘Those who do not do tyaaga or do not renounce, for them three types of fruits of karmas will ensue after departing from here – undesirable, desirable, and mixed. While for those who have done sanyaasa, that never happens’ - thus
 
 परस्पर पर्यायता दर्शनात् च – it is seen that they are used as synonyms mutually,
 
@@ -320,7 +317,6 @@ c. Also kaamya karmas would only help one to attain dharma, artha and kaama and 
 Bhashyakarar shows various slokas here where sanyaasa and tyaaga are used together in same sloka. Now the logic is further strengthened and it can be decided that the two words mean the same.
 
 तयोः एकार्थत्वमङ्गीकृतम् इति निश्चीयते – Swamy Deshikan observes – अङ्गीकृतम् इति निश्चीयते - accepted by whom – प्रतिवक्त्रा भगवता इति शेषः. Bhagavan is going to tell HIS view later. So it is accepted means accepted by Bhagavan Himself is the meaning. Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

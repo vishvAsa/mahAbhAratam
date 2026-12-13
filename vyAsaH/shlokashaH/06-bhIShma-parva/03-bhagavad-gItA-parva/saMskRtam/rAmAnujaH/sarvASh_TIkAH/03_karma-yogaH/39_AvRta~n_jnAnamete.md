@@ -101,9 +101,7 @@ The knowledge, about the self, of this embodied person (the Jiva) who is of the 
 
 Jnanayoga because for one who is in that state, knowledge covered by kaama would not be there. So this applies to all embodied souls who have not achieved Jnana yet. So Bhashya is
 
-ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis. The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for
-
-Self.
+ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis. The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for Self.
 
 आत्मविषयं ज्ञानम् – Knowledge about the Atman or the Self is covered. For an individual who is experiencing the fruits of karma, the sense experiences are not covered. So what is covered is made clear in the Bhashya as the knowledge about the Atman. This is his attributive knowledge.
 
@@ -114,7 +112,6 @@ which has a general meaning that one which can take any desired form. The demons
 Rakshasas can take any form such as bird etc. so they are कामरूपs. But that is not the meaning here. Here, in this context the meaning of कामरूपेण is ‘of the form of काम or intense desire’ told as कामाकारेण. विषयव्यामोहजननेन – Then how is it covering the knowledge about Atman? It is by creating deep interest in sense objects that it covers the knowledge of Self.
 
 नित्यवैरिणा आवृतं; - That which exists till Atma Sakshatkara happens and from beginningless time it is an enemy. So काम is called नित्यवैरि. दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन – The meaning of अनल is अलंभावराहित्य. Absence of idea of enoughness in anything which is worthy of attaining. But the word दुष्पूर indicates the idea of enoughness here is in sense objects which are not worthy of attaining and which can never be attained fully – it is said सेवनात्तु विवर्धते. Can the sense organs be satisfied fully by experiencing the sense objects in great measure? No. It is said that the more the experience, the more the desire. So it is दुष्पूर and hence is it also said as अनल. So the Bhashya is दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन. OR, the word अनल can mean अग्नि or fire which consumes anything without differentiation and any amount. In the same way, this काम also works.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

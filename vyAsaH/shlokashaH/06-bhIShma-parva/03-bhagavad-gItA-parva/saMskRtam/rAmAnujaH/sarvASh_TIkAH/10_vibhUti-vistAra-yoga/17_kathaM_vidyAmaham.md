@@ -41,7 +41,7 @@ I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and 'constantly m
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.17 10.17
+Sloka 10.17
 
 अहं योगी I being a bhaktiyoga nishtha – steadfast in Bhaktiyoga, त्वां सदा परिचिन्तयन् meditating on you all the time कथं विद्याम्? how can I realize you? भगवन् Hey Bhagavan, केषु च भावेषु in which all mental dispositions मया चिन्त्यः असि? are you to be meditated upon? (किमर्थं तत्प्रकाशनम्? इति अपेक्षायाम् आह ) – not in Appa’s book or Annangaracharya’s publication, 1941)
 
@@ -52,7 +52,6 @@ Sloka 10.17 10.17
 योगी – The meaning of this word according to Prakarana and according to what is told in sloka as सदा परिचिन्तयन् which is unique characteristic of Bhakti yoga, is commented as भक्तियोगनिष्ठः सन् as it denotes a Yogi who is very special among Yogis. The word सन् indicates it is not about one who has already realized the goal of such Yoga. Other bhashyas use पाठान्तर as योगिन् which is not accepted by our bhashya.
 
 सदा परिचिन्तयन् – The word सदा here indicates भक्त्या. Here Arjuna is asking the question of a साधक who wants to know about the object of meditation is detail. His bhagya is that the object of meditation is directly in front of him and Bhagavan is telling HIM – I am such and you meditate upon ME like this etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -20,8 +20,7 @@ title = "23 यः शास्त्रविधिमुत्सृज्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.23 16.23
-
+Sloka 16.23
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

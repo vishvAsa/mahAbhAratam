@@ -106,9 +106,6 @@ Among them, some in fear, on seeing Your extremely terrible and wonderful form, 
 <details><summary>नरसिंहः (En)</summary>
 
 तेषु एव केचिद् अति उग्रम् अति अद्भुतं च तव आकारम् आलोक्य भीताः प्राञ्जलयः स्वज्ञानानुगुणं स्तुतिरूपाणि वाक्यानि गृणन्ति - उच्चारयन्ति – Among them only some being extremely frightened on seeing your extremely scary and most marvelous form, utter sentences of the form of prayers according to their knowledge with folded hands.
-
-hands.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -96,12 +96,9 @@ Whatever host of beings are said to exist, they do not exist without Me as their
 
 भूतजातं मया आत्मतया अवस्थितेन विना यत् स्यात् न तद् अस्ति – If it is asked whether there is any being ed whether there is any being that does not have me as the inner Self, answer is such a thing does not exist.
 
-Here
-
 Here अप्रतीयमानम् includes अनुमान etc through which they are known.
 
 भूतजातं मया आत्मतया अवस्थितेन विना यत् स्यात् न तद् अस्ति । 'अहमात्मा गुडोकेश सर्वभूताशयस्थितः ।' (10 ' (10-20)
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

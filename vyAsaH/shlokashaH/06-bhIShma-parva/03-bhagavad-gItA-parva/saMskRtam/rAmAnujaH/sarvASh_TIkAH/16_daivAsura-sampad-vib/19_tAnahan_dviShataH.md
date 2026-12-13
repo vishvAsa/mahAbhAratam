@@ -15,11 +15,10 @@ title = "19 तानहन् द्विषतः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.19 16.19
+Sloka 16.19
 
 द्विषतः Those hating ME, क्रूरान् engaged in inauspicious, cruel deeds, नराधमान् the lowly of mankind, अशुभान् inauspicious ones, तान् such of those of demoniac nature, अजस्रम् always आसुरीषु योनिषु एव अहं क्षिपामि I will throw them into asura janmas or births of demoniac nature only. य एवं मां द्विषन्ति, तान् क्रूरान् नराधमान् अशुभान् अहम् अजस्रं संसारेषु जन्मजरामरणादिरूपेण परिवर्तमानेषु संतानेषु, तत्र अपि आसुरीषु एव योनिषु क्षिपामि - मदानुकूल्यप्रत्यनीकेषु एव जन्मसु क्षिपामि; तत्तज्जन्मप्राप्त्यनुगुण-प्रवृत्तिहेतुभूत-बुद्धिषु क्रूरासु अहम् एव संयोजयामि इत्यर्थः ।  
 य एवं मां द्विषन्ति, - Those who hate ME in this way,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

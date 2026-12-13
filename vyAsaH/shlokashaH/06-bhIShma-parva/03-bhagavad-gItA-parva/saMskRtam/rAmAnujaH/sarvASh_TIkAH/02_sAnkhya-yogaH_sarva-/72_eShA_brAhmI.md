@@ -209,9 +209,7 @@ taught: The knowledge about the real nature of the eternal Atman, the knowledge 
 
 This sloka does निगमन that is conclusion of the प्रकरण with the most important aspect in this context which is शान्ति or संसार निवृत्ति. It can also be said that the फल told in slokas 70, 71 and 72 as शान्ति, निर्वाण etc are having the same meaning. Also, in 4th chapter, Bhashyakarar comments ‘ज्ञानं लब्ध्वा परां शान्तिम् अचिरेणाधिगच्छति’ (4-39) as परं निर्वाणमाप्नोति. एषा ब्राह्मी स्थितिः - This sloka summarises all the aspects taught in the second chapter. Also it is clearly told that the fruits would come without fail.
 
-स्थितधीलक्षा – means the means to ज्ञानयोग of the nature of स्थितप्रज्ञता. ाह्मी – The सम्बन्धविशेष in this तद्धित is commented as ब्रह्मप्रापिका. The relation indicated by the तद्धित word is that it gets one association with
-
-Brahman.
+स्थितधीलक्षा – means the means to ज्ञानयोग of the nature of स्थितप्रज्ञता. ाह्मी – The सम्बन्धविशेष in this तद्धित is commented as ब्रह्मप्रापिका. The relation indicated by the तद्धित word is that it gets one association with Brahman.
 
 अन्तकाले – This is not about the moment when one leaves the body (प्राणवोयोगकाल). So it is commented as अन्तिमे वयसि. This is similar to what is told as अन्तिमे चेद्वयसि साधुवृत्तः’. Even if one has spent childhood, youth etc in experiencing the pleasures of the senses, if one retires from them in old age such a person also has the अधिकार for this yoga. Being so, one need not tell about those who have such steadfastness right from young age itself. The Kenopanishat says ‘इह चेदवेदीत् अथ सत्यमस्ति न चेदिहावेदीत् महती विनष्टिः’’ The words ब्रह्म, निर्वाण etc are about the Atman who is of blissful nature. This is told as सुखैकतानम् आत्मानम् in Bhashya.
 
@@ -224,7 +222,6 @@ sloka is talking mainly about only कर्मनिष्ठा? How can it be
 स्थितप्रज्ञतायोगसाधनभूता – The word योग is told along with स्थितप्रज्ञता here. This can be interpreted either as विशेषण-विशेष्यभाव or using द्वन्द्वसमास. In case of द्वन्द्वसमास it would mean स्थितप्रज्ञता and the योग of the form of आत्मसाक्षात्कार which is attained through स्थितप्रज्ञता. इति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायांब्र ह्मविद्यायांब्र ह्मविद्यायां योगशास्त्रे श्रीकृष्णार्जुनसंवादे सांख्ययोगो नाम द्वितीयोध्यायः
 
 समा समाप्तः
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

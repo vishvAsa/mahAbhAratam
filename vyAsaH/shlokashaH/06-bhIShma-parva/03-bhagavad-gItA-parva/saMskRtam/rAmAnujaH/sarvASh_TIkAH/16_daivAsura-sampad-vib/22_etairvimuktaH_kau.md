@@ -15,11 +15,10 @@ title = "22 एतैर्विमुक्तः कौन्तेय"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.22 16.22
+Sloka 16.22
 
 कौन्तेय Hey Arjuna, एतैः तमोद्वारैः from these gateways to darkness of knowledge त्रिभिः विमुक्तः which are kaama, krodha and lobha, one who is liberated नरः such a person आत्मनः श्रेयः आचरति does what is good to him. ततः Then परां गति याति he attains the supreme. एतैः - कामक्रोधलोभैः तमोद्वारैः - मद्विपरीतज्ञानहेतुभिः विमुक्तः नर आत्मनः श्रेय आचरति - लब्धमद्विषयज्ञानो मदानुकूल्ये प्रयतते, ततो माम् एव परां गति याति ।  
 एतैः - कामक्रोधलोभैः तमोद्वारैः – By these, means the doorways to ignorance namely kaama, krodha and lobha,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

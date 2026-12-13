@@ -29,7 +29,7 @@ That gift which is given grudgingly, viz., gift of useless things with a sly exp
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.21 17.21
+Sloka 17.21
 
 यत्तु But that which प्रत्युपकारार्थं either for returning some favour received earlier or expecting some favour in future, पुनः फलम् उद्दिश्य and again with the purpose of attaining fame and such benefits, वा परिक्लिष्टं दीयते offered with a bad feeling तद्दानं राजसं स्मृतम् such daana is said to be raajasa. प्रत्युपकार -कटाक्षगर्भं फलम् उद्दिश्य च परिक्लिष्टम् - अकल्याणद्रव्य कं अकल्याणद्रव्य कं यत् दानं दीयते तत् राजसम् उदाहृतम् ।
 
@@ -40,7 +40,6 @@ Keeping an eye on some favour in return whatever is given expecting some benefit
 These are all raajasa daana’s.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

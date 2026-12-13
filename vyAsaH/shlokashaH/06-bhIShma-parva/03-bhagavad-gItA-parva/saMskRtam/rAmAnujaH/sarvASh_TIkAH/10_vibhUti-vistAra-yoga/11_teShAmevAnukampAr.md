@@ -20,14 +20,13 @@ title = "11 तेषामेवानुकम्पार्थमहमज�
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.11 10.11 10.11 किं च –
+Sloka 10.11 किं च –
 
 Likewise- Elimination of obstacles blocking the rise of BuddhiYoga is going to be told.
 
 तेषामेव अनुकम्पार्थम् In order to grace them who meditate upon ME as told अहम् आत्मभावस्थः I make myself the object of their mind’s activities and भास्वता ज्ञानदीपेन with the lamp of knowledge that is glowing brilliantly अज्ञानजं तमः नाशयामि I destroy darkness of the form of ignorance caused by previous karmas.
 
 In order to grace such devotees only, I, आत्मभावस्थः - I stay in their mind being the object of their ct of their mind’s activities and enlightening them with my auspicious qualities, with the brilliant lamp of knowledge, I destroy the darkness of the form of indulgence in senses, which is opposed to knowledge, which is caused by ignorance of the form of प्राचीनकर्म karma of yore, and which has arisen due to continuously indulging in objects other than ME for long long time. Destruction of all obstacles to the rise of BuddhiYoga is told here.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

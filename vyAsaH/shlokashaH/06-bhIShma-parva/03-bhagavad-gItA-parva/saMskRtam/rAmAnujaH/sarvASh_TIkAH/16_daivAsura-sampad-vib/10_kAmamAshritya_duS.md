@@ -16,10 +16,9 @@ title = "10 काममाश्रित्य दुष्पूरम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.10 16.10
+Sloka 16.10
 
 दुष्पूरं कामम् Desires that are impossible of being fulfilled आश्रित्य having resorted to them, दम्भ मान मदान्विताः being filled with dambha, maana and mada, मोहात् Due to delusion अस᳅ाहान् गृहीत्वा having accepted what is prohibited by shastra अशुचिव्रताः प्रवर्तन्ते they live a life performing vratas etc which are not ordained in the shastra.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -15,13 +15,12 @@ That Dhrti by which one through unswerving Yoga sustains the activities of the m
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.33 18.33
+Sloka 18.33
 
 यया धृत्या By which dhruti मनःप्राणेन्द्रियक्रियाः the functions of mind, prana and senses, अव्य भिचारिण्या योगेन धारयते are supported or borne with single minded yoga, सा धृतिः that dhruti or steadfastness पार्थ Hey Arjuna, सात्त्विकी is saatvikee dhruti. यया धृत्या योगेन अव्य भिचारिण्या अव्य भिचारिण्या मनःप्राणेन्द्रियाणां क्रियाः पुरुषो धारयते, योगो - मोक्षसाधनभूतं भगवदुपासनम्, योगेन प्रयोजनभूतेन अव्य भिचारिण्या अव्य भिचारिण्या योगोद्देशेन प्रवृत्ताः तत्साधनभूता मनःप्रभृतीनां क्रियाः यया धृत्या धारयते, सा सात्त्विकी की इत्यर्थः ।  
 यया धृत्या योगेन अव्य भिचारिण्या अव्य भिचारिण्या – By which steadfastness, through unswerving single minded yoga,
 
 मनःप्राणेन्द्रियाणां क्रियाः पुरुषो धारयते, - a person supports or controls the functions of mind, praana and senses,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

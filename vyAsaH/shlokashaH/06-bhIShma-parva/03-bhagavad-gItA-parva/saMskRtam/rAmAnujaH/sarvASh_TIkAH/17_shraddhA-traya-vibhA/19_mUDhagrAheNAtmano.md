@@ -20,10 +20,9 @@ Deluded persons are those who lack correct understanding.
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.19 17.19
+Sloka 17.19
 
 मूढग्राहेण With the sankalpa devoid of viveka or knowledge of discrimination आत्मनो पीडया subjecting oneself to torture यत् तपः क्रियते whatever tapas is performed परस्य उत्सादनार्थं and for destroying others whatever tapas is performed तत् तामसमुदाहृतम् such tapas is known as taamasa tapas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

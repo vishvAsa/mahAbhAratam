@@ -69,8 +69,6 @@ There, in that existence, he regains the mental disposition for Yoga that he had
 
 यथा न अन्तरायहतो भवति, तथा यतते – He will put efforts in such a way that he will not be affected by any obstruction.
 
-obstruction.
-
 तेन पूर्वाभ्यासेन - पूर्वेण योगविषयाभ्यासेन सः योगभ्रष्टो हि अवशः अपि योगे एव ह्रियते – Due to the practice of Yoga done earlier such a Yogai who had his meditation discontinued due to some disturbance will be attracted towards Yoga even though he does not by himself yearn for it. gh he does not by himself yearn for it.
 
 प्रसिद्धं हि एतद् योगमाहात्म्यम् इत्यर्थः – That such greatness of Yoga is well known only is the meaning.
@@ -80,7 +78,6 @@ It was told in previous slokas that a Yogi who has discontinued Yoga before star
 तत्र जन्मनि – Meaning of तत्र in mula sloka is to be taken along with previous sloka and so it means तत्र जन्मनि. तम् एव पौर्वदैहिकं योगविषयं बुद्विसंयोगं लभते – The meaning of बुद्धिसंयोगं is explained as योगविषयं बुद्धिसंयोगम्. In the previous birth there was also present an intellect causing another birth but that
 
 बुद्धिसंयोग which causes संसार is rejected here. योगविषयं बुद्धिसंयोग is being endowed with an intellect or knowledge about Yoga.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

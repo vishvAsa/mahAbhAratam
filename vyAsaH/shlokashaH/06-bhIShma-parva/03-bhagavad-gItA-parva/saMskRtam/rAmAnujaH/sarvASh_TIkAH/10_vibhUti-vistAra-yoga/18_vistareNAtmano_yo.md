@@ -21,13 +21,12 @@ title = "18 विस्तरेणात्मनो योगम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.18 10.18
+Sloka 10.18
 
 जनार्दन Hey Janardana, आत्मनो योगं your being associated with the auspicious qualities विभूति च and about all the groups ruled by you विस्तरेण भूयः कथय telling me again in detail. अमृतं शृण्वतो मे Listening to your greatness which is like nectar to me तृप्तिः नास्ति हि I am never satiated. 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इति संक्षेपेण उक्तं तव स्रष्टृत्वादियोगं, विभूति - नियमनं च, भूयः विस्तरेण कथय । त्वया उच्यमानं त्वन्माहात्म्यामृतं शृण्वतो मे तृप्तिः न अस्ति हि । मम अतृप्तिः त्वया एव विदिता इति अभिप्रायः ।  
 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इति संक्षेपेण उक्तं तव स्रष्टृत्वादियोगं, विभूति - नियमनं च, भूयः विस्तरेण कथय – What was told briefly about you being the cause of creation etc as ‘I am the cause of s told briefly about you being the cause of creation etc as ‘I am the cause of creation of this entire world consisting of sentient and non-sentients and everything is made to function by ME only’ – that Yoga of the nature of being the creator etc of yours and your विभूति –
 
 the way you ruler over everything – please instruct me in detail again.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

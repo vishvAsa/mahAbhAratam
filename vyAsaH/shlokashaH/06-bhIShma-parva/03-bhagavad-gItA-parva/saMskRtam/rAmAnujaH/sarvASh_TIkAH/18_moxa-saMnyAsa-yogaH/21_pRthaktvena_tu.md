@@ -39,7 +39,7 @@ Whatever knowledge perceives in Brahmana etc., at the time of work, the entity k
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.21 18.21
+Sloka 18.21
 
 सर्वेषु भूतेषु In all beings पृथक्त्वेन due to brahmana and such different forms नानाभावान् even Atmans being different and of various kinds पृथक्विधान् and also eligible for being associated with phala and others यत् ज्ञानं वेत्ति that knowledge which causes such understanding तत् ज्ञानं राजसं विद्धि know that knowledge as raajasa. सर्वेषु भूतेषु - ब्राह्मणादिषु ब्राह्मणाद्याकारपृथक्त्वेन आत्माख्यान् अपि भावान् नानाभूतान् सितदीर्घादिपृथक्त्वेन च पृथग्विधान् फलादिसंयोगयोग्यान् कर्माधिकारवेलायां यद् ज्ञानं वेत्ति, तत् ज्ञानं राजसं वि विद्धि ।  
 सर्वेषु भूतेषु - ब्राह्मणादिषु – sarveshu bhuteshu means in all beings such as brahmana and others, ब्राह्मणाद्याकारपृथक्त्वेन – because the forms of brahmana and others are different,
@@ -57,7 +57,6 @@ Sloka 18.21 18.21
 सर्वेषु भूतेषु - ब्राह्मणादिषु ब्राह्मणाद्याकारपृथक्त्वेन आत्माख्यान् अपि भावान् नानाभूतान् सितदीर्घादि पृथक्त्वेन च पृथग्विधान् – Means being qualified by pruthaktva. In order to show there is no repetition in the use of the word पृथक् many times, that there is no पुनरुक्तिदोष – bhashya explains as ब्राह्मणाद्याकारपृथक्त्वेन, सितदीर्घादि पृथक्त्वेन च पृथग्विधान्. So the words पृथक्त्व, नानात्व, पृथग्विध – are
 
 explained as differences in jaati, visheshya or the qualified object and guna or qualities- जातिभेद विशेष्यभेद गुणभेद. सर्वेषु भूतेषु – Is about विशिष्टवस्तु and भावान् is addressing विशेष्य or qualified object which is the atman here and hence explained as अत्माख्यान् भावान्. फलादिसंयोगयोग्यान् कर्माधिकारवेलायां यद् ज्ञानं वेत्ति, - The words ज्ञानं वेत्ति is कर्तृत्वोपचार. Knows the knowledge – means knows as such or has such knowledge. That is raajasa. Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

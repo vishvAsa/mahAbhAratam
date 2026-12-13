@@ -75,9 +75,7 @@ The Lord said Behold My forms which are the foundation of all, hundreds upon tho
 
 एवं कौतूहलान्वितेन हर्षगद्गदकण्ठेन पार्थेन प्रार्थितो भगवान् उवाच –
 
-Being prayed thus by Arjuna who was full of curiosity and his voice choking due to excess joy, Bhagavan SriKrishna spoke thus – The cause of Bhagavan’s grace on Arjuna in the form of revealing HIS Divine Cosmic Form and while enquiring, the state of devotion of Arjuna are indicated in this part of the Bhashya avataaarika. In Mukundamala alwar tells the state of a bhakta, बद्धेनाञ्जलिना नतेन शिरसा गात्रैः सरोमोद्गमैः । कण्ठेन स्वरगद्गदेन नयनेनोद्गीर्ण बाष्पाम्बुना (मु.माला 20). That is indicated here as the state of
-
-Arjuna.
+Being prayed thus by Arjuna who was full of curiosity and his voice choking due to excess joy, Bhagavan SriKrishna spoke thus – The cause of Bhagavan’s grace on Arjuna in the form of revealing HIS Divine Cosmic Form and while enquiring, the state of devotion of Arjuna are indicated in this part of the Bhashya avataaarika. In Mukundamala alwar tells the state of a bhakta, बद्धेनाञ्जलिना नतेन शिरसा गात्रैः सरोमोद्गमैः । कण्ठेन स्वरगद्गदेन नयनेनोद्गीर्ण बाष्पाम्बुना (मु.माला 20). That is indicated here as the state of Arjuna.
 
 श्रीभगवानुवाच – Sri Bhagavan spoke thus -
 
@@ -87,12 +85,9 @@ Behold my forms, the refuge for everything. And hundreds and thousands, varied m
 
 सर्वाश्रयाणि – See the forms present in आदित्यमण्डल and such many places. The word आश्रय may indicate all आश्रितs also in secondary sense. शतशः सहस्रशः - This indicates that the forms of Lord are manifold such as पर, व्यू ह, विभव and so on and are innumerable and of non-material. The form seen in the आदित्यमण्डल and similar to that forms present in the आदित्यमण्डलs of countless Cosmic eggs (ब्रह्माण्डs) is also indicated. It is as said in Kathopanishta – रूपं प्रतिरूपो बहिश्च (कठ. 5-9). And these numbers indicate ananta – like in sahasra sheersha purushah.
 
-पश्य – Krishna is telling Arjuna to see – meaning HE will reveal HIMSELF in a way visible to
-
-Arjuna.
+पश्य – Krishna is telling Arjuna to see – meaning HE will reveal HIMSELF in a way visible to Arjuna.
 
 नानाविधानि – The variety is that every form has its own ornaments, weapons, signs, number of arms and so on and in that way the modes are innumerable.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

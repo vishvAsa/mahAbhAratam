@@ -72,11 +72,9 @@ title = "03 अश्रद्दधानाः पुरुषा"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.3 9.3
+Sloka 9.3
 
-परंतप Hey Arjuna, अस्य धर्मस्य अश्रद्दधानाः पुरुषाः people who do not have faith in this upasana माम् अप्राप्य मृत्युसंसारवर्त्मनि निवर्तन्ते return to Samsara which is of the form of death without attaining
-
-ME.
+परंतप Hey Arjuna, अस्य धर्मस्य अश्रद्दधानाः पुरुषाः people who do not have faith in this upasana माम् अप्राप्य मृत्युसंसारवर्त्मनि निवर्तन्ते return to Samsara which is of the form of death without attaining ME.
 
 Inspite of being eligible to practice this Upasana which is most enjoyable due to being about ME who is most dear and it is a means to attain ME who is परमनिःश्रेयस्, utmost benefit, it never perishes, such upasana even though people who are eligible to perform this if they do not have any urgency with faith to perform this bhakti, they largely remain in samsara which is of the form of death. Oh, it is so very surprising!
 
@@ -86,7 +84,6 @@ As told in previous sloka, here also it is told that one cannot attain liberatio
 Inspite of having the capability and eligibility to perform this Upasana, those who show no urgency in practicing this get caught in samsara only is the bhava. Having known that by its very nature as well as by means the fruits it begets, that it is easy to perform, that it is the most desirable thing for all – निरतिशयपुरुषार्थ and having known that its performance itself showers joy on the seeker, if people do not take it up, it is very surprising.
 
 They also know that संसार is अपुरुषार्थ of the highest order and still they do everything to get caught in it with great liking and seeing this Bhagavan is surprised is the bhava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

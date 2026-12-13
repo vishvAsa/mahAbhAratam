@@ -43,23 +43,14 @@ title = "12 अनिष्टमिष्टम् मिश्रम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.12 18.12
+Sloka 18.12
 
 भाष्यावतारिका - ननु कर्माणि अग्निहोत्रदर्शपूर्णमास-ज्योतिष्टोमादीनि महायज्ञादीनि च स्वर्गादिफलसम्बन्धितया शास्त्रैः विधीयन्ते ।  
-नित्यनैमित्तिकानाम् अपि ' 'प्राजापत्यं गृहस्थानाम्' (वि. पु. 1
+नित्यनैमित्तिकानाम् अपि ' 'प्राजापत्यं गृहस्थानाम्' (वि. पु. 1 1-6-37) इत्यादिफलसम्बन्धितया एव हि चोदना । अतः
 
-1 1-6-37) इत्यादिफलसम्बन्धितया एव हि चोदना । अतः
+तत्तत्फलसाधनस्वभावतया अवगतानां कर्मणाम् अनुष्ठाने बीजावापादीनाम् इव अनभिसंहितफलस्य अपि इष्टानिष्टरूपफलसम्बन्धः अवर्जनीयः,अतो मोक्षविरोधिफलत्वेन मुमुक्षुणा न कर्म अनुष्ठेयम् इति, अत उत्तरम् आह – ननु कर्माणि अग्निहोत्रदर्शपूर्णमास-ज्योतिष्टोमादीनि महायज्ञादीनि च स्वर्गादिफलसम्बन्धितया शा शास्त्रैः विधीयन्ते –There can be an object here: karmas such as agnihotra, darshapurna maasa, jyotishtoma and other such karmas and also pancha maha yajna and others are ordained as being associated with svarga and such fruits in shastras.
 
-तत्तत्फलसाधनस्वभावतया अवगतानां कर्मणाम् अनुष्ठाने बीजावापादीनाम् इव अनभिसंहितफलस्य अपि इष्टानिष्टरूपफलसम्बन्धः अवर्जनीयः,अतो मोक्षविरोधिफलत्वेन मुमुक्षुणा न कर्म अनुष्ठेयम् इति, अत उत्तरम् आह – ननु कर्माणि अग्निहोत्रदर्शपूर्णमास-ज्योतिष्टोमादीनि महायज्ञादीनि च स्वर्गादिफलसम्बन्धितया शा शास्त्रैः विधीयन्ते –There
-
-There can be an object here: karmas such as agnihotra, darshapurna maasa, jyotishtoma and other such karmas and also pancha maha yajna and others are ordained as being associated with svarga and such fruits in shastras.
-
-नित्यनैमित्तिकानाम् अपि ' 'प्राजापत्यं गृहस्थानाम्' (वि. पु. 1
-
-1 1-6-37) इत्यादिफलसम्बन्धितया एव हि चोदना – Even
-
-Even nitya and naimittika karmas are enjoined as being associated with attainment of prajapati loka and such fruits as in Vishnu Purana.
-
+नित्यनैमित्तिकानाम् अपि ' 'प्राजापत्यं गृहस्थानाम्' (वि. पु. 1 1-6-37) इत्यादिफलसम्बन्धितया एव हि चोदना – Even nitya and naimittika karmas are enjoined as being associated with attainment of prajapati loka and such fruits as in Vishnu Purana.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -204,9 +195,7 @@ Here the purport is this: Agnihotra, the great sacrifices etc. are obligatory th
 
 तथापि जीवनाधिकार-कामाधिकारयोः इव मोक्षाधिकारे च विनियोगपृथक्त्वेन परिह्रियते – even then the aspect of those karmas being used for different purposes is jjustified in respect of one desirous of ifferent purposes is jjustified in respect of one desirous of moksha just as it happens in respect of jeevanaadhikaara and kaamaadhikaara according to ‘viniyoga pruthaktva nyaaya’ – difference in appication. That way the doubt is cleared.. That way the doubt is cleared.
 
-मोक्षविनियोगः च - ' 'तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन' (बृ. उ. 4
-
-4 4-4-22) इत्यादिभिः इति – And the aspect of these karmas being used for the purpose of moksha is as told in shruti ‘Brahmanas desire to know HIM through performance of Yajnas, daana and tapas done along with anashana or fasting’.’.’.’.
+मोक्षविनियोगः च - ' 'तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन' (बृ. उ. 4 4-4-22) इत्यादिभिः इति – And the aspect of these karmas being used for the purpose of moksha is as told in shruti ‘Brahmanas desire to know HIM through performance of Yajnas, daana and tapas done along with anashana or fasting’.’.’.’.
 
 एतदुक्तं भवति – The answer to the doubt raised is given directly without use of any logic is indicated by this.
 
@@ -219,7 +208,6 @@ So karmas performed renouncing phala, sanga and kartrutva become means successiv
 becomes adhikaara. The fact that one is alive means he becomes adhikaari to perform agnihotra. That is said to be jeevanaadhikaara. To live, one has to consume food, food has to be bhagavatprasaada and that needs sandhya and others. So, one has to perform them as daily duties.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

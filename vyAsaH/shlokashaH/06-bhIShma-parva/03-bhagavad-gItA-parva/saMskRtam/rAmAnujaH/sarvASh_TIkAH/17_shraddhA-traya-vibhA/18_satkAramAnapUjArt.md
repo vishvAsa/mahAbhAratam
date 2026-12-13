@@ -20,12 +20,11 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.18 17.18
+Sloka 17.18
 
 सत्कार मान पूजार्थं In order to gain respect of others, so that others praise with words, and do namaskaras – in order to achieve all these, दम्भेन चैव and with a desire to attain fame that one is a tapasvee, यत् तपः क्रियते whatever tapas is performed तत् राजसं प्रोक्तं such tapas is said to be raajasa tapas. चलं And such tapas is not steady अध्रुवम् and is impermanent.
 
 मनसा आदरः सत्कारः, वाचा प्रशंसा मानः, शारीरो नमस्कारादिः पूजा - सत्कार means having respect in mind. मान means praising with words. पूजा is performing namaskaara which is done with the body. फलाभिसन्धिपूर्वकं सत्काराद्यर्थं च दम्भेन हेतुना यत् तपः क्रियते, तद् इह राजसं प्रोक्तम्, – Such tapas which is performed to achieve मनसा, वाचा and काया respect, praise, namaskaara and such fruits and out of दम्भ means for just gaining fame that one is a great tapasvee – such tapas is said to be raajasa tapas here. स् वर्गादिफलसाधनत्वेनस्वर्गादिफलसाधनत्वेन अस्थिरत्वात् चलम् अध्रुव अध्रुवम् – Becasue such tapas is the means to attain fruits of the nature of svarga and others which are temporary, such tapas itself is said to be unsteady and impermanent.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

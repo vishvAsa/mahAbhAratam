@@ -55,14 +55,11 @@ Becoming the 'digestive fire', or the fire of digestion, I function within the b
 
 वैश्वानरोभूत्वा – This means having जाठराग्नि as body. Paramatman who is सर्वशरीरि or has everything as his body, has entered into जाठराग्नि also and is denoted by the word वैश्वानर.
 
-www.sadgopan.org
-
 चतुर्विधम् अन्नम् – खाद्य is food that is chewed and taken. चोष्य is eaten without using teeth. लेह्य
 
 –
 
 that which is taken through tongue by licking, पेय – liquids which are drunk. प्राणापानसमायुक्तः - As told in अपानप्राणयोर्मध्ये प्राणापान समाहितः । समन्वितः समानेन सम्यक् पचति पावकः (भा. आनु. 246-23), the fire which glows due to the functions of air helps in digestion is the bhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

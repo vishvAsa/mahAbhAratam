@@ -307,9 +307,7 @@ is upalakshana).
 
 प्रजापतिवाक्य etc. That is because anothe etc. That is because another separate shruti vakya which says ‘Those who meditate r separate shruti vakya which says ‘Those who meditate upon Brahman denoted by the word Tapas with shraddha’ about परविद्या will become vyartha or futile.
 
-futile. (तद्य इत्थं विदुः - इत्थम् means परमात्म-शरीरभूत-जीवात्मा).).).). पञ्चाग्निविद्यायां च 'इति तु पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति' (छा. उ. 5-9-1) इति, ', 'रमणीयचरणाः …
-
-…
+(तद्य इत्थं विदुः - इत्थम् means परमात्म-शरीरभूत-जीवात्मा).).).). पञ्चाग्निविद्यायां च 'इति तु पञ्चम्यामाहुतावापः पुरुषवचसो भवन्ति' (छा. उ. 5-9-1) इति, ', 'रमणीयचरणाः …
 
 कपूयचरणाः' (छा. उ. 5-10
 
@@ -331,15 +329,7 @@ futile. (तद्य इत्थं विदुः - इत्थम् means
 
 तत्क्रतुन्यायाच्च – This gets justified by the ts justified by the तत्क्रतु न्याय also.
 
-also.
-
-परशेषतैकरसत्वं च 'य आत्मनि तिष्ठन् …
-
-…
-
-… यस्यात्मा शरीरम्' (श. ब्रा. मा. 14
-
-14 14-6-5-30) इत्यादिश्रुतिसिद्धम् – The fact that the Individual Self is परशेषतैकरस – gets joy only on observing subservience to paramatman is will established in shruti as ‘who is in the Self, who is different from Self, whom the Self does not know, for whom the Atman is body’ and so on.
+परशेषतैकरसत्वं च 'य आत्मनि तिष्ठन् … यस्यात्मा शरीरम्' (श. ब्रा. मा. 14 14-6-5-30) इत्यादिश्रुतिसिद्धम् – The fact that the Individual Self is परशेषतैकरस – gets joy only on observing subservience to paramatman is will established in shruti as ‘who is in the Self, who is different from Self, whom the Self does not know, for whom the Atman is body’ and so on.
 
 The summary of slokas starting with 23 and till 27 is told in this अवतरणिके. Along with अर्चिरादि, धूमादि मार्ग is also going to be told. One is for contemplation and other is to know that it is to be rejected.
 
@@ -367,10 +357,9 @@ It is accepted by all that he has अर्चिरादिगतिप्र�
 
 But the forward path for a जिज्ञासु is where there is difference of opinion.
 
-Sloka 8.23 8.23 8.23, 24, 24
+Sloka 8.23, 24
 
 भरतर्षभ Hey Respected of the Bharata Vamsha, यत्रकाले In which path shown by the Presiding Gods or Abhimaani Devas of Kaala, प्रयाताः योगिनः the four types of devotees having departed अनावृत्तिम् आवृत्ति च यान्ति attain non-return and retun तं कालं वक्ष्यामि I will teach you about that time. अत्र कालशब्दो मार्गस्य अहःप्रभृति संवत्सरान्त कालाभिमानिदेवताभूयस्तया मार्गोपलक्षणार्थः । यस्मिन् मार्गे प्रयाता योगिनो अनावृत्ति पुण्यकर्माणः च आवृत्ति यान्ति, तं मार्गं वक्ष्यामि इत्यर्थः ।
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

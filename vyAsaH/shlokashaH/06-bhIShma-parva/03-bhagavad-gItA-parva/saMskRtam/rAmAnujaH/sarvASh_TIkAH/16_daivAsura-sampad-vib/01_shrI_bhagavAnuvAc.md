@@ -151,10 +151,7 @@ Jnana. Because for सात्विकs all three karmayoga, jnanayoga and bha
 
 दानं - न्यायार्जितधनस्य पात्रे प्रतिपादनम् – Distributing wealth earned through righteous means to the ous means to the deserving ones.
 
-It is going to be told - दातव्य मिति दातव्य मिति यद्दानं दीयते अनुपकारिणे देशे पात्रे च काले च तद्दानं सात्विकं स्मृतम् । It
-
-It should be donated because one wants to give and not for any other benefit.
-
+It is going to be told - दातव्य मिति दातव्य मिति यद्दानं दीयते अनुपकारिणे देशे पात्रे च काले च तद्दानं सात्विकं स्मृतम् । It should be donated because one wants to give and not for any other benefit.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -307,14 +304,11 @@ Mind runs after sense objects. It is impossible to control it. One has to put gr
 
 <details><summary>नरसिंहः (En)</summary>
 
-इन्द्रियाणि हयानाहुः विषयान्स्तेषु गोचरान् बुद्धि तु सारथि विद्धि मनः प्रग्रह एव च. यज्ञः – फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम् – Performance of maha yajna and others as a form of worship of Bhagavan and without any desire in fruits thereof. स् वाध्यायःस्वाध्यायः - सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः, इति अनुसंधाय वेदाभ्यासनिष्ठा – Being
-
-Being steadfast in the study and reciting of Vedas with the understanding that the entire Vedas are establishing the mode of worship of Bhagavan and the nature of Bhagavan along with HIS Vibhuti which is inseparable from HIM.
+इन्द्रियाणि हयानाहुः विषयान्स्तेषु गोचरान् बुद्धि तु सारथि विद्धि मनः प्रग्रह एव च. यज्ञः – फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम् – Performance of maha yajna and others as a form of worship of Bhagavan and without any desire in fruits thereof. स् वाध्यायःस्वाध्यायः - सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः, इति अनुसंधाय वेदाभ्यासनिष्ठा – Being steadfast in the study and reciting of Vedas with the understanding that the entire Vedas are establishing the mode of worship of Bhagavan and the nature of Bhagavan along with HIS Vibhuti which is inseparable from HIM.
 
 यज्ञः - Without any desire in fruits and performed as bhagavad aradhana – यज्ञार्थात् कर्मणोऽन्यत्र लोकोयं कर्मबन्धनः what is told here is सात्विक यज्ञ as this is Moksha prakarana and later आसुरयज्ञ is going to be told as यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् (16-17). That is indicated in bhashya as फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम्. Here आदि in महायज्ञादि includes all नित्यनैमित्तिक कर्मs. स् वाध्यायः - What is told in taittiriya aaranyaka as स्वाध्यायोऽध्येतव्यः is specifically स्वशाखाध्ययन. But here it is explained in bhashya as वेदाभ्यासनिष्ठा as one has to contemplate on meanings known from all shakhes. सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः इति अनुसंधाय वेदाभ्यासनिष्ठा – when studying Vedas one should firmly know that the earlier part is भगवदाराधनप्रकार प्रतिपादक and the latter part establishes भगवत् स्वरूप. Both put together it is one shastra. Thus entire Veda establishes mode of worship of Bhagavan qualified by the two vibhutis. By this it is made clear how a mumukshu should do vedabhyasa. It is as told earlier यावानर्थ उदपाने सर्वतः सम्प्लुतोदके etc. All Vedas establish Bhagavan is told in shrutis as सर्वे वेदा यत्पदमामनन्ति (कठ. 2-1-5), सर्वे वेदा यत्रैकं भवन्ति (य.आ. 3-11-1) and so on. By this just as what is said in the Mundakopanishat mantra तमेवेकं ध्यायथ आत्मानम् अन्या वाचो विमुञ्चथ अमृतस्य एष सेतुः, other things are to be given up. Bhagavan has to be contemplated upon through Pranava as ओमित्येवात्मानं ध्यायथ. तपः - One who gets purified through tapas becomes eligible to all bhagavat kainkaryas such as archane etc. Tapas is said to be शास्त्रीयभोगसङ्कोच.
 
 Even if upavasa is not done on ekadashi, dvadashi vrata has to be done and it is separate it is said. That is told as dvadashyupavaasa OR it can be the paaraNe done on dvaadashi following ekadashi upavaasa.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

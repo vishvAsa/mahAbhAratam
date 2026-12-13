@@ -20,12 +20,9 @@ title = "10 योगी युञ्जीत"
 
 <details><summary>नरसिंहः (En)</summary>
 
-योगी Such a yoganishtha सततं every day रहसि स्थितः staying in an isolated place एकाकी being alone यतचित्तात्मा having conquered buddhi and mind निराशीः not being interested in anything other than the Self अपरिग्रहः not having the idea of ownership in anything other than achieving the vision of the Self आत्मानं युञ्जीत should be established in the meditation of the nature of the
-
-Self.
+योगी Such a yoganishtha सततं every day रहसि स्थितः staying in an isolated place एकाकी being alone यतचित्तात्मा having conquered buddhi and mind निराशीः not being interested in anything other than the Self अपरिग्रहः not having the idea of ownership in anything other than achieving the vision of the Self आत्मानं युञ्जीत should be established in the meditation of the nature of the Self.
 
 योगी means one who is steadfast in Karmayoga as told earlier सततं means every day during the specified time of practicing Yoga, आत्मानं युञ्जीत – means make Self enjoined which means make Self perceivable. रहसि – means staying in an uninhabited slient place, एकाकी – even there making sure that there is no second person present, यतचित्तात्मा – having controlled the mind and chitta, निराशीः - not desiring anything other than the Self, अपरिग्रहः - not having the idea of ‘mine’ in anything other than Self, make Self perceivable.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

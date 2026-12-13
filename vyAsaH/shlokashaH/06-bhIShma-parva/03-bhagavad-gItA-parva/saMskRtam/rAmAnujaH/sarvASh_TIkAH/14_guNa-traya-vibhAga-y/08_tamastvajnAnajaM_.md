@@ -161,10 +161,9 @@ d to be done. So it is wrong-doing. For eg. Reciting mantra without proper svara
 
 आलस्यं कर्मसु अनारम्भस्वभावः, स्तब्धता इति यावत् – आलस्य is being of the nature of not starting work s being of the nature of not starting work itself.
 
-itself. स्तब्धता means not moving or just lying down without engaging in action or feeling lazi to do work. That is due to tamas. It is said during this state some senses are not functioning.
+स्तब्धता means not moving or just lying down without engaging in action or feeling lazi to do work. That is due to tamas. It is said during this state some senses are not functioning.
 
 प्रमाद – this means अनवधान non attention. It makes one enegage on what is not to be done. It causes one to be born in evil births. How can that cause bondage is explained as कर्तव्यात् कर्मणः अन्यत्र प्रवृत्तिहेतुभूतम् अनवधानम्. It makes one engage in acts other than ordained duties. आलस्य – Not starting what ought to be done also causes one to be born in evil births. Manu says अकुर्वन् विहितं कर्म निन्दितं च समाचरन् । प्रसजंश्च इन्द्रियार्थेषु प्रायश्चि त्तीयते नरः ॥. निद्रा – sleep has the states of dream state and deep sleep. तत्र बाह्ये न्द्रियप्रवर्तनोपरमः स्वप्नः । मनसः अपि उपरतिः सुषुप्तिः. Though we are always in tamas, why only nidraa is told which happens sometimes only? When senses get tired due to continuous functioning, to give them rest nidraa happens. In sushupti everything is quiet and only prana is active. How can this become cause of bondage is because it prevents one from performing ordained duties. Lead to one performing duties at wrong times or not doing at prescribed times and so on. That is how it binds the Self.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

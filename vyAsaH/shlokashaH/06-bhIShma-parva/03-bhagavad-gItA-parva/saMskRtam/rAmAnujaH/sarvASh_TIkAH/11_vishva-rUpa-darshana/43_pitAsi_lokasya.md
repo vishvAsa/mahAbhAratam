@@ -53,7 +53,7 @@ O Being of matchless greatness! You are the father of this world, of all that mo
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 11.43 11.43
+Sloka 11.43
 
 चराचरस्य अस्य लोकस्य For this world consisting of the movables and the immovables त्वं पितासि you are the father. गरीयान् You are the great one. गुरुः पूज्यः You are to be worshipped by all being the Guru. अप्रतिम प्रभाव O Lord, of incomparable greatness! लोकत्रये अपि त्वत्समः अन्यः नास्ति In all three worlds there is no one equal to you. अभ्यधिकः कुतः That being the case, how can there be anyone greater than you?
 
@@ -64,7 +64,6 @@ Sloka 11.43 11.43
 अस्य लोकस्य गुरुः च असि – You are also the Guru of this world.
 
 अतः त्वम् अस्य चराचरस्य लोकस्य गरीयान् - पूज्यतमः – And for that reason you are the most exalted one, most worthy of worship.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

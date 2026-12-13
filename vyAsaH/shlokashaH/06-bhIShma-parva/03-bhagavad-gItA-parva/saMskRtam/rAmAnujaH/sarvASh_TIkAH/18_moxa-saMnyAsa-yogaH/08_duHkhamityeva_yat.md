@@ -23,11 +23,10 @@ title = "08 दुःखमित्येव यत्कर्म"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.8 18.8
+Sloka 18.8
 
 यत् कर्म Tha karma which ought to be done कायक्लेशभयात् due to fear of bodily strain दुखम् इत्येव त्यजेत् one who gives up as it causes grief only सः राजसं त्यागं कृत्वा such a person, having done raajasa tyaaga त्यागफलं the fruits of that tyaaga नैव लभेत् he will never get. यद्यपि परम्परया मोक्षसाधनभूतं कर्म; तथापि दुःखात्मक-द्रव्यार्जन-साध्यत्वात् बह्वायासरूपतया कायक्लेशकरत्वात् च मनसः अवसादकरम् इति तद्भीत्या योगनिष्पत्तये ज्ञानाभ्यास एव यतनीय इति यो महायज्ञा महायज्ञाद्याश्रमकर्म परित्यजेत्, स राजसं रजोमूलं त्यागं कृत्वा तद् अयथावस्थित-शास्त्रार्थरूपम् इति ज्ञानोत्पत्तिरूपं त्यागफलं न लभेत् । ' 'अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥' (18 ' (18-31) इति हि वक्ष्यते । न हि कर्म दृष्टद्वारेण मनः प्रसादहेतुः । अपि तु भगवत्प्रसादद्वारेण ।  
 यद्यपि परम्परया मोक्षसाधनभूतं कर्म; - Even though karma is saadhana or me means to liberation ans to liberation successively,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

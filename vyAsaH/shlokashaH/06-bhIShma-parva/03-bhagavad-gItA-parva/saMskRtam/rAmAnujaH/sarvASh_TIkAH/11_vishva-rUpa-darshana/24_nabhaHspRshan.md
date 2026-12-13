@@ -53,22 +53,13 @@ The term 'Nabhas' denotes the Supreme Heaven (Parama-Vyoman), which is beyond th
 
 <details><summary>नरसिंहः (En)</summary>
 
-नभःस्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many colours, व्यात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा having seen you who are such, प्रव्य थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति न विन्दामि I am unable to support myself शमं च and do not have peace of mind too. नभःशब्दः, ', 'तदक्षरे परमे व्योमन्' (महा. 1-2) 'आदित्यवर्णं तमसः परस्तात्' (श्वेश्वे. उ. 3-8,
+नभःस्पृशं One who has touched the divine Vaikuntha, दीप्तम् has divine radiance, अनेकवर्णं of many colours, व्यात्ताननं having mouths open widely, दीप्तविशालनेत्रं having broad blazing eyes त्वां दृष्ट्वा having seen you who are such, प्रव्य थितान्तरात्मा my mind is filled with fear. विष्णो Hey Vishnu, धृति न विन्दामि I am unable to support myself शमं च and do not have peace of mind too. नभःशब्दः, ', 'तदक्षरे परमे व्योमन्' (महा. 1-2) 'आदित्यवर्णं तमसः परस्तात्' (श्वेश्वे. उ. 3-8, 8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
 
-8,
-
-8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
-
-25 25-5) 'यो अस्याध्यक्षः परमे व्योमन्' (ऋवसं. 8-9-17
-
-8,
-
-8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
+25 25-5) 'यो अस्याध्यक्षः परमे व्योमन्' (ऋवसं. 8-9-17 8, यजु. आ. 3-13-1) 'क्षयन्तमस्य रजसः पराके' (ऋक्स. 2-6-25
 
 25 25-5) 'यो अस्याध्यक्षः परमे व्योमन्' (ऋवसं0 8।9।17
 
 17।7) इत्यादिश्रुतिसिद्ध-त्रिगुणप्रकृत्यतीत-परमव्योमवाची, - The word नभः here means: here means परमव्योम or the Supreme Akasha paramapada which is superior to and different from the Prakruti Mandala made of Satva, Rajas and Tamas and well established in shrutis ‘In that Parama Vyoma which is imperishable’, ‘He who has the hue of Aditya and beyond Tamo loka which is prakruti mandala’, ‘One who resides hich is prakruti mandala’, ‘One who resides in the world beyond the Rajo loka or prakruti mandala’, ‘He who is the ruler of the Supreme Heaven’ and so on.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

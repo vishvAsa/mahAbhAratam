@@ -33,11 +33,7 @@ title = "+रामानुजः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-' (11।11,13)
-
-11,13)
-
-11,13) इति हि वक्ष्यते ।  
+' (11।11,13) 11,13) इति हि वक्ष्यते ।  
 एवं भक्तियोगनिष्पत्तये तद्विवृद्धये च – Thus for the onset of Bhaktiyoga and for its gradual progress,
 
 सकलेतरविलक्षणेन स्वाभाविकेन भगवदसाधारणेन कल्याणगुणगणेन सह – Along with the hosts of auspicious qualities which are unique to Bhagavan that are natural to HIM and that are distinct and different from the qualities of every other entity,
@@ -45,7 +41,6 @@ title = "+रामानुजः"
 Bhagavan’s presence as the inner Self of all and due to that only the entire group of substances consisting of sentient and non-sentients, that are different from Bhagavan being HIS body,
 
 तदायत्तस्वरूपस्थितिप्रवृत्तित्वं च उक्तम् – they all have their essential nature, sustenance and functioning depending on HIM was told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -88,11 +83,7 @@ The living and inanimate entities, constituting His body, depend on Him for thei
 
 तथा एव भगवत्प्रसादाद् अनन्तरं द्रक्ष्यति । 'सर्वाश्च र्यमयं सर्वाश्च र्यमयं देवमनन्तं विश्वतोमुखम् ॥' 'तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा ।' (11
 
-' (11।11,13)
-
-11,13)
-
-11,13) इति हि वक्ष्यते – In the same way he sees Bhagavan with HIS grace. It is going to be told as ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11-11), ‘ 11), ‘ 11), ‘I saw this entire varied world existing in a part of HIS body’ (11-13). 13).
+' (11।11,13) 11,13) इति हि वक्ष्यते – In the same way he sees Bhagavan with HIS grace. It is going to be told as ‘That Lord who is of most wonderful nature, limitless and vishvatomukha’ (11-11), ‘ 11), ‘ 11), ‘I saw this entire varied world existing in a part of HIS body’ (11-13). 13).
 
 This is the सङ्गतिभाष्य – which gives the सङ्गति or transition from the previous chapter to the current chapter. That is indicated by Bhashyakarar. Krishna taught Arjuna all these without any interruption – धाराकार but the prakaranas (or chapters) are indicated in Bhashya based on subject matter for our understanding. The eleventh chapter is hailed by all acharyas –
 
@@ -101,7 +92,6 @@ This is the सङ्गतिभाष्य – which gives the सङ्ग�
 In order to begin the विश्वरूपाध्याय the meanings of the विभूत्यध्याय are summarized as एवं भक्तियोगनिष्पत्तये. Having heard and known the विभूति of Bhagavan, Arjuna developed devotion and his devotion increased steadily. And that lead to his desire to see Bhagavan’s real form directly. Arjuna heard the glory of Bhagavan’s vibhuti directly from Bhagavan HIMSELF. That indicates his आप्ततमत्व. And that made Arjuna realize tha whatever Lord Krishna taught him was all true and as is. If he had heard from anyone else, inspite of desiring to see Bhagavan, he could not have prayed this way for a direct vision. As per what Bhagavan taught Arjuna starting with अहं सर्वस्य प्रभवः (10-8) and establishing that विष्टभ्याहमिदं कृत्स्नम् एकांशेन स्थितो जगत् (10-42), HE reveals his Vishvarupa to Arjuna.
 
 Bhagavan’s कल्याणगुणयोग is स्वाभाविक. Even Jivatmas hava अष्टगुणs but it is given by Bhagavan and not स्वाभाविक. But Bhagavan’s is स्वाभाविक.
-
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

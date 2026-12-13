@@ -22,8 +22,7 @@ title = "06 यथाऽऽकाशस्थितो नित्यम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.6 9.6
-
+Sloka 9.6
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

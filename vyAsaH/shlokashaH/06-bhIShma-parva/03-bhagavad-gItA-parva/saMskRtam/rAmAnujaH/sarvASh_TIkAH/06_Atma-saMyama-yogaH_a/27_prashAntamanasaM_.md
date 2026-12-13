@@ -14,11 +14,8 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-27
-
 27 ॥॥॥॥  
 प्रशान्तमनसम् One who has a calm mind अकल्मषं without impurities शान्तरजसं without the quality of Rajas ब्रह्मभूतम् staying fixed in the contemplation of the Self एनं योगिनम् to such a yogi उत्तमं सुखम् उपैति हि this supreme happiness of the experience of the Self seeks. प्रशान्तमनसम् - आत्मनि निश्च लमनसम् निश्च लमनसम्, तत एव हेतोः दग्धाशेषकल्मषं, - प्रशान्तमनसम् means one who has his mind firmly established in the Self, and for that reason only having all impurities burnt away,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

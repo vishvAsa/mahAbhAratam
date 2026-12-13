@@ -93,12 +93,9 @@ Of a person whose attachment to all objects is gone because of his mind being es
 
 उक्तलक्षणयज्ञादिकर्मनिर्वृत्तये वर्तमानस्य पुरुषस्य बन्धहेतुभूतं प्राचीनं कर्म समग्रं प्रविलीयते निःशेषं क्षीयते – For such a person who is engaged in proper means as taught without any obstructions, all the karmas which are obstructing the attainment of the vision of the Self would get completely destroyed.
 
-Here प्रविलीयते with respect to karma means they would not bind him with the fruits and it actually means Bhagavan would withdraw his sankalpa to give the fruits of karmas obstructing
-
-आत्मसाक्षात्कार.
+Here प्रविलीयते with respect to karma means they would not bind him with the fruits and it actually means Bhagavan would withdraw his sankalpa to give the fruits of karmas obstructing आत्मसाक्षात्कार.
 
 The word यज्ञाय indicates that what is prohibited is doing karmas for the sake of self satisfaction etc. So such a person does karmas as yajna – as भगवदाराधन. So here the anvaya for समग्रं प्रविलीयते is with कर्म. And आचरतः also naturally applies to karma and Bhashya is यज्ञादिकर्मनिर्वृत्तये वर्तमानस्य.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

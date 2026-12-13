@@ -92,9 +92,7 @@ Whoever offers to Me with true devotion a leaf, or a flower, or a fruit or water
 
 There is another specialty for my devotees, Krishna says now.
 
-Even thoughhe efforts and strain are similar for worshippers of Bhagavan and other deities, there is a big difference in the ultimate fruit gained (प्राप्यवैषम्य) by devotees of Bhagavan was told earlier. Now the difference in the means (उपायवैषम्य) is going to be told. Because of Bhagavan’s unsurpassed accessibility (सौलभ्यातिशय) the means is easy to adopt for devotees of
-
-Bhagavan.
+Even thoughhe efforts and strain are similar for worshippers of Bhagavan and other deities, there is a big difference in the ultimate fruit gained (प्राप्यवैषम्य) by devotees of Bhagavan was told earlier. Now the difference in the means (उपायवैषम्य) is going to be told. Because of Bhagavan’s unsurpassed accessibility (सौलभ्यातिशय) the means is easy to adopt for devotees of Bhagavan.
 
 ’ (
 
@@ -106,7 +104,6 @@ Bhagavan.
 वचने का दरिद्रता? atleast enquiring wellness alone will do if nothing else is available. The word सर्वसुलभम् indicates that these are not expensive or rare things needing lot of money etc but accessible to all easily even to the poor.
 
 It is said – ‘पत्रेषु पुष्पेषु फलेषु तोयेषु अक्रीतलभ्येषु सदैव सत्सु । भक्त्येकलभ्ये पुरुषे पुराणे मुक्त्यै किमर्थं क्रियते न यत्नः’. अत्यर्थमत्प्रियत्वेन तत् प्रदानेन विना आत्मधारणमलभमानतया तदेकप्रयोजनो यो मे पत्रादिकं ददाति; - The mula has यो मे भक्त्या without any adjectives to यः which shows whether such a devotee is अपराधि, निरपराधि, गुणयुत or not – no such thing matters. Bhakti alone matters. तस्य प्रयतात्मनः तत् प्रदानैकप्रयोजनत्वरूप शुद्धियुक्त मनसः, - Desire for other benefits is the अशुद्धि of mind. प्रयतात्मा means one who does not have such impurity of mind. Even in virtuous deeds the desire for the fruits is the अशुद्धि. It is said तपो न कल्कः अध्ययनं न कल्कः स्वाभाविको वेदविधिर्न कल्कः । प्रसह्य वि(चि?)त्ताहरणं न कल्कः तान्येव भावोपहतानि कल्कः’ (भा. आ. 1-301). कल्कः means sinful. Only when these are done with selfish or wrong interest, they become sinful.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -318,12 +315,9 @@ Thus it is declared in the Moksa-dharma: "Whatever acts are consecrated by those
 
 ’ (मो.ध.
 
-353 353-64) इति – This
-
-This is as told in Mokshadharma, ‘whatever acts of worship are performed by those who are single-mindedly devoted to Paramatman, all those acts Paramatman accepts with great respect as though it is HIS duty.
+353 353-64) इति – This is as told in Mokshadharma, ‘whatever acts of worship are performed by those who are single-mindedly devoted to Paramatman, all those acts Paramatman accepts with great respect as though it is HIS duty.
 
 तथाविध भक्ति उपहृतम्. अहं – सर्वेश्वरो निखिलजगदुदय-विभवलयलीलो अवाप्तसमस्तकामः सत्यसङ्कल्पः अनवधिकातिशयासंख्येय कल्याणगुणगणः स्वाभाविकानवधिकातिशयानन्द – स्वानुभवे वर्तमानोऽपि मनोरथपथदूरवर्ति प्रियं प्राप्येव अश्नामि – The word अहम् in अदहं भक्त्युपहृतम् is very meaningful. It shows the greatness of the person who says HE accepts with love even very lowly things offered with devotion. The meaning of अहम् is explained as सर्वेश्वरो etc. Gods such as Indra and others accept Havis in order to increase their powers. But Bhagavan is not like that. He is सर्वनियामक. Objects such as पत्र, पुष्प etc are included in HIS लीलोपकरण itself. The devotee is not offering anything which already does not belong to Bhagavan. And HE is अवाप्तसमस्तकाम – so there is nothing that Bhagavan did not have which we are giving HIM by such offerings. So things such as पत्र and others are very meager for a person who is गुणतः स्वरूपतः निरतिशय आनन्द तृप्तः. यथोक्तं मोक्षधर्मे – ‘याः क्रियाः संप्रयुक्ता स्युः एकान्तगतबुद्धिभिः । तस्सर्वाः शिरसा देवः प्रतिगृण्हाति वै स्वयम्’ (मो.ध. 353-64) इति - So Bhagavan who is परिपूर्ण accepts with respect and love whatever meager things devotees offer with Bhakti. That is told as परिपूर्णोपि भगवान् भक्तैः यत्किञ्चिदीरितम् । सापेक्षवत् तदादत्ते तेन प्रीतो ददात्यलम् ॥ (भा.मो. 353-64). अश्नामि – It just indicates all that Bhagavan enjoys. If food is not available to offer to Bhagavan, even पत्र and others that are offered will do is the bhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

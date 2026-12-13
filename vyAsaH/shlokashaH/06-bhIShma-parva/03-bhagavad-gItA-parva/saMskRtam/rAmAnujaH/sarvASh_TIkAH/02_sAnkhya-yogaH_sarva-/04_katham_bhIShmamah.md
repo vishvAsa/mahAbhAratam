@@ -161,18 +161,13 @@ After slaying those elders, though they are intensely attached to enjoyments, ho
 
 <details><summary>नरसिंहः (En)</summary>
 
-पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In
-
-In
-
-In Mula sloka पूजार्हौ is indicated by बहुमन्तव्यान् or it could be for महानुभावान्. They are as it is बहुमन्तव्याः and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्याः कथम् अहं हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is साहस and killing them would be अतिसाहस. Mula sloka – अहम् इषुभिः प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि. मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills enemies.
+पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In Mula sloka पूजार्हौ is indicated by बहुमन्तव्यान् or it could be for महानुभावान्. They are as it is बहुमन्तव्याः and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्याः कथम् अहं हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is साहस and killing them would be अतिसाहस. Mula sloka – अहम् इषुभिः प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि. मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills enemies.
 
 Here by the term मधुसूदन, one who had conquered रजस्, तमस् and was always rooted in सत्व is going to remove the रजस् and तमस् which are the causes of शोक is also indicated. कथन्तरां - The meaning of Mula sloka हत्वार्थकामांस्तु गुरून् – the तु shabda shows this is much more cruel compared to what was told in previous with कथं – so कथन्तराम्
 
 भोगेष्वतिमात्रसक्तान् हत्वा – अर्थं कामयन्ते or अर्थेषु कामो येषाम् - अर्थकामाः - If they had been निष्कामाs then stealing their भोग would be tolerated but this is like stealing food from one who is very hungry.
 
 तैः भुज्यमानान् तान् एव भोगान् तद्रुधिरेण उपसिच्य भुञ्जीय - It is more cruel than killing is meant here. The pleasures got by killing gurus would bring to memory their being soaked in blood and become themselves दूषित. तेषु आसनेषु उपविश्य भुञ्जीय - उपसेचन – स्वयम् अद्यमानं सत् अन्यस्य अदनहेतुः - sitting in their own places and having food which is रुधिरप्रदिग्धान् mixed with blood - becomes विपरीत. Arjuna says – it is better to take up भिक्षाचर्य which is Brahmana Dharma instead of this क्षत्रियधर्म.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

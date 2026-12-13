@@ -41,8 +41,6 @@ title = "07 मत्तः परतरम्"
 
 मत्तः परतरं नान्य नान्यत्किञ्चिदस्ति धनञ्जय । (First half of 7 th thth Sloka)
 
-Sloka)
-
 धनञ्जय Hey Arjuna, मत्तः परतरम् अन्यत् किञ्चित् नास्ति there is nothing superior to ME.
 
 यथा सर्वकारणस्य अपि प्रकृतिद्वयस्य कारणत्वेन सर्वाचेतनवस्तुशेषिणः चेतनस्य अपि शेषित्वेन कारणतया शेषितया च अहं परतरः, तथा था ज्ञानशक्त्यादिगुणयोगेन च अहम् एव परतरः । मत्तः अन्यत् मद्व्यतिरिक्तं ज्ञानबलादिगुणान्तरयोगि किञ्चिद् अपि परतरं न अस्ति ।
@@ -52,7 +50,6 @@ Sloka)
 मत्तः अन्यत् मद्व्यतिरिक्तं ज्ञानबलादिगुणान्तरयोगि किञ्चिद् अपि परतरं न अस्ति - मत्तः अन्यत् – means among s among things other than ME there is nothing which is superior to ME having the qualities of ज्ञान, बल and others.
 
 यथा सर्वकारणस्य अपि प्रकृतिद्वयस्य कारणत्वेन सर्वाचेतनवस्तुशेषिणः चेतनस्य अपि शेषित्वेन कारणतया शेषितया च अहं परतरः, - Sri Krishna says that there is no one who is equal to HIM or superior to HIM. The aspect of निस्समाभ्यधिकत्व which was not told earlier is told here. Being the cause of the two prakrutis परा and अपरा and being their Lord HE is without an equal or superior, in the same way HE is superior to everything else being associated with ज्ञान, शक्ति and such infinite auspicious qualities. The word तथा in the previous sloka continues here and due to that the Lord having the two विभूतिs is shown as an example for HIS being associated with inifinite qualities. The words कारणतया and शेषितया show how HE is superior to all. तथा ज्ञानशक्त्यादिगुणयोगेन च अहम् एव परतरः – The word एव in Bhashya indicates that ‘I am the only one who is सर्वश्रेष्ठ’ meaning just as there is no one superior to ME, there is no one equal to ME also.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -173,8 +170,6 @@ The aggregate of all the animate and inanimate things, whether in their causal s
 
 सर्वम् इदं चिदचिद्वस्तुजातं कार्यावस्थं कारणावस्थं च मच्छरीरभूतं सूत्रे मणिगणवत् आत्मतया अवस्थिते मयि प्रोतम् - आश्रितम् - All these collectivity of sentient and non-sentient entities are my body in the causal state ( state (कारणावस्था) and state of effect () and state of effect () and state of effect (कार्यावस्था) and are resting in ME who is the) and are resting in ME who is the आत्मन् just like the bunch of gems in a thread.
 
-thread.
-
 This aspect of the world and the Brahman being present in the आत्म-शरीर भाव or body-soul relationship is well established in the अन्तर्यामि ब्राह्मण and other प्रमाणs such as ‘For whom the earth is the body’, ‘For whom the Self is the body’, ‘This ONE is the innerself of all beings, is opposed everything defiling, HE is the resplendent God, the one non-second Narayana’ and so on.
 
 The second half of this sloka shows that Paramatman is सर्वशरीरि having everything as HIS body by being the support of everything. By this two aspects get established – 1. Though Paramatman is the material cause of everything, HE is not subjected to any change of any nature and 2. Because Paramatman is the support of everything the प्रकृति and पुरुष cannot exist independent of HIM and they exist as HIS inseparable attributes.
@@ -187,7 +182,6 @@ sentients existing in all possible states.
 This is the teachings of the Upanishads which are told here. As said, सर्वोपनिषदो गावः दोग्धा गोपालनन्दनः । पार्थो वत्सः सुधीः भोक्ता दुग्धं गीतामृतं महत् ॥. In Bruhadaranyaka, sage Uddalaka questions Yajnavalkya about the सूत्र and the अन्तर्यामि – वेत्था त्वं तत्सूत्रं येनायं लोकः परश्च लोकः सर्वाणि च भूतानि संदृब्धानि भवन्ति (बृ. 3-7-2, 3)– Do you know that sutra by which this world, the other world and all beings are strung together? Yajnavalkya says वेद वा अहं तत्सूत्रं तं च अन्तर्यामिणम् (बृ. 3-7-5)–
 
 I know that sutra and also the antaryamin you are talking about. Uddalaka then says anyone may simply say I know but tell me what is it that you know. Then he goes about telling वायुर्वै गोतम तत्सूत्रम् (बृ. 3-7-6) and यः पृथिव्यां तिष्ठन् (बृ. 3-7-7) etc. Then Gargi asks Yajnavalkya कस्मिस्तदोतं च प्रोतं च and he goes on telling the paramatma svarupa as supporting everything. Those teaching are found here being told by the Supreme Paramatman, Krishna, Himself directly.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

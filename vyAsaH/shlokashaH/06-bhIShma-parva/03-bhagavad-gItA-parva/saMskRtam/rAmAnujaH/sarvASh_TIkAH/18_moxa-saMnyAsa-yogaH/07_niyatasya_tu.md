@@ -20,12 +20,11 @@ title = "07 नियतस्य तु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.7 18.7
+Sloka 18.7
 
 तु But नियतस्य कर्मणः संन्यासः renunciation of nitya naimittika karmas न उपपद्यते is not reasonable. मोहात् Out of delusion तस्य त्यागः rejecting them तामसः परिकीर्तितः is said to be taamasa tyaaga.
 
 When some siddhanta has to be established, pramaanas are first important. If there are different opinions on how pramaanas are interpreted, along with it uppapattis are also needed – it should be established with proper reasons also. Bhagavan say ‘na upapadyate’ here.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -73,10 +72,7 @@ When some siddhanta has to be established, pramaanas are first important. If the
 
 संन्यासः - त्यागो न उपपद्यते – their abandonment is not reasonable.
 
-reasonable.
-
 नियतस्य – That which cannot be given up as it is associated with varna and aashrama is said to be नियत. तु संन्यासः - The word संन्यास along with तु, indicates svarupa tyaaga that was told earlier as त्याज्यं दोषवत् (18-3). And that is ridiculed here in second half of this sloka as मोहात् तस्य परित्यागः तामसः. मोहात् means thinking that if karmas are done, fruits will come and they have to be experienced and it will generate further interest and such feelings and so finally it binds. Hence it is better to give up karmas itself – giving up like this is taamasa tyaaga.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -176,13 +172,9 @@ For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the
 
 अन्यथा ' ते त्वघं भुञ्जते पापाः भुञ्जते पापाः भुञ्जते पापाः' (3 ' (3-13) इति अयज्ञशिष्टाघरूपाशनाप्यायनं मनसो विपरीतज्ञानाय भवति – otherwise as told, ‘those sinners eat sin only’, enjoying the food that is consumed without offering to Bhagavan in yajnas would only cause errorneous knowledge in the mind.
 
-'अन्नमयं हि सोम्य मनः' (छा. उ. 6
+'अन्नमयं हि सोम्य मनः' (छा. उ. 6 6-5-4) इति अन्नेन हि मन आप्यायते – The mind gets pleased on consuming food as told, ‘Hey Somya, mind is supported and accelerated by food’.
 
-6 6-5-4) इति अन्नेन हि मन आप्यायते – The mind gets pleased on consuming food as told, ‘Hey Somya, mind is supported and accelerated by food’.
-
-'आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवाध्रु वा स्मृतिः । स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः' (छा. उ. 7
-
-7 7-26 26 26-2) इति – As told, ‘If the food that is taken is pure then the mind will be pure, When the mind is pure the meditation upon God will be steady, When constant meditation is gained all knots of the heart of the form of ignorance, desires etc get dest of ignorance, desires etc get destroyed’ royed’ royed’ – ब्र ह्मसाक्षात्काररूपंब्र ह्मसाक्षात्काररूपं ज्ञानम् आहारशुद्ध्यायत्तमिति श्रूयते – Achieving the knowledge of the form of direct perception of Brahman is dependent on purity of food consumed is told in shruti.
+'आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवाध्रु वा स्मृतिः । स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः' (छा. उ. 7 7-26 26 26-2) इति – As told, ‘If the food that is taken is pure then the mind will be pure, When the mind is pure the meditation upon God will be steady, When constant meditation is gained all knots of the heart of the form of ignorance, desires etc get dest of ignorance, desires etc get destroyed’ royed’ royed’ – ब्र ह्मसाक्षात्काररूपंब्र ह्मसाक्षात्काररूपं ज्ञानम् आहारशुद्ध्यायत्तमिति श्रूयते – Achieving the knowledge of the form of direct perception of Brahman is dependent on purity of food consumed is told in shruti.
 
 अन्नमयं हि सोम्य मनः - The pratyaya मयट् here is not in विकारार्थ but स्वार्थ. Because mind is not vikaara of anna. It is said in Vishnu Purana – पञ्चभूतात्मकैः भोगैः पञ्चभूतात्मकं वपुः । अप्यायते (वि. 6-7- 18) – food is made of five elements – pancha bhutas. Body is made of pancha bhutas. That is why food is said to be apyaayana to mind as mind is not a modification of anna. Mind is born of
 
@@ -193,7 +185,6 @@ For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the
 One cannot live itself is the first reason – to live one has to eat – what should one eat – that which is offered to bhagavan – that means aaradhana has to be done – for which sandhya etc are necessary. If we say we will take prasadam from someone else, even then to eat – means to do anuyaaga – one should be pure – should have done sandhya etc. so all these show nitya karmas cannot be abandoned.
 
 If we say we will eat anything – it will lead to vipareeta jnaana – ayajnashishta food will only lead to vipareeta jnaana and will cause lot more harm only Then brahma sakshaatkaara rupa jnaana can be attained if one consumes yajnashishta only – if one is ultimately interested in moksha, for meditation to fulfill, aaharashuddi is a must. Shuddha aahaara means yajnashishta and that again leads to performance of nitya karmas. So Bhagavan is explaining importance of nitya karmas with so many reasons and bhashyakarar explains Bhagavan’s teachings with so much clarity.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

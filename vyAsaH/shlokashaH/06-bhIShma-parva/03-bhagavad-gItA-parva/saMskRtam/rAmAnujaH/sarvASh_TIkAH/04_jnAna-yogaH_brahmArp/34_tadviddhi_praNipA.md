@@ -199,12 +199,9 @@ Upanishads in several places. Mundaka upa says – तस्मै स विद
 
 प्रणिपातः means प्रकर्षेण नीचैः पतनं प्रणिपातः । प्रश्नपूर्वाङ्गभूतः प्रणामोपसङ्ग्रहादिः विवक्षितः । प्रतिवादिवत् कुयुक्तिभिः प्रत्यवस्थानं न कर्तव्य म् इति भावः । सेवा तु भक्तिः, चिरानुवर्तनं वा ।
 
-Karma has two forms – one is कर्मानुष्ठान aspect and the other is आत्मज्ञानानुसन्धान and what starts as Karma culminates in Jnana. So परिसमाप्ति is it gets परिपूर्णते that is fruition or culmination in
-
-Jnana.
+Karma has two forms – one is कर्मानुष्ठान aspect and the other is आत्मज्ञानानुसन्धान and what starts as Karma culminates in Jnana. So परिसमाप्ति is it gets परिपूर्णते that is fruition or culmination in Jnana.
 
 That one has to approach an Acharya in the right way prostrating before him, asking the right relevant questions and serve an Acharya and acquire such knowledge as ordained. And such Acharyas who have realized the Atma Jnana, will teach such a disciple who has approached as ordained.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

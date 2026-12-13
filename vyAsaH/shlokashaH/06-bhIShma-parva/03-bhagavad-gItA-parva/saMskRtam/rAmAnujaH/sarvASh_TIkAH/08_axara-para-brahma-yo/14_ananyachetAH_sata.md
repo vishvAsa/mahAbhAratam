@@ -107,7 +107,7 @@ title = "14 अनन्यचेताः सततम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.14 8.14
+Sloka 8.14
 
 एवमैश्वर्यार्थिनः कैवल्यार्थिनश्च स्वप्राप्यानुगुणं भगवदुपासनप्रकार उक्तः । अथ ज्ञानिनो भगवदुपासनप्रकारं प्राप्तिप्रकारं चाह -
 
@@ -138,7 +138,6 @@ Paramtaman have to be positioned and meditated upon etc and so they cannot be fo
 It was told in Bhashya earlier that the यत् शब्द found in slokas जरामरणमोक्षाय (7-29) and साधिभूताधिदैवं माम् (7-30) indicate different adhikaris. In the same way here also अणोरणीयांसमनुस्मरेत् यः (8-9), यः प्रयाति त्यजन् देहम् (13), यो मां स्मरति नित्यशः (14) indicate अधिकारिभेद. अनन्यचेताः सततं यो मां स्मरति नित्यशः ।  
 तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः ॥ 14 ॥  
 पार्थ Hey Arjuna, नित्यशः from the time of starting upasana सततम् at all times अनन्यचेताः यः मां स्मरति not thinking of anything else in his mind whichever devotee contemplates on ME तस्य नित्ययुक्तस्य to such devotee who is always wanting nityayoga योगिनः such bhaktiyogi अहं सुलभः I am easy to attain; I am only the goal.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

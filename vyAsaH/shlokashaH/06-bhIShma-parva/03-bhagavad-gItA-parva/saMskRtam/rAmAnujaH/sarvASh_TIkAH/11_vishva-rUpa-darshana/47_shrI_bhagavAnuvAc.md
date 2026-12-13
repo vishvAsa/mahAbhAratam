@@ -94,14 +94,9 @@ It is 'infinite', endless. This is illustrated by describing it as having no beg
 
 <details><summary>नरसिंहः (En)</summary>
 
-यत् मे तेजोमयं – तेजसां राशि, विश्वं – विश्वात्मभूतम्, - This
-
-This
-
-This तेजोमयम् means my form which is like a heap of radiance, विश्वम् means which is the self of the universe,
+यत् मे तेजोमयं – तेजसां राशि, विश्वं – विश्वात्मभूतम्, - This तेजोमयम् means my form which is like a heap of radiance, विश्वम् means which is the self of the universe,
 
 अनन्तम् – अन्तरहितम्; प्रदर्शनार्थम् इदम्, आदिमध्यान्तरहितम्; - अनन्तम् means having no end. This is indicative. So it means which has no beginning, middle or end.
-
 </details>
 </details>
 

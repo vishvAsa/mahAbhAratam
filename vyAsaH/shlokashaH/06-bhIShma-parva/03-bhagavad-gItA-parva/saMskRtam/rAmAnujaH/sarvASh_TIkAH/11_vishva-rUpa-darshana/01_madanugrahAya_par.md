@@ -91,12 +91,9 @@ Before praying Bhagavan for साक्षात्कार - the direct visio
 
 परमं गुह्य म् – The meaning of गुह्य म् here is रहस्यम् – the secret teaching. It is not what was told as मौनं चैवास्मि गुह्यानाम् (10-38) where गुह्यानाम् was commented as गुह्यानां सम्बन्धिषु गोपनेषु. This knowledge is essential for भक्तियोग and hence is परमरहस्य.
 
-अध्यात्मसंज्ञितम् – The word अध्यात्म denotes what was taught regarding the nature of Individual
-
-Self.
+अध्यात्मसंज्ञितम् – The word अध्यात्म denotes what was taught regarding the nature of Individual Self.
 
 विगतः - The उपसर्ग वि indicates that his मोह was removed along with वासनाs and so bhashya is सर्वो मोहः दूरतो निरस्तः.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

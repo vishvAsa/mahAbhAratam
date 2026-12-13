@@ -31,7 +31,7 @@ That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverse
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.32 18.32
+Sloka 18.32
 
 या बुद्धिः That buddhi which तमसावृता being covered by tamas अधर्मं इति knows adharma as dharma च सर्वार्थान् विपरीतान् मन्यते and understands everything in a wrong way पार्थ सा तामसी Hey
 
@@ -40,7 +40,6 @@ Arjuna, such buddhi is said to be taamasee buddhi.
 तामसी तु बुद्धिः तमसा आवृता सती सर्वार्थान् विपरीतान् मन्यते – But the taamasee buddhi he taamasee buddhi being enveloped by tamas knows everything as opposed to their real nature.
 
 erything as opposed to their real nature.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -182,16 +182,13 @@ Behold My Lordly Yoga' (sovereign endowment)! Behold My unie Yoga (special power
 
 ’ means see my extraordinary Yoga. That means see my limitless Jnana and such Yogas and also endless Vibhuti yoga.
 
-न तु मां शक्ष्यसे – The incapability of Arjuna which is indicated by the word तु is explained as प्राकृतेन स् वचक्षुषा. That is opposed to the divine or non-material eyes that Bhagavan is going to grant
-
-Arjuna.
+न तु मां शक्ष्यसे – The incapability of Arjuna which is indicated by the word तु is explained as प्राकृतेन स् वचक्षुषा. That is opposed to the divine or non-material eyes that Bhagavan is going to grant Arjuna.
 
 माम् – Means ME who is qualified by divine auspicious form. मद्दर्शनसाधनम् – If Krishna takes HIS vishvarupa and reveals HIMSELF but Arjuna is not able to see, there is no use. So Krishna grants him the means to perceive such divine form. This is the fruit of granting divine sight to Arjuna - that it becomes an instrument to perceive Lord’s cosmic form.
 
 ऐश्वरम् – The meaning conveyed by this word is explained as ‘what is unique to ME’. The ऐश्वर योग is of two types – अनन्त ज्ञानादियोग and अनन्त विभूति योग. ईश्वरत्व is HIS नियमनशक्ति. And the Yoga associated with such power of ruling is गुणविभूतियोग. And how can one see ज्ञानादियोग? Because the sight he has now is non-material or divine and with that he can perceive ज्ञानादिगुणs
 
 also. And Arjuna says later अनन्तवीर्यम् (11-19) – that he is seeing the form of Lord qualified by वीर्य and such attributes.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

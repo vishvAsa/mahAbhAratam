@@ -22,7 +22,7 @@ title = "08 प्रकृतिं स्वामवष्टभ्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.8 9.8
+Sloka 9.8
 
 प्रकृति स्वामवष्टभ्य विसृजामि पुनः पुनः ।  
 भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात् ॥ 8 ॥ स् वां प्रकृतिम् The non-sentient matter or Jada prakruti which is my body अवष्टभ्य making it the locus or base इमं कृत्स्नं this entirety of भूतग्रामं group of beings (embodied souls) प्रकृतेः वशात् अवशं which is dependent being under the control of matter पुनः पुनः विसृजामि I create again and again. स् वकीयांस्वकीयां विचित्रपरिणामिनीं प्रकृतिम् अवष्टभ्य अष्टधा परिणमय्य इमं - चतुर्विधं देवतिर्यङ्मनुष्यस्थावरात्मकं, भूतग्रामं मदीयाया मोहिन्या गुणमय्याः प्रकृतेः वशात् अवशं पुनः पुनः काले विसृजामि ।
@@ -33,7 +33,6 @@ The mode of collective and individual creation (समष्टि and व्य
 सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत् । गौरनाद्यन्तवती सा जनित्री भूतभाविनी ॥. विकारजननीम् – creates modifications of the form of effects, अज्ञाम् – is non-sentient, अष्टरूपाम् – has eight forms (as told bhoomiraaponalo..) अजां – is unborn, ध्रुवाम् – does not perish । ध्यायते –
 
 known by Paramatman through his knowledge of the form of willing, अध्यासिता तेन – supported by him as Base or Locus, तन्यते is made to spread or expand (is made to attain gross state) प्रेर्यते पुनः prompted for creation of gross state again ॥ सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत् – Being supported by HIM as the locus, it gives birth to the world for the purpose of humans। गौरनाद्यन्तवती सा – she is a cow without beginning or end जनित्री भूतभाविनी she is the mother creating all beings – by these two terms collective and gross creation is told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

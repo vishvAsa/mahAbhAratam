@@ -19,12 +19,9 @@ title = "19 ज्ञानङ् कर्म"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.19 18.19
+Sloka 18.19
 
-गुणसंख्याने While counting the effects of Gunas ज्ञानं knowledge, कर्म karma कर्ता च and the doer गुणभेदतः according to the different gunas such as satva and others त्रिधैव प्रोच्यते are said to be of three kinds. तानि अपि About them also यथावत् their true nature as to be known शृणु listen from
-
-ME.
-
+गुणसंख्याने While counting the effects of Gunas ज्ञानं knowledge, कर्म karma कर्ता च and the doer गुणभेदतः according to the different gunas such as satva and others त्रिधैव प्रोच्यते are said to be of three kinds. तानि अपि About them also यथावत् their true nature as to be known शृणु listen from ME.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -26,8 +26,7 @@ title = "11 यदक्षरं वेदविदो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.11 8.11
-
+Sloka 8.11
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -93,9 +92,7 @@ That which is told by learned vedic scholars as अक्षर and which is qua
 
 अस्थूलत्व and others, that अक्षर which the ascetics who have developed वैराग्य enter into, to, to, desiring to attain which practice ब्रह्मचर्यब्र ह्मचर्य, that, that, that पद I will teach you briefly.
 
-पद्यते गम्यते चेतसा इति पदं - It is attained through mind and so it is पद. तत् निखिलवेदान्तवेद्यं मत्स्वरूपम् अक्षरं यथा उपास्यं तथा संक्षेपेण प्रवक्ष्यामि इत्यर्थः – How
-
-How to meditate upon that that अक्षर, which is my स्वरूप to be known by all the Upanishats, that I will teach you briefly is the meaning.
+पद्यते गम्यते चेतसा इति पदं - It is attained through mind and so it is पद. तत् निखिलवेदान्तवेद्यं मत्स्वरूपम् अक्षरं यथा उपास्यं तथा संक्षेपेण प्रवक्ष्यामि इत्यर्थः – How to meditate upon that that अक्षर, which is my स्वरूप to be known by all the Upanishats, that I will teach you briefly is the meaning.
 
 Bhashya at the beginning of this sloka clearly states that the mode of upasana prescribed for
 
@@ -106,7 +103,6 @@ Bhashya at the beginning of this sloka clearly states that the mode of upasana p
 Vedas cannot know HIM. So the learned Vedic scholars know and teach about that Brahman as being qualified by attributes such as अस्थूल, अनणु and so on. वीतरागाः च यतयो यदक्षरं विशन्ति, यदक्षरं प्राप्तुम् इच्छन्तो ब्रह्मचर्यं चरन्ति, - Here ब्रह्मचर्यं चरन्ति has few meanings. It means those who practice control of sense organs having renounced स्त्रीसङ्ग that is communion with women etc. Or in order to attain Brahman whatever चर्या they do, that is
 
 practice they adopt with prescribed disciplines (नियमs) can be said to be ब्रह्मचर्या. The pramana for that is from Chandogya as shown by Swamy Deshika, अथ यद्यज्ञ इत्याचक्षते ब्रह्मचर्यमेव तत्, अथ यन्मौनमित्याचक्षते ब्रह्मचर्यमेव तत्, अथ यत् सत्रायणमित्याचक्षते ब्रह्मचर्यमेव तत्’, अथ यदरण्यायनमित्याचक्षते ब्र ह्मचर्यमेव तत्’ (छा. 8-5-1). So it is ब्रह्मप्राप्त्यर्था या काचिदपि चर्या ब्रह्मचर्या. वीतरागाः - are none other than those who are endeavoring into Yoga – told as यतयः here. Here also what is told as यदिच्छन्तो ब्रह्मचर्यं चरन्ति – where they are the doers. By these, the ultimate gain and the means are indicated.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

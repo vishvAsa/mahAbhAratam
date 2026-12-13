@@ -58,12 +58,9 @@ that are Vedavihita (ordained by the Vedas) and not anything else.
 
 मोक्षसाधनं च कर्म फलाभिसन्धिरहितं यज्ञादिकम्, - Karmas which are means to Moksha are Yajna and others performed without any desire for fruits.
 
-fruits.
-
 तदारम्भः च सत्त्वोद्रेकात् भवति, - One would engage in such karmas when Satva guna becomes high
 
 सत्त्ववृद्धिः च सात्त्विकाहारसेवया; इति उक्तम् – and satva guna increases by consum va guna increases by consumption of saatvika tion of saatvika aahaara was told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

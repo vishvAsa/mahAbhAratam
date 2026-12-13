@@ -54,7 +54,7 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.20 17.20
+Sloka 17.20
 
 यत् दानं The daana which is दात मिति with the intent of only giving अनुपकारिणे देशे काले पात्रे च दीयते given to one who has not done any favour to us, and given in the right place and time, and to the deserving one तद्दानं सात्त्विकं स्मृतम् is said to be saatvika daana. फलाभिसन्धिरहितं दातव्य म् दातव्य म् इति देशे काले पात्रे च अनुपकारिणे यद् दानं दीयते तद् दानं सात्त्विकं स्मृतम्
 
@@ -63,7 +63,6 @@ Without expecting any benefits, the daana which is given in the right place at t
 फलाभिसन्धिरहितम् – While telling about राजसदान it is said फलमुद्दिश्य and so here it is understood that such daana is given without desire in svarga and such fruits. अनुपकारे – indicates absence of desire in fruits obtained here also – दृष्टफल. अनुपकारिणे – This itself includes सत्पात्र – one who deserves to be given. So the meaning can be extended as – even among सत्पात्रs one who has not done any favours is to be preferred. देशकाल – desha means Punya kshetras and kaala means parva kaalas – they are proper for daana.
 
 पात्रे च - One who deserves to be given –‘ न विद्यया केवलया जन्मना वापि पात्रताम् । यस्य व्रतमिमे चोक्ते तद्धि पात्रं प्रचक्षते’ (या.स्मृ.आ. 200). One whose conduct is good is a deserving person and not does not become deserving by mere education or birth it is said. Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

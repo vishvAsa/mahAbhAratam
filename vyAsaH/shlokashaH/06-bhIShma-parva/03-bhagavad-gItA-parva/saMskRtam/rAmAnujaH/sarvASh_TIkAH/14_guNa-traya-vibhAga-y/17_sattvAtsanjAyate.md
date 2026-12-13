@@ -105,10 +105,7 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 
 ततः च मोहो विपरीतज्ञानम्, ततः च अधिकतरं तमः, ततः च अज्ञानं । ज्ञानाभावः – from that delusion or wrong knowledge, from that further increase in tamas and again from that ignorance or absence of proper knowledge happens.
 
-happens.
-
 In the previous sloka it was told that from the quality of satva the excess impurities of mind will be removed and their mind will become pure. It was also told that from the quality of rajas which has increased grief arises and from the quality of tamas which has increased ignorance arises. When these conditions happen, what important things happen due to them is told here. In the mind which is pure, knowledge of discrimination arises and the leads to the realization of the knowledge of the Self. From the quality of rajas, desire in the experience of wordly and heavenly pleasures arises. When the quality of tamas increases, engagement in wrong activities happens and that leads to wrong knowledge and finally lack of knowledge.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -307,10 +307,7 @@ For, it has been said that the two Prakrtis, the animate and the inanimate, have
 
 अतः स एव अत्र ज्ञानी इति उच्यते – So one who is endowed with knowledge is only told as ज्ञानि here.
 
-here.
-
 Again, the excellence of a Jnani is told here. Krishna says that one gets such knowledge as a result of a large number of meritorious births and that such a Jnani is very very rare.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

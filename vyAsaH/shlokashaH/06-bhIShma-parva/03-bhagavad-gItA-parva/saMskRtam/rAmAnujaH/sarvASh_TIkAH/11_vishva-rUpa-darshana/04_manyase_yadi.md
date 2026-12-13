@@ -56,8 +56,6 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 
 ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधे – An abode to ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति and तेजस्तेजस् आत्मानं त्वम् अव्य यं अव्य यं मे दर्शय – reveal to me your form completely.
 
-Here
-
 Here अव्य य अव्य य is a क्रियाविशेषण – qualifies the verb
 
 दर्शय – it is an adverb. Reveal everything about your self to me is the meaning.
@@ -65,7 +63,6 @@ Here अव्य य अव्य य is a क्रियाविशेषण
 तत् – This indicates Bhagavan’s form which is supporting everything being the ruler and controlling creation, sustenance and functioning of every entiry. Here also the essential nature is mainly taught. Whether it is about form or about HIS modes, the extraordinary form of Bhagavan including everything is meant.
 
 योगेश्वर – In the group of auspicious qualities, even the ऐश्वर्य of the nature of अणिमा, महिमा etc are included. Arjuna desires to see the form that is going to be revealed by Bhagavan later. Krishna did not show अष्टाङ्गयोग etc. So the word योग means कल्याणगुणयोग. That is told as पश्य मे योगमैश्वरम्. ऐश्वरम् योगम् means being associated with the extraordinary power of rulership. प्रभो – This word in मया द्रष्टु म् इति प्रभो - indicates the bhaava ‘if you think so there is nothing impossible for you’. Or it may indicate the meaning of योगेश्वर. Just as words अश्वपति, धनपति etc denote lordship, one who rules over even the qualities which are limitless, he is called योगेश्वर. अव्य यम् – What Arjuna desires while wishing to see the wonderful vision of the Lord is indicated by this word. This denotes the form that is qualified by the entire set of auspicious qualities, vibhuti, roopa etc. That is commented in bhashya as सकलम्.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

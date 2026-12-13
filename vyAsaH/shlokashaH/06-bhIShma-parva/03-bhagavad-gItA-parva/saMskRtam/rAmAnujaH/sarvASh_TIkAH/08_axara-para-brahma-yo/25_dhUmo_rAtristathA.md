@@ -30,14 +30,13 @@ This denotes the world of the manes etc., described by the term 'starting with s
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.25 8.25
+Sloka 8.25
 
 धूमः Dhuma, रात्रिः raatri, तथा कृष्णः and Krishna paksha षण्मासा दक्षिणायनं six months of dakshinaayana चान्द्रमसं ज्योतिः the brightness of moon, one who departs in this path तत्र प्राप्य having reached there योगी निवर्तते that Yogi comes back. एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः ।
 
 This is also indicative of पितृलोक etc that are present in the path starting with Dhuma or
 
 धूमादिमार्ग. The word. The word योगी here means one who is associated with meritorious deeds.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

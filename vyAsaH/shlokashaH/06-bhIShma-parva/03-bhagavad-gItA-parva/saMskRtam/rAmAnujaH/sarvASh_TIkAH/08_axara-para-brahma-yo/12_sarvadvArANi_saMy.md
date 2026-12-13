@@ -39,7 +39,7 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 
 <details><summary>नरसिंहः (En)</summary>
 
-8.12 8.12, 8.13, 8.13
+8.12, 8.13
 
 सर्वद्वाराणि संयम्य Controlling or subduing all the senses which are the pathways to knowledge मनः हृदि निरुध्य arresting the mind in the heart आत्मनः प्राणं र्मूि᳔ आधाय pulling and stopping the prana
 
@@ -52,7 +52,6 @@ Subduing all the senses like ear etc., which constitute the 'doorways' for sense
 संयम्य - स्वव्यापारेभ्यो विनिवर्त्य, - the natural functioning of the senses are with respect to objects of शब्द, स्पर्श, रस, रूप and गन्ध. Withdrawing them from acting towards their respective sense objects is संयमन told here. हृदयकमलनिविष्टे मयि अक्षरे मनो निरुध्य, योगाख्यां धारणाम् आस्थितः - मयि एव निश्च लां स्थितिम् आस्थितः, - The mula sloka says मनो हृदि निरुध्य – but it is not mere heart that is the object of meditation but Bhagavan who is अक्षर who resides in the lotus of the heart. The word हृत् connotes the पुरुष residing there. Else, what is told as माम् अनुस्मरन् will not make sense. ओम् इति एकाक्षरं ब्रह्म मद्वाचकं व्याहरन्, वाच्यं माम् अनुस्मरन्, - The syllable ओम् connotes Brahma and so is called Brahma itself. That is clear from bhashya as मद्वाचकम्. मन्त्र reveals अर्थविशेष and aids meditation. So the explanation is given as ‘remembering ME WHO is connoted by the word Brahma continuously’.
 
 Swamy Deshika quotes abundant references from shrutis and smrutis to show that प्रणव is भगवद्वाचक and is an accessory to Yoga. यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीमि ओमित्येतत्’ (कठ. 1-2-15), प्रणवो धनुः शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते’ (मु. 2-2-4), ‘ओमित्यात्मानं ध्यायथ’ (मु. 2-2-6), आत्मानमरणि कृत्वा प्रणवं चोत्तरारणिम् ।
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -390,12 +389,9 @@ uttering the sacred 'syllable Om,' the brahman which connotes Me; remembering Me
 ध्याननिर्मथनाभ्यासत् पश्येत् ब्रह्माग्निगूढवत्’, ‘स्वदेहमरणि कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथना भासात् देवं पश्येत् निगूढवत्’ (श्वे. 1-14), ‘यः पुनरेतं त्रिमात्रेण ओमित्येतेनैव अक्षरेण परं पुरुषमभिध्यायीत, स तेजसि सूर्ये संपन्नः’(प्र.5-5), ‘विष्णुं पश्येत् हृदि स्थितम्’ (योगयाज्ञवल्क्यपाठः’, ‘ॐ खं ब्रह्म ॐ खं पुराणम्’ (बृ. 7-1-2), ‘ओमिति ब्रह्म ओमितीदं सर्वम्’ (तै.8-1), ‘ओङ्कारमेवेदं सर्वम्’ (छा.2-23-2), ‘य ओङ्कारः स प्रणवः यः प्रणवः स सर्वव्यापी, यस्सर्वव्यापी सोऽनन्तो योऽनन्तस्तत्तारं यत्तारं तत्सूक्ष्मं यत्सूक्ष्मं तच्छुक्लं यच्छुक्लं तद्वैद्युतं यद्वैद्युतं तत्परं ब्रह्म’ (अथर्वशिखोपनिषत्), ‘देवतायाः परायाश्च ह्यालम्भः प्रणवःस्मृतः’, ‘ओङ्कारेण तथा चात्मा ह्युपास्ते स प्रसीदति’, ‘ओङ्कारेण तथा चात्मा ह् युपास्ते स प्रसीदति । सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च । मू᳕र्याधायात्मनः प्राणमास्थितो योगधारणाम् ।  
 ओमित्येकाक्षरं ब्रह्म व्याहरन् मामनुस्मरन् । यः प्रयाति त्यजन् देहं स याति परमां गतिम् । य एतं प्रणावेनाद्यमक्षरं
 
-प्रतिपद्यते ।… (याज्ञयल्क्यः), ‘क्लेशकर्मविपाकाशयैः अपरामृष्टः पुरुषविशेषः ईश्वरः’, ‘तस्य वाचकः प्रणवः’ (योगसूत्र- 1-
-
-24,25).
+प्रतिपद्यते ।… (याज्ञयल्क्यः), ‘क्लेशकर्मविपाकाशयैः अपरामृष्टः पुरुषविशेषः ईश्वरः’, ‘तस्य वाचकः प्रणवः’ (योगसूत्र- 1- 24,25).
 
 Several such pramanas clearly say that ओङ्कार is भगवद्वाचक. So it gets established that through that pranava one has to contemplate on Bhagavan.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -461,12 +457,9 @@ and fixing his 'life-breath within the head' - whosoever abandons the body and d
 
 ‘ (8 ‘ (8-20), ‘ 20), ‘ 20), ‘ अव्य क्तोऽक्षर अव्य क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ' (8-21 21 21) इति अनन्तरम् एव वक्ष्यते – It will be told later only as ‘one who does not perish even when all beings get destroyed that entity’ (8-20), ‘what is told as अव्य क्त, अक्षर that that that they say is paramagati’.
 
-paramagati’.
-
 आत्मनः प्राणं मू᳕र्याधाय देहं त्यजन् यः प्रयाति; स याति परमां गति - प्रकृतिवियुक्तं मत्समानाकारं अपुनरावृत्तिम् आत्मानं प्राप्नोति इत्यर्थः । 'यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति ॥ अव्य क्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम् ।' (8।20,21) इति अनन्तरम् एव वक्ष्यते – A seeker after realization of Self attains आत्मन् only. That is told as परमां गतिम् here. Because of that it indicates it is अपुनरावृत्तिलक्षण. So it is about the pure Self dissociated from Prakruti – प्रकृतिवियुक्त आत्मा as commented in bhashya. Bhashyakarar quotes slokas from this adhyaya itself where आत्मन् is addressed as परमगति.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

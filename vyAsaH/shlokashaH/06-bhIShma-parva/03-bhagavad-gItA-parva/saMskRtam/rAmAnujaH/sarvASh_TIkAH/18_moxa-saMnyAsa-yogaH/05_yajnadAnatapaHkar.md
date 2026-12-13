@@ -82,7 +82,7 @@ title = "05 यज्ञदानतपःकर्म न"
 
 <details><summary>नरसिंहः (En)</summary>
 
-18.5.5
+18.5
 
 यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत् ।  
 यज्ञदानतपः Yajna, daana, tapas and such कर्म vaidika karmas न त्याज्यम् are not to be renounced. तत् कार्यमेव Those karmas are certainly to be performed only. यज्ञदानतपःप्रभृति वैदिकं कर्म मुमुक्षुणा न कदाचिद् अपि त्याज्यम्, अपि तु आप्रयाणाद्अहरहः कार्यम् एव ।

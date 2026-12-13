@@ -15,10 +15,9 @@ title = "09 कार्यमित्येव यत्कर्म"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.9 18.9
+Sloka 18.9
 
 अर्जुन Hey Arjuna, यत् नियतं कर्म that karma which is ordained as obligatory to be done daily for one’s station in life कार्यमित्येव only for the sake performing it सङ्गं फलं चैव त्यक्त्वा क्रियते is performed renouncing relation to that karma and fruits सः त्यागः सत्त्विकः मतः that tyaaga is said to be saatvika tyaaga.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -148,9 +147,7 @@ That Sattva generates the knowledge of things as they really are, has been taugh
 
 सत्त्वं हि यथावस्थितवस्तुज्ञानम् उत्पादयति इति उक्तम् – It was told that satva gives rise to knowledge of the true nature of objects,
 
-- ' 'सत्त्वात् सञ्जायते ज्ञानम्' (14 ' (14-17)7) इति – ‘know
-
-‘know ‘knowledge arises fro satva’ it was told.
+- ' 'सत्त्वात् सञ्जायते ज्ञानम्' (14 ' (14-17)7) इति – ‘know ‘knowledge arises fro satva’ it was told.
 
 ledge arises fro satva’ it was told.
 
@@ -159,7 +156,6 @@ ledge arises fro satva’ it was told.
 It is also going to be told as ‘Hey Partha, that buddhi which knows karmas that are ord It is also going to be told as ‘Hey Partha, that buddhi which knows karmas that are ordained for pravrutti (wordly benefits) and those that are meant for nivrutti (liberation), what ought to be done and what ought not to be done, what leads to fear and what leads to fearlessness, and what binds and what liberates, that buddhi is saatvikee bu what binds and what liberates, that buddhi is saatvikee buddhi. ddhi.
 
 What was told as त्यागो हि पुरुषव्याघ्र (18-4) is refered here and saatvika tyaaga only is shaastreeya is firmly told as it has it roots in jnaana which is an effect of satva guna.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -26,14 +26,13 @@ title = "18 अहङ्कारम् बलम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.18 16.18
+Sloka 16.18
 
 ते च ईदृग्भूता यजन्ते इत्याह –
 
 And they perform Yajnas being endowed with the demoniac nature as told next. Here in order to avoid repetition, bhashyakarar explains this sloka as the ways which are opposed to what is needed for performing saatvika yajna.
 
 अहङ्कारं The egoism that they are their own masters बलं strength of their own ability दर्पं arrogance that there is no equal to them कामं क्रोधं च संश्रिताः having taken resort in desire and anger आत्म पर देहेषु मां प्रद्विषन्तः hating ME who is present in their and others bodies अभ्यसूयकाः they are jealous of ME.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

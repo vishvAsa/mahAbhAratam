@@ -20,8 +20,7 @@ title = "28 वेदेषु यज्ञेषु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.28 8.28
-
+Sloka 8.28
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

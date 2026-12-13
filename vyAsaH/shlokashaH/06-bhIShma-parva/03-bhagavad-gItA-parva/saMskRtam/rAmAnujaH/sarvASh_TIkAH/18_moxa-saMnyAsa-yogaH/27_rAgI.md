@@ -26,7 +26,7 @@ The 'passionate' doer is one who aspires for fame; 'who seeks the fruits of his 
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.27 18.27
+Sloka 18.27
 
 रागी Being desirous कर्मफलप्रेप्सुः interested in the fruits of karma लुब्धः miserly हिसात्मकः harms others अशुचिः unclean हर्षशोकान्वितः has excess joy and grief कर्ता such an agent राजसः परिकीर्तितः is said to be raajasa kartaa.
 
@@ -35,7 +35,6 @@ Sloka 18.27 18.27
 कर्मफलप्रेप्सुः - कर्मफलाथीं, - interested in fruits of karma,
 
 रागी – Again this is explained as आनुषङ्गिक दृष्ट फलसङ्ग - ‘one desirous of fame’ and कर्मफलप्रेप्सुः is explained as desire in पारलौकिक स्वर्ग and such fruits. लुब्धः - not spending wealth towards अपात्रs - those who do not deserve is not a bad quality. So this is explained as the bad quality of not willing to spend for materials which are essential for carrying out the karma.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

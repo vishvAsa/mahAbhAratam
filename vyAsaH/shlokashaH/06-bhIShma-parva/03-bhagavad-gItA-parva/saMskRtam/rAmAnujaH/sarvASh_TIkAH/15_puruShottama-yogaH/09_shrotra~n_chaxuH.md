@@ -54,8 +54,7 @@ Which are those senses is told now.
 
 Making six sense organs including mind as his subordinates s including mind as his subordinates – means making them act according to the objects sensed by those respective organs, he enjoys the sense objects of sound and others.
 
-The experience of objects of sound, touch etc has to happen through those respective sense organs only. The experience that is possible through eye cannot happen through any other sense organ. Thus every sense organ has its own specific nature. This point of view is told in bhashya as स्वस्वविषयवृत्त्यनुगुणानि कृत्वा. This is how the sense organs of knowledge and mind www.sadgopan.org become causes of bondage. In the same way they can also be used to get released from the bondage. The sense organs connect with objects and cause experience through the mind. In order to stress this point, bhashya says अधिष्ठाय मनश्च
-
+The experience of objects of sound, touch etc has to happen through those respective sense organs only. The experience that is possible through eye cannot happen through any other sense organ. Thus every sense organ has its own specific nature. This point of view is told in bhashya as स्वस्वविषयवृत्त्यनुगुणानि कृत्वा. This is how the sense organs of knowledge and mind become causes of bondage. In the same way they can also be used to get released from the bondage. The sense organs connect with objects and cause experience through the mind. In order to stress this point, bhashya says अधिष्ठाय मनश्च
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

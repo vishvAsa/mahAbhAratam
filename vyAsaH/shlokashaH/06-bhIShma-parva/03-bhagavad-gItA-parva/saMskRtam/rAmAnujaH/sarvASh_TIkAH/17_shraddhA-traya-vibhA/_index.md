@@ -81,9 +81,7 @@ It was expressed in the last chapter dealing with the two classes, devas and asu
 
 अशास्त्रविहिते श्रद्धासंयुक्ते यागादौ – while performing yaga and other karmas not as per what is ordained in shastra but with lot of shraddha,
 
-सत्त्वादिनिमित्त -फलभेद -बुभुत्सया अर्जुनः पृच्छति – Arj
-
-Arj Arjuna wa una wanted to know the difference in fruits ted to know the difference in fruits according to satva, rajas and tamas in such karmas and asks Bhagavan Krishna about it.
+सत्त्वादिनिमित्त -फलभेद -बुभुत्सया अर्जुनः पृच्छति – Arj Arjuna wa una wanted to know the difference in fruits ted to know the difference in fruits according to satva, rajas and tamas in such karmas and asks Bhagavan Krishna about it.
 
 Aspects which are related to and coming under the दैवासुर विभाग are addressed here.
 
@@ -98,7 +96,6 @@ Swamy Deshikan explains the thinking behind Arjuna’s question – प्रे
 etc. this is what is the thinking in the mind of Arjuna. Yaaga told includes दान, देवपूजा and all that. श्रद्धासंयुक्ते यागादौ - The word श्रद्धयान्विताः which is कर्तृविशेषण (adjective) is explained as क्रियाविशेषण (adverb) here to show that the doubt is valid – the karmas such as Yaaga and others which are performed with shraddha – how can they not yield any fruit?
 
 Arjuna wants to know if one has श्रद्धा should not there be some benefit for it, though karmas are not performed as told in shastra?
-
 </details>
 
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>

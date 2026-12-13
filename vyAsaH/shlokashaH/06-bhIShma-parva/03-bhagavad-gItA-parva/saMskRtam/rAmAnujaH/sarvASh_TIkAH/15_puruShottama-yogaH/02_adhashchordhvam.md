@@ -133,12 +133,9 @@ title = "02 अधश्चोर्ध्वम्"
 
 विषयप्रवालाः - शब्दादिविषयपल्लवाः – They have for their shoots the sense objects shabda, sparsha and others.
 
-www.sadgopan.org
-
 कथम्? इति अत्र आह – How does this happen? If asked thus, Bhagavan Krishna answers - ब्र ह्मलोकमूलस्यब्र ह्मलोकमूलस्य अस्य वृक्षस्य मनुष्याग्रस्य – For this tree which has the chaturmukha loka as its root and having the world of humans at its crest,
 
 अधः - मनुष्यलोके मूलानि अनुसंततानि – Below, means in the world of humans again new roots have joined from those branches only.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -196,10 +193,9 @@ In this tree which has manushya and others as its branches, some more branches i
 
 The qualities of satva and others are common causes for growth just as water is a common cause for all plants. The sense objects shabda, sparsha, rupa, rasa and gandha are the wonderful shoots of these branches told as विषय in sloka.
 
-For this tree which has brahma loka as its root and manushya loka at the crest, many many additional roots have spread alongside each other in this world of humans where people www.sadgopan.org
+For this tree which has brahma loka as its root and manushya loka at the crest, many many additional roots have spread alongside each other in this world of humans where people
 
 perform a lot of karmas and that is told as अध मूलानि in sloka and explained as मनुष्यलोके च मूलानि अनुसन्तनानि. पुरुषमनुब᳔न्तीति अनुबन्धीनि – they are mainly due to karmas and that is indicated as कर्माणि एव अनुबन्धीनि. They are explained as मनुष्यत्वलोके भवन्ति – How can the karmas which are related to the Atman be told as being in Manushya loka as roots is explained as मनुष्यत्वावस्थायां कृतैः कर्मभिः हि अधो मनुष्यपश्वादयः, ऊर्ध्वं च देवादयो भवन्ति - Because of the karmas peformed by sentients when born as humans, they are born again as humans, pashus etc in the worlds below and as gods in the worlds above.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -151,10 +151,7 @@ The answer to the question - why all are not inclined to surrender unto the LORD
 
 <details><summary>नरसिंहः (En)</summary>
 
-The
-
 The नराधमाs are those who though have basic knowledge of MY essential nature are incapable of being favourably disposed towards ME.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

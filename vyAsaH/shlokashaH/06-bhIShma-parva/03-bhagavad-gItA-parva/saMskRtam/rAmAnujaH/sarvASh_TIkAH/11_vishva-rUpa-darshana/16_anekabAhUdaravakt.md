@@ -37,10 +37,9 @@ I behold Your infinite form on all sides with many arms, stomachs, mouths and ey
 
 I behold you everywhere having many arms, stomachs, mouths and eyes and having infinite form.
 
-form. विश्वेश्वर – O ruler of the Universe, विश्वरूप – One who has the entire universe as his body, because you are अनन्त – the reason why you are infinite, for that same reason I do not see your end or middle or beginning.
+विश्वेश्वर – O ruler of the Universe, विश्वरूप – One who has the entire universe as his body, because you are अनन्त – the reason why you are infinite, for that same reason I do not see your end or middle or beginning.
 
 We have to note again the anvaya of सर्वतः here – If it is सर्वतोऽनन्तरूपम् – If the anvaya is such, the word सर्वतः would be of no use as आनन्त्य is already told. If the anvaya is taken as सर्वतः पश्यामि then it would be proper for having got दिव्य चक्षुस्. So Bhashya is सर्वतः पश्यामि. विश्वेश्वर – This is the cause of being विश्वरूप and so explained as विश्यस्य नियन्तः. A शरीरि is one who pervades and controls the body.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -38,7 +38,7 @@ I send out 'heat' in the form of fire, the sun etc. I 'hold back' the rain durin
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.19 9.19
+Sloka 9.19
 
 अहं तपामि I only generate heat in the form of Fire and Sun. अहं वर्षं निगृण्हामि I hold back the rains. उत्सृजामि and again pour it out. च अमृतं च म्रृत्युश्च अहमेव Whatever causes one to live and die, I am only that. अर्जुन Hey Arjuna, अहं सत् असत् च I am only all that is present now and what is not present now.
 
@@ -49,7 +49,6 @@ Sloka 9.19 9.19
 अग्न्यादित्यादिरूपेण अहम् एव तपामि, - Since Paramatman is not the cause in HIS essential nature, Bhashya is अग्न्यादित्यादिरूपेण. The word आदि includes all things that can cause heat. This can be seen clearly in an instance in केनोपनिषत् where the Devas win over Asuras and they are celebrating their victory telling अस्माकमेवायं विजयः. They forget that without the grace of Bhagavan they are helpless. So Bhagavan wants to teach them this lesson. He appears as a huge यक्ष –
 
 something which is not seen sofar. So Indra sends Agni, Vayu etc ….
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

@@ -42,10 +42,9 @@ title = "09 कट्वम्ललवणात्युष्णतीक्�
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.9 17.9
+Sloka 17.9
 
 कटु Very bitter, अम्ल very sour, लवण very salty, अत्युष्ण very hot temperaturewise, तीक्ष्ण burning sensation, रूक्ष that which dries up the body विदाहिनः burning hot आहाराः food items राजसस्य इष्टाः are liked by those of raajasa svabhaava. दःख शोक आमयप्रदाः These cause mental stress, bodily suffering and diseases.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -168,13 +167,10 @@ Dry things are those which cause the feeling of dryness in the eater.
 
 शोषकराः रूक्षाः – रूक्ष means that which dries up the mouth or drains liquids from body etc.
 
-etc.
-
 – Those that cause heat are vidaahinah.
 
 शोषकराः रूक्षाः – रूक्ष means that which is hard - the opposite of स्नेह or fat such as ghee. It is supposed to increase वायु which results in increased anger it is said. तापकरा विदाहिनः – These increase पित्त as per ayurveda. एवंविधाः आहारा राजसस्य इष्टाः । ते च रजोमयत्वाद् दुःखशोक-आमय वर्धनाः रजोवर्धनाः च – These increase rajas – as told earlier रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्, तन्निब᳔ाति कर्मसङ्गेन देहिनम् ।  
 दुःखशोक-आमय वर्धनाः रजोवर्धनाः च – These increase grief due to repentance - पात्ताप etc when one thinks back after consuming these food items. Over a period of time they lead to diseases. So not only in this body, they can cause grief in future births also is the bhaava. Sloka
-
 </details>
 </details>
 

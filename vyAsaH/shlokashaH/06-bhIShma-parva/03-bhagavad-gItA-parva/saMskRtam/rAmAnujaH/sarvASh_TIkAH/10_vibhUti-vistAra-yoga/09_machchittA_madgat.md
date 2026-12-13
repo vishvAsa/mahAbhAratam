@@ -68,8 +68,7 @@ When Lord said they worship HIM hving intense desire which was told as भाव
 
 Teaching each other mutually the greatness of MY divine qualities experienced by each of them.
 
-them. Explaining each other the most wonderful divine acts of MINE.
-
+Explaining each other the most wonderful divine acts of MINE.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

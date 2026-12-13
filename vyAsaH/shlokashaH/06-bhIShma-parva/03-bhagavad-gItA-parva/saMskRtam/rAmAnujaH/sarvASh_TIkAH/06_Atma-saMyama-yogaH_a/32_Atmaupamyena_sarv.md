@@ -92,9 +92,7 @@ The word सर्वत्र is applicable to आत्मौपम्ये�
 
 The सुखदुःखसाम्य told here is not अन्वयसाम्य but व्य तिरेकसाम्य. Everyone is related to joys and sorrows and so that there is similarity in being related to joy and sorrow is not the meaning here but असम्बन्धसाम्य – analogy of non-relation. Just as one is not related to the birth of a son etc of some one else, one is not related to birth of one’s own son and such things also.
 
-स योगी परमो मतः - योगकाष्ठां गतो मतः - This is the highest state of जीवात्मयोग – meditation on the
-
-Self.
+स योगी परमो मतः - योगकाष्ठां गतो मतः - This is the highest state of जीवात्मयोग – meditation on the Self.
 
 Slokas 33, 34
 
@@ -139,7 +137,6 @@ Slokas 35, 36
 महाबाहो Hey Valiant one, मनः that the mind चलं is fickle दुर्निग्रहम् and difficult to control असंशयम् is undoubted. कौन्तेय Hey Arjuna तु but अभ्यासेन with the repeated practice of establishing the mind in the Self वैराग्येण च and renunciation of desire in other things गृह्य ते it can be brought under control.
 
 असंयतात्मना By one who has no restraint on his mind योगः the vision of the Self दुष्प्राप इति मे मतिः is impossible to attain in my opinion. यतता One who is striving hard वश्यात्मना and has won over his mind उपायतः by such a person tactfully अवाप्तुं शक्यः it is possible to attain Yoga. चलस्वभातया मनो दुर्निग्रहम् एव इत्यत्र न संशयः, तथापि आत्मनो गुणाकरत्वाभ्यास-जनिताभिमुख्येन आत्मव्य तिरिक्तेषु आत्मव्य दोषाकरत्वदर्शनजनितवैतृष्ण्येन च कथञ्चिद् गृह्य ते गृह्य ते ।
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

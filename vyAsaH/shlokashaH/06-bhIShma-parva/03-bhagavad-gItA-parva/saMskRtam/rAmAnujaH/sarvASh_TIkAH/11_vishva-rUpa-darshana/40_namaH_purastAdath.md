@@ -37,15 +37,10 @@ title = "40 नमः पुरस्तादथ"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 11.40 (second half)
-
-40
-
-40 ॥  
+Sloka 11.40 (second half) 40 ॥  
 अनन्तवीर्य O one with immesurable prowess त्वम् अमित विक्रमः You have immeasurable valour. सर्वं समाप्नोषि You have pervaded everything as the self. ततः सर्वः असि For that reason only you are only everything.
 
 What Krishna said न तदस्ति विना यत् स्यात् मयाभूतं चराचरम् is being told by Arjuna now. There is nothing which is not having me as the inner self. Everything is भगवदात्मक. अनन्तवीर्य – अपरिमितवीर्य, अपरिमित पराक्रमस्त्वं सर्वम् आत्मतया समाप्नोषि, ततः सर्वः असि - यतः त्वं सर्वं चिदचिद्वस्तुजातम् आत्मतया समाप्नोषि, अतः सर्वस्य चिदचिद्वस्तुजातस्य त्वच्छरीरतया त्वत्प्रकारत्वात् सर्वप्रकारः त्वम् एव सर्वशब्दवाच्यः असि इत्यर्थः । 'त्वमक्षरं सदसत्' (11 ' (11-37) 'वायुर्यमोऽग्निः' (11 ' (11-39) इत्यादि सर्व सर्वसामानाधिकरण्यनिर्देशस्य आत्मतया व्याप्तिः एव हेतुः इति सुव्य क्तम् सुव्य क्तम् उक्तम् - 'त्वया ततं विश्वमनन्तरूप' (11 ' (11-38) 'सर्वं समाप्नोषि ततोऽसि सर्वः' इति च ।
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

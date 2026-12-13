@@ -57,7 +57,7 @@ title = "16 आब्रह्मभुवनाल्लोकाः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.16 8.16
+Sloka 8.16
 
 ऐश्वर्यगति प्राप्ता प्राप्तानां भगवन्तं प्राप्तानां च पुनरावृत्तौ अपुनरावृतौ च हेतुम् आह –
 
@@ -74,7 +74,6 @@ birth.
 ह्मलोकपर्यन्ताः - Sloka has आब्रह्मभुवनात् and माम् as countering it and hence bhashya is including ब्र ह्मलोक – ब्रह्मलोकपर्यन्ताः. ब्र ह्माण्डोदरवर्तिनः सर्वे लोकाः – प्रकृति is Bhagavan’s मायामहोदधि – the great ocean of HIS wonderful vibhuti and in that there are innumerable ब्रह्माण्डs existing like bubbles in an ocean. So it is understodd that all worlds inside the ब्रह्माण्ड are destructible. By this the परमाकाश or परमपद which is eternal is separated.
 
 भोगैश्वर्यालयाः – Those worlds are where exist enjoyments and wealth which are impermanent. So it is understood that ऐश्वर्य is अनित्य. पुनरावर्तिनः - विनाशिनः – The sloka says लोकाः पुनरावर्तिनः - since the word लोक told along with भुवन does not have movement etc. the word पुनरावर्तिनः implies प्रवाहतः विनाश and so bhashya is विनाशिनः. This can also be taken as पुनरावृत्ति of people belonging to those worlds. अत ऐश्वर्यगति प्राप्तानां प्राप्यस्थानविनाशात् विनाशित्वम् अवर्जनीयम् – The reason for destruction of the enjoyments of those who have attained ऐश्वर्यगति is explained here. Because the worlds themselves are subject to destruction, the enjoyments inside them also get destroyed.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

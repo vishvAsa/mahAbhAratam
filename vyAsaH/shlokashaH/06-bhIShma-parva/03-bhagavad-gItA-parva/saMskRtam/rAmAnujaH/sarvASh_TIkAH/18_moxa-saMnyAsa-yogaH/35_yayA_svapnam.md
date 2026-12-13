@@ -21,12 +21,11 @@ title = "35 यया स्वप्नम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.35 18.35
+Sloka 18.35
 
 यया By which dhruti दुर्मेधाः one with cruel mind स्वप्नं भयं शोकं विषादं मदमेव च न विमुञ्चति supports dream here it means sleep, fear, grief, depression and arrogance or infatuation सा धृतिः that dhruti पार्थ Hey Partha, तामसी is taamasa dhruti. यया धृत्या स्वप्नं – निद्रां, मदं - विषयानुभवजनितं मदं स्वप्नमदौ उद्दिश्य प्रवृत्ता मनःप्राणादीनां क्रियाः दुर्मेधाः न विमुञ्चति
 - धारयति । भयशोकविषादशब्दाः च भयशोकादिदायि विषयपराः । तत्साधनभूताः च मनःप्राणादिक्रियाः यया धारयते, सा धृतिः तामसी ।  
 यया धृत्या स्वप्नं – निद्रां, - With which dhruti, svapna means dream sleep, sleep,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

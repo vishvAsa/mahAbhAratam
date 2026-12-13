@@ -21,10 +21,9 @@ title = "14 सततङ् कीर्तयन्तो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.14 9.14
+Sloka 9.14
 
 मां कीर्तयन्तः Chanting my names all the time दृढव्रताः having firm determination यतन्तः च trying to engage in my worship etc. नमस्यन्तश्च prostrating before ME with devotion मां सततं always नित्ययुक्ताः wanting to attain eternal communion with ME भक्त्या उपासते meditate upon ME with excessive love.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

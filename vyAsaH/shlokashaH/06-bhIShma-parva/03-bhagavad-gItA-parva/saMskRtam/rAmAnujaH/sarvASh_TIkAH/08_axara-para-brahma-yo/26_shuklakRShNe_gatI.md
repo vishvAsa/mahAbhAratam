@@ -15,7 +15,7 @@ title = "26 शुक्लकृष्णे गती"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.26 8.26
+Sloka 8.26
 
 शुक्लकृष्णे एते गती These two paths known as Archiraadi and Dhoomaadi जगतः शाश्वते मते हि are eternal like a stream of flood for the people of the world is the opinion of shruti एकया अनावृत्ति याति By one known as Archiraadi the state from where there is no return is attained. अन्यया पुनः आवर्तते
 
@@ -25,7 +25,6 @@ By the other, he returns again.
 
 10 10-3) इति ।  
 शुक्ला गतिः अर्चिरादिका, कृष्णा च धूमादिका – The path told as शुक्ल is अर्चिरादिगति and कृष्ण is that which starts with धूम. शुक्लया अनावृत्ति यान्ति । कृष्णया तु पुनः आवर्तते – It is made very clear in bhashya. One who departs through शुक्ल does not return. Departing through कृष्ण one returns again.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
