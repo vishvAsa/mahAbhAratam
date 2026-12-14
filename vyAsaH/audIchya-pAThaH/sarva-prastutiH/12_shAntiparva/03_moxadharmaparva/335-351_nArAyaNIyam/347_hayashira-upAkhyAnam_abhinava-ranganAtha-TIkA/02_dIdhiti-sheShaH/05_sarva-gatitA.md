@@ -45,6 +45,75 @@ title = "०५ सर्व-गतिता"
 
 इत्य् आद्य्-उक्तेः । **सलोकानाम्**-जन-सहितानाम्, सकल-जन-सहितानां ब्रह्मादि-देवानाम् इति यावत् । सः-लोकानाम्, इति वा छेदः । एतेन त्रि-वर्गार्थिनः सङ्गृहीताः । अथ मोक्षार्थिन उच्यन्ते — **ऋषीणाम्** अतीन्द्रियार्थ-द्रष्टृृणाम् । उपासनात्मक-योग-निष्ठानाम् इति यावत् । **महात्मनाम्** —'आत्मायत्नो धृतिर् बुद्धिः', इति कोशात् महा-बुद्धीनां महा-यत्नवताम् इति वार्थः ।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 402 - The Conclusion of the Hayashiras Upakhyana Begins**
+
+The doctrine determined by Yajnavalkya through the grace of Hayashiras, Lord of Vagdevi - "Because he abides in them, the good perceive him as one" - is gathered into the verse beginning "For those who desire to know Reality." This intention is also suggested in the Acharya's statement:
+
+> We recognize no deity higher than the one who ascended the lion-throne formed by the tip of the blossoming tongue of the Horse-faced Lord. Narayana, never abandoning his greatness, himself assumes a role among men so that future beings may cross the ocean of becoming.
+
+The use of the name *Narayana* at the conclusion is therefore significant.
+
+Up to this point it has been determined that Narayana is the support, all-pervader, master, controller, and Inner Self of the entire real universe. The opening summary had also called him *Varada*, the boon-giver. The *Subala Shruti* says, "Narayana is refuge, friend, goal, and kinsman." To explain this purport, and specifically the meaning obtained from the *tatpurusha* compound *naranaam ayanam* - "the goal or resting-place of all beings" - the text now says:
+
+> Of Brahma and the other gods together with their worlds, and of the great Rishis; (90)
+>
+> of Sankhyas, Yogins, ascetics, and knowers of the Self - Keshava knows what they desire, but they do not know his [desire/limit]. (91)
+>
+> Whatever persons in all the worlds perform rites for the gods or the Fathers, give gifts, or practice great austerities, (92)
+>
+> Vishnu, abiding in the divine ordinance, is the refuge of them all. Because all beings make their dwelling in him, he is called Vasudeva. (93)
+
+**Source PDF Page 403 - Explanation of "Brahma and the Others" and the Closing Verses**
+
+The text continues:
+
+> This eternal Supreme Great Rishi, possessed of vast manifestation, is endowed with qualities yet is called free from qualities. He comes into association with things possessing qualities, just as Time becomes associated with the seasons at their proper times. (94)
+>
+> They do not discover the course of this Great Self, nor does anyone here perceive its limit. The great sages, restrained and whose nature is knowledge, eternally behold the one Purusha who is distinct from the qualities. (95)
+
+Thus ends the Hayashiras Upakhyana, the 357th chapter of the Narayaniya within the Mokshadharma section of the Shanti Parvan of the glorious Mahabharata.
+
+"Brahma and the others" means those beginning with the Four-faced Brahma. The word "others" includes Rudra and the remaining deities. Earlier in the *Mokshadharma* it was said:
+
+> I take refuge in him concerning whom Brahma, Ishana, and the others, though they constantly reflect, do not themselves reach a final determination.
+
+"Together with their worlds" means Brahma and the other gods along with the inhabitants of their respective worlds; alternatively the compound may be separated as "and of the worlds," thus also including those who seek the three worldly goals.
+
+The text then turns to seekers of liberation. "Of the Rishis" means seers of truths beyond the senses, that is, those established in the Yoga of contemplation. "Great-souled" can mean "of great intelligence" or "of great striving," according to the lexical sense of *atma* as effort, firmness, and related meanings.
+
+In "of Sankhyas and Yogins" the two words denote practitioners of Jnana-yoga and Karma-yoga. *Yati* is formed from the verbal root *yat*, "to strive," and here means those striving without delay for the fruit. "Knowers of the Self" means those who have performed self-surrender or self-deposition (*atma-nikshepa*).
+
+By the sequence "yatis and knowers of the Self," the text expresses the meaning of Narayaniya Shrutis such as "some attained immortality through renunciation alone," "those ascetics who, through the Yoga of renunciation, became purified in sattva," "with Om one should yoke the Self," and "therefore they say that *nyasa* is superior to all austerities."
+
+**Source PDF Page 404 - *Atma-vedana* and the Distinction of Surrender from Upasana**
+
+The mention of *atma-vedana* after Jnana-yoga and Karma-yoga is deliberate. Jnana-yoga and Karma-yoga are auxiliaries of Upasana, and *atma-vedana* is being distinguished from them; it is not itself merely another Upasana. Rather, this order helps show that surrender (*prapatti*) has a character different from Upasana even though it has its own relation to knowledge and action.
+
+Alternatively, the final mention of *atma-vedana* is intended specifically to disclose its superiority over Upasana, in agreement with the *Ahirbudhnya* passages:
+
+> The supreme abode from which the ascetic does not return may be obtained by the mumukshu through Sankhya, Yoga, or Bhakti; yet by this [surrender] it is obtained as though with one's own hand.
+
+and:
+
+> Those devoted to good works and purified, and even knowers of Sankhya and Yoga, do not attain even the hundred-millionth part of the one who has taken refuge.
+
+An objection may be raised. Granted that in the Shrutis quoted earlier the words *tyaga*, *sannyasa*, and *nyasa* can be synonymous; nevertheless, in the eighteenth chapter of the Bhagavad Gita and its Bhashya, *tyaga* and *sannyasa* are defined in relation to Karma-yoga as abandonment of attachment to the fruit and abandonment of the sense of agency. How, then, can these words denote *atma-yoga*, self-surrender?
+
+The answer is given from the *Rajadharma* of the Shanti Parvan. Yudhishthira says:
+
+> Shruti declares that one who possesses renunciation does not experience birth and death. Having attained that state and purified his understanding, he reaches Brahman. (7.35)
+>
+> O Dhananjaya, free from the pairs of opposites and united with the knowledge of sages, I shall take leave of all of you and go to the forest, O scorcher of foes.
+
+Nakula replies by pointing out that the gods themselves remain established in action and that one should not reject Vedic action through a merely nihilistic abandonment.
+</details>
+
+</details>
+
 [[३९३]]
 
 साङ्ख्यानाम् इत्य्-आदि अत्र साङ्ख्य-योग-शब्दौ ज्ञान-योग-कर्म-योग-वाचिनौ **यतीनाम्** 'सर्व-धातुभ्य इन्' (उ. सू. ४-५५७) इत्य्-औणादिकेन्-नन्तो यति-शब्दः । अविलम्बेन फलार्थं प्रयतमानानाम् **आत्म-वेदिनाम्** आत्म-निक्षेपवताम्, यतीनाम् आत्म-वेदिनाम् इत्य्-अनेन ‘त्यागेनैके अमृतत्वम् आनशुः', 'संन्यास-योगाद् यतयश् शुद्ध-सत्त्वाः', 'ओम् इत्य्-आत्मानं युञ्जीत', 'तस्मान् न्यासम् एषां तपसाम् अतिरिक्तम् आहुः' इति नारायणीय-श्रुत्याद्य्-अर्थ उक्तः । ज्ञान-योग-कर्म-योग-समनन्तरम् आत्म-वेदन-कथनं च ज्ञान-योग-कर्म-योगयोर् इवात्म-वेदनस्योपासनं प्रत्य्-अङ्गत्वम्, ज्ञान-योग-कर्म-योगाङ्गकत्वम् उपासनस्यैव न तु प्रपत्तेर् इति च बोधनाय । यद्वा 'मुमुक्षुणा यत् साङ्ख्येन योगेन न च भक्तितः । प्राप्यते परमं धाम यतो नावर्तते यतिः', 'तेन तेनाप्यते तत् तन् न्यासेनैव महा-मुने,', 'सत्-कर्म-निरताश् शुद्धास् साङ्ख्य-योग-विदस्तथा । नार्हन्ति शरणस्थस्य कलां कोटितमीम् अपि ।' इत्य्-अहिर्बुध्न्याद्य्-उक्त-प्रकारेणोपासन-वैलक्षण्य-ख्यापनायान्ते आत्म-वेदनोक्तिः ।
@@ -146,6 +215,113 @@ title = "०५ सर्व-गतिता"
 'एको रुद्रः न द्वितीयाय तस्थौ', 'विश्वाधिको रुद्रो महर्षिः' इत्य्-अत्र रुद्रो ऽपि 'य एनं विदुर् अमृतास् ते भवन्ति' इति तत्-पूर्व-श्रुतौ संसार-रुग्-द्रावकतया निर्ज्ञातो नारायण एव विवक्षितः । निर्वचनम् अपि 'रुजं द्रावयते यस्मात् तस्माद् रुद्र इहोच्यते' इति । नारायणीये 'त्यागेनैके अमृतत्वम् आनशुः' इति प्रघट्टके 'यः परः स महेश्वरः' इत्य्-अत्र महेश्वर-पदार्थः निरुपाधिक-परमैश्वर्यवान् नारायण इति 'ईश्वरो हि जगत्-स्रष्टा' इत्य्-उपक्रम एव निर्णीतम् ॥
 
 पाद्मे ऽपि 'निरुपाधिकम् ऐश्वर्यं वासुदेवे प्रतिष्ठितम्' इति 'मनीषिणां च सर्वेषां केशवो ननु वै गतिः' इति क्वाचित्कः पाठः । तत्-पाठे गतिर् इति करणे क्तिन् । फल-लाभ-करणम् इत्य्-अर्थः । एतत्-पाठे नारायण-शब्दे तत्-पुरुष-समासार्थो वाचनिक एव । पूर्व-पाठे त्व्-आर्थिक इति बोध्यम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 405 - Shanti Parvan Verses on the True Sense of Renunciation**
+
+Nakula continues:
+
+> In the Vishakhayupa sacrifice all the gods are worshipped; therefore, O great king, know that the gods themselves remain established in the fruit of action. (12.2)
+>
+> Even the Fathers, who give life to beings lacking faith, perform action; behold the Vedic rule, O son of Pritha. (4)
+>
+> Know those who reject the teaching of the Veda to be false atheists. A Brahmana does not attain the summit of heaven by the path of the gods after abandoning all Veda-prescribed rites. (5)
+>
+> The knowers of the Veda say that this [householder's path] surpasses all the Ashramas; hear the reason, O king. Brahmanas rich in Shruti place wealth obtained by dharma into the principal sacrifices. (6-7)
+>
+> The man whose Self is disciplined, O great king, is remembered as a true renouncer when, without looking toward the enjoyment of pleasure, he establishes his wealth above [in sacrifice]. (8)
+>
+> One who merely leaves the home is not thereby a renouncer, O king. The ascetic who wanders without a fixed dwelling and takes refuge at the roots of trees is called a renouncer only in a qualified sense. (9)
+>
+> The mendicant who never asks, who is always a Yogin, abandoning anger, elation, slander, and especially malice - he is a renouncer. (10)
+>
+> The Brahmana who studies the Vedas and worships the Guru is a renouncer. The wise say that all four Ashramas are upheld [by the proper spirit of renunciation]. (11)
+>
+> The three Ashramas are on one side, O king; the householder's Ashrama alone is on the other.
+
+Nakula further says:
+
+> Abandoning whatever, inwardly or outwardly, causes attachment of the mind, one becomes a renouncer; renunciation does not consist merely in physically giving something up. (54)
+
+Sahadeva likewise says:
+
+> One does not attain perfection merely by abandoning external property, O Bharata. Even abandoning the bodily possession, perfection may or may not arise. (13.2)
+>
+> The two syllables *mama* - "mine" - are death; the three syllables *na mama* - "not mine" - are the eternal Brahman. (4)
+
+**Source PDF Page 406 - The Anugita and the Sense of *Tyaga* and *Sannyasa* as Self-Surrender**
+
+Sahadeva continues:
+
+> Brahman and death, O king, thus rest within the Self itself. Unseen, they undoubtedly connect beings [with bondage or release]. (5)
+>
+> Therefore, abandoning one-sided extremes, the path trodden by the good in former times should be followed by one who knows. (8)
+>
+> If this were the inferior path, why would it have been followed by Svayambhuva Manu and by the later emperors? (9)
+
+The emperors meant are Janaka, Uparicara, and others. In the Anugita, Janaka says:
+
+> Even this Self is not mine; or the entire earth is mine. As it is mine, so too is it others' - thus I understand, O best of Brahmanas. (23.11)
+>
+> The Veda asks, "Whose is this? To whom do you belong?" By intelligence I could not find anything concerning which I could truly say, "This is mine."
+
+Uparicara, initiated into the Pancharatra Dharma in the Narayaniya, similarly says:
+
+> The Self, kingdom, wealth, wife, and vehicles - all this has always been regarded by me as belonging to Bhagavan.
+
+Here the surrender of the Self is plainly the meaning of the Vedic word *tyaga*. Its form is the contemplation, "Not mine"; "this Self too is not mine"; "the Self, kingdom, wealth, wife, vehicles - all this belongs to Bhagavan." Thus the *tyaga* called *sannyasa* is an *atma-yoga*, the yoking of the Self taught by the Shruti, "With Om one should yoke the Self."
+
+Accordingly, the Udyoga Parvan says:
+
+> Those human beings who take refuge in him alone do not perish.
+>
+> This is the one path by which the wise go.
+
+Here too *atma-yoga*, surrender of oneself, is intended.
+
+The Maitrayaniya Shruti provides the underlying teaching. After presenting the embodied self and saying that one who fails to see the Lord who causes action is dragged by the gunas, stained, unstable, restless, possessive and egoistic, thinking "I am this; this is mine," and thereby binds himself by himself, it asks: "What is the rule for this embodied self by which, abandoning this, he reaches union with the Self?"
+
+**Source PDF Page 407 - Maitrayaniya and Ekayana Texts on Self-Surrender**
+
+The Maitrayaniya answer begins: "Brahman exists, says the knower of Brahmavidya; this is the door of Brahman." It then teaches the one who, having destroyed sin through austerity, beholds the greatness of Brahman, who is perfectly yoked and ceaselessly contemplates it. This too supports the identification of true renunciation with self-surrender.
+
+The Ekayana Shruti, cited in the commentary on the hymn "Salutation, salutation to the One beyond speech and mind," says in substance:
+
+> Whatever actions are mine belong to Bhagavan; I have no possessiveness in them - they belong to Bhagavan alone. I am without possessiveness toward Bhagavan; I myself am not mine. I am certainly Bhagavan's.
+
+It therefore joins the contemplation "not mine" directly to belonging to Bhagavan. This doctrine will be explained more precisely in another work. Hence "knowers of the Self" in the present verse has the sense just stated.
+
+"What they desire" means the fruit established in their intelligence. The word is formed in the sense, "that which is known or intended by the mind." The meaning of *Keshava* was already explained. Since the verse says that Keshava knows what Brahma and the others require, it follows that he grants to each the fruit appropriate to him.
+
+Thus in "knowing him alone, one crosses beyond death" and "I know this Great Purusha," the *Mahapurusha* is none other than Keshava.
+
+Likewise, in "the one Rudra, who stood without a second" and "Rudra, greater than the universe, the Great Rishi," the word *Rudra*, too, denotes Narayana, because the preceding Shruti says of that very one, "Those who know him become immortal," identifying him as the remover of the suffering of samsara. The traditional etymology says: "Because he makes pain (*ruj*) flee, he is called Rudra."
+
+In the Narayaniya passage containing "some attained immortality by renunciation alone," the expression "he who is beyond is Maheshvara" must likewise denote the unconditioned Supreme Lord Narayana. This was determined at the very opening from "The Lord indeed is creator of the universe."
+
+A Pancharatra reading also says: "Unconditioned sovereignty is established in Vasudeva," and, according to another recension, "Keshava is indeed the goal of all the wise." On the reading *gati*, the word means the means of obtaining the fruit. In that reading the *tatpurusha* sense of the name Narayana is directly supported by the text; in the other reading the relevant derivation is inferentially supplied.
+
+Thus the supremacy of Narayana has been established. The text now recalls the view accepted both by Sattvatas and Vedantins, expressed in the *Vishnu Purana*: "He who is called the Sacrificial Person by sacrificers, Vasudeva by Sattvatas, and Vishnu by knowers of Vedanta - to him I bow."
+
+**Source PDF Page 408 - Objection from the *Brihadaranyaka* Pravargya Passage and Its Resolution**
+
+Earlier this same Vedantic-Sattvata position was determined from the Shruti "those who worship the Fathers and the gods... Vishnu is to be known" and here from "the Vedas have Narayana as their highest object." An objection is now considered: is such a determination improper because the *Brihadaranyaka* Pravargya explanatory passage says, "they cut off Vishnu's head," apparently making Vishnu subject to karma?
+
+The answer rests on the interpretation already established from the *Harivamsha*: in the Pravargya explanatory story the Vishnu who appears subject to ritual causality is either the sacrificer designated as Vishnu or a secondary manifestation. The present text therefore reminds the disciple, in the case of Hayashiras as well, of the previously established Shruti principle "Agni is the lowest of the deities; Vishnu is the highest," whose purport is that Vishnu is the one worshipped by every rite. It does so with the verses beginning "Whatever persons..." and ending "he is called Vasudeva."
+
+"Whatever persons" includes gods and humans. "In all the worlds" means throughout every world beginning with Satyaloka, the abode of the Four-faced Brahma, and all associated realms.
+
+*Daiva* means a rite performed with a given deity as its object. *Paitrya* means a rite directed to the Fathers. "Gifts" include gifts of cows, land, gold, and so forth. "Great austerity" means practices such as Kricchra and Candrayana. "They practice austerity" is a middle-voice usage with the sense of undertaking such observance.
+
+"The refuge of all" means the giver of the fruit to all persons. Shruti says: "He bears the manifoldly produced merit of sacrifice and charity; being born, he bears the universe, the navel of the world." Dramidacharya similarly says in substance: people seeking fruits attempt to please the Self through ritual action; when he is pleased, he grants the fruit - this is the order established by Shastra.
+
+"Divine ordinance" means the law connected with Ishvara, namely the mode of governance. By introducing Vishnu's inward rulership, the text also displays the sense in which his incarnations are principal rather than merely karmically produced. "The dwelling made by all beings" may mean either "the one in whom all beings make their dwelling" or "the one who has made his dwelling in all beings." The Shruti "the one who dwells in all beings" should be recalled. Thus the purport of the Shruti beginning "four are his horns" is also determined.
+</details>
+
+</details>
 
 [[३९७]]
 
@@ -287,7 +463,210 @@ title = "०५ सर्व-गतिता"
 > इत्य्-एवमनया स्तुत्या स्तुत्वा देवं दिने दिने ।  
 > किङ्करो ऽस्मीति चात्मानं देवायैवं निवेदयेत् ॥
 
-इति जितन्ता स्तोत्रमपि तत्रोक्तम् । 
+इति जितन्ता स्तोत्रमपि तत्रोक्तम् ।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 409 - Why the Cutting or Crushing of a Head Cannot Apply to the Supreme Vishnu**
+
+The *Vishnu Purana* verse therefore expresses Parashara's own position as the position jointly accepted by Sattvatas and Vedantins:
+
+> He whom sacrificers call the Sacrificial Person, Sattvatas call Vasudeva, and knowers of Vedanta call Vishnu - to him I bow.
+
+The next phrase, "Rudra, greater than the universe, the Great Rishi," accordingly uses *Rudra* for Hayashiras in the sense already established.
+
+An objection is raised. In the Taittiriya Aranyaka one reads, "The pain of Rudra's bow crushed his head; it became the Pravargya," while another Pravargya explanatory passage speaks of Vishnu's head. If so, how can the Rudra denoted in Narayaniya, Shvetashvatara, and similar passages possess unsurpassed supremacy?
+
+The answer is simple. The Taittiriya Aranyaka itself explicitly says, "This Agni is Rudra," thereby identifying the Rudra of that ritual passage with the Arunaketu fire. Hence the objection does not apply to the Supreme Rudra. Rather than repeat that already sufficient answer, the author now states the underlying purport of the Narayaniya and Shvetashvatara passages with the verse "This one indeed is eternal...."
+
+"This one" means Hayashiras Vasudeva. He is *eternal*, as declared by such Shrutis as "the Eternal among the eternal." This itself implies that cutting, crushing, and similar destruction of his head are impossible.
+
+He is *supreme* because, as taught by "dwelling in all beings," the one who indwells and graciously supports all beings alone can be highest. This explains the Shvetashvatara/Narayaniya phrases "Lord of the universe" and "greater than the universe," and harmonizes with "than whom there is nothing higher or lower."
+
+He is the *Great Rishi*, that is, omniscient; the term also implies the remaining powers and excellences. He possesses *great manifestation*, being endowed with both the realm of divine sport and the realm of eternal enjoyment, as taught in statements such as "standing like a tree in heaven, alone, by that Purusha all this is filled."
+
+He is called "free from qualities" because the qualities belonging to the beings he indwells - sattva, rajas, tamas, and karmically generated pleasure, pain, and the like - do not stain Vasudeva. Thus the phrase explains the Shruti "the one God... free from qualities."
+
+But if the all-pervading Lord is *nirguna*, how can the Narayaniya also say, "though free from qualities he is associated with qualities and is the creator of qualities"? The verse therefore adds an analogy.
+
+**Source PDF Page 410 - Shvetashvatara Marks Establish Narayana's Supremacy**
+
+Here the word *guna* refers not to auspicious divine attributes, but to entities characterized by sattva, rajas, and tamas. The association is like the association of Time with the seasons. Although Time extends across the Lord's twofold manifestation, when the spring season in the realm of worldly manifestation passes, summer and the other seasons arise in succession; so too, when one state of Prakriti associated with Vasudeva passes, he is spoken of as being connected with the next state - mahat and the subsequent products - without himself undergoing transformation.
+
+In ordinary speech the names of seasons ultimately denote divisions of time; similarly the names *mahat* and the other principles can, through the body-Self relation, ultimately be used with reference to Brahman. The Shvetashvataras say in effect: "By whom impelled does action proceed here? Earth, water, fire, wind, and the rest are to be considered. Having performed that action and withdrawn again, through union with the Reality one attains the Reality - by one, two, three, or eight, together with Time and the subtle qualities of the Self." They also say that the primordial Lord, though beyond Time and the rest, is seen as the cause of their conjunction.
+
+Thus, even while abiding in the smallest entity, Vasudeva remains fully knowable as endowed with limitless sixfold divine excellences; his fullness is never diminished. His all-pervasiveness should therefore be understood as the presence of the complete Lord in and through every entity connected with him.
+
+A further objection is raised. From "The Lord indeed is creator of the universe" through "he comes into association with qualities," the text attributes to Narayana universal causality, necessary being, omnipresence, and relation with all principles, and on that basis declares Hayashiras supreme as his incarnation. But if conjunction means acquisition of what was previously absent, an all-pervading reality cannot acquire new conjunctions; moreover, would this not contradict Shrutis teaching nonduality?
+
+The objector cites the *Shatapatha Brahmana*: "The Purusha Narayana desired, 'May I transcend all beings; may I alone become all this.' He perceived the five-night Purushamedha sacrifice, performed it, and by it transcended all beings and became all this. One who knows thus and sacrifices with the Purushamedha transcends all beings and becomes all this." Elsewhere the same Brahmana has Prajapati urge Narayana, "Sacrifice, sacrifice," and Narayana answer, "You keep telling me 'sacrifice'; I shall sacrifice three times," apparently making Narayana dependent upon ritual action.
+
+The reply is that the *Shvetashvatara Upanishad*, through the marks repeatedly accompanying the name Narayana - above all all-pervasiveness and the other defining characteristics - establishes Narayana himself as the Supreme. The ritual explanatory passages must therefore be interpreted in a secondary or contextually restricted sense and cannot overturn the direct Upanishadic determination.
+
+**Continuation: Source PDF Pages 411-420**
+
+**Source PDF Page 411 - How Narayana's Conjunction with All Things Is to Be Understood**
+
+The same conclusion is made still firmer by the *Subala Upanishad* and other texts. Accordingly, there is no need to resort to the explanation that the explanatory passage of the *Purushamedha* concerns some rishi named Narayana who is dependent upon ritual action. With this in view, the author gathers together several Shruti passages whose wording closely resembles that of the *Shvetashvatara Upanishad*.
+
+The previously cited passage of the *Shrimad Bhagavata*, which prescribes the *Suvarna-gharma Anuvaka* in the worship of Vasudeva, also associates it with the Purusha hymn and related Vedic formulas. [Editorial reconstruction: the transcript of the intervening quoted verse is substantially corrupt; its sense is that the relevant Vishnu/Purusha mantras are taught in the Vedas and are employed in Vasudeva-worship.] Elsewhere the same authority says, "This Purusha Sukta is recited in all the Vedas," thereby proclaiming its excellence on account of its occurrence throughout the Vedas.
+
+The *Purusha Sukta*, whose purport is determined to be Narayana, contains the mantra, "With the Purusha as the oblation...." The author therefore summarizes its sense here also so as to suggest Hayashiras as the intended Purusha. At the same time he indicates that "conjunction" (*samyoga*) is spoken of only conventionally when there is no real acquisition of something previously absent, and that Shruti statements of nonduality deny another reality of the same independent kind rather than denying all distinction whatsoever.
+
+The Purusha spoken of in the Upanishadic statement, "I ask you about that Upanishadic Purusha," is precisely Narayana, the Purusha who exceeds all through his attributes. This is established by the words beginning with "of this one...."
+
+The greatness of that *Mahatman* is his all-pervasiveness, or, more fully, his completeness in every auspicious quality. "They do not find his going, nor does anyone behold his coming." Going and coming can occur to something atomic and spatially limited. But he who is celebrated in Shruti by the names Shri, Narayana, Vishnu, Vasudeva, and the like, and by omnipresence and related characteristics, can never literally possess arrival or departure.
+
+Since the Shrutis already cited establish Narayana as united with all things, the Vaisheshika definition, "The acquisition by two things of a relation not previously possessed is called conjunction," must be restricted to the conjunction of two other finite objects; it cannot be applied without qualification to him.
+
+"Those whose nature is knowledge" means those whose understanding has as its object the higher and lower realities. "The restrained ones" (*samyaminah*) are those who possess concentration, meditation, and absorption in the manner of the Patanjala aphorism, "The three together upon one object are *samyama*." "Great rishis" means the seers of the great mantras.
+
+The construction may be taken either as "they eternally behold the Purusha who is superior through qualities" or as "they behold the quality-surpassing Purusha as eternal." "Purusha" is the one designated as the object of Upanishadic inquiry in "that Upanishadic Purusha." The *Brihadaranyaka* itself gives the grounds for the application of the word *Purusha*: "He who was before all this and burned away all sins," and "this one indeed lies in all cities/bodies (*purishu shayah*)." Thus causality of the entire universe, destruction of all evil, and indwelling in all bodies are indicated as grounds for the name.
+
+**Source PDF Page 412 - Supremacy Is Founded on Qualities: The Teaching of the Shvetashvatara**
+
+That the referent of the word *Purusha* is Brahman is made explicit a little later in the final Shruti: "Brahman is knowledge and bliss, the supreme goal of the giver who stands and knows it." In the word *parayanam* - "supreme goal" - the very sense contained in the name Narayana, namely his being the means and goal of liberation, becomes manifest.
+
+When the Upanishadic passages cited above are considered together, it is impossible that the Purusha who is their principal subject should be devoid of qualities in an absolute sense. The Shruti's doctrine is rather that his supremacy itself is constituted by excellence of qualities. This is what is taught by the expression "the Purusha who is superior through qualities." That Purusha is Vasudeva, endowed with the six qualities beginning with knowledge. "Superior through qualities" means superior through knowledge, power, and the other divine attributes.
+
+The *Shvetashvatara Upanishad*, before saying "the witness, the knower, the one, the *nirguna*," first declares generally and specifically: "the knower, the maker of Time, the possessor of qualities, the omniscient," and "his supreme power is heard of as manifold." Immediately after the words "the witness, the knower, the one, the *nirguna*," it again says: "the one ruler of the many inactive ones, the one seed whom he makes manifold," and "the eternal among the eternal, the conscious among conscious beings, the one who fulfills the desires of the many." It again describes him as "the knower, the maker of Time, the possessor of qualities, the omniscient."
+
+Likewise, by "partless, actionless, peaceful" and related statements, and finally by qualities such as being the means to liberation, the burner of all karmas, the object of the appropriate knowledge and worship, and so forth, it proclaims him: "the Supreme Great Lord of lords, the supreme deity of deities." By "he has no work or instrument; none equal to him or greater than him is seen," it denies any reality equal or superior to him in those excellences.
+
+Thus, by the opening assertion, "The Lord indeed is the creator of the universe, possessed of qualities and also *nirguna*," and the concluding assertion, "they eternally behold the Purusha who is superior through qualities," Vyasa determines the purport of the *Shvetashvatara Upanishad* in precisely this way.
+
+The phrase "superior through qualities" further teaches that wherever Vedanta presents a reality as supreme, its supremacy is due to its unsurpassed qualities. If qualities were denied in reality, there would be no basis for calling it "supreme" at all.
+
+The Patanjala-Sankhya maxim that a changeless eternal entity cannot undergo real transformation - [Editorial reconstruction:] that a property coming and going modifies the substrate - cannot be invoked so as to make the authoritative Shruti teaching of divine attributes unreal. The Upanishadic use of *nirguna* must instead be determined from its own context.
+
+**Source PDF Page 413 - *Nirguna* Means Free from Limiting Material Qualities, Not Devoid of Auspicious Attributes**
+
+The Atharvana tradition likewise begins, "that which is invisible..." and declares: "The wise behold everywhere the eternal, all-pervading, omnipresent, exceedingly subtle source of beings." Its being the source of beings is illustrated by "as a spider brings forth and draws in [its web]," showing real causality. Since the absolute separation of substance and attribute has already been rejected - for example by the statement, "the fragrance of earth, whose nature is Narayana, is remembered as its most excellent [quality]" - it would be absurd to say that the advent of an attribute necessarily produces a contraction or expansion of the very essence of its substrate.
+
+Accordingly, passages such as "the Great Supreme Purusha," "I know that Great Purusha," "than whom there is nothing higher or lower," "by that Purusha all this is filled," "one beholds the ancient Purusha dwelling in the city," "the divine Purusha is formless," and "higher than the imperishable is the Supreme" all indicate that the supremacy of the Purusha rests upon his qualities. The same point is explicit later in the passage previously cited: "Thus I shall explain that eternal Purusha, superior through qualities."
+
+The *Mahabharata* says:
+
+> Even if all the gods assembled together in their tens of thousands,
+> they could not declare the qualities of that Mahatman,
+> the wielder of conch, discus, and sword,
+> the victorious Vishnu, the son of Vasudeva.
+
+This earlier *Mahabharata* statement makes clear that the word *nirguna* means "devoid of limited or inferior qualities," not "devoid of all qualities whatsoever."
+
+The *Vishnu-dharma* similarly says:
+
+> Sattva and the other material qualities are not present in the Lord.
+> Yet all his qualities cannot be spoken
+> even by all the hosts of sages;
+> he is separated from sattva and the other material qualities.
+
+Thus, by first saying "superior through qualities" and later "nirguna," the rule that the opening context governs interpretation is indicated. And by statements such as "having abandoned everything constituted by the gunas," together with "sattva and the others are not present [in the Lord]," the rule of a general statement qualified by an exception is also indicated.
+
+**Source PDF Page 414 - The Purusha Sukta as Referring to Narayana and the Four Vyuhas**
+
+The concluding expression of the *Hayashiras Upakhyana*, "superior through qualities," also invokes the Vedantic rule expressed in the Brahma-sutra, "It denies only so much as belongs to Prakriti, and then speaks of more." Fuller treatment may be seen elsewhere.
+
+After saying, "having abandoned everything constituted by the gunas, one becomes *nirguna*," and "the Supreme Self is eternal and is remembered as *nirguna*; he is to be known as Narayana, the Self of all, for he indeed is the Purusha," the text elsewhere begins, "This Purusha Sukta is recited in all the Vedas," and concludes, "That Purusha, divided fourfold, sports as he wills." It thereby establishes both that the Purusha Sukta concerns the Upanishadic Purusha Narayana and that it refers to the fourfold Vyuha - Vasudeva, Sankarshana, Pradyumna, and Aniruddha.
+
+The *Purusha Samhita* states:
+
+> In "thousand-headed," the word "thousand" denotes infinitude;
+> the expression "ten fingers beyond" likewise teaches immeasurable extension.
+>
+> By the first mantra the spatial pervasion of Vishnu is taught;
+> by the second, his pervasion through time.
+>
+> By the third is declared Vishnu's bestowal of liberation;
+> by the mantra beginning "so great is he," the glory of Hari is proclaimed.
+>
+> By that very mantra the four Vyuhas are also indicated;
+> by "three quarters" the glory of Aniruddha is taught.
+>
+> By "from him Viraj was born," the manifestation of [Viraj] from the quarter-Narayana, Hari,
+> and the origination associated with the Purusha are shown. [Editorial reconstruction: the transcript of this line is damaged.]
+>
+> By "with the Purusha [as sacrifice]" the sacrifice of creation is declared;
+> by "seven were its enclosing sticks" the enclosing sticks and kindling are taught.
+>
+> By the mantra "that sacrifice..." the sacrifice of creation is declared;
+> by that very mantra liberation too is taught.
+>
+> By the mantra beginning "from that..." the creation of the universe is proclaimed;
+> by the two mantras beginning "I know..." the glory of Hari is taught.
+
+**Source PDF Page 415 - Mudgala Upanishad, Vishnudharmottara, and Vaikuntha Samhita on the Four Vyuhas**
+
+The *Purusha Samhita* concludes:
+
+> By the concluding [mantra] "by sacrifice..." both creation and liberation are taught.
+> He who knows this becomes liberated.
+
+The *Mudgala Upanishad* likewise teaches: "The Purusha Narayana was what has been, what is, and what will be. In greatness he is greater than all. Therefore no one is greater than he. The Mahapurusha divided himself into four. With three quarters he remained in the supreme heaven; with the other fourth, Aniruddha Narayana, he [became manifest here]. That quarter-Narayana, wishing to create the universe, produced Prakriti and Purusha. Having obtained a developed body, [Brahma] did not know the work of creation. Then Aniruddha Narayana instructed him in creation: 'O Brahman, contemplate your senses as the officiating priests, the bodily sheath as the altar, the body as the oblation, spring as the clarified butter, summer as the fuel...'" The same teaching occurs in the *Shandilya Brahmana*.
+
+In the *Shankara-gita* of the *Vishnudharmottara* one finds:
+
+> The Blessed Vasudeva, the god Sankarshana,
+> Pradyumna and Aniruddha - this is declared to be the supreme form.
+
+After beginning in this way, it says:
+
+> This is recited in the Purusha hymn, O best of twice-borns:
+> "All beings are one quarter of him; three quarters are immortal in heaven."
+
+The *Vaikuntha Samhita* likewise says:
+
+> That primordial Purusha, Vishnu, all-pervading and eternal,
+> from his own body, for the protection of the universe, manifested Sankarshana.
+>
+> That god Sankarshana manifested Pradyumna;
+> Pradyumna in turn manifested Aniruddha.
+>
+> From him Brahma arose in order to create the moving and unmoving universe.
+> Thus the Supreme Purusha arranged himself fourfold.
+
+**Source PDF Page 416 - The Purusha Sukta and Meditation on Hayashiras**
+
+The *Vaikuntha Samhita* continues:
+
+> Beyond the cosmic eggs he shines eternally with three quarters,
+> while, through his own sport, he desires to perform the acts beginning with creation of the universe.
+
+It should not be objected that this conflicts with the explanation in the *Shruta-prakashika* on the *Jyotir-adhikarana*, where the enjoyed object, the instruments of enjoyment, and the place of enjoyment are said to constitute the three quarters in the eternal and ever-accomplished state. There is no contradiction, because there Sankarshana, Pradyumna, and Aniruddha are intended as the presiding deities of the enjoyed objects, instruments, and places of enjoyment. Although it would in itself be proper to speak principally of those presiding forms, the Purusha Sukta has already said, "All beings are one quarter of him"; therefore, in conformity with that wording, the three quarters are described with primary reference to their presiding deities.
+
+In the statement of Aniruddha Narayana in the *Mudgala Upanishad* of the Rigvedic tradition, "meditating on me as the enjoyer of the oblation," the word "me" denotes Aniruddha himself in the form of Hayashiras. The *Mahabharata* passages cited earlier show that it was Aniruddha in the horse-headed form who instructed the Four-faced Brahma in the knowledge required for creation. The *Mahanarvana/Rgvidhana* passage cited by the author of the *Shanti-kamalakara* also explicitly prescribes meditation on Hayashiras with the Purusha-sukta mantra "With the Purusha as the oblation."
+
+It begins:
+
+> He who offers flowers with the twelve [verses of the] Purusha Sukta
+> thereby worships the three worlds together with all moving and unmoving beings.
+
+And further:
+
+> With the sixth [verse], in the midst of the fire,
+> he should fashion a lotus-seat.
+>
+> There he should contemplate the Lord of gods,
+> brilliant like the fire at the end of Time,
+>
+> with a horse's face and horse's head,
+> red-mouthed and red-eyed.
+
+Then, after completing the oblation and taking permission in due order, he should recite a hymn in the presence of that Blessed Lord:
+
+> Victory to you, O Lotus-eyed One!
+> Salutation to you, creator of the universe!
+> Salutation to you, O Hrishikesha,
+> O Mahapurusha, O Ancient One!
+
+After beginning thus, the passage says:
+
+> Praising the god day after day with this hymn,
+</details>
+
+</details>
 
 [[४०५]]
 
@@ -324,3 +703,97 @@ title = "०५ सर्व-गतिता"
 *इति श्री लक्ष्मी-हयग्रीव-दिव्य-पादुका-सेवक श्रीमद्-अभिनव-रङ्गनाथ-ब्रह्मतन्त्र-परकाल-महादेशिक-कृतिषु हय-शिरो-रत्न-भूषण-दीधितिः (शालिवाहन शके १८५१ तमे विभव-वर्षे श्रावण-मासे) समाप्ता ॥*
 
 [[४०९]]
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 417 - The Jitante Stotra and Its Scriptural Status**
+
+> one should offer oneself to the Lord, saying,
+> "I am your servant."
+
+Thus the *Jitante Stotra* also is prescribed there.
+
+The first verse occurring here, "Victory to you, O Lotus-eyed One," is said in the Narayaniya account to have been heard by Narada in Shvetadvipa: "Thus a sound, furnished with proper phonetic instruction and accent, was heard by us." Its meaning is made explicit in the *Ahirbudhnya Samhita*, chapter 53.
+
+Krishnapada states that the *Jitante Stotra* is a *khila* of the Rigveda. The intention behind that assertion was discussed earlier.
+
+Strictly speaking, however, the Bahvrichas do not universally accept "Victory to you, O Lotus-eyed One" and the rest as a Rigvedic *khila*. Nor is the statement, "one [utterance] was heard by us there, accompanied by phonetic instruction and syllabic correctness," enough to prove that the *Jitante* is Vedic, because the science of phonetics is not restricted to Vedic utterance alone.
+
+Nor can the previously cited *Shrimad Bhagavata* verse - "with the Suvarna-gharma Anuvaka and likewise with the Purusha-vidya..." - be used merely from the company of Vedic passages to establish that the Purusha-vidya, namely the *Jitante Stotra*, belongs within the Veda. The preceding verse says, "by both Veda and Tantra," expressly teaching worship of the Lord by both Vedic and Pancharatra means. In the verse in question there is no other Pancharatra text, apart from the Purusha-vidya, that could supply the Tantric member of that pair. Hence the intended Purusha-vidya is the *Jitante Stotra* as belonging to the Pancharatra.
+
+Indeed, the *Jitante Stuti* occurs in the *Vishvaksena Samhita*, and it is commonly known in the world as a Pancharatra text. This also accords with the *Vedartha-sangraha*. There the Blessed Ramanuja first establishes from Shruti that the Supreme Self is denoted by all words, and then, when supporting that conclusion from texts that explain the Veda, introduces the evidence with "and similarly the Puranic statements." Alongside a passage of the *Vishnu Purana* he cites the words of the *Jitante Stuti*, "the prior cause of effects, the highest object denoted by words," and also the Gita's "I alone am to be known by all the Vedas." He then concludes: "All these statements teach the indwelling Self qualified by body and soul."
+
+**Source PDF Page 418 - Why the Jitante Stotra Is to Be Counted within the Pancharatra Tradition**
+
+The phrase "Puranic statements" in that discussion is introduced by the commentator as, "He shows the Smriti statement with the words 'and similarly....'" In the *Shribhashya* on the *Jijnasa-adhikarana*, the phrase "Smriti and Purana" may at first seem to distinguish Smriti from Purana. But Smriti there is the general class and Purana a particular member; both are mentioned together just as one may say "cattle and bulls."
+
+Likewise, in the *Smriti-adhikarana*, where the sutra says, "because otherwise there would arise the fault of leaving no scope for another Smriti," the term *Smriti* is intended to include Dharma-shastra, Itihasa, and Purana. The author demonstrates this by citing statements from all three. Accordingly, here too the expression "Puranic statements" functions as an indicator of the broader class of Smriti and includes statements from Dharma-shastra and Itihasa.
+
+In the *Devata-adhikarana* the *Shribhashya* speaks of "Dharma-shastras, Itihasas, and Puranas rooted in Brahmana, Mantra, and Arthavada passages." In the *Pancharatra-adhikarana* it begins, "Therefore the Blessed Vasudeva, denoted as the Supreme Brahman and known through the Veda," and continues: "Having fully comprehended the Vedas - their injunctions, explanatory passages, and mantras - which teach the real nature of himself, his manifestations, his worship, and the true nature of its fruit, matters otherwise extremely difficult for gods and humans to penetrate, he himself composed the Pancharatra Shastra which makes that reality intelligible."
+
+This establishes that the Pancharatra functions as an explanation and amplification of the Veda. In the *Shribhashya*, after citing the Pancharatra statement, "This teaching indeed will become authoritative," Vyasa's statement, "From this Dharma Svayambhuva Manu himself will teach Dharma," is cited. This establishes the Pancharatra as a Dharma-shastra.
+
+Consequently, like Itihasa and Purana, Pancharatra is itself Smriti insofar as it is Dharma-shastra. In the *Nyaya-parishuddhi*, after dividing Smriti into Dharma-shastra, Itihasa, and Purana, the Acharya likewise calls Pancharatra a Dharma-shastra. As explained earlier, Shambhubhatta, a disciple in the line of Khandadeva, also calls Pancharatra a Dharma-shastra in his commentary on the *Bhattadipika*.
+
+The *Mahanarvana/Rgvidhana* passage cited by the author of the *Shanti-kamalakara* prescribes, after the Purusha-sukta homa, an act of attendance upon the Lord with "Victory to you, O Lotus-eyed One...." And the Narayaniya says of a Pancharatrika observance, "This exceedingly difficult vow is recited in the Rigvedic text." Once the affinity of the Rigveda and Pancharatra is understood from such passages, there is no difficulty in a Rigvedic rite employing, as an attendance-mantra, the *Jitante Stuti* belonging to the Pancharatra.
+
+**Source PDF Page 419 - Final Doctrinal Synthesis: Narayana with Shri Is the One Supreme Reality**
+
+Therefore the intention of the *Shribhashyakara* and the other authorities is that the *Jitante Stotra* belongs to the Pancharatra. The *Ahirbudhnya Samhita*, in its fifty-ninth chapter, explicitly explains the first four mantras of the Purusha Sukta as referring respectively to Vasudeva, Sankarshana, Pradyumna, and Aniruddha. Other determinations in the works of the revered Acharya demonstrating that the Purusha Sukta concerns the Blessed Lord may be consulted there.
+
+Thus, since the Purusha Sukta refers to the Upanishadic Purusha denoted by the word *Bhagavan* at the opening of this Upakhyana, it follows without obstruction that it also refers to Hayashiras, who is that Lord's avatara. Hence everyone should accept that the explanatory passage of the Purushamedha concerns a rishi called Narayana only in a ritual and contextually dependent sense, and cannot overturn the direct determination of Narayana's supremacy.
+
+This Upakhyana begins:
+
+> The Lord indeed is the creator of the universe,
+> the sovereign Narayana, the Cosmic Person;
+> the inner Self of beings, the boon-giver,
+> possessed of qualities and also *nirguna*.
+
+Its intermediate doctrinal summary, condensing the teaching of the Janaka-Yajnavalkya dialogue, says:
+
+> For those who seek to know Reality,
+> by reasons drawn from every side,
+> the one Reality is the great Yogin Hari,
+> Narayana, the Lord.
+
+And at the conclusion of the Upakhyana it says:
+
+> This one indeed is eternal and supreme;
+> [the great rishis] eternally behold the Purusha
+> who is superior through qualities.
+
+From these opening, middle, and concluding statements the following is determined. In the Shrutis, the referent of the word *Ishvara* is Narayana. Entering within, he is the ruler. He is the father because he creates the universe. As indwelling ruler he is accessible and compassionate. Because he enters the jivas and remains within them as their controller, scriptural statements of unity are applicable to him through that indwelling relation. He is the unsurpassed object of love for the jivas.
+
+He alone is the giver of liberation, the Upanishadic Purusha, the subject of the Purusha Sukta - the hymn recited in all the Vedas and foremost among them. In the Shrutis following the *nirguna* statements he is known as eternal, superior through qualities, the unsurpassed object of devotion, and the means to liberation. He is the Supreme Reality together with Shri (*Shri-vishishta*).
+
+At the opening of the Upakhyana, in the question "What was first produced by Hari, the bearer of the worlds?" and in "Hari Narayana, the Lord," the word *Hari* is deliberately employed. At the end, the word *Purusha* is likewise deliberately used. Thus the unity of purport between the two Vedic passages containing the word Hari on either side of the Purusha Sukta is indicated. The *Brihadaranyaka* expressions "this Purusha lies in all cities/bodies" and "his hundreds and tens of *haris* are yoked" also point in the same direction.
+
+**Source PDF Page 420 - Conclusion: Hayashiras Is the Supreme Purusha**
+
+Accordingly, the Upanishadic Purusha is not different from Rudra [in those passages where Rudra is used as a name of the Supreme], and Hari - the avatara of Vasudeva in the form of Hayashiras - is the Supreme Reality. Hence it is established that he is "the Purusha superior through qualities."
+
+The same conclusion follows from the treatment of the state of cosmic dissolution. In the passage "darkness alone existed; nothing whatsoever was known," and in the hymn beginning "then there was neither non-being nor being," the Shruti describes the deprivation of knowledge and happiness experienced by conscious beings at dissolution. Likewise, passages such as "in whose shelter...?" and "hidden by darkness, O Agni, [the sign/knowledge...]" concern the same doctrinal setting. [Editorial reconstruction: several words of these cited mantras are corrupt in the transcript; only their doctrinal function is rendered here.]
+
+Against that background the Upakhyana says:
+
+> Hari took all the Vedas that had gone down to Rasatala
+> and gave them once again to Brahma;
+> then he returned to his own natural form.
+
+And:
+
+> Having given to the Grandfather the foremost understanding
+> by which the worlds could be created,
+> the god disappeared there itself,
+> returning to the place from which Hari had come.
+
+Similarly the Narayaniya declares:
+
+> When some task of the gods becomes impossible for you,
+> I shall manifest myself then as the teacher of knowledge.
+</details>
+
+</details>

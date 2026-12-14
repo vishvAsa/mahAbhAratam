@@ -326,7 +326,324 @@ Source: [TW](https://archive.org/details/Zzlg_hayashira-upakhyana-with-haya-shir
 तपसा तेजसा चैव वर्चसा नियेमन च ।  
 सदृशीमात्मनो भार्यां समर्थां लोकसर्जने ॥ १७० ॥ २२ ॥ 
 
-इति, मात्स्यवचनोपबृंहितायां "स वै नैव रेमे" “पतिश्च पत्नी चाभवताम्” इति श्रुतौ चतुर्मुखतत्पत्न्योर्द्वारभूतयोर्नारायणतत्पत्न्योश्च द्वारिभूतयोर्विवक्षितत्वेन वाक्छब्देन पूर्वं लक्ष्म्या निर्देशस्य प्राथमिकं प्रयोजनमुपपादितम् । 
+इति, मात्स्यवचनोपबृंहितायां "स वै नैव रेमे" “पतिश्च पत्नी चाभवताम्” इति श्रुतौ चतुर्मुखतत्पत्न्योर्द्वारभूतयोर्नारायणतत्पत्न्योश्च द्वारिभूतयोर्विवक्षितत्वेन वाक्छब्देन पूर्वं लक्ष्म्या निर्देशस्य प्राथमिकं प्रयोजनमुपपादितम् ।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+This should be noted carefully. The *Brihadaranyaka* belongs to the Shukla Yajur Veda. That Veda was taught to Yajnavalkya by Aditya in horse-headed form. This is clear from the hymn following the Dharma Sukta, with its words "he, the most Kanva-like, the friend of Kanva" and "for the most horse-like one," and from the mutually explanatory traditions which say, "He maintained the world in the forms of Fish, Tortoise, Boar, Horse, and Lion," "to Vivasvat of the horse-head," and "here Aditya is Hayashiras." It is also explicit in the *Vishnu Purana* and *Bhagavata* statements, "the Sun became a horse" and "Hari assumed the form of a horse." That the revered acharya himself accepted this is clear from the line, "At the end of the Vajin Samhita I explained the manifest and unmanifest in this way by the grace of the Horse-faced One," as we have determined in our explanation of the *Ishavasya* commentary.
+
+In the *Moksha-dharma* dialogue between Janaka and Yajnavalkya, Aditya, pleased by Yajnavalkya's austerity, says:
+
+> Sarasvati will become Speech and enter your body.  
+> Then, O heroic Brahmana, the whole corpus, including the Shatapatha, will shine forth to you.
+
+Yajnavalkya himself says:
+
+> Then again I contemplated the Goddess Sarasvati;  
+> O king, I churned with my mind the Veda, the Upanishad, and all that remained,  
+> and I beheld the auspicious discipline of reasoning.
+
+Thus it is said that Yajnavalkya came to know the Shukla Yajur Veda through the grace of Sarasvati. This Sarasvati is the consort of Narayana and the presiding Goddess of Speech, not merely an independent female deity of ordinary conception.
+
+The same identification of Sarasvati as Narayana's consort follows from the *Vishnu Smriti*. In accordance with the *Lakshmi Tantra*, *Ahirbudhnya Samhita*, and other Pancharatra works, where the words *Vak* and *Sarasvati* are determined to denote the consort of Vishnu, Earth addresses Lakshmi in the *Vishnu Smriti*:
+
+> You alone are Sleep, the primal power of the universe; Lakshmi, Firmness, Sri, Modesty, Victory,  
+> Beauty, Splendor, Fame, Manifestation, Sarasvati, Speech, and the Purifying One. (99.4)
+
+Moreover, at the beginning of the same work the Lord is called both "Vachaspati, the Lord" and "the great Vasudeva." The use of *Vachaspati* for Vasudeva is precisely because he is the husband of Lakshmi as Speech. Thus the Gita statement, "Among women I am Fame, Sri, Speech..." also retains its natural force.
+
+The Puranas too explicitly use *Vak* for Narayana's consort. Thus the *Brahma-vaivarta*, in its elaboration of the ancient *Gopala Tapaniya*, says:
+
+> Thereafter there manifested from the mouth of the Supreme Self  
+> one Goddess, white in color, bearing vina and book.  
+> She shone like millions of full moons and had eyes like autumn lotuses.  
+> She was the source of the Shrutis and Shastras and the supreme mother of the learned.  
+> She is the Goddess presiding over Speech, the chosen deity of poets,  
+> of pure sattva nature, peaceful, Sarasvati.
+
+Then:
+
+> Krishna respectfully gave Mahalakshmi and Sarasvati  
+> to Narayana, together with the jewel-like consorts.  
+> Lakshmi, beloved of Narayana, is the very form of all prosperity;  
+> and the Goddess presiding over Speech, Sarasvati, is likewise to be worshipped.
+
+Again:
+
+> The second Shakti has been described, proclaimed in the Veda and accepted by all,  
+> worshipped by all and worthy of reverence. Now hear from me of another.  
+> Speech, intelligence, knowledge - she is the presiding deity of these for the Supreme Self.  
+> That Goddess Sarasvati is the very form of all learning.  
+> Good understanding, poetic power, intelligence, inspiration, memory, and capacity;  
+> the power to formulate manifold doctrines and distinctions of meaning;  
+> exposition, whose nature is understanding and which destroys every doubt;  
+> reflection, authorship, and the power of Shakti herself;  
+> the joining of all music, meter, and time;  
+> the knowledge of objects and the manifold cognition of living beings - all are her forms.  
+> Without her, the entire world would remain mute, as though dead.  
+> Peaceful, displaying the gesture of exposition, bearing vina and book,  
+> of pure sattva, of excellent character, beloved of Hari,  
+> resembling snow, sandal, jasmine, the moon, the water-lily and lotus.
+
+The same Purana says:
+
+> Above this is Vaikuntha, outside the cosmic egg.  
+> It is of the nature of truth and eternal, just as Narayana is. (2.2.10)  
+> Fifty crores of yojanas above that is Goloka,  
+> eternal and of the nature of truth, just as Krishna himself. (11)  
+> Goloka and Vaikuntha are both eternal, true, everlasting, and uncreated.
+
+It then distinguishes the forms:
+
+> The two-armed one is the beloved of Radhika; the four-armed one the beloved of Lakshmi.  
+> In Goloka the two-armed Lord remained surrounded by cowherd boys and girls.  
+> The four-armed Lord went to Vaikuntha together with Padma.  
+> Those two, Krishna and Narayana, are mutually equal supreme forms of the one Lord.
+
+Thus the abode of the Husband of the Goddess Speech is also taught.
+
+The *Lakshmi Tantra* lists among Lakshmi's own names:
+
+> Mahavidya, Mahavani, Bharati, Vak, Sarasvati....
+
+and describes her form:
+
+> Bearing rosary and goad, holding vina and book....
+
+Together with the fact that Bhagavan's Shastra repeatedly uses the word *Vak* for the Shaktis of Vasudeva, Aniruddha, and Hayagriva, these passages show that the statements of the *Brahma-vaivarta* deserve acceptance in this matter.
+
+The *Brahma-vaivarta* then says:
+
+> At the beginning the worship of Sarasvati was instituted by Sri Krishna.  
+> By her grace, O best of sages, even a fool becomes learned.
+
+and continues:
+
+> On the bright fifth day of Magha, and at the beginning of studies, O beautiful one,  
+> human beings, Manus, gods, great sages, seekers of liberation,  
+> saints, yogins, siddhas, Nagas, Gandharvas, and Kinnaras  
+> will worship you in every kalpa, by my boon and according to rule,  
+> endowed with devotion, with the sixteen forms of offering,  
+> according to the procedure taught in the Kanva branch, with meditation and praise.  
+> Brahma, Vishnu, and Maheshvara then performed that worship.  
+> Thus, O sage, I have related the protective formula taught in the Kanva branch,  
+> the hymn, the procedure of worship, the meditation, and the act of reverence.
+
+After describing the worship, it says:
+
+> Hear the hymn to the Goddess of Speech, which grants all desires,  
+> with which the great sage Yajnavalkya formerly praised her.  
+> Through his guru's curse that sage lost his learning.  
+> Afflicted by grief, he went to the sacred abode of the Sun.  
+> By austerity he reached the Sun at Konarka and beheld him.  
+> In sorrow he praised the Sun and wept again and again.  
+> The Lord Sun taught him Veda and Vedanga,  
+> and said: "With devotion praise the Goddess Speech, that your memory may return."  
+> Having spoken thus to the helpless sage, he disappeared.
+
+These *Brahma-vaivarta* statements elaborate the account already cited from the *Moksha-dharma*. Since, as established above, the Sun taught Yajnavalkya in a horse-headed form, the Goddess Speech is to be understood as his Shakti.
+
+In the hymn of Yajnavalkya to the Goddess Speech the Purana says:
+
+> Again and again I bow to Vani, the supreme one whose nature is Brahman,  
+> eternal, of the nature of light, the presiding Goddess of all knowledge. (10)
+
+She is precisely the one intended in expressions such as "the God accompanied by Vidya." Thus Vyasa indicates that Shruti passages containing the words *Vachaspati* and *Vak* concern Hayashiras and his Shakti.
+
+The same Purana's hymn to the Goddess Speech says:
+
+> Vyasa asked Valmiki concerning the sutra of the Puranas.  
+> Valmiki became silent and remembered that very Mother of the universe.  
+> Then the great sage formulated his conclusion by her grace.  
+> Having heard the Purana-sutra, Vyasa, born from Krishna's portion,  
+> served and meditated upon you for a hundred years at Pushkara.  
+> Then, having obtained a boon from you, he became the foremost of poets;  
+> then he divided the Veda and composed the Puranas.
+
+It is thus explicitly said that Vyasa, born from a portion of Krishna, performed the division of the Veda, the composition of the Purana-sutra, and his other works only through the favor of the Goddess Speech.
+
+The bright fifth day of Magha is Sri Panchami. The *Varaha Purana*, cited by Hemadri, says:
+
+> On the bright fourth day of Magha one should worship Varaha and Sri;  
+> on the fifth one should worship with jasmine flowers for prosperity.
+
+Thus the Sri-Panchami observance cited in the *Nirnaya-sindhu* is, on the authority of the *Brahma-vaivarta* statement "on the bright fifth of Magha," to be understood as directed to the Goddess Speech.
+
+Accordingly, in the traditional invocation:
+
+> Having bowed to Narayana and to Nara, the best of men,  
+> to the Goddess Sarasvati and to Vyasa, one should then utter *Jaya*,
+
+which occurs at the beginning of the *Brahma-vaivarta*, *Mahabharata*, and *Harivamsha*, Sarasvati is Narayana's consort. The *Ashvalayana Smriti* likewise says:
+
+> Rising in the morning, one should contemplate what is beneficial to oneself:  
+> Narayana, free from the gunas, free from egoity and free from defect;  
+> and the same God with qualities, united with Sri, together with the Goddess Sarasvati.
+
+The *Brahma-vaivarta* has Narayana himself say:
+
+> Bharati, in the age of Kali, will take the form of a river and become Bharata.  
+> Remaining in Brahma's abode, she herself will stay in my command.
+
+All the *Brahma-vaivarta* passages cited above are also found in the ninth skandha of the *Devi Bhagavata*. Learned readers should therefore understand that the ultimate purport of the *Devi Bhagavata* too, in the manner already explained, is the supremacy of Krishna non-different from Narayana and inseparably qualified by Shakti.
+
+This determines that the ten-verse Ashvalayana collection, consisting of Rig-Vedic mantras, also concerns Narayana's consort. In it, the Shruti says:
+
+> O best of mothers, best of rivers, best of Goddesses, Sarasvati....
+
+Such supreme motherhood and supreme Goddesshood can properly belong to Narayana's consort alone. The following mantras, "May Sarasvati protect us," "these prayers to Sarasvati," and the three beginning "May Sarasvati purify us," likewise concern her. The fourteen-verse hymn containing the name Sarasvati includes "May the Goddess Sarasvati impel us," and this too has the same subject.
+
+The tradition attributed to Shaunaka says:
+
+> A twice-born man should rise purified in the morning and recite this Sarasvata hymn;  
+> he becomes eloquent and intelligent.
+
+By prescribing morning contemplation of Sarasvati as Narayana's consort, Ashvalayana makes it clear that he too understands the hymn as referring to Narayana's consort. The indication from the slaying of Vritra will make the same meaning even clearer below.
+
+Similarly, the five mantras beginning "Come to us from heaven," "Speech has four divisions," "when Speech speaks," "the divine Speech," and "one man seeing does not see..." cannot be shown by any evidence to refer exclusively to the wife of the four-faced Brahma. In accordance with their doctrinal marks, they therefore concern the supreme consort of Narayana.
+
+The *Vagambhrini Sukta* of the Rig Veda (10.125), prescribed in such statements as:
+
+> One who desires eloquence should contemplate Speech; O sinless one, by worshipping the hymn beginning "I move with the Rudras," a man becomes eloquent,
+
+and in the *Vishnudharmottara*:
+
+> By reciting "I move with the Rudras," a person becomes eloquent,
+
+has this same subject.
+
+Likewise two Rig-Vedic verses prescribed for restoring intelligence say that one whose faculty of speech has become confused or who does not comprehend learning, or one whose acquired knowledge repeatedly disappears, should recite the two verses beginning with *sasarpari* for two months; and the *Vishnudharmottara* says that even one who has no acquisition of knowledge despite proper effort will obtain it within a month by repeating *sasarpari*. These verses too concern Narayana's consort. In the verse *sasarpari*, the phrase "daughter of the Sun" means one related to the Sun in horse-form and fulfilling Yajnavalkya's desire.
+
+The *Parashara Samhita* identifies the Atharvan hymn beginning "In the morning Agni..." as a Hayagriva mantra. In the sutras called *Samhita-vidhi*, Kaushika introduces that hymn and says, "the former are for the production of intelligence." In the context of initiation he likewise brings in the *Vagambhrini Sukta*, "I move with the Rudras," and prescribes an oblation for generating intelligence and long life. In this way Kaushika himself makes explicit the successive connection of these hymns with Hayashiras and his Shakti.
+
+The Atharvan hymn beginning "those thirty-seven move around..." and containing the word *Vachaspati*, which will later be established as the source of the fruit-statement of this Upakhyana, is likewise designated by Kaushika as the "former Trishaptiya" and classified under rites for generating intelligence. It therefore refers to Hayashiras, Lord of the Goddess Speech.
+
+The *Vishvakarman Sukta* containing *Vachaspati* and the rival-destroying hymn are, for the same reason, also directed to this subject. So too in the Dharma hymn, where it is said, "as far as Brahman extends, so far extends Speech," and in the Taittiriya Aranyaka peace mantra, "salutation to Speech, salutation to Vachaspati, salutation I make to great Vishnu," the same meaning should be understood.
+
+At the beginning of the *Parabrahma-mantra-prapathaka* of the Taittiriya Aranyaka, the peace formula says, "Salutation to Speech, to what is uttered and what is unuttered; salutation to that Speech; salutation to Speech; salutation to Vachaspati...." Here "unuttered Speech" is Sri, the deity presiding over Speech, while Vachaspati is Vasudeva himself bearing the form of Hayashiras.
+
+Anandatirtha too, in many places, interprets the word *Vak* as referring to Vishnu's consort.
+
+Sriharsha says in the *Naishadha*:
+
+> Seeing Lakshmi, whose home is the lotus, as the one wife of Vishnu,  
+> does Sarasvati seek residence upon the moon-like face of this lady, as though wishing to conquer her rival? (7.49)
+
+and:
+
+> Sarasvati, dwelling skillfully in her throat, plays upon the vina;  
+> becoming Speech in the mouth of the doe-eyed maiden,  
+> that very sound reaches the listener's ear as nectar. (7.90)
+
+Thus he too clearly calls Sarasvati the consort of Vishnu.
+
+Mallinatha comments here that Sarasvati's status as Vishnu's consort is well known from the Purana, and that it is seen in iconographic practice as well: Lakshmi and Sarasvati stand on the two sides of Purushottama Jagannatha. The Purana intended is the *Brahma-vaivarta*.
+
+The commentary on the *Catushloki* says:
+
+> In the Shraddha Sukta, Medha Sukta, Aditi Sukta, Vak Sukta, and other hymns that teach the Lord qualified by this manifestation, and especially in the Sri Sukta, her diverse excellences are elaborated in various ways according to the true nature of reality.
+
+This recognizes the *Vak Sukta* as a hymn to Lakshmi. The *Tatparya-candrika* on the Gita statement "among women I am Fame, Sri, and Speech" follows the *Brahma-vaivarta*; and the revered acharya himself praises that Speech as Bhagavan's exclusive Shakti:
+
+> Victorious is the Lord who looks upon Speech seated upon his own lap,  
+> while the conch Panchajanya rests upon his lotus mouth;  
+> seated in the excellent lotus adorned by the triangle of letters,  
+> he shines together with the discus-bearing power.
+
+The acharyas' intention is therefore the same.
+
+Consequently, in the *Moksha-dharma* statement already cited, "Sarasvati became Speech and entered [him]," Sarasvati is the supreme consort of Narayana.
+
+It follows that the Goddess Speech upon whose grace the whole treasure of the Shukla Yajur Veda depends is the referent of the word *Vak* in the sections of the *Brihadaranyaka* concerning the Supreme Self. This is suggested by Vyasarya in the *Sarva-vyakhyanadhikarana*. In the *Brihadaranyaka*, after the opening sacrificial section beginning "the gods once sat down for a sacrificial session - Agni, Indra, Soma, Makha, Vishnu, and all the gods except the Ashvins," the Upanishadic teaching begins with "Dawn is the head of the sacrificial horse...." In the next relevant brahmana the word *Arka* occurs in the passage beginning "In the beginning there was nothing whatsoever here; this was covered by Death, by Hunger, for Hunger is Death...." Vyasarya explains that *Arka* there denotes the Supreme Self because of association with the quality of prana. Accordingly the name occurs in the divine thousand names:
+
+> Arka, Vajasanin, Shringin, Jayanta, omniscient and victorious,  
+> the golden drop, imperishable, Lord of the Lord of all Speech.
+
+Here *Vajasanin* has been established elsewhere as referring to Hayagriva, and "Lord of the Lord of all Speech" is especially well known in this connection.
+
+Pandita Jagannatha likewise says:
+
+> Even if the Lord of Speech himself were to speak, or even the presiding Goddess of all speech,  
+> still, O Hayanana, I alone am the one who from ancient times remembers the ocean of literature marked by your grace.
+
+This appears to allude to the rival-destroying hymn containing the word *Vachaspati*. Therefore Vyasarya's intention is that the word *Vak* in the *Brihadaranyaka* section likewise denotes the Lord's Shakti.
+
+The sequence of the Shruti is as follows:
+
+> In the beginning there was nothing here whatsoever. This was covered by Death, by Hunger, for Hunger is Death. He made Mind, thinking, "Let me have a self." He moved about worshipping. From him, as he worshipped, waters were born. He thought, "Surely delight has come to me"; therefore this is the *arka*-hood of Arka. One who knows thus the *arka*-hood of Arka obtains delight. (1)  
+> The waters indeed were Arka. What was the foam of the waters became solidified; that became Earth. Upon her he became weary; from him when weary and heated his splendor and essence went forth as Fire. (2)  
+> He divided himself threefold: Aditya as the third, Vayu as the third. This Prana is distributed threefold. His eastern direction is the head... the west is the tail... heaven is the back, atmosphere the belly, this earth the breast. He is established in the waters; wherever he goes he becomes established. (3)  
+> He desired, "May a second self be born to me." Hunger, Death, united Mind and Speech as a pair. What was seed became the year. Before that there was no year. He bore it for so long as a year; after that time he brought it forth. When it was born he opened his mouth toward it; it cried *bhan*; that became Speech. (4)  
+> He reflected, "If I should attack it, I would make little food." Through that Speech and through that Self he created all this whatsoever - Rig verses, Yajus formulas, Samans, meters, sacrifices, creatures, and animals. Whatever he created, all that he began to eat. Because he eats everything, he is Aditi. Whoever knows thus the Aditi-hood of Aditi becomes the eater of all this; all this becomes his food. (5)  
+> He desired, "May I sacrifice again with a greater sacrifice...."
+
+In the first mantra, *Death* means the Supreme Self with Death as his body. According to Vyasarya's explanation that Hunger means the desire to create, the one who is the locus of that desire is Sankarshana. "He made Mind, thinking, 'Let me have a self'" means that Pradyumna made the resolve, "May I become Aniruddha." Vyasarya has already explained the rest of the first and second mantras.
+
+In the third mantra, because some Upanishadic texts identify Agni, Aditya, and Vayu with the letters A, U, and M, the threefold division into Agni, Aditya, and Vayu can signify the Vyuha differentiation as Sankarshana, Pradyumna, and Aniruddha. Alternatively, the purport may be that Agni, Vayu, and Aditya, described elsewhere as the sources respectively of the Rig, Yajur, and Sama Vedas, are themselves modes of Bhagavan.
+
+This makes explicit that in "he united Mind and Speech as a pair," the word *Speech* denotes Lakshmi, the deity presiding over Speech. Thereafter, by describing his bodily relation to the directions - "his eastern direction is the head" and so forth - and by concluding "he is established in the waters," the text makes clear that the subject is Narayana. The *Varaha Purana* explains:
+
+> Having created the waters, I remain within them; from this arises my name Narayana.  
+> In kalpa after kalpa I lie there, and from the navel of me sleeping there arises the lotus.
+
+Thus in the fourth mantra of the second brahmana, "He desired, 'May a second self be born to me'; Hunger, Death, united Mind and Speech as a pair," *Speech* means Bhagavan's Shakti presiding over Speech.
+
+This agrees with the fourth brahmana, which begins:
+
+> In the beginning this was the Self alone, in the form of a Person. Looking around he saw nothing other than himself. He first uttered, "I am"; therefore the name "I" arose.  
+> He did not delight; therefore one alone does not delight. He desired a second. He was as large as a man and woman locked in embrace. He divided this very Self into two; from that arose husband and wife.  
+> She reflected, "How can he unite with me after producing me from himself? Come, let me hide." She became a cow and the other became a bull....
+
+and concludes:
+
+> In the beginning this was the Self alone, one only. He desired, "May I have a wife; then may I beget offspring." Mind indeed is his self, Speech his wife, and Prana his offspring.
+
+Accordingly, in the fourth mantra of the second brahmana *Mind* denotes Pradyumna, while "he united" means "he caused to be united" or "he contemplated as united." The words "that was seed; it became the year" then introduce the creation of the four-faced Brahma.
+
+In the fifth mantra, "through that Speech and through that Self he created all this whatsoever - Rig, Yajus, Sama, meters..." the word *Self* denotes Aniruddha and *Speech* denotes his Shakti, the deity presiding over Speech. The very deity who was indicated in the middle phrase "it cried *bhan*; that became Speech" as presiding over the Veda is the referent of *Speech* both in the earlier "he united Mind and Speech as a pair" and the later "through that Speech and through that Self he created all this."
+
+The deliberate repetition of *Speech* without substituting another word serves several purposes. In the individual creation performed by Aniruddha, not only Aniruddha's own Shakti but also Sarasvati, the Shakti of the four-faced Brahma who functions as the instrumental intermediary, participates in a subordinate way; the one expression can thus include both. Moreover, Bhagavan's Shastras famously employ the single name *Vak* for the Shaktis of Vasudeva, Aniruddha, and Hayagriva, so the same term can indicate each according to context. The first of these purposes will become especially clear in the fourth brahmana at "he did not delight" and later in the *Madhu Brahmana*.
+
+In the sixth mantra, "he desired, 'May I again sacrifice with a greater sacrifice,'" the sacrifice performed by the four-faced Brahma is one whose deity is Hayagriva. The *Narayaniya* says:
+
+> Having become Hayashiras in the northwestern ocean,  
+> I consume the well-offered oblation and the ancestral offering, accompanied by Shraddha.  
+> Brahma, formerly created by me, himself sacrificed my sacrifice.
+
+And the *Bhagavata* says:
+
+> Bhagavan Hayashirsha himself, of the golden sacrificial color, became the sacrificial Person in the rite.
+
+Thus Hayashiras is explicitly the deity worshipped in the sacrifice of the four-faced Brahma.
+
+In the *Sarva-vyakhyanadhikarana*, after introducing the third and fourth brahmanas beginning "the Self alone was this in the beginning," Vyasarya says: "*Aham* is a name of Hiranyagarbha, because Hiranyagarbha is the first among individual persons who serve as loci of the cognition 'I.' The *Moksha-dharma* likewise gives the four-faced one the designation Ahamkara:
+
+> Brahma was formerly created by me and himself sacrificed my sacrifice.  
+> Pleased, I granted him unsurpassed boons:  
+> to be my son at the beginning of the kalpa, to be overseer of the worlds,  
+> and to have *Ahamkara* as a synonymous designation."
+
+The immediately following *Brihadaranyaka* statement says:
+
+> He became afraid. Therefore one alone is afraid. He reflected: "Since there is nothing other than me, of what am I afraid?" Then his fear departed. For of what could he have been afraid? Fear arises only from a second.
+
+The meaning of this is decisively indicated by the *Hayashira Upakhyana* verse, "From that arose Ahamkara, Brahma, the auspicious four-faced one." Namely, the unnamed four-faced Brahma became afraid when Madhu and Kaitabha carried off the Vedas, because he had no helper for recovering them. "Therefore one alone is afraid" means one without assistance; the grammatical tradition gives *ekaki* in the sense "alone, without a helper." "He reflected on a helper" means that he directly beheld Hayashiras, who would be his helper in recovering the Vedas.
+
+The use of the word *helper* (*sahaya*) is significant. Bhagavan, who stood as Arjuna's charioteer, taught the dharma of surrender; in his supreme accessibility and good character he acts, even in protecting one who has sought refuge, almost like an attendant. This is why a more exalted word such as "protector" is not used here. Alternatively, the *Vaijayanti* includes *sahaya* among words for a friend: "one's own, one's relative, self, well-wisher, helper, good-hearted one, friend." Thus the word itself may indicate the relationship formed by surrender, as in "make me your friend" and "let there be friendship between us." "Other than me" means an opponent to me, and "from a second" means from an opposing counterpart. The fear disappeared because immediately after the vision of Hayashiras, the recovery of the Vedas and the destruction of Madhu and Kaitabha, their adversaries, were accomplished.
+
+The *Matsya Purana* likewise says:
+
+> Then Brahma, the one Lord performing tapas, did not delight.  
+> From half his body he produced an auspicious wife.  
+> Through austerity, splendor, speech, and discipline,  
+> the creator of worlds made a wife equal to himself and fit for creation.
+
+This elaborates the Shruti statements "he did not delight" and "they became husband and wife." In the Shruti, the four-faced Brahma and his consort function as instrumental manifestations of Narayana and his consort; therefore the earlier use of *Speech* for Lakshmi is also justified as the primary sense underlying the secondary created pair.
+</details>
+
+</details>
 
 ## ऐतरेयारण्यकोपनिषदन्त्यखण्डस्य हयशिरःपरत्वे सायणीयव्यङ्ग्यता
 
@@ -1173,3 +1490,663 @@ Source: [TW](https://archive.org/details/Zzlg_hayashira-upakhyana-with-haya-shir
 > स वा अयमात्मा सर्वेषां भूतानामधिपतिस्सर्वेषां भूतानां राजा तद्यथा रथनाभौ च रथनेमौ चारास्सर्वे समर्पिता एवमेवास्मिन्नात्मनि सर्वाणि भूतानि सर्वे देवास्सर्वे लोकास्सर्वे प्राणास्सर्व एत आत्मानस्समर्पिताः, 
 
 इति वासुदेवस्य सर्वराजत्वमुपसंहृतम् एतेन वागीशस्य वासुदेवादनिरुद्धाच्चाभेदस्सिद्धः । कीर्तिश्श्रीर्वाक्च नारीणाम्' (भ-गी) 'लक्ष्यावास विद्यावास कीर्त्यावास श्रीवास' (ना-आ) इत्यत्र विद्यावाक्छब्दबोधितानां भगवच्छास्त्रे वासुदेवानिरुद्धहयशिरश्शक्तितया प्रसिद्धानां तिसृणां सङ्ग्रहार्थमेव बृहदारण्यके पूर्वं लक्ष्म्यादिशब्दाननादृत्य लक्ष्मीतन्त्राद्युक्तदिशा विद्याशब्दसमानार्थकवाक्छब्दप्रयोगस्तत्र तत्रेति ॥ एवं तत्रैव "इदं वै तन्मधुदध्यङाधर्वणोऽश्विभ्यामुवाच" इत्यादिना, "देवा वै तत्सत्रं निषेदुः" इत्यादिना प्रवर्ग्यविचारे प्रवर्ग्यतत्वोपदेष्टृत्वेनोक्तस्याथर्वणस्य दधीचः नारायणकवचात्मकत्वाष्ट्रकक्ष्योपदेष्टृत्वकथनपूर्वकं वासुदेवस्य "याते धामानि परमाणि", इत्याद्युक्तसर्वविधरूपवत्त्वस्य तेन सर्वानुभाव्यत्वस्य च "इन्द्रो मायाभिः पुरुरूप ईयते" युक्ता ह्यस्य हरयश्शतादश, "इत्यादिना 'अयमात्मा ब्रह्मसर्वानुभूरित्यनुशासनम्' इत्यन्तेनोक्तेः, “विष्णोश्शिरः प्रचिच्छिदतुः" इत्यापातप्रतीतिनिबन्धनमूर्खभ्रमोऽप्यपास्त इति । इदमेव मधुब्राह्मणमभिप्रेत्य, नारायणाख्यानादौ तत्र तत्र वासुदेवानिरुद्धहयशिरसामैक्याभिधानं हरिशब्दप्रयोगश्च एवं "वागीशमक्षरं ध्यायन्वासुदेवाख्यम्" इति विष्णुधर्मवचनमपि ॥ तदेतत्सर्वमभिप्रेत्योक्तमाचार्यपादैः, "वागीशाख्या वासुदेवस्य मूर्तिः" इति अत्र हयग्रीवमन्त्रानुमन्त्राद्यभिप्रायकम् 'अङ्केनोदूह्य वाग्देवीमाचार्यकमुपाश्रितः' इति वचनमनुसृत्य वाग्देव्या ईशः विवक्षितः इत्यलम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Final Section of the Aitareya Aranyaka as Referring to Hayashiras**
+
+In the third Aranyaka, second chapter, final section of the Aitareya Aranyaka-Upanishad, there is the teaching introduced as a "Vak Brahmana" by Krishna Harita:
+
+> Prajapati, having created the creatures, became exhausted. The year [restored him]; through the meters he composed himself. Because he composed himself through the meters, there is *samhita*. In this very Samhita, the sound *n* is strength and *sh* is prana, the Self.... He who knows the two sounds *n* and *sh* in the connected Rig verses knows the Samhita with tone and breath, and should know it as life-giving....
+
+It continues with differing opinions of Mandukeya and Shakalya regarding the phonetic conjunction, and concludes with the teaching that knowledgeable seers said, "Why should we study? Why should we sacrifice? In Speech we offer Prana, or in Prana Speech. Whichever is the origin is also the dissolution. These Samhitas should not be taught to one who is not a disciple, nor to one who has not dwelt for a year...." Such is the line of teachers.
+
+After explaining this Shruti, Sayana begins the fourth Aranyaka with a verse which in some printed copies reads:
+
+> I take refuge in the Horse-faced One, praised by gods, Gandharvas, Shiva, and Indra,  
+> who through a single surge of bliss makes Lakshmi sport upon the couch of the serpent-lord.
+
+The phrase "the Horse-faced One" should be understood as revealing the purport of the immediately preceding section. That section concerns Hayashiras, while the section before it concerns Vagishvari, the Shakti of Hayashiras. There it begins:
+
+> Now indeed this is the Upanishad of all Speech. All these Samhitas are the Upanishad of all Speech; this alone they declare.
+
+It then presents correspondences of earth and the other worlds in the phonetic junctions, and says:
+
+> Now this divine vina exists; the human vina is an imitation of it.
+
+Thus it teaches meditation upon the vina of the Goddess Speech. It then says:
+
+> Now, concerning the essence of Speech: wherever, while reciting or speaking, one would fail to shine, there one should repeat this Rig verse:
+
+> With lips as a covering, Nakuli, enclosed by teeth, the purifier,  
+> the sovereign of all Speech - may she make me speak beautifully here.
+
+This is called the "essence of Speech."
+
+Some identify this single verse beginning "with lips as a covering" as the *Vak Sukta*. Strictly speaking, however, the *Vasistha Smriti*, after saying "I shall now teach the purifying hymns of all the Vedas," names the *Vak Sukta* separately, and compilers such as those of the *Smriti-candrika* and *Ratnakara* identify that *Vak Sukta* as the eight-verse hymn beginning "I move with the Rudras and Vasus." Among Rig-Vedins the same hymn is called both the *Vagambhrini Sukta* and the *Vak Sukta*. Anandatirtha also calls it the *Lakshmi Sukta*. Our own acharya Srinivasa Parakala Mahadeshika cites verses from that hymn as authority for Lakshmi in his *Lakshmy-upayatva-nirnaya*.
+
+For Yajur-Vedins, by contrast, the *Vak Sukta* is the group beginning "the gods generated the divine Speech," according to the author of the *Sara-vivarana*. There, the mantra "the Speech which they speak..." is recited in the *Hayagriva Upanishad* as an ancillary mantra to the Hayagriva mantra. That mantra, together with "the gods generated divine Speech" and "Speech is fourfold," occurs in the ten-verse collection famous among Rig-Vedins as the Ashvalayana Dashashloki. Since there is no valid evidence there establishing the wife of Brahma as the subject, while the contextual marks point to Narayana's consort, the *Sara-vivarana* concludes that Narayana's consort is the referent both of all those Upanishadic mantras and of the *Vak Sukta*.
+
+Thus Rig-Vedins agree that the eight verses beginning "I move with the Rudras" form the *Vak Sukta*, and Yajur-Vedins agree that the group beginning "the gods generated divine Speech" does so; but not all traditions agree that the verse "with lips as a covering" is itself the *Vak Sukta*. Shaunaka, in his Rig-Vidhana, assigns to this mantra the use:
+
+> One should repeat the mantra beginning "with lips as a covering" every day;  
+> then his understanding remains forever fixed upon Mahavishnu. (351)
+
+In the word *Mahavishnu*, the adjective *mahat* should be understood according to the *Ahirbudhnya* explanation:
+
+> *Ma* means Lakshmi, the Goddess; he takes her to himself and approaches her.  
+> Because the divine pair is eternally embraced, that is why he is called *Mahat*.
+
+The mantra is also heard in the *Hayagriva Upanishad* as an ancillary mantra to the Hayagriva mantra. Therefore the Goddess Speech in it is the Shakti of Hayagriva. That the Goddess Speech is Hayagriva's Shakti is well known in Bhagavan's Shastra. The Hamsa/Hayagriva Sahasranama says:
+
+> Seating the Goddess Speech upon his lap and assuming the role of teacher....
+
+The same appears in the *Vishnutilaka Samhita* and elsewhere, as already shown.
+
+Accordingly, the preceding section beginning "Now indeed this is the Upanishad of all Speech" concerns the Goddess Speech, Shakti of Hayagriva. In the following passage introduced as Krishna Harita's "Vak Brahmana," *Speech* therefore again denotes the Shakti of Hayagriva.
+
+The statement "Prajapati, having created the creatures, became exhausted; the year [came]; he composed himself through the meters; because he composed himself through the meters, therefore *Samhita*" is to be explained as follows. Prajapati is the four-faced Brahma. The cause of his exhaustion was the theft of the Vedas. Through the *chandas*, that is, the Vedas - for *chandas* can mean both meter and Veda - he restored himself, the missing words being "after they had been recovered through the grace of Vagishvara." *Atman* means himself, or firmness/mental stability according to lexicons. Thus *samadadhat* means "he held himself together completely" or "he recovered his composure."
+
+When the Vedas had been stolen, Brahma had said:
+
+> My worlds have become darkness, deprived of the Vedas.  
+> Without the Vedas, what shall I do to accomplish the excellent creation of the worlds?  
+> Alas, the great sorrow produced by the destruction of the Vedas has come upon me.
+
+He was therefore as though exhausted in precisely the sense of this Aranyaka passage. After the Vedas had been restored, the narrative says:
+
+> Then, through the killing of those two and the recovery of the Vedas....
+
+Thus the concluding Aitareya section is to be read as compressing the same Upakhyana sequence.
+
+The continuation of the narrative says that, after the Vedas were restored and the two Asuras slain, the Supreme Person removed Brahma's grief. Thus Brahma "obtained himself again," as it were. The term *Samhita* is therefore appropriate because the restored Vedas became the means of recomposing the four-faced Brahma's own self and power. The text next speaks of the Vishnu-Samhita, Jishnu-Samhita, and the conjunction of Speech and Prana. The first two are indicated by the words, "in this Samhita, the sound *n* is strength and the sound *sh* is Prana, the Self...."
+
+Vriddha Harita, in his Smriti, makes explicit the same meaning of the Shruti transmitted by Krishna Harita:
+
+> The sound *n* is said to be strength, while *sh* is called Prana.  
+> Their conjunction is therefore taught in Shruti as the Self.  
+> Hence the unsurpassed joining of *n* and *sh*,  
+> endowed with Prana and endowed with strength, is known as the supreme Samhita.  
+> This alone is said to be connected with long life, not the other.  
+> The sages who know this will teach precisely this:  
+> "Why should we sacrifice, and why indeed should we study?  
+> We possess this conjunction of the sounds *n* and *sh*."  
+> That very reality is called Vishnu, Krishna, and Jishnu. (6.219)
+
+Here the Vishnu-Krishna Samhita has as its Vedic basis the Matsya and Vamana hymns, as will become clear later. Thus the teaching of the *Vishnudharmottara*, according to which Aniruddha, after recovering the Vedas in the form of Hayagriva, assumed the two forms Vishnu and Jishnu and slew Madhu and Kaitabha, is shown to have this Shruti as its source:
+
+> Having gone in the Horse-headed form and taken back the eternal Vedas,  
+> he gave them to the Grandfather, the Sun himself, the guru of the world.  
+> Then the Lord who bore the Horse-head disappeared.  
+> Thereupon the two Danavas Madhu and Kaitabha came to that place.  
+> Vishnu made two bodies, remembered as Vishnu and Jishnu.  
+> Jishnu fought Madhu, while Vishnu fought Kaitabha.
+
+The following words of Vriddha Harita, beginning "the knowers indeed...," recall the next Aitareya statement:
+
+> The knowledgeable seers of the Kavasha lineage said, "Why should we study? Why should we sacrifice? In Speech we offer Prana and in Prana Speech; whichever is the origin is also the dissolution."
+
+One should also remember the Brahmanda Purana verse cited by Shankara in the *Sanatsujatiya* commentary:
+
+> What purpose is served by study, and for what reason should we sacrifice with sacrifices?  
+> I offer Prana into the fire of Speech and Speech into the fire of Prana.
+
+The Kaushitakins too recite:
+
+> Now therefore [there is] the restraint called the Pratardana internal Agnihotra. As long as a person speaks he cannot breathe; then he offers Prana into Speech. As long as a person breathes he cannot speak; then he offers Speech into Prana. These two endless, immortal oblations he offers continuously, both waking and sleeping, without interruption. The other oblations are finite, for they are made of karma. The knowers of old therefore did not perform [merely] those other oblations.
+
+The agreement between the Aitareya and Kaushitaki statements about Speech and Prana is plain to the learned.
+
+The expression "now therefore the restraint" may be explained thus. After meditations such as "Prana is Brahman," and after the teaching of the sacrifice in which Speech and Prana are mutually offered, the text calls this *samyamana*, a complete inward restraint and regulation. That is, the words *Speech* and *Prana* refer ultimately to their inner controllers, Lakshmi and Narayana, together with the deities presiding over those functions. It is called *Pratardana* because Pratardana practiced or learned it; the third chapter itself will say, "Pratardana, son of Divodasa, came to the beloved abode of Indra...." *Internal* means a mental upasana.
+
+"As long as he speaks" means as long as the activity of Speech is manifest; "as long as he breathes" means while life continues independently of overt speech. The root conveying *being* or *manifestation* here indicates that existence need not always be expressed through speech. The later words "waking and sleeping" fit this interpretation: in the waking condition conscious activity is commonly mediated by Speech, whereas in deep sleep it is not. During speaking, the presiding Goddess of Speech predominates; during silence and sleep, the presiding principle of Prana predominates. The two mutual offerings are therefore meditations upon the reciprocal inseparable relation of Speech and Prana.
+
+The individual jiva itself is not intended as the oblation, because in its essential nature the jiva cannot literally become an object of such an offering. Moreover, the Aitareya says, "whichever is the origin is also the dissolution." By the two words "waking and sleeping," the text ultimately points to Prana as the Supreme Self, creator and dissolver, for the Lord's cosmic day and night, corresponding to creation and dissolution, are well known in the Puranas.
+
+Some manuscripts read "evening and morning" instead of "restraint and Pratardana." The reading *samyamanam pratardanam* is preferable, because it better explains the following "continuously, without interruption," and the doctrinal sense is more coherent. We have discussed a closely related Aitareya passage elsewhere.
+
+The same Speech and Prana are presented in another form of Samhita in Aitareya Aranyaka 3.2.6:
+
+> The Samhita is joined in the forms of Brihat and Rathantara, says Tarkshya. Speech is the form of Rathantara; Prana is that of Brihat. Through both of them the Samhita is joined - through Speech and through Prana.
+
+It then says:
+
+> Concerning this the seer has said: Vasishtha brought Rathantara from [its source]; Bharadvaja fashioned Brihat from Agni....
+
+This makes intelligible the Shruti cited in the *Tatparya-candrika* on the Gita verse "among women I am Fame, Sri, Speech, Memory, Intelligence, Firmness, and Patience; among Samans I am Brihat-saman...":
+
+> In the beginning Brihat and Rathantara existed. They were Speech and Mind. Speech was Rathantara; Mind was Brihat. Brihat was first; Rathantara regarded itself as lesser....
+
+Here *Mind* denotes Pradyumna, the deity presiding over Mind.
+
+The two verses which Aitareya introduces with "concerning this the seer has said" are found in the Samhita:
+
+> Pratha and Sapratha - those names - what was the oblation of the Anushtubh oblation:  
+> from Dhatr, from the flaming Savitr, and from Vishnu, Vasishtha brought Rathantara.  
+> They discovered what had been hidden, that supreme abode of the sacrifice in the secret place;  
+> from Dhatr, from the flaming Savitr, and from Vishnu, Bharadvaja fashioned Brihat from Agni.
+
+Together with the following verse beginning "they discovered," these form a three-verse hymn employed in the Pravargya praise.
+
+In the first half of the first verse, the construction is: "Pratha and Sapratha, by name, discovered the oblation which was the oblation of the Anushtubh." Anandatirtha understands Pratha and Sapratha as two royal figures; Sayana as two seers. The two occurrences of *and* imply further members not explicitly named, which explains the plural "they discovered" in the next mantra.
+
+The "oblation" here is the one famous in "the offering is Brahman"; and "of the Anushtubh" means Lakshmi-Hayagriva, the deity taught by the Hayagriva Anushtubh mantra. The second Aranyaka itself says:
+
+> Concerning this the seer has said: "The sages discerned Indra in the Anushtubh as it was being recited...."
+
+and explains:
+
+> This means that they placed the Indra-like Prana in Speech.
+
+The referent there is Hayashiras. For the mantra occurs in the Samhita immediately before the *Vak Sukta*, in the nine-verse hymn beginning "Come, O Agni, to our sacrifice," where the complete verse reads:
+
+> They call the companion of the dreadful ones the Hamsa moving in friendship with the divine waters.  
+> The sages, through insight, discerned Indra in the Anushtubh as it was being recited.
+
+The first mantra of that hymn says:
+
+> Come, O Agni, to our sacrifice, to the fivefold, threefold, seven-threaded rite.  
+> Be for us the bearer of offerings and our leader; may you carry us beyond the long darkness into light.
+
+In accordance with the principle expressed by Jaimini's sutra that a direct meaning should be accepted where there is no contradiction, the word *Agni* here can denote Bhagavan Vasudeva himself, entangled with Prakriti in the darkness of primordial dissolution as inner controller and then worshipped in the sacrificial manifestation. The second verse speaks of coming from the non-sacrificial to the sacrificial share; this refers to the sacrifice whose oblation is directed to Vasudeva. The verse "Agni, Soma, Varuna - these depart..." indicates the impermanence of Agni and the other deities while suggesting Vasudeva's Acyuta nature. The text then speaks of Aniruddha's reclining in the waters and says, "the fearless ones rose up from Vritra," describing the absence of fear when those who desired relation with Hayagriva received Hayagriva's support in the slaying of Vritra.
+
+Immediately afterward occurs the mantra about the Hamsa. In accordance with the *Matsya* and *Harivamsha* passages cited earlier, Hayagriva as Vakpati is the referent of both *Hamsa* and *Indra* here and is the deity of the Hayagriva-Anushtubh. This is why in the following *Vak Sukta* the Goddess Speech says, "my womb is within the waters, in the ocean," indicating that her own locus is the same oceanic abode.
+
+Here *yoni* means a place, as in the ritual formula, "This is your place; for Prana I place you." The *Harivamsha*, which elaborates this hymn, says:
+
+> That God Hrishikesha, Padmanabha, Trivikrama,  
+> dark-rayed at the end of an age, Lord of the entire universe,  
+> whose womb/abode is the ocean, destroyer of Madhu, enjoyer of the oblation, honored by sacrifice....
+
+Nilakantha also explains *yoni* here as a place, citing the mantra "your abode has been made, O Indra."
+
+The revered acharya, evidently with the hymn beginning "Come, O Agni, to our sacrifice" in mind, says:
+
+> In the blazing flame of Agni you establish the mantra-body woven of the threads of ritual;  
+> by the portions of oblations belonging to the indivisible essence you nourish the dwellers in heaven.
+
+Vyasa himself, in the *Moksha-dharma*, begins with "I became Hayashiras" and, after enumerating the ten incarnations beginning with Fish and Tortoise, concludes with the Hamsa, Tortoise, Fish, and so forth. Hence "of the Anushtubh" and the surrounding verses have the meaning stated above.
+
+The same interpretation also brings out the unity of the three-verse hymn beginning:
+
+> The flying one, anointed by the Maya of the Asura, the wise behold in the heart through the mind.  
+> Within the ocean the seers perceive; they desire the station of the rays of the Ordainer.  
+> The flying one bears Speech with the mind; the Gandharva spoke her within the womb.  
+> The seers preserve the shining one in the station of Rta through their insight.
+
+These two concluding verses are also used in the Pravargya praise and are recited in the Taittiriya Aranyaka within the Saptahotri heart-mantras. Their purport has already been discussed. Since they share the same ritual and conceptual setting as the *Vishvakarman* hymn, their meaning should be determined accordingly.
+
+Thus the Rig-Vedic half-verse, "Pratha and Sapratha, by name, [found] the oblation of the Anushtubh," has precisely the sense given above. The latter half is explained by the Aitareya statement "Speech is Rathantara," and begins with Vasishtha. "From Dhatr" means from Vasudeva, the supporter of all as the foundation of all. "From the flaming one" means from Sankarshana, who extends the fire of dissolution through the universe; "Savitr" means Pradyumna, Lord of sovereign impulse; "Vishnu" means Aniruddha. The *Bhishma Parvan* explicitly says:
+
+> From Pradyumna [arises] Aniruddha, whom they know as the imperishable Vishnu.  
+> Aniruddha created Brahma, the bearer of the worlds. (65.71)
+
+Vasishtha "brought" Rathantara from these sources, meaning that he obtained knowledge of its divine significance from the fourfold Lord. This also explains why, in the battle with Vritra, Vasishtha awakened Indra through the Rathantara Saman. Vyasa himself says in the *Ashvamedhika*:
+
+> When Indra had been seized by Vritra, a great delusion arose in him.  
+> Vasishtha awakened him through the Saman Rathantara.
+
+And in the *Moksha-dharma*:
+
+> When Shatakratu was afflicted by Vritra, delusion came upon him;  
+> there Vasishtha awakened him by Rathantara.
+
+The Sarasvata hymn says:
+
+> Sarasvati, divine sovereign, destroy the offspring of the universal deceitful Vritra....  
+> Slayer of Vritra, giver of increase....
+
+Thus the destruction of Vritra's offspring is explicitly attributed to the favor of the Goddess Speech.
+
+On the other hand, the Rig Veda says:
+
+> O friend Vishnu, stride widely; give room to the thunderbolt.  
+> Let us slay Vritra and release the rivers; let Indra's powers go forth with Vishnu's impulse.
+
+The Taittiriya likewise says, "Indra, about to slay Vritra, said: O friend Vishnu, stride more widely." Traditional accounts explain that Vritra stood covering the three worlds with his own body; Indra, unable to slay him, approached Vishnu and said:
+
+> I shall strike Vritra; stand near me, having expanded yourself.  
+> When my thunderbolt is raised, give me an opening.  
+> Vishnu said, "So be it," and made the opening through which the thunderbolt could pass.
+
+Sayana connects this with the Rig verse "O friend Vishnu...."
+
+The *Mahabharata* likewise says:
+
+> When Vritra increased in power, great bewilderment entered Indra.  
+> Frightened by the danger of Kala, the Lord of the gods quickly sought refuge in Narayana.  
+> Seeing Shakra overcome by bewilderment, the eternal Vishnu placed his own splendor in him and increased his strength.
+
+Thus Vritra was slain through the favor of Vishnu. To reconcile the two bodies of authority, the slaying must be understood as resting upon the favor of both Vishnu and the Goddess Speech. This is also suggested by the placement, in the Rig Veda, of the verse "O friend Vishnu" immediately after the two verses "the Speech which they speak" and "the divine Speech," which teach that the Goddess Speech is Vishnu's consort.
+
+For this reason the *Moksha-dharma* says immediately after the passages cited above:
+
+> Bhagavan Vishnu, the God worshipped by all worlds,  
+> entered Indra's thunderbolt, intent upon the protection of the worlds.
+
+In the Taittiriya and Rig Veda, after the slaying of Vritra the *Vishvakarman* hymn is employed for the removal of the sin of Brahmin-slaying; the use there of the word *Vachaspati* again confirms the joint role of the Lord and the Goddess Speech.
+
+The mantra "they call the Hamsa the companion of the dreadful ones," occurring immediately after "the fearless ones rose from Vritra," is explained in the Aitareya by "they placed the Indra-like Prana in Speech." This is therefore to be understood as the Vedic basis for the same doctrine. Hence the statement "Vasishtha brought Rathantara" has the purport already given.
+
+The next verse says: "They found, hidden away, the supreme abode of the sacrifice in the secret place." The construction is: they found that supreme abode, which had been hidden. "Of the sacrifice" means of Vishnu, for "the sacrifice indeed is Vishnu." *Paramam dhama* means his supreme splendor or body, hidden in the secret. The words "from Dhatr, from the flaming Savitr, and from Vishnu" are in apposition with "Agni" in the latter half. "Bharadvaja fashioned Brihat from Agni" therefore means that the Agni intended is Vasudeva bearing four forms.
+
+Bharadvaja himself says in the *Kurma Purana*:
+
+> The God Vasudeva, eternally worshipped through sacrifices,  
+> is the Supreme Lord whose body is all the deities and who is worshipped [through them].
+
+The famous mantra:
+
+> He has four horns, three feet, two heads, seven hands;  
+> bound threefold, the Bull bellows. The great God entered mortals,
+
+also expresses this meaning. In the *Seshvara Mimamsa*, commenting on this mantra, the revered acharya begins: "The meaning of this mantra is the sacrificial Person Vasudeva, famous from statements such as 'Vasudeva is worshipped by sacrificers and by the Satvatas.'" On "the Bull bellows," he explains: because the Veda issues from his mouth, as is heard in "the Rig Veda and the rest are the breath of this Great Being." The *Mahabharata* likewise describes another manifestation connected with sacrifice: "From one mouth he uttered Om and the Savitri...."
+
+One might object that the four-horned mantra occurs in a water hymn and is prescribed by Shaunaka for bathing, and therefore must have water as its deity. But the objection fails, because the Person himself is Lord of the waters. The *Yajnavalkya Smriti* says:
+
+> Having repeated Pranava three times, one should remember imperishable Vishnu;  
+> the waters are the abode of Vishnu, and therefore he is called Lord of the Waters.
+
+The use of the mantra in bathing is therefore fully appropriate. The waters are supremely purifying because they are possessed and pervaded by Vishnu. No merely aquatic deity has the set of characteristics given in the mantra. Thus it is entirely proper to understand the mantra as referring to the Supreme Self endowed with a particular divine form.
+
+When the acharya glosses "the Bull bellows" as meaning that the Shruti issues from his mouth, he also seems to intend that the mantra "the first great seer Rudra among the gods... saw Hiranyagarbha being born" can refer to Hayagriva by derivation of *Rudra* as "he who approaches or removes sorrow." Where a yogic etymology is contextually established it can outweigh later conventional usage, as explained in the relevant Mimamsa principles. The Taittiriya commentary's presentation of the same etymological possibility supports this.
+
+Likewise, in the Rig Veda hymn following the Dharma Sukta, the mantra:
+
+> He, most excellent among the Kanvas, friend of Kanva, sounding forth from the inner wood;  
+> Agni, let him protect the praisers; may Agni grant us the wise,
+
+describes, under the name Agni, the resounding ancient teacher Kanva. The following mantra calls him "the most *vajin*," exceedingly horse-like or rich in strength; this points to the Hayashiras form. The same sense should be understood in the sixth chapter of the *Shvetashvatara*, in the sequence beginning "the one Hamsa in the midst of the universe, the purifying Fire established in the waters" and ending "he who first fashioned Brahma and delivered the Vedas to him." In the Rig Veda immediately before the *Vak Sukta*, the opening "Come, O Agni, to our sacrifice" and the conclusion "they call the Hamsa the companion of the dreadful ones, moving in the friendship of the divine waters" reinforce this reading.
+
+Consequently the verse celebrated in the acharya's hymn, "In the blazing flame of Agni....," draws upon Taittiriya and Shvetashvatara teaching as well. The latter half of the second mantra therefore establishes that the Agni intended is Vasudeva bearing four forms.
+
+The phrase "the supreme abode of the sacrifice hidden in the secret" further implies that the supreme body of Vishnu is something other than the lower, karma-dependent bodies of ordinary divine manifestation. The purport is expressed in the *Moksha-dharma* chapter on the Lord worshipped through sacrifice, and in the *Bhagavata*:
+
+> Salutation to Bhagavan Vasudeva; we meditate upon [him].  
+> Salutation to the sacrificial Lord Aniruddha and to Sankarshana.  
+> One possessed of right vision worships the sacrificial Person  
+> in the embodied and unembodied mantra-forms.
+
+The *Brahma-vaivarta*, in the *Prakriti-khanda*, says:
+
+> The Vishnu-sacrifice is chief among all sacrifices, O beautiful one.  
+> It was formerly performed by Brahma with a vast accumulation of materials.  
+> As Vishnu is foremost among the gods and Shiva among Vaishnavas....  
+> so, O child, the Vishnu-sacrifice is greatest among sacrifices.
+
+This same doctrine is heard in the Veda itself, in the first *Vishvakarman* hymn beginning "he who created all these worlds." It says:
+
+> O Vishvakarman, those abodes of yours which are highest, those which are lowest, and those which are middle -  
+> instruct your companions concerning the oblation; O possessor of Svadha, sacrifice yourself, augmenting your own body. (5)  
+> O Vishvakarman, increasing through the oblation, sacrifice yourself, together with earth and heaven.  
+> Let others around us be bewildered; may Maghavan, the wise one, be ours here. (6)  
+> Today at the sacrifice we invoke Vachaspati Vishvakarman, swift as the mind, for strength.  
+> May he enjoy all our offerings; may the benefactor of the universe, of good deeds, come for our protection. (7)
+
+The first verse is explained as follows. *Svadhavan*, "possessor of Svadha," means "possessed of Sri," in accordance with the following mantra's "Vachaspati Vishvakarman." We have already shown, from Vyasarya's usage and from Earth's statement to Lakshmi in the *Vishnu Smriti*, "Sarasvati, Speech, and the purifier," that *Svadha* and *Vak* can denote Lakshmi. The *Vishnu Smriti* itself addresses Vasudeva as Vachaspati:
+
+> You are the goal of those who know what is to be known, O Supreme Person.  
+> I have sought refuge, O Lord of the world, in Dhruva, Vachaspati, the Lord;  
+> in the great Vasudeva, Lotus-eyed Acyuta,  
+> teacher of gods and Asuras, the Lord, Vishnu, great Lord of beings,  
+> the one Vyuha, four-armed, the cause of the cause of the universe.
+
+Thus *Vishvakarman* means the performer of creation, maintenance, and dissolution. His "supreme abodes" are bodies: the non-material Para and Vyuha forms existing in the non-material realm; and the non-material Vibhava forms existing in the material realm but unmingled with the jivas, such as Padmanabha, Hayagriva, Matsya, Kurma, and the others.
+
+The "middle" abodes are those intermediate forms found in the material realm and associated with karma-bound jivas: the forms called secondary manifestations or Shaktyavesha-avataras, such as Brahma and Rudra. The "lowest" are all other bodies distinct from the two preceding classes.
+
+"In the oblation, instruct your companions" means: teach the respective forms appropriate to the shares of oblation for those qualified to worship them. But in the sacrifice of the Ekantin, "increasing, sacrifice your own body" means: cause the Vasudeva, Hayagriva, and similar form unmingled with jivas to be worshipped. The verb *sacrifice* is understood causatively, "cause [your own body] to be sacrificed/worshipped." Alternatively, since the Lord as inner controller is the true recipient in every worship, worship directed to any of his bodies is ultimately worship of himself.
+
+The earlier statement of the same hymn, "the one alone who bears the names of the gods," establishes that Bhagavan himself is denoted even by words such as Brahma and Rudra. There are two modes by which such usage is understood. One is direct, on the basis of etymology, Nirukta, grammar, and related Vedic principles, as in Jaimini's rule that a direct meaning is accepted where there is no contradiction. The other is by extended reference established from Shruti, Smriti, Purana, reasoning, and inner-controller relation, in accordance with the Vedanta principle "instruction through scriptural vision, as in the case of Vamadeva." The latter is applied where contextual marks cannot otherwise be explained. In neither case is there conflict with exclusive devotion to the Supreme.
+
+In the second mantra, "earth and heaven" means the bodies existing in heaven and on earth. Those ordinary persons who, ignoring Bhagavan as inner controller, take other deities as independent objects should be bewildered. "May Maghavan, the wise one, be ours" means: may Indra, knowing Hayashiras correctly in the manner of the Atharvan, *Dadhichi*, Brihadaranyaka, and related Shrutis, be our wise exemplar.
+
+The third mantra means: at the sacrifice we invoke Hayagriva, Vachaspati - Lord of the Goddess Speech - Vishvakarman, swift as the mind. May that Vachaspati accept all offerings. May he, benefactor of the universe, producer of happiness for the world, and performer of actions favorable to us, be present for protection.
+
+Therefore in the hymn beginning "Pratha and Sapratha" too, the phrase "the supreme abode of the sacrifice" has this same meaning. Although in the Rig Samhita the mantra following the first two verses says, "They discovered through the mind the first path of the gods, fashioned with Yajus; from Dhatr, from the flaming Savitr, and from Vishnu they reached this Dharma from the Sun," the Aranyaka omits that verse because it is unnecessary for the particular Samhita-upasana. The Aitareya Brahmana explains the first two verses:
+
+> "Pratha and Sapratha, by name" - these are the bodies of Dharma; by this he makes him of that body and that form. "Vasishtha brought Rathantara; Bharadvaja fashioned Brihat from Agni" - thereby he makes him precisely Brihat and Rathantara.
+
+Thus it teaches that the bodies of Vasudeva and the other forms are the bodies of Dharma. By affirming that the Pravargya has a body, it also makes clear that only those dull-minded persons who do not know the non-material body of Vishnu described by "those supreme abodes of yours" and "the supreme abode of the sacrifice" would take at face value the statement "they cut off Vishnu's head" as though the sacrificial Person Vishnu, one member among a triad of material deities, had literally become headless through the cutting of a bowstring.
+
+The Aitareya Brahmana therefore establishes Vishnu's supremacy, the basis for his supreme body, directly at its opening, in the Brahmana of the initiation offering:
+
+> Agni is the lowest of the gods; Vishnu is the highest. All the other deities are between them. They prepare an Agni-Vishnu cake of eleven potsherds as the initiation offering; thus they make him free of obstruction from all the gods. Agni is all the deities; Vishnu is all the deities. These two are the outermost bodies of the sacrifice, Agni and Vishnu. Therefore they prepare the Agni-Vishnu cake.  
+> They ask: "If the cake has eleven potsherds and Agni and Vishnu are two, how is the division between them made?" The answer is: "Eight potsherds belong to Agni, for Gayatri has eight syllables and Gayatri is Agni's meter. Three potsherds belong to Vishnu, for Vishnu strode three steps; thus their proper division is made."
+
+The use of the distinctive word "highest" shows that Vishnu's supreme body is intended. *Avama* means lowest; *parama* means highest. Agni is "lowest" because he carries the shares of oblation meant for all deities and receives their offerings as the mouth through which they are conveyed. The particle *vai* recalls famous Shruti statements such as "Agni is the mouth of the gods," "Agni is the first of the gods," and "the gods have Agni as their mouth." His being "first" is only functional with respect to oblation. Vishnu is highest because, being all-pervading and the inner controller of all deities, he is the true recipient of every share.
+
+No such explanatory particle is needed with Vishnu because his supremacy is already well known. The *Shatapatha Brahmana* states the same in both Kanva and Madhyandina recensions: an Agni-Vishnu eleven-potsherd cake is offered at initiation because Agni represents all the gods on the lower side of the sacrifice and Vishnu all the gods on the higher side; by grasping both one encompasses the whole sacrifice.
+
+The forms *avarardhya* and *parardhya* mean "belonging to the lower" and "belonging to the higher"; grammarians and lexicographers list *parardhya* among words for the supreme. The statement "through Agni oblation is made to all the gods" again makes Agni lower relative to Vishnu because of his function of carrying offerings. Vishnu's superiority is assumed and therefore not separately explained. The Aitareya's phrase "these indeed are the two extreme bodies of the sacrifice" summarizes precisely this.
+
+The Taittiriya says similarly, in the Soma section, "when gods and Asuras contended, the gods in fear entered Agni; hence they say that Agni is all the gods," and in the cake-offering section, "the gods deposited their bodies in Agni; therefore they say that Agni is all the gods." Thus Agni's status as "lowest" in the Aitareya has the sense just described.
+
+An objection is raised: at the beginning the Aitareya says, "Agni is all the deities; Vishnu is all the deities," apparently making them equal. Therefore perhaps *lowest* and *highest* mean only the first and last deities in the order of ritual offering, not lower and higher in excellence. This might seem supported by an associated initiation mantra saying, "Agni was first among the assembled gods; Vishnu was last."
+
+The Brahmana itself removes this doubt by asking about the division of the eleven-potsherd cake. It answers: eight for Agni because Gayatri, Agni's meter, has eight syllables; three for Vishnu because "Vishnu strode three steps." The first identifies Agni with a limited function born from Prajapati's mouth, as the Taittiriya says:
+
+> Prajapati desired, "May I generate offspring." From his mouth he fashioned the trivrit stoma; with it Agni as deity was produced, and Gayatri as meter.
+
+Thus Agni's limitation is marked. Vishnu's supremacy, however, is expressed through "Vishnu strode three steps." The meaning of this is explained in the two six-verse Vaishnava hymns of the Rig Veda beginning "I will proclaim the heroic deeds of Vishnu" and "May they protect you, the exhilarations...."
+
+Shaunaka prescribes:
+
+> One should recite the hymn "I will proclaim Vishnu's heroic deeds"; devotion to Vishnu arises.  
+> Knowledge then dawns, followed by tapas; afterward one attains union with Vishnu. (40)
+
+and:
+
+> O devotee of Vishnu, one should repeat a thousand times the hymn "May they protect you, the exhilarations...."  
+> When one eats food received from an ungrateful person, one is thereby freed from the sin.
+
+Shaunaka likewise says:
+
+> I shall declare the supreme daily worship of Vishnu;  
+> according to the half-verses of "May they protect you, the exhilarating [draughts]...."
+
+The following five-verse Vaishnava hymn begins:
+
+> May Mitra become our friend in the exhilarating pressed Soma....  
+> Then, O Vishnu, the praise of the knowing worshipper and the sacrifice rich in oblation belong to you....
+
+The first mantra explicitly attributes superiority to praise and sacrifice because of their relation to Vishnu. This is exactly the Shruti sense echoed by the *Brahma-vaivarta*: "The Vishnu-sacrifice is chief among all sacrifices." The next two verses begin "to the ancient Ordainer" and "you, singers...."
+
+Shaunaka prescribes the former for daily recitation and says that one who repeats it a hundred times daily no longer has outwardly wandering intelligence but remains established in the Self. Of the latter he says that one who repeats it daily is untouched by root ignorance and becomes liberated while living. Thus the ritual tradition itself recognizes these mantras as directed to the Supreme.
+
+Similarly, verses such as "for your glory the Maruts are born" clearly teach that Rudra's excellence arises through Vishnu's grace. The author of the *Smriti-ratnakara* observes this. The *Parasharya-vijaya*, in the Jijnasa-adhikarana, explains that "for your glory" concerns the greatness of the Trivikrama incarnation. Likewise the verses beginning "of this generous God Vishnu" cited in stotra commentaries teach Vishnu's superiority. The meaning of that Shruti is discussed in the *Gitartha-sangraha-raksha*.
+
+Other Shrutis reinforce the same meaning of the Aitareya's "Agni is lowest, Vishnu highest." The *Katha Upanishad*, while describing the goal, says:
+
+> He reaches the end of the path; that is the supreme abode of Vishnu.  
+> There is nothing higher than the Person; that is the limit and the supreme goal.
+
+The Upanishad commentary explains: "the supreme, exalted abode of Vishnu, of Brahman whose nature is all-pervasion, called Vasudeva, the Supreme Self...." Shankara too, in his commentary on the thousand names and elsewhere, has established that this passage teaches Vishnu's supremacy, not some supreme Shiva beyond an inferior Vishnu. This was already discussed earlier.
+
+The sixth section of the *Subala Upanishad*, in a mantra recited throughout the Vedas, says:
+
+> The sages ever behold that supreme abode of Vishnu, extended like an eye in heaven.
+
+and:
+
+> The illumined seers, ever wakeful, kindle that supreme abode of Vishnu.
+
+These too establish Vishnu's supremacy. Vyasa says in Smriti:
+
+> No Vedic act is equal to the worship of Vishnu.  
+> Therefore one should eternally worship Hari, who has neither beginning, middle, nor end,  
+> with the mantra "that supreme abode of Vishnu" or with the Purusha Sukta;  
+> there is no mantra in the four Vedas equal to these two.
+
+And another prescription says that one who repeats the Vedic section beginning "therefore, O God..." without negligence, honored first by Brahma, afterward attains union with Vishnu.
+
+**Further Vedic Establishment of the Supremacy of Vishnu and the Hayashiras Doctrine**
+
+In the *Shaunakiya Rgvidhana*, the following group of Rig-Vedic mantras is separately prescribed: “May the gods henceforth protect us,” “Vishnu strode this [universe],” “He strode the three steps,” “Behold the deeds of Vishnu,” “That supreme station of Vishnu,” and “Those inspired seers.” Since these mantras are recited together with “That supreme station of Vishnu,” their several applications in the *Rgvidhana* are significant:
+
+> One should repeat the mantra beginning “Those inspired seers” one hundred times every day. At the final time one should remember Mahavishnu with the mind completely concentrated. (227)
+>
+> One should repeat the mantra beginning “May the gods henceforth…” one hundred times every day. He comes to dwell with Mahavishnu together with Vishvaksena and the others. (238)
+>
+> One should repeat the mantra “Vishnu strode this” one hundred times every day. United with Jaya and the others, he thereby attains likeness of form [with the Lord]. (239)
+>
+> One should repeat the mantra “He strode the three steps” one hundred times every day. He attains proximity to Vishnu together with Vainateya and the others. (240)
+>
+> One should repeat the mantra “Behold the deeds of Vishnu” one hundred times every day. He attains union and the other exalted states with Mahavishnu together with Vishvaksena and the others. (241)
+
+Likewise, in the second *ashtaka* of the Rig Veda the hymn beginning “Of this gracious [one]” is to be understood as teaching Vishnu’s supremacy. Shaunaka prescribes:
+
+> One should repeat the hymn beginning “Of this gracious [one]” in water or elsewhere. Having burnt away Brahmin-slaying and the like, he goes to the world of Vishnu.
+
+Vrddha-Harita also cites this hymn in the context of the worship of Krishna. Within the hymn itself both the words *Krishna* and *Vishnu* occur. Thus, in the mantra:
+
+> They call him Indra, Mitra, Varuna, Agni, and also the divine, well-winged Garutman. The Reality is one; the inspired seers speak of it in many ways. They call it Agni, Yama, and Matarishvan. (46)
+
+“the one” is the Vishnu-Krishna spoken of in the neighboring mantras “Krishna…” and “they abide in Vishnu.” The identity is therefore established.
+
+Accordingly, attempts to explain “That supreme station of Vishnu” as referring, for those not initiated into the relevant rite, to some other deity merely because a ritual application may be connected with Vishnu are rooted in obstinate preconception. The *Katha* passage,
+
+> He reaches the end of the path, that supreme station of Vishnu;
+
+and the declaration,
+
+> Beyond the Purusha there is nothing whatsoever; that is the limit, that is the supreme goal,
+
+establish both the equivalence of the words *Vishnu* and *Purusha* and the supremacy of Vishnu.
+
+The *Atharvashikha*, after introducing Pranava with “this syllable has four quarters,” says of the second quarter that it is “Vidyumati, dark, with Vishnu as its deity,” and of the concluding fourth half-matra that it is “Vidyumati, of every color, with the Purusha as its deity.” Since the same designation *Vidyumati* is employed for both, the opening itself teaches the unity of Vishnu and the Purusha. Consequently the later statement, “from him arise Brahma, Vishnu, Rudra, Indra, and all these,” must refer to a manifestation of Vishnu associated with a body constituted by Prakriti, as already explained.
+
+The same conclusion follows from the Maitrayaniya passage beginning, “Agni, Vayu, Aditya, Kala, Prana, food, Brahma, Rudra, Vishnu…” and ending, “when all has been destroyed he attains unity with the Purusha.” Since Vishnu and Purusha are there ultimately one, Vishnu’s excellence is established.
+
+This also makes intelligible such statements as:
+
+> Therefore that Bhagavan Aditya is the cause of creation, heaven, and liberation;
+
+and:
+
+> With a golden vessel the face of Truth is covered. O Pushan, uncover it for the follower of truth, for Vishnu. The Purusha who is in the sun—that indeed am I.
+
+At the conclusion of the *Manusmriti* it is said:
+
+> Some call him Agni, some Manu, others Prajapati; some call him Indra, others Prana, and others the eternal Brahman.
+
+Here “eternal Brahman” is the very Vishnu-Purusha previously spoken of there in “one should know the supreme Purusha” and “he entered as Vishnu.” This follows also from the opening of the *Manusmriti*, beginning “this was darkness” and continuing through “therefore he is remembered as Narayana,” and it agrees with the *Varaha Purana* and similar texts:
+
+> Vishnu alone is the Supreme Brahman; in the teachings of the Veda he is spoken of in threefold fashion….
+
+Thus the opening statement in Manu, “therefore he is remembered as Narayana,” is of one purport with the later statement:
+
+> One should know the supreme Purusha, ruler of all, subtler than the subtle, radiant like gold, comprehensible through the self.
+
+The five forms spoken of immediately afterward in Manu—“pervading all beings through five forms, he perpetually makes them revolve through birth, growth, and decay”—are made explicit in the *Vishnutilaka Samhita*:
+
+> In the earth-portion one should worship Aniruddha for release from becoming. In the water-portion the disciplined yogin of exalted understanding should worship Narayana. In the fiery and airy portion [one should worship] Sankarshana; beyond that, in the portion of space, one should worship Vasudeva, the Supreme Self. [Editorial reconstruction: the transmitted line joining the fire and air portions is damaged, but the fivefold sequence is clear from the context.]
+
+Since Vishnu is thus supreme, the declaration “Agni is the first among the deities” in the *dakshaniya* preliminary formula expresses Agni’s ritual priority in the manner already explained. Vishnu’s being “highest” likewise signifies that, among the deities intended as recipients of oblations, the respective deities are understood according to the ritual limit of each context. Thus the Aitareya Brahmana’s opening, “Agni is the lowest of the gods and Vishnu the highest,” has precisely the sense already stated. With this entire purport in mind, the revered acharyas cite that very Shruti as proof of Narayana’s supremacy.
+
+Panini’s rule *vasudevarjunabhyam vun* (4.3.98) is explained in the *Mahabhashya*: “This is a designation there of Bhagavan.” The Shruti speaks of him as “the all-pervading Bhagavan” and elsewhere “that God, Bhagavan.” Since “all-pervading” conveys the etymological meaning of *Vasu*, and *deva* is also used, the word *Vasudeva* is determined by Shruti to denote Bhagavan. Hence *Vasudeva* is properly a designation of Bhagavan:
+
+> Because everything dwells in him, and because he dwells everywhere, the learned call him Vasudeva.
+
+The *Vishnu Purana*, after beginning “that supreme, eternal [reality],” says:
+
+> In the pure Supreme Brahman called the Great Glory, O Maitreya, the word *Bhagavan* is employed for the Cause of all causes. (6.5.72)
+>
+> Thus this great word *Bhagavan*, O Maitreya, belongs to Vasudeva who is the Supreme Brahman and to no other. (76)
+>
+> Complete knowledge, power, strength, sovereignty, energy, and splendor are denoted by the word *Bhagavat*, together with freedom from all inferior qualities. (79)
+
+These sayings of Sutra-author Parashara, which amplify the Shruti cited above, must also have been intended by the author of the *Mahabhashya*. Although the grounds of application of the words *Vasudeva* and *Bhagavan* differ, they denote the same individual; hence the statement that *Vasudeva* is a designation of Bhagavan is fully proper. Vyasa too says:
+
+> Bhagavan Vasudeva, the eternal, is celebrated here. He indeed is Truth and Rta, the holy and the auspicious. He is the eternal Supreme Brahman, the firm and beginningless Light.
+
+This too is evidently presupposed by the *Mahabhashya*.
+
+Earlier in the cited *Shvetashvatara* passages, the expressions concerning Girisha and the Bull may be understood of Krishna, the foremost Bull of the Yadus, who enlarged the welfare of the cowherds through Govardhana mountain. His identity with Para-Vasudeva is therefore clear. Though the *Mahabharata* frequently speaks of Krishna and Arjuna as the Nara-Narayana incarnation, Krishna alone is the principal manifestation and Arjuna is secondary. Thus:
+
+> Having spoken thus to the great-souled one, the Pandava, who was the self of Krishna, remained silent; then Janardana addressed Partha. (12.45)
+>
+> You are mine alone and I am yours alone; those who are mine are yours. He who hates you hates me, and he who follows you follows me. (46)
+>
+> You are Nara, difficult to assail, and I am Hari Narayana. We two, the sages Nara and Narayana, have come to this world at the proper time. (47)
+>
+> You, Partha, are not other than me, nor am I other than you. No difference between us can be known, O bull of the Bharatas. (48)
+
+The asserted nondifference of Arjuna and Krishna is therefore with reference to a secondary manifestation, not an absolute identity of their individual natures. The author of the *Mahabhashya* is thereby understood to have made the distinction. By the same principle, statements of nondifference between Rudra and Narayana in the journey to Kailasa, the battle with Bana, and similar episodes are also to be understood with reference to secondary manifestations.
+
+The *Mahabhashya* thus establishes that Panini too intended the supremacy of Vasudeva. Panini’s grammatical work is thereby auspicious in its middle as well. In the initial rule *a i u n*, the letter *a*, a designation of Vishnu, serves as an auspicious beginning. At “vrddhir adaic” the *a* again indicates Vishnu and suggests increase or prosperity, and at the conclusion the utterance of *a*, likewise a word for Vishnu, supplies the final auspiciousness. Panini thus exemplifies that scriptures beginning, continuing, and ending with auspiciousness flourish.
+
+Anandavardhana, having cited “Bhagavan Vasudeva, the eternal, is celebrated here,” says in the *Dhvanyaloka* that this point has been determined by those who know the true nature of words.
+
+Shankaracharya too, in the *Smrtyadhikarana* (Brahma-sutra 2.1.1), after introducing the Supreme Brahman with “that which is subtle and unknowable,” cites:
+
+> He is called the inner self of beings and also the Kshetrajna;
+
+and:
+
+> From him arises the unmanifest, O best of twice-born, endowed with the three gunas;
+
+and elsewhere:
+
+> The unmanifest dissolves into the inactive, attributeless Purusha-Brahman.
+
+He further cites from the Purana:
+
+> Hear this summary: Narayana, the Ancient, is all this. At creation he makes all, and at dissolution he consumes it again;
+
+from the Gita, “I am the origin and likewise the dissolution of the whole universe”; and, after introducing the Supreme Self, from Apastamba, “from him arise all bodies; he is the root, eternal and everlasting.”
+
+Again, on Brahma-sutra 2.2.42, “because origination is impossible,” Shankara says: “The doctrine that the one Bhagavan Vasudeva, whose nature is stainless knowledge, is the supreme Reality, and that he abides after dividing himself fourfold—this Narayana, the Supreme Self, beyond the unmanifest, the Self of all, arranging himself by himself into many Vyuhas—is not refuted.”
+
+In passages already explained from the *Narayaniya*, “he is the inner self” refers to Para-Vasudeva as Kshetrajna, and in “the unmanifest dissolves into the inactive, attributeless Purusha-Brahman,” *Purusha* denotes eternal Vasudeva.
+
+The *Surya Siddhanta* also says:
+
+> Vasudeva is the Supreme Brahman; the supreme Purusha is his form. He is unmanifest, beyond the gunas, peaceful, imperishable, beyond the twenty-fifth principle. (12)
+>
+> The God who has entered Prakriti, pervading within and without, is Sankarshana. At the beginning of creation he released that potency. (13)
+>
+> From it arose the golden egg, everywhere covered with darkness. Within it Aniruddha, the eternal, first became manifest. (14)
+>
+> This Bhagavan is called Hiranyagarbha in the Veda. Because he is the source of beings beginning with the Adityas, he is called Surya. (15)
+>
+> He is the supreme light beyond darkness and is called Surya and Savitr. Nourishing the beings, the source of beings illuminates the worlds. (16)
+>
+> Being of the nature of light and destroyer of darkness, he is renowned as the Great One. The Rig verses are his disk, the Samans his limbs, and the Yajus his form. (17)
+>
+> This Bhagavan is constituted by the three Vedas, is the Self of Time and maker of Time, the all-pervading Self, subtle, in whom all this is established. (18)
+>
+> Making the year his chariot-wheel and the metres his seven yoked horses, he ever travels. (19)
+>
+> Three quarters are immortal and secret; this one quarter has become manifest. For the creation of the universe he, the faultless one, produced Brahma as Ahamkara. (20)
+>
+> Giving him the excellent Vedas and establishing the grandsire of all worlds in the middle of the egg, he himself moves about, nourishing [the worlds]. (21)
+
+The *Brahma Siddhanta* likewise says:
+
+> Narayana, greatest among the gods, abides in the form of the Veda. The science of metres is his feet, Kalpa his hands and mouth; grammar is the pair of ears, Nirukta the nose; Shiksha and Jyotisha are his eyes and back. Thus, splendid with these limbs, he shines as the embodied Veda. This is the principal member among the six Vedangas.
+
+The *Narayaniya* passages previously cited say, in substance, that those who worship fathers and gods worship Vishnu alone; that Bhagavan who is inwardly present is Narayana, according to Shruti; and that the fathers themselves are his manifestations, for “Vishnu is to be known,” says Shruti. The present *Upakhyana* likewise declares:
+
+> Whatever divine or ancestral rites are performed in all the worlds, whatever gifts are given, and whatever great austerity is practised—Vishnu is the support of them all, abiding by the imperishable ordinance. Dwelling within all beings, he is called Vasudeva.
+
+Thus the sacrificial Purusha worshipped by sacrificers, Vasudeva worshipped by Satvatas, and Vishnu proclaimed by Vedantins are not distinct beings.
+
+**The Ritual Use of the Name “Vishnu” and Secondary Manifestations**
+
+The ritual passage, “the gods sat down for a sacrificial session… they cut off Vishnu’s head,” together with “the sacrifice indeed is Vishnu,” should not be hastily transferred to Para-Vishnu in every respect. In those ritual contexts *Vishnu* can denote the sacrificer or the deity presiding over the sacrifice. The Shruti itself says:
+
+> The one who is initiated becomes both Vishnu and the sacrificer: when he is initiated he is Vishnu; when he sacrifices he is the sacrificer.
+
+Sayana accordingly explains that although the word *Vishnu* normally denotes Purushottama, in this ritual passage the sacrificer is intended through scriptural implication. In the Aitareya too, Agni and Vishnu are said to guard the initiation, and the sacrificer is called Vishnu by secondary usage. On the Pravargya episode Sayana explains the Vishnu in question as the deity presiding over the sacrifice, the householder of the divine session.
+
+Again, on the formula “this is Vishnu’s stride, destroyer of hostility,” Sayana allows two connected senses: the sacrificer pervades the sacrificial performance, and by scriptural identification he becomes figuratively one with supreme Vishnu. Hence the statement “when he performs the Vishnu-strides, the sacrificer becomes Vishnu” is readily understood.
+
+It would therefore be wrong to infer that the Vishnu among the familiar divine triad has acquired Vishnuhood through karma. Rather, among the secondary divine manifestations associated with sacrifice there is a Vishnu-form which is a Shaktyavesha or subordinate manifestation. The expression *Makha-Vishnu* in the account beginning “the gods sat in session” points precisely to this. “The sacrifice indeed is Vishnu” and the severing of the head apply in that passage to the sacrificial manifestation.
+
+The *Aranya Parvan* shows that the word *Vishnu* can even be extended to Agni. The *Harivamsha* is clearer still. It describes the Lord as beholding in the sacrifices “the sacrificial portion, his own other body,” after going to Brahma’s world and saluting the sages and seeing Agni at the morning pressing. Elsewhere it says that Vishnu “attained Vishnuhood,” made another body, and protects the worlds; in Pushkara he divided himself into two; he was born in fire; groups of gods became Vishnu-like; Brahma assumed Vaishnava splendor; and related ritual manifestations arose. These statements concern secondary manifestations. The true Vishnu is the great Yogin present inwardly in all rites.
+
+Accordingly, the Aitareya statement “Agni is the lowest of the gods, Vishnu the highest” cannot be made to subordinate Para-Vishnu to some karma-produced condition. Passages such as the *Parijata-harana* episode, where Indra tells Narada a story of Vishnu’s head being severed and then restored, require the same contextual discrimination. Narada immediately corrects Indra and teaches the higher truth:
+
+> One should utter speech that is pleasing, but when the time requires one should speak what is beneficial and true.
+>
+> Hari alone pervades this entire universe. Pradhana [belongs to him], and know the Kshetrajna as his supreme [principle]. From that unmanifest arises the manifest portion; his supreme Self is Vishnu.
+>
+> Narayana, of great splendor, creator of the worlds, enjoyer, Maheshvara, the doer, Vishnu, Adhokshaja—the Ancient Purusha proclaimed in the Vedas, inconceivable, immeasurable, beyond the gunas….
+>
+> He said: “There is no person equal to me. By a portion of myself I shall become your son.”
+
+And:
+
+> This entire world is pervaded by Vishnu as fat pervades a lump of flesh.
+
+This expands the teaching of the *Nrsimha-Purvatapaniya*: “Why is he called Mahavishnu? Because he pervades all the worlds as fat pervades flesh; there is none beyond him.” By the necessary implication of Shruti, therefore, the Vishnu whose head is cut off cannot be Mahavishnu; it is the sacrificial Vishnu. Yet *Yajna* is also a name of the Supreme among those who know the Veda, as in “the sacrifice indeed is Vishnu.” Context determines the intended level.
+
+The word *amsha*, “portion,” likewise need not always signify an incarnation such as Upendra that is directly a portion-manifestation; it may also include karma-dependent Shaktyavesha and other secondary manifestations.
+
+In the first *Harivamsha* parvan, the question is asked concerning Vishnu in the form of a Horse and the wondrous origin, deed, and nature of that form. The reply describes the eternal Being, thousand-eyed, thousand-armed, thousand-headed, celebrated by knowers of the Veda in sacrifice, bearing the Srivatsa. His manifestations in past and future are countless and are marked throughout by the generous testimony of the metres and Shruti. His first form remains in heaven, perpetually engaged in tapas; his second assumes yogic sleep for dissolution and creation. The worlds enter Vishnu’s body; the Ancient God again fashions their abodes; Brahma’s creation and the Madhu-Kaitabha episode follow. This is described as a Pushkara manifestation. The Puranas sing many such divine manifestations in which Veda and Shruti are concentrated. Thus the supremacy of the original Lord remains clear, while secondary forms are admitted among his manifestations.
+
+The third *Harivamsha* parvan likewise teaches that the Supreme is not dependent upon Brahma nor bound by karma. From the eternal unmanifest beyond both sat and asat arises the partless, self-born Purusha with a divine body. “From the footless arose the footed, and therefore [he is] Narayana.” He resolves, “I shall create beings”; Brahma is produced and instructed to create, while the Vaishnava splendor remains pervasive. Brahman and the other principles are described within this order.
+
+The text says that Bhagavan Vishva, eternal and accompanied by the Goddess, enjoys the vast manifestations, while Brahma moves among his attendants, and that this Bhagavan Brahma is a knower of Brahman. Through the yoga of Yogeshvara, Brahma mentally produces or makes manifest Vishnu, who appears distinct like a reflected image, as pure splendor. Only Brahmanas possessed of Vedic knowledge and truthfulness perceive him. Vishnu enters the heart through the Gayatri; the fourfold Purusha is present in the embryo, and from his eyes, tongue, and head he generates the Vedas.
+
+The Vedas then create or manifest the eternal, Brahman-first divine Purusha from their own mental forms. Atharvan-yoga is called the head of the sacrifice; the Rig portion becomes neck and arms; the Saman portion, heart and sides; the Yajus portion, lower body, thighs, and feet. Thus is the sacrificial body formed.
+
+The divine Purusha, radiant in form, is born from the immortal station. He is the Veda-made sacrifice, bringing happiness to all beings, eternal and free from violence in both worlds. The knowers of the Veda call it the Vaishnava sacrifice. The disciplines and rules by which one obtains the beginning of yoga and the eternal brahmacarya are then prescribed.
+
+The same narrative says:
+
+> In the middle of the two eyes is the exceedingly subtle Virat Purusha; from those two the Supreme Purusha creates many other subtle [forms].
+>
+> He alone is Bhagavan Vishnu, eternal, manifest and unmanifest, the support of all vidyas and the ender of dissolution at dissolution.
+>
+> Those inner persons, impelled by Brahman, enter him; they are knowers of pleasure and pain.
+>
+> Having come from the unmanifest into manifestation by his own nature, O Bharata, he moves within all beings together with Vidya.
+
+Praised by the gods, the great Hari Hayashiras remembered his vast body and fashioned a form made of the Veda, a body consisting entirely of the Vedas. Mahadeva was situated in the head, Brahma in the heart, the Adityas as rays in the forehead, the moon and sun as the eyes, the Vasus as the shanks, the Sadhyas and all deities in the joints; Vaishvanara was his tongue, Satya Devi Sarasvati [was also there], and the Maruts and Varuna were established at the knees. Having assumed this form, which consisted of the limbs of the gods, he afflicted the Asura in wrath, with eyes reddened at the corners. The text continues, “Those who study Vishnu in many forms desired for various purposes…”
+
+**The Brihadaranyaka Teaching and the Identity of Vasudeva, Aniruddha, and Hayashiras**
+
+In these statements the teaching of the *Brihadaranyaka* should also be recalled. Hence the Kanva recension’s first chapter, beginning “The gods indeed sat down for a sacrificial session,” and the passages beginning “There was nothing whatsoever here in the beginning” and “This much indeed was there in the beginning,” have the meaning already established.
+
+Thereafter, in order to explain the statement “This indeed was the Self in the beginning” and the declaration that the world is not separate from Brahman, the text says, “Then this was unmanifest; it was differentiated by name and form.” It teaches that the Self, by entering all things as their inner ruler, becomes the possessor of all names and forms. The one who knows the Self qualified by sentient and insentient beings is complete; the one who knows only an isolated qualifier or qualified entity is incomplete. The Inner Controller alone is the unsurpassed object of love. At the close of the third chapter, after enumerating the previously discussed name, form, and action, the Shruti concludes:
+
+> These three are one, namely the Self. The Self, though one, is this triad. This is immortal, covered by truth. Prana indeed is immortal; name and form are truth; by them this Prana is covered.
+
+Thus, after affirming the reality of name and form, it concludes that the Self is their possessor.
+
+In the fourth chapter, the first Brahmana says of the individual self:
+
+> This person consisting of consciousness, taking through consciousness the consciousness of these pranas, lies in the space within the heart. When he withdraws them, the person is said to sleep. Then Prana is withdrawn, Speech is withdrawn, the eye is withdrawn, the ear is withdrawn, and the mind is withdrawn.
+
+And:
+
+> Just as a great king, taking his subjects with him, moves at will within his own country, so this person, taking these pranas, moves at will in his own body.
+
+The seventy-two thousand channels called *hita* extend from the heart to the surrounding sheath. Through them he enters the surrounding region and sleeps there, “as a boy, a great king, or a great Brahmana, having reached the summit of bliss, might sleep.” Thus the Supreme Self is introduced as the palace-like resting place in which the individual soul, freed in deep sleep from the sorrow caused by contact with external objects, rests upon the surrounding sheath as upon a couch and experiences the happiness of its own nature.
+
+The Shruti continues:
+
+> As a spider goes out along its thread, and as small sparks issue from fire, so from this Self issue all pranas, all worlds, all gods, all beings, and all these selves.
+
+Thus the same Supreme Self is established as the material source of all sentient and insentient entities. It then says:
+
+> His secret teaching is “the Truth of truth.” The pranas are truth; he is the Truth of them.
+
+The individual souls are effects insofar as their knowledge, which is an attribute of their nature, undergoes expansion and contraction through karma, yet in essential nature they remain unmodified. The Supreme Self, though the material cause because Prakriti transforms under his control, is even more immutable in essence, since he does not undergo the karmically caused contraction and expansion of knowledge that belongs to the jiva. The passage thus prepares for the infant Aniruddha who, in the subsequent Brahmana, is to be described as the maker of the aggregate creation of all worlds.
+
+Here the term “person consisting of consciousness” first presents the jiva. Since deep sleep is characterized by absence of knowledge produced by the external senses, one might imagine that consciousness itself contracts there. To prevent this, the text does not say “these selves are truth” but “the pranas are truth,” using *prana* by association for the enduring capacity of consciousness capable of sensory expansion. The later statement that they “issue forth” on waking would not fit the literal vital breaths alone in the manner of sparks; it refers to the renewed outward expansion of cognition. [Editorial reconstruction: several words in the transcript are corrupt, but the argument contrasts the enduring jiva and its dharmabhuta-jnana with the episodic functioning of the senses.]
+
+The *Narayaniya* itself says:
+
+> How does this Infant lie when the worlds have gone to destruction? Though I contemplated him through tapas, I could not discern that Infant. (Aranya-parvan 191.94)
+>
+> I am named Narayana, bearing conch, discus, and mace. In the form of an Infant I remain until Brahma awakens. (192.416)
+
+Accordingly the *Shishu Brahmana* concerns the Infant in the form of Aniruddha. It says in substance, “He who knows the Infant together with his support, post, cord, and binding…” and identifies the “middle Prana” as this Infant. “Prana is the post” teaches the Vyuha as the supporting pillar; the Infant is Aniruddha, the banyan-leaf sleeper and Hayashiras. The heart and body are respectively the receptacle and counter-receptacle, and mastery over the organs of knowledge, mind, and intellect is taught as the fruit of knowing him.
+
+The text then says, “These are his divine imperishable powers,” and assigns to Hayashiras the deities of the senses previously described. “This indeed is his head; this bowl with its mouth downward and bottom upward…” distinguishes the Horse-head from an ordinary head. The statement “Speech is the eighth, united with Brahman” teaches that the presiding Goddess of Speech is the power of Hayashiras and that her union with Brahman in the Horse-headed form is without remainder.
+
+Bhattar Parashara, while explaining the name *Sharirabhutabhrt*, says in effect: “He bears the totality of entities that constitute his body,” and cites the description beginning “His head became heaven with its stars and deities” and ending “Having made this Horse-head, enveloped in many forms.” The intended Shruti is precisely the *Brihadaranyaka* statement “this is his head.” Vyasa’s repeated use of compounds containing *head*—*Hayashiras*, *Ashvashiras*, and the like—when describing the form of Hayashiras is thus understood by Bhattar Parashara as deliberately recalling this Shruti.
+
+The Brahman spoken of in the earlier statement “Speech is the eighth, united with Brahman” is further analyzed in the third Brahmana through “Brahman has two forms” and “this is the form of that Purusha”: Vasudeva is shown to possess sentient and insentient beings as his body and to possess a divine form of all auspicious colors. In the fourth Brahmana the Self, whose natural bliss is unsurpassed, is declared the object of hearing and reflection and of meditation having the same form as direct vision. Its relation as source and support of the Veda and all things is also taught. The fifth, the *Madhu Brahmana*, is begun in order to remove doubts arising from the preceding two chapters.
+
+In the first chapter, statements such as “through true Speech he created all this—the Rig, Yajus, Saman…” taught the Self as creator of the aggregate world; “the Self alone was this in the beginning, in the form of a Person” taught its existence at dissolution, possession of all names and forms, inward presence in all things, and unsurpassed lovability; “Brahman indeed was this in the beginning” likewise taught Brahman’s existence at dissolution. Hence a doubt could arise whether *Vachaspati*, *Self*, *Purusha*, and *Brahman* in “through true Speech,” “the Self alone was this,” “Brahman indeed was this,” “Speech is the eighth united with Brahman,” “Brahman has two forms,” “this is the form of that Purusha,” and “the Self indeed, O dear one, is to be seen,” denote one individual or several.
+
+To remove this doubt the *Madhu Brahmana* establishes the unity of the three and concludes:
+
+> This Self is the lord of all beings, the king of all beings. As all the spokes are fixed in the hub and rim of a wheel, so in this Self are fixed all selves, all beings, all gods, all worlds, all pranas, and all these selves.
+
+Thus Vasudeva’s universal sovereignty is established and, with it, the nondifference of Vagisha from Vasudeva and Aniruddha.
+
+In the Gita, “among women I am fame, Sri, Speech…” and in the *Narayaniya*, “the abode of Lakshmi, the abode of Vidya, the abode of fame, the abode of Sri,” use *Vidya* and *Vak* for powers known in Bhagavad-shastra as the Shaktis respectively associated with Vasudeva, Aniruddha, and Hayashiras. The *Brihadaranyaka* deliberately uses the word *Vak*, equivalent in the *Lakshmi Tantra* to *Vidya*, rather than repeatedly introducing separate names such as Lakshmi, so as to gather the three powers into a single teaching.
+
+Again, the *Madhu Brahmana* says, “This Madhu Dadhyang Atharvana taught to the Ashvins.” The same Dadhichi Atharvana, already presented in the Pravargya discussion as the teacher of the Pravargya truth, is described elsewhere as teacher of the Tvashtra armor that is essentially the Narayana-kavaca. His teaching of Vasudeva’s many supreme forms—“those supreme stations of yours”—and the Lord’s accessibility in all those forms is summarized by “Indra through his Mayas moves in many forms; his horses are yoked by hundreds and tens,” culminating in “this Self is Brahman, the experiencer of all—such is the instruction.” This removes the superficial error created by the statement “they cut off Vishnu’s head.”
+
+With the *Madhu Brahmana* in view, therefore, the *Narayaniya* repeatedly declares the unity of Vasudeva, Aniruddha, and Hayashiras and uses the name Hari for them. The *Vishnu Dharma* similarly says, “Meditating on Vagisha, the imperishable, called Vasudeva….” The revered acharyas summarize the same point in “The form of Vasudeva called Vagisha.” This also accords with the Hayagriva mantra and its accompanying mantras. Following the declaration that the Goddess Speech who sits in his lap has taken one common refuge with him, the word *Vagisha* means precisely “Lord of the Goddess Speech.”
+</details>
+
+</details>

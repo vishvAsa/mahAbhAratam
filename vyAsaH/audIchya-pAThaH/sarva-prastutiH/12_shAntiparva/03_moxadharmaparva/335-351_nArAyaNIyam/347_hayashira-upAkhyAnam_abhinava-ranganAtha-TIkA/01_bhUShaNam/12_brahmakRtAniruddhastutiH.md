@@ -170,3 +170,128 @@ title = "१२ ब्रह्मकृतानिरुद्धस्तु�
 
 </details>
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+> Salutation to you, Heart of Brahman; salutation to you, my Forefather.  
+> First of the worlds, supreme among the worlds, treasury of Sankhya and Yoga, O Lord. (38)  
+> Maker of the manifest and unmanifest, inconceivable one, established in the path of well-being,  
+> eye of the universe, inner Self of all beings, unborn one. (39)  
+> I am born through your grace, O abode of the worlds, Self-born Lord.  
+> My first birth, produced from your mind, is worshipped by the twice-born. (40)  
+> My second, ancient birth was from your sight;  
+> through your grace my third and great birth was from speech. (41)  
+> My fourth birth was from your hearing, O mighty Lord;  
+> my fifth birth is said to have been nasal, arising from you. (42)  
+> My sixth birth, arising from the egg, was fashioned by you;  
+> and this, O Lord, is my seventh birth, the birth from the lotus. (43)  
+> In every creation I am your son, O you who are beyond the three gunas,  
+> O primeval Lotus-eyed One, while I am fashioned by the qualities of Pradhana. (44)  
+> You are Lord by your very nature; you bring beings into manifestation.  
+> I have been fashioned by you, but my Veda-eyes have departed. (45)  
+> Those Vedas, my eyes, have been taken; I have become blind. Awake!  
+> Give me back my eyes. I am dear to you, and you are dear to me. (46)
+
+Thus praised, Bhagavan, the Person whose faces are everywhere, abandoned sleep and then arose intent upon the work of recovering the Vedas. (47)
+
+The phrase "bright like the rays of the sun" is a bahuvrihi expressing equality of radiance: it possessed brilliance comparable to that. "Superior in quality" means superior to the rajasic and tamasic qualities, for Bhagavan is renowned in Shruti and other texts as possessing limitless greatness and as complete in the six divine qualities. He is *beginningless and endless*, without temporal boundary at either end, and *Acyuta*, the unfailing one. As the traditional verse says:
+
+> Among Brahma, Indra, Varuna, and others subject to falling and arising,  
+> because he never falls from his own station, he is celebrated as Acyuta.
+
+Thus, even before the karmically produced birth of the four-faced Brahma, when the Lord freely assumed the divine auspicious form of Aniruddha and the other Vyuhas, there was no fall from his nature. In the phrase "those subject to falling and arising," the falling and arising are intended as effects of karma.
+
+*Madhu-abha* means one whose lustre resembles honey. Some manuscripts read "he, tamasic by name"; but in view of the parallel "Kaitabha was rajasic," the proper reading is "that tamasic one was Madhu." In "endowed with tamas and rajas," *rajas* is an *a*-stem form; the traditional gloss on the word notes that an *a*-stem usage is found, as in expressions concerning dust, menstrual blood, flowers, and qualities. A reading that would disturb the meter should be rejected.
+
+In "Brahma spoke to Ishana," the word *Ishana* indicates Aniruddha, who has already been introduced in the *Atharvashikha* as the source of Brahma and the other deities: "from him Brahma, Vishnu, Rudra, and Indra are all born." Vasudeva likewise previously told Narada:
+
+> He is Aniruddha, the Ishana who manifests himself in all actions.
+
+"The Vedas are my eye" means they are the means by which Brahma knows the objects he is to create. "They are my strength" means they are the means to the power appropriate to the four-faced creator. "They are my abode" means they are the means to the radiance and capacity required for his entire undertaking. "They are my highest Brahman" means they are the means to knowledge of the Supreme Brahman. Hence the implication is: without them I am not even capable of properly praising you. The creation he must perform is described as "supreme" because it is required for the primordial cosmic work.
+
+Alternatively, it is "supreme" because it belongs to the first cosmic action: "How shall I undertake the primordial work?" *Dunoti* means "torments," from the verbal root meaning affliction. *Japya* means that which should be repeatedly contemplated or recited by persons seeking the highest good. "With joined palms raised" means that he took up the gesture of two hands joined together with a concentrated union of mental and verbal activity.
+
+The mention here of mind, speech, and bodily action together shows that Brahma performed a complete act of bowing, of the character of *prapatti*, in the manner taught by Bharadvaja, Ahirbudhnya, and other authorities. The very use of the word *anjali* recalls the celebrated greatness of this gesture:
+
+> The joined palms are the supreme seal; they quickly win the favor of the deity.  
+> For one who has committed an offense, I see no other means so beneficial for obtaining pardon.  
+> Without anything else, the joined palms bring about Lakshmana's appeasement.
+
+Similarly:
+
+> He placed the joined palms upon his head and spoke to the deity dwelling in the tree:  
+> "Today I have gone for refuge to the divinity abiding here."
+
+and:
+
+> One should not slay even an enemy who is wretched, begging with hands joined and who has sought refuge,  
+> for the sake of compassion, O scorcher of foes.
+
+Thus the power of the *anjali* is indicated. The *Narayaniya* also describes the Ekantins in association with this gesture:
+
+> White like the moon, marked by every auspicious characteristic,  
+> eternally holding their hands in reverence, they repeat the mantra facing east or north.  
+> That repetition is called mental; by those great souls it is performed in the mind.
+
+And of Narada:
+
+> Having become *paranjali*, wholly devoted to Narayana,  
+> Narada properly repeated the mantras that take refuge in Narayana  
+> for a thousand divine years in the hermitage of Nara-Narayana.
+
+At the conclusion of Brahma's praise he says, "I am dear to you, and you are dear to me." By recalling the Gita statement, "The knower is exceedingly dear to me, and I am dear to him," Brahma thereby discloses his own status as a knower.
+
+***Namah* as an Expression of Taking Refuge**
+
+The residents of Shvetadvipa contemplate the entire body of Rig-Vedic mantras in the following form:
+
+> Victory to you, Lotus-eyed One; salutation to you, creator of the universe.  
+> Salutation to you, Hrishikesha, Great Person, First-born.
+
+Accordingly the text says that the four-faced Brahma too spoke precisely with the word *namas*: "Brahma said: Salutation to you...." Here the word *namas* signifies surrender or taking refuge.
+
+"Heart of Brahman" may be understood in light of the Ramayana statement spoken by Brahma, "I am your heart, O Rama," and the Shruti, "the son indeed is the heart." Thus it can mean "he whose heart/son is Brahma," a bahuvrihi compound. Or it can mean "the one who is the purport of the Veda": no one other than you can adequately understand the Vedas, nor is any other their sovereign. Those expert in the essential Shastras will readily understand that one occurrence of *namas* signifies the offering of one's burden, while another signifies the contemplation of one's complete dependence.
+
+"My Forefather" means: you manifested yourself before me, for my sake, and by supreme compassion you labored in my creation and other functions; how much burden could even the recovery of the Vedas therefore be for you? The word *forefather* does not imply a birth caused by karma, but a manifestation dependent entirely upon the Lord's own will. This has already been established by the word *Acyuta*, and later by *ayonija*, "unborn from a womb," by "you are Lord by nature," by "through sovereign Yoga he assumed a second body," by "through stainless sattva," and by statements such as:
+
+> Whatever body the God wishes to assume for some divine purpose,  
+> that very body he fashions, transforming himself by himself.
+
+The same follows from Vasudeva's statement to Narada:
+
+> He is never touched by auspicious or inauspicious karma.
+
+This has as its Vedic basis passages such as "the other, not eating, merely looks on," "this Self is free from sin," "he does not become greater by action nor smaller," and "he does not become greater through good action, nor smaller through evil action." Thus his births in the forms of incarnations are entirely voluntary.
+
+The expressions beginning "I am born through your grace" mean: "I, Svayambhu, have arisen through your grace; I am the abode of the worlds, but I belong to you as your dependent." Some manuscripts read "O Self-lord." "In every creation I am your first son, fashioned by the quality of Pradhana" means fashioned chiefly through rajas; the address is "O Lotus-eyed One."
+
+The intention is consistent with the teaching of the revered Parashara and other acharyas: for such persons there is no rigid rule that the Lord may be approached only through one specified means; by any pretext whatever he permits entrance to himself. Hence statements occur such as, "whether distressed or even hostile, if one has sought refuge...." Therefore, although in the state of impetuous longing for Lakshmi he was still immersed in the intimate form of her called Sleep, immediately after the four-faced Brahma sought refuge, the Lord, who is supremely dependent upon his external object of protection, Brahma, abandoned even that most beloved Sleep. "He arose for the work of the Vedas" means for the task of recovering the Vedas. Some manuscripts read "he stood ready."
+
+This use of *namas* in the sense of surrender is corroborated in the *Aranya Parvan*. When Damayanti sought refuge it says:
+
+> She considered that the time had come to seek refuge in the gods.  
+> With speech and mind she offered salutation,  
+> and, standing before the gods with palms joined and trembling, she spoke these words.
+
+Likewise, after Markandeya teaches Yudhishthira:
+
+> The God whom I formerly saw, the lotus-eyed one,  
+> is this tiger among men, Janardana, your kinsman....  
+> Go to him for refuge, O bulls among men; he is the refuge of all,
+
+it is immediately said:
+
+> Thus addressed, the sons of Pandu, together with Draupadi,  
+> all performed *namas* to Janardana.
+
+Thus *namas* explicitly describes the act of taking refuge.
+
+Up to this point the text has described the birth of the four-faced Brahma in accordance with the *Nasadiya* and *Vishvakarman* hymns. It has also narrated the theft of the Vedas by Madhu and Kaitabha implied by the Aitareya teaching, "Prajapati, having created the creatures, became exhausted; he then restored himself by the meters," the resulting grief of Brahma, and Brahma's choosing the Lord as refuge as implied by the *Shvetashvatara* passage:
+
+> He who first fashioned Brahma and who delivered the Vedas to him -  
+> desiring liberation, I seek refuge in that radiant God who graciously illumines the understanding of the self.
+</details>
+
+</details>

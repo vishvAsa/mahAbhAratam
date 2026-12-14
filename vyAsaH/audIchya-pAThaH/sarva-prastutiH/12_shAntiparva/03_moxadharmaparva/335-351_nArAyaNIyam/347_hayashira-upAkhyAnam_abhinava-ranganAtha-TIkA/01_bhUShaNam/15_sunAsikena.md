@@ -32,4 +32,25 @@ title = "१५ सुनासिकेन"
 अत्र मधुकैटभाभ्यां विग्रहधारिणां वेदानामपहारसमयेऽवतीर्णस्य हयशिरसो वेदालयत्वकथनेन भगवतो हयशिरसो वेदैर्नित्य एव सम्बन्धः परन्तु चतुर्मुखस्य कर्मवशत्वख्यापनाय मधुकैटभाम्यां वेदविग्रहापहारणं भगवता तदाहरणं चतुर्मुखाय तद्दानञ्च कृतमिति बोधितम् ॥
 
 
-* इति श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवकश्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिककृतिषु श्रीहयशिरोरत्नभूषणं समाप्तम् ॥ 
+* इति श्रीलक्ष्मीहयग्रीवदिव्यपादुकासेवकश्रीमदभिनवरङ्गनाथब्रह्मतन्त्रपरकालमहादेशिककृतिषु श्रीहयशिरोरत्नभूषणं समाप्तम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Description of the Horse-headed Form**
+
+The reading *sumanasikena* is found in some manuscripts, meaning “with a beautiful measure or proportion.” If the reading is *sunasikena*, it means “possessed of a well-formed nose” according to the traditional horse-lakshana: “In the middle, a nose measuring six digits is praised; a nose extending gradually and evenly is auspicious.” [Editorial reconstruction: the exact metrical wording of the cited horse-lakshana is corrupt in the transcript, but its sense is clear.]
+
+The construction is: “having become moon-bright, having made a Horse-head, he assumed a second body.” The phrase “moon-bright” teaches the excellence of the white color, as in the horse-lakshana: “white, red, yellow, spotted, tawny, blue, and black are colors; among them white is considered best.” The *Agni Purana*, in its chapter on the marks of horses, likewise praises horses “whose radiance resembles Venus, the indragopa insect, the moon, or a crow, and those smooth and golden in color.” The *Vishnudharmottara* says:
+
+> Awakened, that God made the great Horse-head, resembling a hundred moons and adorned with many ornaments.
+
+The mention of ornaments shows that the Bhagavata statement, “In my sacrifice Bhagavan himself appeared as Hayashirsha, the sacrificial Purusha, of the color of heated gold,” is compatible even with Hayashiras being fundamentally white; the golden appearance may arise from the ornaments.
+
+Some manuscripts read “the abode of the Vedas.” This is to be connected with “this Hayashiras.” Its Vedic basis has been discussed by us in the commentary on the Dharma Sukta from passages such as “four-footed, youthful, beautifully adorned” and “the youthful one with four divisions, beautifully adorned.” The spelling *alaya* is found in many lexicons. On this reading one should also recall the *Harivamsha* statement already cited, “The Atharvan yogin is the head of the sacrifice.”
+
+Since Hayashiras descended when the embodied Vedas had been stolen by Madhu and Kaitabha and is called “the abode of the Vedas,” his relation to the Vedas is eternal. The temporary theft of the Vedic forms and their recovery and restoration to the Four-faced Brahma serve to display Brahma’s dependence upon karma and the Lord’s independence.
+</details>
+
+</details>

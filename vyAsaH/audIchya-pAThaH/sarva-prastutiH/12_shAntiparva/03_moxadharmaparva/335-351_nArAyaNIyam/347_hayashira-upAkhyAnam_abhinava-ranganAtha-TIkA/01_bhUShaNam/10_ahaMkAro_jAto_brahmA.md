@@ -141,5 +141,136 @@ title = "१० अहंकारो जातो ब्रह्मा"
 > यत्किञ्चिदिह लोके वै देहबद्धं विशाम्पते ।  
 सर्वं पञ्चभिराविष्टं भूतैरीश्वरबुद्धिजैः ॥ 
 
-इत्यनेन तदेव स्मारितम् ॥ 
+इत्यनेन तदेव स्मारितम् ॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+Up to this point, in order to remove the mistaken notion that Vishnu obtained the horse-headed form only through the favor of some external Shakti, the text has established, in accordance with the *Nasadiya*, *Vishvakarman*, and related hymns, that the Supreme is from the outset inseparably qualified by the Shakti whose form is Vidya. It now presents the creation of the four-faced Brahma as taught in the *Vishvakarman* hymn and elsewhere:
+
+> As he contemplated creation, Mahat arose, a quality of the Self. (20)  
+> From that arose Ahamkara, Brahma, the auspicious four-faced one,  
+> the blessed Hiranyagarbha, grandfather of all the worlds. (21)  
+> Born from Aniruddha in the lotus, the lotus-eyed one,  
+> radiant and eternal, sat upon the thousand-petalled lotus. (22)  
+> The Lord, wondrous in form, filling the watery worlds,  
+> abiding in sattva, the Supreme-Seated One, then created the hosts of beings. (23)
+
+This *Moksha-dharma* passage has precisely the same meaning. That the word *Yoga* can denote Lakshmi is explicitly stated in the *Lakshmi Tantra*:
+
+> Because I join [the Lord with the universe], I am Yoga; I am also called Yogamaya.  
+> Maya is to be known as Yoga because through her knowledge is joined to human beings.
+
+In "as he contemplated, Mahat arose," *Mahat* is the great principle. It is called a "quality of the Self" because, according to the *Anushasana* statement "Vasudeva is the Self of the self-born," it is subordinate to Vasudeva. This excludes the Sankhya position that Prakriti alone, independently, undergoes transformation. It also indicates that Mahat arises from Vasudeva, and subsequently from Aniruddha in the functional sequence.
+
+Then comes *Ahamkara*. This means either the deity presiding over the principle of egoity or the one who, because he possesses both kinds of meditation, is the locus of the cognition "I." The wording thereby indicates that the source is the *Brihadaranyaka* passage:
+
+> In the beginning this [universe] was the Self alone, in the form of a person. Looking around, he saw nothing other than the Self. He first uttered, "I am he"; therefore the name "I" arose.
+
+Vyasa and the other teachers explain that *aham* is a name of Hiranyagarbha, because among the individual forms that serve as loci of self-consciousness, Hiranyagarbha is the first. The *Moksha-dharma* likewise gives the four-faced Brahma the designation *Ahamkara*:
+
+> Formerly Brahma, created by me, himself performed a great sacrifice.  
+> Pleased with him, I then gave him unsurpassed boons:  
+> that at the beginning of a kalpa he should be my son, that he should be overseer of the worlds,  
+> and that *Ahamkara* should be one of his synonymous names.
+
+And in the dialogue of Bhrigu and Bharadvaja:
+
+> From that lotus arose Brahma, the treasury made of the Veda,  
+> renowned as Ahamkara, maker of the embodied states of all beings.  
+> Brahma of great brilliance is also [connected with] these five elements...
+
+Therefore the sense is: he uttered a resolve such as "I am; may I be; may I become the four-faced one," and from that the four-faced one, bearing the name *Aham*, came into manifestation. The *Nrisimha Tapaniya* similarly says, "Hiranyagarbha is the one who identifies himself with all."
+
+"The auspicious four-faced one" means one whose four mouths are auspicious because they are suited to the utterance of the four Vedas beginning with the Rig Veda. This recalls texts such as:
+
+> Through the Veda Prajapati differentiated both sat and asat.
+
+and:
+
+> At the beginning he produced the names and forms of beings, and the manifestation of their functions,  
+> and he created the gods and others from the words of the Veda alone.
+
+Thus the required means for the creation referred to later in "then creating the hosts of beings" are complete. Some manuscripts read "he, the four-faced one." Even on that reading the sense is the same. The *Vishnudharmottara* explains the correspondence between his four faces and the four Vedas:
+
+> Brahma, best of gods, should be known as one worshipped by all beings.  
+> His eastern face is the Rig Veda, his southern the Yajur Veda;  
+> his western is the Sama Veda and his northern the Atharva Veda.
+
+He is *Hiranyagarbha* because the golden cosmic egg is, as it were, his womb. Manu says:
+
+> That egg became golden, radiant like a thousand-rayed sun;  
+> within it Brahma himself was born.
+
+This is the derivation of the name *Hiranyagarbha* given in the traditional commentary.
+
+By using the word *garbha* (embryo), the passage also indicates that the states described in the *Garbha Upanishad* - memory of previous births and other conditions before birth, and after birth a state different from them, as in the passage beginning "If I am released from the womb, I shall resort to Narayana" and ending "once born, however, struck by the Vaishnava wind, he does not remember birth, death, or good and evil karma" - are common to all embodied souls and are not to be wholly excluded even in the case of the four-faced Brahma. Parashara says:
+
+> O king, understand that meditation is twofold in this universe:  
+> that called Brahman and that called karma; there is also a form combining both.  
+> In Hiranyagarbha and others, the twofold meditation constituted by Brahman and karma  
+> exists in those qualified for knowledge.
+
+He is called *Bhagavan* because he is of the nature of Vasudeva, complete in the six qualities beginning with knowledge and Shakti; or, Vasudeva himself is what is intended by the word *Bhagavan*. The apposition rests upon inseparable relation. The *Brihan-Naradiya* says:
+
+> The entire universe, moving and unmoving, is of the nature of Vasudeva.  
+> From Brahma down to the lowest stalk, nothing exists apart from him.
+
+Although being of the nature of Vasudeva is common to all selves, its special mention with regard to the four-faced Brahma serves to teach, through the Shruti "O Vishvakarman, those abodes of yours that are highest, those that are middle, and those that are lowest," that Brahma has the Lord as his inner Self, and thereby to indicate his status as a secondary manifestation of the kind described in passages concerning the lotus-born one.
+
+Alternatively, *Bhagavan* may mean "one possessing that special knowledge" described in the definition: "He who knows the origin and dissolution of beings, their coming and going, knowledge and ignorance...." Some manuscripts read *dyutiman*, "radiant"; on that reading it signifies brilliance. The text thereby states that Brahma possesses a body constituted by the aggregate of all conscious beings. "Grandfather of all worlds" means the father of the fathers of all worlds, namely Marici and the other progenitors. The form of the word is grammatically established like *pitrvya*, *matula*, *matamaha*, and *pitamaha*. Thus the text describes the creation accomplished by the four-faced Brahma through Marici and the other progenitors.
+
+Up to this point the meaning of the *Maha Upanishad* statement, "Those waters became a golden egg; there the four-faced one was born," has been summarized. Next the text turns to Shrutis such as "In the beginning all this was water, water alone. Prajapati came into being upon a single lotus leaf," "from the lotus in whose navel the great Prajapati arose," and "from the navel of the unborn one arose the one Vishvakarman, the God." With these in mind it says, "born from Aniruddha in the lotus...."
+
+Other scriptures say:
+
+> The lotus, Hiranyagarbha, Bhagavan, Vasava, and Prajapati;  
+> the Maruts, Vasus, Rudras, suns, and great stars;  
+> everything from Pradhana down to the final particular, conscious and non-conscious -  
+> all this is the embodied form of Hari, constituted by the three kinds of meditation.
+
+"Lotus-eyed" indicates possession of the vision required for creation. The construction is: "the eternal one sat upon the thousand-petalled lotus." This teaches that the four-faced Brahma performed creation and the other functions while remaining upon the lotus arising from Bhagavan's navel. This is stated explicitly in the *Harivamsha* and other texts.
+
+The sentence describing him as "abiding in sattva" is to be construed: the four-faced one, the Supreme-Seated, abiding in sattva, and creating the watery worlds and the hosts of beings, appeared with a wondrous form. *Sattvastha* means one abiding in a divine body associated with the sattva-guna or produced by the karma that leads to such a body. Some read *suptistha*; but the intended sense is "the highest among gods," that is, belonging to the divine class.
+
+Manu explains the causal relation between the gunas, karma, and rebirth:
+
+> Sattva is knowledge; tamas is ignorance; attachment and aversion are remembered as rajas.  
+> The bodies of all beings are pervaded by these three.
+
+Then, after saying that the results of the three qualities are respectively highest, middle, and lowest, he continues:
+
+> I shall briefly explain in due order the states of transmigration  
+> into which beings enter through these qualities.  
+> Those dominated by sattva attain divinity, those by rajas humanity,  
+> and those by tamas always the condition of animals; such is the threefold destination.
+
+After describing the bodily differences produced by these causes, he distinguishes lower, middle, and highest states even among them:
+
+> Brahma, the creators of the universe, Dharma, Mahat, and the Unmanifest -  
+> the wise call this the highest sattvika destination.  
+> This entire samsara, arising from the whole range of karma,  
+> is threefold, subdivided threefold again, and belongs to all embodied beings.
+
+This removes the doubt: if the *Maitrayaniya* and similar texts call the four-faced Brahma the presiding deity of rajas, how can he here be called "abiding in sattva"? The answer is that the descriptions concern different causal relations and states.
+
+*Paramesthin* means "one who abides in the highest place," namely the excellent lotus arising from Bhagavan's navel. The affix is the traditional *-in* form in the derivation of the word. In "the watery worlds," *loka* means living creatures subject to birth; their being "made of water" refers to the condition at dissolution. This has already been made clear in the previously quoted *Vishnudharmottara* passages. "Hosts of beings" means embodied moving and unmoving creatures composed of the five elements. This was also explained earlier from the Bhrigu-Bharadvaja dialogue and related sources. The opening of that dialogue says:
+
+> Whatever here in the world, O lord of men, is bound to a body  
+> is pervaded by the five elements born from the Lord's intelligence.
+
+The narrative now continues:
+
+> Formerly, upon the leaves of the lotus, bright like the sun [or fire],  
+> there were two drops of water made by Narayana, distinguished by their qualities.  
+> The beginningless, endless, imperishable Bhagavan saw them.  
+> One drop became bright and beautiful, with the lustre of honey. (25)  
+> That tamasic being, Madhu by name, arose then by Narayana's command.  
+> The other drop was hard; it became Kaitabha, who was rajasic. (26)  
+> Those two, the foremost of their kind, endowed with tamas and rajas, rushed forward,  
+> powerful, holding maces, following the stalk of the lotus. (27)  
+> They saw Brahma of immeasurable splendor seated in the lotus,
+</details>
+
+</details>

@@ -466,3 +466,121 @@ title = "०९ परत्वोक्तिः"
 ## कृष्णहयशिरसोर् ऐक्यम्
 
 इत्यनेन ब्रह्मरुद्रयोर्मोक्षव्यतिरिक्तफलदानसामर्थ्यस्य दानेऽपि स्वमात्रभक्तानां मोक्षव्यतिरिक्तफलकामानां स्वेनैव तल्लाभः स्वमात्रभक्तानामितरभक्तापेक्षया श्रैष्ठ्यं तत्रापि प्रतिबुद्धानां निराशीःकर्मकारिणां स्वस्यैव प्राप्यत्वं प्रापकत्वं मोक्षस्य नित्यत्वम् । तदितरफलस्यानित्यत्वं स्वेतरदेवतानां परिमितफलदातृत्वेन प्रतिबुद्धासेव्यत्वम् इति भगवद्भक्तस्य विशेषः । स्वस्य सर्वलोकात्मत्वस्य पूर्वोक्तस्य स्थापनाय नारायणावतारत्वम्, अर्जुनस्य नरावतारत्वं चाभिधाय नारायणादिनाम्नां निर्वचनम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Narayana as the Source of Brahma and Rudra; Rudra Worship Ultimately Reaches Narayana**
+
+In a later section, while Bhagavan explains his own names to Arjuna over three chapters, he says:
+
+> Brahma is born through my grace; Rudra arises from my wrath. I am the womb and source of everything moving and unmoving. From me proceed all transformations of creation and dissolution. These two excellent gods are remembered as born respectively from grace and wrath. They adopted the paths shown to them and became agents of creation and destruction. In this they are only instruments, though they bestow boons upon beings.
+
+This accords with the *Mahopanishad* sequence: "Narayana alone existed, not Brahma nor Ishana"; from the Lord in meditation the trident-bearing person arises from the forehead, and from another emanation appears the golden cosmic egg in which the four-faced Brahma is born. Thus Narayana's supremacy, Brahma's and Rudra's birth from his grace and wrath, their performance of creation and dissolution under his command, and their delegated power to grant boons are all taught together.
+
+The passage continues:
+
+> The matted-haired, terrible Rudra... is to be known in every age as having Narayana for his Self.
+
+The word *Self* here means the inner entering ruler, according to Sruti statements such as "entering within, the Ruler of beings, the Self of all."
+
+Therefore:
+
+> When that Maheshvara, God of gods, is worshipped, O Partha, Lord Narayana is thereby worshipped.
+
+Just as an offering made to the body reaches the embodied person, worship of Rudra ultimately reaches Narayana, his indwelling Self. Even when a worshipper lacks explicit awareness that Narayana indwells Rudra, the act terminates in Narayana, just as the Gita says:
+
+> Even those devotees who worship other deities with faith worship me alone, O Kaunteya, though not according to the proper method.
+
+This establishes that the *Antaryami Brahmana* and the Sruti "entering within, the ruler of beings" have Narayana as their ultimate referent. The tradition further argues that Bhagavan's being the inner Self of the entire universe necessarily includes his being the inner Self of Rudra; hence the term Rudra itself, when used in contexts of the supreme indwelling Lord, may denote the Narayana who indwells Rudra.
+
+**Why Krishna Worships Rudra**
+
+Bhagavan says to Arjuna:
+
+> I am indeed the Self of all the worlds, O son of Pandu. Therefore I first worship my own Self in Rudra. If I did not worship Ishana, the boon-giving Shiva, no one devoted to me would worship his own Self. The world follows the standard established by me; authorities and models of conduct are to be honored, and therefore I worship him.  
+> Whoever knows him knows me; whoever follows him follows me. Rudra and Narayana are one reality expressed in two ways.
+
+This does not mean that Bhagavan is subordinate to Rudra. The question is precisely why, if Bhagavan can remain without such worship, he nevertheless performs it. The answer is that Rudra's delegated ability to grant boons was conferred by Bhagavan himself; Bhagavan therefore acts in a way that preserves the efficacy and social recognition of the office he has granted to Rudra.
+
+The "one reality in two forms" is understood through the previously established relation of qualifier and qualified, body and indwelling Self: Rudra is a body controlled by Narayana, and Narayana is the inner Self. It does not erase the distinction between the two personal subjects. One who knows Rudra as dependent upon Narayana and endowed with his office through Narayana's grace thereby knows Bhagavan's arrangement correctly.
+
+The text continues:
+
+> I abide in every individual form, O Kaunteya, as the inner agent of all actions. No boon is to be given to me by anyone, O son of Pandu. Thinking of the ancient Ishvara Rudra in this way, I worshipped him for a son, worshipping my own Self by my own Self. Vishnu does not bow to any deity whatsoever; except that, recognizing my own Self [within Rudra], I bow to Rudra.
+
+This definitively removes the misconception that Krishna worshipped Rudra in order to obtain a boon he lacked. Bhagavan says explicitly that no deity can grant him anything and that Vishnu bows to none as an independent superior. His worship is of his own indwelling Self present in Rudra and serves to preserve the delegated office established by his own resolve.
+
+The opening "I am the Self of all the worlds" and the concluding "I abide in every individual form" establish Vasudeva as the ultimate object of all action and worship.
+
+The tradition accordingly interprets passages where Rudra grants boons directly or through another as expressions of the authority previously bestowed upon him by Narayana.
+
+**Narayana Worshipped by Brahma, Rudra, and All the Gods**
+
+To make absolutely clear that Rudra-worship does not imply the inferiority of Narayana, the text immediately declares:
+
+> Brahma together with Rudra, Indra, the gods, and the great seers worship the excellent God Narayana, Hari. Of beings past, present, and future, Vishnu is the foremost of all; he is eternally to be served and worshipped. Salute Vishnu, giver of havya; salute him as giver of refuge. Salute the boon-giving Lord, O Kaunteya, the eater of havya and kavya.
+
+The enumeration expressly includes Rudra among the gods who worship Narayana, while Narayana is called the supreme among all gods. The word *Hari* recalls the earlier teaching that he encompasses and removes even Brahma, Rudra, and the others at dissolution. Therefore the preceding phrase "Rudra and Narayana are one" cannot mean equality of independent supreme selves.
+
+The two statements "they worship the excellent God Narayana" and "Vishnu is the foremost of all" establish the essential identity of Vishnu and Narayana.
+
+The text then begins to distinguish four classes of Bhagavan's devotees:
+
+> Four kinds of people are mine; they are all called devotees. Among them the Ekantins are the highest, and they have no other deity. I alone am their goal, for they act without expectation of fruit. The remaining three kinds of devotees desire particular fruits.
+
+This restates the Gita's teaching, "Four kinds of people worship me," but does so in a way that makes explicit Bhagavan's superiority over Brahma, Rudra, and the other gods.
+
+The word "devotees" excludes the idea of a truly spiritual knower who is wholly without devotion. Bare knowledge not permeated by devotion is ineffective. This is the negative counterpart of the Gita's phrase "the knower, ever united, devoted to the One."
+
+An Ekantin is one who has decisively known that Narayana alone is the supreme God and final goal. Since Brahma, Rudra, and the others are explicitly called distinct from Vasudeva in the surrounding context, "having no other deity" means having no worshipful deity other than Vasudeva-Narayana.
+
+"I alone am their goal" means that Bhagavan himself, not a finite fruit, is what they seek. By contrast, the other three types of devotees desire finite results and therefore differ from the Ekantin.
+
+The text says:
+
+> All finite fruits are subject to falling away; but the awakened person obtains liberation.
+
+The "awakened" one is the Ekantin just described. The opening of the passage already called him a devotee. Later the *Narayaniya* explains that this awakening itself depends upon Narayana's gracious glance:
+
+> The person upon whom Narayana looks becomes awakened; no one becomes awakened merely by his own independent will.
+
+The old manuscript reading "the awakened one obtains liberation" is therefore preferred.
+
+Smriti declares: "Seek knowledge from Shankara, but seek liberation from Janardana." The *Skanda* says:
+
+> He binds through the bonds of becoming and also releases from those bonds. Vishnu alone, the eternal Supreme Brahman, is the giver of final liberation.
+
+The *Harivamsha*, in the Kailasa episode, reports Rudra telling the sages:
+
+> This [Lord] is the giver of liberation to us and has been revealed as the path. Having meditated upon me through sacrificial worship, thereafter know Keshava. This one is to be worshipped continually, O Brahmanas; I am remembered as a means leading to Hari.
+
+Again, Shiva tells the devotee Ghantakarna regarding Krishna:
+
+> Vishnu alone is the giver of liberation to all; there is no doubt.
+
+The *Rama Tapaniya Upanishad* cited by later commentators tells how the bull-bannered Rudra repeated the mantra of Sri Rama for thousands of manvantaras with japa, homa, and worship. When Sri Rama became pleased and offered him a boon, Shankara asked that any creature dying in the sacred Avimukta field might obtain liberation. Sri Rama replied that even worms and insects dying there would become liberated; that he himself would remain present there in stone images for the liberation of all; that one who worshipped him there with the prescribed mantra would be freed from grave sins; and that Rudra might transmit the mantra to qualified seekers at death so that they would become liberated and attain Rama.
+
+This makes coherent the *Jabala Upanishad* statement that "Rudra teaches the liberating Brahman by which a person becomes immortal and liberated": the Brahman taught there is the Rama-taraka. Likewise the Kaivalya statement that one who studies the Shatarudriya obtains knowledge and thereby the fruit of kaivalya is understood as liberation obtained through the knowledge of Vasudeva, the Purusha who is the ultimate object of the Veda.
+
+**Other Deities Give Finite Fruits; Vishnu Alone Gives Liberation**
+
+The text continues:
+
+> Those who are awakened do not serve Brahma, Shitikantha [Rudra], or the other remembered deities, because the fruit given by them is limited. This distinction between the devotees, O Partha, has been declared to you. Know me and Nara-Narayana as one in purpose; for the removal of the earth's burden we have entered human bodies. I know the ways of adhyatma, who I am and from what source, O Bharata.
+
+The old manuscript reading "the awakened do not serve [those deities] because the fruit from them is limited" is strongly supported by the Gita:
+
+> Those whose knowledge is carried away by desires resort to other deities.  
+> The fruit obtained by people of little understanding is finite.  
+> Even those devoted to other gods worship with faith... but they do not know me in truth, and therefore they fall.
+
+A modern printed reading implying that those serving such deities obtain the same fruit is therefore rejected as contextually and doctrinally unsuitable. The entire section exists to establish Narayana's superiority and the fact that the supreme fruit belongs to his exclusive devotees, not to devotees of lower gods.
+
+The manifestation of Arjuna as Nara is secondary in the same sense that Rudra too can be called a secondary manifestation: they remain individual selves empowered and employed by Bhagavan, unlike the principal divine manifestations.
+
+By giving Brahma and Rudra delegated capacity to bestow fruits other than liberation, Bhagavan still remains the source from whom those fruits ultimately come. His own exclusive devotees, especially the awakened and desireless performers of duty, have Bhagavan himself both as goal and as giver; liberation is eternal, while all other fruits are temporary.
+</details>
+
+</details>

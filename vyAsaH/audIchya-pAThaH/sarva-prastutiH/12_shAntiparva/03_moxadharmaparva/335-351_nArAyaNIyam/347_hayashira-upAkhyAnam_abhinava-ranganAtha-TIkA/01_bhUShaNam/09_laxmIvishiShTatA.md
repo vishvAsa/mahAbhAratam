@@ -652,3 +652,546 @@ title = "०९ लक्ष्मीविशिष्टता"
 सहस्रपत्रे द्युतिमानुपविष्टस्सनातनः ॥ २२ ॥  
 ददृशेऽद्भुतसङ्काशो लोकानापोमयान् (नाप्याययन्) प्रभुः ।  
 सत्त्वस्थः परमेष्ठी स ततो भूतगणान् सृजन् ॥ २३ ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Supreme Is the Lord Qualified by Lakshmi**
+
+Because the Hayashiras incarnation belongs to the Padma Kalpa, the text first establishes that supreme status does not belong to a bare powerless principle nor to Shakti apart from the Lord, but to the Lord inseparably qualified by his Shakti:
+
+> The God, aided by Vidya, Vishvaksena, Hari, the Lord-- (18)  
+> the primordial creator of beings, immeasurable Hari, the Lord--  
+> lay down upon the waters, entering yogic sleep, (19)  
+> contemplating the wondrous creation of the universe, rich with many qualities.
+
+Here *Vidya* is Lakshmi. *Sahaya* means one who moves and acts together with her husband in creation, maintenance, dissolution, and the other divine functions; or simply a companion. Thus "possessed of Vidya as companion" expresses eternal union.
+
+Harivamsha has Rudra tell Krishna:
+
+> She who is called Vidya is Hari's [Shakti]; because you are her Lord, you are called Madhava--*dhava* meaning husband and master.
+
+For this reason the author of the *Vedanta-kaustubha* takes *Vidya* here as a name of Lakshmi. The Narayaniya itself earlier has Narada praise the Lord with names such as "abode of Lakshmi, abode of Vidya, abode of Kirti, abode of Sri," where the cluster of words plainly points toward divine feminine powers centered in Lakshmi. Padma Purana explicitly lists Lakshmi, Sri, Kamala, Vidya, Ma, Vishnupriya, and Sati as names of the Goddess. The Gita's "among women I am fame, fortune, speech..." similarly links *Kirti* with Sri.
+
+Our Acharya says in the commentary on the *Catushloki* that in the Rahasya-amnaya the word *Vidya* is used for Lakshmi as prakriti. By deliberately choosing the Vedic term *Vidya* instead of a more obvious popular name, Vyasa strengthens the unity of Shruti and Pancharatra.
+
+The Nrisimha Purva Tapaniya begins with the ancient waters and Prajapati on the lotus leaf, then teaches the Shakti of the Nrisimha Mantraraja. Prajapati says:
+
+> This is the Narasimhi Maya: she creates all this, protects all this, and withdraws all this. Therefore know this Maya as Shakti, Vidya...
+
+The Upanishad then calls her Sri, Lakshmi, Ambika, the Cow, Shashthi, Indrasena, and says, "I take refuge in that Vidya, womb of Brahman, of all forms." In the fourth section, after explaining Pranava and the fourth state as the peaceful, auspicious, non-dual Self, it gives a Savitri, a Lakshmi-Nrisimha Gayatri, and a series of thirty-two mantras. In their sequence, mantras naming Brahma, Vishnu, Maheshvara, Purusha, and Ishvara are followed by corresponding Shakti names Sarasvati, Sri, Gauri, Prakriti, and Vidya.
+
+The first four divine names can be mapped to the four Vyuhas and their subordinate cosmic functions; the Purusha of the fourth mantra is Vyuha-Vasudeva according to the Vyasa passages already cited. The Ishvara of the fifth is Para-Vasudeva Narayana, as determined by "the Lord indeed is creator of the universe." Hence the corresponding fifth Shakti-name, *Vidya*, signifies Sri, the Shakti of Para-Vasudeva.
+
+Brihan-Naradiya says that the supreme Shakti of Vishnu pervades all the Lord's cosmic activity just as Hari himself pervades the universe. Like the burning power inseparable from fire, she pervades her support. Some call her Uma, some Sri or Lakshmi, some Bharati, Girija, Durga, Bhadrakali, Candi, Maheshvari, Kaumari, Vaishnavi, Varahi, Aindri, Brahmi, Vidya, Avidya, Maya, Prakriti, or Para. These are functional and contextual names of the one supreme Vishnu-Shakti, who in manifest and unmanifest form pervades the world. The same text concludes that all, from Brahma down to a blade of grass, is of the nature of Vasudeva and nothing exists apart from him.
+
+Brahmavaivarta similarly says:
+
+> The supreme Shakti of Sri Krishna, of the nature of intelligence and Mother of the world, is that through which Krishna, though beyond the qualities and beyond prakriti, is powerful. Without this Brahma-Shakti none of us--Brahma, Vishnu, or Maheshvara--is capable of action.
+
+It calls Sri the giver of liberation, the eternal Narayani, supreme Shakti of the Supreme Self, inseparable from his Brahman-nature; by her even Ishvara is powerful, and without her he does not undertake creation. It then describes the one root prakriti as fivefold in cosmic functions.
+
+Kurma Purana has Vishnu say of Sri:
+
+> She is my supreme Shakti, consisting of the three powers and of the nature of Brahman; my beloved infinite Maya by whom this universe is sustained. All gods, beginning with Brahma and Ishana, become powerful by presiding over portions of her. She is the source of the entire world, the one three-qualified prakriti, Sri lotus-dwelling, born from me before them.
+
+And Sri herself says to Indra:
+
+> Even sages and gods headed by Shakra do not see me. I am the one Narayana-natured Maya, supreme and consisting of him. In truth no difference exists between me and Narayana; I am constituted by him, the Supreme Brahman, and he is Vishnu, Supreme Ishvara.
+
+Thus the Tapaniya's "Vidya, womb of Brahman" denotes the supreme Shakti or, in a more specific Vyuha context, the Shakti of Aniruddha. The Lakshmi Tantra applies the name Vidya to both Para-Vasudeva's and Aniruddha's Shakti. "Womb of Brahman" can therefore mean the cause associated with the emergence of the four-faced Brahma.
+
+The Moksha-dharma has already said:
+
+> Thereafter Aniruddha was born, endowed with every power and great radiance; the glorious one, entering the cosmic waters, attained yogic sleep.
+
+Vishnudharmottara similarly says:
+
+> Alone in the single ocean, lying upon Shesha, accompanied by Lakshmi, I remain while the Grandfather sleeps. In my horse-headed form I recovered the Vedas taken away by the demons.
+
+The Harivamsha's Moksha-vimshaka hymn to Vasudeva makes the same point:
+
+> You alone, accompanied by Vidya, entered Yoga. Having withdrawn the three worlds, by that truth release me.  
+> Reclining upon the waters, entering yogic sleep, you again contemplate the worlds--by that truth release me.  
+> The Vedas were stolen by the demons while Brahma looked on; they were rescued by you, O God--by that truth release me.  
+> Taking the Hayashiras form and killing Madhu and Kaitabha, you restored the Vedas to Brahma--by that truth release me.
+
+The word *Vidya* here is decisively explained later in the same Harivamsha when Ghantakarna praises the Lord who lies upon the waters with Goddess Lakshmi and who slew Madhu and Kaitabha. Thus "you alone, accompanied by Vidya" means the one Lord inseparably qualified by Sri.
+
+The phrase "having withdrawn the three worlds" should be understood broadly as the withdrawal of all created worlds, with the three worlds standing representatively for the complete cosmic order.
+
+**Lakshmi-Qualified Brahman in the Nasadiya Hymn**
+
+The Nasadiya statement:
+
+> That One breathed without air by its own power (*svadha*)
+
+is likewise understood as the one Brahman qualified by Lakshmi. Ahirbudhnya expands the hymn by saying that when being and non-being and the entire cosmic tumult are withdrawn, the supreme Vaishnavi Shakti, no longer separately manifest in function, enters the condition of Brahman just as a flame, lacking fuel, subsides into fire. Narayana is the Supreme Brahman and Narayani is that Shakti. Because of their all-pervading inseparable union, the two appear as one reality in that state.
+
+This "non-separation" concerns their divine bodies and intended function; it does not abolish the eternal distinction of Sri and the Lord. The same Ahirbudhnya text then explains the Vedic "night and day" as the cosmic night and day corresponding to the dissolution and manifestation of Sankarshana and the other Vyuhas.
+
+The Sri-Bhashya, commenting on the Nasadiya, rejects the interpretation that "it breathed" refers to the ordinary vital breath and says that the verse teaches the sole existence of the Supreme Brahman. The *Shruta-prakashika* explains that *svadhaya* indicates the Lord as qualified by Lakshmi, citing the traditional expansion that Sri herself is *Svadha*, purifier of the worlds. Thus the sentence means: the one Brahman, Sri-nivasa, alone existed.
+
+This is consistent with statements such as "may my mind rest in the Supreme Brahman, Sri-nivasa." It also explains the word *svadha* in the first Vishvakarman hymn: the supreme creator is to be understood as inseparably endowed with Sri. In that hymn's final mantra, "Vachaspati Vishvakarman," *Vac* can therefore be understood as Lakshmi. The convergence of key lines from the Nasadiya and Vishvakarman hymns makes their common theological purport undeniable.
+
+**The Harivamsha Passage and the Meaning of *Vidya-sahaya***
+
+The statement in the *Harivamsha*, "You alone, accompanied by Vidya," must be understood with reference to the Vedic sequence beginning with "in the morning..." which concerns Hayagriva. The same *Harivamsha* says, "the God accompanied by Vidya." In the verse:
+
+> You alone, accompanied by Vidya, having entered Yoga as a yogin,  
+> having again withdrawn the three worlds...
+
+*yogin* means one engaged in contemplation relating to the creation and other activities of the world, as is clear from the later statement, "He again contemplates the worlds." This corresponds to the Shruti which, after beginning, "Narayana alone indeed existed," speaks of him as engaged in meditation. The "Yoga" here is the Yoga of sleep, namely *yoga-nidra*, because the immediately following verse says:
+
+> Having reclined upon a bed of water, he entered yogic sleep.
+
+The *Harivamsha* itself says earlier:
+
+> The Vishvedevas, the Sadhyas, the Rudras and Adityas, and the two Ashvins,  
+> the lords of creatures and the seven great rishis...
+
+and then:
+
+> When that cosmic day has come to its end, they enter that imperishable great Hamsa,  
+> Hari, Narayana, lord of all, who enters the great Yoga.  
+> When a full thousand yugas has ended, the Kalpa is said to have completely ended;  
+> all that lives then remains entirely withdrawn in him.  
+> Having gathered into himself all the worlds together with gods, asuras, and serpents,  
+> Bhagavan, the teacher of the universe, remains alone, making them the contents of himself.  
+> The Supreme Lord, Hrishikesha, then prepares to lie down;  
+> and his own consort Lakshmi remains embracing his body.  
+> Then the righteous Lord, grandsire of all the worlds, sleeps,  
+> the immeasurably mighty one having entered the Yoga of sleep.  
+> At the end of a thousand years, when that period is complete, Purushottama,  
+> manifesting himself by his own power, awakens, O lord of the gods.  
+> Then the maker of the worlds again contemplates the creation of the universe,  
+> fathers, gods, asuras, and men, through the function belonging to the Supreme Lord.  
+> As he contemplates the work to be done among the gods, O conqueror in battle,  
+> that Lord of Speech brings about the manifestation of all the worlds.
+
+This passage is evidently parallel in meaning to the Hayashiras Upakhyana, and it explicitly declares that the Lord lies down qualified by Lakshmi. Since the words *Hamsa* and *Vakpati* occur in the opening and conclusion and recall the Hamsa-Gayatri, both terms denote Hayashiras, the deity taught by that Gayatri. The fact that *Hamsa* designates Hayashiras also explains another passage of the Mokshadharma. After Vasudeva has taught Narada about the Vyuha Vasudeva, he says, "I became Hayashiras," and then summarizes the ten avataras beginning with "Matsya, Kurma, and Varaha." At the close he says:
+
+> My deeds are immeasurable, for I bear the four forms.  
+> I am Hamsa, Kurma, Matsya...
+
+Thus the ten avatara forms including Hayashiras are gathered under the four manifestations beginning with Vasudeva. This will become still clearer when the expression "by that sovereign Yoga" is explained.
+
+In the *Harivamsha* passage:
+
+> As he contemplates the work to be done among the gods, O conqueror in battle,  
+> that Lord of Speech brings about the manifestation of all the worlds,
+
+the Hayashiras episode is alluded to. The "work of the gods" is stated explicitly in the first Parvan of the *Harivamsha*. It first says:
+
+> Having assumed a thousand heads, he prepared to lie down.
+
+Then:
+
+> From the navel of him who slept there arose a lotus,  
+> the primordial seat of Brahma, radiant like the sun.
+
+This expands the Shruti teaching represented by such sentences as, "In the navel of the Unborn was fixed that one thing upon which this entire universe rests."
+
+The text then describes the creation of four-faced Brahma and continues:
+
+> Brahma himself does not know him, nor do the other Brahmarishis;  
+> they do not know the Yoga of Vishnu, entered by him while enveloped in darkness.
+
+This expresses the purport of Vedic statements such as, "The gods do not know what lies beyond you," "Who indeed knows, who here can declare it?" of the Nasadiya hymn, and "Who among the wise knows the Yoga? Who has brought Speech to her station?" of the Dharma hymn: Sri is not fully knowable even by the gods.
+
+Then the gods pray:
+
+> Arise, O hundred-petalled-eyed one, O Padmanabha of great radiance;  
+> some cause of importance concerning the work of the gods has arisen.
+
+The divine work is stated in general terms. Immediately thereafter:
+
+> Drawing together all the waters and dispelling the mass of darkness,  
+> Hrishikesha arose, blazing together with supreme Sri.
+
+By this it is taught that Sri is what had been indicated generally by "what lies beyond you" and specifically by "Vachaspati Vishvakarman." After Bhagavan asks the reason for their arrival, the gods headed by Brahma reply that they have come because the earth's burden must be removed. Together with Padmanabha they then go to the summit of Meru. There, in the assembly, Earth takes refuge in him and says:
+
+> By you, O God, I am sustained; by you this world also is sustained.
+
+She then recalls an earlier act of protection:
+
+> At the beginning of the ancient age I was contracted by the Lotus-born.  
+> Two great asuras, bodies of clay, had been formed upon me.  
+> Those two arose from the ear-streams of this great Vishnu  
+> while he slept upon the great ocean, lying motionless like a wall.  
+> Urged properly by Brahma, Vayu entered them both.  
+> Covering heaven, those great asuras then grew mightily...
+
+After these words, the *Harivamsha* narrates the Madhu-Kaitabha episode:
+
+> Those two demons, who had acquired their names, roamed about, swollen with strength,  
+> wishing to fight in the one-ocean world, difficult to conquer.  
+> Terrible battle then arose between those two and him.  
+> At that time, when the universe was a single ocean and the three worlds were submerged,  
+> he seized the two demons in battle with both arms and crushed them.
+
+The Sabha-parvan likewise recounts the slaying of Madhu and Kaitabha. Differences in details are to be understood as due to differences of Kalpa.
+
+Therefore the words:
+
+> As he contemplates the work to be done among the gods, O conqueror in battle,  
+> that Lord of Speech brings about the manifestation of all the worlds,
+
+in the third Parvan of the *Harivamsha* concern precisely the work of the gods narrated in the first Parvan. *Samiti-jaya* means the one victorious in battle over Madhu and Kaitabha. By killing those two and thereby restoring security to Earth, he secures, through her, the continuing existence of all the worlds.
+
+The subsequent statements, "He is to be known as Svayambhu, that Brahma, lord of the worlds," and "he is to be known as Vayu," have the purport that Brahma and Vayu, who had earlier been mentioned in connection with the Madhu-Kaitabha episode, are both governed by Narayana. Here too the statement:
+
+> Even the gods do not know whatever of Bhagavan is to be known,
+
+expands the Shruti, "The gods do not know..." Thus the opening and closing statements, "his own consort Lakshmi remains embracing his body" and "that Lord of Speech brings about the manifestation," explain the Vedic expressions "what lies beyond you" and "Vachaspati Vishvakarman." It is therefore established that in the *Harivamsha* statement "you alone, accompanied by Vidya," the word *Vidya* means Lakshmi.
+
+**"Accompanied by Vidya" in the Narayaniya**
+
+Earlier in the Narayana narrative itself, the Pancharatrika Vasudeva says to Narada:
+
+> Some teachers, firm in the settled doctrine of Sankhya, call me the eternal Kapi,  
+> abiding in the sun and accompanied by Vidya.  
+> Assuming manifestation, I remain eternally in heaven.  
+> Then, at the end of a thousand yugas, I shall again withdraw the universe.  
+> Having placed within myself all beings, moving and unmoving,  
+> I shall remain alone together with Vidya, O best of twice-born men.  
+> Thereafter I shall again create the world here through Vidya.  
+> My fourth manifestation produced the imperishable Shesha.  
+> He is called Sankarshana; he in turn produced Pradyumna.  
+> From Pradyumna I am Aniruddha; creation proceeds from me again and again.
+
+These verses immediately follow the passage cited earlier and establish that the Shakti of Para-Vasudeva, designated by *Vidya*, is Sri. In the sentence "I shall withdraw," *Vidya* is not explicitly mentioned because Lakshmi does not contribute a distinct result to the individual dissolution as an independently functioning causal factor. But in "I shall remain alone together with Vidya," the word "alone" indicates the same Sri-qualified one taught by such Vedic and Puranic statements as "Narayana alone indeed existed" and the Varaha passage previously cited, "formerly Narayana alone was." The apparent combination of "alone" with "together with Vidya" is intentional: no second independent reality is being posited; Lakshmi is eternally inseparable from him.
+
+The *Vishnudharmottara* begins similarly:
+
+> Having bowed to Narayana, the refuge of all beings,  
+> accompanied by Lakshmi, the giver of boons, lying upon Shesha,  
+> the cause of the origination, maintenance, and dissolution of this universe...
+
+and elsewhere says:
+
+> Accompanied by Lakshmi, he always protects all the worlds.
+
+Here Lakshmi is explicitly mentioned in the context of protection. Her non-mention in some formulations concerning creation or dissolution does not imply absence, but reflects the absence of a separately stated, independently contributory result. Statements connecting Sri with creation, maintenance, and dissolution as a whole are made from the standpoint of her intrinsic fitness and inseparable participation. The doctrinal distinctions involved in explaining precisely how she contributes to creation, maintenance, and dissolution, especially the point that she is wholly intent upon grace and does not independently supply the painful result involved in birth or individual dissolution, are treated in works such as the *Sri-tattva-siddhanjana* and discussions determining Lakshmi's status as an upaya. The learned should consult those treatments. The meaning of *vidya-sahayavan* is therefore exactly the one already stated.
+
+The word *viharishye* in "I shall remain/play together with Vidya" refers to the Lord's cosmic activity. A traditional verse says:
+
+> Together with you, Rudra, and the others, all depending upon the threads of karma,  
+> O Hari, I sport with creatures as with balls used in play.
+
+In the Narayaniya passage too the statement falls between "I shall withdraw" and "I shall again create this universe through Vidya"; hence the "sport" is the divine activity involving the universe. This is also the sense of the Kathaka Shruti:
+
+> Through Shraddha the God attains godhood.
+
+Bhattara Parashara, while explaining the name *Madhava* in the *Bhagavad-guna-darpana*, treats this Shruti as revealing Lakshmi's essential mystery. He first establishes her eternal and stainless nature, her unsurpassed lordship and other qualities, her motherhood of the universe, her natural relation to Bhagavan, and her eternal inseparability. He then cites Vedic materials including the Shraddha hymn, the Medha hymn, the Uttara-Narayana, and the Kaushitaki Brahmana, concluding with "Through Shraddha the God attains godhood."
+
+The intention is that *Shraddha* here denotes Lakshmi, because Smriti identifies Medha, Shraddha, and Sarasvati with Sri, and because the same Vedic section repeatedly uses the word *Devi* in the same referential sequence and concludes with "the Goddess Ishana, mistress of the world." The indicatory mark that she is the cause of maintenance, nourishment, dissolution, and governance of all further confirms this. The interpretation also accords with the preceding Shruti context.
+
+The earlier passage reads in substance:
+
+> That by which this entire universe, whatever exists, is encompassed;  
+> let us worship with oblation the first-born God.  
+> The self-born, the supreme Brahman, the highest contemplation;  
+> he alone is son, father, and mother.  
+> The first contemplation, the Yaksha, came into being.
+
+"By which this whole universe is encompassed" teaches Vasudeva as the cause of the universe. "Let us worship with oblation the first-born God" teaches the Vyuha manifestation of Bhagavan, voluntarily born first from Para-Vasudeva, as the recipient of the self-oblation. In "the self-born, supreme Brahman, the highest *tapas*," *self-born* indicates that the Vyuha birth is voluntary and not karmically caused. *Parama* is analyzed as "that in whom the supreme Sri abides." *Tapas* comes from the root meaning "to consider/contemplate" and thus denotes the Lord's deliberation to become many while qualified by Sri. Ahirbudhnya expands precisely this:
+
+> That supreme Brahman, endowed with the six qualities and enriched by its own Shakti,  
+> adopts the resolve, "May I become many..."
+
+This, too, has the Vedic passage as its source.
+
+Accordingly, in "let us worship with oblation the first-born God," the recipient of the self-oblation is Bhagavan qualified by Sri. This agrees with the concluding words, "May we abide in his gracious understanding at the invocation." The phrase "he alone is son, father, and mother" teaches the non-separation in identity of the Para and Vyuha forms. Sri is eternally Mother of the universe - "eternal indeed is Sri, Mother of the world and inseparable from Vishnu" - and so the one qualified by Sri is taught as both father and mother. Bhattara, explaining the name *Loka-bandhu*, cites the Shruti, "Narayana is mother, father, brother, dwelling, refuge, friend, goal, and kinsman," and while explaining *Madhava* says that the name indicates his motherhood and fatherhood together with Sri.
+
+At the conclusion of the Putra-section appears, "Then was born the protector of the world." Other passages say, "The father, possessed of fatherhood through the son, in womb after womb..." In the *Sarva-vyakhyanadhikarana*, Vyasa and other authorities explain such Vedic contexts as referring to manifestation in births such as Rama and Krishna. The same interpretation is therefore appropriate here.
+
+Up to this point the manifestation of the Vyuhas has been taught. The next sentence, "The first *tapas*, the Yaksha, came into being," says that the contemplation of the universe also belongs to the Lord qualified by Sri. As before, *tapas* means knowledge or contemplative resolve. The wife of this Narayana is Vidya-form Lakshmi. The word *Yaksha* is explained as "that which Lakshmi reaches or pervades," that is, a reality from which Lakshmi is never separately established. A lexical explanation similarly derives *Yaksha* from the association or pervasion of Lakshmi. In this way the text indicates that the same Shakti of Vasudeva denoted by *Vidya* is the Shakti of Aniruddha denoted by *Eva* or the corresponding Vedic expression.
+
+The *Lakshmi Tantra* should be recalled here. It says:
+
+> That Bhagavan Vasudeva is held to be the supreme Kshetrajna;  
+> he is called Vishnu, Narayana, Vishva, and Vishvarupa.  
+> This entire universe is pervaded by his "I-ness";  
+> yet in reality nothing exists that is not pervaded by that I-ness.  
+> Beyond that is the supreme abode, meditation without support.  
+> Because its Shakti is not separate from it, that is called non-dual.  
+> I am the eternal I-ness of that Brahman.  
+> You are Narayana, the God, and I am the supreme Lakshmi, your mode.  
+> Therefore that eternal Brahman is called Lakshmi-Narayana,  
+> because neither exists without the other and each is inseparably coordinated with the other.  
+> Know the relation between me and my Lord as *tadatmya*.  
+> For the welfare of the worlds I assume the manifestations beginning with Sankarshana,  
+> successively in dissolution, creation, and maintenance...
+
+Many other statements of the *Lakshmi Tantra* similarly establish that the Shaktis of Vasudeva and Aniruddha, though spoken of under distinct functional names, are one in their underlying identity.
+
+The Shruti "Through Shraddha the God attains godhood" likewise shows Lakshmi's participation in divine cosmic activity in general. The "God" is the Vasudeva already spoken of in the preceding passage, "That by which this entire universe is encompassed; let us worship the first-born God." He attains or exercises *devatva* together with Shraddha. In this context *devatva* means the playful cosmic activities beginning with creation, in accordance with the Ahirbudhnya statement, "He himself plays by creation and the rest; such is the meaning of the word *deva*." The opening and conclusion of the Vedic sequence deal with the creation of the universe: "that by which this entire universe is encompassed" and "from whom the gods and all beings were born." Moreover, the following verses say of Lakshmi, "Shraddha is the foundation of the world, the Goddess," and teach her as the cause of maintenance, nourishment, liberation, and dissolution. The Acharyas therefore say in the commentary on the *Catushloki*:
+
+> The Shruti, "Through Shraddha the God attains godhood," supported by Smriti statements such as "Medha, Shraddha, Sarasvati" and "I am Shraddha and Medha," teaches that the supreme God possesses excellence in association with his consort.
+
+There is no fault in this statement merely because Bhagavan's excellence is self-established. Just as the sun, though intrinsically brilliant, shines in association with its radiance, Bhagavan, who is said to possess Sri as his own Sri, may be spoken of as displaying further splendour in association with his consort. Just as a handsome person shines still more with an ornament, the statement need only exclude the absence of such association; it need not be twisted into an interpretation that would deny other scripturally established relations. Grammatically, *devatva* abstracts the relation involved in the verbal root *div*, for suffixes such as *-tva* and *-tal* express the state or relation of what precedes them. That divine activity, in the sense of play, belongs to the supreme God together with his beloved.
+
+By the phrase "that divine activity" the Acharyas indicate that, among the several possible explanations previously discussed in connection with "That One breathed without air by its own power," they accept the interpretation in which *svadha* denotes Lakshmi. There they had said in substance: "Let *svadha* be a word referring to Lakshmi; then the third case may express association, as in the Mahabharata: 'Having placed within myself all moving and unmoving beings, I shall remain alone together with Vidya, O best of twice-born men.'" The explanation accepted in the *Shruta-prakashika* on the *Shreshthashcadhikarana* is thus the one consistent with "alone together with Vidya." The immediately following sentence, "Then I shall again create the world here through Vidya," also uses *Vidya* in the third case to mean "together with Lakshmi" or "with her participation." Even if the reading is *viharishye*, the "sport" is, as shown earlier, the cosmic activity itself. In manuscripts reading "I shall again sport in the world," the point is still more explicit. Therefore "Through Shraddha the God..." has precisely the meaning established above.
+
+**Shraddha as the Cause of Maintenance, Liberation, and Dissolution**
+
+The subsequent Vedic sentences may now be explained. Up to this point Lakshmi, designated by *Shraddha*, has been taught as participating generally in the Lord's cosmic activity. The next passage specifies her as a causal factor in maintenance and the other functions:
+
+> Shraddha is the foundation of the world, the Goddess...
+
+The word *Devi* means queen or sovereign consort; lexicons give *devi* in the sense of a female ruler or chief queen. This distinguishes her from Bhu and Nila. *Pratishtha* means the cause of both kinds of maintenance. Two forms of maintenance are clearly explained in the *Vishnu Purana* commentary of Vishnucitta and in the *Shruta-prakashika* on the Jijnasa-adhikarana. One is the continuation of existence produced by the indwelling Lord and culminating in the attainment of the great divine good. The other is the warding off of desired and undesired conditions through external mothers, fathers, teachers, and similar protectors. Sri is the cause of both, not separately from Bhagavan but in eternal non-separation from him.
+
+The next words say that "she, delighting in us" or "approaching us," joins the sacrifice. Here *yajna* can mean the Self, a sacrificial rite, or Narayana; a lexical verse gives these meanings. In the present context it is the performer of the cosmic sacrifice of creation and the other divine acts, already introduced by "Through Shraddha the God..." Thus Sri is the consort of that performer, just as when one says "Caitra and his companion cooked," both are connected with the act.
+
+The result is expressed through imagery of maternal affection. The desired objects are *kamas*, and these are her "calves" - the individual selves, qualified by conscious and non-conscious adjuncts, who are dear to her. The expression *kama-vatsa* thus suggests Sri's *vatsalya*, and establishes that she is wholly directed toward grace. It also echoes the resolve "He desired: May I become many," indicating Sri's participation in the resolve for plurality. The Vedic statement "Having created it, he entered it" teaches the maintenance consisting in continuing existence through indwelling presence; this is expressed by *pratishtha*. "Milking immortality" means bestowing liberation. Protection through mothers, fathers, teachers, and the like follows as an indispensable auxiliary. Thus Sri's causality with respect to both forms of maintenance is established.
+
+The next Vedic sentence applies to Lakshmi the same predicates previously applied to Bhagavan in "that by which this whole universe is encompassed; let us worship the first-born God": 
+
+> Shraddha, the Goddess, first-born of Rta, bearer of the universe...
+
+Here *Rta* means Brahman, as in "Rta, Satya, the Supreme Brahman." *First-born* means existing before the manifested universe. "Bearer of the universe" means that by her own resolve she sustains the world. There is no redundancy with the earlier statement "Shraddha is the foundation," because the earlier one taught her maintenance-causality as an intrinsic capacity, whereas this one describes the actual sustaining function. In this way the text is consistent with Shruti statements of the form, "Being one, the God, though dying not, bears the many; one God is entered into many."
+
+The unity of this Shruti with the *Lakshmi Tantra* is thereby indicated. The cause of dissolution is then taught by calling her the *pratishtha* of the world in the sense of its ultimate resting or termination. The *Shruta-prakashika* on the Jijnasa-adhikarana explains *pratishtha* as final resting, conclusion, or dissolution. The words "we sacrifice to that Shraddha with oblation" also teach Lakshmi as a recipient of the self-oblation. "May she place for us the immortal world" uses *loka* in the sense of a result to be experienced, as in "as the world constructed here by action is exhausted." *Amrita* is liberation; "may she place it" means "may she bring it about."
+
+An objection may be raised: Shruti texts such as "The one God rules over the perishable and the self" teach rulership of the universe, together with the relation of Shesha and Sheshin, specifically of the Lord. How can the same be said of Sri? The Shruti itself removes the doubt:
+
+> The Goddess is Ishana of the world...
+
+*Bhuvana* means the world as the locus of existent things. She is *Ishana*, possessed of lordship and the relation of sovereign to dependent, together with governance. Other scriptures similarly say, "the wife of Vishnu is Ishana of this world," and "Ishvari of all beings."
+
+The *Lakshmi Tantra* states:
+
+> I am the sovereign of beings, always together with my beloved Lord.  
+> I am the giver of boons, the sovereign of worlds, worshipped always by all;  
+> giver of increase, ever active, and destroyer of sins.  
+> Thus indeed the Veda teaches my name as Ishvari.  
+> Without limiting adjunct I am independent, mistress, an ocean of compassion.  
+> Presiding over the gunas, I am a cause of creation, maintenance, and dissolution;  
+> though beyond the gunas, by my own will I preside over them.  
+> My sovereignty is not imposed by another; my own will is its cause.  
+> Even great ones become confused here; therefore hear the truth from me.  
+> These two Shaktis, conscious and non-conscious in nature, though distinguished,  
+> exist through my free will in my eternal nature.
+
+Accordingly, the Vedic designation of Sri as *Ishana* is not figurative praise severed from doctrine. It expresses the sovereignty that is hers eternally and inseparably in union with Narayana.
+
+**Further Establishment from the *Ahirbudhnya*, *Vishvaksena*, and Other Samhitas**
+
+The foregoing statements clarify the purport of this Shruti. It is with precisely this purport that Bhattarya has said such things as, "Her sovereignty is without limiting adjunct." Sri is the chief queen, possessing a greatness superior to Bhu and Nila, who are the consorts associated respectively with enjoyment and service. The following passages determine the intended meaning of this Shruti:
+
+> By her own independence and by her essential nature, this wondrous consort of Vishnu, from whom the universe is to arise, brings about the opening of his awareness [toward creation].  
+> - *Ahirbudhnya Samhita* 3.26
+
+> Through conjunction with Bhagavan's will, I indeed am Bhagavan's [Shakti].  
+> - *Lakshmi Tantra* 4.48
+
+> Without limiting adjunct I am independent, mistress, an ocean of compassion.  
+> - *Lakshmi Tantra* 50.218
+
+And the *Vishvaksena Samhita* says:
+
+> Now hear the nature of Lakshmi; I shall explain it to you with attention.  
+> Her pervasion is considered common [with the Lord] both in qualities and in essential nature.  
+> Just as the universe is pervaded by me, naturally and by my essential nature,  
+> so too is all this pervaded by her; she is its controller and sovereign.  
+> She is pervaded by me, and I, the Lord, am pervaded by her.  
+> O Lord of hosts, now hear the distinction between me and her.  
+> She is dependent upon me, yet she is the sovereign of all and my most beloved.  
+> I, proclaimed in the Veda, am the Lord both of her and of the universe.  
+> The twofold manifestation, conscious and non-conscious, is dependent upon both her and me.  
+> Thus is this established in the Upanishads and also in my own Shastras, O giver of honor.  
+> Bhu and Nila, however, are regarded as dependent upon me.  
+> And all individual selves are said to be pervaded by knowledge;  
+> they do not possess such all-pervasion by essential nature, O knower of Vedanta.
+
+Likewise it is said, "You two are the all-pervading Lords of the universe and the supreme cause of the world." These and similar statements of the *Ahirbudhnya Samhita*, *Lakshmi Tantra*, *Vishvaksena Samhita*, *Bhagavata*, and other works are relevant. Their meanings have been considered elsewhere. Here, by calling Lakshmi the chief consort, the text teaches that the wife, together with the husband, has eligibility for the cosmic sacrifice consisting of creation and the other acts, and that she too is a performer of that sacrifice.
+
+In the Purva-Mimamsa, the two sutras, "But as to class, Badarayana [holds otherwise], because there is no distinction; therefore it should be understood of the female also, since the meaning of the class is not restricted" (6.1.3.8), and "But in the case of the two possessing [the qualification], because of the injunction, there should be unity of action" (6.1.4.17), make it clear that the wife too is qualified for the sacrifice and that husband and wife together constitute a single sacrificial agency. Some interpreters, because Jaimini uses the expression "unity of action," have said that the wife is merely one who gives assent. Khandadeva, a follower of Bhattakumarila, rejects that view in the *Bhattadipika*:
+
+> Some hold that, although the husband alone is naturally the agent in the act of relinquishment, the wife too is so through her assent. This is to be disregarded. No connection of the result with mere assent is heard; there is no authority for agency mediated merely by assent; and such a view would destroy the eligibility established in the preceding adhikarana. Nor is it correct to say that one agent denoted by a verbal ending cannot coexist with another under a common eligibility, for from the singular expression itself one may understand a distributively unified agency. Otherwise, because of the plurality of agents, dual or other grammatical forms would have to occur.
+
+According to the siddhanta sutra of the preceding adhikarana, "But as to class, Badarayana [holds otherwise]," the siddhanta sutra of the following adhikarana, "there should be unity of action," must be understood as unity in the class of action, that is, action of one and the same kind. This cannot be concealed from those who understand the discipline. Hence the *Shastradipika* commentary of Somanatha appropriately teaches that husband and wife perform an act of relinquishment of the same kind. Where, in some particular matter, literal joint agency would lead to contradiction, agency may of necessity be understood through prompting, assent, or another such relation on the strength of another authority. Discerning persons can determine the details. But when this is so, the opinion of certain one-sided Mimamsakas that, even in the doctrine of Badarayana - another name of Veda-Vyasa - the wife's agency in every sacrifice is only through prompting or assent, is not acceptable.
+
+The Shruti in the second chapter of the *Shvetashvatara*, which summarizes the whole teaching, says:
+
+> Great is the praise of the divine Savitr; I yoke you both, who are Brahman, with reverential salutations.
+
+Here "you both" and "Brahman" stand in apposition. This establishes that in the first chapter of the *Shvetashvatara*, in the statement "the one God rules over the perishable and the self," what is intended is the Lord together with Lakshmi; mere maleness is not intended. The purport of "I yoke you both, who are Brahman, with salutations" is made explicit in the *Lakshmi Tantra*, which begins:
+
+> Salutation to the eternally faultless one, the cause of all causes of the universe,  
+> to the unruffled consciousness whose nature is Lakshmi-Narayana.
+
+and continues:
+
+> Therefore that eternal Brahman is called Lakshmi-Narayana.
+
+That *mahi* is a name of Lakshmi is established by lists of Lakshmi's names such as, "Mahi, Gau, the one affectionate toward living beings," and similar passages.
+
+The *Narayaniya* says:
+
+> Know me, the eternal one abiding in the sun, as accompanied by Vidya.
+
+and:
+
+> Thereafter I shall again create the world here through Vidya.
+
+These Pancharatric statements of Vasudeva have this very Shruti as their basis. By speaking of Vidya's relation to the sun and then attributing to her a causal role in the universe, the text makes the point explicit.
+
+The *Lakshmi Tantra* likewise says:
+
+> The eternal Goddess is the inner essence of all the Shrutis.  
+> She alone creates at the proper time; she alone protects the three worlds;  
+> and at the end she withdraws the universe, abiding in the respective causal states.
+
+Passages such as these illuminate the purport of the *Nrisimha Tapaniya* statement, "This Narasimhi Maya creates," and similar Shruti passages. We refrain from further expansion for fear of excessive length.
+
+Thus the meaning of "chief consort" is exactly as stated above. With all this in mind, the *Vedartha Sangraha* calls her "the great queen of limitless greatness." By teaching the relation of husband and wife, the Shruti also shows that, just as maleness is not intended in an injunction such as "one desiring heaven should sacrifice with the Jyotishtoma," so grammatical gender need not exclude Lakshmi from passages describing the cosmic acts of creation and the rest. Accordingly Lakshmi's participation in all cosmic activity is possible. This also supplies a contextual mark confirming the interpretation already given of "Through Shraddha the God attains godhood." Thus far the meaning of the Shruti, "O sovereign of all beings, I invoke you here as Sri," has been explained.
+
+The meaning of the next words, "May we obtain the desire of the mind, the resolve, and the truth of speech," is now explained through the sequence beginning, "Truth has come, accepting this oblation." Here, on the basis of Chandogya statements such as "Sat, indeed..." and the *Moksha-dharma* passage:
+
+> O Kaunteya, I have placed within myself both sat and asat;  
+> in the lotus-seat of Brahman the seers know me as Sattva.
+
+and:
+
+> The world is both sat and tyat; whatever is seen by means of proof -  
+> the seers declared to me, "All that am I," as the truth.
+
+as well as the exposition in the *Lakshmi Tantra*, the word *satya* should be understood as denoting the pair Sri and her Lord.
+
+For this reason the conclusion also fits:
+
+> This whole universe came under the control of Mind and followed no other mind.  
+> For the God is fearsome and mightier than the mighty.  
+> May he, delighting in us, come to our sacrifice.  
+> The Lord of intentions and of thoughts, the wise God who gives birth to resolve -  
+> honoring Mind as king here, may we abide in his gracious intention.
+
+Here *sumati* denotes Lakshmi, as is known from other Shruti passages such as "for the well-minded Vishnu" and "O Vishnu, we seek your great gracious intention." Her being *sumati* means possessing an excellent resolve. The excellence of that resolve consists in being wholly intent upon grace. In matters of protection it is entirely concordant with the Lord's resolve; while in such matters as birth in hell and individual dissolution, Sri does not contribute the imposition of the painful result. The first point has already been explained. The second will be made clear by the words "For the God is fearsome and mightier than the mighty." This distinction is also suggested by the opening verses of the *Vishnudharmottara*:
+
+> Having bowed to Narayana, the refuge of all beings,  
+> accompanied by Lakshmi, the giver of boons, reclining on the serpent couch,  
+> the single cause of the origination, continuance, and destruction of this universe...
+
+and:
+
+> Accompanied by Lakshmi, he always protects all the worlds.
+
+In "Let us worship with oblation the first-born God," the Vyuha Lord was spoken of generally as the recipient of the self-oblation. Here, in order to specify the Vyuha in question and to establish Lakshmi's character as *sumati*, the text begins, "The universe came under the control of Mind." In accordance with Vedic and ordinary expressions such as "desire is resolve," "everything indeed is mind," and "resolve is a mental action," the word *mind* first denotes that which gives rise to resolve, and then, by statements such as "Pradyumna is called the Mind of all beings," it denotes Pradyumna, the presiding deity of mind. Other interpretations are not intended.
+
+By the earlier Vedic descriptions, "the ruler of the universe" and "the Goddess Ishana, chief consort of the world," Lakshmi was already shown to be the controller of all. Therefore in "the universe came under the control of Mind," the *Mind* that is Pradyumna, ruler of all, has Lakshmi herself as his Shakti; and in "may we abide in his gracious intention," the term *sumati* refers to her. The *Lakshmi Tantra* says:
+
+> That sovereignty which, dependent on nothing else, fashions the universe for Sri and her Lord -  
+> that sovereignty of mine is the supreme person Pradyumna.
+
+The *Ahirbudhnya Samhita* explains:
+
+> Because of the distinction of sovereignty and heroic power, the form is called Pradyumna.  
+> What is called his agency is independence conceived in relation to action;  
+> that is called sovereignty by those who reflect upon the reality of the divine qualities.
+
+Although only sovereignty is explicitly mentioned here, heroic power is also indicated, because it is especially important for protection. Its usefulness in protection is made clear by the *Lakshmi Tantra*:
+
+> Knowledge, sovereignty, and Shakti are the agents of creation, maintenance, and dissolution.
+
+Then, in order to establish that Pradyumna alone is wholly intent on protection, the text says that Sankarshana and Aniruddha are not to be resorted to for this purpose: "For the God is fearsome and mightier than the mighty." The construction is: because the God is *bhishma*, fearsome, and *mightier than the mighty*, therefore may he, delighting in us, come to our sacrifice. *Sahas* means strength; "one possessing strength" refers to Sankarshana. *Sahasvan* means one possessing force or fiery power; the comparative denotes Aniruddha as exceedingly powerful. The text says elsewhere:
+
+> Strength, heroic power, and fiery energy - these are the three qualities.
+
+Thus Sankarshana and Aniruddha are characterized respectively by strength and fiery energy. They are *bhishma*, fearsome, because their resolves are connected respectively with individual dissolution and with the imposition of the results of hellish birth. By this the text establishes, in contrast, that Pradyumna, whose function is protection, is like Lakshmi in being wholly intent upon grace.
+
+In "May he, delighting in us, come near the sacrifice," the division of the words is *sa nah jushana upa yajnam agat*. In the syntactic context, *sa* means Pradyumna qualified by his consort. The *yajna* is the sacrifice of the self, as is shown by the later expression "at his invocation." Then, by "the Lord of intentions," the text explains the word *mind* in the earlier sentence and at the same time determines the meaning of the final word *sumati*. "Of intentions" stands for mental functions in general. This indicates that the deity presiding over Shraddha, which is counted in the Vedic sequence beginning "desire, resolve...," is the very Lakshmi denoted earlier by the word *Shraddha*. "The one who gives birth to resolve" means one possessed of a powerful resolve, or one whose power has resolve as its source; *vipashcit* means omniscient. "Mind as king" teaches that the word *mind* in "under the control of Mind" is not an insentient principle but Pradyumna, its presiding Lord. By qualifying the resolve of the Lord with Lakshmi's resolve, the completeness of his resolve is established. The *Ahirbudhnya* statement, "surrounded by his own Shakti, he adopts the resolve, 'May I become many,'" expresses this same Vedic sense through the phrase "surrounded by his own Shakti."
+
+Accordingly, "at his invocation" means: in the sacrifice connected with this Mind-king, Pradyumna, may we abide as dependents upon Lakshmi, who is *sumati*, possessed of a resolve concordant and equal with the Lord's resolve. Thereafter comes the mantra beginning "The ancient, extended, purifying footstep," which concerns Sudarshana. Its reference to Sudarshana has been established in works such as the *Sancharitra-raksha*. The elaboration of the purport of this Shruti is found in the *Ahirbudhnya Samhita* and related works; this is the doctrinal secret.
+
+Thus the following statements are confirmed:
+
+> Together with Lakshmi, Hrishikesha, accompanied by the Goddess whose very form is compassion,  
+> is sung in every Siddhanta and in the Vedanta as the protector.
+
+and:
+
+> Accompanied by Lakshmi, he always protects all the worlds.
+
+These statements of the *Lakshmi Tantra* and *Vishnudharmottara* are thereby firmly established. It follows that the interpretation previously given of "Through Shraddha the God attains godhood" is indeed the intended purport of the Shruti. By extracting Bhattarya's intention in this way, the companion statement "the God accompanied by Vidya" - which elaborates that Shruti - also receives exactly the meaning already stated.
+
+**Vishvaksena, Janardana, and the Distribution of Divine Functions**
+
+In some manuscripts the reading is "Vishvaksena, Janardana." Bhattarya explains both names in the *Bhagavad-guna-darpana*. The stabilizing form, Aniruddha, is *Vishvaksena*: according to Yaska, *sena* is that which exists together with a master (*sa-ishvara*); hence he whose protective forces extend everywhere is Vishvaksena. He is *Janardana* because, through the power embodied in Sri, he independently drives away those persons who stand opposed to protection. Compare, "Because he destroys hostile men, he is Janardana" (*Mahabharata*, Udyoga 71.61). This independence is the arrangement of the quality called *tejas*. The qualities are only functionally distributed in manifestation; Bhagavan himself is nowhere deprived of any quality. The source text says:
+
+> By knowledge, sovereignty, and Shakti - all the qualities of Bhagavan are full and undiminished.
+
+and:
+
+> This Self is fourfold: omniscient, all-seeing, Lord of all, possessed of every power, endowed with all prosperity, free from obstruction, complete and deficient in nothing, masterful, self-dependent, beginningless and endless, free from sleep, fear, anger, lassitude, desire, darkness, karma, disease, and fault; without evil and without blemish. Those who know Bhagavan Vasudeva thus know him. Those who do not know him in this way do not know him. Bhagavan Vasudeva is infinite and immeasurable; because of his infinitude he is not circumscribed. Thus is the teaching.
+
+Although the Shastra's division whereby Pradyumna performs creation and Aniruddha protection is accepted by the great acharyas, the *Lakshmi Tantra* also says, "Aniruddha creates here, and Pradyumna protects what he has created." Vyasa has taught that same arrangement. There is no contradiction, because the difference is due to different kalpas. A variant reading, "Vishvaksena, Hari's foremost one," is also found.
+
+In some manuscripts, according to the reading of the verse beginning "the first maker of beings, immeasurable...," the text reads "Vishvaksena, Janardana." In "the first maker of beings," *bhuta* denotes the entire aggregate of principles beginning with the causal egg. The basis for this was explained earlier. It agrees with the statement occurring before "that egg became golden," namely, "possessed of the force of the great elements and the rest."
+
+Many passages in the *Mahabharata* closely resemble statements of Manu. *Aprameya* means incapable of limitation by time, space, or substance. The Shruti investigating the cause of the universe therefore says, "Brahman is truth, knowledge, infinite." He is *Hari* because, according to the traditional derivation:
+
+> Because he forcibly takes away Brahma, Indra, Rudra, Yama, and Varuna,  
+> he is called Hari.
+
+Thus he is the agent of dissolution extending from Brahma down to the lowest stalk. The Shruti itself says, "Then there was Vishnu, Hari alone, partless." This Shruti is cited in the *Vedartha Sangraha* and in the *Tatparya-dipika*.
+
+The construction of the next words is: "The Lord, while lying upon the waters, entered yogic sleep, contemplating creation." The nature of that sleep is explained in the first parvan of the *Harivamsha*:
+
+> There neither wind nor moon nor sun had access;  
+> that region was filled by the radiance of the body of Padmanabha.  
+> Sleep, dark-eyed, the destroyer of the worlds, approached the great one, himself of the form of Time.  
+> Neither Brahma himself nor the imperishable Brahmarshis know  
+> that yogic sleep of Vishnu into which he entered, enveloped in darkness.  
+> Among the gods no one except Narayana can sustain her.  
+> She is the companion of the Lord of all, Maya born of Vishnu's own body.  
+> That lotus-eyed one was seen upon Narayana's face...
+
+And later:
+
+> Drawing his power together into himself and tearing apart the covering of darkness,  
+> Hrishikesha arose, blazing with the supreme Sri.
+
+The same teaching appears in the *Lakshmi Tantra*:
+
+> Presiding over the three gunas, I am called three-guna.  
+> When, for the sake of creation, I proceed through the disequilibrium of the gunas,  
+> I assume another form consisting of tamas alone.  
+> From me arose that supreme tamasic woman, who spoke to me:  
+> "Mother, give me names and functions; again and again I bow to you."  
+> I said to that beautiful, supreme tamasic woman:  
+> "I give you these names, and these are your functions:  
+> Mahakali, Mahamaya, Mahamari, Hunger, Action,  
+> Sleep, Thirst, Ekavira, and the irresistible Night of Time."
+
+And again:
+
+> That manifestation of Vishnu which is called "the Ocean-Reclining One"  
+> has Para and Apara abiding in it, having assumed four forms.  
+> They are distinguished as Lakshmi, Nidra, Priti, and Vidya.  
+> The Yogic Sleep of Hari, that Goddess difficult to overcome,  
+> know to be my Mahakali-body, myself, the eternal Goddess.  
+> At the destruction of Madhu and Kaitabha the two were deluded by her,  
+> and then slain by Vishnu, the God of gods, who grants boons.  
+> The hymn beginning with "Vishveshvari" was then seen by Brahma  
+> for the praise of that Yogic Sleep, my divine form, O king of gods.
+
+The *Vishnu Purana* commentary of Vishnucitta also explains the words:
+
+> Having entered the divine yogic sleep made of his own Maya,  
+> Madhusudana contemplated himself as Vasudeva.
+
+Vishnucitta explains *atmamayamayi* as "the deity presiding over primordial Prakriti, which is his own Maya," and *yoganidra* as "sleep whose nature is Yoga," adding that the phrase "he contemplated himself" explains this.
+
+The previously cited *Moksha-dharma* verse,
+
+> The glorious Lord, lying upon the waters in space, entered Yogic Sleep,
+
+is therefore a karmadharaya compound: "the sleep which is Yoga." The relation expressed by *Yoga* is one of inseparable conjunction with Lakshmi.
+
+The word "world" in the source means the worlds contained within the cosmic egg after their awakening. Their creation is "wondrous," a cause of amazement, and "productive of many qualities," that is, a manifestation in which the three gunas - sattva, rajas, and tamas - arise in many forms.
+</details>
+
+</details>

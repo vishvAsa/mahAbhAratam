@@ -30,3 +30,21 @@ title = "०१ आ-महाभारतम्"
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Introductory Argument**
+
+Those of the Kanva and Madhyandina schools first spoke only of what appeared in the immediate sacrificial Arthavada; people who cling only to that level and do not understand the higher intended meaning are empty of knowledge of the Hayashiras-tattva taught in the Aranyaka and other texts. Dispelling their delusion, Vyasa reveals the one supreme reality.
+
+> Having obtained the essence of Vedanta from his guru Sri Krishna Brahmatantra, conqueror of Kali; having placed the burden of his self at the delightful feet of Varada and Lakshmana Deshika; having attained the fourth ashrama through Vagisha and become foremost in the service of the sandals of Hayamukha - the ascetic named Navya-Rangendra reveals the purport of his Upakhyana. (12)
+
+> Sri Hayasya, the supremely compassionate ocean, who in the body of my supreme guru Sri Krishna Brahmatantra taught me his two mantras and made me repeat them, and who, though I was disinclined, drew me through devotion into the sovereign realm of his service - that Inner Self now causes me to compose the explanation of his own Upakhyana. (13)
+
+The Husband of Sri, Bhagavan, supremely compassionate, set in motion through the succession beginning with the four-faced Brahma the scripture called the Veda so that all persons might discern what is to be abandoned and what is to be adopted, together with the means of attaining desired good and avoiding undesired evil both here and hereafter. When, in the Dvapara age, that knowledge had become fragmented, he wished to show grace to people whose understanding had declined. Therefore, through the boon received from Pulastya and Vasishtha - "You shall correctly know the supreme reality of the deities" and "Everything Pulastya has told you shall come to pass" - Parashara became a knower of the supreme deity, entirely devoted to the Pancharatra and skilled in revealing the hidden purport of Sruti. From him, through Satyavati, Bhagavan descended as Krishna-Dvaipayana, divided the entire Veda, and composed the great *Mahabharata*, the jewel among histories, as its amplification.
+
+The expression "entirely devoted to the Pancharatra" is appropriate because, as is clear to scholars who carefully study the *Vishnu Purana*, that Purana itself functions as an exposition of Vasudeva's twelve-syllabled mantra.
+</details>
+
+</details>

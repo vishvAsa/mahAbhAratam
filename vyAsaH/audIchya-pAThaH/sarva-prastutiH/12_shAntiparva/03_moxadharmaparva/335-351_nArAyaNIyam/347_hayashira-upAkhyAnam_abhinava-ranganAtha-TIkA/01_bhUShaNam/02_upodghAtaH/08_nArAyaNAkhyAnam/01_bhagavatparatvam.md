@@ -77,3 +77,74 @@ title = "०१ भगवत्परत्वम्"
 एतदभ्यधिकं तेषां यत्ते तं प्रविशन्त्युत ॥
 
 इत्युक्तौ तत्तत्फलार्थिभिस्सर्वैरप्याश्रमिभिः स्वस्वाभीप्सितमूर्तिमधितिष्ठतः वासुदेवस्यैव पूजनीयत्वं, तत्तत्फलप्रदातृत्वम्, अनन्यमनस्कैरेकान्तिभिस्तस्यैव प्राप्यत्वं च प्रतिपादितम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Obligation to Worship Vishnu**
+
+The text continues: "He is to be worshipped and served, ever united with his devotees."
+
+The fault incurred by failing to worship him was already stated in the *Sabha Parva*. Hemadri too, in the *Chaturvarga-cintamani*, in the *Parishesha-khanda*, establishes by explicit authorities that Vishnu-worship, like the Sandhya, is obligatory and that omission entails sin. Thus the *Vishnudharmottara* says:
+
+> One should worship Hari once, twice, or three times a day. A person who eats without first worshipping him goes to hells.
+
+The *Naradiya* says:
+
+> Morning, midday, and evening one should undertake Vishnu-worship. The wise remember divine worship to be as obligatory as the Sandhya.  
+> One who lacks the capacity for elaborate worship should worship Keshava fully in the morning and offer at least a handful of flowers at midday and evening.  
+> At midday, whether elaborately or briefly, one should worship Hari and then eat; otherwise one goes to hell.  
+> On all special occasions, and especially at the proper time, one should carefully procure the materials and worship the God of gods.
+
+In these passages *Hari* is understood in accordance with other texts as the one who includes within himself the functions associated with Brahma and Rudra; and *Keshava*, by the traditional etymology in which *ka* denotes Brahma and *isha* denotes Rudra, means their Lord and source.
+
+A Purana similarly says:
+
+> For one who neglects the worship of Vishnu, gifts, sacrifices, recitation, and austerity become fruitless. He who does not worship Vishnu, the protector like a mother and the cause of creation and dissolution, goes to an imperishable hell.
+
+Another authority says:
+
+> Having adopted the Sattvata method taught by Sankarshana, one should worship according to it.
+
+The *Kurma Purana* says:
+
+> One should not remain even for a single day without worshipping Keshava. One who eats without doing so goes to hell and is born even among pigs.  
+> Food eaten without first worshipping Govinda, by those devoid of dharma, is equal to dog's excrement, and the water equal to liquor.
+
+The *Skanda* says:
+
+> O King, in a house where worship of Keshava is absent, the food is not to be eaten; it is remembered as equal to inedible food.
+
+And the *Mahabharata* says:
+
+> Whether a brahmacarin, householder, forest-dweller, or mendicant, one who abandons the worship of Keshava does not attain the supreme goal.
+
+Thus many passages clearly teach a fault in failing to worship Vishnu. By contrast, universally accepted non-sectarian scriptural statements imposing a comparable penalty for failure to worship any other particular deity are not found. Hence the elders say that worship of other deities is optional, undertaken for particular aims.
+
+Accordingly:
+
+> No Vedic action is devoid of the worship of Vishnu; therefore one should eternally worship Hari, who is without beginning, middle, or end.
+
+In such passages, the praise of particular materials and subsidiary mantras supports the obligatory worship of Vishnu, who is the source and ground of Brahma, Rudra, and the others. It does not independently establish an equal obligatory status for every separate deity. A Smriti attributed to Vyasa, based upon the seer's vision, likewise lays down a daily Vishnu-rite beginning with the formula traditionally cited by Shaunaka; and a Maitrayaniya Sruti to be discussed later supports the same conclusion.
+
+**Meaning of the Word *Sattvata* and Completeness of Pancharatra Worship**
+
+In the *Shanti Parva* and the *Narayaniya*, the word *Sattvata* is used of Bhagavan, of the scripture that teaches him, of the dharma taught in that scripture, and of the persons who practice it. It is etymologically derived from *sattvavat*: one who possesses true and excellent being or qualities. Bhagavan is the supreme possessor of sattva. Therefore, as Yamuna Muni explains in the *Agama-pramanya*, the terms *Sattvata* and *Bhagavata* are essentially equivalent.
+
+The word *Bhagavan* denotes the possessor of knowledge and the other divine qualities. The term *sattvavat* emphasizes that these qualities are real in the highest sense. Thus it also establishes that the Lord's qualities are not imagined constructs born of ignorance.
+
+When commentators explain "he taught the Sattvata Tantra" as "the Bhagavata, Vaishnava Pancharatra Agama," they too understand *Sattvata* to refer to Vishnu as the possessor of true sattva.
+
+Even when the word occurs in connection with other entities through different relations, its primary referent remains one and consistent - this is Yamuna Muni's intention. In the phrase "the Sattvata method," *vidhi* denotes the procedural rule. The Pancharatra functions like a Kalpa-sutra, giving the practical procedure for rites such as the Veda-enjoined branding with the discus and the worship of Bhagavan. This is explicitly stated in authorities that declare the Tantra, rooted in Sruti, to be valid like a Kalpa-sutra.
+
+Thus the complete and full instruction regarding worship is given in the Pancharatra, and therefore that procedure is to be adopted in its entirety.
+
+A statement of Katyayana says:
+
+> When a rite is prescribed in one's own Vedic branch or domestic tradition, carrying it out according to that branch suffices for the entire Vedic purpose.
+
+But, as Khanda-deva explains in the discussion of rites drawn from another branch, this statement merely provides an alternate procedure when all subsidiary details cannot be assembled; it does not contradict the full Pancharatra procedure. Ashvalayana too states the same principle in his own manner.
+</details>
+
+</details>

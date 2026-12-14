@@ -78,3 +78,43 @@ title = "०२ सभापर्व"
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+In the *Sabha Parva*, chapter 43, the *Mahabharata* teaches Narayana's supremacy over all:
+
+> That Bhagavan, the great one, who abides beyond the manifest and unmanifest marks, was in ancient times the god Narayana, the Self-born grandsire. He is the thousand-headed Purusha, Dhruva, infinite, eternal; thousand-faced, thousand-eyed, thousand-footed, all-pervading.
+
+Then, interpreting the Purusha hymn recited in all the Vedas, it says:
+
+> When Brahma and the others have dissolved, when the moving and unmoving world has perished, when the great principle has dissolved into Prakriti at the universal dissolution, one alone remains - the Self of all, Lord Narayana. All the gods, O Bharata, are limbs of Narayana. All the other gods are limbs of that Great Self and abide in Hari like clusters of gems on a thread. At the end of the universal dissolution, seeing everything enveloped in darkness, he, having become Brahman, himself created Brahma from himself. That imperishable one, overseer of all beings and source of abundant creation, created Sanatkumara, Rudra, the seven ascetic seers, all creatures, the worlds, and their peoples.
+
+By this, the meaning of the *Mahopanishad* statement "Narayana alone existed, not Brahma nor Ishana" and of the Taittiriya statement "He is the Self; the other deities are his limbs" is determined. The next chapter further describes Bhagavan's manifestations as Nara, Narayana, and Hari. The footnote recalls: "Hari became Nara and Narayana, O Yudhishthira; Brahma, Rudra, and Surya arise from him for particular functions."
+
+**[Editorial reconstruction: several lines in the transcript at this point are severely damaged. The following translation preserves only the recoverable sense and marks the reconstruction.]**
+
+The text next treats Brahma and the other deities as secondary manifestations, the non-womb-born nature of Krishna's appearance, the fault of failing to worship him, the manifestations connected with Madhu and Kaitabha, the lotus-born Brahma, and in brief the Varaha, Narasimha, Rama, and other descents. Concerning Krishna's manifestation for the removal of the earth's burden it says:
+
+> Having commanded [the gods], the Omniscient Lord was born in the clan of Yadu. Hari, by his own Self and through his own will, made himself manifold.
+
+And:
+
+> Krishna assumed the state of an embryo, yet was not born from a womb in the ordinary way. By his own splendor Krishna brings all beings to their goal.
+
+It further says:
+
+> Those people who do not worship Krishna, lotus-eyed, should be known as dead while living; they are never fit for conversation.
+
+By describing the manifestations of Nara and others separately from those of Brahma and the other gods, the text intends the distinction between primary and secondary manifestations taught in the Pancharatra Samhitas. The same is found elsewhere. Hence the description of Brahma, Rudra, and others as created both before and later is coherent. This point will become clearer when the divine name *Vararoha* is explained as a reflection of Bhagavan's qualities.
+
+The same principle occurs in the *Harivamsha* and elsewhere; differences are due to differences of cosmic cycle. Thus there is no contradiction in this Upakhyana's statement that Madhu and Kaitabha arose from two drops of water.
+
+"By himself" means "by his own resolve." "Manifold" means "in four forms." *Hari* here means the aggregate that includes Brahma, Rudra, and the others.
+
+The worship intended in the verse is specifically the worship of the fourfold Vasudeva. This will become completely clear later.
+
+The text thereby establishes Krishna's non-womb-born incarnation and the fault of not worshipping Krishna. In the *Aranya Parva* it says:
+</details>
+
+</details>

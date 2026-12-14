@@ -192,3 +192,146 @@ title = "१७ सात्त्वतधर्मः"
 </details>
 
 पञ्चरात्रस्य तदुक्तार्थविशदीकरणरूपत्वम् अतस्सात्वतधर्मस्य साविकैः अनुष्ठेयत्वम् । मोहितैः तस्याननुष्ठानम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Vedic Root of the Sattvata Dharma and Its Appearances in Brahma's Seven Births**
+
+In the seventeenth chapter, immediately following the Hayashiras Upakhyana, the question is asked:
+
+> Ah! Bhagavan Hari accepts all the Ekantins;  
+> he himself receives upon his head the worship prescribed by rule.  
+> By what god or Rishi was this Dharma taught?  
+> And when, O Lord, was this practice of the Ekantins first brought forth?
+
+In reply it is said:
+
+> When the armies of the Kurus and Pandavas had assembled,  
+> and Arjuna's mind was despondent, the Gita was spoken by Bhagavan himself.  
+> This profound Dharma is difficult for persons of uncultivated self to understand.  
+> It is in accord with the Sama Veda and was established already in the primordial age.  
+> It is upheld by the Lord himself--Narayana, O king.
+
+By this, the ancient Dharma of the Ekantins is declared to have been taught in the Gita. Its manifestation and disappearance during Brahma's mental, visual, and verbal births are then described.
+
+> This exceedingly difficult vow is recited in the text of the Rig Veda.
+
+By this its presence in the Rig Veda is stated. In Brahma's auditory birth too it appeared and disappeared in the same way.
+
+> Thereafter the Sattvata Dharma spread through the worlds and remained established.
+
+By this, the Sattvata Dharma--identical with the Ekantin Dharma taught in the Gita--is said to have pervaded the Krita Yuga. Its manifestation and disappearance in the Treta Yuga, during Brahma's nasal (*Nasikya/Satya*) birth and his egg-born birth, are likewise related. Then:
+
+> This seventh birth of Brahma is the lotus-born one, O king.  
+> In that birth this Dharma was taught by Narayana himself. (48)
+
+> At the beginning of the age he gave it to the pure Grandfather, sustainer of the worlds.  
+> The Grandfather formerly gave this Dharma to Daksha. (49)  
+> Then Daksha gave it to his eldest grandson, O best of kings;  
+> Vivasvan, eldest among the sons of Savitr, received it from him. (50)  
+> At the beginning of the Treta Yuga Vivasvan gave it to Manu,  
+> and Manu, for the welfare of the worlds, gave it to his son Ikshvaku. (51)  
+> Taught by Ikshvaku, it spread through the worlds and remained established.
+
+Thus, exactly in the manner of the Gita's statement "I taught this Yoga to Vivasvan," the Sattvata Dharma is shown to have been transmitted through a succession and to have pervaded the Treta Yuga also.
+
+It is further said:
+
+> It was taught in the Hari-Gita in a method arranged in summary form. (53)  
+> Narada obtained it, together with its secrets and its summary,  
+> directly from Narayana, Lord of the world, O king.  
+> Thus this great Dharma is primordial and eternal, O king;  
+> difficult to comprehend and difficult to practice, it is ever maintained by the Sattvatas. (55)  
+> Hari, the Lord, is pleased by this knowledge of Dharma,  
+> by action properly performed, and by a Dharma joined with non-injury. (56)
+
+The word "non-injury" is spoken with the Krita Yuga in view. In reality, because of its agreement with the Gita's statement "among sacrifices I am the sacrifice of japa," the *japa-yajna* is especially intended here. In this very Narayaniya, after King Uparicara and others hear this account, they are described as "constantly devoted to japa," showing their steadfastness in the japa-sacrifice.
+
+In the Treta Yuga, however, the text explicitly says that animals sprinkled at sacrifices would come to be killed. Therefore it is not possible to interpret the present statement as an absolute prohibition of all animal violence in every sacrifice. Sacrifices involving other ritual acts entail many difficulties concerning the arrangement of subjects, objects, and eligibility, whereas japa is free from such complications; and through an easy inward concentration it leads quickly to samadhi. Hence the sacrifice of japa is praised above other sacrifices. The relevant explanation in the *Tatparya-candrika* should be remembered.
+
+**Worship According to One, Two, Three, or Four Vyuhas**
+
+The text continues:
+
+> Sometimes there is a division into one Vyuha, sometimes it is designated as two;  
+> it is also reckoned as three Vyuhas, and a fourfold Vyuha too is seen. (57)  
+> Hari alone is the Kshetrajna, without impurity and without parts. (58)
+
+> If the world were filled with Ekantins, O joy of the Kurus,  
+> non-injurious, knowers of the Self, and devoted to the welfare of all beings,  
+> the Krita Yuga would again be attained, free from works motivated by desire. (62-63)
+
+> Thus Bhagavan Vyasa, my revered teacher, O lord of men,  
+> who knew Dharma, taught this Dharma to Dharmaraja, O best of the twice-born,  
+> in the presence of the Rishis and while Krishna and Bhishma listened. (64-65)
+
+Thus the Dharma of worshipping the fourfold Self, Vasudeva, which is taught in summary in the Gita and at length in the Pancharatra, is to be maintained by the Sattvatas. From the Treta onward its practice gradually became less frequent.
+
+The Padma Samhita, in its Kriya-pada, explains one Vyuha as Vasudeva, two as Vasudeva and Narayana, and three as Satya, Acyuta, and Purusha. The Ahirbudhnya Samhita and other texts describe Sankarshana, Pradyumna, and Aniruddha themselves as the three Vyuhas. In the Lakshmi Tantra and elsewhere, the one supreme Vasudeva together with Vasudeva, Sankarshana, Pradyumna, and Aniruddha is clearly expounded in the standard fourfold scheme. This very diversity explains why the Gita is properly called a summary.
+
+**Only One Seen by Madhusudana at Birth Becomes Sattvika**
+
+The question is then raised:
+
+> This Dharma has been practiced in many forms by awakened men.  
+> Why do the Brahmanas--or others--who stand in various vows not practice this primordial Dharma? (67)
+
+The reply is:
+
+> Three natures, O king, are produced in embodied bondage:  
+> Sattvika, Rajasa, and Tamasa, O Bharata. (68)  
+> Among embodied persons, O joy of the Kuru race, the Sattvika person is highest;  
+> O tiger among men, he is resolved upon liberation. (69)  
+> He is ever an exclusive devotee, wholly devoted to Narayana. (71)  
+> Whatever wise ascetics seek liberation,  
+> for those whose thirst has been cut off Hari bears their acquisition and preservation. (72)  
+> The person whom Madhusudana beholds at the moment of birth  
+> is to be known as Sattvika; he is indeed one who thinks upon liberation. (73)  
+> The Dharma served by the Ekantins is equal to Sankhya and Yoga;  
+> in the liberation whose Self is Narayana they then attain the supreme goal. (74)
+
+"Various" means performed for many different fruits and addressed to many different deities other than liberation.
+
+Because the immediately preceding Hayashiras Upakhyana calls Hayashiras the destroyer of Madhu, the term Madhusudana here refers to Hayashiras himself.
+
+The comparison of the Ekantin Dharma with Sankhya and Yoga does not imply any contradiction between Pancharatra and the Veda; rather it removes the imagined conflict involving Sankhya and Yoga themselves.
+
+From Shruti statements such as "Bliss is Brahman," and from the lexicon's use of *nirvana* in the sense of liberation, it is to be understood that the liberation mentioned here is Narayana himself.
+
+The phrase "from that" may mean "from the Ekantin Dharma" or "from Narayana." On the latter interpretation, the fruit itself is represented as the means, indicating the unity of the means and the attained end.
+
+The text continues:
+
+> A man becomes awakened only when Narayana looks upon him;  
+> O king, no one becomes awakened merely through his own wish. (75)  
+> Rajasic and Tamasic, and also mixed, are the natures that arise.  
+> A man born with their nature, O lord of peoples,  
+> occupied with worldly maintenance, is not looked upon by Hari himself. (76)  
+> Brahma or Rudra instead beholds him as he is born,  
+> his mind overwhelmed by rajas or tamas. (77)
+
+It is then said:
+
+> Thus Sankhya-Yoga, the Vedic Aranyaka, and Pancharatra are taught as limbs mutually supporting one another. (81)  
+> This is the Dharma of the Ekantins, whose supreme object is Narayana. (82)  
+> This Sattvata Dharma has been told to you, O kinsman of the Yadus. (84)
+
+The reading "Brahma or Rudra" is found in the old manuscripts and in the printed edition that follows them; it is also accepted by the Acharya and is contextually necessary. The alternative conjectural reading "Brahma, the Grandfather of the worlds" is not suitable. This section is specifically explaining three kinds of eligible persons--Sattvika, Rajasa, and Tamasa. Just as the glance of Vishnu, presiding over sattva, produces Sattvika character at birth, the glances of Brahma and Rudra, presiding over rajas and tamas, must account for Rajasic and Tamasic character. A glance of Brahma alone cannot explain tamas.
+
+The Maitrayaniya Shruti states clearly that Rudra is associated with the Lord's tamasic aspect, Brahma with the rajasic aspect, and Vishnu with the sattvic aspect. The meaning of the verse concerning Sankhya, Yoga, Aranyaka, and Pancharatra is explained clearly in the Sri-Bhashya (2.2.8).
+
+**The Unity of Sankhya, Yoga, Veda, and Pancharatra**
+
+It is then said:
+
+> Thus, O best of kings, this Dharma is exceedingly difficult.  
+> Deluded people, though like you in human condition, do not worship in this way. (87)  
+> Krishna alone brings forth the worlds, deludes them,  
+> destroys them, and is their cause, O lord of peoples. (88)
+
+Therefore the Sattvika person whom Madhusudana beholds at birth, becoming awakened, is eligible for the Sattvata Dharma, another name for the Ekantin Dharma. Rajasic and Tamasic persons connected with Brahma and Rudra are not eligible for it as such. Sankhya and Yoga, which were previously taught in the Moksha-dharma as terminating in Narayana, and the Vedic Aranyakas, all have one final purport. Pancharatra makes explicit the same meaning. Therefore the Sattvata Dharma is to be practiced by Sattvika persons; deluded persons fail to practice it.
+</details>
+
+</details>

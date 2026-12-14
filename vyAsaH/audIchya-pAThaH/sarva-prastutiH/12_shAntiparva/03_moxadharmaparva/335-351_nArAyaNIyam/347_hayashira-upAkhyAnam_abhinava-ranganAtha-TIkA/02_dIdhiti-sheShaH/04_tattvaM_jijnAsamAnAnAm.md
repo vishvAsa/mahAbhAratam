@@ -198,6 +198,325 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 ज्ञानं महद्यद्धि महत्सु राजन्  
 वेदेषु साङ्ख्येषु तथैव योगे ।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+> For those who desire to know Reality, by reasons whose faces are turned on every side, the one Reality is the great Yogin, Hari Narayana, the Lord. (89)
+
+*Reality* is the thing not superimposed and not sublated. “Those who desire to know” are those who wish to know it. Vyasarya, citing this verse, explains “by reasons” as the methods taught under the principle of harmonious interpretation, and “with faces on every side” as the several avenues through which those methods operate. A closely corresponding statement occurs in the Bhagavad-shastra’s chapter of the thousand names of Hamsa:
+
+> For those who desire to know Reality through proofs facing every side, that Reality is the Supreme Hamsa, Janardana alone.
+
+Accordingly *hetu* means a cognitive ground, a pramana. “Facing every side” means present everywhere in all scriptural branches—at beginning, middle, and end—with the marks that determine purport, such as opening, conclusion, repetition, and the reasoning that supports them. Thus the term *hetu* is firmly connected to Shruti and the other pramanas.
+
+The Shrutis underlying these two statements include, after the teaching of Speech, the Rig- and Atharva-Vedic “Reality is one; the seers speak of it in many ways”; the *Suvarna Dharma* “being one, he moves in many ways”; the *Vishvakarman* hymn “he alone bears the names of the gods”; the *Subala* “within the body… unborn, one, eternal” and “the divine God Narayana alone”; the *Maha Upanishad* “Narayana alone was”; and the Narayana text “the one Narayana abiding in all beings.” The construction is therefore: the great Yogin, Lord Hari Narayana, is the one Reality.
+
+The words *Hari* and *Narayana* are both established by etymology and usage, and their very etymologies support this unity. “Great Yogin” uses *yoga* in the sense of contemplation: he is the one whose resolve to become many is celebrated in Shruti—“he desired: may I be many, may I be born,” “he saw: may I be many,” “Prajapati alone stood in the beginning; being alone he did not delight; having contemplated himself he created many offspring,” and “Narayana alone was… being alone he did not delight; after his meditation….”
+
+*Hari* means the one who takes away all things at dissolution, in accordance with “the gods follow Hari who takes [all], the Lord of the universe, the Bull of thoughts,” and the Pancaratra etymology:
+
+> Because he forcibly takes away Brahma, Indra, Agni, Yama, and Varuna, he is called Hari here.
+
+*Prabhu* means master.
+
+*Narayana* is explained within the *Narayaniya* itself:
+
+> The waters are called *nara*, for the waters are the offspring of Nara. Because in former times they were my resting place, therefore I am Narayana. (350.40)
+
+Here “waters” stand by implication for all principles. The *Anushasana* confirms:
+
+> The principles born from Nara are therefore called *narani*. Because those very things are his resting place, he is remembered as Narayana.
+
+Shruti says, “Whatever in this world is taken away or supported, within and without Narayana stands pervading all.” Shankara’s Vishnu-sahasranama commentary cites the *Brahma-vaivarta*: “Because he is the resting place of the *naras*, Narayana remains,” while the acharya cites, “because he is the resting place of the naras he is called Narayana.”
+
+In the other derivation, the Shruti “nothing whatsoever was here in the beginning, rootless and unsupported…” and “Narayana is dwelling, refuge, friend, goal, and relative” are fundamental. The acharya accordingly cites:
+
+> Because he is the resting place of them, he is called Narayana. Therefore knowers of Veda and Vedanta call Narayana their relative, mother, father, teacher, dwelling, and refuge.
+
+If *ayana* is understood as a locative derivative, the sense is “support”; if as an instrumental derivative, it signifies the governing relation taught in the *Antaryami Brahmana*. The *Vamana Purana* expressly states that the name *Narayana* has no primary power to denote anyone other than the Lord of Sri:
+
+> Names such as Narayana do not properly arise elsewhere; other names may pass to others, but Vishnu alone is proclaimed [by these].
+
+For precisely this reason the verse chooses the words *Hari* and *Narayana* rather than other general terms for an all-pervading support. Thus by the marks of scriptural purport at beginning and end, assisted by reasoning, it is determined that Hari Narayana is the one Reality: he wills to become many, is cause of dissolution, all-pervading, support of all, ruler of all, and master of all.
+
+A further point should be carefully observed. The *Chandogya Upanishad* of the Sama-Vedins says:
+
+> Being alone was this in the beginning, one without a second. Some say: Non-being alone was this in the beginning, one without a second, and from Non-being Being was born. But how, dear one, could it be so? How could Being be born from Non-being? Being alone was this in the beginning, one without a second. It saw: “May I be many, may I be born.” It created fire. Fire saw: “May I be many, may I be born,” and created water…. The waters saw, “May we be many, may we be born,” and created food…. Of these beings there are only three seeds: egg-born, live-born, and sprout-born. That deity saw: “Come, entering these three deities through this living self, I shall differentiate name and form. I shall make each of these three threefold.” Thus that deity entered those three deities through this living self, differentiated name and form, and made each one threefold.
+
+Here the “oneness” of “Being alone… one” is opposed to the later multiplicity of “May I become many.” That multiplicity is founded upon the multiplicity of names and forms of sentient and insentient reality, as is evident from the mention of fire and the other insentient entities, the classes of living beings, and finally “I shall enter through this living self and differentiate name and form.” Therefore “oneness” means the absence of differentiated names and forms, not the absence of all internal qualification whatsoever. Even where the underlying entity is one, distinct grounds of application can produce distinct names; if there are no distinct forms, there are no such multiple names, and in this sense there is oneness.
+
+The same point is contained in the introductory example:
+
+> As, dear one, by one lump of clay all things made of clay become known: the modification is merely a beginning in speech, a name; the clay as such is real.
+
+Even though the causal clay is one, the many names of the effects arise because of the many forms of the effects. The multiplicity opposed to causal unity is therefore precisely the multiplicity of names and forms.
+
+The *Maha Upanishad* of the Sama-Vedins says, “Narayana alone was; neither Brahma nor Ishana, neither heaven nor earth, neither the stars, sun, nor moon. Being alone, he did not delight; at the end of his meditation….” This determines Narayana as the meaning of *sat* and defines the initial oneness as the state in which Brahma, Ishana, and the other differentiated names and forms are absent. The relation of sentient and insentient realities to Bhagavan while name and form remain undifferentiated is thus the intended unity.
+
+Likewise the Maitrayaniya passage “Prajapati alone stood in the beginning; being one he did not delight; after contemplating himself he created many offspring” teaches the same kind of oneness. In both texts creation is deliberately represented as rooted in divine contemplation.
+
+Nor does the Chandogya phrase “clay alone is real” mean that the effect differentiated by name and form is unreal. Had absolute reality of clay alone been intended, the natural wording would have been “the clay alone is real.” The actual expression follows the promise that by knowing one lump of clay all objects made of clay become known. The point is that a pot, dish, and other clay effects existed previously as clay and remain non-different from clay in substance; Shvetaketu is to infer the effect-group as non-different from its material cause. The sentence therefore teaches the authoritative nondifference of cause and effect, not the absolute unreality of the effect. The restrictive particle excludes the effect’s independence from clay; it does not annihilate the effect.
+
+**Unity through Name-and-Form, Body-and-Indweller, and the Sankhya-Yoga Teaching**
+
+The same doctrine is intended in the *Brihadaranyaka* of the Vajasaneyins. At the beginning of the third and fourth Brahmanas it first says, “The Self alone was this in the beginning, in the form of a person; looking around, he saw nothing other than himself,” and then:
+
+> This indeed was then undifferentiated. It was differentiated by name and form: “this one has this name; this has this form.” Even now it is differentiated only by name and form. He has entered into it as far as the tips of the nails, as a razor lies hidden in its case or fire in its source. One does not see him, for when viewed partially he is incomplete.
+
+Because it says “it was differentiated by name and form,” *undifferentiated* means devoid of the division of name and form. Since the following passage says that he entered within sentient and insentient bodies possessing differentiated names and forms, it is precisely this indwelling that makes the Supreme Self the bearer of statements such as “this is such-and-such by name; this is of such-and-such form.” “One does not see him, for he is incomplete [when seen partially]” teaches that knowledge which does not apprehend him as qualified by sentient and insentient realities is incomplete. “He becomes incomplete through each single [aspect]” means that if one apprehends only the qualifying element or only the qualified substantive, the complete qualified reality is not known.
+
+The same context says, “One should worship the Self alone as dear, for in it all these become one.” This agrees with the other Shruti beginning “having entered within, the ruler of beings, the Self of all, being one, he moves in many ways” and ending “where all creatures become one.” The sentient and insentient qualifiers and the qualified Inner Self are gathered together in the one qualified reality. The statement “this Self is dearer than son, wealth, and all else, for it is innermost” then teaches that the innermost Self is the supreme object of love.
+
+At the end of the sixth Brahmana the Shruti says, “Prana indeed is immortal; name and form are truth; by these this Prana is covered.” This affirms the reality of name and form and concludes that the Supreme Self denoted by *Prana* is their possessor, in harmony with the earlier statement that “when he breathes, he is called Prana.”
+
+Therefore, when another Upanishadic passage says that the knower is “freed from name and form,” it cannot mean freedom from name and form in every sense. As in the example of rivers losing such particular designations as Ganga and Yamuna upon reaching the ocean, what is removed is the conditioned name and form of god, human, and the like. The text then speaks of attainment of the divine Purusha beyond the high. The *Prashna Upanishad* likewise, after speaking of difference of names and forms, says “it is thereafter called the ocean” and “it is thereafter called the Purusha.” Such passages cannot establish a Brahman absolutely devoid of name and form.
+
+The Aitareya statement “The Self alone was this in the beginning; nothing else whatsoever winked” must be read similarly. The verbal form translated “winked” also carries the sense of rival activity. Thus the passage denies another independent efficient cause competing with the Self that has already been established as material cause; it does not deny sentient and insentient realities pervaded by the Self. The following “he saw: let me create the worlds; he created these worlds—Ambhas, Marici, Mara, and Ap” confirms this.
+
+The dissolution passage of the *Subala Upanishad*, beginning “earth dissolves into water” and ending “there it becomes one with the supreme God,” similarly means that the state called “becoming one” is an uninterrupted conjunction in which the distinctions of name and form have disappeared.
+
+Since the Lord is established as both dissolution-cause and the one who wills “may I become many,” the relation of material cause and effect is unavoidable. Just as one may say “this pot and dish were previously one as clay,” so, in statements such as “the Self alone was this one in the beginning” and “Being alone was this one in the beginning,” “one” means absence of differentiated names and forms, while “without a second” denies another independent efficient cause. It does not teach the unreality of everything other than Brahman in the manner held by others. Material cause and effect, like clay and pot, stand in a relation of transformation.
+
+The same is made firm by the *Brihadaranyaka*: “Through seeing, hearing, reflecting upon, and knowing the Self, all this becomes known,” with the example of various kinds of smoke issuing from a fire; and by the *Mundaka*: “By knowing what, O Bhagavan, does all this become known?” followed by the examples “as a spider projects and withdraws its web, as herbs arise from the earth, and as hair and body-hair arise from a living person.”
+
+All-pervasiveness together with universal support, rule, and lordship are precisely what make intelligible the Shruti teaching that everything is his body, as in “whose body is the earth.” Thus “he saw, may I become many,” “he desired, may I become many,” “this is the inner Self of all beings, sinless, the one divine Narayana,” “what is the cause, Brahman?”, “this threefold Brahman has been fully taught,” the Brahma-sutra “because of transformation,” and the old sentence “transformation indeed occurs, as milk into curd” all determine one doctrine: Brahman whose body is subtle sentient and insentient reality is the cause; Brahman whose body is gross sentient and insentient reality is the effect. This is the doctrine established in the *Sri-bhashya*.
+
+The old sentence uses curd rather than clay because milk’s becoming curd does not depend upon the production of an entirely alien substance; the added ferment merely accelerates and specifies the process. In the same way, the Lord’s transition from being Inner Self of subtle sentient and insentient realities to being Inner Self of gross sentient and insentient realities does not require another independent cause. The objection that the clay example would then imply transformation of Brahman’s own essential nature does not arise: the transformation occurs in the qualifying reality that delimits the causal state, while the qualified Brahman remains without essential modification. There is no scriptural intention to ascribe transformation to the essential nature of Brahman.
+
+The *Subala* phrases “unborn, one, eternal,” “sinless,” “the divine God Narayana,” expressly exclude essential transformation of the substantive Brahman. For this reason the verse says “Hari Narayana, the Lord.” Vyasarya, explaining Manu’s “this was darkness” and “therefore he is called Narayana,” observes that Manu is following the *Subala Upanishad*. The Upanishad states Narayana’s immutability, world-causality, and inner-rulership and repeatedly uses the name *Narayana*. Hence those three are intended as aspects of the very meaning of the name.
+
+He then analyzes the traditional derivation: the causal waters are called *nara* because they are born from Nara; *Nara* signifies the imperishable, immutable Bhagavan; what is born from him is *nara/narani*; and he for whom those principles are an *ayana*, abode, is Narayana. Thus *Nara* indicates immutability, *nara* the causality of the world, and *ayana* his being the inner Self and resting place of the world. The essential Brahman remains untransformed.
+
+The *Subala*’s sixth section establishes unity through the relation of support and supported, itself grounded in material causality; its seventh section establishes the body-Self relation as an independent ground of unity even beyond the material cause-effect relation. The *Chandogya* similarly says, “all these creatures have Being as their root, Being as their abode, Being as their foundation,” and then “all this has That as its Self; That is the Real; That is the Self; thou art That, Shvetaketu.” Thus the body-Self relation is a basis for statements of nondifference both in conjunction with material causality and independently of it.
+
+All-pervasiveness, universal support, universal governance, and universal lordship therefore establish unity through the body-Self relation as well as through universal material causality. Here “body” means what, being inseparably established in another, is supported by it, ruled by it, or exists for its sake. Where inseparable establishment exists together with being ruled by another, that relation constitutes bodyhood. The opening “the Lord is creator of the universe” intends this same relation. Inseparability can function both as included within bodyhood and as an independent reason for unity of designation.
+
+Thus statements such as “having entered within, the ruler of beings, being one he moves in many ways,” “where the hundreds become one,” “where all the Vedas become one,” “having entered within, ruler of beings, the Self of all,” and “where all creatures become one” rest upon the body-Self relation constituted by inseparable connection. The Narayana Upanishad’s “the one Narayana abiding in all beings” and the Janaka-Yajnavalkya statement “because of his abiding in them, the good perceive them as one” explicitly make this inseparable abiding the basis of unitary language.
+
+The *Nrsimha-Uttara-Tapaniya* likewise says: “This very A, the most inward, abides in the Self, in Nrsimha Brahman; he is the innermost, the witness, the Lord, hence all-pervading; there is nothing apart, for all this is pervaded by him; all this is this Self.” Later it says, “All indeed is this Self; this is the innermost of all; all this is not without a Self; the Self alone is all this.” The Gita says, “Because you completely pervade all, you are all.”
+
+That the relation of support and supported can ground unity is explicit in the Atharvan statement, “In whom heaven, earth, and space are woven together with mind and all pranas—know that one alone as the Self”; in the *Nrsimha-Uttara-Tapaniya*, “in him indeed all this is woven; he is the Self of all, the one without a second”; in the *Subala*, “Dhatr, Vidhatr, the doer and transformer—the one divine Narayana”; and in the Mahabharata maxim, “that upon which the existence of something depends is spoken of as that itself.”
+
+The *Atharvashiras* makes even clearer that being the cause of dissolution can ground such unitary predication: “Why is he called One? Because he draws up all worlds, digs them up, sends them forth, and causes them to dwell; therefore he is called One.”
+
+The *Shvetashvatara* similarly says that the Lord bears together the perishable and imperishable, manifest and unmanifest; that Pradhana is perishable, Hara the immortal imperishable, and the one God rules both the perishable and the self; and that by knowing the enjoyer, the enjoyed, and the impeller, the whole threefold Brahman has been taught. Having thus established the sentient and insentient realities denoted by *kshara* and *akshara* as eternally dependent upon and ruled by the Supreme Self, it teaches them in the next chapter as objects whose truth is understood in relation to the knowledge that brings liberation.
+
+Therefore when the third chapter says, “I know that great Purusha; knowing him alone one passes beyond death,” the restrictive “alone” excludes realities other than Bhagavan from being independent objects of the knowledge that is the direct means of liberation. It does not abolish their reality.
+
+The *Katha* itself distinguishes the all-pervading and the pervaded realities: “He is to be apprehended simply as existing, and also through his true nature. Of these two, for one who has apprehended him as existing, his real nature becomes graciously manifest.” The all-pervading Purusha introduced earlier—“higher than the unmanifest is the Purusha, all-pervading and without mark; knowing him, the creature is liberated and reaches immortality”—must be understood together with the subordinate, pervaded reality. “He is to be apprehended as existing” teaches the Purusha as free from essential change and from karmically produced alteration of intrinsic nature, not an empty abstraction of mere existence.
+
+Vyasarya accordingly says in the *Sharira-bhava Adhikarana*: “The Shruti ‘he is to be apprehended simply as existing’ concerns freedom from the six modifications beginning with birth; it does not teach that bare existence alone is Brahman.”
+
+The *Vishnu Purana* amplifies precisely this Katha teaching:
+
+> The Supreme Self is higher than the highest and abides in the self, free from descriptions of form, color, and the like. (1.2.10)
+>
+> Free from diminution, destruction, transformation, growth, and birth, he can be spoken of simply as “he ever is.” (11)
+>
+> Because he dwells everywhere and everything dwells in him, the learned call him Vasudeva. (12)
+>
+> That is the eternal Supreme Brahman, unborn, undecaying, imperishable, ever of one nature and stainless because devoid of all that is to be rejected. (13)
+>
+> That very one is all this, possessing both manifest and unmanifest form, and abiding also as Purusha and as Time. (14)
+>
+> The supreme form of the Supreme Brahman is the Purusha, O twice-born; the manifest and unmanifest are other forms, and Time is another. (15)
+>
+> That which is beyond Pradhana, Purusha, manifest reality, and Time—the pure seers behold that as Vishnu’s supreme station. (16)
+
+The later *Vishnu Purana* says:
+
+> Where in the Lord of all there are no constructions of name, class, and the like; where he is to be known as the essence of reality, the Supreme Self beyond the individual self— (6.4.37)
+>
+> that is Supreme Brahman, the supreme abode, the Supreme Self and Lord; that is Vishnu, all this indeed, from whom the ascetic does not return. (38)
+>
+> Prakriti, which I have described as manifest and unmanifest, and Purusha—both are supported by that Supreme Self. (39)
+>
+> The Supreme Self is the support of them all, the Supreme Lord, sung in the Vedas and Vedantas by the name Vishnu. (40)
+
+And:
+
+> He transcends all beings, Prakriti, modifications, and defects beginning with the gunas; the Self of all is beyond all coverings, yet all the interval of the worlds is pervaded by him. (6.5.83)
+>
+> He consists entirely of auspicious qualities; by a mere fraction of his power he has brought about the creation of beings. By his own will he assumes the many bodies he desires and accomplishes the welfare of the entire universe. (84)
+>
+> He is the mass of splendor, strength, sovereignty, mighty force, energy, power, and the other qualities, the Supreme beyond the supreme, in whom none of the afflictions beginning with sorrow exists. (85)
+
+The conclusion, “knowledge of any other is called ignorance,” shows that this Purana passage is an amplification both of the Katha section containing “that supreme station of Vishnu” and of its teaching that the Lord is the supreme object of saving knowledge.
+
+The Vajasaneyins likewise, after saying in the fourth chapter that Brahman has two forms, mortal and immortal, and after describing the divine Purusha’s form as resembling a saffron-colored garment, say “not this, not this; there is nothing higher than this ‘not’.” The negation removes the mistaken limitation of Brahman generated by the preceding description of two forms; it does not deny that Brahman possesses all form. Rather, it establishes his forms as unlimited and then teaches that nothing superior to Brahman exists. The very use of words such as “other” and “higher” prevents the inference that everything other than Brahman is nonexistent.
+
+Likewise, in “there is no second distinct from him which he might see,” the words “other” and “distinct” actually confirm the existence of a world inseparably connected with Brahman; only an independently separate second is denied. “There is no plurality here whatsoever” similarly denies plurality of a kind opposed to the forthcoming instruction “one alone is to be seen.” The Katha’s same wording denies the kind of separate vision condemned by “whoever sees these as separate….” These are the intentions of the Brahma-sutras “because he abides [within], says Kashakrtsna,” “it denies only so much of the previously described limitation and then says more,” and “because it is seen as non-separated.”
+
+The *Mahabharata* itself then expands the concise statement “the Vedas have Narayana as their highest purport,” “Sankhya has Narayana as its highest purport,” and “for those seeking Reality…” through the Karala-Janaka/Vasishtha and Janaka/Yajnavalkya dialogues, in accord with the Shruti “the eternal among eternals… that cause is to be known through Sankhya and Yoga.”
+
+The *Moksha-dharma* says:
+
+> Transcending Prakriti, he goes to the untroubled Self, the Supreme God Narayana, the fixed station beyond Prakriti. (207.96)
+>
+> Freed from all sins and entering that faultless, quality-transcending Supreme Self, they do not return, O Bharata. (97)
+>
+> With this knowledge, O Kaunteya, the wise followers of Sankhya who seek liberation attain the supreme goal. (99)
+>
+> There is no knowledge equal to this, O Kaunteya; let there be no doubt. This is held to be the supreme Sankhya knowledge. (100)
+>
+> Imperishable, fixed, unmanifest, full, eternal Brahman, without beginning, middle, or end, changeless maker, everlasting, (101)
+>
+> immutable and eternal—thus those whose nature is tranquility speak of that from which all the changes of creation and dissolution proceed. (102)
+
+It adds that whatever great knowledge is found in the Vedas, Sankhya, Yoga, and the many Puranas is all held by immeasurable Narayana, and:
+
+> This Reality has been declared by me, O king of men: Narayana is this entire ancient universe. At the time of creation he produces it; at the time of dissolution he again consumes it. (115)
+
+Earlier it had also said that, gathering all within his own body, the Inner Self of the universe rests after depositing the seed in the waters.
+
+The phrase “transcending Prakriti” must mean passing beyond the sphere of Prakriti in the course of the path to the Supreme Self, as is clear from the irreversible attainment taught in this group of passages and from the interpretation already given by the acharyas. The individual thus reaches a transcendent region beyond the Prakriti-mandala; there is no identity of the jiva with the Supreme Self implied by that phrase.
+
+Because these passages both distinguish the jiva’s attainment of the Supreme and elsewhere say “Narayana is this universe,” while also calling the changeless eternal Brahman imperishable, Yudhishthira asks Bhishma what precisely is meant by *akshara* and *kshara*: Is the imperishable Brahman identical with the jiva or distinct? If distinct, is the jiva itself imperishable or perishable? If imperishable, is its imperishability identical in every respect with Brahman’s? If perishable, how can it attain the Imperishable? The question is introduced:
+
+> What is called the Imperishable, from which one does not return? What is called the perishable, from which one returns again?
+
+Bhishma answers by recounting the ancient dialogue of Vasishtha and Karala Janaka. Janaka asks:
+
+> Bhagavan, I desire to hear of the eternal Supreme Brahman from which the wise do not again return. (308.11)
+>
+> And what is that called the perishable, in which this universe flows away? What is called the Imperishable, spoken of as auspicious, secure, and free from affliction? (12)
+
+Vasishtha replies by teaching the twenty-four principles and says:
+
+> This complete set of twenty-four principles exists in all bodies; knowing it, Brahmanas who see Reality do not grieve. (29)
+>
+> This is present throughout the three worlds in all embodied beings; it is to be known, O best of men, among gods, humans, and Danavas. (30)
+>
+> All this, extending thus far and called the unmanifest, flows away day after day for the embodied self; therefore it is remembered as the perishable. (35)
+>
+> This has been described as the perishable Self, because this world flows away. Now I shall tell you that from which there is no return. (37)
+>
+> Vishnu is the twenty-fifth, without any [higher dependent] principle, designated Reality. Because the [perishable] principle depends upon him, the wise call him Reality. (38)
+>
+> Whatever mortal and immortal, manifest [body] has been produced, that very form he presides over. The unmanifest is the twenty-fourth; the embodied [jiva] is the twenty-fifth. (39)
+>
+> He alone, that unembodied Self, abides in all these bodies, eternally causing what is conscious to be conscious, possessing all bodies though himself without a karmic body. (40)
+
+It then describes the bound jiva as identifying itself with Prakriti, under tamas, rajas, and sattva, entering corresponding births. The jiva, not awakened to its true nature and keeping company with the unawakened, thinks “there is no other than I” and “what this [body] is, that I am,” and follows the gunas. This is bondage.
+
+The Janaka-Yajnavalkya dialogue similarly says:
+
+> The highest station belongs to the sattvika, the middle here to the rajasa, and the lowest to the tamasa, say the contemplators. (319.2)
+>
+> By pure merit one obtains the higher course; by merit and demerit, humanity; by adharma, the lower course. (4)
+>
+> The station of those free from merit and demerit is said to be great, eternal, imperishable, unmoving, and akshara. (5)
+
+In Karala Janaka’s question, because the preceding verses spoke of Narayana’s undecaying nature and non-return, Narayana is the principal *Akshara*. *Narayana* also implies that the *naras* attain him as their *ayana*. Thus the *Mundaka* opening “the higher knowledge is that by which that Imperishable is attained” has Narayana as the referent of *Akshara*.
+
+*Bhutatman* here means the bound jiva; one should recall the Maitrayaniya passage cited earlier. Calling the bound soul *kshara* teaches that, like insentient matter, it is an effect in its conditioned state. Though the jiva in itself will later be called the twenty-fifth principle, because it is connected with matter and functions as an effect it can be counted within the twenty-four in the conditioned aggregate. This also explains why Vishnu is then called the twenty-fifth.
+
+*Vishnu* conveys both the pervading and pervaded realities known from the Katha. “Without a principle” means not supported by a still higher ontological principle—independent. “Because this principle depends upon him” teaches the dependence of the perishable upon Vishnu. “Whatever mortal… that form he presides over” means that all created sentient-insentient aggregates are his body; the same is expressed by “this body” and “that form.” Thus the body-Self relation between both matter and jiva on the one hand and Vishnu on the other is explicit.
+
+“Unembodied” means free from a body produced by karma, not devoid of all form. “Possessing all bodies” distinguishes Vishnu from the ordinary embodied soul. The old manuscripts read “eternally causing the conscious to be conscious,” in agreement with “the eternal among eternals, the conscious among the conscious,” “those who behold him abiding in the self,” “the cause known through Sankhya and Yoga,” and the Maitrayaniya “the Lord abiding in the self, Bhagavan the impeller.” “Abiding in the self” accords with the Shruti that Narayana stands pervading within and without; “Lord” and “impeller” express ownership and governance. Thus the jiva is clearly shown to be the body of the Supreme Self.
+
+The passage on the bound soul—“transforming, identifying itself with Prakriti”—expresses the meaning of the Shruti “the other is bound by Maya.” In that Shruti, “by Maya” connects with “bound,” showing that the difference between the individual self and the Lord of Maya is natural, not itself an illusion. The relation of the jiva with a Prakritic body is what gives rise to identification with the body and to the false notion of independent selfhood, as also taught by the Brahma-sutra “because of conjunction with a body.”
+
+“Dwelling together” means dwelling in the same body together with Vishnu. This indicates both the jiva’s inseparability from its body and the jiva’s own inseparable dependence upon Vishnu. From this arises the delusion “there is no other” when the soul fails to perceive “the Lord abiding within the self, Bhagavan the impeller.”
+
+The explanation of sattvika, rajasa, and tamasa births in the Janaka-Yajnavalkya dialogue also confirms that “transcending Prakriti” means attaining a region beyond the Prakriti sphere. In “by pure merit,” *punya* includes the dharma that consists of knowledge of the Self, as the lexicons also allow; “by adharma, the lower course” confirms the contrast. Thus the station attainable by the knower is higher than the Prakritic realm.
+
+This agrees with “the higher knowledge by which the Imperishable is attained,” with “the knower freed from name and form reaches the divine Purusha beyond the high,” and with the teaching that merit and demerit are shaken off and the subtle body and karmic impressions disappear on the path. Liberation cannot be fully realized within the Prakriti-mandala.
+
+The body-Self relation between jiva and Supreme also explains scriptural statements of unity without abolishing their difference. Just as identifying the body with the self is error, so too absolute identification of jiva and Supreme is error. The later context makes this explicit:
+
+> “I am all these; these senses are mine.” Devoid of the senses, he thinks “I am the living one, free of guile.”
+>
+> The imperishable [jiva], lacking understanding, imagines the perishable body to be itself. (309.54)
+>
+> Through such lack of awakening and association with the unawakened, it undergoes thousands of crores of creations ending in death. (310.9)
+>
+> Thinking “this sixteenfold body, called the unmanifest, is mine,” it keeps revolving there. (8)
+>
+> The twenty-fifth self, through awakening to That alone, becomes stainless and purified through service of the Pure and Stainless One. (9)
+>
+> Though in essence pure, it becomes impure in that way, O king; through service of the unawakened, even an awakened one may fall into non-awakening. (10)
+
+Karala Janaka objects: if the relation of perishable and imperishable is eternal like that of woman and man, and if the self is always conjoined with Prakriti, how can liberation occur? He asks for that faultless, bodiless, ageless, eternal, supersensuous principle “that has no lord over it,” recalling the Shrutis “Lord of the universe, Lord of himself” and “there is no ruler over him.”
+
+Vasishtha replies that memorizing the Veda and Shastra without knowing their meaning is useless. He says:
+
+> They call the Imperishable oneness and the perishable multiplicity. When the twenty-fifth is correctly declared, the seeing of its unity [of selfhood] is vision; multiplicity [through body-identification] is non-vision. (310.47-48)
+
+Janaka asks for a precise explanation of plurality and unity, of the awakened, unawakened, and awakening self, of Vidya and Avidya, of kshara and akshara, and of their distinction and inseparability in Sankhya and Yoga.
+
+Vasishtha answers:
+
+> For yogins, the proper work of Yoga is meditation; meditation indeed is their supreme strength. Knowers of the Veda say that meditation itself is twofold. (311.7)
+>
+> One should behold That Self in the self. The inner Self abiding in the heart is to be known by knowers of the Self. (19)
+>
+> Like a smokeless seven-flamed fire, like the sun with rays, like lightning-fire in the sky, the Self is seen within the self. (20)
+>
+> Great-souled, steadfast, discerning Brahmanas established in the source of Brahman behold that immortal source of Brahman. (21)
+>
+> They call it smaller than the small and greater than the great; it stands firm there in all beings and does not perish. (22)
+
+He then turns to Sankhya enumeration, explaining creation and dissolution: at dissolution Prakriti is spoken of as one; at creation, because its transformations multiply, it is many. The Supreme presider too is spoken of as “one” in the state of Prakriti’s unity and as “many” in relation to the many names and forms of creation. The jiva, the twenty-fifth, presides over the field; when it awakens to the Self, it becomes isolated from bondage. Those who understand this attain similarity [with the Supreme]. Those who do not recognize the imperishable reality higher than the high and instead maintain a false identity fall repeatedly into the unmanifest.
+
+The phrase “I am these” reveals identification of the self with body and senses. *Akshara* in verse 54 means that the jiva’s essential nature is free from transformation; thus the referent of “I” is in reality imperishable. “This is mine,” however, expresses possessiveness toward body and instruments of enjoyment that truly belong to the Supreme Self. That possessiveness itself is the cause of samsara. The jiva is naturally stainless, but through “this is mine” becomes impure; through serving the Pure and Stainless Supreme it becomes pure and attains likeness to him. Bondage comes from service of Prakriti; liberation from service of the Supreme.
+
+When Vasishtha speaks of “oneness” and “plurality,” plurality at creation is due to the endless transformations of Prakriti and consequent body-identification; oneness at dissolution is due to absence of such transformations. When the twenty-fifth, the jiva, is correctly known apart from the twenty-four principles, the recognition that the same self remains one through its changing bodies is right vision. To see the jiva as actually many because of the plurality of its bodies is not right vision.
+
+Yoga then teaches a further and liberating vision: the Supreme Self is to be seen *within one’s own self*. This excludes both the error that the jiva is independent and the error that jiva and Supreme are absolutely identical. Although the phrase could grammatically mean the jiva is established in the Supreme Imperishable, the following citation “smaller than the small, greater than the great” and “standing in all beings” shows that the intended sense here is the Supreme Self within the jiva.
+
+The same doctrine is stated in the *Shvetashvatara* immediately after its teachings on the attributeless Supreme:
+
+> The one ruler of the many inactive [selves], who makes the one seed manifold—those wise who behold him abiding in the self have eternal happiness, not others.
+>
+> The eternal among eternals, the conscious among the conscious, the one who fulfills the desires of the many—knowing that God, the cause attainable through Sankhya and Yoga, one is released from every bond.
+
+Yajnavalkya’s Smriti accordingly says:
+
+> Through meditation-yoga one should behold the subtle Self established in the self. (3.64)
+>
+> As hot sparks issue from a blazing mass, so from the splendor of the Self arise the individual selves. (67)
+>
+> Know as mine the Aranyaka that I obtained from Aditya; and know also as taught by me the Yoga-shastra, if you desire Yoga. (110)
+>
+> When mind, intellect, memory, and senses are detached from every other object, the Self who stands in the heart like a lamp is to be meditated upon. (111)
+>
+> When Yoga is perfected, one who leaves the body becomes fit for immortality. (203)
+
+Thus the earlier “through service of the Pure and Stainless” means service in the form of Yoga. The promised “likeness” is likeness to the Supreme Self, especially in knowledge. The *Prashna Upanishad* says that in the Imperishable are established the conscious self, all gods, pranas, and beings, and that the one who knows it becomes omniscient and enters all.
+
+“Similarity” is simply equality in the relevant attribute. *Akshara-bhava* means the condition of imperishability. Since the jiva is always without essential transformation, the special “imperishable condition” of liberation means the absence, then, of contraction and expansion in its attributive consciousness. In that respect too it becomes like the Supreme.
+
+Many manuscripts read “those who see with a notion of [absolute] oneness do not have right vision”; this best suits the preceding and following context. Such people take the word *akshara* as teaching absolute identity of jiva and Supreme. The following “the imperishable beyond the high” recalls two equivalent Shrutis: “the divine Brahma-formed Purusha is higher than the Imperishable beyond,” and “the knower freed from name and form reaches the divine Purusha higher than the high.” In “higher than the imperishable,” the apposition means “higher than the liberated imperishable jiva”; similarly “higher than the high” means higher than the one freed from conditioned name and form.
+
+The relevant Shruti sequence says: “the higher knowledge is that by which the Imperishable is attained”; “as thousands of similar sparks arise from a blazing fire, so from the Imperishable diverse beings arise and into it return”; “higher than the Imperishable is the Supreme”; and later, “the knower, shaking off merit and demerit, stainless, attains supreme similarity.” These statements—attainment of the Imperishable Supreme, the production of knowledge-bearing souls similar to the imperishable, the Supreme’s being higher than the individual imperishable, the liberated soul’s similarity, and the Supreme Purusha’s being beyond conditioned name and form—cohere only on a doctrine recognizing distinction between jiva and Brahman.
+
+The *Vedanta-sara* therefore explicitly glosses “higher than the Imperishable” as a statement of difference: “or, by apposition, ‘higher than the akshara, higher than the twenty-fifth.’” In the earlier passage the jivas are described as resembling the Imperishable and as knowers; hence *akshara* there can refer to the jiva.
+
+The *Mundaka* says:
+
+> When the seer beholds the golden-colored maker, Lord, Purusha, source of Brahman, then the knower, having shaken off merit and demerit, stainless, attains supreme similarity. (3.1)
+
+Even without the word “knower” the sentence could be grammatically complete, so its inclusion indicates that the intended similarity of the liberated soul is especially similarity of knowledge. The preceding verse already presented a jiva who “sees the other, the Lord, and his greatness” and becomes free from sorrow. That Lord’s greatness has earlier been defined by “he who is omniscient and all-knowing—his greatness is manifest.” “The source of Brahman” recalls the previous “from the Imperishable the universe arises,” which is followed by “he who is omniscient and all-knowing.” Thus “the knower attains similarity” naturally means similarity in knowledge to the omniscient Supreme Self.
+
+This agrees with the Gita’s “taking refuge in this knowledge, they attain similarity to me” and “crossing beyond these gunas, he becomes fit for Brahmanhood.” The similarity with Brahman spoken of at beginning and end is knowledge-similarity.
+
+The progression of the jiva’s knowledge explains the careful wording. Though by nature capable of all-knowing awareness, the bound jiva has its knowledge obstructed by sin. With the destruction of some sin, it obtains limited knowledge through body and senses from birth. With further removal of obstructing sin and immediate knowledge of the Supreme, its knowledge expands. With completion of the liberating knowledge, merit and demerit in general are shaken off; on the path the subtle body and karmic impressions disappear; and when every obstruction is gone, omniscience is manifested. Hence the Shruti deliberately says “then the knower, having shaken off merit and demerit, stainless, attains *supreme* similarity.”
+
+The subsequent discussion of the sentient and insentient as kshara and akshara and of their unity at dissolution further fixes the meaning: the “oneness” is dissolutional nondifferentiation, not absolute identity of all reality, and the liberated jiva’s similarity to the Supreme remains intact.
+
+The dialogue continues:
+
+> They call Avidya the unmanifest, subject to creation and dissolution; the twenty-fifth, Vidya, is free from creation and dissolution. (312.2)
+>
+> Knowledge is spoken of as higher than the unmanifest; the twenty-fifth is the knower. Likewise ignorance is the unmanifest; the twenty-fifth is the cognizer. (9)
+>
+> Listen to me concerning what has been called both the imperishable and the perishable. (10)
+</details>
+
+</details>
+
 ## पूर्ववचनानुसारेण क्षराक्षरप्रश्नाशयः
 
 > यच्चापि दृष्टं विविधं पुराणे  
@@ -745,7 +1064,156 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 अव्यक्तं प्रकृतिं प्राहुः पुरुषेति च निर्गुणम् ।
 तथैव मित्रं पुरुषं वरुणं प्रकृतिं तथा ॥  
 ज्ञानं तु प्रकृतिं प्राहुर् ज्ञेयं पुरुषम् एव च ।  
-अज्ञम् अव्यक्तम् इत्य् उक्तं ज्ञस् तु निष्कल उच्यते ॥ ३२३-४० ॥  
+अज्ञम् अव्यक्तम् इत्य् उक्तं ज्ञस् तु निष्कल उच्यते ॥ ३२३-४० ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Kshara, Akshara, the Twenty-fifth, and the Twenty-sixth Principle**
+
+Vasishtha’s teaching continues:
+
+> Both of these are spoken of as perishable; and both are spoken of in relation to perishable and imperishable. When the network of gunas is withdrawn into the unmanifest Self, the twenty-fifth too dissolves there together with those gunas. (312.15)
+>
+> When the gunas dissolve into the gunas, Prakriti becomes one. When the Kshetrajna also, dear one, becomes absorbed in that field, (16)
+>
+> then Prakriti, designated by the gunas, attains the condition called imperishable; and the [jiva] attains the condition of being without gunas, O Vaideha, because it no longer operates in the gunas. (17)
+>
+> Thus the Kshetrajna too, because the field as a field of cognition has ceased, is heard to be free of Prakriti’s gunas. (18)
+>
+> When he is in the perishable state, he mutually recognizes Prakriti as endowed with gunas; but he recognizes his own Self as without gunas. (19)
+>
+> Then he becomes purified through abandonment of Prakriti, when the wise one awakens to: “I am other; this is other.” (20)
+>
+> Then he attains otherness and does not fall into mixture. With Prakriti, O king, he appears both mixed and other. (21)
+
+The awakened jiva reflects:
+
+> “This one [the Supreme] should here be my relation; with him is my welfare. Having attained similarity and a kind of unity, I am of the same condition as he. (27)
+>
+> I see likeness here; I am similar to him. He is manifestly stainless, and I too am of such a kind. (28)
+>
+> Through the delusion of ignorance I acted in ignorance. Now, having counted [the principles], I stand apart and have observed this long time. (29)
+>
+> Subjugated by this [Prakriti], I did not understand this time; how did I dwell in its high, middle, and low conditions? (30)
+>
+> Through its deception I shall no longer dwell together with it for this long time. Though by nature changeless, I have been deceived by this changing one. (32)
+>
+> This is not its offense; this offense is mine, because I became attached here and stood with my face turned away from the Supreme. (33)
+>
+> I have no business now with this [Prakriti] whose self consists in egoity. (36)
+>
+> That which, repeatedly making the Self many, again yokes me—now I have awakened to it; I am without possessiveness and without ego. (37)
+>
+> Abandoning this, whose nature is possessiveness fashioned by ego, I shall resort to the faultless One. (38)
+>
+> I shall attain similarity with him, not with this insentient one. My welfare is together with him, not unity with this [Prakriti].” (39)
+
+> Thus, through supreme awakening, the twenty-fourth [aggregate/conditioned self] becomes fully awakened. Abandoning the perishable, it attains the faultless imperishable condition. (40)
+>
+> Seeing the supreme, attributeless One, it becomes like him, O Maithila. (41)
+
+Vasishtha concludes that he has taught both Sankhya and Yoga according to the two scriptural perspectives. What is taught in true Sankhya is the same truth seen by Yoga, though competent teachers speak of them as distinct disciplines. He rejects a Sankhya that sees nothing beyond the twenty-fifth principle:
+
+> O king, some do not behold a principle beyond the twenty-fifth; but the highest principle of the Sankhyas has been properly described. (47)
+>
+> The unawakened, the awakening, and the awakened have been declared according to Reality; Yoga also speaks of the awakened in the one who is awakening. (48)
+
+The text continues:
+
+> Because he becomes aware of the unmanifest, they call the twenty-fifth great self “awakening”; yet even he does not [by that alone] know [the Highest]. (313.6)
+>
+> The twenty-sixth is stainless, awakened, immeasurable, eternal. He knows the twenty-fifth and the twenty-fourth. (7)
+>
+> The unmanifest knows only that with which it is conjoined. (8)
+>
+> The twenty-fifth knows the twenty-fourth. But when, awakening to the Self, it thinks “I am other,” (9)
+>
+> it then becomes one who possesses Prakriti only as something known and sees the unmanifest as other. It comes to know the supreme Awakened One, pure and stainless. (10)
+>
+> When it knows the twenty-sixth, O tiger among kings, it attains the condition of being awakened. It then abandons the unmanifest, which is subject to creation and dissolution. (11)
+>
+> It knows itself as free from the gunas and Prakriti as endowed with gunas and insentient. Through vision of the unmanifest it becomes one whose dharma is aloneness from Prakriti. (12)
+>
+> Meeting the truly Alone [Supreme], the liberated one attains the Self. This they call Reality, unsupported by any higher reality, ageless and immortal. (13)
+>
+> Because the other principles depend upon him he is called possessed of Reality; yet he himself is not dependent upon a further principle. The wise speak of twenty-five dependent principles. (14)
+>
+> He is not one among those dependent principles, dear one; he is independent. The wise [jiva] quickly relinquishes its own status as a dependent principle when characterized by awakening [to him]. (15)
+>
+> Grasping “I belong to the twenty-sixth” [or, according to another reading, “I am related to the twenty-sixth”], the wise, ageless and deathless [jiva] undoubtedly attains similarity through the power of the Alone. (16) [Editorial reconstruction: the transcript reads *ṣaḍviṃśo'ham iti*, which the commentary rejects as absolute identity and interprets in a relational sense consistent with the following verses.]
+>
+> Awakened by the awakened twenty-sixth, the twenty-fifth, formerly unwise, awakens. Thus plurality has been stated according to the Sankhya-Shruti. (17)
+>
+> When the twenty-fifth joined with the conscious [Supreme] fails through ignorance to discern him, there is [apparent] unity of the two. (18)
+>
+> Joined with the unawakened [Prakriti], O Maithila, the awakening jiva becomes like it; although by nature unattached, it acquires the dharmas of association. (19)
+>
+> Reaching the unattached Self, the unborn, all-pervading twenty-sixth, the all-pervading [jiva in liberated knowledge] abandons the unmanifest when it awakens from it. (20)
+
+Thus, by the twenty-sixth’s awakening instruction, the twenty-fifth becomes awakened to its distinction from the twenty-fourth. The text says that this is the Shruti-grounded meaning of awakened, awakening, and unawakened.
+
+It then gives analogies for real distinction:
+
+> As a mosquito and the udumbara tree are other from one another, so is their difference; as a fish and the water in which it moves are distinct, so is their otherness perceived. (313.23)
+>
+> In this way their plurality and unity should be understood. This is what is called liberation—the knowledge of the unmanifest as other. (24)
+>
+> This twenty-fifth which moves through bodies is said to be the one that must be released from its field of the unmanifest. (25)
+>
+> In this way alone is it released, not otherwise. Having joined the Supreme, it acquires the Supreme’s dharmas. (26)
+>
+> Joined with the pure, awakened one of purified dharmas, this wise one acquires purified dharmas. Joined with the liberated, O best of men, it acquires the dharmas of liberation. (27)
+>
+> Joined with one whose nature is separation [from Prakriti], it becomes separated; joined with the Liberator, it becomes liberated. (28)
+>
+> Joined with the stainless Self, it becomes stainless, endowed with immeasurable radiance. (29)
+>
+> Joined with the Alone, it becomes free from Prakritic admixture; joined with the Independent, it obtains freedom appropriate to itself. (30)
+
+Vasishtha closes:
+
+> This true Reality has been fully declared to you, O great king. Receive without jealousy the eternal Brahman, pure and free from affliction. (31)
+>
+> Karala, let there be no fear for you. Today you have heard the Supreme Brahman properly taught, supremely purifying, free from sorrow, without absolute beginning or middle. (32)
+>
+> Knowing this meaning of knowledge, abandon all delusion today; behold the one beyond the unfathomable round of birth and death, faultless, fearless, auspicious. (33)
+
+Bhishma then tells Yudhishthira:
+
+> This is the Supreme Brahman from which there is no return. The twenty-fifth, O great king, [attains it] according to the teaching of the supreme sages. (313.42)
+>
+> Having obtained the supreme knowledge, it does not again return. When awakening, it knows that ageless and deathless [Supreme]. (43)
+>
+> For one by whom the perishable and imperishable are known there is no fear; fear belongs to one who does not know them. (44)
+
+The commentary explains the technical sequence. In verse 312.2 Prakriti is called subject to creation and dissolution, whereas the liberated twenty-fifth is said to be free from those and endowed with knowledge. *Vidya* means “possessed of knowledge”; *jnana* can function as an instrumental derivative, “that through which something is known,” because the unmanifest cannot literally be knowledge as a conscious state. At dissolution, however, Prakriti serves as a condition that later enables the jiva’s expanded cognition on creation. The word *jnana* is used instrumentally in the Gita too in “this is called knowledge.”
+
+The “network of gunas” in verse 15 refers to the evolutes beginning with mahat, earlier called the gunas whose field is the twenty-fourfold aggregate. Their dissolution is their reabsorption together with the jiva’s contracted conditioned functioning into the unmanifest.
+
+Prakriti is called “imperishable” in the state where its differentiated transformations have ceased; the jiva too is called “imperishable” when its changing cognition has ceased to operate through the field. Thus the Sri-bhashya’s interpretation of the Shruti “the unmanifest dissolves into the imperishable” as allowing both Prakriti and the jiva under the designation *akshara* is proper. The Shruti may distinguish specific state differences, but the common designation holds.
+
+The reading “then it attains otherness” in verse 21 is preferable; Nilakantha records “then it attains reality.” Even on the latter reading, the sense is that the twenty-fifth attains the status of a correctly known principle. On the preferred reading, *otherness* means the knowledge of real difference, which is Vedic; the second half explicitly says that jiva and Prakriti are by nature other even when apparently mixed.
+
+“Through supreme awakening” in verse 40 means through awakening caused by the Supreme twenty-sixth. Nilakantha too glosses it in that way. The same is made explicit later: “it knows the supremely awakened, pure one; when it knows the twenty-sixth it attains awakenedness.” “Seeing the supreme attributeless One, it becomes like him” recalls the Shruti, “He who knows that Supreme Brahman becomes like Brahman.” The word *supreme* there does not teach identity; it strengthens the intended similarity between jiva and Brahman.
+
+The “imperishability” obtained on liberation must be distinguished from the contracted, dissolutional condition called *akshara*. At dissolution the jiva is free from active expansion and contraction only because its cognition is extremely contracted; that is an undesirable state. Liberation, by contrast, consists in full expansion of knowledge and freedom from future contraction. Hence “attains the faultless imperishable” excludes the mere dissolutional condition. The Shruti “the higher knowledge by which that Imperishable is attained” likewise has the Supreme Self as the locus of the imperishable condition, and “he who knows the Supreme Brahman becomes Brahman-like” means similarity to him in that dharma.
+
+Vasishtha says that the true Sankhya and Yoga are one in doctrine even if treated as separate Shastras. A system that admits no twenty-sixth principle conflicts with the *Shvetashvatara*: “the eternal among eternals, the conscious among the conscious… that cause is to be known through Sankhya and Yoga; knowing the God one is freed from all bonds.” Therefore the genuine Sankhya too accepts the twenty-sixth. This will be made still clearer in the Kapila-Asuri dialogue.
+
+That dialogue states, after introducing “the Purusha, the twenty-fifth Kshetrajna, is distinct,” that the husk is other than the reed within it, a mosquito other than the udumbara, a fish other than the water, and so forth; similarly the field is distinct from the Kshetrajna, and “other even than this Kshetrajna is [the Supreme].” Thus its analogies establish both body-jiva difference and jiva-Supreme difference.
+
+Again, it begins “the seer is the Kshetrajna, the seen the unmanifest” and says: “the unmanifest is one thing, the Purusha, twenty-fifth principle, another, and other than this Kshetrajna is [the Supreme].” When elsewhere it asks what is “higher than the high” and enumerates progressively from the senses through the intellect and beyond, the Kshetrajna can denote both jiva and Supreme according to context: the Supreme twenty-sixth is higher than the individual Kshetrajna.
+
+The Narada-Sanatkumara dialogue likewise initially reports a view: “Yogins and Sankhyas say that there is nothing beyond the twenty-fifth.” It then corrects it: “The higher Kshetrajna, the twenty-sixth, sees Prakriti and the [individual] Kshetrajna; the twenty-fifth Kshetrajna does not see the Supreme Kshetrajna who is beyond Prakriti.” The dialogue of Samyama and Pancashikha similarly says that when the pure twenty-fifth knows the twenty-sixth principle, it becomes truly pure. These passages confirm the interpretation.
+
+The statement “when joined with the conscious [Supreme], the twenty-fifth has ‘oneness’ if it fails to distinguish him” means that absolute identity is an error produced by non-discrimination. This confirms the earlier teaching that one who holds “I am the twenty-sixth” in an identity-sense does not possess true awakenedness. In contrast, when the twenty-fifth knows the twenty-sixth as other and resorts to him, it gains similarity, purity, freedom, and the Lord’s qualities in a derivative and appropriate measure.
+
+“Joined with the Supreme it acquires the Supreme’s dharmas” therefore means similarity, not identity of essence. The sequence “purified with the Pure, liberated with the Liberator, stainless with the Stainless, independent with the Independent” expressly presents acquisition by relation to another.
+</details>
+
+</details>
 
 ## जनक-याज्ञवल्क्य-संवादावतरण-मूल-युधिष्ठिर-प्रश्नाशयः
 
@@ -936,6 +1404,249 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 
 एतेन न्याय-रक्षामणौ आचार्य-पाद-व्यासार्थ-सिद्धान्तितार्थस्य पूर्वापर-परामर्श-विकलैर् उत्प्रेक्षितत्त्वोक्तिः निरवकाशा । 'जन्म-मृत्यु-भयाद् भीताः', 'षड्विंशम् अनुपश्यन्तः' इत्य्-उक्त्या 'उदरम् अन्तरं कुरुते – अथ तस्य भयं भवति' (तै, उ. ३-३-७) इति श्रुताव् अपि 'आनन्दं ब्रह्मणो विद्वान् । न बिभेति कदाचन' इत्य्-अत्र ब्रह्म-संबन्ध्य्-आनन्द-ज्ञानस्यैव भय-निवर्तकत्वस्य 'एष ह्य्-एवानन्दयाति' इत्य्-अत्र ब्रह्मणश् चेतनानाम् आनन्दयितृत्वस्य चोक्त्या पर-सम्मतार्थो न विवक्षितः किन्तु पञ्चविंश-जीवस्य षड्विंश-दर्शनस्य विच्छेदाभाव एव विवक्षित इति निर्णीतं भवति । अयम् अर्थः श्रीभाष्ये स्फुटः । अत्र अच्युत-शब्देन, परायण-शब्देन च सगुणात्म-वादे सङ्कोच-विसात्मक-स्वरूप-परिणाम-शून्यत्वेन सगुणस्य कूटस्थ-नित्यता, सगुणस्यैवानन्द-रूपत्वेन प्राप्यता, प्रापकता च सम्भवति इति 'यच् छिवं नित्यम्' इति युधिष्ठिरेण पृष्टो ऽर्थः सम्यग् उत्तरितो भवति । बहूनां षड्विंश-दर्शनस्य पञ्चविंश-षड्विंशैक्य-ज्ञान-विरहस्य च प्रतिपादनेन 'तम् आत्मस्थं ये ऽनुपश्यन्ति धीरास् तेषां सुखं शाश्वतं न एतरेषाम्' इति निर्गुण-श्रुति-समनन्तर-श्रुतौ निर्गुण-श्रुतेर् निर्विशेष-परता-वादि-मते बहूनां नित्य-सुख-लाभोक्तिः, 'योगाः सांख्याश् च' इत्य्-उक्त्या 'नित्यो नित्यानाम्', 'तत् कारणं साङ्ख्य-योगाधिगम्यम्' इत्य्-अत्र बहु-चेतनानां मोक्ष-पर्यन्त-काम-विधातृत्वस्योक्तिर् अपि न घटते इति बोधितम् । 'यदा स केवलीभूतः न पुनर् जन्म विन्दते' (८०) इत्य्-अत्र मुक्ति-फलकत्वम् उक्तम् । एवञ्च 'नित्यो नित्यानाम्', 'तत् कारणं सांख्य-योगाधिगम्यम्' इत्य्-आदिश्रुत्य्-अर्थ-निर्धारण-मुखेन जनक-वसिष्ठ-संवाद-जनक-याज्ञवल्क्य-संवादयोर् विस्तरेण प्राक्-सिद्धान्तितार्थः 'नारायण-परा वेदाः', 'नारायण-परं सांख्यम्' इत्य्-आद्य्-उत्तरं 'तत्त्वं जिज्ञासमानानाम्' इति श्लोके संगृहीत इति बोध्यम् । एवं च नारायणस्य सर्व-वेद-तात्पर्य-विषयत्वं परत्वं चाप्रकम्प्यम् इति तस्यैव चतुर्मुख-प्रार्थनया वेदाद्य् आहरणार्थम् अवतीर्णस्य हयशिरसो ऽपि परत्वं सिद्धम् ।
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Janaka-Yajnavalkya Dialogue and the Grace of Hayashiras-Sarasvati**
+
+The same doctrine is then taken up in the Janaka-Yajnavalkya dialogue. Yudhishthira’s underlying question is this: even if the Vasishtha dialogue teaches that the liberated jiva attains similarity with the Supreme, how are Shruti statements of nonduality and apparent identity—“from a second, fear arises,” “if one makes even the smallest difference, fear arises,” “Brahman is immortal in front,” “he knew himself: I am Brahman,” “worship me as immortal,” and the like—to be consistently interpreted? Unless a uniform explanation is given, even the doctrine that the Supreme is eternally of the nature of bliss cannot be securely determined, and hence liberation as attainment of that eternally blissful Supreme would remain unclear.
+
+Yudhishthira therefore asks again concerning that “supreme Brahman” already declared: what is the unmanifest? What is the Supreme Brahman beyond it? Is the highest Brahman merely the jiva itself, or a Reality distinct from and higher even than the jiva, eternally of the nature of bliss?
+
+Yajnavalkya, intending to teach the doctrine of real distinction of jiva and Brahman, first shows that both jiva and Brahman have a relation to the unmanifest. This very relation, being real, already implies the reality of something other than Brahman. Janaka asks how sentient and insentient realities are to be divided if both stand in relation to it.
+
+The unmanifest transforms through sattva, rajas, and tamas. The jiva, naturally endowed with knowledge, acts and experiences in relation to those transformations. This is the meaning of the description of their “nature.” Consciousness and its absence distinguish sentient and insentient. Through long association with Prakriti the jiva may falsely think “there is nothing higher than me”; this is the delusion intended in the dialogue. When the soul acts for the purposes of the gunas without knowledge of its own true nature, it does not attain liberation.
+
+The text teaches the plurality of persons accepted by those compassionate knowers who see the distinction of all beings. This establishes an intelligible system of bondage and liberation. The bodily relation of the jiva is real, not a mere superimposition, as the analogies of reed and sheath, mosquito and tree, fish and water make clear. The Kapila-Asuri dialogue says that as the inner reed, mosquito, fish, and water are really distinct from their respective associated things, so the field is distinct from the Kshetrajna, and the individual Kshetrajna is distinct from the Supreme.
+
+The same dialogue explains *sahavasa*, “dwelling together,” as the jiva’s conjunction with sattva/Prakriti, and *vivasa*, “dwelling apart,” as its turning away from the unmanifest. One who fails to distinguish these remains bound by association with sattva and is not released from samsara. Narada and Sanatkumara likewise explain the coexistence and separation of knowledge and ignorance by the analogy of mosquito and udumbara, adding: the Kshetrajna sees Prakriti; Prakriti does not see the Kshetrajna; and the higher twenty-sixth Kshetrajna sees both, whereas the twenty-fifth does not see the Supreme Kshetrajna.
+
+The earlier statement “there is nothing higher than me” therefore records the delusion of the individual Kshetrajna, not the truth. In reality the Supreme twenty-sixth is higher even than the jiva, and knowledge of him is obtained only through the grace of Hayashiras and of Sarasvati, his Shakti. Those deprived of their grace remain in the error “there is no higher than me”; those favored by them do not.
+
+The dialogue introduces this explicitly. Aditya here is Hayashiras, and Sarasvati is his Shakti, the Goddess Speech taught in the third chapter and elsewhere of the *Brihadaranyaka*. The text says that through their favor the Veda entered Yajnavalkya and Sarasvati entered his mouth. The Lord tells him that the entire Veda with its supplements will shine in him and that he will compose the complete *Shatapatha*. Then Sarasvati, auspicious and adorned with sound and syllables, beginning with Omkara, entered and manifested through him. Yajnavalkya offered the prescribed arghya to Sarasvati, applied himself with supreme effort to her, and with great joy composed the entire *Shatapatha* together with its mysteries, summary, and remaining sections.
+
+This also illuminates the closing rite of the *Brihadaranyaka*. After prescribing rites for the birth of a learned son—one “renowned, worthy of assembly, speaking speech worthy to be heard, able to recite all the Vedas and attain a full life”—the father places his mouth to the child’s right ear and says “Speech! Speech! Speech!” three times. Then the mother gives the breast with the mantra, “That breast of yours which is inexhaustible… O Sarasvati, give it here for nourishment.” The *Vak* and *Sarasvati* of this passage are the Shakti of Hayashiras, just as in the accompanying Hayagriva mantras following the Aitareya phrase concerning the lips as covering.
+
+The hymn “Of this gracious [one]” likewise contains the well-known line “Gauri fashioned…” and is associated with the teaching:
+
+> She is the eternal supreme Shakti of Vishnu, inseparable from him; she is Lakshmi, called also Gauri and Sarasvati, beyond the sequence of spoken designation.
+
+Therefore the Sarasvati in the mantra “that breast of yours…” should be understood as the Shakti of Hayashiras, in harmony with the Hayagriva accompanying mantra, the Ashvalayana ten-verse sequence “Speech is fourfold,” and the nearby Krishna/Vishnu mantras.
+
+The attainment of the Veda, Shatapatha, and the rest through the grace of Hayashiras and his Shakti is explicit; and Yajnavalkya’s subsequent acquisition of the *Shatapatha* through worship of Sarasvati is equally explicit.
+
+While reflecting upon “what here in Brahman is immortal, and what is the unsurpassed object to be known,” Yajnavalkya is approached by the Gandharva Vishvavasu, skilled in the knowledge of Vedanta. Vishvavasu asks twenty-four questions concerning pairs such as universe and non-universe, horse and mare, Mitra and Varuna, knowledge and knowable, knower and ignorant, tapas and non-tapas, Veda and the object known by the Veda, moving and unmoving, unprecedented, imperishable and perishing, and so forth. [Editorial reconstruction: several members of the question-list are damaged in the transcript, but the paired structure and the later explanations are clear.]
+
+Yajnavalkya asks for a moment to reflect, again contemplates Sarasvati in his mind, and the meaning rises in his intellect “as clarified butter is raised from curd.” He examines the Upanishads, the remaining Vedic sections, and the supreme Anvikshiki known through direct vision.
+
+He explains the paired terms. “Universe” is the unmanifest and “non-universe” the stainless [Purusha]. Horse and mare symbolize a pair in the same manner; Mitra denotes Purusha and Varuna Prakriti. “Knowledge” denotes Prakriti in an instrumental sense, while “the knowable” is Purusha; “ignorant” is the unmanifest and “knower” the partless [jiva/Supreme according to level]. The unmanifest is what is “not itself to be known” in the final sense, while Purusha is the true object of knowledge. “Moving” is Prakriti because it is cause of projection and creation; the unmoving Purusha is the maker who is himself free from such projectional transformation. Both are unborn in the relevant sense, constant, undecaying, and beginningless; Prakriti is called undecaying because its gunas persist through transformations, while Purusha is imperishable because no destruction belongs to him.
+
+Yajnavalkya then warns Vishvavasu:
+
+> Even if people study the five Vedas together with their limbs and subsidiary limbs, if they do not know the Veda’s knowable object, they are merely bearers of the burden of the Veda.
+
+The phrase “what is the unsurpassed knowable?” is therefore the controlling concern of the question-list. Knowledge of the jiva’s distinction from Prakriti is required even for one who performs the ritual portion of the Veda, but it is not sufficient for one who seeks liberation. Knowledge of the unsurpassed Knowable—the twenty-sixth—is indispensable. This is what the later verses call “the object known by the Veda” and “the meaning of the Veda.”
+
+The dialogue says:
+
+> Having reflected upon this triad, unborn, without birth and death, one abandons what is perishable here and takes refuge in the imperishable dharma. (323.54)
+>
+> When one beholds the other as truly other, O Kashyapa, then, becoming one isolated from Prakriti, one beholds the twenty-sixth. (55)
+>
+> The eternal unmanifest is one thing, and the twenty-fifth another. Because he [the Supreme] abides in them, the good perceive them as one. (56)
+>
+> Therefore Sankhyas and Yogins seeking the Supreme, freed from fear of birth and death, do not delight merely in the twenty-fifth, even though it is imperishable [in essence]. (57)
+
+Vishvavasu objects that he has not understood the teaching about the twenty-fifth in precisely this way. He has heard other explanations from Asita Devala, Parashara, and others, and therefore asks Yajnavalkya to clarify the eternal Knowable.
+
+Yajnavalkya replies that Vishvavasu already retains the entire textual tradition and is now testing him. He explains:
+
+> The twenty-fifth, when awakening, knows Prakriti; but Prakriti does not know the twenty-fifth, O Gandharva. (70)
+>
+> The twenty-sixth sees both the twenty-fifth and the twenty-fourth. (72)
+>
+> But the jiva does not see the One who sees him; the twenty-fifth thinks, “There is none higher than me.” (73)
+>
+> The twenty-fourth, insentient Prakriti, is not a knower; a fish follows the water because of its motion. (74)
+>
+> As the fish knows the water in which it moves, so the jiva knows Prakriti; yet because of affection, coexistence, and constant possessive identification, (75)
+>
+> it sinks into the jaws of Time when it knows only the one [Prakritic relation], and rises from the jaws of Time when the covering of possessiveness is removed. (76)
+>
+> When it understands, “I am other and this is other,” O twice-born, then, becoming isolated from Prakriti, it beholds the twenty-sixth. (77)
+>
+> The Supreme is another, O king, and the twenty-fifth is another. Because the Supreme abides in it, the good perceive them as one. (78)
+>
+> Therefore Yogins and Sankhyas, free from fear of birth and death, do not rest in the imperishable twenty-fifth; pure and intent on that [Supreme], they behold the twenty-sixth. (79)
+>
+> When the isolated jiva beholds the twenty-sixth, it becomes a knower of all and does not find birth again. (80)
+
+Yajnavalkya says that this is the Shruti-grounded account of the unawakened, awakening, and awakened. The one who sees what is to be seen and does not mistake the unseen, who distinguishes the secure Reality, the isolated jiva, and the Reality beyond the twenty-fifth, is the true knower.
+
+Vishvavasu acknowledges that this teaching is true, auspicious, and properly presents the secure divine Reality.
+
+The crucial statement “the Supreme is another and the twenty-fifth is another; because he abides in it the good perceive them as one” supplies the uniform explanation sought earlier. Scriptural statements of unity are grounded in the Supreme’s indwelling presence, not in destruction of real distinction. This preserves both the eternal distinction needed for bondage, liberation, grace, and attainment, and the authentic Shruti language of unity.
+
+**The Meaning of “When He Beholds”: the Twenty-Sixth as the Supreme Purusha**
+
+The *Kaivalya Upanishad* declares at the outset that the knower, after quickly casting off every sin, “attains the Purusha who is higher than the high.” The same Supreme Purusha is identified later in that Upanishad by the words, “I alone am to be known through the many Vedas; I am the maker of the Vedanta and the knower of the Veda.” In the seventh chapter of the *Gita*, the Lord’s superiority to the jiva is established in accordance with this Upanishadic teaching; and in the fifteenth chapter the same Vasudeva is determined to be the One who is known by all the Vedas:
+
+> Two Purushas are spoken of in this world… (Gita 15.16)
+>
+> The Supreme Purusha is another: the immutable Lord who, entering the three worlds, sustains them. (15.17)
+>
+> Because I transcend the perishable and am higher even than the imperishable, I am celebrated in the world and in the Veda as Purushottama. (15.18)
+
+This accords with the *Mundaka* statements “higher than the imperishable is the Supreme” and “freed from name and form, he reaches the Supreme Purusha, higher than the high.” Thus *paratpara*, “higher than the high,” includes superiority even to the liberated jiva. Though the liberated self is free from bondage, qualities such as universal pervasion, sustentation of all, and sovereign control belong uniquely to the Supreme Purusha.
+
+With this intention, the text now expounds what must necessarily be contemplated by one who undertakes the means to liberation. The words “continually” and “having reflected upon this threefold [Veda]” belong to this context. Dharma bears an imperishable fruit through the discrimination of Prakriti and Purusha. Hence the verse beginning “when he beholds” teaches the manner in which such discrimination becomes useful.
+
+“When he beholds” means: when he beholds the Purusha, already spoken of in passages such as “the universe and the non-universe,” as other than Prakriti. “Day after day” indicates that this vision is to be maintained in the state of yoga. “Having become *kevalin*” means that the self is freed from the forms produced by Prakriti—being a god, human being, and so forth—and is realized in its intrinsic nature as knowledge and bliss. Even though its nature as knowledge and bliss has thus been directly realized, the expression “then he becomes isolated” is used with reference to the direct realization of that condition.
+
+In the unawakened state, because the jiva knows itself only through bodily forms such as god or man, its sense of what is desirable is directed toward objects of the same Prakritic order. When its own nature as knowledge and bliss is directly realized, however, it develops desire for the Supreme Self, who is of the same class in respect of knowledge and bliss, and proceeds toward direct experience of him. The Janaka-Vasishtha dialogue makes this clear. The direct vision of the twenty-fifth principle, the jiva, is therefore an aid to the vision of the twenty-sixth, the Supreme Self. Prakriti and Purusha are nevertheless really distinct; this is taught by the words “another indeed.”
+
+**Why “One Man” Does Not Teach Identity of Jiva and Brahman**
+
+The statement that “one man” is perceived through his presence in the body is not a doctrine that the jiva and Brahman are identical in essence. Although the jiva is intrinsically neither male nor female, it is spoken of as a “man” because it dwells in a male body. The *Shvetashvatara Upanishad* says:
+
+> It is neither woman nor man nor neuter. Whatever body it assumes, with that it becomes joined. (5.10)
+
+The expression “with that it becomes joined” teaches a real relation with the body, not an imagined superimposition. The same Upanishad has already stated that the embodied one, connected with the gunas and acting for fruits, moves according to its own karma; thus the bodily relation has karma as its cause.
+
+The “good” (*sadhavah*) are sages such as Parashara. The *Brihadaranyaka* says, “One who performs good becomes good,” meaning that good karma gives rise to an appropriate good embodiment. The *Vishnu Purana* likewise states that designations such as “man” apply in relation to bodies caused by karma: the self itself is not essentially a god or a man; such bodily forms arise from karmic causes. Thus the unawakened identify the body and self and their cognition is erroneous, whereas the good know the self as the one abiding in the body and their cognition is valid.
+
+The following verse therefore means: because of that valid perception of unity grounded in indwelling, they do not delight in the twenty-fifth as though it were itself Acyuta. The twenty-fifth has been determined as distinct from Prakriti. To know the twenty-fifth and the twenty-sixth as identical in intrinsic nature is an error, just as it was an error to identify Prakriti with the twenty-fifth. The correct unity is the unity that arises because the Supreme abides in the jiva.
+
+The name *Acyuta* is especially significant. Its traditional explanation is that the Lord never falls away from his settled resolve to protect those who have sought refuge in him. This meaning itself shows that the protected twenty-fifth and the twenty-sixth who maintains the resolve to protect can never be one and the same entity. The name *Acyuta* also determines that the twenty-sixth is Narayana. Accordingly, when the text speaks of being freed from fear of birth and death, it cannot be teaching that the jiva and Brahman are one in essence merely because “fear arises from a second.” The intended sense must be determined from the present context.
+
+**The Antaryamin Teaching: “Whom the Self Does Not Know”**
+
+Because this conclusion is important, Vishvavasu asks again about the twenty-fifth. The “good” include Asita Devala, Parashara, Shuka, Gautama, Narada, Sanatkumara, and other sages, while Kapila, Asuri, Pancashikha, and the like are teachers of Sankhya. By asking what they “always teach,” Vishvavasu makes the eternal knowable Reality itself the principal subject of his question.
+
+The explanation now follows the pattern of the *Antaryamin Brahmana*: “He who, dwelling in the self, is within the self, whom the self does not know…” Just as the jiva, being other than Prakriti, knows Prakriti, so the twenty-sixth knows the twenty-fifth; but the twenty-fifth, even when directly realizing itself, does not by that fact know the twenty-sixth. Hence the Shruti’s statement that the self “does not know” the Inner Ruler is elucidated. The earlier formula, “He who dwells in the earth, who is within the earth, whom the earth does not know,” uses the insentient earth as an analogy: the point is precisely that the indwelt thing need not know its Inner Ruler.
+
+“The twenty-fourth is not apprehending” means that insentient Prakriti is not a knower. Those who have directly realized the twenty-fifth as knowledge and bliss thereby know its distinction from the insentient twenty-fourth. This also prevents the later statement “when he thinks, ‘I am other’” from being interpreted as mere isolation without a positive relation to the Supreme.
+
+When the text says that one “sinks into the jaws of Time,” it condemns the person whose knowledge terminates merely in the twenty-fourth. When it says that one “rises out,” it teaches that, although the Supreme has lordship over the jiva, the jiva possesses a derivative agency and experience by the Lord’s sanction; knowledge of oneself as the Lord’s property and instrument is therefore not censured. The condemned possessiveness is the independent “mine-ness” directed toward body and Prakriti. Correct knowledge is that the jiva itself belongs to the Supreme.
+
+Thus the two cases are parallel: just as knowledge of the distinction between the twenty-fourth and twenty-fifth is required, so knowledge of the distinction between the twenty-fifth and twenty-sixth is required. In both cases a false “mine-ness” or identity arising from mere coexistence is rejected. The many scriptural proofs that knowledge of the Supreme’s ownership of the self liberates one from the jaws of Time confirm this interpretation.
+
+**“The Supreme Is Another”: Indwelling as the Ground of Scriptural Unity**
+
+The verse “when he thinks, ‘I am other and this is other’” first distinguishes the inward subject from what is outwardly presented: “I” is the inward knower, whereas “this” is the outward object. It therefore establishes the distinction of the twenty-fifth from the twenty-fourth. When the jiva has directly realized itself as inward, of the nature of knowledge and bliss, it becomes capable of desiring the vision of the twenty-sixth, who too is inward and of the nature of knowledge and bliss, yet is a distinct Supreme Reality.
+
+The reading found in many manuscripts, in the *Nyaya-rakshamani*, and in printed copies of the relevant recension is:
+
+> Another, O king, is that Supreme One.
+
+This agrees with Janaka’s question, “What is the Supreme Brahman beyond the unmanifest?” and with Yajnavalkya’s answer concerning “that Supreme which abides in the unmanifest.” It also accords with the Upanishadic designation *paratpara*, “higher than the high.” “That” Supreme One is the Reality known from Shruti as higher than the high, dwelling in the jiva, ruling the eternally many jivas, eternal, of unsurpassed bliss, Brahman, and the object intended by the Veda.
+
+The phrase “because of his abiding in it” is decisive. The *Katha Upanishad* says:
+
+> The Purusha of the measure of a thumb dwells in the middle of the self, the Lord of what has been and what is to be. (4.12)
+
+Here *atman* denotes the jiva. Earlier the same section says: “Having known the great, all-pervading Self” and then “having known this honey-eating self, the living one, nearby, and the Lord of past and future…” The jiva is the “living self” nearby; the great and all-pervading Lord is the Supreme. The word “nearby” indicates that the Supreme dwells in and pervades the jiva, in agreement with the Shruti “Narayana stands pervading [all].” Later the *Katha* says:
+
+> The one Controller, the Inner Self of all beings… those wise ones who behold him abiding in the self obtain eternal happiness.
+
+The parallel *Shvetashvatara* passage—“the one Controller of the many inactive [selves]”—makes the same point, as does “the eternal among eternals, the conscious among the conscious.” The Supreme pervades the eternally many conscious selves and is their independent Controller.
+
+The same Upanishad immediately describes him as unsurpassed bliss. Thus the Supreme is simultaneously distinct from, indwelling in, and the goal of the jiva.
+
+**The *Antaryamin Brahmana* and the Meaning of *Sadhavah***
+
+In the Vajasaneyi recension, the *Antaryamin Brahmana* asks of one who knows “the thread and the Inner Ruler,” and says that such a knower is a knower of Brahman, a knower of worlds, gods, beings, and the self. This shows that the Inner Ruler is Brahman and that by knowing him one knows the realities that have him as their Inner Ruler.
+
+Yajnavalkya then says:
+
+> He who dwells in knowledge, who is within knowledge, whom knowledge does not know, whose body knowledge is, who rules knowledge from within…
+
+The Madhyandina recension has the corresponding wording, “He who dwells in the self…” Here the jiva, whose nature is knowledge, is clearly the place of the Supreme’s indwelling; the purpose of that indwelling is governance, and it culminates in the body-soul relation expressed by “whose body [it] is.” Therefore words denoting embodied forms—god, man, and so forth—can, by completion in the indwelling Self, indicate the Supreme Brahman qualified by the jiva in whom he dwells, just as they ordinarily indicate the jiva through the body in which the jiva dwells.
+
+This is precisely the sense intended in the Janaka-Yajnavalkya dialogue by “another, O king, is that Supreme One.” The *Maitrayaniya* passage previously cited likewise speaks of “the Lord abiding in the self, the maker.”
+
+The “good” who perceive him as one because he abides in the self are the *dhirah* of the Shruti: “those wise ones who behold him abiding in the self.” They are also the wise who know the source of the unborn Lord’s many births:
+
+> Though unborn, he is born in many ways; the wise know the source of his birth.
+
+Thus the “good” whom Krishna descends to protect in the *Gita* are those who know themselves as persons protected by Krishna; they are not persons who imagine that Krishna and the jiva are identical in essence.
+
+The text makes this still clearer by saying that the pure, intent upon him, behold the twenty-sixth. In every section of the *Antaryamin Brahmana* the refrain is, “He is your Self, the Inner Ruler, immortal.” The word *Self* there applies to the Inner Ruler; “immortal” establishes his eternal nature. The name *Acyuta* likewise cannot properly apply to the jiva in the sense intended here, since the jiva does undergo changes of conditioned state. The *Subala Upanishad* makes the point explicitly:
+
+> Hidden within the body, in the cave, unborn, one, eternal—he is the Inner Self of all beings, free from evil, divine, the one God Narayana.
+
+The following section similarly describes the Inner Ruler as pure and blissful. Therefore the one God spoken of by Sankhyas, Yogins, and the good as the twenty-sixth is Narayana.
+
+**“Nirguna” Does Not Mean Devoid of Auspicious Qualities**
+
+The *Shvetashvatara* sequence should be read as a whole. It speaks of the one God, then of “the one Controller of the many,” then of “the eternal among eternals, the conscious among the conscious, the one who grants the desires of the many,” and concludes:
+
+> Knowing that cause, attainable through Sankhya and Yoga, knowing the God, one is freed from all bonds.
+
+Thus the one God is the indwelling cause, the twenty-sixth, and he is Narayana. When another verse describes the Supreme as “without gunas,” *guna* there means the Prakritic gunas—sattva, rajas, and tamas—introduced earlier as “the divine Self-power hidden by its own gunas” and “he who is connected with the gunas and acts for fruits.” It does not mean that the Supreme is devoid of auspicious qualities. The very same Upanishad speaks of him as the knower, the Lord of Time, possessed of qualities, all-knowing, and having natural knowledge, power, and action. “Nirguna” therefore negates material gunas, not intrinsic perfections.
+
+**The Upanishadic Purusha Dwelling in the Jiva**
+
+The instruction “beholding the twenty-sixth” refers to yogic direct vision, as in “this they regard as Yoga” in the *Katha* and the posture prescribed in the *Shvetashvatara*. “Intent upon him” (*tat-parayana*) is explained by the Shruti that calls Brahman “knowledge and bliss, the delight and final resort of the giver, the goal of one who knows him.”
+
+The phrase “because he abides in it” also evokes the *Brihadaranyaka* question, “I ask you about that Purusha who is known only through the Upanishads.” The Upanishadic Purusha there is Brahman. The word *Purusha* itself is explained in the *Brihadaranyaka* by statements such as “he lies in all cities/bodies” and “he burned away all evil, therefore he is Purusha.” The resulting doctrine is that Brahman is the cause of the world, the Self of all as their indwelling ruler, of unsurpassed bliss, both the means and the goal.
+
+This determines the meaning of the famous sentence:
+
+> He knew that Self alone: “I am Brahman.”
+
+The word *Self* is deliberately used so that the sentence not be misconstrued as teaching a collapse of jiva and Brahman into one intrinsic essence. The opening of that Brahmana says, “This Self alone was in the beginning, in the form of Purusha”; hence *atman* and *Purusha* are used synonymously for the Supreme indwelling Self. When it continues, “He looked and saw nothing else than the Self; he first uttered ‘I am he,’ and therefore the name ‘I’ arose,” the intended absence is the absence, at that stage, of the later differentiated names and forms such as Brahma and Ishana—not the absence of every distinction or qualification whatsoever. This accords with the *Mahanarayana/Mahopanishad*-type declaration that Narayana alone was, not Brahma nor Ishana, and with the statement that Prajapati alone stood at first.
+
+The earlier explanation of “he became afraid; therefore one who is alone is afraid” must likewise be retained. An interpretation that contradicts the opening declaration cannot be imposed upon the later sentences merely to manufacture an absolute identity doctrine.
+
+**“I Am Brahman” as the Speech of the Indwelling Self**
+
+The same *Brihadaranyaka* says:
+
+> When they say, “Sacrifice to this [god], sacrifice to that,” each is only a manifestation of this [Self]; all these are indeed this one.
+
+The Self introduced at the beginning is therefore the one creator and Inner Ruler of all the gods. The text then says that all this was formerly undifferentiated and was differentiated by name and form; afterward the Supreme entered the differentiated things and pervaded them. It next censures worship of merely one isolated, pervaded manifestation and teaches instead:
+
+> One should worship it as the Self, for in the Self all these become one.
+
+That is, the pervading Self is to be worshipped together with the entire complex of realities that are his qualifying modes. The text then calls this all-pervading Self supremely dear.
+
+Accordingly, in “he knew that Self alone,” *Self* means the One who entered within and rules all, in harmony with “having entered within, he is the ruler of men, the Self of all” and “he is your Self, the Inner Ruler, immortal.” The “I” in “I am Brahman,” in the intended Upanishadic use, therefore points to Brahman as the indwelling Self of the speaker, not to an assertion that the finite jiva considered in isolation is the entirety of Brahman.
+
+The sixth chapter’s teaching—“not for the husband’s sake is the husband dear, but for the Self’s sake… the Self is to be seen, heard, reflected upon, and meditated upon”—also uses *Self* for the indwelling ruler. This is the meaning intended by the Brahma-sutra “because of abiding [in the individual], says Kashakritsna.” Here *avasthiti*, abiding, is not bare location; in the surrounding sutras it is an abiding that culminates in governance and indwelling.
+
+**“Because of Abiding”: the Brahma-sutra and the Inner Ruler**
+
+The “abiding” of the Kashakritsna sutra is the same governed-indwelling relation established by the preceding sutras and by the *Antaryamin Brahmana*. The sutra “the Inner Ruler in the gods, worlds, and so on, because his qualities are taught” determines what kind of presence is intended. Thus the statement “because he abides in it, the good perceive them as one” and the sutra “because of abiding, says Kashakritsna” express the same principle.
+
+This also determines the *Kaushitaki* teaching in which Indra tells Pratardana, “Meditate upon me as life and immortality,” and the section concludes, “Know him as my Self.” The intended object is the Inner Ruler of Indra, not the finite deity Indra considered independently. The same passage calls that Self the conscious Self, blissful, undecaying, immortal, guardian of the world, ruler of the world, and Lord of all.
+
+The Brahma-sutras raise the prima facie objection: because the speaker says “know me alone,” should Indra himself be meant? The reply points to the abundance of references to the inner Self. The phrase “my Self” employs the genitive relation—“the Self belonging to/indwelling me”—and the surrounding descriptions culminate in the supreme Inner Ruler. The next sutra, “but the instruction is through scriptural vision, as in the case of Vamadeva,” confirms that the speech of the individual is to be understood through the scripturally known indwelling Brahman.
+
+The same relation appears in the *Chandogya*: “this is my Self within the heart,” and throughout the *Brihadaranyaka*: “he is your Self, the Inner Ruler, immortal.” The repeated “my” and “your” are relations of distinction, not meaningless expressions. Hence the Brahma-sutra “they approach him and cause [the aspirant] to understand him as the Self” deliberately uses *atman* because Brahman is the Inner Self of all.
+
+Thus “I am Brahman,” “he knew that Self,” and “that thou art” are to be understood through the body-Self/indweller relation. “All this has That as its Self; That is the Self” means that the universe exists as the body or mode of the indwelling Brahman. “Thou art That” accordingly directs the individual to the Brahman who is its inner Self. This is precisely what the author of the *Adhikarana-saravali* indicates when he says that Kashakritsna maintains this Sankhya-consistent conclusion “because of his abiding in it.” Vyasa’s wording in the Janaka-Yajnavalkya dialogue gives the same explanation directly.
+
+**Conclusion of the Janaka-Yajnavalkya Discussion**
+
+The statements “frightened by birth and death” and “beholding the twenty-sixth” determine the sense of the Taittiriya words “if he makes even a small interval, then fear arises.” The intended teaching cannot be that fear disappears because jiva and Brahman are intrinsically one. The same Upanishad says, “the knower of Brahman’s bliss never fears,” and “he indeed causes bliss.” Brahman is therefore the giver of bliss to conscious selves. The relevant “absence of interval” is the absence of separation from or disconnection with the twenty-sixth, not destruction of the eternal distinction between the twenty-fifth and twenty-sixth.
+
+The names *Acyuta* and *Parayana* also settle the issue. The Supreme, though possessed of auspicious qualities, is immutable—free from contraction, expansion, or essential transformation—and is eternally blissful. He is therefore both the attainable goal and the One who enables attainment. This answers Yudhishthira’s question concerning “that which is auspicious and eternal.”
+
+The mention of many selves who behold the twenty-sixth, and the rejection of identity between the twenty-fifth and twenty-sixth, agree perfectly with the *Shvetashvatara*: “those wise ones who behold him abiding in the self have eternal happiness, not others,” followed by “the eternal among eternals, the conscious among the conscious.” A doctrine that construes *nirguna* as absolutely without distinctions cannot adequately account for the Upanishad’s many eternal conscious selves, nor for the Lord’s granting the objects of the many until liberation.
+
+The verse “when he becomes isolated… he does not find birth again” expressly assigns liberation as the fruit. Hence the long conclusions reached in the Janaka-Vasishtha and Janaka-Yajnavalkya dialogues are summarized by the subsequent verses:
+
+> The Vedas have Narayana as their highest purport; Sankhya has Narayana as its highest purport…
+>
+> For those who inquire into Reality…
+
+Narayana is thus immovably established as the purport of all the Vedas and as Supreme. Since the same Narayana descends, at Brahma’s prayer, as Hayashiras in order to recover the Vedas, the supremacy of Hayashiras is thereby established as well.
+</details>
+
+</details>
+
 ## नारायणोपनिषदः हयशिरः परत्व-व्यास-सम्मतम्
 
 अत्र महाभारते उपक्रम-प्रभृति-नारायणस्य जगत्-स्रष्टृत्वादि-रूप-परत्वम् अभिधाय जनक-याज्ञवल्क्य-संवादे तत्-स्थत्वेनैक्यं प्रतिपाद्य अस्मिन् हयशिरूपाख्याने 'तत्त्वं जिज्ञासमानानाम्' इति श्लोके सङ्ग्रहेण तस्यार्थस्याभिधानेन 'अथ पुरुषो ह वै नारायणो ऽकामयत' इत्य्-आदिना सृष्ट्य्-आदिकम् अभिधाय 'ब्रह्मण्यो देवकी-पुत्रो ब्रह्मण्यो मधुसूदनम् । सर्व-भूतस्थम् एकं नारायणम् । कारण-रूपम् अकार-पर-ब्रह्मोम्' । इत्य्-अन्ते हयशिरो ऽवतारम् अप्य्-अभिप्रेयतो नारायणोपनिषद्-वाक्यस्यार्थः व्यासेन निर्धारितो भवति ।
@@ -1016,6 +1727,149 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 
 साक्षात् स भगवान् विष्णुर् यस् तन्त्र वैष्णवं व्यधात् ।' (आ. सू. भा. १-१-३१) इति ब्रह्माण्डोक्त्या वैष्णव-तन्त्र-प्रवर्तक-महिदास-प्रवर्तिते 'ऋग्वेद-पाठ-पठितं व्रतम् एतत् सुदुश्चरम्' (शा. मो. ३५८-२२) इति सात्वत-धर्म-परत्वेन निर्णीत-ऋग्वेदान्तर्गते शौनकोक्त-ऋग्-विधान-विष्णु-धर्मोत्तरयोर् वाग्मित्व-संपादने विनियुक्तस्य जगत्-स्रष्टृत्वादि-निरवधिक-महिम-वाग्-देवी-प्रतिपादकस्य 'अहं रुद्रेभिः' (ऋ. १०-१२५) इत्याद्य्-अष्टर्च-वाक्-सूक्तस्याव्यवहित-पूर्व-सूक्ते 'बीभत्सूनां सयुजं हंसम् आहुर् अपां दिव्यानां सख्ये चरन्तम् । अनुष्टुभम् अनुचञ्चूर्यमाणम् इन्द्रं निचिक्युः कवयो मनीषा' इति मन्त्रं प्रस्तुत्य 'वाचि वै तद् ऐन्द्रं प्राणं न्यचाय्यन्न् इत्य्-एतद् उक्तं भवति' इत्य्-ऐतरेय-द्वितीयारण्यके उक्त्या वाग्-देवी-संश्लिष्टः प्राणः हंसो हय-शिरा हयग्रीवानुष्टुप्-प्रतिपाद्यस् तत्र विवक्षित इति निर्णय-सम्भवात् । शुक्ल-यजुर्वेदोपदेष्टुः सूर्यस्य प्राक् (४०) सात्वत-प्रवर्तकत्वस्य, तद्-उक्त-विधिना उपरिचरवसोर् धर्मानुष्ठानस्य सात्वतापर-पर्याय-पञ्चरात्र-प्रामाण्यस्य च निरूपणानन्तरं रहस्याम्नायादौ प्रसिद्ध-विद्या-शब्द-निर्देश-पूर्वकं हय-शिरो-वृत्तान्त-वर्णनेन पञ्चरात्र-प्रसिद्ध्य्-अनुसारेणार्थ-निर्णयस्यैव स्व-संमतत्व-सूचनेन 'अथ हंस-मनुं वक्ष्ये' इत्य् उपक्रम्य 'हयग्रीवम् अहं वन्दे सरस्वत्या समन्वितम्' (वि, ति.) इति ध्यानोक्त्या 'हंसो हय-शिरा हरिः । वेदोपदेश-समये मां विबोध्योपदिष्टवान् । अङ्केनोदूह्य वाग्-देवीम् आचार्यकम् उपाश्रितः ।' (पं. रा, सं, हं, स, स. न. अ) इत्य्-उक्त्या च तद्-अनुसारेण हंस-शब्दार्थस्य व्यास-संमतत्व-निश्चयात् ।
 तद्-उत्तरं 'तपः-प्रभावाद् देव-प्रसादाच् च ब्रह्म ह श्वेताश्वतरो ऽथ विद्वान्' (श्वे, उ.) इत्य्-अत्र 'मही देवस्य सवितुः परिष्टुतिः' (श्वे, उ. २-४), 'युजे वां ब्रह्म पूर्व्यं नमोभिः' (श्वे, उ, २-५), 'ब्रह्मोडुपेन प्रतरेत विद्वान् स्रोतांसि सर्वाणि भयावहानि' (श्वे, उ, २–८) इति पूर्वोपदर्शित-दिशा श्वेताश्वेन वाग्-देवी-संश्लिष्टेन ब्रह्मणा उडपेन भयावहानि स्रोतांसि तरतीति श्वेताश्वतर इति शब्दस्यार्थ इति निर्मत्सराणां स्फुटं प्रतीतेश् चेति व्यासस्याशयः ।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 372 - The *Narayana Upanishad* and the Supremacy of Hayashiras**
+
+In the *Hayashiras Upakhyana*, after the purport of the preceding teaching has been summarized in the verse beginning, "For those who desire to know the Reality," creation and the rest are set forth by the words, "Then indeed the Purusha, Narayana, desired...." At the end occur the statements, "The son of Devaki is devoted to Brahman; Madhusudana is devoted to Brahman. Om. The one Narayana abides in all beings. Om, the Supreme Brahman, whose form is the causal *akara*." Since the incarnation of Hayashiras is also intended there, Vyasa thereby determines the purport of the *Narayana Upanishad* itself.
+
+It is true that the fifth chapter of the first Skandha of the *Devi Bhagavata* gives a different account. Once, after Vishnu had fought for many thousands of years and become exhausted, he sat upon a lotus-seat somewhere, rested the strung bow standing upon the earth against his neck, placed the weight of his head upon its upper end, and fell asleep. At that time Brahma and the other gods had gathered to perform a sacrifice. Bharati's Lord [Brahma; the transcript is somewhat corrupt here] told the gods to consider some means of waking Bhagavan. Shankara said: "O gods, there is a serious fault in disturbing sleep. But if his sleep is not disturbed, the sacrifice cannot proceed. This is like a rope with snares at both ends."
+
+Brahma then summoned a small worm and ordered it to gnaw the end of the bow. The worm replied: "To interrupt sleep is comparable to Brahmin-slaying. Even though people commit sin for some benefit concerning themselves or the next world, I see no benefit for myself here. If I obtain some benefit, however, I shall gnaw the tip of the bow."
+
+Brahma answered: "During the fire-offering, whatever portion of the oblation falls outside, at the rear of the fire-pit and so forth, I shall assign as your share. Perform the task at hand and awaken Vishnu." The worm then ate through the lower end of the bow resting upon the ground. The string was released, and when the string was released, the upper extremity too sprang loose. A terrible sound arose. The gods became frightened; the cosmic egg was shaken; the earth trembled; the oceans surged; aquatic creatures were terrified; fierce winds blew; mountains shook; great portents announcing calamity appeared; the quarters became dreadful; and the sun seemed to set. The gods wondered what might happen on such an ominous day.
+
+At that very moment Vishnu's head, together with crown and earrings, disappeared somewhere. Seeing this, the gods were overwhelmed with grief and cried bitterly: "O Lord, you are incombustible, invulnerable, and incapable of being cut. What is this Maya by which your head has been removed? If matters stand thus, the gods themselves will perish. This obstacle has been produced neither by fate nor by a Rakshasa; we ourselves have caused it. Being dependent upon another, what can we do and where can we go? We, whose minds are bewildered, have no refuge. O Lord of Maya! This Maya which has severed the head of the Teacher of the world is neither sattvic nor rajasic. A great sorrow has come upon us."
+
+**Source PDF Page 373 - The *Devi Bhagavata* Version of the Hayagriva Story**
+
+Seeing them lament, Brihaspati said: "O gods, what is accomplished by crying? We must devise some intelligent expedient. Destiny and human effort are both comparable to the Lord of the gods; yet every expedient that is undertaken bears fruit only through destiny."
+
+Indra rejected Brihaspati's view: "Since even Vishnu, the highest among the gods, has suffered the severing of his head, human effort is useless; the force of destiny alone is superior."
+
+Brahma then said: "Everyone experiences pleasure and pain. Who is capable of passing beyond destiny, whether it brings pleasure or pain? Therefore good or evil that comes from destiny at its proper time must necessarily be experienced. My own head too was once cut by Shambhu. Through a curse even the linga fell; Indra too was deprived of heaven and suffered other afflictions. Who in this samsara does not experience sorrow? Therefore take refuge in dharma and meditate upon the eternal Maya; she will accomplish our task."
+
+Hearing this, the gods praised Maya in many ways. Pleased, the bodiless Goddess, remaining in the sky, said: "O gods, do not be anxious. I am satisfied. No effect arises without a cause. There are two causes for the disappearance of Vishnu's head.
+
+"First: on one occasion Mahavishnu looked upon the face of Mahalakshmi standing near him and laughed. Lakshmi thought, 'How could he laugh without cause? Surely he must have another wife.' Possessed by a tamasic power, and considering widowhood preferable even to the sorrow produced by a co-wife, she became extremely angry and cursed Vishnu: 'May your head fall!' Therefore Vishnu's head fell and sank into the salt ocean.
+
+"Second: in ancient times there was an Asura named Hayagriva. He repeated my one-syllabled mantra, remained without food, and performed extremely severe austerity. Pleased with him, I appeared before him and told him to choose a boon."
+
+**Source PDF Page 374 - The Boon to the Hayagriva Asura and the Claimed *Shatapatha* Source**
+
+"Seeing my form, that Asura's eyes filled with tears of joy. He praised me repeatedly and said: 'O Mother, favor me so that I shall be free from old age, death, and the like, and unconquerable by gods and Asuras.' I replied: 'O Asura, for one who is born death is certain, and for one who has died birth follows. This law of the world cannot be transgressed by anyone. Therefore, knowing that your death must certainly occur, choose another boon.' The Asura then chose: 'Let my death come only from one who has a horse's head and from no other.' I granted the boon accordingly.
+
+"Made arrogant by that boon, the Asura now oppresses sages and gods. In the three worlds there is none who can kill him. Therefore let Tvashtri now place a beautiful horse's head upon Vishnu's body. Bhagavan, becoming Hayagriva, will kill the sinful Hayagriva Asura." Having said this, the Goddess disappeared.
+
+The gods, hearing her instruction, requested the divine artisan to join a horse's head to Vishnu. Tvashtri cut off the head of a horse with a sword and joined it to Vishnu's body. Thus, through the grace of Maya, Hari became Hayagriva. This is the narrative taught there.
+
+At the beginning of his commentary on that chapter, Nilakantha says, "This narrative is stated at the beginning of the Pravargya in the *Shatapatha Brahmana*." Yet the *Shatapatha Brahmana* does not in fact contain the narrative in the form just given. The Kanva recension, at the beginning of the Pravargya, reads in substance:
+
+> The gods once sat down for a sacrificial session - Agni, Indra, Soma, Makha, Vishnu, and the Vishvedevas, but not the Ashvins. Kurukshetra was their sacrificial ground; hence people say that Kurukshetra is the sacrificial ground of the gods. Wherever in Kurukshetra one goes, one should think, "This is the sacrificial ground," for it indeed was the sacrificial ground of the gods. (1)
+>
+> They sat there thinking, "May we obtain splendor; may we become glorious and possess food." In the same manner men now sit for a sacrificial session desiring splendor, fame, and food. (2)
+>
+> They said, "Whichever of us first obtains the excellence of this sacrifice through labor, austerity, faith, sacrifice, and oblations shall become the foremost among us, and that excellence shall belong to us all." "So be it." Vishnu obtained it first and became the foremost of the gods; hence they say, "Vishnu is the foremost of the gods." He is sacrifice; that sacrifice is the Sun. Whoever is able to contain Vishnu is thereby able even now to contain, as it were, the totality of glory. [Editorial reconstruction: the scanned numbering and a few ritual terms in this passage are corrupt, but the sense follows the transmitted *Shatapatha* passage.]
+
+**Source PDF Page 375 - The Actual *Shatapatha Brahmana* Narrative**
+
+The text continues:
+
+> Taking his three-arrowed bow, he [Vishnu/Makha in the ritual narrative] withdrew and stood resting his head upon the bow. The gods did not dare attack him. Termites surrounded him. The gods said to them: "Whichever of you cuts his bowstring, we shall give food; even if water should become available upon the bow, we shall give all nourishment." "So be it." The termites approached and gnawed through the bowstring. When it was cut, the ends of the bow sprang apart and cut off Vishnu's head. (4)
+>
+> It fell with a sound; from its falling the Sun arose. The remaining part fell forward and became what is called *pravargya* [the transcript is damaged in this etymological sentence]. (5)
+>
+> The gods said, "Alas, a great hero of ours has fallen!" Hence the rite is called *Mahavira*. The sap that flowed from him they gathered with their hands, hence [another ritual name] arose. (6)
+>
+> The gods approached him as men approach wealth to obtain it. Indra reached him first; the others followed. Indra encompassed him, and by encompassing him he obtained that glory. Whatever glory Indra possesses is obtained by one who knows thus. (7)
+>
+> That Makha is Vishnu. From him Indra became *Makhavat*; therefore they call him *Makhavan*, for the gods delight in indirect names. To the termites they gave food in accordance with their promise; therefore they now consume whatever is gnawed. (8)
+>
+> Then they divided this Vishnu-sacrifice threefold: the Vasus received the morning pressing, the Rudras the midday pressing, and the Adityas the third pressing; the morning pressing is connected with one meter, the midday with the Trishtubh, the third with the Jagati. By worshipping with the sacrifice, the gods became weary. (9)
+
+The text next introduces Dadhyang Atharvana. He knew the secret by which the head of the sacrifice could be restored and the sacrifice made whole. Indra had warned him: "If you teach this to another, I shall cut off your head." The Ashvins nevertheless desired the teaching from him.
+
+Dadhyang said in effect: "I know the secret by which the sacrifice's head is restored and the sacrifice becomes complete." The Ashvins approached him and asked him to teach it.
+
+**Source PDF Page 376 - Why the *Shatapatha* Does Not Support the *Devi Bhagavata* Story**
+
+Dadhyang replied: "Indra has told me, 'If you teach this to another, I shall cut off your head.' Therefore I am afraid; if he cuts off my head, I shall not survive."
+
+The Ashvins answered: "We shall protect you from that."
+
+"How will you protect me?"
+
+They said: "When you receive us as pupils, we shall cut off your head and place it elsewhere; then we shall bring the head of a horse and put it upon you. With that head you will teach us. When you have taught us, Indra will cut off that horse's head. Then we shall bring back your own head and restore it to you." Dadhyang agreed. They did just this: after he received them, they removed his head and put it away, brought the head of a horse and attached it to him, and with that head he instructed them. When he had instructed them, Indra cut off that head, whereupon the Ashvins restored Dadhyang's own head.
+
+Hence the Rishi's verse says in effect: "Dadhyang Atharvana taught the honey-knowledge to the Ashvins with a horse's head." Thus runs the *Shatapatha* account.
+
+In this passage there is not even the slightest indication of Shakti being prayed to or granting her grace. Nor is there any account at all of Vishnu receiving a horse's head. What is described is Dadhyang Rishi's temporary assumption of a horse's head. Just as in the Diksaniya explanatory passage of the Taittiriya tradition the word *Vishnu* can, according to Sayana's interpretation, refer to the sacrificer, so in this Pravargya explanatory passage too the word *Vishnu* can refer to the sacrificer; or, as was previously established from the *Harivamsha* and related texts, it can refer to a secondary manifestation. 
+
+By contrast, the *Hayashiras Upakhyana* begins with Narayana and expressly says, "the God accompanied by Vidya," thereby identifying Narayana as the husband of Vani, the Goddess who presides over all knowledge. In harmony with the *Brahma-vaivarta* passage already discussed, Shakti is taught as a manifestation of Krishna who is non-different from Narayana. Therefore the idea that, by her grace, Vishnu acquired a horse's head cannot legitimately be imported into Vyasa's account by mere conjecture.
+
+Incarnation narratives are found in differing forms in many Puranas. Where possible, the differences should be supplied or reconciled by omitted details; when that is impossible, they should be understood as differences of kalpa.
+
+**Source PDF Page 377 - The Purport of the *Devi Bhagavata* Account**
+
+Apart from the *Devi Bhagavata*, the relevant works everywhere teach that Bhagavan intentionally assumed the Hayashiras incarnation for the recovery of the Vedas. Hence the distinctive Hayashiras account found only in the *Devi Bhagavata* is to be understood as an *arthavada* intended to encourage those seeking the fruit of Goddess-worship. The ninth Skandha of the *Devi Bhagavata* itself establishes the doctrine of the *Brahma-vaivarta* and therefore has as its highest purport the supremacy of Krishna, non-different from Narayana and inseparably qualified by Shakti. The fifth chapter containing the alternative Hayashiras story has only the subsidiary purport of praise; it is not the principal doctrinal intention. Learned readers should understand it in this way.
+
+For this reason Shankaracharya, in explaining the name *Tirthakara* in the *Vishnu-sahasranama-bhashya*, says: "Having assumed the form of Hayagriva, he slew Madhu and Kaitabha and at the beginning of creation taught all the Shrutis and the other sciences to Virinchi." He thus presents the Hayashiras incarnation exactly as it occurs in Vyasa's *Hayashiras Upakhyana*. The alternative *Devi Bhagavata* story is nowhere cited as authoritative by Shankara or the other ancient authoritative scholars.
+
+Accordingly, the learned Jagannatha, author of the *Rasagangadhara*, says:
+
+> Even if the Lord of Speech himself should say this, or even the presiding Goddess of those words, I am one whose ocean of literature was long ago raised up by remembrance of Hayaanana [Hayagriva].
+
+By this declaration of Hayagriva as the supreme presiding deity of all knowledge, the well-established meaning that his incarnation was for the recovery of the Vedas is proclaimed. In the world too, people everywhere worship Hayagriva precisely because they are convinced that he is the foremost deity presiding over knowledge. The *Vishnu-dharmottara*, after narrating the Hayagriva incarnation in the manner of the *Mahabharata*, says, "One who desires learning should worship the Horse-headed Lord," and the promised fruit is indeed experienced by those devoted to the Upanishadic Hayagriva mantra and its accompanying mantra. There is therefore no room for dispute on this point.
+
+The following should be recognized by intelligent readers as the doctrinal summary established by scripture and tradition. In describing Hayashiras, Vyasa says, "the God accompanied by Vidya," "you alone are accompanied by Vidya," and "moving within all beings together with Vidya." Thus the one accompanied by Vidya is Hayashiras, slayer of Madhu and Kaitabha and restorer of the Vedas to Brahma.
+
+**Source PDF Page 378 - Scriptural and Traditional Synthesis of Vyasa's Teaching**
+
+Similarly, the Narayaniya says, "me, accompanied by Vidya, abiding in the Sun," thereby teaching that Vasudeva who abides in the Sun is likewise accompanied by Vidya. In the *Vishnu Purana* Yajnavalkya praises the Sun with "Salutation to Savitri" and "to him who is to be meditated upon as the form of Vishnu," and the Lord who is thus praised assumes the form of a horse and says, "Let your desired boon be chosen." The Purana further says:
+
+> Those Yajus texts which you studied from me, O best of twice-born men, shall be known as *Vajins*, since the Sun appeared in the form of a horse. The branches of those Vajins are fifteen; the great Kanvas and Yajnavalkya are renowned among them.
+
+Parashara thus connects the horse-form of the Sun with the Vajasaneyi revelation to Yajnavalkya. The Rig Veda calls the ancient Kanva "most Kanva-like, friend of Kanva," and speaks of what is "most *vajin*." In the immediately preceding hymn beginning "Dharma surrounded on every side..." and saying, "As far as Brahman extends, so far extends Speech," the Goddess Speech is taught as the form of Brahman and as the meaning of *dharma*. In accordance with this continuity of meaning, the *Brihadaranyaka* statement, "These pure Yajus formulas, belonging to the Aditya, are proclaimed by Yajnavalkya Vajasaneya," is to be understood with an intentional reference to the horse-form.
+
+The same conclusion follows from Sayana's gloss on the Shruti "the first Gandharva became..." in the Vajasaneyi/Kanva material, where *Gandharva* is explained as "the bearer of the cow, i.e. Speech." The Gandharva is thus the very Lord of Speech (*Vacaspati*) called Vishvakarman in the immediately adjacent hymn.
+
+The *Vishnu Purana* also says:
+
+> He who, unborn, maintained the world in forms such as fish, tortoise, boar, horse, and lion, may he today speak with me.
+
+Because the word "horse" occurs beside "lion," which clearly denotes Narasimha, Parashara intends by "horse" the Horse-headed Lord. Hence, for unprejudiced scholars, Parashara's intention is plain: the horse who taught the Shukla Yajur Veda to Yajnavalkya was Hayashiras.
+
+**Source PDF Page 379 - The Gandharva, Aditya, Hamsa, and Hayashiras**
+
+The *Bhagavata* likewise lists incarnations as "fish, tortoise, boar, Narasimha, Hamsa, royal, Brahmin, and divine forms," where the horse-form is included in the same traditional complex. Elsewhere it says that Hari descended in the horse-faced form and recovered from Madhu the Vedas that had been taken away. [Editorial reconstruction: the verse references in the transcript are damaged, but the identification of the horse-faced incarnation is clear.]
+
+Parashara further says that Aditya, the Sun, arose from Padma [Lakshmi], thereby teaching that Aditya is the Lord of Lakshmi. Accordingly the horse in this context is the Lord of Lakshmi. The *Lakshmi Tantra* says:
+
+> Bhagavan Hrishikesha, together with Padma who is Vidya, lay upon the waters and entered Yoga-sleep.
+
+Together with the Narayaniya statement "me, accompanied by Vidya, abiding in Aditya," this shows that the instructor of the Shukla Yajur Veda is the husband of Vagdevi, called Padma or Vidya. Vyasa expressly says, "Salutation to Vivasvat, Horse-headed, bearer of the four forms," thus identifying Aditya with Hayashiras.
+
+The *Brahma-vaivarta* says, "Salutation again and again to Vani, the presiding Goddess of all knowledge," while the *Lakshmi Tantra* calls her "Mahavidya, Mahavani, Bharati, Vak, Sarasvati." Thus, in expressions such as "accompanied by Vidya," the word *Vidya* denotes Vagdevi. Vyasa's intention is therefore that the giver of the Vedas to Brahma and the giver of the Shukla Yajur Veda to Yajnavalkya are both Hayashiras, the Lord of Vagdevi.
+
+The lexicographical tradition cited by Amara explicitly assigns to *hamsa* such meanings as Vishnu, the Sun, and the horse. Therefore in the Shruti, "The one Hamsa in the midst of the world - he indeed is Agni dwelling in the waters," both modes of the same teacher are intended. The subsequent text calls him "the knower, maker of time, endowed with qualities, all-knowing," and says, "He who first created Brahma and who delivered the Vedas to him...." After declaring, "I became Hayashiras," the Narayaniya concludes its list of ten manifestations with "Hamsa, Kurma, Matsya...." This teaches that in the list the Hamsa is Hayashiras. So too in "the one Hamsa" the word *hamsa* denotes Hayashiras. The Agni said to dwell in the waters there is likewise he, according to the passages already cited earlier.
+
+The Brahmanda tradition says that Mahidasa, born through the austerity of Itara, was Bhagavan Vishnu himself and promulgated the Vaishnava Tantra.
+
+**Source PDF Page 380 - The Etymological Sense of *Shvetashvatara***
+
+In the Rig-Vedic tradition promulgated by Mahidasa, the difficult vow taught in the Vedic recitation is determined to concern the Sattvata Dharma. In the *Rishi-vidhana* of Shaunaka and the *Vishnu-dharmottara*, the eight-verse *Vak-sukta* beginning "I am Rudra..." - which proclaims the immeasurable greatness of Vagdevi, extending to the creation of the universe and the like - is employed for the attainment of eloquence. In the hymn immediately preceding it occurs the mantra speaking of the Hamsa moving in the divine waters; the *Aitareya Aranyaka* explains this as, "They placed that Prana in Speech." It is therefore possible, and doctrinally coherent, to determine that this Prana united with Vagdevi, this Hamsa, is Hayashiras, the deity taught by the Hayagriva Anushtubh mantra.
+
+Earlier it was shown that the Sun who instructed the Shukla Yajur Veda promulgated the Sattvata tradition, that Uparicara Vasu practiced dharma according to that rule, and that the Pancharatra, belonging to the Sattvata succession, is authoritative. After this, the account of Hayashiras is introduced with the term *Vidya*, well known in secret Vedic traditions, precisely to signal that the interpretation should follow the established Pancharatra understanding. The same tradition begins, "Now I shall teach the Hamsa mantra," and gives the meditation, "I worship Hayagriva, accompanied by Sarasvati." Another Pancharatra source says: "The Hamsa is Hayashiras Hari. At the time of Vedic instruction he awakened me and taught me; placing Vagdevi upon his lap, he took refuge in the office of Acharya." These statements confirm that this meaning of *hamsa* accords with Vyasa's intention.
+
+The *Shvetashvatara Upanishad* concludes, "Through the power of austerity and the grace of the God, the wise Shvetashvatara knew Brahman." Earlier it says, "May the greatness of Savitri, the God, impel us," "I yoke for you the ancient Brahman with salutations," and "Let the wise one cross all the fearsome streams by means of Brahman as a raft." Read in the light of what has just been established, *Shvetashvatara* may be understood as "the one who crosses by the white horse": he crosses the fearsome currents through Brahman, together with Vagdevi, in the form of the Horse. This, the author says, is plainly the intention to impartial scholars.
+
+The discussion now turns to the end of the *Brihadaranyaka*, beginning with the rite for one who desires a learned son.
+</details>
+
+</details>
 
 ## (बृ. उ. ६-४-१८) हयशिरश्-शक्तिः (३-४-१) हयशिराः इत्य् उभयं विवक्षितम्
 
@@ -1122,6 +1976,205 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 > चन्द्र-मण्डल-मध्यस्थ-पुण्डरीक-निषेदुषीम् ॥ इति
 
 हरिवंशे (वि. ति) संहितायां, श्री-भागवत-भूमिकायां पुराण-हयग्रीव-शास्त्र्य्-उदाहृत-हयग्रीवावतार-पर-हयग्रीव-तन्त्रे चोक्तेः । तद्-अनन्तरं सप्त-होतृ-हृदय-मन्त्रेषु 'इन्द्रो राजा जगतो य ईशे' इत्य्-अत्र इन्द्र-शब्द इन्द्रान्तर्यामि-परः । परमैश्वर्य-विशिष्टः परो वा । तद्-अनन्तरं 'अन्तर्-आदित्ये मनसा चरन्तम्' इत्य्-आदित्यान्तिर्-वर्तित्वाभिधान-पूर्वकं 'स हरिर् वसु-वित्तमः' इति तस्य हरित्वम् अभिधाय, 'शतँ शता अस्य युक्ता हरीणाम्' इत्य्-उक्तेः । 'पतङ्गम् अक्तम् असुरस्य मायया' इति मन्त्रः असून्-प्राणान्, राति ददातीत्य्-असुरः परमात्मा, तस्य मायया अचिन्त्य-शक्त्या, अक्तम्-अभिव्यक्तम्, पतङ्गम्-आदित्यम् इति सायणीये विवृतः । अत्रापि 'अन्तर्-आदित्ये मनसा चरन्तम्' । इति पूर्वम् उक्तेर् आदित्या-ऽन्तर्यामी विवक्षितः । एवम् एव तद्-अनन्तरं 'पतङ्गो वाचं मनसा बिभर्ति । तां गन्धर्वो ऽवदद् गर्भे अन्तः' इत्य्-अत्रापि । अत्र 'वाचं मनसा बिभर्ति' इति गन्धर्व-शब्दार्थ-विवरणम् । पतङ्ग-गन्धर्व-शब्दाव् एक-व्यक्ति-बोधकौ । एतेन 'आदिद् गन्धर्वो अभवद् द्वितीयः' (वा. का. सं.) इत्य्-अत्र गन्धर्वः - गोर्वाचो धारयिता इति सायण-भाष्योक्तार्थः प्रामाणिक इति सिद्धम् । एतेन वाचस्पति-शब्द-घटित-ग्रह-भाग-हृदयत्वम् अस्यानुवाकस्य स्थिरीकृतम् । एवं च आदित्यान्तर्यामिणो हय-शिरस एव वाचो देव्याः पत्युर् अत्र विवक्षा सिद्धा । एतेन दश-होतृ-मन्त्र-हृदये उपक्रमे ऽपि हय-शिरः विवक्षित इति सिद्ध्यति । तत्र च ब्रह्मणो वेदान् प्रदाता अत्र च याज्ञवल्क्यस्य शुक्ल-यजुर्वेदोपदेष्टा हय-शिरः विवक्षित इति विभागो ऽवसेयः । एतेन होतृ-हृदय-भूतं परमात्म-स्वरूपं वाचस्पति-शब्द-बोध्यं वाग्-देवी-पतिर् हय-शिर इति निर्णीतं भवति ।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 381 - Vagdevi as the Shakti of Hayashiras and Hayashiras as the Intended Self**
+
+At the end of the *Brihadaranyaka*, while prescribing the rite for obtaining a learned son - "Now, if one desires, 'May a learned son be born to me'" - the father is instructed to place his mouth at the child's right ear and say "Speech! Speech! Speech!" three times; and later the mother is addressed with the mantra, "That breast of yours... O Sarasvati, bring it here for nourishment." These passages clearly teach that Vak and Sarasvati bestow learning.
+
+Accordingly, in the earlier *Brihadaranyaka* section beginning "In the beginning there was nothing whatsoever here," the creation extending through Aniruddha is to be understood according to the explanation of Vyasa already established. The one said there to be "established in the waters" is the same one of whom it is later said:
+
+> With that Speech and with that Self he created all this, whatever exists - the Riks, Yajus, Samans, meters, sacrifices, creatures, and cattle.
+
+Here Speech, in the account of the creation of all things, is the Shakti of Aniruddha, the Goddess who presides over all knowledge. Vyasa makes this explicit in the Narayaniya context: "Then again I shall create the world here together with Vidya."
+
+It was also previously shown that in the immediately following Shruti, "He desired: May I sacrifice with a greater sacrifice," the sacrifice whose deity is Hayashiras is intended.
+
+Next the *Brihadaranyaka* says:
+
+> This [Self] alone was here in the beginning, in the form of a person. Looking around, he saw nothing else than himself. He first said, "I am he." Therefore the name "I" arose. ... He became afraid; therefore one who is alone is afraid. He desired a companion. Then he considered, "Since nothing other than me exists, of whom should I be afraid?" Thereupon his fear departed.
+
+The clause "therefore the name 'I' arose" is to be interpreted, in accordance with the saying of Vyasa cited earlier, as referring to the Hayashiras manifestation. In this Upakhyana Vyasa himself determines the sense by saying that "the designation produced by *ahamkara* is a synonymous name" and related statements. Here "being alone" means being without an assistant; that absence of assistance is the cause of fear. In "he desired a companion," the vision or presence of the assistant is intended as the cause of the removal of fear. Thus, in the author's understanding, this entire Shruti context ultimately concerns the Hayashiras manifestation.
+
+The same applies to the fourth, so-called *Shishu Brahmana*. There the word *shishu*, "child," refers to Aniruddha. Bhagavan says to Markandeya:
+
+> I am Narayana by name, bearing conch, discus, and mace. Though not a child, I remain in the form of a child so long as the creatures do not know me.
+
+**Source PDF Page 382 - The *Shishu Brahmana* as Referring to Hayashiras**
+
+Markandeya likewise says:
+
+> In the midst of the waters I behold a vast banyan tree; upon a couch there I behold a lotus-eyed child.
+
+And later:
+
+> Even after a thousand yugas had been completed, that same child spoke to me then: "You have come for refuge, O king; I have been impelled for your good."
+
+Again:
+
+> When the dissolution at the end of the kalpa had passed, I knew that God, your grandsire, to be Aniruddha, the father and Lord of the world.
+
+Since Markandeya elsewhere first narrates the Hayashiras incarnation for the recovery of the Vedas and then says, "One who desires learning should worship the Horse-headed God," the use of *shishu* for Aniruddha confirms that the expression "that head" in the *Shishu Brahmana* can intend Hayashiras. This is what Bhattarya had in view when he explained *tac-chirah*, "that head," as referring to Hayashiras; the point was already established earlier.
+
+In the expression "Speech is the eighth with Brahman," the word *Brahman* means Aniruddha who bears the form of Hayashiras; *Speech* means Vagdevi, his Shakti. Through the grace of Hayashiras, the statement "he shuts out the seven hostile rivals" signifies mastery over the sevenfold aggregate of the senses [Editorial reconstruction: the transcript's compound is damaged, but the sense is conquest of the sense-group].
+
+At the end of the preceding Brahmana the text begins:
+
+> This Person consisting of knowledge takes away, by knowledge, the knowledge of these vital powers.... As a great king, having taken possession of his subjects, moves about as he wishes within his own realm, so this one, taking possession of these vital powers, moves about as he wishes within his own body.
+
+This seems to attribute to the jiva, like a great king, complete independence over the senses. Likewise, before deep sleep the text says, "From this Self all the vital powers go forth," which again seems to make the jiva independent over the senses. But this conflicts with experience, since the senses are many and often act contrary to one's wishes. To remove this objection, the *Shishu Brahmana* is begun.
+
+**Source PDF Page 383 - The Unity of the *Shishu* and *Madhu Brahmanas***
+
+The *Shishu Brahmana* therefore teaches that just as Hayashiras-Aniruddha, by recovering the Vedas for Brahma, made the senses favorable and enabled Brahma to resume creation as before, so human beings too acquire favorable knowledge and mastery over the senses only through the grace of Aniruddha in the form of Hayashiras.
+
+The *Madhu Brahmana* states:
+
+> This Self is the overlord of all beings, the king of all beings. As all the spokes are fixed in the hub and rim of a wheel, so all beings, all gods, all worlds, all vital powers, and all these selves are fixed in this Self.
+
+Thereby the one earlier called a "great king," from whom the vital powers were said to go forth, is simultaneously taught to be the one in whom all the vital powers, gods, worlds, beings, and individual selves are fixed. The dependence of the jivas upon him is therefore firmly established.
+
+It is precisely after considering the unity of these two Shrutis - the going-forth passage and the passage concerning all beings being fixed in him - that teachers of the tradition explain "from this Self" by the analogy of the royal prince taught by the Dramida Bhashyakara. This meaning is also evident in Shankara's commentary. Where kingship is predicated of the Supreme Self, the same passage also says that all individual selves are established in him; therefore real distinction between jiva and Supreme Self, not identity of nature, is the Shruti doctrine intended by Dramidacharya. This is clear to impartial scholars.
+
+Immediately afterward the transcendent form of the Supreme Self and its being beyond ordinary experience are taught. From this it follows that the Supreme possesses innumerable forms for the sake of showing grace to devotees. The previously discussed Hayashiras form is therefore also a form assumed for the sake of devotees seeking mastery of the senses.
+
+At the end of the sixth section, in the Maitreyi Brahmana, the text begins, "The Self, my dear, is to be seen, heard, reflected upon, and meditated upon," and later says, "Of this great Being this is the breath: the Rig Veda, Yajur Veda, Sama Veda...." Since the third section had already said, "With that Speech and with that Self he created all this," the Self intended here also is the Lord accompanied by Vagdevi.
+
+The *Aitareya Aranyaka Upanishad* likewise teaches fruits obtained through the grace of Vagdevi, the Shakti of Hayashiras, and through Hayashiras himself. Near the end of the third Aranyaka it begins: "Now this indeed is the secret teaching of all Speech; all these are the secret teaching of all Speech...." It then compares divine Speech with a divine vina and the human vina as its imitation, saying that one who knows that divine vina becomes one whose speech is heard and respected.
+
+**Source PDF Page 384 - The Final Sections of the Third *Aitareya Aranyaka***
+
+The text continues that one who knows this divine vina becomes famous across the earth; wherever learned men speak upon matters of Speech, he is recognized there. Thus meditation upon Vagdevi as the divine vina gives universal excellence, fame filling the earth, and recognition in assemblies of learned speakers.
+
+It then says that if, in an assembly where one is studying or speaking, one should fail to shine, one should repeat the following Rik:
+
+> Covered by the lips, not noisy, enclosed by the teeth, purified - O sovereign of all Speech, make me speak beautifully here.
+
+This is the mantra beginning "covered by the lips," the accompanying mantra of the Hayagriva mantra. Its repetition is thus expressly assigned the fruit of mastery of speech and brilliance among learned assemblies.
+
+The next section says, in substance, that Krishna Harita used to cite a teaching resembling a Vak-Brahmana: Prajapati, having created creatures, became dispersed; the Year gathered himself together by means of the meters; therefore it is called *samhita*. In that Samhita a certain phoneme is strength and another is Prana, the Self. One who knows those sounds in their conjunction knows the Samhita endowed with strength and Prana and attains long life. The Kavashaya Rishis who knew this would say: "Why should we continue to study? Why should we sacrifice? For we offer Prana into Speech and Speech into Prana. From where there is arising, there is also dissolution."
+
+Thus, after indicating the purpose of the Hayashiras incarnation, the text teaches the Vishnu, Jishnu, Krishna, Speech, and Prana Samhitas. Here the words *Year* and *Prajapati* refer to the Four-faced Brahma; *meters* means the Vedas. His dispersion was caused by the theft of the Vedas by Madhu and Kaitabha; his reintegration was accomplished after he received the Vedas through Hayagriva's grace.
+
+Sayana, referring back to the earlier Aitareya teaching that "Prana is the form of heat," takes *Prana* in "Prana is the Self" in that sense. In truth, however, according to the *Lakshmi Tantra* the inner Vyuha beginning with Aniruddha is intended. It says, in effect, that the letters/forces are to be known as belonging to Aniruddha, Lord of the gods, and that from Vasudeva arises Sankarshana, from him Pradyumna, and from him Aniruddha. Thus the word *Prana* can denote the inner Vyuha extending from Aniruddha back to Vasudeva. It is this Hayashiras who is intended in the phrase "we offer Prana into Speech," in agreement with the previously discussed Hayagriva accompanying mantra.
+
+**Source PDF Page 385 - "When Speech Speaks" and "Friend Vishnu"**
+
+The *Vrddha-Harita Smriti* says, in the previously cited passage beginning with the sound that is strength, that "this itself is called Vishnu, Krishna, and Jishnu." Accordingly, the Vishnu-Jishnu-Krishna Samhitas are intended in the Aitareya section. Elsewhere it is said that after Brahma had reintegrated himself with the Vedas restored through Hayashiras' grace, Madhu and Kaitabha were slain in the forms of Vishnu and Jishnu. Hence Hayashiras is intended also by "Prana is the Self."
+
+In the Rig-Vedic hymn beginning *Asya vamasya* (1.164), the word *Vishnu* occurs in mantra 36 and *Krishna* in mantra 47. The mantra beginning "The cow lowed forth..." is connected with the Hayagriva mantra and its accompanying mantra; "Speech is fourfold" belongs to the Ashvalayana ten-verse set; and "That breast of yours..." is of the same class as the mantra at the end of the *Brihadaranyaka*. Since the Ashvalayana ten-verse sequence includes the Hayagriva accompanying mantra "When Speech speaks..." and is immediately followed by "the divine Speech," the remaining verses of that set too are most naturally understood as concerning the Shakti of Hayashiras. Since "That breast of yours..." is prescribed for obtaining a learned son at the end of the *Brihadaranyaka*, it too clearly concerns the Shakti of Hayashiras.
+
+Hence the final section of the third *Aitareya Aranyaka* intends three related complexes: Vishnu-Jishnu, and Speech-Prana. The same section had earlier taught Speech and Prana under the forms of Brihat and Rathantara and then cited two mantras, "Rathantara was brought by Vasistha" and "Bharadvaja made Brihat for Agni." The Vyuha-Hayagriva meaning of those mantras was already established earlier.
+
+After the two mantras "When Speech speaks" - the Hayagriva accompanying mantra - and "the divine Speech," comes the prayer used in connection with the slaying of Vritra:
+
+> Friend Vishnu, stride widely.
+
+Here Vishnu is Aniruddha bearing the form of Hayashiras. This accords with the passages in the Ashvamedhika and Shanti Parvans stating that Indra, encouraged by Vasistha with the Rathantara, was freed from the obstacle caused by Vritra. The same complex includes the Rig-Vedic mantra concerning those who stood away from Vritra.
+
+**Source PDF Page 386 - The *Madhu Vidya* as Hayagriva-Brahmavidya**
+
+Because the Vritra hymn containing the word *hamsa*, the immediately following *Vak-sukta*, and the previously explained Speech-Prana Samhita form one coherent sequence, the word *Vishnu* in the well-known statement, "Then Indra, intending to slay Vritra, said: 'Friend Vishnu, stride widely,'" is also thereby explained as referring to Hayashiras in this context.
+
+In the Sarasvati hymn containing "May the Goddess Sarasvati favor us," one of the Ashvalayana ten-verse mantras prescribed by Shaunaka for eloquence, Sarasvati - the Shakti of Hayashiras - is called the slayer of Vritra. This is to be understood through her instigation and permission and through the grace of both the divine Couple: the slaying of Vritra ultimately rests on Sarasvati's grace.
+
+It is indeed said in many places that Indra slew Vritra with a weapon fashioned from the limbs given by Dadhyang Rishi at the request of the Ashvins. Yet the Shanti Parvan explicitly states, "Bhagavan Vishnu entered Indra's thunderbolt," and teaches that Vritra was slain only through Vishnu's entry into the thunderbolt. Since the word *Vishnu* there has the same referent as the Vedic *Vishnu* in the preceding mantra, the weapon made from Dadhyang's limbs did not possess by itself the power to slay Vritra; its efficacy depended upon its relation with Hayashiras.
+
+The *Bhagavata* says, in substance:
+
+> Dadhyang Atharvana entrusted to Tvashtri [the teaching/armor] of my own nature, which Tvashtri then gave to Vishvarupa....
+>
+> Requested by you Ashvins, the knower of dharma will give his limbs; from them the best of weapons will be fashioned by Vishvakarman.
+
+Because Dadhyang is here connected with the teaching of the Narayana armor, his contemplation of the *Narayana-kavaca* is established. The power belonging to Dadhyang must therefore be understood as arising from that contemplation. The same principle applies to the body of Dadhyang Rishi used as the material of the weapon.
+
+The sequence also clarifies the two expressions in the *Madhu Brahmana* concerning Tvashtri and related figures. Vishvarupa is connected with Dadhyang Atharvana, and Indra receives the Narayana armor through Vishvarupa. Since it was previously established that the words *Atman* and *Brahman* in the *Madhu Brahmana* refer to Hayashiras, the *Madhu Vidya* is established as Hayagriva-Brahmavidya. The secret taught by Dadhyang, teacher of the *Madhu Vidya*, is therefore itself a form of Hayagriva-Brahmavidya.
+
+**Source PDF Page 387 - The Two Vishvakarman Hymns Refer to Hayashiras, Lord of Vagdevi**
+
+This meaning is supported by the Puranic description of the *Bhagavata* which mentions "Hayagriva-Brahmavidya" together with the slaying of Vritra. The commentary known as the *Krama-sandarbha* also explains "Hayagriva-Brahmavidya" there as the *Narayana-kavaca*. Thus the grace of Hayashiras is the ultimate cause of Vritra's destruction.
+
+Since Shruti establishes that the Lord of Vagdevi is the underlying power in the slaying of Vritra, the two Vishvakarman hymns of the Taittiriya and Vajasaneyi traditions - prescribed after Vritra's death for removing the sin of Brahmin-slaying and containing the mantra "Indra slew Vritra" - must likewise have Hayashiras, Lord of Vagdevi, as their principal object. Even though the order of the two hymns differs between the Taittiriya and Vajasaneyi recensions, their subject is one. The mantra "O Vishvakarman, by the increasing oblation you made Indra a protector and invulnerable" can therefore be understood as teaching that Indra became invulnerable to Vritra through this divine power.
+
+The Hayashiras-reference of these hymns is determined by the words *Gandharva* and *Vacaspati* occurring in them: "The first Gandharva became..." and "Vacaspati Vishvakarman...." All the supreme, middle, and lower divine bodies taught by "those supreme abodes of yours" can indeed be understood under the *Brihadaranyaka* declaration "Indra moves in many forms through Maya." Nevertheless there can never be any suspicion of severance or destruction concerning the Supreme Body, which in both traditions is taught as possessing unsurpassed majesty.
+
+The phrase "in the navel of the Unborn One is the one [support] in which this whole universe is established" should not, as in a merely cosmological interpretation, refer to the cosmic egg. It refers to the lotus arising from Bhagavan's navel. Bhishma says:
+
+> In the navel of the Unborn One is the one lotus in which the universe is established - the lotus of the Lotus-eyed Lord; to that Lotus-Self I bow.
+
+This meaning is explicit in the commentary on verse 14 of Yamunamuni's *Stotra-ratna*, and likewise in Ananda Tirtha's commentary on the first Brahma-sutra. Here the word *aja*, "unborn," denies a birth produced by karma. Immediately afterward, when the Vishvakarman hymn says "the God Vishvakarman was born," the birth of the Four-faced Brahma is intended, as the *Stotra-ratna* commentary makes clear.
+
+**Source PDF Page 388 - Agreement of the Acharyas and the *Suvarna-gharma* Passage**
+
+In his commentary on the preceding verse of the *Stotra-ratna*, the Acharya cites passages from the *Hayashiras Upakhyana* and, by means of Bhishma's statement from the *Mahabharata*, determines the meaning of the Shruti "in the navel of the Unborn One...." From this it is plain to impartial scholars that the Acharya understood "the first Gandharva became..." as referring to the Hayashiras incarnation.
+
+The Vishvakarman hymn first says "Vishvakarman was born" and then "he became the Gandharva." The birth of Hayashiras therefore cannot be a karmically caused birth. Rather, Aniruddha, in accordance with the phrase "those supreme abodes of yours," voluntarily assumed a Supreme Body and thereby manifested as Hayashiras. Consequently, when the *Shatapatha* says "they cut off Vishnu's head," it must refer to a body of Vishnu other than the Supreme Body; nothing in that statement can diminish Vishnu's supremacy. Moreover, the *Shatapatha* passage itself does not say that Vishnu then acquired a horse's head, nor does it contain any account of Shakti. Dadhyang Rishi is said there to assume a horse's head solely in connection with the *Madhu Vidya*, which is Hayagriva-Brahmavidya and closely linked with the Narayana armor.
+
+The same doctrine is present in the *Suvarna-gharma Anuvaka*. Statements such as "This Self is king of all beings," "Indra moves in many forms through Maya," and "a hundred tens of horses are yoked to him" are echoed there in expressions such as "the Self of Indra moving tenfold," "Indra is king who rules the world," and "hundreds upon hundreds of his horses are yoked." Thus the supremacy of Hari and of Hayashiras, his manifestation, is expressed there too.
+
+In the *Caturhotriya Brahmana*, the mantras of this Anuvaka are identified as the "heart" of the four-Hotri, five-Hotri, six-Hotri, and seven-Hotri sections. Sayana explains *heart* here as "secret" or "essential reality": these mantras reveal the truth, namely the nature of the Supreme Self, and therefore the Anuvaka is called the Heart.
+
+The *Bhagavata* has Bhagavan say to Uddhava:
+
+> Hear from me how a person, having attained twice-born status as prescribed by his own Veda, should worship me with devotion and faith. ...
+>
+> Having installed me in an image and so forth and duly arranged the limbs, he should worship me with the appropriate services....
+
+**Source PDF Page 389 - The Heart-Mantras and the Meaning of the Graha Sections**
+
+The Lord continues:
+
+> By both Veda and Tantra one should worship me for accomplishment in both realms. ...
+>
+> By the *Suvarna-gharma Anuvaka*, by the Mahapurusha Vidya, by the Purusha Sukta, and by Saman chants such as the royal Samans....
+
+Thus Bhagavan himself assigns this Anuvaka to the worship of Vasudeva.
+
+In the first portions of the Dasha-Hotri, Catur-Hotri, Shad-Hotri, and Sapta-Hotri mantra-groups, which form the corresponding Graha sections, the word *Vacaspati* occurs. The *Ahirbudhnya Samhita* explains in the first Graha section:
+
+> Vak is the supreme Vaishnavi Shakti, whose nature is Shabda-Brahman; Vacaspati is her Lord....
+
+It further explains the words of the final Shruti of the Sapta-Hotri Graha section, "Salutation to Heaven, salutation to Earth, Svaha," by saying that Heaven and Earth are the parents, while Sri is their sovereign Goddess. Accordingly, in "He knew the golden Gharma, the Self of Indra moving tenfold," the partial manifestations of Hari are intended, just as in the *Brihadaranyaka*.
+
+Next comes the statement, "Moving with the mind within the ocean, Brahman found the ten Hotris." Here Aniruddha bearing the form of Hayashiras is intended. The following words, "Having entered within, ruler of men, Self of all," make the same point. Since "the Self of Indra" and "where all the Vedas become one" both ultimately refer to the single universal Inner Ruler, the Vedas are said to become one because they possess one and the same referent.
+
+The same interpretation continues in the later Heart-mantras. Just as "having entered within, this maker" is repeated in the Catur-Hotri Heart, the Shad-Hotri Heart begins from the same expression and then says:
+
+> Moving with the mind within the Moon; though dwelling together with him, the gods do not know him; the Self of Indra moves a hundredfold.
+
+This corresponds to the Hayashiras descriptions:
+
+> Moving within all beings together with Vidya, praised by the gods and by the best of divine sages....
+
+**Source PDF Page 390 - "Within the Moon" and "The Winged One Bears Speech"**
+
+The *Harivamsha* continues:
+
+> The mighty Hari, Hayashiras, then remembered that divine body.
+
+Other sources meditate:
+
+> I worship Hayagriva, resembling a mountain of crystal, dwelling in the center of the lunar orb, accompanied by Sarasvati.
+
+and:
+
+> Having assumed the Hayagriva form, whose nature is Existence-Consciousness-Bliss, seated upon the lotus in the center of the lunar orb....
+
+These descriptions occur in the relevant Samhitas and Hayagriva traditions cited in the *Bhagavata* introduction. They confirm that the phrase "moving within the Moon" can refer to Hayashiras.
+
+Next, in the Sapta-Hotri Heart-mantras, the expression "Indra is king who rules the world" uses *Indra* for the Inner Ruler of Indra, or for the deity qualified by the Supreme Lord. Then the text says "moving with the mind within the Sun," first declaring that he abides within Aditya and afterward calling him *Hari*. It further says that hundreds upon hundreds of his *haris* are yoked to him.
+
+The mantra "the winged one, manifested through the Maya of the Asura" is explained by Sayana as follows: *Asura* is the Supreme Self, "he who gives the *asus*, the vital breaths"; *Maya* is his inconceivable power; *akta*, "anointed/manifested," means made manifest; *patanga*, "the winged one," means the Sun. Since the preceding text already said "moving within the Sun," the Inner Ruler of Aditya is intended here as well.
+
+The immediately following mantra says, "The winged one bears Speech in the mind; the Gandharva declared her within the womb." Here the phrase "bears Speech in the mind" itself explains *Gandharva*. The words *patanga* and *Gandharva* denote one and the same divine individual. Thus Sayana's explanation of "the first Gandharva became..." as "the bearer of the cow, i.e. Speech" is shown to be authoritative.
+
+This further confirms why the Anuvaka containing the word *Vacaspati* is the Heart of the Graha sections. The intended deity is Hayashiras, Inner Ruler of Aditya and Lord of Vani. Consequently Hayashiras is intended even at the beginning of the Dasha-Hotri Heart. There, as throughout this discussion, the same Hayashiras who restored the Vedas to Brahma is also the teacher who gave the Shukla Yajur Veda to Yajnavalkya.
+</details>
+
+</details>
 
 ## (अ. वे. सं) प्रथमत्रिषप्तीयसूक्तस्य "प्रातर् अग्निम्" इत्य् आदेश् च हयाशिरः परता
 
@@ -1282,3 +2335,220 @@ title = "०४ तत्त्वं जिज्ञासमानानाम
 वाग्-देवी-पतेर् हय-शिरसो ऽनुग्रहेण याज्ञवल्क्येन 'तत्-स्थत्वाद् अनुपश्यन्ति ह्य्-एक एवेति-साधवः ।' इति सिद्धान्तितो ऽर्थः 'तत्त्वं जिज्ञासमानानाम्' इति श्लोके सङ्गृहीत इत्य्-अयम् अर्थः 'अध्यासीन-तुरङ्ग-वक्त्र-विलसज्-जिह्वाग्र-सिंहासनाद् आचार्याद् इह देवतां समधिकाम् अन्यां न मन्यामहे । यस्यासौ भजते कदाचिद् अजहद् भूमा स्वयं भूमिकां मग्नानां भविनां भवार्णव-समुत्ताराय नारायणः' इत्य्-अत्र-अन्ते नारायण-शब्द-प्रयोगेण सूचित इति दिक् ॥
 
 [392_1]: तत्पूर्वे 'गुरुः प्रसिद्धम्' इत्य्-उक्तत्वात् ''यो वेदान् प्रहिणोति तस्मै ।' इदं गुरुत्वं हय-शिर-उपाख्याने
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Source PDF Page 391 - The Atharva-Vedic Trishaptīya Hymn and "Prātaram Agnim" as Referring to Hayashiras**
+
+The same division is to be recognized here. By the preceding discussion it has been determined that the Supreme Self who constitutes the "heart" of the Hotri sections, denoted by the word *Vacaspati*, is Hayashiras, Lord of Vagdevi.
+
+At the beginning of the Atharva Veda occurs the four-verse Trishaptīya hymn beginning "Those who move around in the three-and-seven...." Kauśika assigns this hymn, in his Sutra, to rites for producing *medha*, intelligence. The word *Vacaspati* is repeated in it. Beginning with "The first rites for producing intelligence," he prescribes several such acts and, in the Upanayana section, says that a brahmacarin who desires intelligence should offer ghee with this hymn for intelligence and longevity. At the Upakarma too he directs the teacher to have the student recite the Trishaptīya hymn line by line.
+
+The clause "May we be united with what has been heard; may we not be separated from what has been heard" therefore means: through the grace of Hayashiras, Lord of Vagdevi, may the meaning of the Veda and Shastra that has been studied be properly obtained, and may there never be separation from it. The meaning of "may we not be separated from what has been heard" was already made explicit from the *Hayashiras Upakhyana*.
+
+Kauśika likewise prescribes the eight-verse *Vak-sukta* beginning "I move with the Rudras..." for producing intelligence and for securing eloquence, including an offering when a young child lies in its mother's lap; in the Upanayana section he again prescribes a ghee-offering with it for intelligence and longevity. Because of this close ritual unity, the Trishaptīya hymn too is to be understood as referring to Hayashiras, Lord of Vagdevi.
+
+This agrees with the final Shruti of the *Shvetashvatara*: "For the great soul who has supreme devotion to God and, as to God, so to the Guru, these meanings that have been declared become manifest." Earlier in that same Upanishad, the one described as the Guru of Brahma is he "who first created Brahma and delivered the Vedas to him" - Hayashiras. Hence the Guru intended in the final verse is he. The repeated *Vacaspati* of the Atharva-Vedic opening Trishaptīya hymn therefore has precisely the meaning just stated.
+
+This also determines the hymn beginning "In the morning Agni..." Kauśika, after beginning the section on rites for producing intelligence, assigns that hymn too to such a rite. Therefore it also concerns Hayashiras. The *Parashara Samhita* explicitly says that one should repeat the Hayagriva mantra with the hymn beginning "In the morning Agni...." Although in the Rig and Atharva Vedas the hymn is transmitted separately from the *Nasadiya* hymn, in the Taittiriya Brahmana it is recited immediately after "There was neither non-being nor being...."
+
+**Source PDF Page 392 - The Meaning of the *Nasadiya Sukta***
+
+The first of those hymns, "There was neither non-being nor being," was already shown to refer to Narayana. In "That One breathed without wind by its own power (*svadha*)," the word *svadha* indicates the Lord qualified by Lakshmi, in accordance with the explanatory text, "You are Svadha, purifier of the worlds." This is the sense accepted in the discussion of the Brahma-sutra "and because he is the highest."
+
+The *Ahirbudhnya Samhita* expands the opening "Then there was neither non-being nor being" by saying:
+
+> Narayana is the Supreme Brahman, and that Shakti is Narayani. The two, all-pervading and exceedingly subtle, abide as though one Reality.
+
+This was established earlier as a proper explanatory expansion. Therefore, in "through the greatness of darkness the One was born," the pure Vyuha creation is intended; in "Svadha was below, the power above," "Who truly knows? Who here can declare whence this creation arose?" and the succeeding verses, the Samhita-based meaning is that Lakshmi is subordinate and her Lord supreme, while the one qualified by Lakshmi is both material and efficient cause.
+
+Vyasa himself indicates that the hymn bears this meaning by the present Upakhyana's declarations: "Darkness alone existed; nothing was known. From darkness arose Brahman, darkness whose nature is the primal nectar. The God was accompanied by Vidya," and by the Narayaniya statements, "I shall dwell alone together with Vidya" and "Then again I shall create the world here together with Vidya." After the Upakhyana and *Harivamsha* statements "the God accompanied by Vidya" and "you alone are accompanied by Vidya," the Hayagriva incarnation is described. Thus Vyasa too shows that in the Taittiriya Brahmana the hymn "In the morning Agni..." following the *Nasadiya* hymn is to be understood as concerning Hayagriva.
+
+In the *Mokshadharma* it is said: "A wise man should gather the essence from many large and small Shastras, just as a bee gathers honey from flowers." Later the fruit of contemplating the twelve- and eight-syllabled mantras is taught. Throughout those discussions Vasudeva is declared to be Brahman and the supreme Reality.
+
+In the Narayaniya, after the authority of Pancharatra has been highly praised, the text teaches that in the age of Kali and thereafter conduct according to the Pancharatra rule described in the Bhishma Parvan remains authoritative. It then explains the difficulty of the Ekantin Dharma and the fact that only a few can practice it.
+
+**Source PDF Page 393 - The Narayaniya and the *Narayana Upanishad* Have One Purport**
+
+In the three chapters containing Krishna's teaching to Arjuna, while the names beginning with Narayana are explained, the identity of Krishna and Hayashiras is taught. In the *Hayashiras Upakhyana* itself the text begins, "The Lord, creator of the world, sovereign Narayana, Virat," and after narrating the Hayashiras incarnation declares, "The Vedas have Narayana as their highest object," and, "For those who desire to know Reality... Hari Narayana is the Lord." In accordance with the Janaka-Yajnavalkya statement, "Because he abides in them, the good perceive them as one," the relevant mode of unity is also taught.
+
+In the immediately following chapter, the text begins:
+
+> When the armies of the Kurus and Pandavas had drawn up for battle and Arjuna's mind was dejected, the Bhagavad Gita was spoken by Bhagavan himself.
+
+It continues: "This Dharma was taught in summary form in the Harigita according to method and order" and "This Dharma proceeds directly from Jagannatha Narayana" and "It is difficult to understand and difficult to perform; nevertheless the Sattvatas always uphold it." Thus what is taught briefly in the Gita is taught in detail in Pancharatra and is to be practiced.
+
+When the question is then raised why many Brahmanas do not practice it, the reply says:
+
+> That man whom Madhusudana beholds at the time of birth is to be known as sattvic; he is indeed one who reflects upon liberation.
+
+Thus only one who receives Madhusudana's glance at birth is inclined toward liberation; one who receives some other destiny is not. In stating all this, Vyasa has the *Narayana Upanishad* as his foundation.
+
+Its declaration "the one Narayana abiding in all beings" is precisely what is unfolded in the Janaka-Yajnavalkya statement "because he abides in them" and in the *Hayashiras Upakhyana*'s "For those who desire to know Reality...." This was already shown earlier.
+
+Immediately before that, the Shruti says: "The son of Devaki is devoted to Brahman; Madhusudana is devoted to Brahman." Here "son of Devaki" denotes Krishna, instructor of the Gita to Arjuna. *Madhusudana* denotes the giver of the Veda and Pancharatra to Brahma. The use of "son of Devaki" instead of simply "Krishna" is intended also to disclose that Devaki herself is related to both Krishna and the Hayashiras form.
+
+After the incarnation of Krishna, Devaki praises him:
+
+> Salutation to you, Lord of all the gods; salutation to you, Madhusudana....
+>
+> Salutation to you who have arisen in my womb in the form of Rig, Yajus, and Saman; salutation to Krishna, who assumes manifold forms through his own Maya, who is the oblation....
+
+Immediately afterward she also employs the Hayagriva Anushtubh mantra. Thus the supremacy of both forms is established.
+
+**Source PDF Page 394 - The *Vishnu-dharma* as an Explanation of "The Son of Devaki" and "Madhusudana"**
+
+The *Vishnu-dharma* explicitly cites the Shruti "The son of Devaki is devoted to Brahman; Madhusudana is devoted to Brahman," then introduces a Narayana-Narada dialogue. After hearing the words of the divine sage, Bhagavan Vishnu, Vacaspati himself, speaks to Narada for the welfare of the world:
+
+> Placing Om at the beginning and bowing to me, O giver of honor, he should, with concentrated and purified mind, utter this mantra....
+>
+> I belong to that Bhagavan, and he eternally belongs to me. I do not perish for him, nor does he perish for me....
+>
+> I have taken refuge in that very one: I am his and he is mine - Narayana, the eternal sole support of his devotees.
+
+In this way the meaning of the Ashtakshara is explained. Later, after Devaki's praise of Krishna, Shaunaka says:
+
+> Thus praised continually by the Goddess Devaki, Madhusudana, in the form of a child, spoke these words while Vasudeva listened.
+
+By this Shaunaka clearly elucidates the meaning of the Upanishadic expression.
+
+In another passage, while narrating the Matsya incarnation, the text first says:
+
+> The Vedas beginning with Om departed from Brahma, who was born from the Unmanifest, and went to Rasatala.
+>
+> Krishna, reclining on the serpent couch, made a second body of his own in the form of a fish and immediately entered Rasatala.
+>
+> The Embodiment of the Veda then brought the Vedas back to Brahma.
+
+Yet, following another Puranic form of the narrative, it does not there attribute the theft directly to Madhu and Kaitabha. Elsewhere the same Shaunaka says:
+
+> Hari, again returned to the serpent couch after [dealing with] Madhu and Kaitabha, became Hayashiras and recovered the stolen Vedas.
+
+**Source PDF Page 395 - The Sun Who Promulgated the Shukla Yajur Veda and Pancharatra Is Hayashiras**
+
+Shaunaka also says:
+
+> Becoming a fish, I recovered from Patala those very Vedas that had been stolen; and after they had been taken by Madhu and Kaitabha, I gave them back as Hayashiras.
+
+By this Shaunaka determines that *Madhusudana* in the doctrinal context is not the fish but Hayashiras.
+
+It was shown earlier, from the *Hayashirsha Pancharatra*, that the same Lord who gave the Vedas to Brahma also taught Pancharatra. Therefore, in the previously cited verse "having adopted the Sattvata rule which issued in ancient times from the mouth of the Sun," the word *Sun* must likewise refer to that Sun who instructed the Shukla Yajur Veda - namely Hayashiras.
+
+For this reason, in the Janaka-Yajnavalkya dialogue Yajnavalkya, who knew the truth of the Shukla Yajur Veda through the grace of its Shakti Vagdevi, declares, "Because he abides in them, the good perceive them as one"; and in the *Hayashiras Upakhyana*, the verse beginning "One Reality..." becomes a harmonious exposition of the immediately preceding *Narayana Upanishad* statement "the one Narayana abiding in all beings."
+
+This also clarifies the accompanying Hayagriva mantra, "Saspari moves, overcoming...." In the words "the daughter of the Sun," the daughter related to the Sun in the form of Hayashiras, who fulfilled Yajnavalkya's desire, is intended. The ritual applications of this mantra and the following mantra were cited earlier from the *Vishnu-dharmottara* and *Rishi-vidhana*.
+
+Sayana too recounts the traditional history of Saspari: at the sacrifice of King Saudasa, through the power of Vasistha, Vishvamitra's excellent Speech was overcome. Defeated by Vasistha, the son of Gadhi became speechless. Then the celestial Sun-goddess named Saspari, brought from the house of the Sun by Jamadagni, was given to him; coming to the Kushikas, that Speech removed his loss of speech. This interpretation does not conflict with the doctrine established here.
+
+**Source PDF Page 396 - Saspari, the Sun-Hayagriva, and Vagdevi**
+
+The same meaning follows from the Rig-Vedic line corresponding to the Sapta-Hotri Heart mantra: "The winged one bears Speech in the mind; the Gandharva declared her within the womb." Therefore "the daughter of the Sun" has precisely the sense given above. It is thus established that the teacher of both Shruti and Pancharatra to Brahma, and the instructor of the Shukla Yajur Veda to Yajnavalkya, is the Sun in the form of Hayashiras, Lord of Vagdevi.
+
+Just as terms denoting a horse in general - "most *vajin*," "the Gandharva declared her," "the Sun became a horse" - designate Hayashiras, so too the teacher of the Veda to Brahma is designated through the same type of terminology, following the Shruti "the first Gandharva became the second...." In the *Padma Purana*, Suta answers Shaunaka:
+
+> By churning the ocean of Shruti with intelligence as the churning-stick, he caused the moon of the Mahabharata to arise in the world. Know Krishna Dvaipayana Vyasa to be Lord Narayana himself; who other than the Lotus-eyed One could compose the Mahabharata? Therefore, having approached him....
+
+The passage continues:
+
+> In the beginning Brahma remembered the Purana, the first among all Shastras, holy, a means to the three human ends, extending to a hundred crores of verses.
+>
+> In all the worlds Keshava, assuming the form of a horse, at Brahma's command recovered the Vedas.
+>
+> The four Vedas with their limbs and the Puranas without remainder he recovered in the form of a fish at the beginning of the kalpa from the ocean of water.
+>
+> The all-pervading Lord, while within the waters, related all this; hearing it, the Four-faced one then proclaimed each of the four Vedas.
+
+**Source PDF Page 397 - The *Padma Purana*, the *Shrimukha*, and the *Shri-sukti***
+
+Here Keshava is designated by an ordinary word for "horse," following the same Vedic usage found in the Taittiriya and Vajasaneyi statements "Vishvakarman was born... the first Gandharva became the second."
+
+Parankusha Muni likewise, knowing that the teacher of the Vedas to Brahma and of the Shukla Yajur Veda to Yajnavalkya is referred to in Shruti and Purana by a general word for horse, uses the ordinary horse-word in a verse of the *Shrimukha Sukta* to designate the God of gods who creates and protects the whole universe. In the immediately following verse the greatness of Krishna is displayed. Thus, while explaining the remaining portions of the *Narayana Upanishad*, Parankusha Muni reveals the meaning of "The son of Devaki is devoted to Brahman; Madhusudana is devoted to Brahman."
+
+The *Padma Purana* places Hayashiras first and Matsya afterward; the same order is reflected here. Having heard Suta's explanation in the *Padma Purana*, Shaunaka in this context explains the significance of the word *Devaki* in Shruti and identifies Madhusudana specifically with Hayashiras. Parankusha Muni follows the same determination.
+
+Parakala Muni likewise had the fortune of receiving the mantra and its meaning directly from the Supreme Lord. In his own work called the *Shri-sukti*, the first decade of the first century repeatedly uses the name Narayana; in two verses of the fifth and seventh centuries he narrates the history of Hayashiras; near the end of the eleventh century he uses the name Madhusudana immediately before the final verse, and the final verse teaches Krishna. By bringing the original mantras to light in this order, he properly reveals the purport of the *Narayana Upanishad*.
+
+In the first verse of the seventh century he teaches the birth of the Four-faced Brahma from the lotus at the navel of the Lord reclining on the ocean; in the second verse, the Hayashiras incarnation; in the following verses, this and the other incarnations together with Krishna; and in the final verse, Matsya. It should therefore be understood that Parakala Muni too regarded the *Madhusudana* of the Shruti as primarily Hayashiras in this context.
+
+**Source PDF Page 398 - Why the Horse-headed Form Was Assumed, and the Correspondence of Krishna and Hayashiras**
+
+The Shruti's two expressions "son of Devaki" and "Madhusudana" thus teach two incarnations, Krishna and Hayashiras. By distinguishing them from incarnations such as Narasimha, the text also suggests the specific rationale of the Hayashiras form.
+
+The *Katha Upanishad* says:
+
+> But he who possesses discriminative knowledge, with mind always controlled - his senses are obedient, like good horses to a charioteer.
+
+By assuming a horse-form specifically in the head, the Lord reveals this teaching: for human beings of purified mind and right knowledge, mastery of mind and the other senses brings happiness, just as good horses obey a charioteer. Immediately after Hayashiras assumes that form, gives back the Vedas, and bestows knowledge, Brahma's sorrow - produced by his inability to create when the Vedas had been stolen - is removed and happiness arises.
+
+By producing knowledge that causes the growth of sattva through the Hayashiras form, the Lord removes the obstruction produced by rajas and tamas in Brahma. When knowledge causing the increase of sattva sets the senses moving like well-trained horses, the obstruction of rajas and tamas ceases. Since the Four-faced Brahma represents the aggregate of embodied souls, the account also teaches that in the world only those sentient beings who obtain discriminative knowledge through Hayashiras' grace, and whose minds thereby become pure, gain mastery over the horses of the senses.
+
+Aniruddha is himself brought under control, as it were, by Brahma's surrender; assuming the form of Hayashiras he removes Brahma's distress. If even the Supreme Controller of the senses allows himself to be won through surrender, what need is there to say that the lesser horses constituted by the senses can also be controlled through his grace?
+
+The same doctrine is fully illustrated in the Krishna incarnation. Arjuna stands in the chariot while Bhagavan, as charioteer, directs the horses along the proper path and speaks words of consolation. This reveals that for all embodied selves the correct movement of the senses depends upon Bhagavan, their Inner Ruler; when rajas and tamas are subdued and sattva grows, right knowledge arises and happiness follows.
+
+In the Hayashiras incarnation knowledge is produced in Brahma through instruction in Shruti and Pancharatra. In the Krishna incarnation knowledge is produced in Arjuna through the Bhagavad Gita, which is the summarized essence of Pancharatra and the explanatory expansion of Shruti. This is the correspondence between the two incarnations. Among incarnations undertaken to produce knowledge through Veda and related means, Hayashiras is the first and Krishna the final one. Because these first and last incarnations correspond to each other, Shathakopa and Parakala Muni appropriately place Hayashiras first and Krishna at the end when unfolding the *Narayana Upanishad*.
+
+**Source PDF Page 399 - "Hiranyagarbha Beheld Him Being Born" and "Whom Madhusudana Beholds at Birth"**
+
+The significance of the Gita's names - "Madhava," "Hrishikesha," "Madhusudana," and "then Hrishikesha spoke to him" - is clarified by the doctrine just explained. The *Mahabharata* similarly says, "This glorious Narayana has come to the city of Mathura," "holy Dvaravati, where Madhusudana dwells," "Krishna, the eternal Dharma," and "there indeed dwells Hari of inconceivable nature, Madhusudana." These expressions too point to the correspondence of the two incarnations.
+
+Because Vyasa understood the Upanishadic *Madhusudana* as Hayashiras, in the chapter immediately after the *Hayashiras Upakhyana* he says:
+
+> The man whom Madhusudana beholds at the time of birth is to be known as sattvic; he indeed reflects upon liberation.
+
+By the words "beholds at the time of birth" the Shruti "Hiranyagarbha beheld him being born" is recalled. The final quarter of the original Shruti, "May that God unite us with auspicious remembrance," is explained by "he is to be known as sattvic; he is indeed one who reflects upon liberation."
+
+In the earlier phrase "who, first among the gods, the great Rudra...." the word *Rudra* is understood here as Hayagriva. The supporting etymology is that he is "noisy with Shruti" - his mouth resounds with revelation. In the Kaushitaki and related usage, *rut* can mean the Veda; thus *Rudra* is he who moves toward or communicates that Vedic sound. Shruti portrays Hayashiras precisely as the restorer of the Veda.
+
+In the present context he is further described as the slayer of Madhu who came for battle. When Hiranyagarbha first receives bodily birth on the lotus at Aniruddha's navel, mere vision of Aniruddha does not yet produce complete sattvic clarity. Later, when the Vedas are stolen, Brahma's knowledge is lost. Complete sattvic awakening occurs only when Hayashiras recovers the stolen Vedas, restores them to Brahma, slays Madhu and Kaitabha, and bestows knowledge.
+
+Thus in "Hiranyagarbha beheld him being born," the word *birth* ultimately intends the birth of knowledge. This is the interpretation fixed by the Upanishadic expression "Madhusudana is devoted to Brahman."
+
+**Source PDF Page 400 - Sarasvati Gives to Ramanuja the Hayagriva Image She Worshipped**
+
+The author's intention is therefore that the Shruti "Hiranyagarbha beheld him being born" be understood in this way. The fact that the text mentions the slayer of Madhu rather than the slayer of Kaitabha indicates the greater opposition of tamas to knowledge than of rajas. By teaching the doctrine in this manner, Vyasa also indicates that his own sattvic insight arose through the glance of Madhusudana at birth.
+
+This harmonizes with the *Padma Purana* account that Vyasa obtained the Vedas and related knowledge through the grace of Hayashiras just as Brahma did, and with the previously cited *Brahma-vaivarta* passages saying that through the grace of Vagdevi, the Shakti of Hayashiras, Vyasa became the divider of the Veda and composer of the Puranas and Brahma-sutras.
+
+The *Padma Purana* teaches that Brahma was the first composer of all the Puranas. In the *Vedartha-sangraha*, the Janaka-Yajnavalkya dialogue, the *Hayashiras Upakhyana*, and elsewhere, the same doctrinal unity is established: the authority of Pancharatra, the harmonious agreement of Shruti and Pancharatra, and related principles. Since Bhagavad Ramanuja Muni establishes precisely these matters in the *Sri-bhashya* and other works, the complete grace of Hayashiras, Lord of Vagdevi, upon him is to be inferred.
+
+Therefore, immediately after hearing the *Sri-bhashya*, Sarasvati, in accordance with the previously cited *Brahma-vaivarta* teaching, gave Bhagavad Ramanuja the image of her own Lord - the Lord associated with Vagdevi, the teacher of Veda and Pancharatra to the Four-faced Brahma - which she herself had worshipped.
+
+This is clearly stated in the *Yatiraja-vaibhava*, composed by a disciple of Bhagavad Ramanuja:
+
+> Having taken that Bhashya and placed it upon her head, the Goddess, as though declaring, "This is indeed the Sri-bhashya; you are the excellent Bhashyakara," gave him also her own deity, the Hayagriva image. (88)
+>
+> Receiving Hayagriva, bowing to him, and daily worshipping both that Lord and Varada, his ancestral deity, he defeated rival doctrines and again reached Sri Venkata hill.
+
+**Continuation: Source PDF Pages 401-410**
+
+**Source PDF Page 401 - Nathamuni, Yamunamuni, and Ramanuja as Recipients of Hayagriva's Grace**
+
+Nathamuni too was a devotee of Hayashiras. Bhagavad Yamunamuni, his descendant, makes this manifest in the *Stotra-ratna*:
+
+> Salutation to Natha, Nathamuni, whose inner being overflowed with unsurpassed knowledge of the truth of the lotus-feet of the Slayer of Madhu, with devotion to them and with realization of their greatness; his feet are my refuge forever, both here and hereafter. (2)
+
+By the word *Madhujit*, "conqueror of Madhu," Yamunamuni points to the familiar Smriti and Shruti teaching, "whom Madhusudana beholds" and "Madhusudana is devoted to Brahman." In doing so, he also indicates his own devotion to Hayashiras. Hence Yamunamuni's recollection of Hayashiras in the verse beginning "the theft of the Vedas" (*Stotra-ratna* 13) is entirely fitting. All ancient commentaries make clear that this verse intends the Hayashiras incarnation itself.
+
+With all this in mind, Bhagavad Ramanuja at Kanchi gave to his disciple Kurukesha the Lakshmi-Hayagriva image he personally worshipped. That image had been received through the lineage from Pundarikaksha and had been worshipped by the Acharyas, whose greatness arose through the *purashcarana* of the Sri Hayagriva mantra. The Acharya's verse says:
+
+> In the Yamuna-tradition, first set in motion by Natha and enriched by many, Yatindra bathed deeply and, in this vision, destroyed all our darkness.
+
+The immediately following verse completes the description of the grace of the Divine Couple:
+
+> O Hayagriva, delighting in the lion-seat of the lotus of the heart, may the roaring waves of your neighing scatter away the massed army of hostile elephants - the many faults opposed to our line of teachers.
+
+The commentary on the *Sarvartha-siddhi* explains this as the Acharya displaying his own devotion through the succession of teachers who inaugurated this doctrine. This also explains the similarly ordered verse in the *Sara-shastra* that follows "Natha and the others are for me those who have removed the arrows of Manmatha's frenzy," and then invokes Hayagriva.
+
+Thus the conclusion is established: only those who receive the grace of Hayashiras at birth become sattvic; and only through the grace of Hayashiras can one extract the true meaning of the Veda after refuting contrary doctrines.
+
+Bhattara too, after describing Vishnu incarnations in a preceding verse in order to clarify how sattva predominates in the preservation of beings and related divine functions, first presents Hayagriva:
+
+> Having dispelled the obstruction of Madhu and Kaitabha, and having restored to the Creator the divine eye constituted by the three Vedas, the horse-incarnation - the stage for the sport of Smara - suddenly enlivens the entire universe.
+
+He then describes the Hamsa, Matsya, and other incarnations. While explaining the name *Sharira-bhuta-bhrt*, he cites the *Brihadaranyaka* phrase "that head" and, together with a passage from the Hayashiras narrative, fixes the same meaning. Thus it is explicit that the revival of the world through knowledge of Vedic meaning occurs by the grace of Hayashiras.
+</details>
+
+</details>

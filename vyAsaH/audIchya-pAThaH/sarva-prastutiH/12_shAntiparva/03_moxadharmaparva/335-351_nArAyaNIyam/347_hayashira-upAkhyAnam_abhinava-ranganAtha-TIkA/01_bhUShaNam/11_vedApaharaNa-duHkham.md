@@ -32,4 +32,33 @@ title = "११ वेदापहरण-दुःखम्"
 वेदांस्तांश्चानयेन्नष्टान् कस्य चाहं प्रियो भवे ।  
 इत्येवं भाषमाणस्य ब्रह्मणो नृपसत्तम ॥ ३६ ॥  
 हरेस्तोत्रार्थमुद्भूता बुद्धिर्बुद्धिमतां वर ।  
-ततो जगौ परं जप्यं साञ्जलिप्रग्रहः प्रभुः ॥ ३७ ॥  
+ततो जगौ परं जप्यं साञ्जलिप्रग्रहः प्रभुः ॥ ३७ ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+> first bringing forth the four Vedas in beautiful embodied forms. (28)  
+> Then the two best Asuras, seeing those Vedas embodied,  
+> suddenly seized them while Brahma looked on. (29)  
+> Having taken the eternal Vedas, those two foremost Danavas  
+> swiftly entered Rasatala in the eastern ocean filled with water. (30)
+
+When the Vedas had been taken, Brahma was overwhelmed by grief. Deprived of the Vedas, he spoke these words to Ishana:
+
+> The Vedas are my supreme eye; the Vedas are my supreme strength.  
+> The Vedas are my supreme abode; the Vedas are my highest Brahman.  
+> All my Vedas have been forcibly carried away by the two Danavas;  
+> my worlds have become darkness, deprived of the Vedas. (33)  
+> Without the Vedas, how shall I accomplish the excellent creation of the worlds?  
+> Alas, a great sorrow born from the loss of the Vedas has come upon me. (34)  
+> It torments my heart, which is wholly given over to acute grief.  
+> Who today will raise me out of this ocean of sorrow into which I have sunk? (35)  
+> Who will bring back those lost Vedas, and to whom shall I be dear?
+
+O best of kings, while Brahma was speaking thus, an understanding arose in him for the purpose of praising Hari. Then the Lord, foremost of the wise, with palms joined, sang the supreme prayer that ought to be repeated by seekers of the highest good:
+
+**Brahma said:**
+</details>
+
+</details>

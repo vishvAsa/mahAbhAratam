@@ -40,3 +40,28 @@ title = "१३ पञ्चरात्रोक्तक्रममुक्�
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+In the thirteenth chapter the teaching of Nara and Narayana is summarized:
+
+> For those twice-born travelers who have left behind both merit and demerit and who proceed on the secure path, the Sun, destroyer of the darkness of all worlds, is called the doorway. He is surrounded by flames and of great radiance, by whom this world is sustained.  
+> Their bodies burned away by the Sun, unseen by anyone anywhere, reduced to the subtle condition of atomic selves, they enter that divine state. Released even from that, they abide in the body of Aniruddha; becoming of the nature of mind, they then enter Pradyumna. Released from Pradyumna, they next enter the living principle Sankarshana, O best of Brahmanas, together with those following Sankhya and Yoga.
+
+The point is to show the special path of devotees whose sole purpose is Bhagavan, in contrast with those devoted to Brahma, Rudra, and other finite deities. The words "best of Brahmanas" and related expressions also refute the claim that the Pancharatra and its dharma are restricted to degraded or excluded classes; fully Vedic persons are explicitly its practitioners.
+
+The passage also reveals the essential harmony of Pancharatra with Sankhya and Yoga. This will later be stated openly: "Thus one Sankhya-Yoga and the Pancharatra are taught."
+
+**Liberation According to the Pancharatra and Vishnu as the Object of All Acts**
+
+Afterwards, having transcended the three *gunas*, those best of twice-born men directly enter the Supreme Self, the *Kshetrajna* whose nature is beyond the *gunas*.
+
+> Know Vasudeva in truth as the Knower of the field and the abode of all.  
+> With minds concentrated, disciplined and senses restrained,  
+> having attained exclusive devotion, they enter Vasudeva. (18-19)
+
+Thus is indicated the manner of liberation taught in the Pancharatra.
+</details>
+
+</details>

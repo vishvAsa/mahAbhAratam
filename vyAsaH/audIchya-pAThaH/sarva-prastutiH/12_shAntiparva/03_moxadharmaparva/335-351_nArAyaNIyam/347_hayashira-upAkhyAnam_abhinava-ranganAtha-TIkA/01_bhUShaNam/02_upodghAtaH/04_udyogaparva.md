@@ -64,3 +64,38 @@ title = "०४ उद्योगपर्व"
 इति । स एभ्योऽथर्वा प्रत्युवाच भगवतो नारायणस्य निश्वासरूपेणादावभिव्यक्तश्शुक्लयजुर्वेदः स एवाऽयातयामः सवीर्यत्वाय भवति । स एव विष्णुदैवत्यो विष्णुप्रीणनाय स एव कृत्स्नकर्म ब्रह्मप्रतिपादकः सत्प्रतिपादनाय । स एव देवर्षीणां च प्रियः तत्प्रीणनाय भवति । त एनं पुनरूचुः भगवन् कौस्विदेकायन इति । स एभ्यः प्रत्युवाच भगवतो (ना) तत्र शौक्तिकानि यजूँषि द्विसहस्राणि तान्येकायनानीत्याचक्षते इति श्रुतावपि । यथा च एकायनशाखाया अपौरुषेयत्वं तथा काश्मीरागमप्रामाण्य एव प्रपञ्चितमित्यागमप्रामाण्ये भगवद्यामुनमुन्युक्त्यतदात्वे तस्या अकल्पितत्वे अविप्रतिपत्तिर्निश्चीयते । (च-व्यू) शाखाविभागे च तापायनीयेति अस्या एव नामभेद उत्कीर्तितस्स्यात् । (च-व्यू) ता(प)पायनीयाः इति अन्यत्र ताम्रायणः, इति वाजसनीयशाखाध्यायिमैत्रायणशाखाविभागे च षड्भेदाः, सप्तभेदा:, इति च (च-व्यू) पाठभेदाः (वै-वा) दृश्यन्ते । (मै) ऐकेयाः, एकायनाः इति (च.व्यू) लिखितकोशेषु पाठभेदश्चोपलभ्यते । अभ्युपगम्यते च शाखानां कालभेदेनापि नामभेदो विमर्शकैः । शाखा चेयमितरशाखावत् यामुनमुनिकाल एव कृत्स्ना नोपलब्धेति आगमप्रामाण्ये व्यक्तम् । ‘त्यजतैव हि तज्ज्ञेयम्' इति सुरेश्वरवार्तिकाद्युदाहृतभाल्लवेयशाखादिकतिपयवाक्यवत् एतदीयकतिपयवाक्येषु प्रत्ययितव्यतेति ॥
 </details>
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+The *Udyoga Parva* begins the relevant passage with, "Where Krishna is, there is victory," and continues:
+
+> Keshava continually turns the wheel of time, the wheel of the world, and the wheel of the yugas through his own yoga.  
+> Bhagavan alone rules over time, death, and all that moves and does not move; I tell you this as truth.  
+> Though Hari is the great yogin and Lord of the entire universe, he undertakes actions as though he were a weak mortal.  
+> Through the yoga of Maya, Keshava thus governs the worlds. Those people who take refuge in him alone do not go to ruin.
+
+Through these statements the purport of the Shvetashvatara passages is revealed: "One God"; "He is eternally the Lord of this world; there is no other cause for lordship"; "He who rules both knowledge and ignorance is other than them"; "The one God rules the perishable self and the imperishable." Likewise it reveals the purport of the Vedic statement, "The One Reality the sages speak of in many ways," understood here with reference to Krishna, and of the *Gopala Tapaniya* declaration, "Sri Krishna indeed is the supreme deity."
+
+The passage then says:
+
+> This is the Ekayana path by which the wise proceed.  
+> This is the knowledge and the path by which the wise proceed. Keshava, O King, cannot be attained by those whose senses are uncontrolled. Through mastery of the Agama and through yoga, he becomes gracious.
+
+In the phrase "I tell you this as truth," *this* refers to his lordship, and *truth* means its ultimate reality. The intention is that the statement "He is eternally the Lord of this world; there is no other cause for lordship" teaches his lordship to be absolutely real, excluding the view that it is based upon ignorance or some other unreal condition.
+
+Here the word *agama* refers to the Pancharatra. The relevant statement should be consulted in the Pancharatra text cited by the commentator.
+
+**The Ekayana Branch**
+
+By the preceding statements the text openly proclaims the Ekayana branch, the root of the Pancharatra and celebrated in the *Bhuma-vidya*, while echoing Shvetashvatara statements such as "We yoke our minds first with reverence," "He is the Lord of all, the refuge of all, the friend of all," and "I take refuge in that God." It then gives etymologies of names such as Krishna and concludes that Krishna is supreme and is therefore the intended object of surrender.
+
+In the expression "in the Bhuma-vidya and elsewhere," the word *Ekayana* clearly denotes a Vedic branch. The introduction to a Kanva Samhita cited by a Bhagavata scholar of Lakshmi-Narasimha also preserves an Atharvan passage in which Pippalada, Angiras, Sanatkumara, and other sages ask Atharvan: "Bhagavan, which Veda was manifest first? Which is inexhaustible? Which has Vishnu as its deity? Which teaches Brahman together with the entire body of ritual action? Which is most beloved of the gods and sages?"
+
+Atharvan replies: "The Shukla Yajurveda, first manifested as the breath of Bhagavan Narayana, is the inexhaustible Veda; it is for the welfare of all. It has Vishnu as deity, for the propitiation of Vishnu. It teaches Brahman together with the entirety of ritual action, for the establishment of truth. It is beloved of the gods and sages, for their delight." They again ask, "Bhagavan, what is called Ekayana?" He replies that in that tradition two thousand sacrificial formulations are called the Ekayana teachings.
+
+The non-human, authorless status of the Ekayana branch has been treated at length in discussions of the authority of the Kashmir Agama. Thus there is no contradiction in accepting that this branch, though once current, is no longer available. In catalogues of branches, *Tapayani* may be another name for it; just as elsewhere variants such as *Tamrayana* and *Maitrayana* occur in different recensions.
+</details>
+
+</details>

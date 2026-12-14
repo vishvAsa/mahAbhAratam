@@ -335,3 +335,107 @@ title = "०८ निवृत्तिधर्मेषु वासुदे
 
 इत्यादि भगवत्स्तोत्रम् । 
 एतदध्यायार्थश्रवणादिफलकीर्तनम् ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Why Vasudeva Receives the Foremost Share in Sacrifice**
+
+The eighth chapter, the section concerning the first share of sacrifice, begins with the question:
+
+> How is Bhagavan the God entitled to the foremost share in sacrifices? How does he continually support sacrifice and know the Veda with its limbs?  
+> How, in rites of pravrtti, were the gods made recipients of shares? And how were the dharmas of nivrtti established for those whose understanding has turned away [from worldly fruits]?
+
+The question arises because Vedic sacrificial mantras seem to designate particular gods as direct recipients of portions and as sustaining the sacrificial system. How, then, can Vasudeva be said to be the foremost recipient and sustainer of every sacrifice?
+
+The answer requires a distinction between two forms of sacrificial dharma. In some rites, particularly those of worldly *pravrtti*, Bhagavan grants subordinate shares to other deities. In *nivrtti* rites performed without desire for finite fruit, Vasudeva alone is the ultimate recipient. The text says:
+
+> This eternal dharma of liberation is to be performed by the wise; abandoning it, all the gods became eaters of havya and kavya.  
+> Brahma, Rudra, Shakra the destroyer of Bala, the Moon, Sun, Wind, Fire, Varuna, ether, earth, and the remaining inhabitants of heaven do not know the final limit of their own selves.
+
+The word *sanatana* suggests that perishable deities are not the proper ultimate objects of worship for seekers of liberation. The following enumeration reinforces the point.
+
+The deities, not knowing their own dissolution or lacking the effective knowledge and intense dispassion required for liberation, are not appropriately taken by liberation-seekers as ultimate objects of sacrifice. The narrative then asks explicitly:
+
+> How are the gods called recipients of shares in sacrifices, O twice-born one? Why are Brahma and the inhabitants of heaven worshipped in the sacrifice? Those who receive shares in sacrifices - when they themselves perform great sacrifices, to whom do they give the share?
+
+This twofold question was put to Vyasa by his disciples Sumantu, Jaimini, Paila, and Vaishampayana. Vyasa's reply is the same narrative. After the collective and individual creation, the eleven Rudras and other gods went to the four-faced Brahma and asked which offices belonged to each and by what powers those offices should be maintained. Brahma, unable to settle this independently, said:
+
+> Let us all go from here and take refuge in the Witness of the worlds, the unmanifest Great Person. He will tell us what is beneficial.
+
+They went to the northern shore of the Milk Ocean and performed severe austerity for a thousand divine years. An incorporeal voice of Vasudeva then said:
+
+> Brahma here is the teacher of the worlds, the grandsire dwelling in his own sphere. You excellent gods should worship me with concentrated minds. In all sacrifices continually assign all shares to me. There I shall tell you what is best according to your respective offices, O lords.
+
+They then performed a Vaishnava sacrifice according to the Vedic rule and assigned their own sacrificial shares in accordance with his command.
+
+The Lord says:
+
+> Whatever share has been assigned by anyone in this great sacrifice comes in that manner to me. You, worshipped through sacrifices completed with proper gifts, shall in age after age become recipients of the fruits of pravrtti. Whatever share each of you has been assigned in this great sacrifice, according to that arrangement he shall be entitled to a sacrificial portion in the Vedic rites established by me.  
+> Sustain the worlds, endowed with the fruits corresponding to those sacrificial shares.
+
+The Gita's teaching in the context of *nishkama-karma* is fully compatible with this. It says, "Except action done for sacrifice, this world is bound by action," and, "Nourish the gods through this and let the gods nourish you." Even there the action intended is obligatory action, not selfishly motivated sacrifice. The connection with subordinate deities is to be understood through their indwelling Lord. This accords with the later Gita teaching: "I am the enjoyer and Lord of all sacrifices; those who do not know me in truth fall," and "worshippers of gods go to the gods; my worshippers come to me."
+
+In the present passage, the word *loka* in "sustain the worlds" can therefore refer especially to persons lacking knowledge of the supreme truth, for whom the pravrtti order provides legitimate finite aims.
+
+The Lord continues:
+
+> Those who in the world seek all kinds of ends are appointed to their respective offices by me. By the actions praised for their pravrtti fruits, you shall be strengthened and sustain the worlds. Thus nourished by people who know the sacrificial order, you in turn shall nourish me - this is my arrangement for you.  
+> This is the eternal path of ritual performers, now made manifest. The first creator of the worlds is called Aniruddha. From me first proceeds the unmanifest, the great one of three qualities; beyond that is what is conventionally called the knower of the field.
+
+The term "actions" here refers to the pravrtti dharma mentioned earlier. When Aniruddha is called "manifest," the meaning is that he presides over the manifest order, just as the earlier text said that the unmanifest Pradhana arises from the Supreme and that Aniruddha, called the Great Self in the worlds, becomes associated with manifestation and creates the grandsire. The use of "I" in Aniruddha's statement "from me proceeds..." expresses his identity with Vasudeva; his being "lower" than Vasudeva is only a hierarchy of manifested form and degree of explicit display of the six divine qualities, not essential inferiority of substance.
+
+The Lord says further:
+
+> Beyond him am I, difficult for ritual performers to attain. According to the way a creature has been constituted and according to whatever action it undertakes, whether in pravrtti or nivrtti, it helplessly experiences the corresponding fruit.  
+> Brahma is the teacher of the worlds and first maker of the universe. He is the mother and father of you all and your grandsire. Instructed by me, he shall be the giver of boons to all beings.  
+> His younger brother Rudra, arisen from the forehead, shall likewise, instructed by Brahma, bestow boons upon beings.  
+> Go to your own proper offices and act according to rule. Let the rites of the gods proceed in all worlds without delay.
+
+Thus Vasudeva receives the ultimate sacrificial portion. Within pravrtti dharma he grants sacrificial shares to Brahma and other gods. Within nivrtti dharma he alone is the direct recipient. He grants to Brahma and Rudra the delegated authority to bestow boons upon beings.
+
+This chapter is doctrinally important because Jaimini, Vyasa's own disciple, asks his guru about the mechanism by which actions and deities bestow fruits, and about the Lord as the object of nivrtti dharma. The answer shows that karmic action does not produce its fruit through an independent unseen potency (*apurva*) divorced from Ishvara; the deities too are not autonomous fruit-givers. Their authority is delegated from Bhagavan. This also supports the unity of Purva- and Uttara-Mimamsa as one Shastra.
+
+The Lord states that this is the Krita age, the foremost age, in which sacrificial animals are not to be injured and dharma stands upon all four feet.
+
+**Where the Gods Should Dwell in Kali; Hayashiras as the Archetypal Teacher**
+
+After describing the gradual loss of one quarter of dharma in Treta, Dvapara, and Kali, the gods ask where they should dwell in Kali. The reply is:
+
+> Dwell where gurus are honored and the conduct of the good is present, where dharma does not decline; where the Vedas, sacrifices, austerity, truth, and self-restraint remain; and where even violence, when joined to dharma, proceeds according to scriptural rule. O best of gods, such a country should be inhabited, lest adharma touch you.
+
+The old manuscript reading is preferred here. The earlier text had explicitly forbidden direct animal killing in Krita; because the *Mahabharata* does not impose the same universal prohibition in Kali, the present verse properly recognizes violence that is scripturally connected with dharma rather than prohibiting all sacrificial violence absolutely.
+
+The other gods then return to their respective abodes, but Brahma remains alone, desiring to see Bhagavan in the form of Aniruddha. The God manifests to him a magnificent horse-headed form:
+
+> The God showed him himself with a great horse's head, bearing the Vedas with all their limbs, holding a water-pot and the triple staff. Seeing that horse-headed God of immeasurable splendor, Brahma, creator of the worlds and desiring their welfare, bowed his head and stood before the boon-giving Lord with joined palms.
+
+The reading with the triple staff is found in old manuscripts and is accepted by the acharyas. The *Hayagriva Shastra* likewise says that the Supreme Hamsa first taught the Pranava and thereafter the tattvas. Thus the horse-headed Lord is here presented in the manner of a Paramahamsa renunciant. The acharyas defend the triple staff as proper to such a Paramahamsa. The three-staff discipline later practiced by teachers such as Yamuna and Ramanuja is understood as following the archetype established by Hayashiras himself.
+
+The Lord embraces Brahma and says:
+
+> Reflect correctly upon all the courses of work required for the worlds. You are the maker of beings and the guru of the world. Having placed this burden upon you, I shall remain at peace. Whenever the task of the gods becomes impossible for you, I shall manifest and become the teacher of Self-knowledge.
+
+Hayashiras' role as the giver of boons to Brahma was already taught earlier in the statements "Having become Hayashiras" and "pleased, I bestowed boons upon him."
+
+The term "gods" here includes both heavenly deities and those human beings endowed with the divine disposition, since the statement accords with the Gita:
+
+> Whenever dharma declines and adharma rises, I manifest myself; for the protection of the good... I appear age after age.
+
+The promise "I shall manifest and become the teacher of Self-knowledge" includes manifestations beginning with Matsya, Kurma, Hamsa, and extending down to the acharya lineage itself. Other authoritative texts say that the Lord of the world directly assumes a mortal-like form and, out of compassion, lifts people up with scripture in hand; and that Achyuta enters particular beings and accomplishes what is needed through them.
+
+Thus Hayagriva is the first and archetypal teacher among manifestations. Kaliripu, Shathakopa, and the later acharyas reveal the same truth in their own hymns. One acharya prays:
+
+> May that glorious God, the charioteer of Dhananjaya, who in forms beginning with Hayamukha, untouched by karma, teaches the true and wholesome path to good people who are sinking, generate in me the wisdom that removes the weariness of repeated coming and going on the road of birth.
+
+Vyasa then says:
+
+> Having spoken thus, Hayashiras disappeared there. Brahma, blessed by him, returned to his own world.
+
+Thus Brahma comes to behold Aniruddha; Aniruddha reveals the horse-headed form bearing the water-pot and triple staff; Hayashiras promises to assume manifestations up to the teacher-form whenever divine work requires it; the horse-headed form disappears; and Brahma returns to his own station.
+
+The chapter concludes with a hymn beginning "to Vivasvat, to Ashvashiras, who eternally bears the four forms," and declares the fruit of hearing and reciting this teaching.
+</details>
+
+</details>

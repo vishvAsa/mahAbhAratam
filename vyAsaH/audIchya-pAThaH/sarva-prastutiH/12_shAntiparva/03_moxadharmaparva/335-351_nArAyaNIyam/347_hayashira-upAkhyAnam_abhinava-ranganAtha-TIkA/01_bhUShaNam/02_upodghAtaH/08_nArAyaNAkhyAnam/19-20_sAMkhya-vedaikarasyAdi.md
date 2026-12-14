@@ -603,3 +603,292 @@ title = "१९-२० सांख्य-वेदैकरस्यादि"
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Brahma-Rudra Dialogue on the One Purusha Supporting the Many**
+
+Rudra asks Brahma:
+
+> Many Purushas, O Brahma, have been created by you, O Self-born;  
+> and others continue to be created. Yet there is a higher Purusha, Virat. (23)  
+> Who is that one Purushottama whom you contemplate, O Brahma? (24)  
+> He is your inner Self and mine, and of all others called embodied beings;  
+> he is the witness of all and is never commanded by anyone anywhere.
+
+This question itself explains what is intended by the term "unity of the Purushas." Earlier the many Purushas had already been stated. Here the question asks for the Purushottama distinct from created embodied selves. Therefore *Purusha* in the first part cannot merely mean body; it denotes an embodied conscious self.
+
+The Acharya observes that the following answer makes this explicit. The doctrine attributed to Vyasa elsewhere--"others who contemplate the Self know the one Self of all"--should likewise be read in light of the opening, middle, and conclusion of the passage. *Ekatmanam* signifies one Self in whom the many selves have their unity. Otherwise the additional word *atman* would be pointless. Even if one adopts the variant reading *purushaikatva*, "oneness of Purusha," the Brihadaranyaka statement "he is the Purusha in all cities/bodies" and the forthcoming statement "he dwells in all bodies" again establish the same point: the Supreme Self whose body is the universe is the supporting material ground of all.
+
+Brahma replies:
+
+> The many Purushas you have mentioned, my son, are indeed so.  
+> The same has been true in what is past, and it is to be seen so now also. (25)  
+> I shall explain the supporting relation belonging to one Purusha,  
+> just as one womb is spoken of for the many Purushas. (26)  
+> I shall declare that Purusha, the universe itself, superior in qualities.
+
+The old manuscripts and the printed edition read "it is to be seen so now also." The sense is that embodied selves were many in previous creations and are many in the present creation as well. This corresponds to the two expressions in Rudra's question, "were created" and "are being created."
+
+The term *nara* in the etymology of Narayana is thereby identified with these many embodied selves. Brahma then explains the other half of the name--"I, the one eternal, am known as the resting-place of the naras"--through the language of support and source.
+
+No term denoting an illusory substrate occurs here; the passage does not support a vivarta interpretation. Rather, as the Tantrikas themselves accept that a substance is the material basis of its inseparable qualities and that a word denoting a quality can extend to the qualified substance, so too, on the doctrine that the Supreme Self is the material and supporting ground of the selves, a word denoting a dependent self can terminate in the Supreme Self who supports it. Statements of unity then rest upon the unity of the support, while the dependent entities remain real.
+
+**The One Eternal, All-Pervading Purusha**
+
+The twentieth chapter begins:
+
+> Hear, my son, how the one Purusha is called eternal and undecaying,  
+> imperishable, immeasurable, and all-pervading. (1)  
+> He cannot be seen by you, by me, or by any others, O excellent one.  
+> Endowed with attributes, yet free from the three material qualities, universal, he is seen through knowledge by those who remember him. (2)  
+> Bodiless in himself, he dwells in all bodies. (3)
+
+The phrase "all-pervading" agrees with the Shruti "eternal and all-pervading like space" and therefore should be understood of the Supreme Self. "Endowed with attributes" means possessed of the six auspicious qualities taught in Shruti such as "his supreme power..."; "without qualities" means devoid of the three material *gunas* sattva, rajas, and tamas.
+
+The statement "bodiless, he dwells in all bodies" establishes both his possession of all bodies and, thereby, his status as Purushottama and the material-supporting ground of the universe.
+
+The text continues:
+
+> Though dwelling in bodies, he is not stained by actions. (3)  
+> He is your inner Self and mine, and of all others designated as embodied beings.  
+> He is the witness of all and is never mastered by anyone anywhere. (4)  
+> With the universe as his head, arms, feet, eyes, and nose,  
+> the One moves freely in the field as he pleases. (5)  
+> For bodies are the fields, and good and evil action is also their seed;  
+> the Yogic Self knows them, and therefore he is called the Knower of the Field. (6)
+
+Because he possesses the universe as body, one might wrongly infer that he becomes connected with karma like the individual self; the verse therefore expressly denies such contamination.
+
+"Your inner Self and mine" shows that Brahman is not merely the Self of unconscious matter but the inner Self of all individual selves as well. Words of second and first person may denote conscious beings as qualified by their bodies, and the Lord is their inner ruler.
+
+"Witness" means direct seer.
+
+In the Gita, the individual self is called *Kshetrajna* because it knows one body: "This is called the field; he who knows it is called the knower of the field." Here, however, the plural "fields are bodies" shows the Supreme Self to be Kshetrajna because he knows all bodies inseparably related to himself. "Good and evil action is their seed" further teaches a kind of knowledge unique to the Supreme Lord: he wills, "let this body arise for the commencement of this action and for the experience of its fruit." Manu likewise says that the one who causes the self to act is called the Kshetrajna, while the self that performs the deeds is called by another designation. The relevant Maitrayaniya passage clarifies the distinction.
+
+Thus *Kshetrajna* is not a word conventionally restricted to the individual soul. It applies to both the individual self and the Supreme Self according to context. The same is true of *Purusha* and *Atman*. The Brahma-Rudra dialogue itself uses *Purusha* for both; its full etymological force is realized supremely in the Lord because he knows all fields and is related to all bodies. Likewise later passages use *Atman* both for the Supreme Self and the individual self.
+
+Hence lexicons that list "Kshetrajna, Atman, Purusha" do not establish a separate fixed convention limiting these words to the jiva. The Moksha-dharma itself, in the Narada-Sanatkumara dialogue, uses *Kshetrajna* for both: the twenty-fifth principle, the individual field-knower, does not see the higher Kshetrajna, while the twenty-sixth sees both prakriti and the lower field-knower.
+
+The same is confirmed in the earlier dialogue of Kapila and Asuri. Kapila first speaks of the knowing field-knower, the seer, pure and indifferent, and then distinguishes the twenty-fifth individual Purusha from "another Kshetrajna" beyond him, using examples such as one tree distinct from another, the gnat from the udumbara tree, fish from water, and stalk from its sheath. Thus the application of *Kshetrajna* to both jiva and Supreme Self and their real difference is explicit even in that ancient Sankhya teaching.
+
+The difference remains that the individual field-knower, being atomic and bound by karma, undergoes coming and going, whereas the Supreme Self, being omnipresent and untouched by karma, cannot be described in that way. The text says:
+
+> No being can know a coming or going of him. (7)
+
+This also accords with the Brahma Sutra teaching that the individual self is atomic because of its going out, journeying, and return.
+
+The text continues:
+
+> He is to be contemplated successively by the method of Sankhya and by Yoga. (7)  
+> I contemplate the means of attaining him, but I do not know any attainment higher than him.  
+> According to my knowledge I shall teach that eternal Purusha. (8)
+
+The sequence is: first, by the method taught in Sankhya, knowledge of the individual knower as distinct from prakriti; next, the eight-limbed Yoga of that very self; then direct realization of the self; and thereafter bhakti-yoga in the form of meditation upon the Supreme Self. This sequence is explicit in the Bhagavad Gita and has been explained in its Bhashya and Tatparya-candrika. It is with this in mind that the *Nyaya-parishuddhi* calls Sankhya the scripture that teaches knowledge-yoga through contemplation of the purified self, and Yoga the scripture devoted to action-yoga extending up to samadhi. Realization of the self is a fruit of karma-yoga and a preparation for higher contemplation.
+
+"His attainment" means the means of attaining Vasudeva, who is Purushottama and the supreme Kshetrajna. "I do not know a higher attainment" means that there is no goal beyond him. Thus Sankhya and Yoga, successively ordered, are shown to teach the means to the Purushottama proclaimed by Pancharatra and therefore to be consonant with the Veda.
+
+The verse then says:
+
+> His oneness and greatness are such: he is remembered as the one Purusha.  
+> He alone, eternal, bears the designation "Mahapurusha." (9)
+
+The word *Mahapurusha* belongs to Vasudeva in its full etymological force because he possesses all bodies and possesses unsurpassed auspicious qualities, not merely as a secondary conventional designation. Therefore statements such as "I know that great Purusha" and "the great Lord indeed is the Purusha" in the Purusha-sukta and Shvetashvatara refer to Narayana. The very next verses identify this one Mahapurusha more fully.
+
+It is then said:
+
+> One fire is kindled in many forms;  
+> one sun is the source of heat;  
+> one wind blows in many ways in the world;  
+> one great ocean is the source of waters.  
+> So too the Purusha is one, beyond the material qualities, and of universal form;  
+> those who become free of the qualities enter that quality-transcending Purusha. (10)
+
+> Abandoning every work fashioned by the qualities, abandoning good and evil,  
+> giving up both the true and the false in the sphere of action, in this way one becomes free from the qualities. (11)
+
+This reinforces the earlier doctrine that the Mahapurusha is the initiator of sattva--the same teaching expressed by the statement, "the man whom Madhusudana beholds at birth is to be known as Sattvika." It also removes the claim that *Mahapurusha* is primary for Rudra and only derivative for Vishnu in the Shvetashvatara and similar passages.
+
+Just as one fire, sun, wind, and ocean remain one while giving rise to many varied effects, so the one Para-Vasudeva, himself beyond the transformations produced by sattva, rajas, and tamas, is the ultimate object of attainment. The text then clarifies that "without qualities" means freedom from material qualities, not absence of auspicious attributes. The Purusha described as *nirguna* is the very Purushottama, Para-Vasudeva, whom Brahma was earlier said to contemplate.
+
+**The Meaning of *Nirguna***
+
+The preceding verse said that the one who becomes free from the qualities enters the *nirguna* Purusha. The same one who was previously said to be attainable by all liberated selves is intended here. Earlier passages likewise speak explicitly of Vasudeva as *nirguna* and as the goal of those who have transcended the three *gunas*: "Vasudeva, the abode of the universe, is *nirguna*"; "the one form is called *nirguna*"; "Vasudeva is the Self"; "then, becoming free of the three *gunas*, those best of twice-born men enter the Kshetrajna whose nature is *nirguna*; know Vasudeva in truth as the Kshetrajna and abode of all."
+
+Because "free from the three *gunas*" and "enter the *nirguna*" occur in one continuous teaching, *nirguna* here plainly means free from the three material qualities. The explanation of the Lord's *nirguna* nature therefore also clarifies the sense in which liberated persons are themselves called *nirguna*. The plural forms "those who are *nirguna*" and "those who have transcended the three *gunas*" show that the plurality of liberated selves remains real even in liberation.
+
+Nilakantha explains the verse to mean: abandoning everything made of the qualities, from the body and senses up through *ahamkara*, and thereby abandoning good and evil karma, one then abandons "truth and untruth," namely the individual imperishable self and primordial matter, the enjoyer and the enjoyed. This explanation requires qualification.
+
+The first quarter of the verse directly denies association with the three *gunas* that arises from being their substrate. Earlier in this very work the Lord is said to preside over the three *gunas* through the forms Sankarshana, Pradyumna, and Aniruddha, and this will be explained later. The Shruti says:
+
+> One God, hidden in all beings, all-pervading and the inner Self of all beings,  
+> the overseer of actions, dwelling in all beings, the witness, the knower, alone, and *nirguna*.
+
+Because the preceding terms speak of his relation to all beings, the concluding *nirguna* denies any contamination by the three qualities through that relation. Likewise, because "overseer of actions" might suggest a relation to qualities produced by karma, *nirguna* denies any karmically produced qualities in him.
+
+Again, Shruti says that the creator became "the existent and the non-existent, the true and the untrue." Thus the Lord's relation to sentient and insentient beings created by him is real. Nevertheless, when he is called *nirguna*, qualities produced by that dependent relation are denied; his own natural auspicious qualities are not denied.
+
+For the individual self, while it remains connected with prakriti, there are qualities caused by the body's sattva, rajas, and tamas; qualities rooted in karma; and conditions arising through both its own conscious nature and its association with unconscious matter. At liberation, when karma is exhausted and the realm of prakriti is crossed, these are absent. That absence too is intended when liberated persons are described as *nirguna*.
+
+There is another possible construction of the verse. Since the preceding verse says "they enter that *nirguna* Purusha" and the next says "in this way he becomes *nirguna*," the sense may be: "in this manner the *nirguna* one becomes attainable." "Abandoning all that is made of the qualities" then indicates going beyond the sphere of prakriti. The second quarter teaches that attainment occurs only after karmic bondage has ended, not while one remains alive under the continuance of *prarabdha* karma. The third quarter indicates attainment after abandoning relation with the created aggregate of sentient and insentient things; it is not an attainment consisting of obtaining a cosmic office associated with creation or similar functions. Thus non-return is implied.
+
+That liberation consists in reaching Bhagavan, by a path leading beyond the sphere of prakriti, is also attributed to Kapila and the ancient Sankhya teachers. Bhishma, while explaining Sankhya to Yudhishthira in the Moksha-dharma, says in substance:
+
+> Hear this truth of the Sankhyas who have known the Self,  
+> taught by the eminent sages, by Kapila and the other great seers.  
+> In it, O best of men, no confusion is seen.  
+> Crossing what is exceedingly difficult to cross, O king, they enter the stainless sky.  
+> There the Sun, radiant, bears all those meritorious persons,  
+> entering them as a fiber enters the stalk of a lotus and carrying them onward.  
+> Then the Wind receives those travelers, O Bharata--  
+> ascetics freed from passion, perfected, endowed with understanding and austerity.  
+> That subtle, cool, fragrant and pleasant-to-touch Wind,  
+> foremost among the seven winds, carries those radiant ones onward.  
+> It carries them beyond tamas; tamas bears them beyond rajas.  
+> Rajas bears them beyond sattva; pure sattva bears them to the supreme Lord Narayana.  
+> The pure Lord bears the pure self to the Supreme Self.  
+> Having reached the Supreme Self, their minds becoming one-pointedly fixed upon him,  
+> they become fit for immortality and never return.  
+> That is the supreme course, O Partha, of perfected great souls.  
+> Having attained the isolated purity of the self, one goes there and no longer grieves.  
+> Such is that supreme state, and such are those who have reached it.  
+> Crossing even prakriti, one goes to the imperishable Self,  
+> to the supreme God Narayana, the source beyond prakriti.  
+> Released from all sins, entering that faultless one,  
+> the Supreme Self beyond the material qualities, one does not return, O Bharata.
+
+These passages have already been cited by Vyasa's interpreters in connection with Brahma Sutra 4.2.5. Another passage of the same discussion says:
+
+> This has been told by me concerning the divine Nara: Narayana is this ancient universe.  
+> At the time of creation he makes all this, and at the time of dissolution he again withdraws it into himself.
+
+The conclusion of that chapter is of the same meaning:
+
+> Some learned men desire the one Supreme Self;  
+> other contemplators of the self desire the self that has the One as its Self. (12)
+
+The sense of this pair of verses is clear when compared with the preceding teachings. Those who have burned away the fuel of karma, freed from merit and demerit, enter together with Sankhya and Yoga practitioners. The earlier statement, "becoming free from the three qualities, they enter the Kshetrajna whose nature is *nirguna*," explicitly makes the liberation taught by Sankhya and Yoga the progressive attainment of Bhagavan described in Pancharatra.
+
+Some manuscripts read "others" in the latter half of the verse. Even then one should not suppose that two mutually contradictory views--that of Vyasa and that of Kapila--are being set against one another. If that were intended, the following verses could not coherently explain both the Supreme Self and the individual self. Rather, "contemplators of the self" deliberately recalls the earlier phrase "resorting to contemplation of the self" and means those contemplating the individual self. The first half speaks of "learned men," implying persons whose realization of the individual self is already complete and who therefore seek the Supreme Self. The second half speaks of those who are still contemplators of the individual self and seek that self--but as one whose inner Self is the One. *Ekatmanam* means "one who has the One as his Self," a possessive compound, in accordance with the earlier declaration, "he is your inner Self and mine," and with the Mahabharata statement that Vasudeva is both the field and the Knower of the field.
+
+Since the preceding passage says "they enter that *nirguna* Purusha," the verb "desire" here signifies desire for attainment. Thus contemplators of the individual self desire to attain their own self, which itself is the body of the Supreme Self. This is the intention behind the Acharya's description of Sankhya as a scripture devoted to knowledge-yoga through contemplation of the purified self.
+
+**Description of the Supreme Self and the Individual Self**
+
+The text now states:
+
+> The Supreme Self there is eternal and remembered as *nirguna*.  
+> He is to be known as Narayana, the Self of all; for he is the Purusha. (14)  
+> He is not stained by fruits, just as a lotus leaf is not stained by water.
+
+The Antaryamin teaching and other Shrutis declare: "this one is the inner Self of all beings, free from evil, divine, the one God Narayana," and speak of the *nirguna* Purusha known through Sankhya. The repeated use of "immortal" in the Antaryamin Brahmana--"this is your Self, the inner ruler, immortal"--shows both his eternity and his freedom from any defect arising through relation with the particular place or entity he indwells. Thus "eternal" and "nirguna" express these two points.
+
+Here *nirguna* denies both the rajasic and tamasic qualities arising from relation with insentient matter and all karmically produced qualities that might be imagined through relation with individual selves.
+
+The first two occurrences of *hi* in the verse have the sense of something well known; the last is causal: because he is the Purusha, therefore he is the Self of all. The Brihadaranyaka says, "he is the Purusha in all cities/bodies," and another Shruti says that, having entered within, he is the ruler of beings and the Self of all. Through his inward entry and rulership over every body, the universal meaning of *Atman* is established, and statements such as "Narayana is this universe" are explained through body-Self co-reference.
+
+The words "he is not stained by fruits" elaborate the earlier statement "though dwelling in bodies, he is not stained by actions." Even though the jiva and the Supreme Self coexist in the same body, karma and its fruit belong only to the former. Shruti illustrates this by the two birds on one tree, one eating the sweet fruit and the other merely witnessing, and by the declaration that the one inner Self of all is not stained by the sorrows of the world.
+
+The individual self is then described:
+
+> The lower self, dependent upon karma, is joined to bondage and release. (15)  
+> It is again joined with the aggregate of seventeen.  
+> Thus the Purusha has been described to you in many forms, in due order. (16)
+
+"Karma-self" means an individual self dependent on karma, by the same grammatical usage as expressions in which an intervening relational word is understood. The old manuscripts read "the lower" (*avara*), and the Acharya accepts this reading. It agrees with Shruti passages describing the lower self as carried by the vital functions and as exceedingly minute. The preceding discussion, which repeatedly calls the Lord Purushottama, Mahapurusha, and "superior in qualities" to the many Purushas, also requires the individual to be the lower one. Even if one reads *apara*, it means "not the highest," hence still one distinct from the Supreme.
+
+The phrase "joined to bondage and release" indicates that both bondage and liberation of the individual are real. Here bondage is karmic bondage and release is release from karma.
+
+The "aggregate of seventeen" is described elsewhere in the Vana-parvan. The word "again" shows that after separation from one gross body and before acquisition of another, the jiva remains associated with a subtle body produced by karma.
+
+Thus, after the Purushottama has been explained, the dependent Purusha--supported by and materially grounded in Purushottama--is described as manifold because of its many karmically generated embodiments. The relation is like the plurality of inseparable qualities resting upon one substance. This is suggested by the earlier phrase "superior in qualities."
+
+The Bhagavad Gita too, after teaching that both conscious and unconscious reality are dependent upon Bhagavan, says, "all this is strung on me like clusters of gems upon a thread." It then teaches the same supporting relation through statements such as "I am the taste in water," indicating that the qualities of sentient and insentient things are also supported by Bhagavan. Thus, just as qualities and their substance are inseparable, sentient and insentient reality are inseparable from Bhagavan while remaining distinct.
+
+Jaimini likewise speaks of the inseparability of quality and qualified substance; Vyasa applies the same principle to the relation of the individual self and Brahman in the doctrine that liberation does not erase their dependent relation. This has been established in the Sri-Bhashya and related works. Hence the many jivas are dependent upon one Purushottama just as many qualities are dependent upon one substance.
+
+By distinguishing the jiva as subject to karma and the Supreme Self as untouched by karma, their difference is taught. By describing distinct states of bondage and liberation, the mutual distinction of the many jivas is taught as well.
+
+**Aniruddha as the Source of Brahma and Rudra and the Recipient of Vedic Action**
+
+The text now returns to the previously mentioned creation by the four-faced Brahma and shows that this too ultimately terminates in the Supreme Self:
+
+> That first ordering which proceeds from the Creator--  
+> the learned declare that to be from Aniruddha.
+
+The sense is that Brahma's power to create is derived from Aniruddha. It continues:
+
+> Whatever good Vedic act is performed in the world,  
+> accompanied by blessings, is for his enjoyment. (19)
+
+The general expression "whatever Vedic act" shows that Aniruddha is also the ultimate recipient of the pravritti-dharma performed by Brahma and the other gods.
+
+> All the gods and the sages, good and self-restrained,  
+> receive their sacrificial shares in the eastern hall through him.  
+> I indeed am the first lord of creatures;  
+> from me were you born, and Rudra was born from you. (20)
+
+Here the immediately apportioned shares of sacrifices performed by ordinary persons go to Brahma and other deities, but Aniruddha remains the inner recipient of all. The statement that Rudra is born from the four-faced Brahma establishes Brahma's lordship relative to Rudra; yet, by first tracing Brahma himself to Aniruddha, the text establishes that Aniruddha alone is Lord of all creatures in the unrestricted sense. Consequently words such as *Isha* and *Ishvara* have their unlimited primary force only in Narayana, according to the Harivamsha statement, "You are the Lord of all beings; therefore Hari is your Lord."
+
+The text continues:
+
+> From me comes the moving and the unmoving world.
+
+Both moving and unmoving beings are associated with jivas. The Gita says:
+
+> Whatever entity is born, moving or unmoving, know it to arise from the conjunction of field and Knower of the field. (Gita 13.26)
+
+Manu likewise teaches that through bodily, verbal, and mental karmic faults a person may attain animal, bird, degraded human, or even plant embodiment. Thus Brahma's role as creator of differentiated bodies is compatible with the earlier statement that he creates "many Purushas": he is the instrumental creator of embodied conditions, while Aniruddha is the ultimate source and support.
+
+**The Secret Veda and the Conclusion of the Narayaniya**
+
+The text says:
+
+> All the Vedas, together with their secret, are from me, my son. (21)  
+> The Purusha, divided fourfold, plays as he wills.  
+> Thus Bhagavan, the God, made [Brahma] understand through his own knowledge. (22)  
+> This has been told to you, my son, exactly as you asked;  
+> it is described in Sankhya, Yoga, Pancharatra, and the Vedic Aranyaka. (23)
+
+The word "secret" in "all the Vedas together with their secret" refers to the *Rahasya-amnaya*, the secret Vedic recension that forms the source of the Pancharatra. It cannot be argued that because "all the Vedas" are mentioned separately, the secret recension must be non-Vedic. Our Acharya establishes in the *Nyaya-parishuddhi*, in the chapter on verbal authority, that the Rahasya-amnaya, another name for the Ekayana branch, is itself Vedic. After citing the Ekayana Shruti he observes that there can be no doubt of its Vedic status, since texts speak of recensions, anuvakas, secret teachings and Upanishads, and call this great teaching "the root of the great tree of the Veda," with the Rig and other Vedas as branches. The Narayaniya itself says, "this exceedingly difficult vow is recited in the text of the Rig Veda." Ancient lists of Vedic branches include recensions no longer extant, and authoritative Sattvata and Paushkara texts explicitly describe their mantras as taught in the Ekayana branch and therefore supremely purifying.
+
+In the Shruta-prakashika on the Pancharatra-adhikarana, Vyasa's interpreters likewise point out that the Chandogya lists "Ekayana, the science of the gods, the science of Brahman" separately from the Rig, Yajur, Sama, and Atharva Vedas not because Ekayana is non-Vedic, but because a distinguished member may be separately mentioned after its class--as a Brahmana renunciant may be separately named after Brahmanas in general. The same principle applies here. It has already been established that the Ekayana is related to the Shukla Yajur Veda under a distinct branch designation. Accordingly the word "Veda" in the earlier statement "Sankhya and Yoga are the two eternal [systems], and all the Vedas..." can include this secret recension.
+
+This also explains why Pancharatra itself is repeatedly called "secret." In the narrative of Uparicara Vasu, after Pancharatra has been introduced, it is said:
+
+> This is declared the highest of all scriptures.  
+> It is meaningful, righteous, and supremely secret.
+
+In accounts of the appearance and disappearance of the Pancharatrika Dharma through Brahma's seven births, Narayana says, "Receive from me the Dharma called Sattvata," and Brahma is said to receive it as righteous, foremost, secret, and together with its summary. Later, after explaining the traditional transmission of the Sattvata Dharma in the manner of the Gita, the text says:
+
+> It was taught in the Hari-Gita in summary form.  
+> Narada obtained it together with its secret and its summary.  
+> Difficult to understand and difficult to practice, it is always upheld by the Sattvatas.
+
+Thus the terminology is consistent throughout.
+
+The statement "from me is that first ordinance of the Creator" and the declaration "all the Vedas together with their secret are from me" recall the Shvetashvatara Shruti:
+
+> He who first fashioned Brahma and who indeed delivered the Vedas to him...
+
+The word "and" there may therefore be understood to include the Pancharatra rooted in the Rahasya-amnaya. Various Samhitas explicitly describe both the gift of the Vedas and the gift of Pancharatra to the four-faced Brahma. Hence the present passage means that Brahma, by the grace of Aniruddha in the form of Hayashiras, received both Veda and Pancharatra and subsequently propagated them.
+
+**Harmony of Ancient Sankhya, Yoga, the Gita, and Pancharatra**
+
+Thus the passage has established: the mode in which the Supreme Self is *nirguna* and is contemplated by Sankhya and Yoga; the distinction between the individual self and the Supreme Self; the many forms of jivas; the fact that Aniruddha, worshipped even by the pravritti-dharmas of Brahma and the gods, is the father of Brahma and through Brahma the source of Rudra; the propagation by Brahma of Veda and Pancharatra received through the grace of Aniruddha-Hayashiras; the fact that the fourfold Vasudeva alone is the ultimate goal and cause of the universe; the fact that he is the intended object of ancient Sankhya and Yoga; and Brahma's knowledge itself as arising through Bhagavan's grace.
+
+Having earlier established the supremacy of the same Purusha who is the source of Rudra's father, the text now concludes his fourfold nature according to Pancharatra and thereby resumes the teaching that he alone is the attainable goal. Since the Purusha taught in Pancharatra is the intended goal of ancient Sankhya and Yoga, those ancient systems cannot be opposed to the Veda. Only later texts that depart from this ancient intent are objectionable.
+
+The old manuscript reading at the end is "described in Sankhya, Yoga, Pancharatra, and the Vedic Aranyaka." Even if one adopts the printed reading "duly described in the knowledge of Sankhya and in Yoga," the word "duly" (*yathavat*) requires interpretation in accordance with the true purport of the ancient Sankhya and Yoga aphorisms--namely, the qualified Supreme Self. Thus in either reading the unity of their true purport remains established.
+
+This confirms the meaning of the earlier verse:
+
+> Thus one Sankhya-Yoga, the Vedic Aranyaka, and Pancharatra are taught as mutually supporting limbs.
+
+It also confirms Shruti statements that the cause is knowable by Sankhya and Yoga, that the Lord delivers the Vedas, and that the *nirguna* Purusha is known through Sankhya.
+
+In the dialogue of Kapila and Asuri, in the dialogue of Vasishtha and Karala-Janaka, and in the dialogue of Kapila and Devahuti in the Bhagavata, the real distinction between jiva and Brahman is clear and belongs to the intended doctrine of ancient Sankhya. This point will be explained later. In the Mahabharata, after repeatedly teaching the fourfold Vasudeva, the Moksha-dharma culminates in the Narayaniya on his supremacy and attainability. It also establishes, after affirming the authority of Pancharatra, that the Ekantin Dharma--worship of that same Lord, summarized in the Bhagavad Gita and expanded in Pancharatra--is to be practiced by Sattvika persons. Thus the Gita and the Moksha-dharma are shown to have one coherent purport.
+</details>
+
+</details>

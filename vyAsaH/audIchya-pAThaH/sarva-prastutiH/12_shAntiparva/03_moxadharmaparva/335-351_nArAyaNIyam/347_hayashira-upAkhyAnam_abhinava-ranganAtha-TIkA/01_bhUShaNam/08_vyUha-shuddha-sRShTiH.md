@@ -278,4 +278,112 @@ title = "०८ व्यूह-शुद्ध-सृष्टिः"
 > आपो वा इदमासंत्सलिलमेव ।  
 स प्रजापतिरेकः पुष्करपर्णे समभवत् 
 
-इति श्रुत्यन्तरानुसाराच्चायमेवार्थो युक्तः । यजुर्वेदिनां (४-६-२) विश्वकर्मसूक्ते तु — 'अजस्य नाभावध्येकमि'ति मन्त्रानन्तरं 'विश्वकर्मा ह्यजनिष्टदेव आदिद्गन्धर्वो अभवद्द्वितीयः' इति मन्त्रः पठितः । अत्र गन्धर्वपदं हयवाचकम् । शिरस एव प्राधान्याद्धयशिरःपरम् । ऋग्वेदिनामेतन्मन्त्राभावेऽपि प्रथमविश्वकर्मसूक्तान्ते ‘वाचस्पतिं विश्वकर्माणमूर्तये' इति मन्त्रपाठेन 'न तं विदाधय इमा जजानान्यद्युष्माकमन्तरं बभूव' इति 
+इति श्रुत्यन्तरानुसाराच्चायमेवार्थो युक्तः । यजुर्वेदिनां (४-६-२) विश्वकर्मसूक्ते तु — 'अजस्य नाभावध्येकमि'ति मन्त्रानन्तरं 'विश्वकर्मा ह्यजनिष्टदेव आदिद्गन्धर्वो अभवद्द्वितीयः' इति मन्त्रः पठितः । अत्र गन्धर्वपदं हयवाचकम् । शिरस एव प्राधान्याद्धयशिरःपरम् । ऋग्वेदिनामेतन्मन्त्राभावेऽपि प्रथमविश्वकर्मसूक्तान्ते ‘वाचस्पतिं विश्वकर्माणमूर्तये' इति मन्त्रपाठेन 'न तं विदाधय इमा जजानान्यद्युष्माकमन्तरं बभूव' इति
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Vyuhas Before the Hayagriva Manifestation**
+
+Having explained the Vedic "darkness hidden in darkness" and the natural dissolution, the text now prepares to interpret other Vedic passages such as "Agni in the morning" in relation to the Hayagriva incarnation. According to the Parashara Samhita, Hayagriva's manifestation occurs after the emergence of Sankarshana and the other Vyuhas. The author therefore first explains those Vyuhas, taking "from the greatness of that darkness the One was born" as the Vedic basis:
+
+> From darkness Brahman arose, rooted in that darkness and of the nature of immortality. (16)  
+> Assuming a Purusha-body extending through the designation Vishva,  
+> he is called Aniruddha; they call that the Pradhana. (17)  
+> That is to be known as the unmanifest, possessing the three qualities, O best of kings.
+
+Here *darkness* denotes the Supreme Self whose body is the undifferentiated dark prakriti. As words such as "god" or "human" can first denote a body and then, by inseparable reference, the self embodied in it, so *tamas* can denote the Supreme who possesses darkness as his body. The Subala Upanishad explicitly makes death/darkness the Lord's body: after saying that the unmanifest dissolves into *akshara*, *akshara* into darkness, and darkness becomes one with the Supreme God, it later says, "whose unmanifest is the body, whose imperishable is the body, whose death is the body."
+
+Manu's statement that the self-born Bhagavan, himself unmanifest, appeared "dispelling darkness" also fits this. The one who impels darkness is at the same time the one whose cosmic body at dissolution is the dark causal state. Manu's expression "he manifested himself" makes his self-originating nature explicit.
+
+Therefore "Brahman arose from darkness" means that Brahman with the differentiated darkness/*akshara* body became manifest from Brahman with the prior undifferentiated darkness-body. The Vedic line "from that darkness, through its greatness, the One was born" does not teach production from independent darkness but manifestation from Brahman qualified by that darkness. This is already indicated by the preceding "darkness was hidden by darkness."
+
+"Rooted in darkness, of the nature of immortality" identifies the deeper Vasudeva ground: the "root" known from statements such as "the root is above; the three-footed Brahman is above" and the immortality described by "this is immortality, this is fearlessness, this is Brahman." Vasudeva is the Self that inwardly enters and rules.
+
+The phrase "extending through the designation Vishva" alludes to the four states Vishva, Taijasa, Prajna, and Turiya used in Mandukya-related teaching to designate Aniruddha, Pradyumna, Sankarshana, and Vasudeva. These correspondences were established earlier. Moksha-dharma likewise begins with "Hari Narayana, beginningless and endless" and concludes, "know him as the universal Being, origin of the universe and Supreme Ishvara"; it then says that Bhagavan established in the root manifests forms that are his own Self, including Aniruddha.
+
+"Assuming a Purusha body" teaches that the difference of names is due to difference of manifested form, while the divine person is one. The text therefore says: "that very Vasudeva is called Aniruddha."
+
+An objection may say that "from darkness" makes darkness itself the material cause, while Shvetashvatara says that the Supreme whose body includes both Pradhana and the conscious self is the cause. The answer is that *tamas*, *akshara*, and *avyakta* are different states of the same Pradhana; the Supreme possessing each as body remains the true cause.
+
+Thus "that is called Pradhana" means that Brahman in the Vasudeva form possesses Pradhana as body. "That is to be known as the unmanifest" means similarly that it possesses the unmanifest state; this wording also includes the *akshara* state. Because consciousness is included in the *akshara* complex, no conflict arises.
+
+"Possessing the three qualities" qualifies the unmanifest as the equilibrium-state of sattva, rajas, and tamas. It should not be taken to mean that the Lord himself is constituted by the three qualities; the syntax and the preceding distinction show otherwise. Alternatively, "he is principal" may mean Vasudeva is the foundational source, and "because he is unmanifest" gives the reason. Ahirbudhnya says that the entire order from Sankarshana down to earth is "unmanifest" relative to the higher Vasudeva. In that case the phrase "three-qualified" means that through the Vyuhas he presides over the three qualities.
+
+The Moksha-dharma itself says that the twenty-fifth Vishnu is eternal, unbeginning, infinite, ever-seeing, faultless, and called "without qualities" because he is independent of the qualities while presiding over prakriti and its qualities. Thus the present passage implies that Sankarshana, Pradyumna, and Aniruddha preside respectively over tamas, rajas, and sattva.
+
+**Maitrayaniya Confirmation of the Vyuha Doctrine**
+
+The Maitrayaniya gives a closely corresponding doctrine. Its second Prapathaka says that the one heard of as above, beyond the qualities, is pure, purified, tranquil, breathless, selfless in the sense of free from dependence, infinite, imperishable, stable, eternal, unborn, independent, and established in his own greatness. It asks how this body is made conscious and impelled by him. The answer speaks of a subtle, invisible complex called Purusha, acting here by a portion "without prior intellect," like one asleep who awakens without a new body being produced. It then speaks of the conscious portion in each Purusha, the Kshetrajna, marked by volition, determination, and ego, and of Prajapati called Vishva who makes the body conscious.
+
+The fifth Prapathaka begins with tamas, then rajas, then sattva and explains their progressive stimulation. It says that the Tamasic portion corresponds to Rudra, the Rajasic to Brahma, and the Sattvika to Vishnu; the one becomes three, eight, eleven, twelve, and innumerable, enters beings, and becomes their lord, the Self within and without.
+
+The "one above" of the second Prapathaka is Vasudeva. "Beyond the qualities" refers to the states of tamas, rajas, and sattva described in the fifth. Their higher presiding principles are Sankarshana, Pradyumna, and Aniruddha. The sixth Prapathaka also says that the root is above and teaches a fourfold distinction culminating in the fourth, the great Self, corresponding to the one-footed and three-footed Brahman.
+
+The expression "without prior intellect" means without being preceded by Mahat or ordinary material intellect; therefore the bodies of Sankarshana and the other Vyuhas are non-material. The comparison with sleep answers the possible objection that one person assumes a superior body by merit and an inferior body by demerit. When a sleeping person awakens, he has the same body as before; likewise the Vyuhas appear after the cosmic night by divine manifestation, not as karmically generated embodiments. Pancharatra texts explain even the dissolution of the Vyuhas at natural dissolution and their renewed manifestation at creation. Thus the cosmic pralaya is their "night" and cosmic creation their "day."
+
+The conscious principle designated *Kshetrajna* in the Maitrayaniya can be understood in the higher sense already established: Vasudeva is called "the Kshetrajna and abode of all" in the Moksha-dharma. The terms volition, determination, and ego may also stand metonymically for the jiva, mind, and ahamkara through which the Lord rules embodied beings. "Prajapati called Vishva" corresponds to Aniruddha.
+
+The fourth Prapathaka lists Agni, Vayu, Aditya, Time, Prana, food, Brahma, Rudra, and Vishnu as forms through which different worshippers contemplate the immortal, bodiless Brahman. These are cosmic embodiments within the egg. The later forms Rudra, Brahma, and Vishnu preside over tamas, rajas, and sattva through the higher Vyuha order. Thus the Mahabharata's intention is that Sankarshana, Pradyumna, and Aniruddha are ultimate presiding forms, while Rudra, Brahma, and a lower functional Vishnu serve as their cosmic instruments.
+
+The Narayana Upanishad clarifies the hierarchy by saying:
+
+> The Purusha Narayana desired to create beings. From Narayana Brahma is born; from Narayana Rudra is born...
+
+After describing these karmically produced cosmic births it says:
+
+> Stainless, pure, without division or limiting conception, the one God Narayana exists; there is no second of that kind. He who knows thus becomes Vishnu himself.
+
+The final promise follows the *yatha-kratu* principle: by contemplation one attains likeness to the object. It therefore identifies Vishnu with Narayana as the supreme goal and explains why the creative list does not place the supreme Vishnu among the karmically originated entities.
+
+Brahmavaivarta likewise begins with the *nirguna* Supreme Self beyond prakriti and says that, for the work of creation, he bears three forms named Brahma, Vishnu, and Shiva; the Brahma and Shiva of the cosmic egg arise within the hierarchy of Maha-Vishnu, while Krishna remains transcendent in his own supreme form. Kurma Purana says:
+
+> I am the God Narayana; before me there was none higher. From me arose the four-faced Brahma, Grandfather of the worlds, and Rudra of the nature of wrath, trident-bearing and three-eyed.
+
+Elsewhere it says that Vasudeva, distinct from all yet the ground of all, entered the body of his mother; the gods do not know his true form; Vishnu entered Aditi's body solely by his own will. It then distinguishes the Tamasic Shankara and Rajasic Brahma as functional forms, while Vishnu's descent is voluntary and not karmically compelled.
+
+Matsya Purana says that at the great dissolution all was darkness, and then the self-born, transcendent one entered and later relinquished the fish form and resumed his Vishnu-nature. It calls Vasudeva the source of the universe and Brahma, Vishnu, Rudra, the Sun, Vasus, Rudras, Adityas, Pitrs and Mothers his manifestations.
+
+Brihan-Naradiya says:
+
+> Narayana is imperishable, infinite, all-pervading and stainless; by him this whole moving and unmoving world is pervaded. At the primordial creation Maha-Vishnu, self-luminous and of the nature of the universe, assumed a threefold form by presiding over the division of qualities. For creation he produced Prajapati from his right side; in the middle Rudra, Ishana, destroyer of the world; and for protection of the universe imperishable Vishnu from his left side.
+
+Vishnudharmottara says that Narayana is the cause of creation and dissolution. The Vedic twenty-fifth Purusha, beginningless, endless, supporter and Purushottama, both beyond the qualities and their Lord, is attained by the liberated. Within the golden cosmic egg he assumes the first embodied form for creation as four-faced Brahma, then a Sattvika form with Lakshmi for protection, and finally the Tamasic Hara form for dissolution--all as divine sport.
+
+Vishnu Purana similarly says that the one Lord Hari assumes rajas as Brahma for creation, sattva as Vishnu for protection, and tamas as Rudra at the end; one Janardana bears the three names Brahma, Vishnu, and Shiva according to the functions of creation, maintenance, and destruction.
+
+The Maitrayaniya's attribution of tamas, rajas, and sattva to Rudra, Brahma, and Vishnu therefore identifies them as immediate causes of corresponding dispositions among embodied beings, exactly as the chapter after the Hayashiras Upakhyana says that a person seen at birth by Madhusudana becomes Sattvika, while one seen by Brahma or Rudra becomes Rajasic or Tamasic.
+
+The Varaha Purana likewise has Rudra tell Agastya:
+
+> Narayana is the supreme God, Janardana of all forms. Bhagavan, Supreme Ishvara, manifested himself threefold. Joined to rajas and tamas he [through differentiated forms] produced Brahma from his navel-lotus; Brahma, joined with rajas and tamas, produced me. He who is sattva is Hari; that Hari is the supreme state. Through sattva a creature is liberated; sattva is of the nature of Narayana. Vishnu alone is the supreme Brahman, spoken of here in three divisions; deluded persons do not know this Vedic conclusion.
+
+Rudra elsewhere says to Vishnu:
+
+> Narayana is the supreme God; none higher has been or will be. This is the secret of the Vedas and Puranas.
+
+When the Earth asks Varaha whether Shiva, Vishnu, or the four-faced Brahma is supreme, Varaha answers:
+
+> Narayana is the supreme God. From him was born the four-faced Brahma, and from Brahma arose Rudra, who obtained omniscience [by his grace].
+
+**Vedic Basis of the Hayagriva Incarnation in the Vishvakarman Hymns**
+
+The text now begins to explain the Hayagriva incarnation, occurring after the Vyuha manifestations, in accordance with the Parashara Samhita and as the purport of Vedic passages such as "Agni in the morning."
+
+A Rig Vedic Vishvakarman hymn says:
+
+> The waters first bore that embryo in which all the gods came together. One was fixed upon the navel of the Unborn, in which all worlds stood. You do not know him who generated these beings; something else has come between you. Covered with mist and uttering words, unsatisfied reciters wander with hymns.
+
+The phrase "one upon the navel of the Unborn" is explained as the lotus through a text that says:
+
+> The one fixed at the navel of the Unborn, in which the universe is established, is the lotus of the lotus-eyed Lord; salutation to that fivefold Self.
+
+Skanda Purana similarly says that from Vishnu's navel arose the hundred-petaled lotus containing the essence of the worlds. Another Shruti says that in the beginning there was water alone and Prajapati alone came into being upon a lotus leaf. Thus the navel-lotus belongs to the Supreme Lord.
+
+In the Yajur Veda version of the Vishvakarman hymn, after the mantra concerning the navel of the Unborn comes the verse, "Vishvakarman was indeed born; the Gandharva first came to be." The word *Gandharva* can denote a horse and, because the head is principal in this manifestation, indicates Hayashiras. Even where that exact Yajur mantra is absent in the Rig recension, the Rig hymn ends with "for our aid, [invoke] Vachaspati Vishvakarman," and the preceding rebuke "you do not know him who created these" points to the same difficult-to-know Vachaspati-Hayashiras.
+
+The text's broader argument is that this Vedic teaching also anticipates the scarcity of true devotees in later ages and the Lord's self-manifestation to restore knowledge. The detailed supporting passages from Uttara Ramayana, Harivamsha, Linga and other Puranas have parallels already established by earlier authors and need not be repeated here at full length.
+</details>
+
+</details>

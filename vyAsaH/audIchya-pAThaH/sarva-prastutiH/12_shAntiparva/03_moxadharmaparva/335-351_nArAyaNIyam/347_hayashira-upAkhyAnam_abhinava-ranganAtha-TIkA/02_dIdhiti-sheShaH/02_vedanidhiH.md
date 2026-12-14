@@ -25,4 +25,27 @@ title = "०२ वेदनिधिः"
 यत्तद्ब्रह्मस्फुरति यमिनां पूर्णषाड्गुण्यरूपं  
 स मे नित्यं हृदि हयमुखी देवता सन्निधत्ताम् ॥ 
 
-इति । एतावता "विद्या सहायवान्देव" इत्यादिनोपक्रान्तोऽर्थ उपसंहृतः ॥ 
+इति । एतावता "विद्या सहायवान्देव" इत्यादिनोपक्रान्तोऽर्थ उपसंहृतः ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+The text then says:
+
+> This glorious one is the treasury of the Vedas; he is indeed the treasury of tapas. He is Yoga, Sankhya, Brahman, and the supreme [principle], Hari the all-pervading. (79) [Editorial reconstruction: the last pāda is corrupt in the transcript; the commentary itself records variants *hari* and *havis*.]
+
+The opening “the God accompanied by Vidya” is now applied to Hayashiras: “he is the treasury of the Vedas” restates “the abode of the Vedas.” “Glorious” (*shriman*) is the possessive indicating eternal conjunction with Sri: he is eternally inseparable from Sri. This explains the phrase “accompanied by Vidya.” The *Vishnu Purana* says that whenever the Lord of the universe, Janardana, descends, Sri descends as his companion; beginning with his manifestation as Aditya from the lotus-born one, Sri is his inseparable companion in all incarnations.
+
+The *Lakshmi Tantra* says, “Hrishikesha Bhagavan together with Padma, together with Vidya.” Here Padma is precisely the Vidya described in the *Narayaniya* as “Vidya accompanying me who am in Aditya.” In the *Harivamsha* passages already quoted, the term *Vak* is also used, and the *Lakshmi Tantra* passages show clearly that Vidya and Vak are one. Thus the Brihadaranyaka passages employing *Vak* establish the eternal union. Parashara, when saying “when Hari became Aditya,” intentionally uses the word *Hari* in a manner recalling the Brihadaranyaka usage. This also confirms that the Goddess Speech who favored Yajnavalkya and is accepted by Vyasa is not the consort of the Four-faced Brahma, but the Goddess already described.
+
+“Tapas” means the knowledge-form contemplation of the universe taught by the Shruti “whose tapas consists of knowledge.” *Yoga* and *Sankhya* refer respectively to the meditative concentration of the Yoga-sutras and the discriminative knowledge taught by Sankhya, both terminating in the Lord. *Agrya* may mean “the foremost Brahman.” *Havis*, if that reading is accepted, means the oblation, as in “Brahman is the ladle, Brahman the oblation.” Several manuscripts read *Hari*, and because of both the occurrence of *Hari* at the opening of this chapter and the Brihadaranyaka context, that reading is preferable.
+
+The acharya expresses the same meaning:
+
+> When discriminative samadhi has passed beyond conceptual cognition and has attained the non-conceptual, when the inner stream of flawless and motionless bliss is full, that which flashes forth for the restrained sages as the completeness of the six divine qualities—may that Horse-faced Deity ever be present in my heart.
+
+Thus the theme begun with “the God accompanied by Vidya” is brought to conclusion.
+</details>
+
+</details>

@@ -90,3 +90,41 @@ title = "१०-११ विश्वरूपवृत्तान्ताद
 ## ब्रह्म-रुद्र-दत्त-हव्य-कव्यानां भागवत-प्रिय-भगवच्-चरण-सविध-वर्तित्वम्
 
 इत्यनेन ब्रह्मरुद्रयोः भगवत्प्रसादक्रोधजत्वं रुद्रेण शरणवरणेन भगवतः प्रसादनं ततो भगवता रुद्रे प्रीतिकरणं नारायणजन्यत्वेन रुद्रस्य ज्ञाने भगवतोऽपि ज्ञानं पितापुत्रयोस्साक्षात्स्वामिभक्तयोः नारायणरुद्रयोः किञ्चिदन्तरं नास्तीति प्रतिपाद्य अर्जुनं प्रति भगवता स्वक्रोधजस्य रुद्रस्य नन्तव्यत्वस्य कथनं प्रतिवचनसमापनं च ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+The text then explains the names Narayana and others and, in the tenth chapter, interprets the story of the universal form in light of Vedic passages concerning Indra, Dadhici, Vishnu's strides, and the destruction of Vrtra.
+
+In the eleventh chapter, after explaining certain names, it says:
+
+> That Hayashiras, O Partha, who is eternally the giver of boons - I myself am he in the northern region, knowing the sequence and division of the Vedic syllables.
+
+Thus Hayashiras' mastery of the ordered Vedic phonemes, his role as giver of boons, and his identity with Krishna are established. The title "giver of boons" clarifies the earlier statement, "Having become Hayashiras in the northwestern ocean, I consume the offerings."
+
+**The Daksha Sacrifice and the Conflict of Rudra and Narayana**
+
+While explaining the name Keshava, the Lord recounts the conflict between Rudra and Narayana in connection with Daksha's sacrifice. Narayana says to Rudra:
+
+> I arose from his grace through a different causal mode, while you, O dear one, arose from his wrath in the ancient creation. Therefore, together with me, the gods and great seers should propitiate the boon-giving Lord so that peace may quickly come to the worlds.
+
+Brahma tells Rudra accordingly. Rudra, having emitted the fire of anger, then propitiates the first God Narayana and seeks refuge in Hari, the excellent giver of boons.
+
+The narrative continues:
+
+> Then the boon-giving God, conqueror of anger and master of the senses, became gracious and joined there in friendship with Rudra. Worshipped well by the seers, Brahma, and the gods, Hari, the Lord of the world, spoke to the god Ishana:  
+> "Whoever knows you knows me; whoever follows you follows me. There is no defect or breach between us; do not think otherwise."
+
+The repeated description of Narayana as "giver of boons" establishes his supremacy over both Brahma and Rudra, who themselves receive delegated capacities from him.
+
+The word *Hari* is explained in the same context as the one who receives the sacrificial portions offered in the houses and rites of all deities; thus he is the ultimate enjoyer even of the shares assigned to Brahma, Rudra, and others.
+
+The expression "Hari, the Lord of the world, spoke to Ishana" also makes clear that the word Ishana here is the proper designation of Rudra and does not establish Rudra as the supreme Lord of the entire universe.
+
+"Whoever knows you knows me" means: whoever knows Rudra as one born from my wrath and possessing his boons through dependence upon my grace thereby knows the arrangement established by me. The word *antara* means a breach, defect, or opposition. Thus the statement means that there is no contradiction between Narayana and Rudra in the relation of father and son, Lord and devotee; it does not erase their ontological distinction.
+
+Accordingly, the earlier statement "he became gracious and joined in friendship with Rudra" is strengthened rather than contradicted.
+</details>
+
+</details>

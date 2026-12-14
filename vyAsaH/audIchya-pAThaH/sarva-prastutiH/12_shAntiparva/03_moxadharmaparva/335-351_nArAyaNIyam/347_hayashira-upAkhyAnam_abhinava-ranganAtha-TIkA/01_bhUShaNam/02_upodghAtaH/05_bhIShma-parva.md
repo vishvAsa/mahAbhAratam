@@ -609,3 +609,91 @@ title = "०५ भीष्म-पर्व"
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Narayana's Supremacy in the *Bhishma Parva***
+
+In chapter 23 of the *Bhishma Parva*, beginning with "Where Krishna is, there is victory," the Bhagavad Gita summarizes the Sattvata dharma. In a prayer of salutation to Vasudeva, who is in an aerial chariot above Gandhamadana, occurs:
+
+> Devoted to your worship, observing restraint and concentrated, we always worship Vishnu, the Supreme Lord, the Great Lord.  
+> O all-pervading Vasudeva, that most secret supreme teaching has, by your grace, been sung by me to you exactly as it is.
+
+There are variant readings in different manuscripts concerning the number and names of Vedic divisions. Scholars admit that the names of branches can differ according to time. The Agama literature explicitly says that this branch, like certain other branches, ceased to be available by the age of the sage Yajnavalkya. Therefore, just as we trust stray sentences from now-lost branches cited in works such as Sureshvara's *Vartika*, so too the surviving statements of this Ekayana branch are to be accepted.
+
+Here "Vishnu" means Aniruddha, because the following verse itself says, "You whom they know as the imperishable Vishnu are Aniruddha." Since the four-faced Brahma and other gods act with specific desires, Aniruddha alone is their proper object of worship. This point will become clearer in the chapter on the sacrificial portion.
+
+The verse speaking of "that supreme secret" and "the Udgitha" recalls the Shvetashvatara declaration: "This is the supreme Udgitha, the Brahman; in it is established this imperishable... knowing it, the knowers of the Veda become absorbed in Brahman." Likewise, in "making the self the lower fire-stick and Om the upper fire-stick, through the practice of the churning of meditation one should behold the hidden God," the word *God* intends Vasudeva. The meaning of *deva* is explained as the one who plays through acts of creation and the like.
+
+The text continues:
+
+> Having created the god Sankarshana as your own self by yourself, O Krishna, you created Pradyumna from yourself, self-born.  
+> From Pradyumna you produced Aniruddha, whom they know as imperishable Vishnu; and Aniruddha created Brahma, the supporter of the worlds.
+
+The Vedic basis for the Pancharatra names Vasudeva and the others is shown by the fact that the Shvetashvatara asks, "What Brahman is the cause? From where were we born? By whom do we live? On what are we established?" - questions concerning creation, maintenance, and dissolution - and later concludes by teaching the all-pervading Self "like ghee present in milk," thereby indicating the semantic basis of the name *Vasudeva*.
+
+Earlier the same Upanishad says, "As oil in sesame seeds, as butter in curds, as water in streams, as fire in fire-sticks, so the Self is apprehended in the self." The *Brahmabindu Upanishad* explains this further: knowledge is hidden in every being as butter is hidden in milk and must continually be churned by the mind as a churning-stick; and because he dwells in all beings and blesses all, "I am that Vasudeva." Likewise the Ahirbudhnya Samhita explains the phrase about fire in fire-sticks: as fire pervades fuel and makes it of its nature, so the universe is enveloped by him; this is the meaning of the element *vasu* in the name Vasudeva.
+
+Hence, even where the earlier member of the compound is elided by grammatical rule, the word *deva* can carry the sense of Vasudeva. Therefore the Vasudeva spoken of at the conclusion is the same Supreme Brahman meant in the middle by the Sruti phrase "this supreme Udgitha is Brahman." The opening question concerning the causes of creation, maintenance, and dissolution and the later references to the three syllabic elements of Om likewise connect this teaching with the Mandukya and Narasimha-Tapaniya traditions.
+
+In the *Bhishma Parva* the text then makes the point more explicit:
+
+> Therefore, O Lord of the worlds, I ask you: dividing your own Self into fourfold form, enter among human beings in portions. (72)
+
+This clarifies the teaching previously stated in the *Sabha Parva*. The *Anushasana Parva* too will speak of Vasudeva's fourfold nature.
+
+Elsewhere it says:
+
+> From Vishvaksena all this arose: Rudras, Adityas, Vasus, Ashvins, Sadhyas, Vishvedevas, Maruts, Prajapati, the Mother of the gods Aditi, and the seven seers - all from Krishna.  
+> Know all that moves and does not move as arising from Krishna; know Vishnu as the Self of the universe, Vasudeva as the abode of the universe, and Sankarshana as the principle of the individual soul.
+
+The expressions Vasudeva, Sankarshana, Pradyumna, and Aniruddha used in such texts, as also in the *Gopala Tapaniya*, intend this same fourfold reality. Vyasa's purpose, then, is that the fourfold Vasudeva of the Pancharatra is indeed sung in the Shvetashvatara. In the *Mahabharata* word "sung," the allusion to the Gita also suggests that the very same Lord is the subject taught there.
+
+When the *Bharata* explains the four forms beginning with Vasudeva, Krishna's being called Vasudeva further confirms this meaning. The prefix *ud-* in *udgita* suggests the *Prashna Upanishad* passage concerning meditation on the Supreme Purusha through the three measures of Om; that Supreme Purusha is Vasudeva. The *Mahabharata* repeatedly and clearly teaches that Sankarshana, Pradyumna, and Aniruddha perform dissolution, maintenance, and creation, while the four are nevertheless one. The latter half of the cited Sruti will be explained later in the *Narayaniya*.
+
+Thus, because the primordial form is fourfold, in Dvapara the worship of Vasudeva according to the Sattvata method is enjoined; and according to that archetypal structure, the descents bearing the names Vasudeva, Sankarshana, Pradyumna, and Aniruddha occur in Dvapara. This is indicated by these statements of the *Bhishma Parva*.
+
+**The Supremacy of the Fourfold Lord in the *Anushasana Parva***
+
+The *Anushasana Parva* expands the same teaching:
+
+> Thereafter the great Self-born Lord appointed Pradyumna and Aniruddha as the third and fourth forms.  
+> Those whose selves are purified by me, who are always wholly attached to me, worship me alone, luminous and free from affliction. I am always devoted to those devotees. Dividing myself fourfold, I move for the welfare of the world.  
+> One form, called *nirguna*, has entered supreme yoga. A second creates the mass of moving and unmoving beings.  
+> One, having created, withdraws the moving and unmoving world. My fourth and great form grants prosperity to the world and remains intent upon protecting it.  
+> I am that one who moves in the heavens. By freedom from attachment everywhere and by meditation directed exclusively to me, I can be attained through the eye of knowledge. I too am divided fourfold and remain present among living beings.  
+> Vasudeva is the indwelling Self; Aniruddha remains in the intellect.
+
+The statement of the *Sabha Parva* - "The omniscient Hari, having commanded, appeared in the clan of Yadu; by himself he made himself manifold" - is thus expanded here. The expressions "by himself" and "by his own Self" in the *Sabha* and *Bhishma* passages convey the same idea. This rejects any notion that these manifestations depend on a resolve external to the Lord's own sovereign will.
+
+The text continues:
+
+> Sankarshana is established in ahamkara, and Pradyumna in the mind. In this and no other manner should you properly understand the fourfold Lord.  
+> Before the five great elements, Brahma appeared there; from Brahma came Shiva - know this. From Shiva arose Skanda. This is the fourfold secondary creation.  
+> Yet my own supreme secret is eternal, fixed, and imperishable. Thus the supremely secret God is Narayana, Hari. O serpent-bannered one, he cannot be truly known by those who seek only worldly prosperity.
+
+The phrase "in no other manner" teaches the distinction between Sankarshana and the other divine manifestations, who are not subject to karma, and Brahma, Rudra, and other forms, which are connected with conditioned functions.
+
+The statement that Narayana's supremacy cannot be known by those devoid of devotion to him is then explained. The use together of the words Vasudeva, Narayana, and Vishnu echoes the Vedic mantra "We know Narayana; may Vishnu impel us." By separately mentioning Brahma, Rudra, and others and then giving the meditation upon Vishnu without describing Vishnu as karmically produced, the text shows that the Atharvashiras statement "Brahma, Vishnu, Rudra, Indra - all these are born [from him]" does not mean that Vishnu's manifestation is bound by karma. Rather it proceeds solely from his own resolve.
+
+The subsequent Upamanyu narrative has sometimes been considered a later interpolation because of its vast extent and because it is not explained by certain commentators. Even if accepted as genuine, however, the present author maintains that it concerns special tamasic disciplines useful to qualified persons of that type and is not to be adopted by sattvika seekers. One traditional line of interpretation therefore regards it as secondary to the dominant teaching of Narayana's supremacy throughout the surrounding chapters.
+
+The *Bhishma Parva* in the next chapter says:
+
+> Those who meditate upon Vishnu with the mind attain the supreme goal.  
+> Vasudeva alone is to be worshipped, the Great Lord of all worlds. What is sung as the Purusha is known only with difficulty.  
+> Understanding the truth thus, Vasudeva, Lord even of the lords of the worlds, is to be saluted by all worlds, O best of gods.  
+> Where Krishna is, there is dharma; where dharma is, there is victory. He is the eternal God, the most secret, the great Lord.  
+> Know him as Vasudeva, O Bharata, if you ask me. He is to be worshipped by Brahmanas and Kshatriyas who bear the prescribed marks.
+
+The established reading of the *Mahabharata*, the continuity of its opening and concluding purport, and its repeated support for Narayana's supremacy are taken to indicate that the Upamanyu passage is not determinative of the work's central theology. Another traditional interpretation, however, accepts the second position and explains the passage within a broader harmonizing framework.
+
+The phrase "the Great Lord of the lords" recalls the Shvetashvatara statement, "the Great Lord, the supreme Lord of lords."
+
+The *Brahmabindu Upanishad*, beginning "One should unite through sound," concludes with "knowing the beginningless, immeasurable, supreme auspicious One"; and then, "because he blesses all, I am that Vasudeva." The Narayana Anuvaka likewise calls him "eternal, auspicious, imperishable." Thus the word *Shiva* in such passages as the *Mandukya* statement "peaceful, auspicious, nondual; they consider this the fourth; that is the Self, that is to be known" is explained as the auspicious Vasudeva, not as an exclusive proper name of another deity.
+
+The expression "bearing the prescribed marks" is explained by the acharyas as referring to marks such as the discus and conch.
+</details>
+
+</details>

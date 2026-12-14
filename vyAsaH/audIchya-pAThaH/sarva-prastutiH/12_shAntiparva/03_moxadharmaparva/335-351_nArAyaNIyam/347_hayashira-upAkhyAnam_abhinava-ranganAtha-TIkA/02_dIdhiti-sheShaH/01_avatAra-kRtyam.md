@@ -101,4 +101,97 @@ title = "०१ अवतार-कृत्यम्"
 > उपहृतो वाचस्पतिरुपास्मान् वाचस्पतिर्ह्वयतां संश्रुतेन गमेमहि माश्रुतेन विराधिषि 
 
 इति मन्त्रे अस्मत्सन्निहितस्य वाग्देवीपतेः हयशिरसोऽनुग्रहेण अधीतवेदशास्त्रार्थस्य सम्यक्प्राप्तेः कदाचिदप्यवियोगस्य च प्रतिपादनादिति भावः ।
-आराध्येत्यादि, (७६) आराधनमाहत्म्यञ्च "यत्तद्धयशिरः पार्थ" "रामादेशितमार्गेण" ॥ ३५३ । ३६ । ३७ ॥ इत्यादिना विस्तरेण पूर्वमुक्तम् । एतद्धयशिर इत्यादि (७७) "नारायणाभ्यामुपस्थानम्" इत्यापस्तम्बसूत्रे नारायणप्रतिपादकपुरुषसूक्तस्य नारायणशब्देन निर्देशवत् रुद्रप्रतिपादकवेदभागस्य रुद्रत्वेन व्यवहारवच्च हय-शिरःप्रतिपादकाख्यानस्य हयशिरो नाम्ना निर्देश इति बोध्यम् । पुराणं वेदसमितमिति वेदसमितं वेदसम्मितमित्यर्थः, "कथयिष्यामि ते सर्वं पुराणं वेद सम्मितमि"त्युपक्रमोक्तेः । उपक्रमोहसंहाराभ्यामन्यविधोपाख्यानस्य (दे.भा.१-५) कल्पितत्वं सिद्धम्; तत्रापि नवमैकार्थ्येन तदुपाख्यानस्य अर्थवादत्वस्यावश्यकत्वाच्च हयशिरसोऽकर्मवश्यत्वदार्ढ्याय भगवद्दिव्यविग्रहसामान्यस्य स्वसङ्कल्पमूलकत्वमाह यां यामित्यादिना (७८) आत्मना सङ्कल्पेन, आत्मानं दिव्यमङ्गलविग्रहम्, 
+आराध्येत्यादि, (७६) आराधनमाहत्म्यञ्च "यत्तद्धयशिरः पार्थ" "रामादेशितमार्गेण" ॥ ३५३ । ३६ । ३७ ॥ इत्यादिना विस्तरेण पूर्वमुक्तम् । एतद्धयशिर इत्यादि (७७) "नारायणाभ्यामुपस्थानम्" इत्यापस्तम्बसूत्रे नारायणप्रतिपादकपुरुषसूक्तस्य नारायणशब्देन निर्देशवत् रुद्रप्रतिपादकवेदभागस्य रुद्रत्वेन व्यवहारवच्च हय-शिरःप्रतिपादकाख्यानस्य हयशिरो नाम्ना निर्देश इति बोध्यम् । पुराणं वेदसमितमिति वेदसमितं वेदसम्मितमित्यर्थः, "कथयिष्यामि ते सर्वं पुराणं वेद सम्मितमि"त्युपक्रमोक्तेः । उपक्रमोहसंहाराभ्यामन्यविधोपाख्यानस्य (दे.भा.१-५) कल्पितत्वं सिद्धम्; तत्रापि नवमैकार्थ्येन तदुपाख्यानस्य अर्थवादत्वस्यावश्यकत्वाच्च हयशिरसोऽकर्मवश्यत्वदार्ढ्याय भगवद्दिव्यविग्रहसामान्यस्य स्वसङ्कल्पमूलकत्वमाह यां यामित्यादिना (७८) आत्मना सङ्कल्पेन, आत्मानं दिव्यमङ्गलविग्रहम्,
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Main Narrative: Recovery of the Vedas and the Meaning of the Description**
+
+The narrative continues by describing the Horse-headed body:
+
+> His head became heaven together with the constellations and stars; his long hair shone with a radiance like the rays of the sun. (48)
+>
+> His ears were space and the netherworld; his forehead was the earth that bears beings. The holy Ganga and Sarasvati, of great splendor, became his two brows. (49)
+>
+> His eyes were the moon and the sun; his nose was remembered as the junction of the twilights. Omkara was his refinement; lightning was fashioned as his tongue. (50)
+>
+> His teeth were the Pitrs, renowned as drinkers of Soma. Goloka and Brahmaloka became the two lips of that Great One. (51)
+>
+> His neck, O king, became the excellent Kalaratri. Having thus made this Horse-head, encompassed by many forms, (52)
+>
+> the Lord of the universe disappeared and entered the region of the waters. Having entered the waters, the Lord entered supreme yoga. (53)
+>
+> Taking up the [appropriate] sound, he produced the svara called Udgitha. That sound was resonant, echoing, and filled with every [auspicious] quality. (54)
+>
+> It passed through the spaces and arose endowed with the qualities of all beings. Then the two Asuras, having bound the Vedas by an agreed restraint, (55)
+>
+> deposited them in Rasatala and hastened toward the place from which that sound had arisen. Meanwhile, O king, the God who bore the Horse-head (56)
+>
+> Hari, took all the Vedas that had gone to Rasatala and again gave them to Brahma. Thereafter he returned to his own Prakriti. (57)
+>
+> Having established Hayashiras in the great ocean toward the north-east, he became thereafter the abode of the Vedas as Ashvashiras. (58)
+>
+> After some time Madhu and Kaitabha, the two Danavas, returned swiftly to that place. (59)
+>
+> The place in which they had hidden the Vedas was completely empty. Then those foremost among the strong, attaining great speed, (60)
+>
+> rose swiftly again from the abode of the waters. They beheld that same Lord, the primeval maker, (61)
+>
+> white like the moon and crystal mountain, abiding in the body of Aniruddha, immeasurably mighty, again entered into yogic sleep. (62)
+>
+> He lay upon the waters on a couch proportioned to his own body, rich with the coils of the serpent and surrounded by masses of flame, (63)
+>
+> complete in stainless sattva and shining with excellent radiance. Then the two Danava lords burst into great laughter. (64)
+>
+> Possessed by rajas and tamas, they said: “This white Purusha lies here asleep. (65)
+>
+> Surely he has taken the Vedas from the waters. To whom does he belong? Who indeed is he? Why does this powerful one sleep?” (66)
+
+Having spoken so, they awakened Hari. The Supreme Purusha, realizing that they desired battle, awoke, looked upon the two Asura lords, and resolved to fight. There arose battle between those two and Narayana. Madhu and Kaitabha, their bodies possessed by rajas and tamas, were slain by Madhusudana as he rendered service to Brahma. (67-69)
+
+> By the slaying of those two and the recovery of the Vedas, the Supreme Purusha removed Brahma’s grief. (70)
+>
+> Brahma, surrounded and honored with the Vedas restored by Hari, then created all worlds, moving and unmoving. (71)
+>
+> Having given the Grandsire the foremost understanding required for the emanation of the worlds, the God disappeared there itself, to the place whence Hari had come. (72)
+>
+> Having slain those two Danavas after assuming the body of Hayashiras, Hari again assumed that same body for the purpose of the dharma of continued activity. (73)
+>
+> Thus this greatly glorious Hari became Horse-headed. This is his ancient, celebrated, boon-giving, sovereign form. (74)
+>
+> Whoever daily hears or retains this [account/form] of Brahman—his study will never come to destruction. (75)
+>
+> By intense tapas Panchala, son of Kramaksha, worshipped the God who bears the Horse-head according to the path taught by Rama. (76)
+>
+> Thus, O king, I have recounted to you this *Hayashiras* narrative, ancient and consonant with the Veda, concerning which you questioned me. (77)
+>
+> Whatever body the God wishes to make on some occasion for the accomplishment of a task, that body he makes, transforming himself by himself. (78)
+
+The detailed cosmological description beginning with the head clarifies the form of Hayashiras and recalls the Brahma-sutra principle “because of the presentation of form,” together with the Shruti statement that Agni is the mouth and the sun and moon the eyes. “Together with constellations and stars” is not redundant: *nakshatra* and *taraka* can stand as general and particular. Some manuscripts and the *Bhagavad-guna-darpana* read “together with the constellation-deities.” The primary purport is resemblance of the head and its members to heaven and the other cosmic regions; this is evident from the statement that the hair has the brilliance of sun-rays. Alternatively, in light of the already cited statement “his body was constituted by all the gods,” one may directly understand presiding deities in the locations other than the explicitly identified eyes, teeth, and so forth.
+
+“Encompassed by many forms” means by many bodies. The doctrine that the entire universe is the body of Brahman, whose indwelling Self he is, is well known from the *Antaryami Brahmana*, the *Subala Upanishad*, and related texts. “Yoga” here means the means for remedying the theft of the Vedas. The “svara” is connected with Shiksha. Some read the word as *shaikshya*. By the Chandogya statement “one should worship Om as the Udgitha,” *Udgitha* here means Omkara. Some manuscripts in fact read “Om” instead of “Udgitha.”
+
+“Resonant” accords with the horse-lakshana: “When many horses neigh, the horse whose neigh is heard with a reverberating resonance is called *sanunada* and is productive of all desired ends.” “Endowed with the qualities of all beings” means that, through uninterrupted relation with all beings, he manifested possessing all their qualities in the manner of their inner Self. There is also a reading “beneficent to all beings.”
+
+“Having bound the Vedas at the proper time” means that the condition of their confinement lasted until Hayashiras arrived. The construction is: having placed the Horse-head in the great ocean toward the north-east, he returned to “his own Prakriti,” meaning his Aniruddha form; the words “Ashvashiras remained there” are supplied from context.
+
+“White” means white in rays or color; compare the well-known Vedic expression “the white one, ruddy….” This also hints that the name *Shvetashvatara* may itself have an etymological appropriateness. “Made according to his own measure” means that the couch was fashioned in correspondence with the Lord’s own body. “Rich in the serpent’s enjoyment/coils” refers to Adishesha, either to his hooded expansion or to his body. “With stainless sattva” excludes rajas and tamas and therefore establishes the non-materiality of the Aniruddha form. Krishna’s divine form is likewise non-material, as already shown from “his form is not material, born of flesh, marrow, bone, and the like.”
+
+“To whom does he belong?” means “upon whom is he dependent?” “Who indeed is he?” asks who could possibly be truly independent. “Rendering service to Brahma” may mean honoring the Four-faced Brahma or the Veda itself. “Surrounded by the Vedas” can also mean “chosen by Hari,” since the past participle may express the agent in the relevant Vedic usage; or it may indicate that Hari accepted Brahma’s burden in the manner of “whom he chooses.” [Editorial reconstruction: the commentary here presents several grammatical possibilities around *parivrta*; the transcript is damaged, but all converge upon Brahma’s dependence on Hari.]
+
+In verse 73 the construction is: Hari assumed the body of Hayashiras, slew the two Danavas, and, for the dharma of renewed activity, again manifested that same body. The *Harivamsha* explicitly says that Hayashiras slew Madhu and Kaitabha. The *Vishnudharmottara* account in which Vishnu and Jishnu forms are assumed before their destruction belongs to another kalpa. “Again, for the purpose of activity” repeats the import of “having established Hayashiras in the north-eastern ocean.” Some manuscripts read “again assuming [the body]”; on that reading it connects directly with “that body.”
+
+“Greatly glorious” means that Hayashiras is a great manifestation of Aniruddha, differing only in the head. This also indicates that the “hundreds and tens of horses yoked to him” in the Vedic descriptions are his subordinate rays or manifestations. Some manuscripts read “this ancient narrative is celebrated.” The account is in agreement with the Vedic passages already cited.
+
+The opening had said “the Lord indeed is creator of the universe,” “the boon-giving inner Self of beings,” and “through sovereign yoga”; the conclusion similarly says, “Vishnu is the support of all,” “dwelling within all beings he is called Vasudeva,” and “the sovereign boon-giving form.” These make the Lord’s “great glory” firm and exclude any suspicion that Hayashiras is subject to karma.
+
+“Whoever hears or retains this of Brahman” may mean the account or the form of Hayashiras; some read “from a Brahmana.” Hearing and retention imply reflection as well. The fruit, “his study never perishes,” should be understood in light of the Atharvan mantra to Vachaspati prescribed in the rite for generating memory and intelligence: “May Vachaspati be invoked to us; may Vachaspati invoke us; may we unite with what has been heard; may I not be separated from what has been heard.” By the grace of Vagdevipati Hayashiras, present close to the reciter, the meaning of the studied Veda and Shastra is properly retained without loss.
+
+The greatness of worship in verse 76 has already been narrated at length in the earlier account of Rama’s instruction. The title “Hayashiras narrative” is like Apastamba’s calling the Purusha Sukta “the Narayana [text]” because it teaches Narayana, or like calling a Vedic section teaching Rudra by Rudra’s name. “Ancient and consonant with the Veda” echoes the opening promise, “I shall tell you the whole ancient [account], consonant with the Veda.” The opening and conclusion thereby also establish that the differently framed narrative in certain later sources is not the primary form of this account; where it parallels the present account it is to be treated as arthavada or a kalpa variant.
+
+Verse 78 is added especially to make firm the Lord’s freedom from karma. *Atmana* means “by his own resolve,” and *atmanam* means “his own divine auspicious form.” The construction is: transforming himself, he makes whatever body he wills. Thus every divine body of Bhagavan is founded upon his own sankalpa and is not karmically produced.
+</details>
+
+</details>

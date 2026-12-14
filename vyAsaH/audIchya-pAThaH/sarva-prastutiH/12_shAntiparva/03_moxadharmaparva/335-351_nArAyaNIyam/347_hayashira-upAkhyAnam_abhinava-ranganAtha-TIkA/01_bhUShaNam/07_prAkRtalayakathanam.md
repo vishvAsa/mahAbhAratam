@@ -308,3 +308,115 @@ title = "०७ प्राकृतलयकथनम्"
 </details>
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**The Natural Dissolution (*Prakrita-pralaya*)**
+
+Having established Narayana as the inner Self and Lord of all, the text now shows his supremacy by describing the natural dissolution, in which everything other than him is withdrawn:
+
+> Hear, O best of kings, the complete dissolution of the elements. When formerly the earth had dissolved into the waters of the single ocean, (13)  
+> when water, becoming of the nature of light, had dissolved into light, and light into air;  
+> when air had become merged in ether, and ether had followed the mind;  
+> when the manifest mind had dissolved into the manifest principle and that into the unmanifest;  
+> when the unmanifest had entered the Purusha, and even that Purusha had entered the all-pervading [Supreme],  
+> all became darkness; nothing at all was distinguishable.
+
+"Dissolution of the elements" means dissolution of the totality of effects, sentient and insentient, whose existence rests upon the causal Reality. Shruti says, "from which these beings are born, by which when born they live, into which they enter at departure." The Chandogya likewise says all creatures have Being as root, abode, and foundation. These texts include both cit and acit in dissolution.
+
+"Complete" distinguishes this from a merely occasional or Brahma-day dissolution. The Puranas call this the *prakrita-pralaya*.
+
+"Earth" includes the whole gross earth principle, the golden shell forming the first enclosure of the cosmic egg, and the subtle element of smell. The detailed order is given in Vishnu Purana and related texts. The words "in the waters of the single ocean" include both the water within the egg and the successive cosmic water-enclosure. Vishnu Purana says that the whole egg, with seven islands, oceans, worlds, and mountains, dissolves into the waters enveloping it; that watery enclosure is then absorbed into fire. Vishnudharmottara similarly says that at the end of the great Kalpa the interior of the cosmic egg is filled with water, embodied beings perish, and the broken egg with its inner waters merges into the outer cosmic waters.
+
+The Subala Upanishad gives the same order: earth dissolves in water, water in fire, fire in air, air in ether, ether in the senses, senses in the subtle elements, subtle elements in the elemental ego, that in the Great Principle, the Great in the unmanifest, the unmanifest in the imperishable, the imperishable in darkness, and darkness becomes one with the Supreme God. Thus the words earth, water, and so on here are not restricted to small local portions but denote their cosmic totalities and subtle grounds.
+
+"Water becoming light" means abandoning the later gross effect-state and reverting to its earlier causal fire-state; Vishnu Purana speaks in precisely this manner of water existing in the condition of fire and fire in the condition of air. Dissolution is the abandonment of a subsequent state and return to a prior causal state.
+
+When the verse says that ether follows the mind, *mind* stands representatively for the senses as a class. The Shruti says "ether [dissolves] into the senses; the senses into the subtle elements." Because no separate word denoting dissolution is used at the ether-mind junction, "following" here can mean conjunction or absorption into the sensory causal complex rather than direct production of mind from ether. This removes the objection that mind is not the material cause of ether. Vishnudharmottara likewise says, "air dissolves in space, and space in mind," while other texts explain the fuller intermediate stages.
+
+Mahabharata passages in the Bhrigu-Bharadvaja dialogue, Vaishnava Adhyatma teachings, Janaka-Yajnavalkya dialogue, Narada-Sanatkumara dialogue, and Rudra-Sanatkumara dialogue, together with Manu and Yajnavalkya Smriti, consistently teach the creation and dissolution of ego and the Great Principle. Thus "manifest" in this context refers to the manifest causal principles down through *mahat* and *ahamkara*.
+
+Yajnavalkya Smriti itself expands Brihadaranyaka's imagery of sparks issuing from the Self: it says that from the Self emerge ether, air, fire, water, earth, senses, mind, ego, intellect, and the other principles; then it teaches that intellect arises from the unmanifest, ego from intellect, the subtle elements from ego, and that each effect dissolves back into that from which it arose. It also cites the Vedic and Upanishadic source of its teaching, speaking of Vedas, Puranas, sciences, Upanishads, Om, Sutras, and Bhashyas as the breath of the Great Being, and says that Brahmanas seek to know him through Vedic recitation, sacrifice, gifts, austerity, and discipline.
+
+Therefore the dissolution sequence taught here is rooted directly in Shruti and its recognized explanatory traditions.
+
+**Further Scriptural Support for the Dissolution Sequence**
+
+Yajnavalkya continues his Upanishadic exposition by directly echoing "the Self is to be seen, heard, reflected upon, and meditated upon" and the teaching of the path of light:
+
+> Those who know him in this manner, and those twice-born who, dwelling in the forest, worship truth with supreme faith, successively attain the flame, the day, the bright fortnight, the northern course, the world of the gods, the Sun, and the lightning. Then a mental Purusha approaches them and makes them inhabitants of Brahma's world; for them there is no return here.
+
+This expands the Shruti beginning "those who know this, and those in the forest who worship with faith and truth, attain the flame..." and ending "for them there is no return." Yajnavalkya thereby shows that the Great Principle and ego, which he has just included in the creation and dissolution scheme, belong to the intended scope of Upanishadic teaching. Consequently, even where an Upanishad names only the elements in an abbreviated sequence, the intervening principles up to *mahat* are to be understood.
+
+Manu too explicitly says that ego arises from mind and speaks of the Great Self, showing that *mahat* and *ahamkara* are part of the same accepted cosmology. Kullukabhatta acknowledges that these are genuine additional principles.
+
+The Anushasana-parvan dialogue of Narada and Sanatkumara begins with Narada asking about the origin and dissolution of the twenty-three principles that are effects of the unmanifest. Sanatkumara answers by first naming Narayana, the faultless Supreme Purusha upon whom the universe depends:
+
+> Hear of Narayana, O great-minded one, upon whom this universe depends. He is creator, ordainer, sustainer, protector and sovereign; having attained him, contemplators of the Self do not return.
+
+Thus the very question concerning the unmanifest and its twenty-three effects is answered by placing them under the Supreme Purusha, and the scriptural status of *mahat* and ego is clear.
+
+In the Rudra-Sanatkumara dialogue, some are said to count twenty-four principles, some twenty-three according to direct Shruti enumeration, while the speaker adds the twenty-fifth as the supporting ground. The passage teaches both the reality of the lower principles and the Supreme as their support and dissolution-ground. It concludes that the twenty-fourfold structure is established by scriptural and reasoned testimony and is united with the twenty-fifth.
+
+Likewise the Janaka-Yajnavalkya dialogue, after teaching the inseparable relation of the lower and higher selves, enumerates the twenty-four unconscious principles and says, "twenty-four have been stated according to the indications of Shruti." Hence the Mahabharata itself regards the cosmological series through *mahat* and *ahamkara* as Vedic.
+
+The Vaishnava Adhyatma dialogue says:
+
+> Vasudeva is all this, the bliss of the cosmic Brahman, creator and dissolver, the imperishable, eternal Brahman. From the unmanifest comes intellect; from intellect arises ego; from ego ether, and from ether air.
+
+The Bhrigu-Bharadvaja dialogue likewise answers the question "from where was this entire moving and unmoving world created?" by saying:
+
+> Narayana, form of the universe, infinite and eternal, first created the principle called Mahat; that Mahat then produced ego.
+
+Therefore Brahma Sutra 2.2 cannot mean that *mahat* and *ahamkara* are unauthoritative entities merely because certain non-Vedic schools speak of them. There are no Shrutis denying those principles; the issue is only the schools' false independent causal theories.
+
+When the verse says that mind dissolves in the manifest and the manifest in the unmanifest, the first "manifest" may denote the chain culminating in *mahat* and *ahamkara*. The order is: senses into the elemental ego, ego into Mahat, Mahat through the states of the unmanifest into primordial prakriti.
+
+**The Four States of Primordial Prakriti**
+
+The tradition distinguishes four states of the root prakriti: undifferentiated darkness; differentiated darkness; the *akshara* state; and the *avyakta* state. The Subala Upanishad says:
+
+> The unmanifest dissolves in the imperishable; the imperishable dissolves in darkness; darkness becomes one with the Supreme God.
+
+Vyasa's interpreters explain the analogies: undifferentiated darkness is like a seed buried in the earth; differentiated darkness like a seed that has emerged from the earth; *akshara* like the seed swollen through contact with water; *avyakta* like the seed ready to sprout; Mahat is like the first sprout. These are not separate substances but progressively differentiated states of one prakriti.
+
+Accordingly "the unmanifest entered the Purusha" can mean that prakriti in the *akshara* state is joined with the totality of conscious selves. The "Purusha" here is the collective conscious principle associated with prakriti. This agrees with the Shruti order "the unmanifest dissolves in the imperishable." The meaning of *akshara* in this passage has been carefully determined by earlier Acharyas and in works such as the *Nyaya-siddhanjana*.
+
+Vishnu Purana likewise says:
+
+> Prakriti, called by me both manifest and unmanifest, and the Purusha--both dissolve in the Supreme Self.
+
+Some manuscripts read simply "the unmanifest goes to the Purusha." Vishnudharmottara also gives a sequence in which mind dissolves into intellect, intellect into the self, and the unmanifest self into the higher Purusha. Here "intellect" means Mahat, and "self" means the jiva conjoined with prakriti in its *akshara* state.
+
+**Dissolution Does Not Mean Non-Existence**
+
+The word "all" in "even when the Purusha had entered the all-pervading" ultimately refers to the Supreme Self, according to the Udyoga-parvan etymology that he is called *sarva* because he is the origin, dissolution-ground, and knower of all existence and non-existence. Thus the lower Purusha reaches the Supreme through the intervening dark causal state. The subsequent words "all became darkness" make this explicit.
+
+Alternatively, one may read "the unmanifest entered the Supreme Purusha," following the Narayaniya statement:
+
+> The unmanifest dissolves in the inactive Purusha; there is nothing higher than that eternal Purusha.
+
+Vishnudharmottara similarly says, "the unmanifest dissolves in the supreme Purusha." In that reading too, the absorption of the unmanifest into Vasudeva occurs through the intermediate *akshara* and darkness stages presupposed by Shruti.
+
+"All became darkness" therefore means: the whole aggregate of created effects, sentient and insentient, entered the undifferentiated dark state. "Nothing was known" means no created entity could be cognized as distinctly divided by name and form. It does not mean that Brahman or the conscious selves ceased to exist.
+
+This is why Vishnu Purana says:
+
+> There was then neither day nor night, neither sky nor earth; darkness and light were not separately manifest. One reality alone, inaccessible to ear and ordinary understanding--Brahman together with primordial nature and Purusha--then existed.
+
+The Subala Shruti says, "darkness becomes one with the Supreme God." Vyasa explains this unity as comparable to salt dissolved in water or the latent fire in a sun-stone: the dependent entity remains but cannot be independently distinguished. In the *Shruta-prakashika*, the unity is explained as a condition in which separate practical designation is impossible, like water mixed with milk. This dissolution includes Brahma, Rudra, and the other cosmic beings, as the Narayaniya itself has already said that Brahma and Rudra do not know the dissolution of the Self because they themselves are produced by the Supreme.
+
+Consequently the same Vasudeva already called creator of the universe is established here as the dissolution-ground of all sentient and insentient reality. "Inner Self of beings" established him as sustainer. Thus Narayana alone is the cause of origination, maintenance, and dissolution, and therefore the Supreme.
+
+The Nasadiya hymn is the Vedic source of the same teaching:
+
+> Then there was neither non-being nor being; there was no realm of air nor sky beyond...  
+> Darkness was hidden by darkness in the beginning, without distinctive mark.
+
+The Brihad-Harita assigns this hymn to the worship of Krishna. Accordingly even a ritual text saying that one who recites the Nasadiya and offers with it reaches Prajapati should understand *Prajapati* etymologically as Vasudeva, Lord of creatures. Manu, beginning "this was darkness," explicitly gives the same hymn a Narayana-centered interpretation.
+
+Vyasa also interprets it this way in the Narayaniya, while explaining Narayana as the source of Brahma and Rudra. He says that when there was neither day nor night, neither being nor non-being, neither manifest nor unmanifest, then beyond all qualities, undecaying, immortal, beyond senses and grasp, the eternal all-pervading Purusha arose as the manifestation of the one who is beyond darkness. He directly cites the Nasadiya's "neither day nor night," "neither being nor non-being," and "darkness alone was in front," explaining "night" as the cosmic night of the universal form. Thus the hymn's purport is Narayana.
+</details>
+
+</details>

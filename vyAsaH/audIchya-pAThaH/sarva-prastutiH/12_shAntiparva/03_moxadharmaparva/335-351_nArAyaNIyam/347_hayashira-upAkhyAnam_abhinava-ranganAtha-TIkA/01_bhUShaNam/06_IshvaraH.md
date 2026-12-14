@@ -229,3 +229,91 @@ title = "०६ ईश्वरः"
 
 एतावता 'एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः' इति सुबालोपनिषत्सप्तमखण्डार्थ उक्तः । अथ पृथिव्यप्सु प्रलीयते' इत्यादिसुबालोपनिषद्द्वितीयखण्डसन्दर्भस्य सप्तमखण्डैकार्थ्यं स्थिरीकर्तुं 'एको ह वै नारायण आसीन्न ब्रह्मा नेशान' इत्यादिमहोपनिषदैकार्थ्यमपि व्यञ्जयन् नारायणव्यतिरिक्तस्य सर्वस्य प्रलयगोचरतया नारायणस्यैव परत्वं स्थापयन् प्राकृतप्रलयप्रकारं दर्शयति । भूतप्रलयमित्यादिना न प्राज्ञायत किञ्चनेत्यन्तेन ॥
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Objection: Is *Ishvara* a Fixed Name of Shiva?**
+
+An opponent may object: in the Tapaniya Upanishads and similar texts, while explaining Pranava and its matras, words such as *Ishvara* and *Sarveshvara* occur. By established usage these denote Parama-Shiva. If so, Narayana cannot be supreme; and if Narayana himself is subordinate and subject to karma, an incarnation such as Hayashiras would likewise be karmically conditioned.
+
+The text removes this objection by determining the meaning of *Ishvara* through the very expression "produced by the intelligence of Ishvara." It states:
+
+> For the Lord indeed is the creator of the universe--the sovereign Narayana, Virat.
+
+The words "creator of the universe" and the rest explain who *Ishvara* is: because he is the creator and universal ruler, that Ishvara is Narayana. *Ishvara* is etymological, from the verbal root "to rule" with the appropriate affix. Lexicons also give it the sense of master, ruler, lord, leader, and controller. Hence its unrestricted sense--the controller of all--belongs to Narayana.
+
+The Nrisimha Uttara Tapaniya itself first speaks of Ishvara as the fourth state and then says, "therefore one should contemplate this Self as the Supreme Brahman; this heroic Nrisimha alone is he." The meaning of the half-matra is therefore the Narayana incarnation Nrisimha. The Mahabharata repeatedly and explicitly calls Nrisimha an incarnation of Narayana. Since the half-matra has already been shown to signify Narayana, the name Ishvara in such texts cannot establish a separate supreme Shiva.
+
+The Shvetashvatara asks, "What is the cause, Brahman? From where are we born? By whom do we live? In whom are we established?" Its answer distinguishes the knowing and unknowing, the lord and non-lord, and says that the one God rules the perishable prakriti and the imperishable individual self. Terms such as *Ananta*, *Vishvarupa*, and *Hari* in that context are all naturally names of Narayana. Traditional lexicons and Brahma-texts explicitly identify Ananta and Vishvarupa primarily with Vishnu. Thus both *Hari* and *Ishvara* there are etymological titles of the all-ruling Narayana.
+
+The Harivamsha itself gives the etymology while Rudra addresses Krishna:
+
+> The waters are called *nara*; because from the beginning you are their resting-place, O Lord of past and future, you are called Narayana. You are the Lord of the entire universe; therefore you are Ishvara.
+
+The vocative "Lord of past and future" recalls the Katha Upanishad's *Ishana of what was and what will be*. The same Katha uses Vishnu and Vamana in nearby passages, showing the Narayana-centered sense. Thus Rudra himself determines *Ishana/Ishvara* etymologically.
+
+Shankaracharya also says in the Brahma Sutra commentary that "Ishana of past and future" refers to the supreme Lord because no one other than the Supreme Lord possesses unrestricted sovereignty over past and future. Hence the word *Ishana* is recognized by him in its etymological force. A word need not be a fixed conventional name to be authoritative Shruti; its derivational sense can itself determine its referent.
+
+In the Gita commentaries Shankara likewise glosses "Ishvara abides in the heart of all beings" as "the Lord, Narayana, whose nature is ruling," and "the highest Purusha... the imperishable Ishvara" as "the all-knowing one called Narayana, whose nature is ruling." In commenting on *paramatma samahitah* and similar expressions, the tradition says that the one proclaimed by all the Vedas, the Ramayana, and Mahabharata, at beginning, middle, and end, is Vishnu.
+
+The Antaryamin Brahmana likewise says, "He who stands in the earth... this is your Self, the inner ruler, immortal." Shankara comments that this Ishvara is "the one called Narayana," thereby explicitly understanding the Antaryamin Brahmana as referring to Narayana. His disciple Sureshvaracharya writes:
+
+> The Sattvatas worship this very one in a fourfold division; likewise the Hiranyagarbha followers and Pashupatas.  
+> Krishna Dvaipayana Vyasa, the Self of the Veda, destroyer of darkness, repeatedly proclaimed this very one for the welfare of beings.  
+> Narayana is beyond the unmanifest; from the unmanifest the cosmic egg arises; within the egg are these worlds and the seven-island earth.  
+> Salutation to that God, *nirguna* yet the Self of qualities, Narayana, the universe, Supreme Self of the gods.  
+> With this very one as its referent, the Narayana mantra is employed by great and fortunate knowers of the Veda.
+
+Shankara himself cites "Narayana is beyond the unmanifest" in the opening of his Gita commentary. Anandagiri explains that Narayana is known not merely from Purana and Agama but from the very letters of Shruti, citing the Vedic "thousand-headed God, all-eyed, source of the universe, universal Narayana, the imperishable supreme state." Thus the Vedic tradition of Shankara and Sureshvara also identifies the universal inner ruler with Narayana.
+
+This is why Shankara, commenting on "among all yogins" in Gita 6.47, teaches the superiority of the devotee of Vasudeva over devotees of Rudra, Aditya, and other lesser deities. In the commentary on Gaudapada's Mandukya Karika he opens a section by bowing to Ishvara called Narayana, and Anandagiri reports that Gaudapada performed great austerity at Badarika, the abode of Nara-Narayana, and received knowledge by Narayana's grace.
+
+Madhusudana Sarasvati similarly glosses the Gita verse as saying that among yogins devoted to Vasus, Rudras, Adityas, and other comparatively minor deities, the one who with faith worships "me--Narayana, Lord of lords, whether contemplated with attributes or beyond material attributes"--is the most united yogin. He also celebrates the immeasurable greatness of Purushottama Narayana and contrasts it with those who merely restrain the senses in impersonal yogic practice.
+
+Thus the unrestricted, derivational meaning of *Ishvara* is decisive; and if *Ishvara* itself functions this way, the same applies still more to compounds such as *Sarveshvara*.
+
+**Narayana as Creator of Both Sentient and Insentient Reality**
+
+The phrase "creator of the universe" means creator of the world consisting of both sentient and insentient entities. Vasudeva has already told Narada:
+
+> From me everything arises--the moving and unmoving world, the imperishable and the perishable, the existent and the non-existent.
+
+Vishnu Purana likewise speaks of the entire chain from primordial matter down to the particular products as consisting of conscious and unconscious realities, and calls Narayana the cause even of prakriti and the individual selves. Vishnudharmottara begins with Narayana as cause of the universe and says that from him comes the unmanifest and from him the self as well. Yajnavalkya Smriti compares selves issuing from the Supreme to sparks issuing from heated iron. Brihadaranyaka says, "from this Self all these selves go forth."
+
+Therefore "creator of the universe" must include the origination or dependent manifestation of both cit and acit. The one who is their creator is precisely the one who possesses universal rulership; that unrestricted all-controlling sense of *Ishvara* belongs to no other.
+
+The word *prabhu*, "sovereign," reinforces this. Taittiriya Aranyaka speaks of "the mighty indwelling impeller" and concludes by identifying the Self, ruler, Acyuta, Vishnu, Narayana. Thus these titles indicate Narayana.
+
+*Virat* may mean one who shines because he is never subject to karma. Shvetashvatara's two-bird image says that one eats the fruit while the other shines without eating; Vasudeva similarly tells Narada that he is never stained by good or evil karma. Or *Virat* may mean "one who shines in a special way," suggesting the inseparable qualification by Sri. The Ramayana says of Sita: "immeasurable indeed is that splendor whose form is Janaka's daughter," and elsewhere compares her with the radiance of the sun.
+
+The Moksha-dharma itself has Sanatkumara tell Rudra:
+
+> Sri-bearing Hari Narayana, beginningless and endless, the Lord, creates moving and unmoving beings... know him, the universal Being and origin of the universe, as the Supreme Ishvara.
+
+The relation of Sri will be examined further under the statement "accompanied by Vidya."
+
+**The Inner Self of Beings and the Sense of *Nirguna***
+
+The phrase "inner Self of beings" means that the one who created sentient and insentient entities enters them and governs them. It summarizes the Subala Upanishad, which begins, "in the beginning nothing here existed; rootless and unsupported, these creatures arise; Narayana alone is the divine God," and concludes, "this is the inner Self of all beings, free from sin, the one divine God Narayana." It also agrees with the Maha Upanishad beginning, "Narayana alone existed, not Brahma nor Ishana," and ending with the Supreme Self established in the center. Thus "inner Self of beings" expresses the doctrine of the Antaryamin.
+
+He is also called *Varada*, giver of boons, because Brahma and Rudra themselves, at their manifestations, worship him, praise him, bow to him, and receive boons from him; earlier passages have already shown this.
+
+The phrase is to be construed "although *nirguna*, he is *saguna*." This is why the later conclusion says that the liberated perpetually behold "the Purusha superior in qualities." *Nirguna* means free from the sattva-rajas-tamas qualities that might seem to arise through relation with all beings, and free from the sorrow and other karmically conditioned qualities belonging to jivas. The order of the Shvetashvatara itself--"the one God hidden in all beings... witness, knower, alone, *nirguna*"--makes this clear, since before and after it the text also calls him all-knowing, possessor of qualities, and possessed of supreme manifold powers.
+
+An objection may appeal to the later words "partless, actionless, tranquil, faultless, stainless." But each term has a determinate special negation. *Nishkala* means without parts; *nishkriya* means without motion or activity involving contrary successive states; *niravadya* means free from ignorance, karma, and defect; *niranjana* means free from stain or from association with defective fruits. By the principle that a negation in such a context denies a particular positive defect rather than all positive reality, none of these establishes absence of every quality.
+
+Immediately afterward the same Shruti calls the Lord "the supreme bridge to immortality" and compares him to a fire whose fuel has been consumed. The very function of being the cause of liberation and destroyer of the conscious being's defects is itself an auspicious quality. The Gita's statement that those who take refuge in Bhagavan cross his difficult threefold Maya is an explanatory parallel. The Garbha Upanishad likewise has the embodied being resolve, at the moment of insight, to take refuge in Narayana, destroyer of evil and giver of liberation.
+
+Finally Shvetashvatara says:
+
+> When human beings shall be able to wrap the sky like leather, then alone will there be an end of sorrow without knowing the God.
+
+Thus the Upanishad's conclusion does not return to a thesis of a qualityless absolute; rather it insists on knowledge of the personal Lord as necessary for release. The Brahma Sutra principle that scripture denies what belongs merely to material conditions and then again speaks positively of Brahman decides the issue.
+
+Even systems that claim Brahman is ultimately without qualities are forced to restrict *nirguna*, because they still accept infinite qualities provisionally or as superimpositions and cannot literally affirm an absolute absence of all predicates. Moreover, if they allow Brahman an inexplicable relation with avidya, they must constrict even "faultless" and "stainless" far more severely. The Mahabharata itself repeatedly defines *nirguna* as freedom from sattva, rajas, and tamas.
+
+Thus the verse "the Lord indeed is creator of the universe, the sovereign Narayana, Virat, inner Self of beings, boon-giver, *saguna* though *nirguna*" is a concise expansion of the Shvetashvatara sequence and of the Subala Upanishad. Narayana, not any karmically conditioned being, is the Supreme Reality intended by the whole body of Shruti.
+</details>
+
+</details>

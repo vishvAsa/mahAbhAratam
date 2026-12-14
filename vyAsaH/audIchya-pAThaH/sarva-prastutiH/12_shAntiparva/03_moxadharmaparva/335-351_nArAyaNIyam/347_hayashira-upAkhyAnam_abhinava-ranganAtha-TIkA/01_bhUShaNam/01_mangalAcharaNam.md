@@ -191,3 +191,65 @@ title = "०१ मङ्गलाचरणम्"
 मन्त्रौ तौ **जापयित्वा** ऽनभिमुखम् अपि मां स्वीय-**सेवाधिराज्ये** ।  
 भक्त्या **प्रावर्तयच्** च प्रगुणतम-कृपा-वारिधिश् श्री-हयास्यः  
 स्वोपाख्यानस्य सो ऽयं **विवृतिम्** अपि मया **कारयत्य्** अन्तर्-आत्मा ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+**Benediction and Lineage of Teachers**
+
+> I bow to the exceedingly precious garland of bees that drink at the lotus-feet of Vagisha, worshipped by the teacher of Vedanta; to the succession beginning with Sri Brahmatantra, conqueror of Kali. (2)
+
+> Taking refuge in Sri Krishna Brahmatantra, destroyer of Kali, whose greatness was obtained through the gracious glance of Sri Brahmatantra Kalijit, I become purified. (3)
+
+> I bow to Varada and the other Lakshmana ascetics, through whom I placed the burden of protecting my self at the feet of Sri Ranganatha and thereby became one who has accomplished what was to be accomplished. (4)
+
+> May the eminent Deshika known as the Acharya of the end of the Veda, Sarvatantra-svatantra, the lion among poets and disputants, ever shine in my heart. Through the grace of Vajivaktra he knew the form of Vasudeva celebrated in Sruti and Smriti under the name Vagisha, and his inspired speech became renowned through the wondrous power of that Lord. (5)
+
+> May that sage be victorious who, after the goddess Bharati heard the commentary of Lakshmana Muni and, out of curiosity, sought a more exact and superior exposition, beheld and presented to his beloved Vagisha the auspicious form in which the Lord eternally receives worship and bestows all the Vedas. (6)
+
+> Seeing at the end of Dvapara that many human beings possessed little knowledge and little power, he divided the single Veda and composed excellent works such as the great *Mahabharata* for their benefit.
+
+On the words "little knowledge and little power," the following statements of the *Vishnu Purana* should be recalled:
+
+> In every Dvapara age, Vishnu, in the form of Vyasa, O great sage, divides the one Veda into many for the welfare of the world.  
+> Seeing the diminished strength, vigor, power, and life-span of human beings, he makes divisions of the Veda for the benefit of all creatures.
+
+> May the son of Parashara, who proclaimed for all people the worshipful truth taught in the Pancharatra, shine in my heart as the one who correctly reveals the reality of Hayashiras. (7)
+
+> I bow to those three great sages - beginning with Kaliripu and Shatharipu, and including Vyasa and Jaimini - who, wishing to make manifest what was intended by the Dravida Veda, drew forth for people of all capacities the essence hidden in the crown of Sruti and in the Pancharatra. (8)
+
+Although in the Dvapara age Bhagavan manifests fourfold as Vasudeva, Sankarshana, Pradyumna, and Aniruddha; although Krishna taught Arjuna the Gita as a summary of the Pancharatra; although Vyasa, seeing the weakness of people's knowledge and capacity, divided the Veda; and although the obligation of all persons beginning with Brahmanas to worship Bhagavan according to the Pancharatra method is established by authority - nevertheless, among the sages who descended for these purposes, it is appropriate to mention prominently the great triad of sages forming the essence of that tradition.
+
+Even so, Kaliripu directly received from Bhagavan the eight-syllabled mantra and, in the work called *Sri Sukti* composed to explain its meaning, began with the word *Narayana* and concluded, in the verse just before the penultimate one, with the word *Madhusudana*. Thus it is indicated that the *Narayana Upanishad* is the text being explained by that work. Later in the root text it will become clear that the Madhusudana of that Upanishad is Hayashiras. Therefore Madhusudana at the conclusion here is precisely Hayashiras.
+
+Furthermore, in two verses in the fifth and seventh hundreds, the history of the Hayashiras incarnation is summarized. Shatharipu too, in the second hundred of his work called *Sri Sukti*, first indicates Hayagriva among the incarnations through a word denoting a horse in general. Thus, in the Sruti statement "...the Gandharva became the first..." and in passages of the *Vishnu Purana* and elsewhere describing the instruction of the Shukla Yajurveda to Yajnavalkya by the Sun, the horse and Hayashiras are indicated as identical. Accordingly, the Lord also bestowed upon Yajnavalkya the secret *Shatapatha* and related teachings concerning liberation.
+
+> Vyasa and Jaimini, whose hearts were intent upon the meaning of the Veda, as teacher and disciple composed the higher Mimamsa. Thereafter the wise Bodhayana and others explained it. Lakshmana Muni composed thereupon the *Bhashya* and related works on the Brahma-system, and Nigamanta Acharya firmly established all of it. May these teachers be gracious. (9)
+
+The goddess of Speech who is said to be such is also called the Shakti of Hayashiras. Furthermore, in the teaching given by Yajnavalkya it is said:
+
+> Another, O King, is beyond; another is the twenty-fifth. Because of his presence within them, the good see that there is but one ruler.
+
+It is thus proper that one may accept as acharya anyone who teaches the truth, as is established by Yajnavalkya's own statement there: "Having obtained knowledge from a Brahmana, or from a Kshatriya, or even from a Vaishya, Shudra, or one of low birth..." Hence, because of the exceptional benefit conferred by teaching the manifestation of Hayashiras, the names of Kaliripu and Shatharipu are mentioned prominently.
+
+The *Mahabharata* itself makes Jaimini's discipleship under Vyasa well known:
+
+> Sumantu, Jaimini, Paila, Shuka his own son, Romaharshana, and Vaishampayana - he taught them the Vedas and the *Mahabharata*, the fifth Veda. Through them the separate recensions and the traditions of the *Bharata* became famous.
+
+Likewise, Bodhayana's status as commentator on the Mimamsa Sutras is plainly stated in the fourth *Upanga* section of the Advaitin work *Prapancha-hrdaya*, a text later than Bhaskara: "Bodhayana composed the commentary on that Mimamsa Shastra arranged in twenty chapters. Because of the great bulk of that work, Upavarsha, setting aside the whole, composed a concise version." In the same way, it appears from the *Atma-siddhi* that there were two further explanations of Badarayana's Sutras: the Sutras were composed, then explained by a commentator of concise and profound speech, and further expanded by Bhagavan Srivatsanka Mishra, whose discourse was an ocean of profound reasoning. Those explanations of the Sutras are no longer available today.
+
+> May Hayashiras, who produced Brahma in the lotus of his navel established in sattva, produced from two drops the rajasic and tamasic Daityas, recovered the entire Veda stolen by those two and returned it to the Creator, slew them in battle, bestowed a host of boons upon Brahma at the beginning of creation, and taught him the Tantra as well - may that Lord be present in my mind. (10)
+
+The words beginning "established in sattva" summarize the substance of the Upakhyana.
+
+The expression concerning "the host of boons" will later be shown explicitly from the *Mahabharata*, *Shanti Parva*, in the passage beginning, "Having become Hayashiras..."
+
+The word *Tantra* refers to the *Hayashirsha Pancharatra*, which Kamalakara Bhatta, author of the *Nirnaya-sindhu* and other works, cites as authority:
+
+> Having gone in that horse-headed form and recovered the eternal Vedas, he proceeded to the divine abode inhabited by hosts of great sages.  
+> He again gave the Vedas; and the world once more spoke them. At that time I asked the Lord - hear from me what I asked: "How many Pancharatra teachings did you formerly proclaim?"  
+> The Blessed Lord said: "I shall tell you everything you have asked. In every kalpa I formerly taught the Pancharatra. The sages distributed it in the world into twenty-five [systems]. Hayashirsha is celebrated as the first of all Tantras."
+</details>
+
+</details>

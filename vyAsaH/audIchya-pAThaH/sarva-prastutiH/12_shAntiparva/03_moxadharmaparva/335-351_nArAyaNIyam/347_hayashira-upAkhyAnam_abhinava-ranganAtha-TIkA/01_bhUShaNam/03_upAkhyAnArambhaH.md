@@ -786,3 +786,273 @@ title = "०३ उपाख्यानारम्भः"
 इत्युपक्रमे धर्मत्वं परमात्मसाधारणमवादीत् । 'वेदोऽखिलो धर्ममूलमित्यादिकञ्च परमात्मनोऽपि धर्मतां द्रढयतीति अतो यथोक्त एवार्थः ॥
 </details>
 </details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+In the seventeenth chapter, immediately after the Hayashiras Upakhyana, the practitioners of the Ekantin Dharma are explicitly classified as awakened Sattvika persons, while the unawakened are Rajasic or Tamasic. There we read:
+
+> The man whom Madhusudana beholds at birth is to be known as Sattvika; he is one who thinks upon liberation.
+
+Thus the glance of Madhusudana at birth is given as the cause of Sattvika nature. Conversely:
+
+> Brahma or Rudra beholds him at birth, his mind overwhelmed by rajas or tamas.
+
+The glance of the four-faced Brahma at birth is thereby identified as a cause of Rajasic disposition, and Rudra's glance as a cause of Tamasic disposition. This naturally raises the question: through whose grace are rajas and tamas removed and sattva increased, so that Madhusudana's glance at birth becomes the mark of the Sattvika person? The name Madhusudana is deliberately employed to answer that inquiry, but its full sense cannot be understood without knowing the episode of Hayashiras. Therefore the sixteenth chapter, immediately preceding the seventeenth, is devoted to the Hayashiras narrative. This is the reason for the Upakhyana's placement and introduction.
+
+The Bhagavad Gita itself teaches that devotion is a means to both knowledge and direct vision. Thus the Shruti:
+
+> To one who has supreme devotion to God and, as to God, so to the Guru,  
+> to that great soul the meanings taught here become manifest.
+
+The manifestation of meaning is knowledge; and according to "he sees everything and attains everything," it is also direct realization and attainment. Likewise the statements "the seeker of liberation [attains] through the grace of understanding" and "this Self is not attained by discourse... he is attained by the one whom he chooses" teach attainment to depend upon divine favor, whose operative form is devotion.
+
+This entire discussion has therefore also determined that Sankhya, Yoga, Pancharatra, and Pashupata are forms of Dharma-shastra, but with different classes of practitioners: Pancharatra is for awakened Sattvika persons; Pashupata in its distinctive form concerns others, characterized here as Tamasic. This accords with the Acharya's statement that Smritis based on the Veda are of three principal classes--Dharma-shastra, Itihasa, and Purana--and that Sankhya, Yoga, Pashupata, and Pancharatra are themselves subdivisions within the broad sphere of Dharma-shastra.
+
+Shambhubhatta, in the *Bhatta-dipika*, similarly cites Yajnavalkya's verse counting Purana, Nyaya, Mimamsa, Dharma-shastra, and the Vedas among the fourteen seats of knowledge, and accordingly includes Mahabharata, Ramayana, Sankhya, Patanjala Yoga, Pashupata, and Vaishnava systems within Dharma-shastra, with Pancharatra within the Vaishnava Mantra-shastra.
+
+Claims made by Appayya Dikshita and others, relying on interpolated passages in an unauthoritative commentary on the Kashi-khanda, that Pancharatra is intended only for an inferior class of practitioners, are therefore not acceptable. Nor is Khandadeva's blanket rejection of Pancharatra in the *Kaustubha*, based on its being accepted by the three twice-born classes and on the occurrence of so-called Vama-Agama materials, a sufficient reason to reject the entire Pancharatra. Such conclusions arise from failure to examine the Narayaniya as a whole.
+
+It would be especially unreasonable to suppose that Vyasa, the grandson of Uparicara Vasu, together with Krishna and Bhishma, taught the Sattvata Dharma summarized in the Gita to Dharmaraja in the presence of Rishis, and yet intended the Pancharatrika practice of that very Dharma at the end of the Dvapara and beginning of Kali to be *adharma*. Such a reading cannot represent the purport of the text.
+
+**Examination of Nilakantha's Interpretation**
+
+The Shruti "to one who has supreme devotion to God" and the Gita use *bhakti* as a means not only to liberation but also to knowledge and realization. In ordinary usage *bhakti* is not merely undifferentiated, objectless love. It is reverential love directed toward one possessed of excellence. Such devotion presupposes real excellence in Brahman and a distinction of higher and lower between Brahman and the individual self. The Narayaniya has already established Brahman's superiority in qualities and the distinction between jiva and Brahman.
+
+Nilakantha's interpretation therefore cannot stand where he divides the systems by saying that Pancharatra culminates merely in devotion whereas Sankhya and Yoga culminate in knowledge, then takes the "knowledge" at the end of the Narayaniya to mean only a non-dual knowledge of a qualityless self. The knowledge intended here is knowledge supported by and culminating in devotion; and the text itself identifies the object of that knowledge as Narayana, superior in qualities and distinct from the jiva.
+
+The old reading,
+
+> It is described in Sankhya, Yoga, Pancharatra, and the Vedic Aranyaka,
+
+is therefore preferable, since it agrees exactly with the earlier declaration that these are mutually supporting limbs. Even if the alternate reading "it is duly described in Sankhya knowledge and in Yoga" is accepted, *duly* means in accordance with the true purport of the ancient Sankhya and Yoga teachings, namely the qualified Supreme Self. Either way, the unity of the three--ancient Sankhya, Yoga, and Pancharatra--is established, while devotion is affirmed as the direct cause of liberation.
+
+**The Yoga Sutras Do Not Teach a Qualityless Self**
+
+An objection may be raised: even if the extant Sankhya Sutras are doubtful because ancient authorities such as Shankara do not cite them, the Yoga Sutras are certainly old and are cited by ancient teachers. Yet the sutra *drashta drishi-matrah* is commonly explained to mean that the seer is "mere seeing," and the word "mere" is taken to deny all attributes in the self. Does this not show that Yoga teaches a qualityless self and thereby undermine the claim that devotion is directly liberating?
+
+The answer is no. In *drashta drishi-matrah*, the word "mere" does not exclude qualities in general; it excludes identity with the objects seen. The preceding sutra says that the conjunction of seer and seen is the cause of what must be avoided, thereby treating the conjunction itself--not a superimposition in the Advaitic sense--as the cause of suffering. It describes the seen as consisting of the three qualities, possessing the character of illumination, activity, and inertia, made up of elements and senses, and existing for experience and liberation. Then, when the seer is called "mere seeing," *matra* plainly excludes the nature of the seen from the seer.
+
+The word *drashta*, "seer," moreover indicates the subject of the immediate cognition "I see." Thus the referent is the self signified by "I." Since cognitions such as "I am stout" or "I am thin" might falsely extend the I-notion to body, senses, and mind, the word *matra* excludes those seen entities from the true referent of "I." What is objectifiable as "this" is not the true Self denoted by "I." This also rejects the notion that *ahamkara* itself is a hybrid knot of consciousness and matter. The word *drishi* indicates that the cognition "I see" is itself an immediate conscious awareness.
+
+One may then object that if the seer's own essence undergoes no transformation, an act of seeing would itself be impossible. The next portion of the sutra resolves this. The phrase "although pure" can mean "although self-luminous" or "although free from transformation in its essential nature." Instead of saying that the seer becomes the cognition, the text says that he follows or apprehends the mental presentation. The intended meaning is that the self sees by means of knowledge which is its attribute (*dharma-bhuta-jnana*), not by undergoing essential transformation. Though the I-self is itself unchanging in essence, its knowledge can become related to an object, and the self is therefore called seer as the substratum of that object-related knowledge.
+
+The following sutra, "the nature of the seen is for the sake of that [seer]," establishes the *pratyak* or inward selfhood of the seer by contrasting the seen as existing for another's sake with the seer as self-manifest and for itself.
+
+Finally, the Yoga Sutras themselves teach devotion to Ishvara: "or [samadhi is attained] by devotion to Ishvara"; "in him is the unsurpassed seed of omniscience"; "he is the teacher even of the ancients, being unconditioned by time." These expressions are naturally meaningful only if Ishvara possesses unsurpassed auspicious qualities.
+
+**Beginning of the Hayashiras Upakhyana: The Meaning of *Bhagavan***
+
+Shaunaka said:
+
+> We have heard the greatness of that Bhagavan, the Supreme Self,  
+> in connection with his manifestation as Dharma and as Nara-Narayana. (1)
+
+The word *Bhagavan* is to be understood through Parashara's definition:
+
+> Knowledge, power, strength, sovereignty, vigor, and splendor in their entirety,  
+> free from all defective qualities and the like--these are what the word *Bhagavan* denotes. (Vishnu Purana 6)
+
+The Shvetashvatara says, "He is Bhagavan, all-pervading; therefore Shiva is all-pervading," and, "thus that God, Bhagavan, the adorable." The same text later explains the meaning of *Bhagavan* by saying, "His supreme power is indeed heard of in manifold ways; his knowledge, strength, and activity are intrinsic." Here "activity" may represent sovereignty, while *ca* gathers vigor and splendor; alternatively the term activity can summarize the latter three and *ca* can indicate the remaining auspicious qualities. "Supreme," "manifold," and "intrinsic" exclude inferiority, limitation of number, and adventitious possession in these powers.
+
+The Yoga Sutras, moreover, teach devotion to Ishvara as a means to samadhi. Thus their purport also supports a qualified Supreme Self. The discussion of this has been made explicit in the explanation that "bhakti is the means to liberation." Since there is no sound independent reason in the Yoga Sutras for a qualityless Self, while passages such as those concerning Ishvara directly establish the possession of attributes, the Sutras themselves should be understood as referring to a qualified Self.
+
+The expression "according to Shruti itself" refers to the Shvetashvatara statements:
+
+> He has no work to perform and no instrument; none equal to him or greater than him is seen.
+
+Before this, the greatness of Vasudeva is stated through a succession of comparative expressions: "the Supreme Lord of lords," "the highest deity of deities," "the ruler of rulers," and so forth. The clause "none equal to him and none greater is seen" first excludes any being equal to the Lord in the attributes just praised, and then explicitly excludes anything greater. Since exclusion of an equal would already imply the absence of a greater in ordinary comparison, the separate mention of "greater" emphasizes that no higher reality of any kind is authoritative or established.
+
+The next mantra strengthens this:
+
+> No ruler over him exists in the world; there is no master of him and no sign of one. He is the cause, the Lord of the lords of the instruments; no progenitor and no superior exists for him.
+
+Thus the Shruti's intent is not merely to deny a controller in one limited domain but to deny absolutely any controller or superior of the Lord. The same reasoning supports the ancient interpretation of the Brihadaranyaka phrase "there is no other seer" as denying another controller over the Lord, not denying the existence of all other conscious subjects.
+
+Shankaracharya himself cites these Shvetashvatara mantras in the Brahma Sutra discussion of the Lord. Anandagiri explains "equal" as one of the same class and "greater" as one of another class, but to reduce the entire clause merely to an absence of evidence for entities in two logical classes would drain the mantra of its force. The text has already introduced Ishvara, then separately denies any lord over him, and again calls him "the cause, the Lord of the lords of the instruments." Therefore the straightforward sense accepted by Parashara and the tradition--that no reality equal to or superior to him exists--is preferable.
+
+The next mantra says, "his supreme power is heard of as manifold; his knowledge, strength, and activity are intrinsic." Interpretations that turn "supreme" into "beyond existence and non-existence," *shakti* into an unreal Maya, "heard" into "known only by tradition and not authoritative," and "intrinsic" into "merely conforming to the imagined Maya," are forced. The context concerns Ishvara's attributes, and the word *shakti* naturally denotes his power. To interpret "knowledge, strength, and activity" so that knowledge itself becomes strength and the separate terms strength and activity become redundant is equally strained. The sentence naturally teaches that knowledge, strength, and activity belong to the Supreme Self.
+
+The *Brahmavidyabharana* accordingly interprets the passage as teaching that he possesses knowledge and strength together with activity. Likewise Shankara's introductory words to the Gita, "that Bhagavan is ever endowed with knowledge, sovereignty, power, strength, vigor, and splendor," appear to presuppose this Shruti.
+
+The term "intrinsic" cannot reasonably mean that the powers arise from an adventitious material limiting adjunct, especially when the same text says "none equal or greater than him is seen." The Shruti's word *nirguna* must therefore be read consistently with this explicit teaching of auspicious attributes.
+
+***Nirguna* Denies Defective Qualities, Not All Attributes**
+
+In a context surrounded by passages affirming qualities, *nirguna* excludes only undesirable qualities. At the end of the same Shvetashvatara passage we find "partless, actionless, tranquil, faultless, stainless." "Faultless" denies all connection with ignorance or evil; "stainless" excludes adventitious imperfections. Thus *nirguna* is not a denial of qualities as such but of defective material qualities. This is the intention of Parashara when he defines Bhagavan as possessing the six excellences while being "free from all undesirable qualities and the like."
+
+The Brahma Sutra principle that scripture first denies what is attributable through lower conditions and then again affirms the Lord's positive nature has the same purport. Our Sri-Bhashyakara and the earlier teachers repeatedly describe Brahman as possessing an intrinsic, unsurpassed and innumerable host of auspicious qualities. There is therefore harmony between Shruti and Smriti rather than contradiction.
+
+If there were no *nirguna* text, the word "possessed of qualities" might, by ordinary grammatical force, be taken to permit relation even with undesirable qualities; the *nirguna* passages remove precisely that possibility. "Faultless" already denies blameworthy attributes, while *nirguna* additionally prevents any notion of finite or limited quality arising from material nature. None of this requires a denial of intrinsic auspicious qualities.
+
+**Vasudeva Alone Is the Primary Referent of *Bhagavan***
+
+Vishnu Purana first establishes Vasudeva's supremacy by saying that the wise call him Vasudeva because he dwells in all and all dwell in him. It declares the non-return of those who contemplate the twelve-syllabled mantra, then presents "Om namo Vasudevaya" and "Om namo Vishnave," thereby identifying Vasudeva with Vishnu and with the meaning of the sacred syllable. In its sixth book it defines *Bhagavan* through the six qualities and freedom from defects and concludes:
+
+> All beings dwell in that Supreme Self, and he, the Self of all, dwells in beings; therefore he is remembered as Vasudeva.
+
+Another Purana states:
+
+> The words *Bhagavan* and *Purusha* in their unrestricted primary sense apply to the eternal Vasudeva.
+
+Thus the "one God" called *nirguna* in the Shvetashvatara is Vasudeva.
+
+The Mahabharata itself is treated as the fifth Veda. It says that one who has heard this "Krishna-Veda" gains the fruit and repeatedly calls the Mahabharata a fifth Veda. In that fifth Veda, the Bhagavad Gita is expressly called a sacred Upanishad spoken by Krishna Dvaipayana for the welfare of the worlds. Hence when Shaunaka says, "we have heard the greatness of that Bhagavan, the Supreme Self," he refers to the same Supreme known from Shruti, not to some independent later deity.
+
+The word *Atman* can denote the jiva as well, as traditional derivations explain it through knowing, taking, experiencing objects, and continuous existence. The qualifier *parama*, "supreme," therefore removes that common application. It signifies the one to whom these functions belong without dependence on another. The Chandogya says, "that which knows 'I smell' is the Self," showing that the word can involve consciousness as an attribute; in finite selves its manifestation is conditioned, but in the Supreme it is unconditioned.
+
+This accords with the Gita:
+
+> But another, the highest Purusha, is called the Supreme Self; entering the three worlds, the imperishable Lord sustains them.
+
+And with Vishnu Purana:
+
+> The Supreme Self, the support of all and Supreme Lord, is called Vishnu in the Vedas and Vedantas.
+
+**The Meaning of *Mahatmya***
+
+*Mahatmya* means the state or greatness of the Great Self. Brihadaranyaka repeatedly speaks of "this unborn great Self" as ruler of all, Lord of all, master of beings, protector of beings, and the bridge that keeps the worlds from confusion; he is not increased by good action nor diminished by bad action; he is the giver of food and wealth, undecaying, immortal, fearless Brahman. These attributes explicitly distinguish the Great Self from the individual self previously discussed in the same Upanishad.
+
+The Katha similarly says that by the Yoga of the Self the steadfast knower knows the God and abandons joy and sorrow, and that knowing the great, all-pervading Self one no longer grieves. It also distinguishes the inner individual from the Lord of past and future. The Mahabharata's own statements, "behold the greatness of the God, O Narada" and "the Great, the Great Self," continue this same scriptural teaching. Thus the freedom of the Supreme from karma, his universal sovereignty, lordship, rulership of beings, sustaining power, and protective function establish a real difference between the Supreme and the jiva.
+
+**Narayana's Supremacy in the Opening of the Mahabharata**
+
+The Adi-parvan itself begins by bowing to:
+
+> The primordial Purusha, the Lord, invoked by many, most excellent among Purushas;  
+> the one-syllabled Brahman, eternal, manifest and unmanifest;  
+> that which is both existent and non-existent, the universe, yet beyond both;  
+> the creator of higher and lower, ancient and supremely imperishable;  
+> Vishnu, auspiciousness itself and giver of auspiciousness, adorable, stainless, pure;  
+> Hrishikesha, Hari, the Guru of the moving and unmoving.
+
+It also declares:
+
+> There is none equal to Narayana, none has been and none will be.
+
+And:
+
+> Bhagavan Vasudeva, eternal, is celebrated here. He is truth and order, purity and the supremely auspicious, the eternal highest Brahman, the fixed and everlasting light.
+
+The description "the one-syllabled Brahman, manifest and unmanifest, eternal" reflects the Atharvashikha teaching of the fourfold sacred syllable as the supreme Brahman. In the Anushasana-parvan Sanatkumara tells Rudra:
+
+> Om, the one imperishable Brahman, is beyond existence and non-existence, without beginning, middle, or end, immutable, unmoving, fixed; the Lord of Yoga, Padmanabha, Vishnu, the victorious Lord of the world, immeasurable and incomprehensible--Hari, Narayana, the Lord. Having joined one's palms, becoming pure and controlled, one should bow and worship him.
+
+Thus Narayana is explicitly taught as the referent of Pranava.
+
+In the Harivamsha, after Krishna meets Rudra on Kailasa, Rudra says to the assembled Rishis:
+
+> This alone is the supreme Reality; for us there is nothing beyond it. He alone is our giver of liberation...
+
+And:
+
+> Hari alone is always to be meditated upon; he is the Lord whose glory abides everywhere.
+
+> There is no god in the world higher than Vishnu Narayana.  
+> Therefore, O Brahmanas, always recite Om and meditate upon Keshava.  
+> Then the highest blessedness will certainly be attained.  
+> Hari, thus meditated upon directly, will become gracious to us.  
+> This God Hari will destroy all our bondage and evil.
+
+Here *para* and "there is no other" clearly exclude any deity superior to Narayana, not the existence of subordinate deities. The opening statement "there is nothing higher than this" must be understood in the same way.
+
+The Varaha Purana similarly has Rudra tell Agastya that Narayana is the supreme God and Janardana the form of all; Bhagavan manifests himself threefold, Hari presides over sattva, and that Hari is the supreme state. After assigning rajas and tamas to Brahma and Rudra, it says that the threefold complex is called sattva, rajas, and tamas, and that a being is liberated through sattva, which is Narayana in essence. The same passage teaches that the Lord who presides over sattva remains at dissolution, that through his grace sattva increases and beings attain liberation, that he alone is the goal of the liberated, and that rites directed to Rudra and other gods give fruits other than moksha. Narayana is to be worshipped through Pancharatra in the Dvapara; in Kali, Tamasic persons may worship Janardana through Rudra-centered ways with distorted understanding.
+
+Considered together, these passages show that the presiding Lord of sattva alone is the referent of the sacred sound and the goal of liberation. Even the dissolution of the Vyuhas is explained in the Ahirbudhnya Samhita while interpreting the Nasadiya hymn, and Para-Vasudeva alone is established as the meaning of Nada, the object of worship, and the attainable end.
+
+**Rudra's Declaration That Keshava Alone Grants Liberation**
+
+Rudra's teaching in the Harivamsha that worship of himself serves as a means only insofar as it produces knowledge of Keshava is also important. It shows that knowledge of Shatarudriya and similar texts is useful toward liberation only by leading to knowledge of Keshava, not as an independent direct cause. Thus when Rudra says, "He alone is our giver of liberation" and "this God will destroy our becoming," he includes himself among those whose liberation depends upon Narayana.
+
+This also explains the statements in the preceding chapter:
+
+> You are the beginning of all beings, their middle and their end.  
+> From you this universe arose and into you all dissolves.  
+> I am you, O all-pervading God, and you are I, O Janardana;  
+> there is no interval between us in words or meanings, O Lord of the world.  
+> The great names of yours, O Govinda, that are known in the world are also my names; there is no need for doubt about this.  
+> May my worship, O Lord of the universe, be worship of you alone, O protector of cows; whoever hates that worship hates me as well.  
+> Since the gods are an expansion of you, and I am lord of beings, there exists nothing, O God, separated from you, O Hari.  
+> Whatever was, is, or will be, O Lord of the universe--all of it is you alone; nothing exists apart from you.
+
+Before these verses Rudra had said that Brahma and he himself arose from Bhagavan. Therefore the declarations "I am you" and "you are I" cannot erase their previously affirmed causal dependence. The final statement that "all is you" places the Brahma-Rudra unity on the same footing as the unity of all things with Bhagavan: it is a unity grounded in the relation of material support and dependent mode, not identity that abolishes difference.
+
+The statement "I am you, the all-pervading" is immediately reinforced by "nothing exists apart from you." This is precisely the *aprithak-siddhi* relation: inseparable dependence. "There is no interval between us in words or meanings" means that words denoting inseparable modes can, through their qualified referent, terminate in the indwelling Supreme. The statement that Rudra bears Govinda's great names should be interpreted with the explicit qualifier "great": names have their unrestricted etymological force in Narayana, while their use for Rudra is limited and derivative.
+
+In the Harivamsha narrative Rudra joins his palms, turns toward Krishna, and, together with Uma, undertakes to teach the Lord's true nature. The expression *yathatmya*, "true nature," indicates that the whole teaching is presented as a statement of reality. The comparison "as though showing" qualifies the mode of verbal instruction, not the reality of what is taught: verbal teaching can make a truth clear but is not literally visual demonstration.
+
+Accordingly the Rishis conclude:
+
+> All our doubt has been cut away; we have grasped the meaning exactly as it is.  
+> For this very purpose we came today to your abode.  
+> As Bhagavan Rudra has said, may we strive continually in Hari.  
+> Delighted, those sages bowed to Keshava Hari.  
+> Knowing that very Hari Narayana to be the Supreme Self, they attained great wonder and considered themselves fulfilled.
+
+Thus even the Rishis' conclusion identifies the one denoted by Keshava and Hari with Narayana, the Supreme Self. The meaning of Pranava also belongs to Narayana alone. The Brihan-Naradiya therefore says:
+
+> One should remember Narayana, supreme bliss, as established in Pranava; as incomparable Nada, established in the half-matra.
+
+**The Fourfold Vasudeva as the Meaning of Pranava**
+
+In the Adi-parvan expression "the one-syllabled Brahman, manifest and unmanifest," the manifest and unmanifest are to be understood through Vasudeva, Sankarshana, Pradyumna, and Aniruddha. Vishnu Purana says "Om is Bhagavan Vishnu" and calls the one imperishable syllable Brahman. It then teaches that the form of Vasudeva, the Supreme Self, is this Brahman with three stations.
+
+Yoga-Yajnavalkya similarly says that in Pancharatra this sacred syllable is remembered as denoting Bhagavan. Its three principal forms are connected with strength and vigor, and with knowledge, sovereignty, and power; Sankarshana, Pradyumna, and Aniruddha are the three Vyuhas, while the imperishable Vishnu is the supreme Pranava. It denotes Bhagavan and also relates to prakriti; Vasudeva, manifest and unmanifest, is both origin and dissolution.
+
+The Bhagavata says:
+
+> Vasudeva, Sankarshana, Pradyumna, and Aniruddha--this is the fourfold form.  
+> Through the states Vishva, Taijasa, Prajna, and Turiya, and through object, senses, inner organ, and knowledge, Bhagavan is conventionally described.
+
+Thus the components A, U, M, and Nada of Pranava are related to the fourfold divine manifestation.
+
+The Ahirbudhnya Samhita says that from Sankarshana down to earth there extends the "unmanifest" causal order and then explains:
+
+> Bhagavan Vasudeva and the three Vyuhas, O sage--know this fourfold Self as characterized by the manifest and the unmanifest.
+
+Accordingly the Adi-parvan's "the one-syllabled Brahman, manifest and unmanifest, eternal" has precisely this sense.
+
+The same opening passage--"the primordial Purusha, Ishana," "creator of higher and lower," "Vishnu who is auspiciousness itself"--also determines how related Atharvashikha expressions should be read. That Upanishad speaks of the first matra as associated with Brahma, the second as dark and lightning-like and connected with Vishnu, the third with Rudra, and the final half-matra as lightning-like, of all colors, and connected with Purusha. It then instructs the meditator to establish the vital force in mind and mind through the instruments in Nada, finally in the Supreme Self, and uses expressions such as Ishana, Vishnu, Shankara, and Shiva.
+
+The beginning and end must govern the intermediate names. The Mahabharata itself explains *Ishana* through "the primordial Purusha" and "creator of higher and lower," and *Shankara/Shiva* through "Vishnu, auspiciousness itself and bestower of auspiciousness." The word *Shambhu* also occurs among names of Narayana in lexicons. The use of both Vishnu and Vasudeva shows that the U-matra and Nada do not denote two ultimate gods but different aspects of one Lord.
+
+The Upanishad uses the same adjective "lightning-like" for the Vishnu-associated and Purusha-associated portions. This points to one meaning of the names Vishnu and Purusha and indicates that the final Nada signifies the Lord inseparably qualified by Sri. Sri is repeatedly compared to radiance inseparable from the sun: Sita says, "I am inseparable from Raghava as light from the sun," and texts speak of Sri as splendor itself. The Gopala and Rama Tapaniya Upanishads, as cited by earlier commentators, likewise make the Lord qualified by Sri the meaning of Nada.
+
+The Brahmavaivarta Purana supports the same reading. It praises the one who is auspicious, the auspiciousness itself, the giver of auspiciousness, the Lord beyond prakriti, *nirguna*, eternally embodied, the primordial Purusha, unmanifest, independent, the one Supreme Self, whom peaceful Vaishnavas contemplate as their supreme refuge. It then speaks of three embodied qualities arising from the right side of the Purusha and subsequently of Narayana himself appearing in crystal-like purity. Such Purana passages are to be used as explanatory expansions of the Upanishadic names.
+
+Thus Shvetashvatara's "peaceful, auspicious, non-dual fourth" and similar statements are interpreted through "Vishnu, auspiciousness itself." The Bhishma-parvan verses previously cited--"having created Sankarshana..."--have the same purport.
+
+The Adi-parvan's sequence "primordial Purusha, Vishnu, none equal to Narayana, Bhagavan Vasudeva" likewise explains the Vedic sequence beginning "may we know that Purusha" and ending "may we know Narayana; may we meditate on Vasudeva; may Vishnu impel us." The opening *Purusha* and concluding Narayana/Vasudeva/Vishnu are one referent.
+
+The declaration "there is none equal to Narayana" reflects Shrutis such as "Narayana alone existed, not Brahma nor Ishana" and "none equal to him or greater is seen." The combined use of *Purusha* and *Narayana* echoes the Upanishadic "the Purusha Narayana desired..."
+
+In the Aranya-parvan, Markandeya's account of the cosmic child similarly explains the Upanishadic etymology "the waters are *nara*" and the supremacy of Narayana.
+
+**Dharma and the Nara-Narayana Incarnation**
+
+The phrase "in connection with his manifestation as Dharma" refers to the Adi-parvan account in which Dharma, in human form, emerges from the right breast of Brahma for the happiness of all beings. This is one of the thirty-six *vibhava* incarnations enumerated in Vishvaksena Samhita and related texts.
+
+The phrase "as Nara-Narayana" is explained in the Sabha-parvan. Bhishma begins his praise of Krishna:
+
+> We all desire to worship this all-accomplished Acharya, father, and Guru.  
+> Krishna indeed is the origin and dissolution of the worlds; for Krishna's sake this entire moving and unmoving universe exists.
+
+"Acharya," "father," and "Guru" are significant. Traditional derivations say that an Acharya gathers the meaning of scripture, establishes others in conduct, and himself practices it; *guru* dispels the darkness of ignorance. By compassion in creation, Bhagavan gives body and instruments and removes one kind of ignorance; by granting Brahma-vidya he removes ignorance in the higher sense. Both are conveyed by calling him father, Guru, and Acharya.
+
+Then the Sabha-parvan begins the account of manifestations:
+
+> That Bhagavan, the Lord, unmanifest yet bearing the marks of manifestation, became Nara and Narayana--Hari himself--O Yudhishthira.
+
+The Narayaniya makes clear that this incarnation belongs to the Krita Yuga.
+
+After Arjuna's battle with the Kirata, when he later requests the Pashupata weapon for the future killing of Jayadratha, Rudra says to him:
+
+> In a former body you were Nara, accompanied by Narayana, and at Badari you performed fierce austerity for many thousands of years.
+
+Thus in the Dvapara Yuga the same Nara appears as Arjuna and Narayana as Vasudeva-Krishna. Rudra similarly says to Jayadratha elsewhere that, apart from mighty-armed Arjuna, the divine Nara, who performed austerity together with Narayana, cannot be conquered. Rudra then teaches Jayadratha's brother the supremacy of Narayana. This also explains Arjuna's participation in a derivative divine manifestation.
+
+The Udyoga-parvan has Bhishma warn Duryodhana of the destruction of the Kurus through hostility to Nara and Narayana. The Bhishma-parvan and Vishnudharmottara also contain accounts of Nara-Narayana.
+</details>
+
+</details>

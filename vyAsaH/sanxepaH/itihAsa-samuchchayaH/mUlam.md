@@ -6483,3 +6483,19038 @@ title = "+मूलम्"
 ---
 
 इतीतिहाससमुच्चयः समाप्तः।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 6 Sol.</summary>
+
+**Itihāsa-samuccaya (इतिहाससमुच्चयः)**
+**Traditional attribution: Vyāsa — Devanagari text and English translation**
+
+**Coverage:** All 31 chapters.
+
+**Translation and editorial conventions.** Each verse is followed immediately by its English translation. The Sanskrit is taken from the supplied transcription, with reference to the linked GitHub edition. Double-bracket alternative readings in the transcript are resolved using their second (suggested) reading. Materially changed original readings are recorded below each verse as “Textual reading”; purely typographic sandhi divisions or added compound hyphens are not recorded. Obvious pagination marks, page numbers, and mechanical noise are removed. Square brackets in the translation flag places where the reading or interpretation is uncertain. A few repeated fragments and misplaced source page headings have been removed as transcription noise; chapter 8, verse 124 was misnumbered 24 and chapter 19, verse 50 was misnumbered 51, and chapter 30, verse 142 was misnumbered 42 in the supplied text; these numbers are restored with annotations. This is a working English translation, not a critical Sanskrit edition.
+
+**Sanskrit source:** [https://github.com/vishvAsa/mahAbhAratam/blob/6513bd98d51ea56a1146697df420d64cfc54d1a2/vyAsaH/sanxepaH/itihAsa-samuchchayaH/mUlam.md](https://github.com/vishvAsa/mahAbhAratam/blob/6513bd98d51ea56a1146697df420d64cfc54d1a2/vyAsaH/sanxepaH/itihAsa-samuchchayaH/mUlam.md)
+
+**Numbering notice:** The original prefatory verses speak of thirty-two narratives, but the published table of contents and the surviving text have thirty-one numbered chapters; their chapter titles occasionally differ from the prologue’s list.
+
+**Chapter index / अध्यायानुक्रमणिका**
+
+| Chapter | Title in Devanagari | English title | English translation |
+|:---:|---|---|---|
+| 1 | श्येनजिदाख्यानम् | Śyenajit and the removal of Yudhiṣṭhira’s grief | Included |
+| 2 | गौतम्युपाख्यानम् | Gautamī, the hunter, the serpent, Death, and Time | Included |
+| 3 | मुद्गलोपाख्यानम् | Mudgala’s generosity and the destiny beyond heaven | Included |
+| 4 | औशीनरोपाख्यानम् | King Śibi, son of Uśīnara, and the dove | Included |
+| 5 | गङ्गा-माहात्म्योपाख्यानम् | The greatness of the Gaṅgā | Included |
+| 6 | मौद्गल्योपाख्यानम् | The poor Brahmin’s meal and the golden mongoose | Included |
+| 7 | स्वर्ग-नरकोपाख्यानम् | Heaven and hell | Included |
+| 8 | कपोताख्यानम् | The story of the pigeons | Included |
+| 9 | दुर्गा-तितरणोपाख्यानम् | Crossing beyond difficulties | Included |
+| 10 | सप्तर्षि-वासव-संवादोपाख्यानम् | The seven sages and Indra | Included |
+| 11 | पाप-कारणोपाख्यानम् | The causes of sin | Included |
+| 12 | जाजल्युपाख्यानम् | The story of Jājali | Included |
+| 13 | कुण्डधारोपाख्यानम् | The story of Kuṇḍadhāra | Included |
+| 14 | मङ्क्युपाख्यानम् | The story of Maṅki | Included |
+| 15 | बोध्य-नहुष-संवादोपाख्यानम् | The dialogue of Bodhya and Nahuṣa | Included |
+| 16 | इन्द्र-कश्यप-संवादोपाख्यानम् | The dialogue of Indra and Kaśyapa | Included |
+| 17 | पितृ-पुत्र-संवादोपाख्यानम् | Dialogue between father and son | Included |
+| 18 | व्यास-शुकोपाख्यानम् | Vyāsa and Śuka | Included |
+| 19 | भूदान-महिमोपाख्यानम् | The merit of donating land | Included |
+| 20 | गोदान-माहात्म्योपाख्यानम् | The greatness of donating cows | Included |
+| 21 | अन्नदान-महिमोपाख्यानम् | The merit of giving food | Included |
+| 22 | तिलदान-महिमोपाख्यानम् | The merit of giving sesame | Included |
+| 23 | नृगोपाख्यानम् | The story of King Nṛga | Included |
+| 24 | च्यवन-नहुष-संवादोपाख्यानम् | The dialogue of Cyavana and Nahuṣa | Included |
+| 25 | मानस-तीर्थोपाख्यानम् | Mental pilgrimage to sacred places | Included |
+| 26 | शृगाल-वानर-संवादोपाख्यानम् | The dialogue of the jackal and the monkey | Included |
+| 27 | मांस-भक्षण-निषेधोपाख्यानम् | The prohibition of eating meat | Included |
+| 28 | युधिष्ठिर-नहुष-संवादोपाख्यानम् | The dialogue of Yudhiṣṭhira and Nahuṣa | Included |
+| 29 | बहुलोपाख्यानम् | The story of Bahulā | Included |
+| 30 | सुव्रता-संवादोपाख्यानम् | The dialogue of Suvratā | Included |
+| 31 | पुण्डरीकोपाख्यानम् | The story of Puṇḍarīka | Included |
+
+---
+
+**Chapter 1 — Śyenajit and the removal of Yudhiṣṭhira’s grief**
+**श्येनजिदाख्यानम्**
+
+**1.1 — Devanagari mūla**
+
+नारायणं नमस्कृत्य नरं चैव नरोत्तमम् । देवीं सरस्वतीं चैव ततो जयम् उदीरयेत् ॥ १ ॥
+
+**Translation 1.1.** Having bowed to Nārāyaṇa, to Nara, the best of men, and to the goddess Sarasvatī, one should then proclaim the Jaya.
+
+**1.2 — Devanagari mūla**
+
+नमो ऽस्त्व् अनन्ताय सहस्र-मूर्त्तये सहस्र-पादाक्षि-शिरोरु-बाहवे ॥  
+सहस्र-नाम्ने पुरुषाय शाश्वते सहस्र-कोटी-युग-धारिणे नमः ॥ २ ॥
+
+**Translation 1.2.** Salutation to the Infinite One of a thousand forms, with a thousand feet, eyes, heads, thighs, and arms. Salutation to the eternal Person of a thousand names, who sustains countless millions of ages.
+
+*Textual reading (transcript → adopted):* `नमोऽस्वनंताय` → `नमो ऽस्त्व् अनन्ताय`; `सहस्रनाम्रे` → `सहस्र-नाम्ने`.
+
+**1.3 — Devanagari mūla**
+
+नमो ब्रह्मण्य-देवाय गो-ब्राह्मण-हिताय च ॥  
+जगद्-हिताय कृष्णाय गोविन्दाय नमो नमः ॥ ३ ॥
+
+**Translation 1.3.** Repeated salutations to Kṛṣṇa, Govinda, the divine protector of sacred knowledge, benefactor of cows and Brahmins, and benefactor of the whole world.
+
+**1.4 — Devanagari mūla**
+
+रक्षन्तु वः प्रबल-दानव-युद्ध-खिन्नाः कालीय-भोगि-दमनाहत-चित्रिताङ्गाः ॥  
+चाणूर-मुष्टिक-हिरण्य-कृशानु-लग्नाः प्रत्यग्-लग्न-रचिता हरि-बाहु-पान्थाः ॥ ४ ॥
+
+**Translation 1.4.** May Hari's arms protect you: wearied in fierce struggles with powerful demons, marked by the blows delivered in subduing the serpent Kāliya, and engaged in the battles with Cāṇūra, Muṣṭika, and Hiraṇya [reading uncertain].
+
+*Textual reading (transcript → adopted):* `हिरण्यक्कृशानुलग्नाः` → `कृशानु-लग्नाः`; `हरिबाहुपांथाः` → `हरि-बाहु-पान्थाः`.
+
+**1.5 — Devanagari mūla**
+
+पान्तु वो जलद-श्यामाः शार्ङ्ग-ज्याघात-कर्कशाः ॥  
+त्रैलोक्य-मण्डप-स्तम्भाश् चत्वारो हरि-बाहवः ॥ ५ ॥
+
+**Translation 1.5.** May Hari's four arms protect you. Dark as rain clouds and hardened by the striking of Śārṅga's bowstring, they are the four pillars of the pavilion of the three worlds.
+
+**1.6 — Devanagari mūla**
+
+जितम् अजितेन भगवता जलधि-शयेन जलद-वर्णेन ॥  
+वसुधोद्धरण-रसातल-पङ्काङ्कित-गण्ड-तुण्डेन ॥ ६ ॥
+
+**Translation 1.6.** Victory belongs to the unconquered Lord who reclines upon the ocean, dark as a cloud, whose cheeks and snout were stained with the mud of the netherworld when he lifted up the earth.
+
+**1.7 — Devanagari mūla**
+
+स जयति वरः कवीनां त्रिकाल-वेत्ता त्रितय-लोकस्य ॥  
+अनिशं कर्ण-रसायन-कथा-सुधा-पायको व्यासः ॥ ७ ॥
+
+**Translation 1.7.** Victorious is Vyāsa, foremost among poets, knower of past, present, and future in the three worlds, who continually gives his listeners the nectar of stories that delights the ears.
+
+**1.8 — Devanagari mūla**
+
+पुनरपि तेनैव जितं हिरण्यकशिपोर् उरःस्थलम् येन ॥  
+कुलिशाद् अपि कठिनतरं किसलयम् इव कररुहैश् छिन्नम् ॥ ८ ॥
+
+**Translation 1.8.** Again, victory belongs to that same Lord who tore open Hiraṇyakaśipu's breast—harder even than a thunderbolt—with his nails as though it were a tender leaf.
+
+*Textual reading (transcript → adopted):* `किसलयामिव` → `किसलयम् इव`.
+
+**1.9 — Devanagari mūla**
+
+जयति पराशर-सूनुः सत्यवती-हृदय-नन्दनो व्यासः ॥  
+यस्यास्य-कमल-गलितं वाङ्मयम् अमृतं जगत् पिबति ॥ ९ ॥
+
+**Translation 1.9.** Victorious is Vyāsa, son of Parāśara and delight of Satyavatī's heart, from whose lotus-like mouth flows the nectar of literature that the world drinks.
+
+**1.10 — Devanagari mūla**
+
+पाराशर्य-वचः-सरोजम् अमलम् गीतार्थ-गन्धोत्कटं नानाख्यानक-केसरं हरिकथा-सम्बोधनाबोधितम् ॥  
+लोके सज्जन-षट्पदैर् अहरहः पेपीयमानं मुदा भूयाद् भारत-पङ्कजं कलिमल-प्रध्वंसिनः श्रेयसे ॥ १० ॥
+
+**Translation 1.10.** May the lotus of the Bhārata, born of Parāśara's son's stainless words, fragrant with the meaning of the Gītā, with many tales as its filaments and awakened by accounts of Hari, bring welfare by destroying the stains of the Kali age; good people, like bees, joyfully drink its nectar day after day.
+
+**1.11 — Devanagari mūla**
+
+द्वैपायनोष्ठ-पुट-निःसृतम् अप्रमेयं पुण्यं पवित्रम् अथ पापहरं शिवं च ॥  
+यो भारतं समधिगच्छति वाच्यमानं किं तस्य पुष्कर-जलैर् अभिषेचनेन ॥ ११ ॥
+
+**Translation 1.11.** What need has one who hears and understands the Mahābhārata—immeasurable, meritorious, purifying, sin-destroying, and auspicious, proceeding from Dvaipāyana's lips—of bathing in the waters of Puṣkara?
+
+**1.12 — Devanagari mūla**
+
+कृष्णं द्वैपायनं व्यासं विद्धि नारायणं प्रभुम् ॥  
+को त्व् अन्यः पुण्डरीकाक्षान् महाभारत-कृद् भवेत् ॥ १२ ॥
+
+**Translation 1.12.** Know Kṛṣṇa Dvaipāyana Vyāsa to be the Lord Nārāyaṇa. Who other than the lotus-eyed Lord could have composed the Mahābhārata?
+
+**1.13 — Devanagari mūla**
+
+मति-मन्थानम् आविश्य येन वेद-महार्णवात् ॥  
+जगद्-हिताय जनितो महाभारत-चन्द्रमाः ॥ १३ ॥
+
+**Translation 1.13.** By entering the churning rod of his intellect, he brought forth, for the world's good, the moon of the Mahābhārata from the vast ocean of the Vedas.
+
+**1.14 — Devanagari mūla**
+
+प्रायशो मुनयः सर्वे केवलात्म-हितोद्यताः ॥  
+द्वैपायनस् तु भगवान् सर्व-भूत-हिते रतः ॥ १४ ॥
+
+**Translation 1.14.** Most sages devote themselves only to their own good; the venerable Dvaipāyana, however, delights in the welfare of all beings.
+
+**1.15 — Devanagari mūla**
+
+स्तुत्यं कस्यापि किं चान्यद् येन लोक-हितैषिणा ॥  
+वेदो व्यस्तः कृतं शास्त्रं महाभारतम् अद्भुतम् ॥ १५ ॥
+
+**Translation 1.15.** What greater praise could there be for that benefactor of the world, who divided the Veda and composed the marvelous scripture called the Mahābhārata?
+
+**1.16 — Devanagari mūla**
+
+सर्वस् तरतु दुर्गाणि सर्वो भद्राणि पश्यतु ॥  
+इत्य् उक्त्वा सर्व-वेदार्था भारते येन दर्शिताः ॥ १६ ॥
+
+**Translation 1.16.** Saying, 'May everyone cross over difficulties; may everyone behold good fortune,' he set forth all the meanings of the Vedas in the Bhārata.
+
+**1.17 — Devanagari mūla**
+
+समस्तान् अपि तान्र् थान् एकस्थान् दर्शयिष्यतः ॥  
+श्रूयतां सिंहनादो ऽयम् ऋषेस् तस्य महात्मनः ॥ १७ ॥
+
+**Translation 1.17.** Listen to the lion's roar of that great sage, who intended to present all those meanings together in a single place.
+
+**1.18 — Devanagari mūla**
+
+धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ । यद् इहास्ति तद् अन्यत्र यन् नेहास्ति न तत् क्वचित् ॥ १८ ॥
+
+**Translation 1.18.** O best of Bharatas, concerning righteousness, prosperity, desire, and liberation: what is found here may be found elsewhere, but what is not found here exists nowhere.
+
+**1.19 — Devanagari mūla**
+
+एष प्रकृत्यैव यतो लोकः सक्तो ऽर्थ-कामयोः ॥  
+धर्म-मोक्ष-परस् तस्मात् करिष्ये ऽहं समुच्चयम् ॥ १९ ॥
+
+**Translation 1.19.** Since people are naturally attached to wealth and pleasure, I shall make a compilation devoted instead to righteousness and liberation.
+
+**1.20 — Devanagari mūla**
+
+कामिनो वर्णयन् कामं लोभ-मुग्धस्य वर्णयन् ॥  
+नरः किं फलम् आप्नोति कूपे ऽन्धम् इव पातयन् ॥ २० ॥
+
+**Translation 1.20.** What benefit does a man gain by describing pleasure to someone consumed by desire, or wealth to someone bewildered by greed? It is like casting a blind man into a well.
+
+*Textual reading (transcript → adopted):* `कूपेंऽयमिव` → `कूपे ऽन्धम् इव`.
+
+**1.21 — Devanagari mūla**
+
+मुनिनापि च कामार्थौ ज्ञात्वा लोक-मनोहरौ ॥  
+निन्द्याव् अपि स्तुताव् एतौ धर्म-मोक्ष-विवक्षया ॥ २१ ॥
+
+**Translation 1.21.** The sage too knew that wealth and pleasure attract people's minds. Although worthy of censure, he praised them in order to teach righteousness and liberation.
+
+*Textual reading (transcript → adopted):* `कामार्थो` → `कामार्थौ`.
+
+**1.22 — Devanagari mūla**
+
+अन्यथा घोर-संसारे बन्ध-हेतू जनस्य तौ ॥  
+वर्णयेत् स कथं धीमान् महा-कारुणिको मुनिः ॥ २२ ॥
+
+**Translation 1.22.** Otherwise, since those two cause people's bondage in the dreadful cycle of existence, how could a wise, deeply compassionate sage have described them approvingly?
+
+**1.23 — Devanagari mūla**
+
+लोक-चिन्तानुरागार्थम् वर्णयित्वा च तेन तौ ॥  
+इतिहासैर् विचित्र-अर्थैः पुनस् तत्रैव निन्दितौ ॥ २३ ॥
+
+**Translation 1.23.** He described them to engage the attention of worldly people, and then censured them through narratives of varied significance.
+
+**1.24 — Devanagari mūla**
+
+भारतं भानुमान् इन्दुर् यदि न स्यात् त्रयी-मयम् ॥  
+ततो ज्ञान-तमो ऽन्धस्य कावस्था जगतो भवेत् ॥ २४ ॥
+
+**Translation 1.24.** If the Mahābhārata, embodying the three Vedas, were not like the sun and moon, what would become of a world blinded by the darkness of ignorance?
+
+*Textual reading (transcript → adopted):* `ज्ञानतमोऽधस्य` → `ज्ञान-तमो ऽन्धस्य`.
+
+**1.25 — Devanagari mūla**
+
+भारताध्ययनात् पुण्याद् अपि पादम् अधीयतः ॥  
+श्रद्दधानाच् च कम्पते सर्व-पापान्य् अशेषतः ॥ २५ ॥
+
+**Translation 1.25.** When a faithful person studies even a quarter of a verse of the meritorious Bhārata, all sins tremble without exception.
+
+*Textual reading (transcript → adopted):* `श्रदधानाच्च` → `श्रद्दधानाच् च`.
+
+**1.26 — Devanagari mūla**
+
+एतज् ज्ञात्वा तु विद्वद्भिर् नित्यं हास-समन्वितैः ॥  
+अध्येयो भारतीयो ऽयम् इतिहास-समुच्चयः ॥ २६ ॥
+
+**Translation 1.26.** Knowing this, the learned should study this Itihāsa-samuccaya drawn from the Bhārata with constant cheerfulness.
+
+*Textual reading (transcript → adopted):* `भारतीयोऽयमित्तिहाससमुच्चयः` → `ऽयम् इतिहास-समुच्चयः`.
+
+**1.27 — Devanagari mūla**
+
+श्लोका ये भारते श्रेष्ठाः क्वचित् केचिद् व्यवस्थिताः ॥  
+तुल्यार्थ-विहितान् सर्वान् योजयिष्यामि तान अहम् ॥ २७ ॥
+
+**Translation 1.27.** Here and there in the Bhārata are outstanding verses. I shall bring together all those that convey similar meanings.
+
+**1.28 — Devanagari mūla**
+
+सार-श्लोकान् समाहर्तुं कः कृष्णाद् भारतात् क्षमः ॥  
+कः शक्तः सर्व-रत्नानि समुद्धर्तुं महार्णवात् ॥ २८ ॥
+
+**Translation 1.28.** Who is capable of collecting the essential verses from the dark-hued Bhārata? Who can bring up every jewel from the great ocean?
+
+*Textual reading (transcript → adopted):* `सारश्लोकान्समाहर्तु` → `सार-श्लोकान् समाहर्तुं`; `समुद्ध` → `समुद्धर्तुं`.
+
+**1.29 — Devanagari mūla**
+
+न च प्रज्ञा-अभिमानेन मया कर्तुं समुद्यते ॥  
+किं तु भारत-भक्तिर् मां विवशं समनूदुदत् ॥ २९ ॥
+
+**Translation 1.29.** I have not undertaken this out of pride in my intelligence; rather, devotion to the Bhārata has irresistibly impelled me.
+
+*Textual reading (transcript → adopted):* `कर्ते` → `कर्तुं`; `समनृनुदत्` → `समनूदुदत्`.
+
+**1.30 — Devanagari mūla**
+
+तन्-महाभारत-प्रीति-पराधीनान्तरात्मनः ॥  
+क्षन्तव्यः सज्जनैर् एष मम यो ऽयं क्रियादरः ॥ ३० ॥
+
+**Translation 1.30.** Good people should pardon this zeal of mine, for my inmost heart is governed by love of the Mahābhārata.
+
+**1.31 — Devanagari mūla**
+
+द्वात्रिंशद् इतिहासानाम् इतिहास-समुच्चयः ॥  
+क्रियते घोर-संसार-निमग्नस्यैक-साधनम् ॥ ३१ ॥
+
+**Translation 1.31.** This Itihāsa-samuccaya of thirty-two narratives is undertaken as a sole means of aid for one submerged in the dreadful cycle of existence.
+
+**1.32 — Devanagari mūla**
+
+पूर्वं श्येनजिद्-आख्यानं गौतम्यास् तद्-अनन्तरम् ॥  
+तृतीयं मुद्गलाख्यानम् औशीनरम् अतः परम् ॥ ३२ ॥
+
+**Translation 1.32.** First comes the story of Śyenajit, then that of Gautamī; third is the story of Mudgala, and after it the story of Uśīnara.
+
+**1.33 — Devanagari mūla**
+
+ततश् च गङ्गा-माहात्म्यं सक्तुप्रस्थीयम् एव च ॥  
+सुदर्शनस्य चाख्यानं सप्तमं परिचक्षते ॥ ३३ ॥
+
+**Translation 1.33.** Next comes the greatness of the Gaṅgā and then the story of the measure of barley flour; the story of Sudarśana is called the seventh.
+
+*Textual reading (transcript → adopted):* `सक्कुप्रस्थीयमेव` → `सक्तुप्रस्थीयम् एव`.
+
+**1.34 — Devanagari mūla**
+
+ततश् च नरकाख्यानं कपोताख्यानम् एव च ॥  
+दुर्गा-तितरणं नाम दशमं परिचक्षते ॥  
+सप्तर्षीणां च संवाद एकादशम् इति स्मृतम् ॥ ३४ ॥
+
+**Translation 1.34.** After that come the story of hell and the tale of the pigeon; the tenth is called 'Crossing Difficulties,' and the dialogue of the seven seers is remembered as the eleventh.
+
+**1.35 — Devanagari mūla**
+
+लोभाख्यानं ततः प्रोक्तं जाजल्याख्यानम् एव च ॥  
+अण्ड-चारस्य चाख्यानं चतुर्दशम् उच्यते ॥ ३५ ॥
+
+**Translation 1.35.** Then is told the story of greed, followed by the tale of Jājali; the fourteenth is said to be the tale of Aṇḍacāra [reading uncertain].
+
+**1.36 — Devanagari mūla**
+
+मङ्कि-गीतम् अथाख्यानं बोध्य-गीतम् अतः परम् ॥  
+इन्द्र-कश्यप-संवादः सप्तदश उदीरितः ॥ ३६ ॥
+
+**Translation 1.36.** Next comes the teaching of Maṅki, followed by the teaching of Bodhya; the dialogue between Indra and Kaśyapa is declared the seventeenth.
+
+**1.37 — Devanagari mūla**
+
+पितुः पुत्रस्य संवादः शुक-शासनम् एव च ॥  
+विंशकं भूमि-दानं च गो-दानं च ततः परम् ॥ ३७ ॥
+
+**Translation 1.37.** Then come the dialogue between father and son and the instruction to Śuka; the twentieth concerns the gift of land, followed by the gift of cows.
+
+**1.38 — Devanagari mūla**
+
+अन्नदानं महापुण्यं द्वाविंशकम् अथोच्यते ॥  
+तिलदानं ततो विद्यान् नृगाख्यानं ततः परम् ॥ ३८ ॥
+
+**Translation 1.38.** The highly meritorious gift of food is then called the twenty-second; after it come the gift of sesame and the story of Nṛga.
+
+**1.39 — Devanagari mūla**
+
+च्यवनस्य च संवादः पञ्चविंशक उच्यते ॥  
+मानसी तीर्थ-यात्रा च ब्रह्महत्या-विधिस् तथा ॥ ३९ ॥
+
+**Translation 1.39.** The dialogue of Cyavana is called the twenty-fifth, followed by mental pilgrimage to sacred places and the rules concerning Brahmin-slaying.
+
+**1.40 — Devanagari mūla**
+
+अष्टाविंशकम् आख्यानं बहुलाख्यानम् एव च ॥  
+सुव्रतायाश् च संवाद एकत्रिंशकम् उच्यते ॥ ४० ॥
+
+**Translation 1.40.** The twenty-eighth narrative and the tale of Bahulā follow, while the dialogue of Suvratā is called the thirty-first.
+
+**1.41 — Devanagari mūla**
+
+पुण्डरीकस्य संवादो नारदेन महर्षिणा ॥  
+द्वाविंशकम् इति प्राहुर् इतिहासम् पुरातनम् ॥ ४१ ॥
+
+**Translation 1.41.** The dialogue of Puṇḍarīka with the great seer Nārada is also mentioned; the old text calls it the twenty-second [the numbering appears corrupt].
+
+**1.42 — Devanagari mūla**
+
+अत्रैवानुक्रमो ज्ञेयो न मया भारते बुधैः ॥  
+एवं द्वात्रिंशद्-आख्यानम् इतिहास-समुच्चयः ॥ ४२ ॥
+
+**Translation 1.42.** The order is to be understood here, learned men, rather than from the Bhārata; thus this Itihāsa-samuccaya contains thirty-two narratives [the surviving edition has thirty-one chapters].
+
+**1.43 — Devanagari mūla**
+
+जनमेजय उवाच ॥  
+जलप्रदानं सुहृदां कृत्वा ते पाण्डु-नन्दनाः ॥  
+नारायणस् तु विप्रर्षे किं चकार ततः परम् ॥ ४३ ॥
+
+**Translation 1.43.** Janamejaya said: 'After the sons of Pāṇḍu had offered water for their departed friends, what did Nārāyaṇa do next, O Brahmin sage?'
+
+**1.44 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+कृतोदकं तु राजानं धर्मपुत्रं युधिष्ठिरम् ॥  
+पुण्ये भागीरथी-तीरे उपविष्टं सहानुजम् ॥ ४४ ॥
+
+**Translation 1.44.** Vaiśampāyana said: 'Yudhiṣṭhira, the son of Dharma, having offered the water rites, was sitting with his younger brothers on the sacred bank of the Bhāgīrathī.'
+
+*Textual reading (transcript → adopted):* `भागीरथीतीर` → `भागीरथी-तीरे`.
+
+**1.45 — Devanagari mūla**
+
+निःश्वसन्तं महाभागम् अधोवदनम् आतुरम् ॥  
+अभिजग्मुर् महात्मानं पुण्या ब्रह्मर्षयस् तथा ॥ ४५ ॥
+
+**Translation 1.45.** As that noble king sat sighing, head bent down and distressed, holy Brahmin seers approached him.
+
+**1.46 — Devanagari mūla**
+
+नारदो देवलो व्यासः कचः कण्वो ऽथ कश्यपः ॥  
+रैभ्यो बृहस्पति-धौम्य-च्यवनो गालवो भृगुः ॥ ४६ ॥
+
+**Translation 1.46.** There came Nārada, Devala, Vyāsa, Kaca, Kaṇva, Kaśyapa, Raibhya, Bṛhaspati, Dhaumya, Cyavana, Gālava, and Bhṛgu.
+
+**1.47 — Devanagari mūla**
+
+वसिष्ठो जमदग्निश् च दुर्वासा रोमशस् तथा ॥  
+अन्ये च बहवः सिद्धाः सशिष्याः संशितव्रताः ॥ ४७ ॥
+
+**Translation 1.47.** There came also Vasiṣṭha, Jamadagni, Durvāsas, Romaśa, and many other perfected ascetics with their disciples, all firm in their vows.
+
+**1.48 — Devanagari mūla**
+
+तान् प्रणम्य यथान्यायं सर्वैस् तैश् चाभिनन्दितः ॥  
+प्रोवाचेदं ततो राजा बाष्प-व्याकुल-लोचनः ॥ ४८ ॥
+
+**Translation 1.48.** The king saluted them properly and was greeted by them all. Then, his eyes overwhelmed with tears, he spoke.
+
+**1.49 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+घातयित्वा प्रियान् बन्धून् पुत्रान् भ्रातॄन् पितॄंस् तथा ॥  
+जयो ऽयम् अजयाकारो मुनयः प्रतिभाति मे ॥ ४९ ॥
+
+**Translation 1.49.** Yudhiṣṭhira said: 'Sages, after causing the deaths of beloved relatives, sons, brothers, and elders, this victory appears to me in the guise of defeat.'
+
+*Textual reading (transcript → adopted):* `आतॄन्पितस्तथा` → `भ्रातॄन् पितॄंस् तथा`.
+
+**1.50 — Devanagari mūla**
+
+अभिमन्यौ हते बाले द्रौपदीं च तनयेषु च ॥  
+तथान्येषु नरेन्द्रेषु सुहृत्-सम्बन्धि-बन्धुषु ॥ ५० ॥
+
+**Translation 1.50.** The boy Abhimanyu has been slain, as have Draupadī's sons, and so have other kings, friends, relatives, and kinsmen.
+
+*Textual reading (transcript → adopted):* `द्रौपदी` → `द्रौपदीं`.
+
+**1.51 — Devanagari mūla**
+
+न विमुञ्चति मां शोको ज्ञाति-घातिनम् आतुरम् ॥  
+राज्य-कामुकम् अत्युग्रं स्व-वंश-च्छेद-कारकम् ॥ ५१ ॥
+
+**Translation 1.51.** Grief will not release me: I have killed my own kin; afflicted and fiercely eager for kingship, I have caused the destruction of my lineage.
+
+**1.52 — Devanagari mūla**
+
+यस्याङ्के क्रीडिता बाल्ये नित्यं च परिवर्द्धिताः ॥  
+स मया राज्यलुब्धेन गाङ्गेयो युधि घातितः ॥ ५२ ॥
+
+**Translation 1.52.** Bhīṣma, son of Gaṅgā, in whose lap we played as children and by whom we were constantly raised, was killed in battle because of my greed for the throne.
+
+**1.53 — Devanagari mūla**
+
+येन संवर्द्धिता बाल्ये येन स्म परिरक्षिताः ॥  
+अल्पकालस्य राज्यस्य कृते ऽसौ घातितो मया ॥ ५३ ॥
+
+**Translation 1.53.** He who raised and protected us in childhood was slain by me for the sake of a kingdom that will last only a short time.
+
+**1.54 — Devanagari mūla**
+
+तन् मे दहति गात्राणि यन् मां गुरुरभाषत ॥  
+सत्यं कथय राजेन्द्र यदि जीवति मे सुतः ॥ ५४ ॥
+
+**Translation 1.54.** What my teacher said to me still burns my limbs: 'Tell me the truth, O king; does my son still live?'
+
+**1.55 — Devanagari mūla**
+
+स मया राज्यलुब्धेन पापेन गुरुघातिना ॥  
+सत्य-कञ्चुकम् उत्सृज्य व्याजेन ध्वंसितो गुरुः ॥ ५५ ॥
+
+**Translation 1.55.** I, sinful and greedy for dominion, killed my teacher through deception after casting away the covering of truth.
+
+**1.56 — Devanagari mūla**
+
+अश्वत्थामा हृतः सत्यम् इत्य् उक्तं कुञ्जरे हते ॥  
+कांस् तु लोकान् गमिष्यामि कृत्वैतत् कर्म दारुणम् ॥ ५६ ॥
+
+**Translation 1.56.** When the elephant was killed, I said, 'Aśvatthāman has been slain'—which was indeed true. What worlds shall I reach after committing so dreadful an act?
+
+**1.57 — Devanagari mūla**
+
+अघातयम् यथा कर्णं सर्व-शस्त्र-भृतां वरम् ॥  
+ज्येष्ठ-भ्रातरम् अत्युग्रं को मत्तः पापकृत्तमः ॥ ५७ ॥
+
+**Translation 1.57.** I caused the death of Karṇa, greatest among weapon-bearing warriors and my formidable elder brother. Who is a greater sinner than I?
+
+*Textual reading (transcript → adopted):* `अचातयं` → `अघातयम्`.
+
+**1.58 — Devanagari mūla**
+
+अभिमन्युं तथा बालं जातं सिंहम् इवाद्रिषु ॥  
+प्रावेशयम् अहम् लुब्धो वाहिनीं द्रोण-पालिताम् ॥ ५८ ॥
+
+**Translation 1.58.** In my greed I made the young Abhimanyu, a lion born among mountains, enter the army defended by Droṇa.
+
+**1.59 — Devanagari mūla**
+
+तदाप्रभृति बीभत्सुं न शक्नोम्य् अभिवीक्षितुम् ॥  
+कृष्णं तु पुण्डरीकाक्षं किल्बिषी भ्रूणहा यथा ॥ ५९ ॥
+
+**Translation 1.59.** Since then I cannot face Bībhatsu [Arjuna], nor the lotus-eyed Kṛṣṇa, any more than a sinner who has killed an unborn child can face the pure.
+
+**1.60 — Devanagari mūla**
+
+द्रौपदीं च प्रियैः पुत्रैः पञ्चभिर् विप्रयोजिताम् ॥  
+दुःखाद् दुःखम् अनुप्राप्तं दृष्ट्वा मे दह्यते मनः ॥ ६० ॥
+
+**Translation 1.60.** My heart burns when I see Draupadī separated from her five beloved sons and going from grief to grief.
+
+**1.61 — Devanagari mūla**
+
+सो ऽहम् अन्तकरः प्रायः पृथग् वै नाशकारकः ॥  
+शोषयिष्ये प्रियान् प्राणान् इहस्थो मुनि-सत्तमाः ॥ ६१ ॥
+
+**Translation 1.61.** I have truly become a destroyer, the cause of so many separate deaths. Here, excellent sages, I shall waste away my cherished life-breaths.
+
+**1.62 — Devanagari mūla**
+
+सर्वे माम् अनुजानीध्वं त्यक्ष्यामीदम् कलेवरम् ॥  
+ज्ञातिष्व् अन्येष्व् अपि यथा न भविष्यति कुलान्तकृत् ॥ ६२ ॥
+
+**Translation 1.62.** All of you grant me leave: I shall abandon this body, so that there will never again be such a destroyer of the family among the remaining kinsmen.
+
+**1.63 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+तम् एवम्-वादिनं दीनं बहु-शोकेन विह्वलम् ॥  
+परावरज्ञो भूतानां व्यासो वचनम् अब्रवीत् ॥ ६३ ॥
+
+**Translation 1.63.** Vaiśampāyana said: 'To the king who spoke thus, despondent and overcome by profound grief, Vyāsa, who knew the higher and lower realities of beings, spoke.'
+
+**1.64 — Devanagari mūla**
+
+श्रीवेदव्यास उवाच ॥  
+मा कृथा पुरुष-व्याघ्र त्वं शोकं गात्र-शोषणम् ॥  
+न हि ते सुलभा राजन् हता ये ऽस्मिन् रणाजिरे ॥ ६४ ॥
+
+**Translation 1.64.** Śrī Vedavyāsa said: 'Tiger among men, do not give way to grief that wastes the body. The men slain on this battlefield, O king, cannot be recovered by you.'
+
+*Textual reading (transcript → adopted):* `पुरुषव्यात्र` → `पुरुष-व्याघ्र`.
+
+**1.65 — Devanagari mūla**
+
+व्यसनेषु न शोचन्ति हृष्यन्त्य् उदयेषु च ॥  
+ज्ञानवन्तो महात्मानस् त्वद्-विधाः पाण्डु-नन्दन ॥ ६५ ॥
+
+**Translation 1.65.** Great and wise persons like you, son of Pāṇḍu, neither grieve excessively over calamity nor exult over prosperity.
+
+**1.66 — Devanagari mūla**
+
+शुष्यन्ते यदि शोकेन त्वादृशो ऽपि विपश्चितः ॥  
+ततस् तेषां विपश्चित्त्वे श्रम एव हि केवलम् ॥ ६६ ॥
+
+**Translation 1.66.** If even the discerning, like yourself, are wasted by sorrow, then all the labor of acquiring discernment has been in vain.
+
+*Textual reading (transcript → adopted):* `श्रस्यंते` → `शुष्यन्ते`.
+
+**1.67 — Devanagari mūla**
+
+शोक-स्थान-सहस्राणि भय-स्थान-शतानि च ॥  
+दिवसे दिवसे मूढम् आविशति न पण्डितम् ॥ ६७ ॥
+
+**Translation 1.67.** Every day, a thousand occasions for grief and a hundred for fear assail the foolish, but not the learned.
+
+**1.68 — Devanagari mūla**
+
+जातस्य हि ध्रुवो मृत्युर् ध्रुवं जन्म मृतस्य च ॥  
+तस्माद् अपरिहार्ये ऽर्थे नानुशोचितुम् अर्हसि ॥ ६८ ॥
+
+**Translation 1.68.** For one born, death is certain; for one dead, birth is certain. Therefore you should not grieve over what cannot be avoided.
+
+**1.69 — Devanagari mūla**
+
+अवश्यं भाविनो ये ऽर्थाः स्व-कर्म-फल-हेतवः ॥  
+न तान् सन्तो ऽनुशोचन्ति शास्त्र-तत्त्वार्थ-वेदिनः ॥ ६९ ॥
+
+**Translation 1.69.** The good, who know the true meaning of scripture, do not grieve over events certain to arise from the fruits of their own actions.
+
+**1.70 — Devanagari mūla**
+
+मृतं वा यदि वातीतं यो नष्टम् अनुशोचति ॥  
+दुःखेन दुःखम् आप्नोति ह्य् अनर्थं प्रतिपद्यते ॥ ७० ॥
+
+**Translation 1.70.** Whoever grieves over a dead person or a thing lost in the past adds sorrow to sorrow and falls into misfortune.
+
+**1.71 — Devanagari mūla**
+
+पृथिवी वायुर् आकाशम् आपः ज्योतिश् च पञ्चमम् ॥  
+एतदादीनि भूतानि तत्र का परिदेवना ॥ ७१ ॥
+
+**Translation 1.71.** Earth, air, space, water, and fire are the five elements composing beings. What occasion for lamentation is there in this?
+
+**1.72 — Devanagari mūla**
+
+न स कश्चिद् उपायो ऽस्ति देवो वा मानुषो ऽपि वा ॥  
+येन मृत्यु-वशं प्राप्तो जन्तुः पुनर् इहाव्रजेत् ॥ ७२ ॥
+
+**Translation 1.72.** There is no means, divine or human, by which a creature once brought under death's power can return here.
+
+*Textual reading (transcript → adopted):* `मृत्युवशः` → `मृत्यु-वशं`.
+
+**1.73 — Devanagari mūla**
+
+बान्धवैः पुत्र-दारैश् च वियुक्तस्य धनेन वा ॥  
+मग्नस्य व्यसने घोरे धृतिः पार्थ परायणम् ॥ ७३ ॥
+
+**Translation 1.73.** For someone separated from family, children, wife, or wealth, and submerged in terrible distress, fortitude is the supreme refuge, O son of Pṛthā.
+
+**1.74 — Devanagari mūla**
+
+श्रुतं धर्म बलं वीर्यं सुखम् उत्साहम् एवम् च ॥  
+सर्वम् एतत् कुरु-श्रेष्ठ शोको हरति देहिनाम् ॥ ७४ ॥
+
+**Translation 1.74.** Grief steals learning, righteousness, strength, energy, happiness, and enthusiasm from embodied creatures, O foremost of Kurus.
+
+*Textual reading (transcript → adopted):* `वीर्ये` → `वीर्यं`.
+
+**1.75 — Devanagari mūla**
+
+यदानुशोचतां शोको व्यसनं नापकर्षति ॥  
+सामर्थ्यं शोचतो नास्ति तस्माच् छोकम् इमं त्यज ॥ ७५ ॥
+
+**Translation 1.75.** Since grief in those who grieve does not remove their misfortune, grieving has no power; therefore abandon this sorrow.
+
+*Textual reading (transcript → adopted):* `सामर्थ्य` → `सामर्थ्यं`.
+
+**1.76 — Devanagari mūla**
+
+बालान् च यौवन-स्थान् च वृद्धान् गर्भ-गतान् अपि ॥  
+सर्वान् आविशते मृत्यूर् एवम्-भूतम् इदं जगत् ॥ ७६ ॥
+
+**Translation 1.76.** Death overtakes children, young people, the old, and even those in the womb. Such is the nature of this world.
+
+**1.77 — Devanagari mūla**
+
+एवंविधेषु भूतेषु सर्वावस्था-विनाशिषु ॥  
+को नु हृष्यति जातेषु शोकं कुर्यान् मृतेषु च ॥ ७७ ॥
+
+**Translation 1.77.** Since beings are subject to destruction in every condition, who should rejoice at their birth or mourn at their death?
+
+**1.78 — Devanagari mūla**
+
+नातीतम् अनुशोचन्ति न कुर्वन्ति च स्पृहाम् ॥  
+वर्तमानेन सज्यन्ते लोक-तत्त्व-विदो बुधाः ॥ ७८ ॥
+
+**Translation 1.78.** The wise who understand the nature of the world do not brood over what is past or indulge in longing; they remain engaged in the present.
+
+*Textual reading (transcript → adopted):* `कुर्वेति` → `कुर्वन्ति`.
+
+**1.79 — Devanagari mūla**
+
+क्व शोकः क्व महीपाल लोक-पाल-वपुर्-धरः ॥  
+त्यज शोकम् इमं तस्मान् महा-मोह-समुद्भवम् ॥ ७९ ॥
+
+**Translation 1.79.** How can sorrow befit you, king, who bear the form of a guardian of the world? Abandon this sorrow born of great delusion.
+
+**1.80 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+यथा श्येनजितं कश्चिज् ज्ञानवान् ब्राह्मणो ऽब्रवीत् ॥ ८० ॥
+
+**Translation 1.80.** Here they relate an ancient account, describing what a wise Brahmin once said to Śyenajit.
+
+*Textual reading (transcript → adopted):* `श्वेनजितं` → `श्येनजितं`.
+
+**1.81 — Devanagari mūla**
+
+पुत्र-शोकाभिसन्तप्तं राजानं दीन-मानसम् ॥  
+विषण्ण-वदनं दृष्ट्वा विप्रः प्रोवाच धर्मवित् ॥ ८१ ॥
+
+**Translation 1.81.** Seeing that king tortured by grief for his son, dejected in mind and with a downcast face, the Brahmin, who knew righteousness, spoke.
+
+**1.82 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+किं तु मुह्यसि मूढ त्वम् अशोच्यं किला शोचसि ॥  
+शोचसि त्वं यदि तदा शोचिष्यन्त्य् अपरे जनाः ॥ ८२ ॥
+
+**Translation 1.82.** The Brahmin said: 'Why are you bewildered, foolish one? You mourn for one who should not be mourned. If you grieve, others too will grieve.'
+
+*Textual reading (transcript → adopted):* `शोचति` → `शोचसि`.
+
+**1.83 — Devanagari mūla**
+
+त्वं चैवाहं च ये चान्ये त्वां राजन् पर्युपासते ॥  
+सर्व एव मरिष्यामो ब्रूहि का परिदेवना ॥ ८३ ॥
+
+**Translation 1.83.** You, I, and all the others gathered around you, king, shall certainly die. Tell me: what cause is there for lamentation?
+
+**1.84 — Devanagari mūla**
+
+अदर्शनाद् इहायातः पुनश् चादर्शनं गतः ॥  
+नासौ तव न तस्य त्वं वृथा किम् अनुशोचसि ॥ ८४ ॥
+
+**Translation 1.84.** He came here from where he could not be seen, and has gone back into the unseen. He was not yours, nor are you his; why do you grieve in vain?
+
+**1.85 — Devanagari mūla**
+
+नायम् अत्यन्त-संवासः कस्यचित् केनचित् सह ॥  
+अपि स्वेन शरीरेण किमुत अन्यैः पृथग्-जनैः ॥ ८५ ॥
+
+**Translation 1.85.** No one enjoys eternal companionship with anyone else—not even with one's own body, much less with other separate persons.
+
+**1.86 — Devanagari mūla**
+
+जनेनासि जनाज् जातो जनस् ते जनितो जनात् ॥  
+जनं शोचसि कस्मात् त्वं नात्मानं शोच्य-भाजनम् ॥ ८६ ॥
+
+**Translation 1.86.** You were born of people, and people were born of other people; why do you grieve for another person and not for yourself, who too are subject to sorrow?
+
+**1.87 — Devanagari mūla**
+
+अव्यक्तादीनि भूतानि व्यक्त-मध्यानि भारत ॥  
+अव्यक्त-निधनान्य् एव तत्र का परिदेवना ॥ ८७ ॥
+
+**Translation 1.87.** Beings are unmanifest at first, manifest in the middle, and unmanifest again at the end, O descendant of Bharata. Why lament?
+
+**1.88 — Devanagari mūla**
+
+क्व नु चाद्य पिता राजन् क्व नु ते ऽद्य पितामहः ॥  
+त्वं न पश्यसि तान् अद्य न त्वां पश्यन्ति ते ऽपि च ॥ ८८ ॥
+
+**Translation 1.88.** Where is your father today, O king, and where is your grandfather? You cannot see them now, nor can they see you.
+
+*Textual reading (transcript → adopted):* `चाद्या` → `चाद्य`.
+
+**1.89 — Devanagari mūla**
+
+एवं पुत्राश् च पौत्राश् च ज्ञाति-सम्बन्धि-बान्धवाः ॥  
+तेषु स्नेहो न कर्तव्यो विप्रयोगश् च तैर् ध्रुवम् ॥ ८९ ॥
+
+**Translation 1.89.** The same is true of sons, grandsons, relatives, connections, and kinsmen. One should not cling to them, for separation from them is certain.
+
+**1.90 — Devanagari mūla**
+
+संयोगा विप्रयोगाश् च जातानां प्राणिनां ध्रुवम् ॥  
+बुद्बुदा इव तोयेषु भवन्ति न भवन्ति च ॥ ९० ॥
+
+**Translation 1.90.** Meeting and parting are certain for all born creatures. Like bubbles upon water, they appear and disappear.
+
+**1.91 — Devanagari mūla**
+
+यस्य योगो बहुमतो वियोगः कथमप्रियः ॥  
+यतो योगो वियोगेन ग्रस्त एवोपजायते ॥ ९१ ॥
+
+**Translation 1.91.** If meeting is so highly prized, why is parting considered hateful? Every meeting comes into being already overshadowed by separation.
+
+**1.92 — Devanagari mūla**
+
+क्षयान्ता निचयाः सर्वे पतनान्ताः समुच्छ्रयाः ॥  
+संयोगा विप्रयोगान्ता मरणांतं हि जीवितम् ॥ ९२ ॥
+
+**Translation 1.92.** All accumulations end in depletion; all elevations end in a fall; all unions end in separation; and life ends in death.
+
+**1.93 — Devanagari mūla**
+
+अनित्यं जीवितं रूपं यौवनं धन-सञ्चयः ॥  
+आरोग्यं प्रिय-संवासो मुह्यन्त्य् एषु न पण्डिताः ॥ ९३ ॥
+
+**Translation 1.93.** Life, beauty, youth, accumulated wealth, health, and companionship with loved ones are impermanent. The learned are not deluded by them.
+
+**1.94 — Devanagari mūla**
+
+पण्डिते चैव मूर्खे च बलवत्य् अथ दुर्बले ॥  
+ईश्वरे च दरिद्रे च मृत्योः सर्वत्र तुल्यता ॥ ९४ ॥
+
+**Translation 1.94.** Death is impartial toward learned and ignorant, strong and weak, wealthy and poor alike.
+
+*Textual reading (transcript → adopted):* `सूर्ये` → `मूर्खे`.
+
+**1.95 — Devanagari mūla**
+
+तुल्य-काल-प्रसूतस्य सहस्रस्यापि पार्थिव ॥  
+नराः शतायुषः पञ्च भवन्ति न भवन्ति च ॥ ९५ ॥
+
+**Translation 1.95.** O king, among even a thousand persons born at the same time, perhaps five live to be a hundred—and perhaps not even five.
+
+**1.96 — Devanagari mūla**
+
+कुरङ्ग-मातङ्ग-पतङ्ग-भृङ्ग-मीनाः हताः पञ्चभिर् एव पञ्च ॥  
+एकः प्रमादी स कथं न हन्यते यः सेवते पञ्चभिर् एव पञ्च ॥ ९६ ॥
+
+**Translation 1.96.** Deer, elephants, moths, bees, and fish perish, each through attachment to one of the five sense-objects. How could a heedless man escape destruction when he pursues all five with his five senses?
+
+*Textual reading (transcript → adopted):* `कुरंगमातंगपतंग भृंगमीना` → `कुरङ्ग-मातङ्ग-पतङ्ग-भृङ्ग-मीनाः`.
+
+**1.97 — Devanagari mūla**
+
+मृग-मीन-सज्जनानां तृण-जल-सन्तोष-विहित-वृत्तीनाम् ॥  
+लुब्धक-धीवर-पिशुना निष्कारणं वैरिणो जगति ॥ ९७ ॥
+
+**Translation 1.97.** Deer, fish, and good people sustain themselves contentedly on grass, water, and what little they need; yet hunters, fishermen, and slanderers are their enemies without cause in this world.
+
+*Textual reading (transcript → adopted):* `मृगमौनसज्जनानां` → `मृग-मीन-सज्जनानां`.
+
+**1.98 — Devanagari mūla**
+
+सर्व-शास्त्र-प्रमथिनी सर्व-पाप-विनाशिनी ॥  
+अप्रमत्तः प्रमत्तानां नृणां जागर्त्य् अनित्यता ॥ ९८ ॥
+
+**Translation 1.98.** Impermanence, which overturns all worldly learning and destroys all wrongdoing [reading uncertain], keeps watch, vigilant, over heedless men.
+
+**1.99 — Devanagari mūla**
+
+तस्माद् हि सर्वम् एवेदम् अनित्यं यो न पश्यति ॥  
+सो ऽनित्यताक्रान्त-मतिः ज्ञानवान् नानुशोचति ॥ ९९ ॥
+
+**Translation 1.99.** He who perceives the impermanence of everything does not grieve, for his understanding is illumined by the knowledge of impermanence [the first half of the transmitted verse is internally inconsistent].
+
+**1.100 — Devanagari mūla**
+
+स्वर्गान्तानि च सौख्यानि विषयांश् च मनोरमान् ॥  
+छिनत्त्य् एक-पदे मृत्युर् वैराणीव मनस्विनः ॥ १०० ॥
+
+**Translation 1.100.** In a single instant death cuts off heavenly pleasures and delightful enjoyments, as a proud person cuts off enmities.
+
+**1.101 — Devanagari mūla**
+
+अहोरात्रि-मये लोके जरा-रूपेण संचरन् ॥  
+मृत्युर् ग्रसति भूतानि पवनं पन्नगो यथा ॥ १०१ ॥
+
+**Translation 1.101.** In this world measured by days and nights, death moves about in the form of old age and devours beings as a serpent swallows its prey [reading uncertain].
+
+*Textual reading (transcript → adopted):* `मृत्युर्यसति` → `मृत्युर् ग्रसति`.
+
+**1.102 — Devanagari mūla**
+
+यथा हि पथिकः कश्चिच् छायाम् आश्रित्य विश्रमेत् ॥  
+विश्रम्य च पुनर् गच्छेत् तद्वद् भूत-समागमः ॥ १०२ ॥
+
+**Translation 1.102.** Just as a traveler rests for a while beneath the shade and then goes on, so is the coming together of living beings.
+
+**1.103 — Devanagari mūla**
+
+यथा काष्ठं च काष्ठेन समेयातां महोदधौ ॥  
+समेत्य च व्यपेयातां तद्वद् भूत-समागमः ॥ १०३ ॥
+
+**Translation 1.103.** Just as two pieces of wood meet in the great ocean and later drift apart, so is the meeting of living beings.
+
+*Textual reading (transcript → adopted):* `काष्ठन` → `काष्ठेन`; `तद्भद्भूतस- मागमः` → `तद्वद् भूत-समागमः`.
+
+**1.104 — Devanagari mūla**
+
+समागमाः सापगमाः सर्वम् उत्पादि भङ्गुरम् ॥  
+कायः सन्निहितापायः सर्वम् उत्पादि भङ्गुरम् ॥ १०४ ॥
+
+**Translation 1.104.** Gatherings come with separations. Everything produced is fragile; the body is always near its end. Everything produced is fragile.
+
+**1.105 — Devanagari mūla**
+
+सम्पदो हि मनुष्याणां गन्धर्व-नगरोपमाः ॥  
+दृश्यमाना क्षणेनैव भवन्ति न भवन्ति च ॥ १०५ ॥
+
+**Translation 1.105.** Human prosperity resembles a city of the Gandharvas: it is visible for a moment and then vanishes.
+
+**1.106 — Devanagari mūla**
+
+मृतं वा यदि वा नष्टं यो ऽतीतम् अनुशोचति ॥  
+दुःखेन लभते दुःखं द्वाव् अनर्थौ प्रपद्यते ॥ १०६ ॥
+
+**Translation 1.106.** Someone who grieves for a dead or lost person suffers grief upon grief and encounters two evils.
+
+*Textual reading (transcript → adopted):* `द्वावनथौं` → `द्वाव् अनर्थौ`.
+
+**1.107 — Devanagari mūla**
+
+भैषज्यम् एतद् दुःखस्य यद् एतन् नानुचिन्त्यते ॥  
+चिन्त्यमानं हि नापैति भूयश् चापि विवर्धते ॥ १०७ ॥
+
+**Translation 1.107.** The remedy for sorrow is not to dwell on it; brooding does not remove sorrow, but makes it grow even more.
+
+*Textual reading (transcript → adopted):* `नापति` → `नापैति`.
+
+**1.108 — Devanagari mūla**
+
+अतीतं नानुशोचन्ति न कुर्वन्ति मनोरथम् ॥  
+नोच्छिद्यन्ते न शुष्यन्ति ह्य् अगाधाः पण्डिता ह्रदाः ॥ १०८ ॥
+
+**Translation 1.108.** The wise neither lament the past nor weave fantasies about it. Like deep lakes they do not become drained or dried up.
+
+*Textual reading (transcript → adopted):* `न कुर्वेति` → `कुर्वन्ति`.
+
+**1.109 — Devanagari mūla**
+
+अज्ञान-प्रभवः शोकः शरीरस्य अपि शोषणः ॥  
+तस्मात् त्वं पुरुष-व्याघ्र त्यजैनं राज-सत्तम ॥ १०९ ॥
+
+**Translation 1.109.** Grief springs from ignorance and even wastes the body. Therefore, best of kings, tiger among men, abandon it.
+
+**1.110 — Devanagari mūla**
+
+व्यास उवाच ॥  
+इत्य् एवम् सेनजिद् राजा द्विजेन प्रतिबोधितः ॥  
+पुत्र-शोकं परित्यज्य स्वस्थ-चित्तो ऽभवत् तदा ॥ ११० ॥
+
+**Translation 1.110.** Vyāsa said: 'Thus instructed by the Brahmin, King Senajit abandoned his grief for his son and recovered peace of mind.'
+
+*Textual reading (transcript → adopted):* `इथेनजिद्राजा` → `सेनजिद् राजा`.
+
+**1.111 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र प्रज्ञाम् आस्थाय सात्त्विकीम् । ज्ञाति-शोकं परित्यज्य भुङ्क्ष्व राज्यम् अकण्टकम् ॥ १११ ॥
+
+**Translation 1.111.** Likewise, king, adopt clear and tranquil understanding, cast off grief for your kinsmen, and rule your kingdom without obstruction.
+
+*Textual reading (transcript → adopted):* `सात्वि- कीम्` → `सात्त्विकीम्`.
+
+**1.112 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+एवं बहुविधैः प्रोक्तः कृष्ण-द्वैपायनेन सः ॥  
+दुःख-शोक-परीतात्मा प्रत्युवाच युधिष्ठिरः ॥ ११२ ॥
+
+**Translation 1.112.** Vaiśampāyana said: 'Though thus instructed in many ways by Kṛṣṇa Dvaipāyana, Yudhiṣṭhira, whose soul was overwhelmed by sorrow, replied.'
+
+*Textual reading (transcript → adopted):* `दुःखशोकपरीतात्भा` → `दुःख-शोक-परीतात्मा`.
+
+**1.113 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+न चाहं श्रद्दधे ब्रह्मन् सर्वज्ञस्य वचस् तव ॥  
+किन्तु ज्ञाति-वधोद्भूतः शोको मां बाधते बलात् ॥ ११३ ॥
+
+**Translation 1.113.** Yudhiṣṭhira said: 'Brahmin, I do not disbelieve the words of you who know everything; yet the sorrow arising from the slaughter of my relatives violently assails me.'
+
+*Textual reading (transcript → adopted):* `श्रदधे` → `श्रद्दधे`; `बाघते` → `बाधते`.
+
+**1.114 — Devanagari mūla**
+
+प्रियाः पुत्राश् च पौत्राश् च पितरो ऽथ पितामहाः ॥  
+स्वस्रीयाः भ्रातरश् चैव ज्ञातयो बान्धवास् तथा ॥ ११४ ॥
+
+**Translation 1.114.** Beloved sons and grandsons, fathers, grandfathers, nephews, brothers, relatives, and kinsmen—
+
+*Textual reading (transcript → adopted):* `स्वस्त्रीया` → `स्वस्रीयाः`.
+
+**1.115 — Devanagari mūla**
+
+अन्ये च पृथिवी-पाला नाना-देश-समुद्भवाः ॥  
+घातिता राज्य-लोभेन मयोग्रेण पितामह ॥ ११५ ॥
+
+**Translation 1.115.** And kings from many different lands—all were slain through the fierce greed for kingship that was mine, Grandfather.
+
+**1.116 — Devanagari mūla**
+
+तान् तादृशान् रणे हत्वा धर्म-निष्ठान् महीक्षितः ॥  
+यज्वनः कुरु-मुख्यांश् च कां गमिष्याम्य् अहं गतिम् ॥ ११६ ॥
+
+**Translation 1.116.** Having slain in battle such righteous rulers, such performers of sacrifice and foremost men of the Kuru line, what destination shall I attain?
+
+**1.117 — Devanagari mūla**
+
+दह्ये ऽहम् अनिशं तात चिन्तयानः पुनः पुनः ॥  
+हीनां पार्थिव-सिंहैस् तैः श्रीमद्भिः पृथिवीम् इमाम् ॥ ११७ ॥
+
+**Translation 1.117.** Father, I burn constantly as I think again and again of this earth bereft of those splendid lions among kings.
+
+*Textual reading (transcript → adopted):* `दह्येऽ-इमनिशं` → `दह्ये ऽहम् अनिशं`.
+
+**1.118 — Devanagari mūla**
+
+का नु तासां वर-स्त्रीणाम् अवस्थाद्य भविष्यति ॥  
+या हीनाः पतिभिः पुत्रैः पितृभिर् भ्रातृभिस् तथा ॥ ११८ ॥
+
+**Translation 1.118.** What will now become of those noble women who have lost husbands, sons, fathers, and brothers?
+
+*Textual reading (transcript → adopted):* `भाव- व्यति` → `भविष्यति`; `पितृभिभ्रातृभिस्तथा` → `पितृभिर् भ्रातृभिस् तथा`.
+
+**1.119 — Devanagari mūla**
+
+कुररीणाम् इवार्तानां क्रन्दतीनाम् अहर्निशम् ॥  
+निशम्य निःस्वनं तासां को नु जीवितुम् उत्सहे ॥ ११९ ॥
+
+**Translation 1.119.** Hearing their cries, like those of distressed ospreys, as they lament day and night, who could bear to live?
+
+**1.120 — Devanagari mūla**
+
+स इमं क्रूर-कर्माणं ज्ञाति-घातिनम् आतुरम् ॥  
+त्रैलोक्य-राज्य-लोभेन न माम् अद्य प्रहर्षयेत् ॥ १२० ॥
+
+**Translation 1.120.** Not even sovereignty over the three worlds would make me, this afflicted and cruel worker of the destruction of kin, rejoice today.
+
+**1.121 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+तम् एवं दुःख-शोकार्तं विलपन्तं महीपतिम् ॥  
+कृपया परयाविष्टो व्यासः पुनर् अभाषत ॥ १२१ ॥
+
+**Translation 1.121.** Vaiśampāyana said: 'Seeing the king lamenting in pain and sorrow, Vyāsa was filled with profound compassion and spoke again.'
+
+*Textual reading (transcript → adopted):* `दुःखशोकार्त` → `दुःख-शोकार्तं`.
+
+**1.122 — Devanagari mūla**
+
+व्यास उवाच ॥  
+अतीतेषु महाराज न शोकं कर्तुम् अर्हसि ॥  
+पुनरुक्तं च वक्ष्यामि दैव-दृष्टम् इदं प्रभो ॥ १२२ ॥
+
+**Translation 1.122.** Vyāsa said: 'Great king, you should not grieve over things that have passed. Lord, I shall repeat what has been seen to be ordained by destiny.'
+
+**1.123 — Devanagari mūla**
+
+स्वप्न-लब्धाः यथा लाभा वितथाः प्रतिबोधने ॥  
+एवं ते पार्थिवा राजन् हता ये ऽस्मिन् रणाजिरे ॥ १२३ ॥
+
+**Translation 1.123.** Just as gains acquired in a dream prove unreal upon awakening, so are the kings who were slain on this battlefield, O king.
+
+*Textual reading (transcript → adopted):* `स्वप्रलब्धा` → `स्वप्न-लब्धाः`.
+
+**1.124 — Devanagari mūla**
+
+न पृथिव्या सकलया न सुवर्णस्य राशिभिः ॥  
+न गवाश्वेन सर्वेण लभ्यास् ते नृप-सत्तमाः ॥ १२४ ॥
+
+**Translation 1.124.** Those excellent rulers cannot be brought back by the whole earth, by heaps of gold, or by all the cattle and horses in the world.
+
+**1.125 — Devanagari mūla**
+
+न तेषां चापि हन्ता त्वं न भीमो नार्जुनस् तथा ॥  
+स्व-कर्म-विधि-युक्तेन नृपाः कालेन ते हृताः ॥ १२५ ॥
+
+**Translation 1.125.** Neither you, nor Bhīma, nor Arjuna truly slew them: those kings were taken by Time in accordance with the law governing the fruits of their own actions.
+
+**1.126 — Devanagari mūla**
+
+हेतु-मात्रं भवतो ऽपि तस्य कालस्य पार्थिव ॥  
+युध्यन्ति भूतैर् भूतानि रूपम् अस्य तथैश्वरम् ॥ १२६ ॥
+
+**Translation 1.126.** You too were only an instrument of that Time, O king. Beings battle other beings: such is the sovereign working of Time.
+
+**1.127 — Devanagari mūla**
+
+यस्य नास्ति प्रियः कश्चिन् न द्वेष्यश् चापि भारत ॥  
+कर्म-साक्षी प्रजानां यस् तेन कालेन ते हताः ॥ १२७ ॥
+
+**Translation 1.127.** Time has neither favorite nor enemy, descendant of Bharata, but witnesses the deeds of all creatures. By that Time they were slain.
+
+**1.128 — Devanagari mūla**
+
+तेषाम् अपि च राजेन्द्र कर्माणि परिचिन्तय ॥  
+विनाश-हेतु-भूतानि यैस् ते मृत्यु-वशं गताः ॥ १२८ ॥
+
+**Translation 1.128.** Consider also their own actions, king, by which they brought about their destruction and came under death's dominion.
+
+**1.129 — Devanagari mūla**
+
+आत्मनस् तु विजानीहि नियम-व्रत-शीलताम् ॥  
+कर्मेद्रशं तथापि त्वं विधिर् नाक्रम-कारितः ॥ १२९ ॥
+
+**Translation 1.129.** Recognize that your own character is marked by discipline and vows. Even so, such actions took place: destiny does not act outside the order of deeds [reading uncertain].
+
+**1.130 — Devanagari mūla**
+
+किं करोति नरः प्राज्ञः प्रेर्यमाणः स्व-कर्मभिः ॥  
+प्रायेण मनुजानां हि बुद्धिः कर्मानुसारिणी ॥ १३० ॥
+
+**Translation 1.130.** What can an intelligent person do when driven by his own past actions? For human understanding generally follows the course of karma.
+
+**1.131 — Devanagari mūla**
+
+सन्निमज्जेज् जगद् इदं गम्भीरे काल-सागरे ॥  
+मृत्यु-रोग-जरा-ग्राहे न कश्चिद् अवबुध्यते ॥ १३१ ॥
+
+**Translation 1.131.** The whole world sinks into the deep ocean of Time, where death, disease, and old age are crocodiles; scarcely anyone perceives it.
+
+**1.132 — Devanagari mūla**
+
+निर्मीय शिल्पिना धात्रा लोका वै गुड-पाक-वत् ॥  
+स्व-कर्मेन्धन-संवीताः पच्यन्ते काल-वह्निना ॥ १३२ ॥
+
+**Translation 1.132.** The Creator, like a craftsman, has fashioned living worlds as though they were a boiling mixture; enveloped in the fuel of their own deeds, they are cooked by the fire of Time.
+
+*Textual reading (transcript → adopted):* `स्वकर्मेघनसंवीताः` → `स्व-कर्मेन्धन-संवीताः`; `पच्यते` → `पच्यन्ते`.
+
+**1.133 — Devanagari mūla**
+
+बीजं पिता क्षेत्र-मयी जनित्री वृष्टिस् तु कर्माणि शुभाशुभानी ॥  
+भूतानि सस्य-प्रतिमानि लोके जातानि जातानि लुनाति कालः ॥ १३३ ॥
+
+**Translation 1.133.** The father is the seed, the mother the field, and good and evil actions the rain. Beings are like crops: Time cuts them down as soon as they spring up.
+
+**1.134 — Devanagari mūla**
+
+तस्मात् काल-कृतं ज्ञात्वा त्वम् इमं पृथिवी-क्षयम् ॥  
+ज्ञाति-बन्धु-वधोद्भूतं त्यज शोकं नरेश्वर ॥ १३४ ॥
+
+**Translation 1.134.** Knowing, then, that the destruction of kings and the deaths of your relatives and friends are wrought by Time, relinquish your sorrow, ruler of men.
+
+**1.135 — Devanagari mūla**
+
+वासुदेव उवाच ॥  
+ऋषिर् एष त्रिकाल-ज्ञो भवतां च हिते रतः ॥  
+यद् आह भगवान् व्यासस् तत् कुरुष्व नृपोत्तम ॥ १३५ ॥
+
+**Translation 1.135.** Vāsudeva said: 'This seer knows all three times and is devoted to your welfare. Do what the blessed Vyāsa has said, foremost of kings.'
+
+**1.136 — Devanagari mūla**
+
+शोक-मोह-भय-ग्रस्ताश् चिरं शोचन्त्य् अबुद्धयः ॥  
+महान्तस् तु महाराज क्षणं शोचन्ति मानवाः ॥ १३६ ॥
+
+**Translation 1.136.** Those without wisdom, seized by grief, delusion, and fear, mourn for a long time; great-souled people grieve for only a moment, great king.
+
+**1.137 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+एवं तदानुनीतो ऽसौ कृष्ण-द्वैपायनादिभिः ॥  
+कृष्णेन सहितैः सर्वैर् उत्तस्थौ भ्रातृभिः सह ॥ १३७ ॥
+
+**Translation 1.137.** Vaiśampāyana said: 'Thus consoled by Kṛṣṇa Dvaipāyana and the others, together with Kṛṣṇa, Yudhiṣṭhira arose along with his brothers.'
+
+**1.138 — Devanagari mūla**
+
+स तैः परिवृतः श्रीमान् ग्रहैर् इव निशाकरः ॥  
+दुःखेन महताविष्टो जगाम अथ पितामहम् ॥ १३८ ॥
+
+**Translation 1.138.** Surrounded by them like the moon by the planets, the illustrious king, still afflicted by great sorrow, went to his grandfather.
+
+*Textual reading (transcript → adopted):* `श्रीमान्प्रहैरिव` → `ग्रहैर् इव`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये युधिष्ठिर-शोकापनोदोपाख्यानं नाम प्रथमो ऽध्यायः ॥ १ ॥
+
+**Translation of colophon.** Thus ends Chapter 1, concerning Śyenajit and the removal of Yudhiṣṭhira’s grief, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 2 — Gautamī, the hunter, the serpent, Death, and Time**
+**गौतम्युपाख्यानम्**
+
+**2.1 — Devanagari mūla**
+
+जनमेजय उवाच ॥  
+गाङ्गेयस्य समीप-स्थो भ्रातृभिः सहितस् तदा ॥  
+एतद् आख्याहि मे ब्रह्मन् किं चकार युधिष्ठिरः ॥ १ ॥
+
+**Translation 2.1.** Janamejaya said: 'Tell me, Brahmin, what Yudhiṣṭhira did next, when he had come with his brothers into the presence of the son of Gaṅgā [Bhīṣma].'
+
+**2.2 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+शिष्टो व्यासेन राजेन्द्र कृष्णेन च महात्मना ॥  
+ज्ञाति-शोक-परीतात्मा भीष्मं पुनर् अभाषत ॥ २ ॥
+
+**Translation 2.2.** Vaiśampāyana said: 'Instructed by Vyāsa and by noble Kṛṣṇa, the king, still oppressed by grief for his relatives, addressed Bhīṣma again.'
+
+*Textual reading (transcript → adopted):* `शिंष्टो` → `शिष्टो1`.
+
+**2.3 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+शमो बहुविधाकारो व्यासेनोक्तः पितामह ॥  
+न च मे ऽस्ति मनः-शान्तिः पापं कृत्वेह दारुणम् ॥ ३ ॥
+
+**Translation 2.3.** Yudhiṣṭhira said: 'Grandfather, Vyāsa has explained peace of mind in many ways; still my mind finds no peace after the dreadful sin I have committed.'
+
+**2.4 — Devanagari mūla**
+
+अहं तवाप्य् अन्त-करो ज्ञाति-क्षय-करस् तथा ॥  
+न शान्तिम् अधिगच्छामि दुष्कृतान्य् अनुचिन्तयन् ॥ ४ ॥
+
+**Translation 2.4.** I have brought about your end as well as the destruction of my kinsmen. Thinking of my misdeeds, I can find no rest.
+
+**2.5 — Devanagari mūla**
+
+रुधिरेणावसिक्ताङ्गं प्रस्रवन्तं यथा बलम् ॥  
+त्वां दृष्ट्वा शर-संतप्तं सीदे वर्षास्व् इवाम्बुजम् ॥ ५ ॥
+
+**Translation 2.5.** Seeing you bathed in blood, your body pierced with arrows and blood flowing from it, I wither like a lotus in the rains [reading uncertain].
+
+*Textual reading (transcript → adopted):* `प्रस्रवंत` → `प्रस्रवन्तं`.
+
+**2.6 — Devanagari mūla**
+
+देवव्रतं महात्मानं सत्य-धर्म-परायणम् ॥  
+हत्वा भवन्तं जित्वैवं लोकान् प्राप्स्यामी कान् अहम् ॥ ६ ॥
+
+**Translation 2.6.** After killing you, the great-souled Devavrata, devoted to truth and righteousness, what worlds can I hope to win through such a victory?
+
+**2.7 — Devanagari mūla**
+
+यथास्मात् सुमहाघोरान् मुच्येयम् किल्बिषाद् अहम् ॥  
+तथानुशाधि मां राजन् मम चेद् इच्छसि प्रियम् ॥ ७ ॥
+
+**Translation 2.7.** If you wish me well, king, instruct me how I may be freed from this most terrible sin.
+
+*Textual reading (transcript → adopted):* `किल्विषा- दहम्` → `किल्बिषाद् अहम्`.
+
+**2.8 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+परतन्त्रं कथं हेतुम् आत्मानं यदि मन्यसे ॥  
+कर्मण्य् अस्मिन् महाराज सूक्ष्मं ह्य् एतद् अतीन्द्रियम् ॥ ८ ॥
+
+**Translation 2.8.** Bhīṣma said: 'Why do you regard yourself as the responsible cause when you are dependent upon other forces, great king? The truth concerning action is subtle and beyond the senses.'
+
+**2.9 — Devanagari mūla**
+
+मनः कर्म-मयं प्राहुः सर्व-प्राणि-भृतां बुधाः ॥  
+तद् तथा चेष्टते तेषां भावि कर्म-फलं यथा ॥ ९ ॥
+
+**Translation 2.9.** The wise say that the minds of all living beings are formed by their deeds; the mind acts according to the fruits of action that are to come.
+
+**2.10 — Devanagari mūla**
+
+यद् अभावि न तद् भावि भावि चेन् न तद् अन्यथा ॥  
+इति चिन्ता-विष-घ्नो ऽयम् अगदः किं न पीयते ॥ १० ॥
+
+**Translation 2.10.** What is not destined to happen will not happen, and what is destined cannot be otherwise. Why not drink this medicine that destroys the poison of anxiety?
+
+*Textual reading (transcript → adopted):* `किन्न प्रीयते` → `किं न पीयते`.
+
+**2.11 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+संवादं मृत्यु-गौतम्योः काल-लुब्धक-पन्नगैः ॥ ११ ॥
+
+**Translation 2.11.** Here they tell an ancient account: the conversation of Gautamī and Death with Time, a hunter, and a serpent.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहतीममितिहासं` → `अत्रैवोदाहरन्तीमम् इतिहासम्`.
+
+**2.12 — Devanagari mūla**
+
+ब्राह्मणी गौतमी नाम स्थविराश्रम-संयुता ॥  
+सर्पेण दष्टं स्वं पुत्रम् अपश्यद् गत-चेतसम् ॥ १२ ॥
+
+**Translation 2.12.** There was an aged Brahmin woman named Gautamī, living in a hermitage. She saw her son lying unconscious after being bitten by a snake.
+
+*Textual reading (transcript → adopted):* `दृष्टं` → `दष्टं`.
+
+**2.13 — Devanagari mūla**
+
+अथ तं स्नायु-पाशेन बद्ध्वा सर्पम् अकर्षत ॥  
+लुब्धको ऽर्जुनको नाम गौतम्याः समुपानयत् ॥ १३ ॥
+
+**Translation 2.13.** A hunter named Arjunaka caught that snake, bound it with a cord, and brought it before Gautamī.
+
+*Textual reading (transcript → adopted):* `बद्धा` → `बद्ध्वा`; `लुब्धक गौतमो` → `लुब्धको ऽर्जुनको`.
+
+**2.14 — Devanagari mūla**
+
+ताम् अब्रवीद् अयम् साध्वि पुत्र-हा पन्नगाधमः ॥  
+ब्रूहि शीघ्रं महाभागे वध्यतां यदि मन्यसे ॥ १४ ॥
+
+**Translation 2.14.** He said to her: 'Virtuous lady, this vile snake has killed your son. Tell me quickly whether you think it should be killed.'
+
+**2.15 — Devanagari mūla**
+
+गौतम्य् उवाच ॥  
+नास्मिन् हते लुब्धक पुत्रको मे प्राप्स्यत्य् अयम् जीवितं वै कथञ्चित् ॥  
+गुणं स्वल्पं नास्य वधाद् समीक्षे तस्मात् सर्पं लुब्धक मुञ्च दीनम् ॥ १५ ॥
+
+**Translation 2.15.** Gautamī said: 'Hunter, killing this snake will not bring my little son back to life in any way. I see very little good in its death. Therefore release the wretched snake.'
+
+**2.16 — Devanagari mūla**
+
+व्याधिर् अग्निर् विषं शस्त्रं क्षुत् सर्पाः पशवो जलम् ॥  
+निर्याणं यस्य निर्दिष्टं तेन गच्छन्ति जन्तवः ॥ १६ ॥
+
+**Translation 2.16.** Disease, fire, poison, weapons, hunger, snakes, beasts, and water become the means by which creatures meet a death that has been appointed for them.
+
+*Textual reading (transcript → adopted):* `व्याधिरनिर्विषं` → `व्याधिर् अग्निर् विषं`; `गच्छति जंतवः` → `गच्छन्ति जन्तवः`.
+
+**2.17 — Devanagari mūla**
+
+न पापे अतिपापं स्यात् साधुर् एव सदा भवेत् ॥  
+आत्मनैव हतः पापो यः पापं कर्तुम् इच्छति ॥ १७ ॥
+
+**Translation 2.17.** One should not add wrongdoing to wrongdoing; one should always remain good. The sinner who desires to commit evil destroys himself by his own actions.
+
+**2.18 — Devanagari mūla**
+
+दग्धं हिंस्रो ऽनुदहति हृतम् एवानुहन्यते ॥  
+मृतं मारयते चैव न पापे पापम् आचरेत् ॥ १८ ॥
+
+**Translation 2.18.** The cruel person burns what is already burned, strikes what has already been taken, and kills what is already dead; one should not do further evil in response to evil [the reading is difficult].
+
+*Textual reading (transcript → adopted):* `हृतमेवानुर्हति` → `हृतम् एवानुहन्यते`; `न पायें` → `न पापे`.
+
+**2.19 — Devanagari mūla**
+
+महामोह-हतान् पूर्वं यो जन्तून् हन्ति निर्दयः ॥  
+स प्रेत्य नरकं याति नृशंसो मृत-मारकः ॥ १९ ॥
+
+**Translation 2.19.** A merciless man who slays creatures already overcome by the great delusion of mortality goes to hell after death, cruelly killing those already subject to death.
+
+*Textual reading (transcript → adopted):* `जंतूहति` → `जन्तून् हन्ति`.
+
+**2.20 — Devanagari mūla**
+
+लुब्धक उवाच ॥  
+न पापानां वधे पापं विद्यते किल भामिनि ॥  
+तस्माद् एनं वधिष्यामि नृशंसं शिशु-घातिनम् ॥ २० ॥
+
+**Translation 2.20.** The hunter said: 'Beautiful lady, surely there is no sin in killing the wicked. I shall therefore kill this cruel killer of a child.'
+
+**2.21 — Devanagari mūla**
+
+गौतम्य् उवाच ॥  
+सुलभाः पुरुषा लोके साधवः साधु-कारिषु ॥  
+असाधुषु पुनः साधुर् दुर्लभः पुरुषो भुवि ॥ २१ ॥
+
+**Translation 2.21.** Gautamī said: 'It is easy to find good people who act well toward those who treat them well; rare in this world is one who acts kindly toward the unkind.'
+
+**2.22 — Devanagari mūla**
+
+ये साधवः सुजन्मानस् तैर् इयम् धारिता च भूः ॥  
+अपकारिषु भूतेषु ये भवन्त्य् उपकारिणः ॥ २२ ॥
+
+**Translation 2.22.** Those noble and well-born good people who do good even to beings that have injured them are the ones by whom this earth is upheld.
+
+*Textual reading (transcript → adopted):* `भवत्युपका- रीणः` → `भवन्त्य् उपकारिणः`.
+
+**2.23 — Devanagari mūla**
+
+दुःखितेभ्यो हि भूतेभ्यो मृत्यु-रोग-जरादिभिः ॥  
+भूयः को दुःखम् अपरं सघृणो दातुम् अर्हति ॥ २३ ॥
+
+**Translation 2.23.** Living beings already suffer through death, sickness, old age, and other afflictions. What compassionate person would add any further suffering to theirs?
+
+**2.24 — Devanagari mūla**
+
+दुःखं ददाति यो ऽन्यस्य भूयो दुःखं स विन्दति ॥  
+तस्मान् न कस्यचिद् दुःखं दातव्यं दुःख-भीरुणा ॥ २४ ॥
+
+**Translation 2.24.** One who causes another pain comes to experience still more pain. Therefore one who fears suffering should cause suffering to no one.
+
+**2.25 — Devanagari mūla**
+
+दत्ते दुःखे च यो दुःखं न प्रयच्छति धैर्यतः ॥  
+स वै पुण्यो नरश्रेष्ठो जीवेच् च शरदां शतम् ॥ २५ ॥
+
+**Translation 2.25.** That person who steadfastly refuses to return suffering for suffering is truly meritorious, best of men, and may live a hundred autumns.
+
+**2.26 — Devanagari mūla**
+
+सुमहत्य् अपि दुःखे तु कृते यन् न भवेद् इह ॥  
+कथं न छिद्यते जन्तुर् यत्र भूयः प्ररोहति ॥ २६ ॥
+
+**Translation 2.26.** Even if one has suffered great injury, what is achieved by causing injury in return? How could a living thing survive if each wound were cut open as it began to heal? [reading difficult].
+
+**2.27 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+असकृत् प्रोच्यमानापि गौतमी भुजगं प्रति ॥  
+लुब्धकेन महाभागा सा पापे नाकरोन् मतिम् ॥ २७ ॥
+
+**Translation 2.27.** Bhīṣma said: 'Although the hunter repeatedly urged her concerning the serpent, the noble Gautamī could not bring herself to contemplate an evil deed.'
+
+**2.28 — Devanagari mūla**
+
+अनादिनिधनो यो ऽसौ जगतः कारणं परम् ॥  
+लोके स कालः पचति वृक्षे फलम् इवाहितम् ॥ २८ ॥
+
+**Translation 2.28.** Time, beginningless and endless, the supreme cause of the world, ripens creatures in this world just as fruit ripens on a tree.
+
+**2.29 — Devanagari mūla**
+
+बीजे योनी तथाहारे व्यवहारे च यः सुधीः ॥  
+तस्य कृच्छ्र-गतस्यापि न पापे रमते मतिः ॥ २९ ॥
+
+**Translation 2.29.** The wise person who remains discerning concerning seed, birth, food, and dealings does not delight in sin even when beset by distress [reading uncertain].
+
+**2.30 — Devanagari mūla**
+
+नोद्यमानेषु पापेषु श्रद्धात्मा न प्रवर्तते ॥  
+वार्यमाणो ऽपि पापेभ्यः पापात्मा पापम् इच्छति ॥ ३० ॥
+
+**Translation 2.30.** A faithful person will not undertake sin even when encouraged; the wicked desire sin even when others try to restrain them.
+
+**2.31 — Devanagari mūla**
+
+विद्वद्भिः शास्यमानो ऽपि पाप-कर्म-रतिर् नरः ॥  
+कृष्यमाण इवाङ्गारो निर्मलत्वं न गच्छति ॥ ३१ ॥
+
+**Translation 2.31.** Though instructed by the learned, a man devoted to evil deeds does not become pure, just as a coal does not become spotless merely by being rubbed.
+
+**2.32 — Devanagari mūla**
+
+जन्मान्तर-सहस्रेषु या बुद्धिर् भविता पुरा ॥  
+ताम् एव भजते जन्तुर् उपदेशो निरर्थकः ॥ ३२ ॥
+
+**Translation 2.32.** A creature follows the disposition it has acquired through thousands of previous births; instruction alone proves fruitless.
+
+**2.33 — Devanagari mūla**
+
+ततः समुच्छ्रसन् नीचः कृच्छ्रात् संस्तभ्य पन्नगः ॥  
+उत्ससर्ज गिरं मन्दां मानुषीं पाश-पीडितः ॥ ३३ ॥
+
+**Translation 2.33.** Then the lowly serpent, barely able to steady itself and gasping under the pressure of the bonds, uttered faint words in a human voice.
+
+**2.34 — Devanagari mūla**
+
+पन्नग उवाच ॥  
+को न्व् अर्जुनक दोषो ऽत्र विधत्ते मम बालिश ॥  
+अस्वतन्त्रं हि मां मृत्यु-विवशं समनुनुदत् ॥ ३४ ॥
+
+**Translation 2.34.** The serpent said: 'Arjunaka, foolish man, how can you assign blame to me? I was not acting independently; Death compelled me irresistibly.'
+
+**2.35 — Devanagari mūla**
+
+तस्यैवं वचनाद् दष्टो न क्रोधान् न च काम्यया ॥  
+तस्मात् तस्यैव यत् पापं पापं यद् यत्र विद्यते ॥ ३५ ॥
+
+**Translation 2.35.** I bit the boy at Death's command, not from anger or desire. Whatever wrong is involved therefore belongs to Death [text uncertain].
+
+*Textual reading (transcript → adopted):* `वचनाद्दष्टो` → `दष्टो`.
+
+**2.36 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तथा ब्रुवति तस्मिंस् तु भुजगे मृत्यु-नोदिते ॥  
+आजगाम ततो मृत्युः पन्नगं चेदम् अब्रवीत् ॥ ३६ ॥
+
+**Translation 2.36.** Bhīṣma said: 'As the serpent thus spoke, declaring that Death had impelled it, Death himself arrived and addressed the serpent.'
+
+**2.37 — Devanagari mūla**
+
+मृत्युरुवाच ॥  
+कालेन नोदितश् चाहं पन्नग त्वाम् अनुनुदम् ॥  
+विनाश-हेतुः कालो ऽस्य शिशोर् नाहं तथा भवान् ॥ ३७ ॥
+
+**Translation 2.37.** Death said: 'Serpent, I was driven by Time when I urged you on. Time is the cause of this child's destruction, not I and not you.'
+
+**2.38 — Devanagari mūla**
+
+जङ्गमा स्थावराश् चैव दिवि वा यदि वा दिवि ॥  
+सर्वे काल-वशं यान्ति कालात्मकम् इदं जगत् ॥ ३८ ॥
+
+**Translation 2.38.** Moving and unmoving beings, whether on earth or in heaven, all come under the dominion of Time. This world is of the nature of Time [one repeated location in the Sanskrit is corrupt].
+
+**2.39 — Devanagari mūla**
+
+अनादिनिधनो यो ऽसौ जगतः कारणं परम् ॥  
+लोके स कालः पचति वृक्षे फलम् इवाहितम् ॥ ३९ ॥
+
+**Translation 2.39.** Time, beginningless and endless, the supreme cause of the world, ripens creatures here as fruit ripens upon a tree.
+
+**2.40 — Devanagari mūla**
+
+दमः शमस् तपो दानं न मित्राणि न बान्धवाः ॥  
+शक्नुवन्ति परित्रातुं नरं कालेन पीडितम् ॥ ४० ॥
+
+**Translation 2.40.** Self-control, tranquility, austerity, gifts, friends, and relatives cannot save a person who is oppressed by Time.
+
+**2.41 — Devanagari mūla**
+
+यत्र काल-कृतात् पाशाच् छक्यते न निवर्तितुम् ॥  
+विवाहो जन्म मरणं यदा यत्र च येन च ॥ ४१ ॥
+
+**Translation 2.41.** One cannot escape the bonds imposed by Time: marriage, birth, and death occur at the times, places, and through the agents determined for them [reading uncertain].
+
+*Textual reading (transcript → adopted):* `विवाहौ` → `विवाहो`.
+
+**2.42 — Devanagari mūla**
+
+यथा जलधरा व्योम्नि भ्राम्यन्ते मातरिश्वना ॥  
+तथैव कर्म-युक्तेन कालेन भ्राम्यते जगत् ॥ ४२ ॥
+
+**Translation 2.42.** Just as wind drives clouds through the sky, so Time, working together with karma, drives the world along.
+
+*Textual reading (transcript → adopted):* `कालेन आम्यते` → `भ्राम्यते`.
+
+**2.43 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अथोपगम्य कालस् तु तस्मिन् धर्मार्थ-सङ्कटे ॥  
+अब्रवीत् पन्नगं मृत्युं तं च अर्जुनक-लुब्धकम् ॥ ४३ ॥
+
+**Translation 2.43.** Bhīṣma said: 'Then Time himself arrived amid that difficulty concerning righteousness and causation, and addressed the serpent, Death, and the hunter Arjunaka.'
+
+**2.44 — Devanagari mūla**
+
+काल उवाच ॥  
+न धाताहं न वा मृत्युर् नैतौ लुब्धक-पन्नगौ ॥  
+हेतवो जन्म-मरणे न वयं हि प्रणोदकाः ॥ ४४ ॥
+
+**Translation 2.44.** Time said: 'Neither the Creator, nor I, nor Death, nor the hunter and serpent cause birth or death. None of us is the ultimate instigator.'
+
+*Textual reading (transcript → adopted):* `नैमौ` → `नैतौ`; `लुब्धकपन्नग` → `लुब्धक-पन्नगौ`.
+
+**2.45 — Devanagari mūla**
+
+यदनेन कृतं कर्म तद् अर्जुनक-नोदनम् ॥  
+विनाश-हेतुः कर्म अस्य सर्वे कर्म-वशा वयम् ॥ ४५ ॥
+
+**Translation 2.45.** The action performed by this child is what impelled Arjunaka's involvement [reading uncertain]; the child's own action is the cause of destruction. We are all under the sway of action.
+
+*Textual reading (transcript → adopted):* `कर्मास्य` → `कर्म अस्य`.
+
+**2.46 — Devanagari mūla**
+
+कर्म-दायादा लोके कर्म-सम्बन्धा बान्धवाः ॥  
+कर्माणि नोदयन्तीह पुरुषं सुख-दुःखयोः ॥ ४६ ॥
+
+**Translation 2.46.** Beings in this world inherit their actions; their actions are their relatives and connections. Actions impel a person toward pleasure and pain.
+
+*Textual reading (transcript → adopted):* `कर्मदायादवाँल्लोके` → `कर्म-दायादा लोके`; `कर्मसंबंध बांधवाः` → `कर्म-सम्बन्धा बान्धवाः`; `नोदयं- तीड़` → `नोदयन्तीह`.
+
+**2.47 — Devanagari mūla**
+
+सुवर्ण रजतं वापि यथा-रूपं निसृज्यते ॥  
+तथा निसृज्यते जन्तुः पूर्व-कर्म-वशानुगः ॥ ४७ ॥
+
+**Translation 2.47.** Just as gold and silver are fashioned into particular forms, a creature takes shape in accordance with the effects of its former actions.
+
+**2.48 — Devanagari mūla**
+
+पञ्चैतानि निसृज्यन्ते गर्भस्थस्यैव देहिनः ॥  
+आयुः कर्म च वित्तं च विद्या निधनम् एव च ॥ ४८ ॥
+
+**Translation 2.48.** Five things are allotted to an embodied being even in the womb: span of life, action, wealth, learning, and death.
+
+**2.49 — Devanagari mūla**
+
+यथा मृत्पिण्डकं कृत्वा कुरुते यद् यद् इच्छति ॥  
+तथा पूर्व-कृतं कर्म कर्तारं प्रतिपद्यते ॥ ४९ ॥
+
+**Translation 2.49.** As one fashions a lump of clay into whatever object one wishes, so action performed earlier comes back to its doer.
+
+**2.50 — Devanagari mūla**
+
+देवत्वम् अथ मानुष्यं पशुत्वं पक्षितां तथा ॥  
+तिर्यक्त्वं स्थावरत्वं च याति जन्तुः स्व-कर्मभिः ॥ ५० ॥
+
+**Translation 2.50.** Through their own deeds creatures attain the states of gods, humans, beasts, birds, other animals, and immobile plants.
+
+**2.51 — Devanagari mūla**
+
+अचिन्त्यमानानि यथा पुष्पाणि च फलानि च ॥  
+स्व-कालं नातिवर्तन्ते तथा कर्म पुरा-कृतम् ॥ ५१ ॥
+
+**Translation 2.51.** Just as flowers and fruits, without being consciously summoned, do not pass beyond their proper season, so too deeds committed in the past do not miss their time.
+
+*Textual reading (transcript → adopted):* `नातिवर्तते` → `नातिवर्तन्ते`.
+
+**2.52 — Devanagari mūla**
+
+येनैव यद् यथा पूर्वं कृतं कर्म शुभाशुभम् ॥  
+स एव तत् तथा भुङ्क्ते नित्यं विहितम् आत्मना ॥ ५२ ॥
+
+**Translation 2.52.** Whatever good or evil action a person performed in the past, that same person invariably experiences its fruit, ordained by himself.
+
+**2.53 — Devanagari mūla**
+
+आत्मना विहितं दुःखम् आत्मना विहितं सुखम् ॥  
+गर्भ-शय्याम् उपादाय भुञ्जते सर्व-दैहिकम् ॥ ५३ ॥
+
+**Translation 2.53.** Happiness is fashioned by oneself and suffering is fashioned by oneself; from the time of lying in the womb, every embodied creature experiences both.
+
+*Textual reading (transcript → adopted):* `भुंजते` → `भुञ्जते`.
+
+**2.54 — Devanagari mūla**
+
+पूर्व-देह-कृतं कर्म न कश्चित् पुरुषो भुवि ॥  
+बलेन प्रज्ञया वापि समर्थः कर्तुम् अन्यथा ॥ ५४ ॥
+
+**Translation 2.54.** No human being can change by force or intelligence the deeds performed in a former body.
+
+**2.55 — Devanagari mūla**
+
+अन्यथा शास्त्र-गर्भिण्या धिया वीरो ऽर्थम् ईहते ॥  
+स्वामिनं प्राक्तनं कर्म विदधाति न चान्यथा ॥ ५५ ॥
+
+**Translation 2.55.** A hero may strive for gain with understanding filled with scripture, but former karma ordains the result for its owner, not otherwise [reading uncertain].
+
+**2.56 — Devanagari mūla**
+
+स्वकृतान्य् उपभुञ्जते दुःखानि च सुखानि च ॥  
+हेतु-भूतो हि यस् तेषां सो ऽहङ्कारेण बध्यते ॥ ५६ ॥
+
+**Translation 2.56.** Creatures experience pleasure and pain produced by their own actions. One who identifies himself as their sole agent becomes bound by egoism.
+
+**2.57 — Devanagari mūla**
+
+यथा धेनु-सहस्रेषु वत्सो विन्दति मातरम् ॥  
+तथा शुभाशुभं कर्म कर्तारम् अनुगच्छति ॥ ५७ ॥
+
+**Translation 2.57.** Just as a calf finds its own mother among a thousand cows, good and evil deeds follow their own doer.
+
+**2.58 — Devanagari mūla**
+
+उपभोगाद् ऋते यस्य नाश एव न विद्यते ॥  
+प्राक्तनं बलवत् कर्म को ऽन्यथा कर्तुम् अर्हति ॥ ५८ ॥
+
+**Translation 2.58.** Strong karma inherited from the past cannot be destroyed except through experiencing its result. Who can make it otherwise?
+
+*Textual reading (transcript → adopted):* `कोऽ- न्यथाकतुमर्हति` → `को ऽन्यथा कर्तुम् अर्हति`.
+
+**2.59 — Devanagari mūla**
+
+सुशीघ्रम् अपि धावन्तं विधानम् अनुगच्छति ॥  
+शेते सह शयानेन पुरा येनेह यत् कृतम् ॥ ५९ ॥
+
+**Translation 2.59.** Destiny follows a man even when he runs very quickly; deeds done in the past lie down beside him when he lies down.
+
+*Textual reading (transcript → adopted):* `होते` → `शेते`.
+
+**2.60 — Devanagari mūla**
+
+उपतिष्ठति तिष्ठन्तं गच्छन्तम् अनुगच्छति ॥  
+करोति कुर्वतः कर्म छायेवानुगतं हि तत् ॥ ६० ॥
+
+**Translation 2.60.** They stand beside him as he stands, follow him as he goes, and accompany him as he acts, just like a shadow.
+
+**2.61 — Devanagari mūla**
+
+यथा छायातपो नित्यं सुसम्बद्धौ परस्परम् ॥  
+तथा कर्म च कर्त्ता च सम्बद्धो नात्र संशयः ॥ ६१ ॥
+
+**Translation 2.61.** As shade and sunshine are always closely connected, so are action and its agent. Of this there is no doubt.
+
+**2.62 — Devanagari mūla**
+
+अहि-रोग-विष-स्तेन-राजानः शकुनादयः ॥  
+पीडयन्ति नरं पश्चात् पीडितं पूर्व-कर्मणा ॥ ६२ ॥
+
+**Translation 2.62.** Snakes, disease, poison, thieves, kings, birds, and the like later afflict one who has already been marked by former karma.
+
+**2.63 — Devanagari mūla**
+
+येन यत्रोपगन्तव्यं सुखं वा दुःखम् एव वा ॥  
+स तत्र बद्धो रज्ज्वैव बलाद् एव विनीयते ॥ ६३ ॥
+
+**Translation 2.63.** Wherever someone is destined to meet pleasure or pain, he is forcibly led there as if tied by a rope.
+
+*Textual reading (transcript → adopted):* `बद्धा` → `बद्धो`.
+
+**2.64 — Devanagari mūla**
+
+दैवं प्रमाणं भूतानां सुख-दुःखोपपादने ॥  
+अन्यथा कर्म तन् नित्यं जाग्रतः स्वपतो ऽपि वा ॥ ६४ ॥
+
+**Translation 2.64.** Destiny determines the arising of pleasure and pain in creatures. Otherwise karma would produce different results even during waking and sleep [reading uncertain].
+
+**2.65 — Devanagari mūla**
+
+अन्यथाभ्युदितं दैवं बध्यम् एव जिघांसति ॥  
+शस्त्राग्निविषदुर्गेभ्यो रक्षितव्यं च रक्षति ॥ ६५ ॥
+
+**Translation 2.65.** Destiny destroys what appears protected, even through weapons, fire, poison, and dangerous places; and it protects what is meant to be protected from them [reading uncertain].
+
+*Textual reading (transcript → adopted):* `झास्त्रानिविषदुर्गेभ्यो` → `शस्त्राग्निविषदुर्गेभ्यो`.
+
+**2.66 — Devanagari mūla**
+
+अरक्षितं तिष्ठति दैव-रक्षितं सुरक्षितं दैव-हतं विनश्यति ॥  
+जीवत्य् अनाथो ऽपि वने विसर्जितः कृत-प्रयत्नो ऽपि गृहे विनश्यति ॥ ६६ ॥
+
+**Translation 2.66.** One unguarded but protected by destiny remains safe; one carefully guarded but struck by destiny perishes. An orphan abandoned in the forest may live, while a person diligently tended at home may die.
+
+*Textual reading (transcript → adopted):* `देवरक्षितं` → `दैव-रक्षितं`.
+
+**2.67 — Devanagari mūla**
+
+यथा पृथिव्यां बीजानि अन्नानि च धनानि च ॥  
+तथैवात्मनि कर्माणि तिष्ठन्ति भरतर्षभ ॥ ६७ ॥
+
+**Translation 2.67.** As seeds, grains, and riches lie in the earth, so deeds abide in the self, best of the Bharatas.
+
+*Textual reading (transcript → adopted):* `वीजानि` → `बीजानि`; `तिष्ठति` → `तिष्ठन्ति`.
+
+**2.68 — Devanagari mūla**
+
+तैल-क्षयाद् यथा दीपो निर्वाणम् अधिगच्छति ॥  
+कर्म-क्षयात् तथा जन्तोः शरीरं नाशम् ऋच्छति ॥ ६८ ॥
+
+**Translation 2.68.** As a lamp goes out when its oil is exhausted, so the body of a creature comes to an end when its karma is exhausted.
+
+*Textual reading (transcript → adopted):* `नाधिगच्छति` → `नाशम् ऋच्छति`.
+
+**2.69 — Devanagari mūla**
+
+कर्म-क्षयात् तथा मृत्युर् विद्वद्भिः समुदाहृतः ॥  
+विविधाः प्राणिनस् तेषां स्मृता रोगाश् च हेतवः ॥ ६९ ॥
+
+**Translation 2.69.** The wise say that death comes when karma is exhausted; diseases and the varied conditions of beings are regarded as its contributing causes [reading uncertain].
+
+*Textual reading (transcript → adopted):* `रोगाश्व` → `रोगाश् च`.
+
+**2.70 — Devanagari mūla**
+
+तस्मान् नाहं न वा मृत्युर् नैतौ लुब्धक-पन्नगौ ॥  
+न चेयं ब्राह्मणी वृद्धा शिशोर् एवात्र कारणम् ॥ ७० ॥
+
+**Translation 2.70.** Therefore neither I, nor Death, nor the hunter, nor the snake, nor even this elderly Brahmin woman is the cause of the child's death.
+
+**2.71 — Devanagari mūla**
+
+दुःखानां च सुखानां च जन्मनो मरणस्य च ॥  
+आत्मैव ह्य् आत्मनो हेतुश् चित्रभानोर् इवारणिः ॥ ७१ ॥
+
+**Translation 2.71.** For pleasure and pain, birth and death, each self is its own cause, as the fire-sticks are the cause of the fire they produce.
+
+**2.72 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवम् उक्त्वा तु कालेन ब्राह्मणी गौतमी ततः ॥  
+स्वकर्म-प्रत्ययाँल् लोकान् मत्व् अर्जुनकम् अब्रवीत् ॥ ७२ ॥
+
+**Translation 2.72.** Bhīṣma said: 'When Time had spoken thus, the Brahmin woman Gautamī, recognizing the worlds as dependent upon one's own deeds, addressed Arjunaka.'
+
+**2.73 — Devanagari mūla**
+
+गौतम्य् उवाच ॥  
+नैव कालो न भुजगो न मृत्युरिह कारणम् ॥  
+स्वकर्मभिर् अयम् बालः कालेन निधनं गतः ॥ ७३ ॥
+
+**Translation 2.73.** Gautamī said: 'Neither Time, nor the snake, nor Death is the cause here. Through his own actions this child met his death when his time came.'
+
+**2.74 — Devanagari mūla**
+
+मया ह्य् एतत् कृतं कर्म येनायं मे मृतः सुतः ॥  
+यातु कालस् तथा मृत्युर् मुञ्चार्जुनक पन्नगम् ॥ ७४ ॥
+
+**Translation 2.74.** It is through an action performed by me also that my son has died. Let Time and Death depart; Arjunaka, release the serpent.
+
+**2.75 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ततो यथागतं जग्मुः काल-मृत्यु-भुजङ्गमाः ॥  
+अभूद् विशोको ऽर्जुनको विशोका चैव गौतमी ॥ ७५ ॥
+
+**Translation 2.75.** Bhīṣma said: 'Then Time, Death, and the serpent went away whence they had come. Arjunaka and Gautamī were both free from grief.'
+
+**2.76 — Devanagari mūla**
+
+एतज् ज्ञात्वा शमं गच्छ मा भूश् चिन्तापरो नृप ॥  
+स्वकर्म-प्रत्ययान् लोकाँस् त्रीन् इमान् विद्धि भारत ॥ ७६ ॥
+
+**Translation 2.76.** Knowing this, attain tranquility and do not remain sunk in anxiety, king. Understand these three worlds, O Bharata, to be dependent upon beings' own actions.
+
+*Textual reading (transcript → adopted):* `भूश्चितापरो` → `भूश् चिन्तापरो`; `स्वकर्मप्रत्यय` → `स्वकर्म-प्रत्ययान्`.
+
+**2.77 — Devanagari mūla**
+
+न तत् कृतं त्वया कर्म न च दुर्योधनादिभिः ॥  
+कालेन तत् कृतं कर्म निहता येन पार्थिवाः ॥ ७७ ॥
+
+**Translation 2.77.** Neither you nor Duryodhana and his followers performed that deed. It was brought about by Time, by which those kings were slain.
+
+**2.78 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+इति तस्य वचः श्रुत्वा धर्म-पुत्रो युधिष्ठिरः ॥  
+ज्ञाति-शोकं परित्यज्य बभूव स्वस्थ-मानसः ॥ ७८ ॥
+
+**Translation 2.78.** Vaiśampāyana said: 'Hearing those words, Yudhiṣṭhira, the son of Dharma, cast away grief over his kinsmen and regained peace of mind.'
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये गौतम्युपाख्याने द्वितीयो ऽध्यायः ॥ २ ॥
+
+**Translation of colophon.** Thus ends Chapter 2, concerning Gautamī, the hunter, the serpent, Death, and Time, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 3 — Mudgala’s generosity and the destiny beyond heaven**
+**मुद्गलोपाख्यानम्**
+
+**3.1 — Devanagari mūla**
+
+वैशम्पायन उवाच — इत्य् उक्तवचने भीष्मे कृष्णे च यदु-नन्दने । स राजा राज-शार्दूलो व्यासं पुनर् अभाषत ॥ १ ॥
+
+**Translation 3.1.** Vaiśampāyana said: 'After Bhīṣma and Kṛṣṇa, delight of the Yadus, had spoken, that tiger among kings addressed Vyāsa again.'
+
+**3.2 — Devanagari mūla**
+
+युधिष्ठिर उवाच — दानस्य तपसो वापि भगवन् किन् नु दुष्करम् । किं वा महा-फलं प्रेत्य तन् मे ब्रूहि पितामह ॥ २ ॥
+
+**Translation 3.2.** Yudhiṣṭhira said: 'Blessed Grandfather, which is more difficult, giving or austerity? And which yields the greater fruit after death? Please tell me.'
+
+**3.3 — Devanagari mūla**
+
+वेदव्यास उवाच — दानान् न दुष्करतरं पृथिव्याम् अस्ति किञ्चन । राजन् प्रत्यक्षम् एवैतद् दृश्यते लोक-साक्षितम् ॥ ३ ॥
+
+**Translation 3.3.** Vedavyāsa said: 'Nothing on earth is more difficult than giving, king. This is plainly visible and witnessed by the world.'
+
+*Textual reading (transcript → adopted):* `राजन्प्रत्यक्षमेवैतदृश्यते` → `प्रत्यक्षम् एवैतद् दृश्यते`.
+
+**3.4 — Devanagari mūla**
+
+परित्यज्य प्रियान् प्राणान् सुहृदो धन-कांक्षया । प्रविशन्ति नरा लोभात् समुद्रम् अटवीं तथा ॥ ४ ॥
+
+**Translation 3.4.** Out of desire for wealth, men risk their dear lives and abandon their friends, entering oceans and forests through greed.
+
+*Textual reading (transcript → adopted):* `धनकांक्षाया` → `धन-कांक्षया`.
+
+**3.5 — Devanagari mūla**
+
+सेवाम् अन्ये प्रपद्यन्ते धनिनां धन-कांक्षया । हिंसा-प्रायान् बहून् क्लेशान् कृषिं चैव तथा परे ॥ ५ ॥
+
+**Translation 3.5.** Others enter the service of the wealthy in hope of money; others undergo many nearly violent hardships, including the toil of farming.
+
+*Textual reading (transcript → adopted):* `केशान्` → `क्लेशान्`.
+
+**3.6 — Devanagari mūla**
+
+तस्य दुःखार्जितस्येह प्राणेभ्यो ऽपि गरीयसः । अर्थस्य पुरुष-व्याघ्र परित्यागः सुदुष्करः ॥ ६ ॥
+
+**Translation 3.6.** It is extremely difficult, tiger among men, to part with wealth won through suffering and valued even more highly than life.
+
+*Textual reading (transcript → adopted):* `पुरुषव्यात्र` → `पुरुष-व्याघ्र`.
+
+**3.7 — Devanagari mūla**
+
+विशेषतो महा-राज तस्य न्यायार्जितस्य च । श्रद्धया विधिवत् पात्रे दत्तस्यान्तो न विद्यते ॥ ७ ॥
+
+**Translation 3.7.** Especially, great king, when wealth has been rightly earned and given according to rule with faith to a worthy recipient, its merit knows no end.
+
+**3.8 — Devanagari mūla**
+
+श्रद्धा धर्म-सुता देवी पावनी विश्व-धारिणी । सावित्री प्रसवित्री च संसारार्णव-तारिणी ॥ ८ ॥
+
+**Translation 3.8.** Faith is a purifying goddess, daughter of Dharma and sustainer of the world; she is Sāvitrī, the bringer forth of beings, who carries them across the ocean of worldly existence.
+
+**3.9 — Devanagari mūla**
+
+श्रद्धया साध्यते धर्मो महद्भिर् नार्थ-राशिभिः । निष्किञ्चनापि मुनयः श्रद्धावन्तो दिवं गताः ॥ ९ ॥
+
+**Translation 3.9.** Righteousness is achieved through faith, not through immense heaps of riches. Even sages possessing nothing have attained heaven through faith.
+
+*Textual reading (transcript → adopted):* `धर्मों` → `धर्मो`; `निष्क्रिचनापि` → `निष्किञ्चनापि`.
+
+**3.10 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् । द्रोण-व्रीहि-परित्यागाद् यत् फलं प्राप मुद्गलः ॥ १० ॥
+
+**Translation 3.10.** Here they recount an ancient tale concerning the reward Mudgala received by relinquishing a measure of rice.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहतीममितिहासं` → `अत्रैवोदाहरन्तीमम् इतिहासम्`.
+
+**3.11 — Devanagari mūla**
+
+शिलोञ्छ-वृत्तिर् धर्मात्मा कुरुक्षेत्रे ऽवसत् पुरा । महर्षिर् मुद्गलो नाम दान्तो ऽतीव प्रियातिथिः ॥ ११ ॥
+
+**Translation 3.11.** Long ago, in Kurukṣetra lived a righteous great seer called Mudgala, self-controlled, exceedingly hospitable, and subsisting on gleaned grains.
+
+*Textual reading (transcript → adopted):* `मुद्रलो` → `मुद्गलो`.
+
+**3.12 — Devanagari mūla**
+
+स्वाध्याय-श्रुत-सम्पन्नः सत्यवाग् अनुसूयकः । जितेन्द्रियो जित-क्रोधः साक्षा-ब्रह्म इवापरम् ॥ १२ ॥
+
+**Translation 3.12.** He was rich in Vedic study and learning, spoke truth, was free from envy, mastered his senses and anger, and seemed a second Brahmā.
+
+**3.13 — Devanagari mūla**
+
+उञ्छ-वृत्त्या स पक्षेण व्रीहि-द्रोणम् उपार्जयत् । स-पुत्र-दारः पक्षान्ते सो ऽभूच् चातिथि-शेष-भुक् ॥ १३ ॥
+
+**Translation 3.13.** By gleaning he gathered one measure of rice each fortnight; at the fortnight's end he and his wife and sons ate only what remained after feeding their guests.
+
+**3.14 — Devanagari mūla**
+
+तं श्रुत्वाद्भुत-कर्माणं दुर्वासा द्रष्टुम् आगमत् । उन्मत्त-रूपो दिग्वासा व्याहरद् विविधा गिरः ॥ १४ ॥
+
+**Translation 3.14.** Hearing of his astonishing conduct, Durvāsas came to see him, clothed only in the directions, looking like a madman and uttering various words.
+
+**3.15 — Devanagari mūla**
+
+अथोपगम्य स प्राह मुद्गलं शंसित-व्रतम् । अन्नार्थिनम् अनुप्राप्तं विद्धि माम् अतिथिं मुने ॥ १५ ॥
+
+**Translation 3.15.** Approaching the ascetic Mudgala, he said: 'Sage, know me as a guest who has come seeking food.'
+
+*Textual reading (transcript → adopted):* `अन्नार्थि नमनुप्राप्तं` → `अन्नार्थिनम् अनुप्राप्तं`.
+
+**3.16 — Devanagari mūla**
+
+ततस् तं मुद्गलो दृष्ट्वा प्रीतात्मा प्रत्य् अपूजयत् । उवाच चैनं मधुरैर् वचोभिस् तर्पयन्न् इव ॥ १६ ॥
+
+**Translation 3.16.** Mudgala rejoiced to see him, honored him properly, and addressed him with sweet words, as though nourishing him through speech itself.
+
+*Textual reading (transcript → adopted):* `मुगलो` → `मुद्गलो`.
+
+**3.17 — Devanagari mūla**
+
+मुद्गल उवाच — अहो ऽतीव सभाग्यो ऽहं यस्य मे त्वं द्विजोत्तम । मनो-रथ इवाध्यातो वेलायां समुपस्थितः ॥ १७ ॥
+
+**Translation 3.17.** Mudgala said: 'How fortunate I am, excellent Brahmin, that you have arrived at just the right moment, as though answering the desire of my heart!'
+
+**3.18 — Devanagari mūla**
+
+त्वदागमनजेनाद्य हर्षेणाविष्ट-चेतसः । महोत्सव इव ब्रह्मन् दिवसः प्रतिभाति मे ॥ १८ ॥
+
+**Translation 3.18.** Brahmin, through the joy born of your arrival, this day seems to me a great festival.
+
+*Textual reading (transcript → adopted):* `हर्षे- गाविष्टचेतसः` → `हर्षेणाविष्ट-चेतसः`.
+
+**3.19 — Devanagari mūla**
+
+श्रीवेदव्यास उवाच — एवम् उक्त्वा यथान्यायं समभ्यर्च्य स धर्मवित् । शिलोञ्छार्जितम् अन्नं तत् प्रादात् तस्मै मुदान्वितः ॥ १९ ॥
+
+**Translation 3.19.** Śrī Vedavyāsa said: 'Having spoken thus, that knower of righteousness honored his guest in the prescribed fashion and gladly gave him the food he had obtained by gleaning.'
+
+**3.20 — Devanagari mūla**
+
+तद् भुक्त्वा सर्वम् एवासौ तेन श्रद्धोपपादितम् । स्वाङ्गान्य् आलिप्य शेषेण प्रययौ हि यथागतम् ॥ २० ॥
+
+**Translation 3.20.** Durvāsas ate all the food that Mudgala had faithfully offered; smearing the remainder on his limbs, he departed the way he had come.
+
+*Textual reading (transcript → adopted):* `मेवासो` → `एवासौ`.
+
+**3.21 — Devanagari mūla**
+
+तस्यैवं पर्व-काले तु प्राप्ते प्राप्ते महात्मनः । आगम्य बुभुजे सो ऽन्नं सत्कृतः सर्वम् एव तत् ॥ २१ ॥
+
+**Translation 3.21.** Each time the sage's fortnightly meal fell due, Durvāsas arrived, was reverently received, and ate all the food.
+
+**3.22 — Devanagari mūla**
+
+न चैवं विक्रिया तस्य शशाङ्कस्यैव मानसे । न क्रोधो न च कार्पण्यं नावमानो न मत्सरः । तं शुद्ध-भावम् आज्ञाय प्रीतः प्रोवाच स द्विजः ॥ २२ ॥
+
+**Translation 3.22.** Yet Mudgala's moonlike mind underwent no change: no anger, miserliness, resentment, or jealousy arose. Recognizing his pure disposition, the Brahmin spoke with pleasure.
+
+*Textual reading (transcript → adopted):* `कार्पर्ण्य` → `कार्पण्यं`.
+
+**3.23 — Devanagari mūla**
+
+दुर्वासा उवाच — लोके त्वत्-सदृशो दाता न भूतो न भविष्यति । यो ऽधर्म-संज्ञां प्रणुतां नाशयेत् स्वयम् एव च । यो दुर्जयां तां जयति तेन स्वर्गो जितो भवेत् ॥ २३ ॥
+
+**Translation 3.23.** Durvāsas said: 'There has never been, nor will there be, a giver like you in this world. You have conquered that which is hard to conquer and dispelled unrighteousness; through such a victory one wins heaven [one phrase is uncertain].'
+
+**3.24 — Devanagari mūla**
+
+जितस् ते दुर्जयः कामः क्रोध-लोभावुभावपि । पैशुन्यं मत्सरो माया मानः कार्पण्यम् एव च ॥ २४ ॥
+
+**Translation 3.24.** You have overcome difficult-to-conquer desire, anger, and greed, as well as slander, envy, deceit, pride, and miserliness.
+
+*Textual reading (transcript → adopted):* `भत्सरो` → `मत्सरो`.
+
+**3.25 — Devanagari mūla**
+
+जितास् ते कर्मभिर् लोकाः प्राप्नोषि परमां गतिम् । अहो दानं निघुष्टं ते सुमहत् स्वर्ग-वासिभिः ॥ २५ ॥
+
+**Translation 3.25.** By your deeds you have conquered the worlds and will attain the highest state. Your great act of giving has been proclaimed by the dwellers in heaven.
+
+**3.26 — Devanagari mūla**
+
+इन्द्रियाणां जयो धैर्यं तपः सत्यं क्षमार्जवम् । दया दानं दमश् चैव त्वयि सर्वे प्रतिष्ठितम् ॥ २६ ॥
+
+**Translation 3.26.** Control of the senses, fortitude, austerity, truth, patience, straightforwardness, compassion, generosity, and self-restraint all dwell in you.
+
+**3.27 — Devanagari mūla**
+
+लोकाः समस्ता धैर्येण धार्यन्ते स-चराचराः । धर्मो ऽपि धार्यते ब्रह्मन् स्तम्भ-भूतैर् भवादृशैः ॥ २७ ॥
+
+**Translation 3.27.** The whole world, with everything moving and unmoving, is upheld by fortitude; righteousness too is sustained by pillars such as you, Brahmin.
+
+*Textual reading (transcript → adopted):* `धार्य्यते` → `धार्यन्ते`.
+
+**3.28 — Devanagari mūla**
+
+धन्यो ऽस्म्य् अनुगृहीतो ऽस्मि समेत्य भवता सह । सद्भिः समागतो नित्यं सर्व-पाप-हरः स्मृतः ॥ २८ ॥
+
+**Translation 3.28.** I am blessed and favored to have met you. Meeting with good people is always said to destroy every sin.
+
+**3.29 — Devanagari mūla**
+
+इत्य् एवम् वदतस् तस्य तदा दुर्वाससो मुनेः । देव-दूतो विमानेन मुद्गलं समुपस्थितः ॥ २९ ॥
+
+**Translation 3.29.** As the sage Durvāsas was speaking in this way, a divine messenger approached Mudgala in a celestial chariot.
+
+**3.30 — Devanagari mūla**
+
+वेदव्यास उवाच — दिव्य-रत्न-विचित्रेण किङ्किणी-जाल-मालिना । सर्व-काम-समृद्धेन कामगेन सुवर्चसा ॥ ३० ॥
+
+**Translation 3.30.** Vedavyāsa said: 'The chariot was adorned with many kinds of heavenly jewels and garlands of little bells; it was radiant, fulfilled all desires, and could travel wherever one wished.'
+
+**3.31 — Devanagari mūla**
+
+उवाच चैनं विप्रर्षे विमान-वरम् आरुह । स्वकर्मोपार्जितां दिव्यां सिद्धिं प्राप्तो ऽस्य् अनुत्तमाम् ॥ ३१ ॥
+
+**Translation 3.31.** The messenger said: 'Brahmin seer, mount this splendid chariot! You have attained by your own deeds an unsurpassed divine perfection.'
+
+*Textual reading (transcript → adopted):* `विमानवरमा रूह` → `विमान-वरम् आरुह`.
+
+**3.32 — Devanagari mūla**
+
+दिवि देवाः स-देवेन्द्राः पुण्या ब्रह्मर्षयस् तथा । समुत्सुकाश् च तिष्ठन्ति काङ्क्षन्तस् तव दर्शनम् ॥ ३२ ॥
+
+**Translation 3.32.** The gods, led by Indra, and the holy Brahmin seers stand in heaven eager for your arrival and desiring to see you.
+
+**3.33 — Devanagari mūla**
+
+मुद्गल उवाच — सतां साप्त-पदी मैत्री इति प्राहुर् मनीषिणः । अतः पृच्छामि विश्रम्भात् त्वाम् अहं हित-काम्यया ॥ ३३ ॥
+
+**Translation 3.33.** Mudgala said: 'The wise say that seven steps walked together create friendship between good people. Therefore I ask you in confidence, wishing to know what is best for me.'
+
+**3.34 — Devanagari mūla**
+
+के गुणा वसतो स्वर्गे दोषा वा देव-दूतक । एतद् ब्रूहि ततः पश्चात् करिष्ये ह्य् आत्मनः क्षमम् ॥ ३४ ॥
+
+**Translation 3.34.** Heavenly messenger, what are the benefits and drawbacks of dwelling in heaven? Tell me, and afterward I shall do whatever is right for myself.
+
+*Textual reading (transcript → adopted):* `वसतों` → `वसतो`.
+
+**3.35 — Devanagari mūla**
+
+देवदूत उवाच — महर्षे गुरु-बुद्धिस् त्वं यत् स्वर्गे सुखम् उत्तमम् । सम्प्राप्तं बहु मन्तव्यं विमृशस्व बुधो यथा ॥ ३५ ॥
+
+**Translation 3.35.** The messenger said: 'Great seer, your understanding is grave. You have obtained the highest pleasures of heaven; give proper weight to this and deliberate as the wise do.'
+
+**3.36 — Devanagari mūla**
+
+नन्दनादीनि रम्याणि तत्रोद्यानानि मुद्गल । सर्व-काम-फलैर् वृक्षैः शोभितानि समन्ततः ॥ ३६ ॥
+
+**Translation 3.36.** There are delightful gardens there, such as Nandana, Mudgala, adorned in every direction with trees that yield the fruits of every desire.
+
+*Textual reading (transcript → adopted):* `समं- ततः` → `समन्ततः`.
+
+**3.37 — Devanagari mūla**
+
+विमानानि च दिव्यानि सेवितान्य् अप्सरो-गणैः । सर्व-रत्न-विचित्राणि कामगानि स्थिराणि च ॥ ३७ ॥
+
+**Translation 3.37.** Celestial chariots are attended by hosts of celestial nymphs; they are decorated with all kinds of gems, travel at will, and remain secure.
+
+**3.38 — Devanagari mūla**
+
+तरुणादित्य-वर्णानि मुक्ता-जालान्तराणि च । चन्द्रमण्डल-शुभ्राणि हेम-शय्यासनानि च ॥ ३८ ॥
+
+**Translation 3.38.** Some shine like the rising sun and are hung with nets of pearls; others are white like the moon's disk, with golden beds and seats.
+
+*Textual reading (transcript → adopted):* `चंद्रमंडलशुआणि` → `चन्द्रमण्डल-शुभ्राणि`.
+
+**3.39 — Devanagari mūla**
+
+सर्व-काम-समृद्धाश् च सर्व-दुःख-विवर्जिताः । नराः सुकृतिनस् तत्र विचरन्ति यथासुखम् ॥ ३९ ॥
+
+**Translation 3.39.** There the meritorious enjoy every desired thing, are free from every sorrow, and wander wherever they please.
+
+**3.40 — Devanagari mūla**
+
+न तत्र नास्तिका यान्ति न स्तेना नाजितेन्द्रियाः । न नृशंसा न पिशुना न कृतघ्ना न मायिनः ॥ ४० ॥
+
+**Translation 3.40.** Atheists, thieves, people who have not mastered their senses, cruel men, slanderers, ingrates, and deceivers do not go there.
+
+**3.41 — Devanagari mūla**
+
+सत्यास् तपस्विनः शूरा दयावन्तः क्षमापराः । यज्वानो दान-शीलाश् च तत्र गच्छन्ति मुद्गल ॥ ४१ ॥
+
+**Translation 3.41.** Truthful people, ascetics, heroes, the compassionate, the forgiving, performers of sacrifices, and generous people go there, Mudgala.
+
+**3.42 — Devanagari mūla**
+
+न रोगो न जरा मृत्युर् न शोको न हिमातपौ । न तत्र क्षुत्-पिपासे वै विद्येते ग्लानिर् एव च ॥ ४२ ॥
+
+**Translation 3.42.** There is no disease, old age, death, grief, cold or heat, hunger or thirst, nor any fatigue.
+
+**3.43 — Devanagari mūla**
+
+एते चान्ये च बहवो गुणाः स्वर्गस्य मुद्गल । दोषास् तु तत्र ये विप्र शृणु तान् अपि साम्प्रतम् ॥ ४३ ॥
+
+**Translation 3.43.** These and many more are heaven's advantages, Mudgala. Now, Brahmin, listen also to its defects.
+
+**3.44 — Devanagari mūla**
+
+शुभस्य कर्मणः कृत्स्नं फलं तत्रोपभुज्यते । न चान्यैः क्रियते भूयः सो ऽत्र दोषो महान् स्मृतः ॥ ४४ ॥
+
+**Translation 3.44.** There one consumes the entire fruit of good deeds, but cannot perform further deeds of the same kind. This is counted a great defect.
+
+**3.45 — Devanagari mūla**
+
+असन्तोषश् च भवति दृष्ट्वा दीप्तां पर-श्रियम् । सुख-व्याप्त-मनस्कानां सहसा पतनं ततः ॥ ४५ ॥
+
+**Translation 3.45.** One also becomes dissatisfied upon seeing another's shining prosperity, and those whose minds are absorbed in pleasure suddenly fall from heaven when their merit is spent.
+
+**3.46 — Devanagari mūla**
+
+इह यद् क्रियते कर्म फलं तत्रैव भुज्यते । कर्म-भूमिर् इयं ब्रह्मन् फल-भूमिर् असौ स्मृता ॥ ४६ ॥
+
+**Translation 3.46.** The deeds performed here bear their fruits there. This world, Brahmin, is known as the field of action, and heaven as the field of fruition.
+
+*Textual reading (transcript → adopted):* `फलभूमिरसो` → `फल-भूमिर् असौ`.
+
+**3.47 — Devanagari mūla**
+
+मुद्गल उवाच — महान्तः खल्व् इमे दोषास् त्वया स्वर्गस्य कीर्तिताः । निर्दोषः शाश्वतश् चान्यो यो लोकस् त्वं वदस्व मे ॥ ४७ ॥
+
+**Translation 3.47.** Mudgala said: 'You have described great defects in heaven. Tell me of another world that is free from defect and everlasting.'
+
+**3.48 — Devanagari mūla**
+
+देवदूत उवाच — आ ब्रह्म-सदनाद् एव दोषाः सन्ति महामुने । अत एव च नेच्छन्ति स्वर्ग-प्राप्तिं मनीषिणः ॥ ४८ ॥
+
+**Translation 3.48.** The messenger said: 'Great sage, defects exist even up to Brahmā's dwelling. It is for this reason that the wise do not seek entry into heaven.'
+
+**3.49 — Devanagari mūla**
+
+ब्रह्मणः सदनाद् ऊर्ध्वं तद् विष्णोः परमं पदम् । शुभं सनातनं ज्योतिः परब्रह्मेति तद्विदुः ॥ ४९ ॥
+
+**Translation 3.49.** Above the dwelling of Brahmā is the supreme abode of Viṣṇu, which is called the auspicious, eternal Light and the Supreme Brahman.
+
+*Textual reading (transcript → adopted):* `सदनादूर्द्ध` → `सदनाद् ऊर्ध्वं`.
+
+**3.50 — Devanagari mūla**
+
+न तत्र मूढा गच्छन्ति पुरुषा विषयात्मकाः । क्रोध-मोह-मद-द्रोह-दम्भ-लोभैर् अभिद्रुताः ॥ ५० ॥
+
+**Translation 3.50.** Foolish men devoted to sense objects, overwhelmed by anger, delusion, arrogance, malice, hypocrisy, and greed, do not enter there.
+
+*Textual reading (transcript → adopted):* `गच्छति` → `गच्छन्ति`; `क्रोध- मोहमद द्रोहदंभलो भैरभिद्रुताः` → `क्रोध-मोह-मद-द्रोह-दम्भ-लोभैर् अभिद्रुताः`.
+
+**3.51 — Devanagari mūla**
+
+निर्ममा निरहङ्कारा निर्द्वन्द्वाः संयतेन्द्रियाः । ध्यान-योग-रताः शान्तास् तत्र गच्छन्ति साधवः ॥ ५१ ॥
+
+**Translation 3.51.** The virtuous, free from possessiveness, egoism, and conflict, with senses controlled, devoted to meditative yoga and tranquil in mind, go there.
+
+*Textual reading (transcript → adopted):* `निर्द्वद्वाः` → `निर्द्वन्द्वाः`; `गच्छति` → `गच्छन्ति`.
+
+**3.52 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं यन् मां त्वं परिपृच्छसि । विमानम् आरुह क्षिप्रं गच्छावस् त्रिदशालयम् ॥ ५२ ॥
+
+**Translation 3.52.** I have told you everything you asked of me. Mount the chariot quickly; let us go to the abode of the gods.
+
+*Textual reading (transcript → adopted):* `विमान- मारुह` → `विमानम् आरुह`.
+
+**3.53 — Devanagari mūla**
+
+श्रीवेदव्यास उवाच — एतज् ज्ञात्वा स तु मुनिस् तं दूतं प्रत्य् अभाषत । नाहं स्वर्गं गमिष्यामि त्वं गच्छाशु यथासुखम् ॥ ५३ ॥
+
+**Translation 3.53.** Śrī Vedavyāsa said: 'After hearing this, the sage replied to the messenger: “I shall not go to heaven. Go swiftly wherever you please.”'
+
+**3.54 — Devanagari mūla**
+
+देव-राजश् च देवाश् च दिव्या ब्रह्मर्षयस् तथा । वन्द्याः क्षमयितव्याश् च भवता वचनान् मम ॥ ५४ ॥
+
+**Translation 3.54.** Please convey my respectful salutations and request for forgiveness to the king of the gods, the other gods, and the divine Brahmin seers.
+
+**3.55 — Devanagari mūla**
+
+वेदव्यास उवाच — इत्य् एवम् उक्त्वा धर्मात्मा देव-दूतं महामतिः । सुखेषु निःस्पृहः स्वर्गे पुनर् आवृत्ति-निश्चयः ॥ ५५ ॥
+
+**Translation 3.55.** Vedavyāsa said: 'Having spoken thus, that righteous and intelligent man realized that heavenly pleasures entail a return to earthly life, and had no longing for them.'
+
+**3.56 — Devanagari mūla**
+
+ततो विसृज्य तं दूतं मुद्गलः स्वर्ग-निःस्पृहः । सर्वान् कामान् परित्यज्य ध्यान-योग-परो ऽभवत् ॥ ५६ ॥
+
+**Translation 3.56.** Mudgala dismissed the messenger. Without desire for heaven, he relinquished all wishes and devoted himself to the yoga of meditation.
+
+**3.57 — Devanagari mūla**
+
+एकान्त-रतिर् आसीनो निर्ममो निरहङ्कृतिः । सर्व-द्वन्द्व-सहो धीरः सर्व-भूत-हिते रतः ॥ ५७ ॥
+
+**Translation 3.57.** Delighting in solitude, he sat free from possessiveness and egoism, patiently enduring all pairs of opposites, steadfast and devoted to the welfare of every being.
+
+**3.58 — Devanagari mūla**
+
+निगृहीतेन्द्रिय-ग्रामो युयोज मन आत्मनि । युक्त-चित्तस् तदात्मानं युयोज परमेश्वरे ॥ ५८ ॥
+
+**Translation 3.58.** Having restrained all his senses, he fixed his mind upon the self; with his mind gathered in concentration, he united that self with the Supreme Lord.
+
+**3.59 — Devanagari mūla**
+
+एवं स परमास्थाय योगं योग-विदां वरः । प्राप्तवांस् तत्-परं धाम दुष्प्रापं यत् सुरैर् अपि ॥ ५९ ॥
+
+**Translation 3.59.** Thus practicing the highest yoga, that foremost knower of yoga attained the supreme abode, difficult even for the gods to obtain.
+
+**3.60 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र देहि न्यायार्जितं धनम् । दानाज् ज्ञानं च तत् प्राप्य ज्ञानात् सिद्धिं च यास्यसि ॥ ६० ॥
+
+**Translation 3.60.** Therefore you too, great king, should give wealth acquired justly. By giving, attain knowledge, and through knowledge you will attain perfection.
+
+**3.61 — Devanagari mūla**
+
+नारायणं जगद्-योनिं कूटस्थम् अचलात्मकम् । ये निःस्पृहाः प्रपद्यन्ते तम् एव परमं पदम् ॥ ६१ ॥
+
+**Translation 3.61.** Those free from desire who take refuge in Nārāyaṇa, the source of the universe, unchanging and immovable, reach that very supreme abode.
+
+**3.62 — Devanagari mūla**
+
+य इदं शृणुयान् नित्यं पुण्याख्यानम् अनुत्तमम् । विमुक्तः सर्व-पापेभ्यो विष्णु-लोकं स गच्छति ॥ ६२ ॥
+
+**Translation 3.62.** Whoever regularly hears this unsurpassed and meritorious account is released from all sins and goes to Viṣṇu's world.
+
+**3.63 — Devanagari mūla**
+
+हरिं समाधाय हिरण्य-रूपिणं स मुद्गलः स्वर्ग-सुखेषु निःस्पृहः । जगाम सायुज्यम् अहार्य-निश्चयो रथाङ्गिणस् तत्त्व-निविष्ट-मानसः ॥ ६३ ॥
+
+**Translation 3.63.** Fixing his mind upon radiant Hari, Mudgala abandoned longing for heavenly pleasure. Firm in resolve and absorbed in the truth of the discus-bearing Lord, he attained union with him.
+
+*Textual reading (transcript → adopted):* `सायुज्यमहार्यनिश्वयो` → `सायुज्यम् अहार्य-निश्चयो`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये मुद्गलोपाख्यानं नाम तृतीयो ऽध्यायः ॥ ३ ॥
+
+**Translation of colophon.** Thus ends Chapter 3, concerning Mudgala’s generosity and the destiny beyond heaven, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 4 — King Śibi, son of Uśīnara, and the dove**
+**औशीनरोपाख्यानम्**
+
+**4.1 — Devanagari mūla**
+
+वैशम्पायन उवाच — कथयन्तं हितार्थानां प्रभावान् अद्भुतांस् तथा । रोमशं धर्म-तत्त्व-ज्ञं पर्यपृच्छद् युधिष्ठिरः ॥ १ ॥
+
+**Translation 4.1.** Vaiśampāyana said: 'Yudhiṣṭhira asked Romaśa, who knew the truth of righteousness, to describe the astonishing powers of actions performed for the good of others.'
+
+*Textual reading (transcript → adopted):* `पर्य्यपृच्छ्युधिष्ठिरः` → `पर्यपृच्छद् युधिष्ठिरः`.
+
+**4.2 — Devanagari mūla**
+
+युधिष्ठिर उवाच — यो रक्षेत् प्राणिनं राजा भयात् तं शरणागतम् । तस्य पुण्य-फलं यत् स्यात् तन् मे ब्रूहि तपो-धन ॥ २ ॥
+
+**Translation 4.2.** Yudhiṣṭhira said: 'Ascetic, tell me the merit gained by a king who protects a living being that has come to him in fear seeking refuge.'
+
+**4.3 — Devanagari mūla**
+
+रोमश उवाच — एकतः क्रतवः सर्वे समाप्त-वरद-दक्षिणाः । एकतो भय-भीतस्य प्राणिनः प्राण-रक्षणम् ॥ ३ ॥
+
+**Translation 4.3.** Romaśa said: 'Place all sacrifices, completed with excellent gifts, on one side, and the saving of a terrified creature's life on the other.'
+
+*Textual reading (transcript → adopted):* `समाप्तवरद- क्षिणाः` → `समाप्त-वरद-दक्षिणाः`.
+
+**4.4 — Devanagari mūla**
+
+एतद् एव पुरा देवा तुलया समतोलयन् । प्राण-रक्षणम् एवेह गौरवेणातिरिच्यते ॥ ४ ॥
+
+**Translation 4.4.** The gods once weighed these very things on a balance; saving a life proved weightier.
+
+**4.5 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् । इन्द्र-श्येनस्य च संवादं शिवेर् औशीनरस्य च ॥ ५ ॥
+
+**Translation 4.5.** Here they tell an ancient tale of the dialogue between Indra in the form of a hawk and Śibi, the son of Uśīnara.
+
+*Textual reading (transcript → adopted):* `इंद्रस्यानश्च` → `इन्द्र-श्येनस्य च`.
+
+**4.6 — Devanagari mūla**
+
+वर्त्तमाने महा-यज्ञे जिज्ञासार्थं शिविं नृपम् । इन्द्रः श्येनः कपोतो ऽग्निर् भूत्वा तत्रोपजग्मतुः ॥ ६ ॥
+
+**Translation 4.6.** While King Śibi was performing a great sacrifice, Indra became a hawk and Agni a dove, and they approached to test him.
+
+*Textual reading (transcript → adopted):* `जिज्ञासाथै` → `जिज्ञासार्थं`.
+
+**4.7 — Devanagari mūla**
+
+अथ तं नृपतिं प्राप्य कपोतः श्येनतो भयात् । शरणार्थी मही-पालं निलिल्ये भय-विह्वलः ॥ ७ ॥
+
+**Translation 4.7.** Fleeing from the hawk in terror, the dove reached the king and concealed itself with him, seeking refuge.
+
+*Textual reading (transcript → adopted):* `इयेनतो` → `श्येनतो`.
+
+**4.8 — Devanagari mūla**
+
+ततः शनैर् उपागम्य श्येन-रूपी सुरेश्वरः । राजानं सु-महात्मानं प्रोवाचेदम् वचस् तदा ॥ ८ ॥
+
+**Translation 4.8.** Then the lord of the gods, in the form of the hawk, slowly approached and addressed the noble king.
+
+**4.9 — Devanagari mūla**
+
+श्येन उवाच — धर्मात्मानं भुवि प्राहुर् एकं त्वाम् अद्य मही-क्षितम् । त्वं वै शरण-दानेन रक्ष मां पीडितं क्षुधा ॥ ९ ॥
+
+**Translation 4.9.** The hawk said: 'Among rulers of the earth you alone are famed as righteous. By granting refuge, save me too, for I am oppressed by hunger.'
+
+*Textual reading (transcript → adopted):* `त्वाद्यमहीक्षितम्` → `त्वाम् अद्य मही-क्षितम्`.
+
+**4.10 — Devanagari mūla**
+
+धर्म-बुद्ध्या त्वया धर्मः क्रियते सूक्ष्म-बुद्धिना । स त्वं धर्म-विशुद्धेन कथं धर्मं चिकीर्षसि ॥ १० ॥
+
+**Translation 4.10.** You act in the name of righteousness with subtle intelligence; how can you accomplish righteousness by violating what is right?
+
+*Textual reading (transcript → adopted):* `धर्मबुध्या` → `धर्म-बुद्ध्या`.
+
+**4.11 — Devanagari mūla**
+
+भवान् कृतघ्नं दानेन सत्येनानृत-वादिनम् । क्षमया क्रूर-कर्माणम् असाधुं साधुना जयेत् ॥ ११ ॥
+
+**Translation 4.11.** You are said to conquer ingrates through gifts, liars through truth, cruel men through forgiveness, and the wicked through goodness.
+
+**4.12 — Devanagari mūla**
+
+को ऽयं धर्मस् तवेदानीम् अहम् विस्मयम् ईयिवान् । असाधुः पाल्यते राजन् साधुर् वै पाल्यते त्वया ॥ १२ ॥
+
+**Translation 4.12.** I am astonished at what you now call righteousness, O king: you are protecting a wicked creature while a good creature is left without protection [the hawk's characterization].
+
+**4.13 — Devanagari mūla**
+
+नापकारः परेष्व् एवम् उपकार-परो जनः । अपकार-परे ऽपि त्वम् उपकार-परो जनः ॥ १३ ॥
+
+**Translation 4.13.** One who seeks to benefit others does not injure them, and even toward the harmful you show yourself devoted to beneficence.
+
+*Textual reading (transcript → adopted):* `नापकार।` → `नापकारः`.
+
+**4.14 — Devanagari mūla**
+
+अहिते हित-बुद्धिस् त्वं पापेषु स्वम् अपापकृत् । दोषान्वेषण-दक्षो ऽपि गुणान्वेषण-तत्परः ॥ १४ ॥
+
+**Translation 4.14.** You intend good toward enemies and remain innocent among sinners; even though capable of searching out faults, you seek out virtues instead.
+
+**4.15 — Devanagari mūla**
+
+तद् एष विहितो भक्षः पीड्यमानस्य मे क्षुधा । मा हिंसीर् लोभतो धर्मं धर्मम् उत्सृष्टवान् असि ॥ १५ ॥
+
+**Translation 4.15.** This dove was ordained as food for me in my hunger. Do not, from attachment, injure righteousness: you have already abandoned its proper course.
+
+*Textual reading (transcript → adopted):* `हिंसार्लोभतो` → `हिंसीर् लोभतो`.
+
+**4.16 — Devanagari mūla**
+
+राजोवाच — सन्त्रस्त-रूपी त्राणार्थी त्वत्तो भीतो विहङ्गमः । मत्-सकाशम् अनुप्राप्तः पाल्यो ऽयं हि मया खगः ॥ १६ ॥
+
+**Translation 4.16.** The king said: 'This bird, terribly frightened of you, came to me for protection. I must protect it.'
+
+*Textual reading (transcript → adopted):* `ऽगंधुगयं` → `ऽयं हि मया`.
+
+**4.17 — Devanagari mūla**
+
+तद् एवम् आगतस्यास्य कपोतस्य मयार्थिनः । कथम् अस्मद्विधः कुर्यात् त्यागं सद्भिर् विगर्हितम् ॥ १७ ॥
+
+**Translation 4.17.** How could one like me abandon a dove that has come begging for help, an act condemned by good people?
+
+**4.18 — Devanagari mūla**
+
+लोभाद् द्वेषाद् भयाद् वापि यस् त्यजेच् छरणागतम् । ब्रह्म-हत्या-समं तस्य पापम् आहुर् मनीषिणः ॥ १८ ॥
+
+**Translation 4.18.** The wise say that whoever abandons a person who has sought refuge out of greed, hatred, or fear incurs sin equal to killing a Brahmin.
+
+**4.19 — Devanagari mūla**
+
+शास्त्रेषु निष्कृतिर् दृष्टा महा-पातकिनाम् अपि । शरणागत-हन्तुस् तु न दृष्टा निष्कृतिः क्वचित् ॥ १९ ॥
+
+**Translation 4.19.** Scriptures prescribe expiation even for great sinners, but nowhere is expiation found for killing a person who has sought refuge.
+
+**4.20 — Devanagari mūla**
+
+यथात्मनः प्रियाः प्राणाः सर्वेषां प्राणिनां तथा । तस्मान् मृत्यु-भय-त्रस्तास् त्रातव्याः प्राणिनो बुधैः ॥ २० ॥
+
+**Translation 4.20.** All beings cherish life just as we cherish our own. The wise must therefore protect creatures terrified by the prospect of death.
+
+**4.21 — Devanagari mūla**
+
+जन्म-मृत्यु-जरा-दुःखैर् नित्यं संसार-सागरे । जन्तवः परिक्लिश्यन्ते मृत्योस् त्रस्यन्ति ते तथा ॥ २१ ॥
+
+**Translation 4.21.** Creatures are constantly tormented in the ocean of worldly existence by birth, death, old age, and suffering; they are afraid of death.
+
+*Textual reading (transcript → adopted):* `परिक्किइयंते` → `परिक्लिश्यन्ते`; `मृत्योत्रस्यं- तिते` → `मृत्योस् त्रस्यन्ति ते`.
+
+**4.22 — Devanagari mūla**
+
+यन्-निमित्तं भवेद् दोषस् त्रासो वा क्रोध एव वा । आयासो वा यथा दुष्टम् एकान्तम् अपि न त्यजेत् ॥ २२ ॥
+
+**Translation 4.22.** One should not abandon even someone troublesome, even if anger, fear, exertion, or blame might result [reading uncertain].
+
+*Textual reading (transcript → adopted):* `आयासों` → `आयासो`.
+
+**4.23 — Devanagari mūla**
+
+मरिष्यामीति यद् दुःखं पुरुषस्योपजायते । ज्ञेयस् तेनानुमानेन परो ऽपि परिरक्षितुम् ॥ २३ ॥
+
+**Translation 4.23.** By reflecting on the suffering one feels at the thought 'I shall die,' one can infer how another feels and know that he too must be protected.
+
+**4.24 — Devanagari mūla**
+
+यथा च ते जीवितम् आत्मनः प्रियं तथा परेषाम् अपि जीवितं प्रियम् । संरक्षसे जीवितम् आत्मनो यथा तथा परेषाम् अपि रक्ष जीवितम् ॥ २४ ॥
+
+**Translation 4.24.** As your own life is dear to you, the lives of others are dear to them. As you guard your life, so should you guard theirs.
+
+*Textual reading (transcript → adopted):* `परे- पामपि` → `परेषाम् अपि`; `परे- घामपि` → `परेषाम् अपि`.
+
+**4.25 — Devanagari mūla**
+
+तस्मान् नाहम् इमं दीनम् अर्पयिष्ये कपोतकम् । यद् अत्र युक्तम् अन्यं ते वक्तं श्येनाशु तद् वद ॥ २५ ॥
+
+**Translation 4.25.** I shall not hand this helpless dove over to you. Tell me quickly, hawk, what other solution you consider proper.
+
+*Textual reading (transcript → adopted):* `तद्वदु` → `तद् वद`.
+
+**4.26 — Devanagari mūla**
+
+प्रायशः पुरुषा लोके सर्व-भूत-दया-पराः । गच्छन्ति ब्रह्म-सदनम् इति प्राहुर् मनीषिणः ॥ २६ ॥
+
+**Translation 4.26.** The wise say that people chiefly intent on compassion toward all beings reach Brahmā's abode.
+
+*Textual reading (transcript → adopted):* `गच्छति` → `गच्छन्ति`.
+
+**4.27 — Devanagari mūla**
+
+महताम् अपि यज्ञानां कालेन क्षीयते फलम् । भीताभय-प्रदानस्य कलां नार्हति षोडशीम् ॥ २७ ॥
+
+**Translation 4.27.** Even the merit of great sacrifices expires with time; it does not equal one sixteenth of the merit of granting safety to one who is afraid.
+
+**4.28 — Devanagari mūla**
+
+चतुः-सागर-पर्यन्तां यो दद्यात् पृथिवीम् इमाम् । अभयं सर्व-भूतेभ्यस् तयोर् अभय-दो ऽधिकः ॥ २८ ॥
+
+**Translation 4.28.** If a person were to give away the whole earth bounded by four oceans and another were to grant fearlessness to all beings, the giver of fearlessness would be greater.
+
+**4.29 — Devanagari mūla**
+
+अपि त्यजेयम् राज्यम् इदं शरीरं च सुदुस्त्यजम् । नागतं भय-सन्त्रस्तं त्यक्ष्ये दीनं कपोतकम् ॥ २९ ॥
+
+**Translation 4.29.** I might abandon this kingdom, even this body so hard to relinquish, but I shall not abandon the distressed dove that has come in fear.
+
+*Textual reading (transcript → adopted):* `त्यजे` → `त्यजेयम्`.
+
+**4.30 — Devanagari mūla**
+
+यन् मे स्यात् शुभं किञ्चिद् अर्जितं पूर्व-जन्मनि । तेनाद्य वै भयार्तानाम् आर्ति-नाशाय देहिनाम् ॥ ३० ॥
+
+**Translation 4.30.** Whatever good I have acquired in previous births, may it now serve to destroy the distress of living beings overwhelmed by fear.
+
+*Textual reading (transcript → adopted):* `स्याउ` → `स्यात्`.
+
+**4.31 — Devanagari mūla**
+
+न ह्य् अहं कामये राज्यं न स्वर्गं नापुनर्भवम् । प्राणिनां दुःख-तप्तानां कामये दुःख-नाशनम् ॥ ३१ ॥
+
+**Translation 4.31.** I desire neither kingdom, heaven, nor even freedom from rebirth; I desire the ending of the suffering of beings tormented by pain.
+
+**4.32 — Devanagari mūla**
+
+यथा च नानृता वाणी मया वै समुदाहृता । सत्येनानेन भगवान् प्रसीदतु महेश्वरः ॥ ३२ ॥
+
+**Translation 4.32.** As I have never uttered an untruth, may the great Lord be pleased by this truth.
+
+**4.33 — Devanagari mūla**
+
+आहारार्थं समारम्भस् तव चायं विहङ्गमः । यो य इष्टस् तवाहारो ह्य् अन्यं वद ददाम्य् अहम् ॥ ३३ ॥
+
+**Translation 4.33.** Your effort concerning this bird is for food. Tell me what other food you desire; I shall give it.
+
+**4.34 — Devanagari mūla**
+
+श्येन उवाच — एवं हि विहितो ऽस्माकं धात्रा भक्षः कपोतकः । तम् एवोत्सृज्य नाहारैः कार्यम् अन्यैर् नरेश्वर ॥ ३४ ॥
+
+**Translation 4.34.** The hawk said: 'The Creator has ordained doves as our food. Abandoning this particular prey, I have no use for other foods, ruler of men.'
+
+*Textual reading (transcript → adopted):* `हिं` → `हि`; `भक्षं` → `भक्षः`.
+
+**4.35 — Devanagari mūla**
+
+आहारात् सर्व-भूतानि सम्भवन्ति नरेश्वर । आहारेण विवर्धन्ते तेन जीवन्ति जन्तवः ॥ ३५ ॥
+
+**Translation 4.35.** From food all creatures arise; by food they grow, and by food living beings remain alive, O king.
+
+*Textual reading (transcript → adopted):* `विवर्धते` → `विवर्धन्ते`.
+
+**4.36 — Devanagari mūla**
+
+शक्यते दुष्करे ऽप्य् अर्थे चिरं कालेन जीवितुम् । न त्व् आहार-विहीनेन शक्यं वर्त्तयितुं चिरात् ॥ ३६ ॥
+
+**Translation 4.36.** Through long endurance one may accomplish even a difficult task, but without food one cannot continue to live for long.
+
+*Textual reading (transcript → adopted):* `रात्रेण` → `कालेन`.
+
+**4.37 — Devanagari mūla**
+
+भक्ष्याद् विलोपितस्याद्य मम प्राणा विशाम्पते । विसृज्य कार्यं यास्यन्ति पन्थानम् अपुनर्भवम् ॥ ३७ ॥
+
+**Translation 4.37.** If you deprive me of my food today, lord of the earth, my life-breaths will depart along the path from which there is no return.
+
+*Textual reading (transcript → adopted):* `यास्यति` → `यास्यन्ति`.
+
+**4.38 — Devanagari mūla**
+
+मृते च मयि सर्वं मे पुत्र-दारं मरिष्यति । रक्षणेन कपोतस्य बहून् प्राणान् न रक्षसि ॥ ३८ ॥
+
+**Translation 4.38.** When I die, my wife and children will die too. By protecting this dove, you fail to protect many lives.
+
+*Textual reading (transcript → adopted):* `माय` → `मयि`; `सर्व` → `सर्वं`.
+
+**4.39 — Devanagari mūla**
+
+यो धर्मं बाधते धर्मो न स धर्मः परन्तप । अविरोधी तु यो धर्मः स धर्मः सद्भिर् उच्यते ॥ ३९ ॥
+
+**Translation 4.39.** A righteousness that obstructs righteousness is no righteousness, scorcher of foes; the good call right only what does not conflict with right.
+
+*Textual reading (transcript → adopted):* `धर्म` → `धर्मं`; `धर्मों` → `धर्मो`.
+
+**4.40 — Devanagari mūla**
+
+तस्माद् विरोधि-धर्मस्य विचिन्त्य गुरु-लाघवम् । यतो भूयांस् ततो राजन् कुरु धर्म-विनिर्णयम् ॥ ४० ॥
+
+**Translation 4.40.** Therefore weigh the greater and lesser claims where duties conflict and determine the course that produces the greater good, king.
+
+**4.41 — Devanagari mūla**
+
+राजोवाच — नास्ति सत्यात् परो धर्मः कश्चिद् अन्यो हि खेचरः । प्राणिनां भय-भीतानाम् अभयं यः प्रयच्छति ॥ ४१ ॥
+
+**Translation 4.41.** The king said: 'No righteousness is greater than truth, bird, and granting safety to living beings terrified by fear is likewise the highest duty [reading uncertain].'
+
+**4.42 — Devanagari mūla**
+
+वरम् एतस्य सत्त्वस्य प्रदत्ताभय-दक्षिणा । न च वाजि-सहस्रस्य गो-सहस्रम् अलङ्कृतम् ॥ ४२ ॥
+
+**Translation 4.42.** A gift of safety to this creature is preferable to a thousand adorned cows or a thousand horses offered in sacrifice [reading uncertain].
+
+**4.43 — Devanagari mūla**
+
+अभयं सर्व-भूतेभ्यो यो ददाति दयापरः । तस्य देहाद् विमुक्तस्य क्षय एव न विद्यते ॥ ४३ ॥
+
+**Translation 4.43.** A person wholly devoted to compassion who grants fearlessness to all living beings attains a state that knows no destruction after leaving the body.
+
+**4.44 — Devanagari mūla**
+
+हेम-धेनु-धरा-दीनां दातारः सुलभा भुवि । दुर्लभः पुरुषो लोके सर्व-भूत-दया-परः ॥ ४४ ॥
+
+**Translation 4.44.** Donors of gold, cows, and land are easily found, but a person wholly compassionate toward every being is rare in the world.
+
+**4.45 — Devanagari mūla**
+
+श्येनाः कपोतान् खादन्ति ... श्रुतिरेषा सनातनी ॥  
+मा राजन् सारम् अज्ञात्वा कदली-स्तम्भम् आरूढ ॥  
+पीयूष-बुद्धिम् आस्थाय विषम् अश्नासि केवलम् ॥ ४५ ॥
+
+**Translation 4.45.** The hawk said: 'Hawks eat doves: this is the eternal rule. Do not, O king, mistake a banana stem for solid timber, or drink poison believing it to be nectar.' [A line in this verse is defective.]
+
+*Textual reading (transcript → adopted):* `कदलीस्तंभमारुड़` → `कदली-स्तम्भम् आरूढ`.
+
+**4.46 — Devanagari mūla**
+
+राजोवाच ॥  
+नाहं कुशास्त्र-मार्गेण क्वचिद् विहंगम ॥  
+शास्त्रे चैवोपदिष्टो ऽयम् धर्मः सत्त्व-दया-परः ॥ ४६ ॥
+
+**Translation 4.46.** The king said: 'Bird, I do not follow the path of false scripture. The scriptures themselves teach a righteousness dedicated to compassion for living beings.'
+
+**4.47 — Devanagari mūla**
+
+सर्व-सत्त्वेषु यद् दानम् एक-सत्त्वे च या दया । सर्व-सत्त्व-प्रदाना दयैका च विशिष्यते ॥ ४७ ॥
+
+**Translation 4.47.** A gift distributed among all creatures and compassion shown to a single creature are both good; yet a single act of true compassion excels gifts made to all.
+
+**4.48 — Devanagari mūla**
+
+सर्वे वेदा न तत् कुर्युः सर्वे यज्ञाश् च खेचर ॥  
+सर्व-तीर्थाभिषेको यो यः कुर्यात् प्राणिनां दयाम् ॥ ४८ ॥
+
+**Translation 4.48.** Neither all the Vedas, nor all sacrifices, nor bathing in every sacred place can equal the compassion shown by someone toward living beings [reading uncertain].
+
+*Textual reading (transcript → adopted):* `कुर्यान्प्राणिनां` → `कुर्यात् प्राणिनां`.
+
+**4.49 — Devanagari mūla**
+
+वाङ्-मनः-कर्मभिर् ये तु सर्व-भूत-हिते रताः ॥  
+दया-दमित-पाप्मानो ब्रह्म-लोकं व्रजन्ति ते ॥ ४९ ॥
+
+**Translation 4.49.** Those who devote word, thought, and action to the welfare of all beings, and whose sins have been overcome by compassion, go to Brahmā's world.
+
+**4.50 — Devanagari mūla**
+
+गच्छतस् तिष्ठतो वापि जाग्रतः स्वपतो ऽपि वा ॥  
+यन् न भूत-हितार्थाय तत् पशोर् इव जीवितम् ॥ ५० ॥
+
+**Translation 4.50.** Whether walking, standing, waking, or sleeping, a life not devoted to the welfare of beings is like the life of an animal.
+
+**4.51 — Devanagari mūla**
+
+जङ्गमानि च भूतानि स्थावराणि च ये नराः ॥  
+आत्मवत् परिरक्षन्ति ते यान्ति परमां गतिम् ॥ ५१ ॥
+
+**Translation 4.51.** Those who protect both moving and unmoving creatures as themselves attain the highest destination.
+
+*Textual reading (transcript → adopted):* `परिर- क्षति` → `परिरक्षन्ति`.
+
+**4.52 — Devanagari mūla**
+
+प्राणिनां वध्यमानानां यः कश्चित् समुपेक्षते ॥  
+स याति नरकं घोरम् इति प्राहुर् मनीषिणः ॥ ५२ ॥
+
+**Translation 4.52.** The wise say that anyone who watches with indifference while living beings are being killed goes to a terrible hell.
+
+*Textual reading (transcript → adopted):* `कश्वित्समुपेक्षते` → `कश्चित् समुपेक्षते`.
+
+**4.53 — Devanagari mūla**
+
+राज्यं हि सकलं चैतत् प्रयच्छामि तव द्विज । यदि कामयसे ह्य् अन्यं वर्जयित्वा कपोतकम् ॥ ५३ ॥
+
+**Translation 4.53.** Brahmin [the hawk], I shall give you this entire kingdom if you wish, or anything else except this dove.
+
+**4.54 — Devanagari mūla**
+
+श्येन उवाच ॥  
+यदि राजन् कपोते ते सुदृढा भक्तिर् ईदृशी । तत् त्वं कपोत-तुल्यानि स्वमांसानि प्रयच्छ मे ॥ ५४ ॥
+
+**Translation 4.54.** The hawk said: 'If your devotion to this dove is truly so firm, king, give me flesh from your own body equal in weight to it.'
+
+*Textual reading (transcript → adopted):* `इयेन उवाच` → `श्येन उवाच`.
+
+**4.55 — Devanagari mūla**
+
+राजोवाच ॥  
+अनुग्रहम् इमं मन्ये यन् मां श्येनाभिभाषसे । एतद् ते ऽहं प्रयच्छामि स्वमांसं यावद् इच्छसि ॥ ५५ ॥
+
+**Translation 4.55.** The king said: 'I count it a favor that you ask this of me, hawk. I shall give you as much of my own flesh as you desire.'
+
+*Textual reading (transcript → adopted):* `यावदिच्छारी` → `यावद् इच्छसि`.
+
+**4.56 — Devanagari mūla**
+
+यद् अप्रियं तत्-स्वजनः कश्चिद् वदति वा न वा ॥  
+मम तु प्रियम् एवैतत् कस्माद् अभिहितं चिरात् ॥ ५६ ॥
+
+**Translation 4.56.** People sometimes say unpleasant things to their loved ones, or perhaps they do not; but this request is truly pleasing to me. Why did you delay so long in making it?
+
+*Textual reading (transcript → adopted):* `कश्चि- इदति` → `कश्चिद् वदति`.
+
+**4.57 — Devanagari mūla**
+
+अध्रुवेण शरीरेण प्रतिक्षण-विनाशिना ॥  
+ध्रुवं यो नार्जयेद् धर्मं स शोच्यो मूढ-चेतनः ॥ ५७ ॥
+
+**Translation 4.57.** He who fails to acquire lasting righteousness by means of this impermanent body, which perishes at every moment, is a fool worthy of pity.
+
+**4.58 — Devanagari mūla**
+
+यदि प्राण्युपकाराय देहो ऽयं नोपयुज्यते ॥  
+ततः किम् उपचाराः स्युः प्रत्यक्षं क्रियते तथा ॥ ५८ ॥
+
+**Translation 4.58.** If this body is not used to benefit other living beings, what purpose do its maintenance and care serve? Let its use be demonstrated directly [reading uncertain].
+
+**4.59 — Devanagari mūla**
+
+श्येन उवाच ॥  
+नातिरिक्तम् अहम् याचे तव मांसं नरेश्वर । येनास्य रक्षणं मे स्यात् तद् विधत्स्व नरोत्तम ॥ ५९ ॥
+
+**Translation 4.59.** The hawk said: 'Ruler of men, I do not ask for an excessive amount of flesh. Give me only what is needed to spare this bird.'
+
+**4.60 — Devanagari mūla**
+
+रोमश उवाच ॥  
+एवम् उक्तः स्वमांसानि तम् उत्कृत्य च पार्थिवः ॥  
+प्रहृष्टस् तोलयामास कपोतेन सह प्रभुः ॥ ६० ॥
+
+**Translation 4.60.** Romaśa said: 'Thus addressed, the king joyfully cut flesh from his own body and weighed it against the dove.'
+
+**4.61 — Devanagari mūla**
+
+त्यक्त्वात्म-सुख-भोगेच्छाः सर्व-सत्त्व-सुखैषिणः ॥  
+भवति पर-दुःखेषु साधवो नित्य-दुःखिताः ॥ ६१ ॥
+
+**Translation 4.61.** Good people relinquish the desire for their own comforts and seek the happiness of all beings; they are constantly distressed at the suffering of others.
+
+**4.62 — Devanagari mūla**
+
+ध्रियमाणं तु तुलया कपोतेन समं सदा ॥  
+उत्कृत्य पललं तस्मात् कपोतस् त्व् अधिको ऽभवत् ॥  
+ततः प्रक्षीण-मांसो ऽसाव् आरुरोह तुलां स्वयम् ॥ ६२ ॥
+
+**Translation 4.62.** Whenever the king placed his flesh on the balance, the dove still weighed more. When his flesh was almost exhausted, he himself climbed into the scale.
+
+**4.63 — Devanagari mūla**
+
+पर-दुःखातुरा नित्यं सर्व-भूत-हिते रताः ॥  
+नोपेक्षन्ते महात्मानः स्वसुखानि महान्त्य् अपि ॥ ६३ ॥
+
+**Translation 4.63.** Great souls, ever distressed by others' suffering and devoted to the welfare of all, do not turn away even at the cost of their greatest personal comforts.
+
+*Textual reading (transcript → adopted):* `महान्मानः` → `महात्मानः`.
+
+**4.64 — Devanagari mūla**
+
+अथ तस्मिन् समारूढे तुलाम् औशीनरे नृपे ॥  
+देव-दुन्दुभयो नेदुः पुष्प-वृष्टिः पपात ह ॥ ६४ ॥
+
+**Translation 4.64.** When King Uśīnara's son mounted the balance, heavenly drums sounded and a shower of flowers fell.
+
+**4.65 — Devanagari mūla**
+
+ततस् तस्य तदा मत्वा देव-राजो धृतिं पराम् ॥  
+शक्रः स्वं रूपम् आस्थाय वाक्यम् एतद् अभाषत ॥ ६५ ॥
+
+**Translation 4.65.** Recognizing his extraordinary steadfastness, the king of the gods resumed his own form and spoke.
+
+**4.66 — Devanagari mūla**
+
+इन्द्र उवाच ॥  
+इन्द्रो ऽहम् अस्मि भद्रं ते कपोतो हव्य-वाहनः ॥  
+जिज्ञासमानौ त्वां राजन्न् इमं यज्ञम् उपागतौ ॥ ६६ ॥
+
+**Translation 4.66.** Indra said: 'Blessings upon you! I am Indra and the dove is Agni, carrier of offerings. We came to this sacrifice to test you, king.'
+
+**4.67 — Devanagari mūla**
+
+नैतत् पूर्वे नृपाश् चक्रुर् न करिष्यन्ति चापरे ॥  
+महा-कारुणिकेनेह यत् कृतं दुष्करं त्वया ॥ ६७ ॥
+
+**Translation 4.67.** No kings before you performed, nor will later kings perform, this extraordinarily difficult deed of compassion that you have done.
+
+*Textual reading (transcript → adopted):* `नृपाश्वकुर्न` → `नृपाश् चक्रुर् न`; `करिष्यति` → `करिष्यन्ति`; `दुष्कृतं` → `दुष्करं`.
+
+**4.68 — Devanagari mūla**
+
+परार्थे त्यजतः प्राणान् या प्रीतिर् अभवत् तव ॥  
+प्राण-संशय-लुब्धेषु न सा प्रायो ऽस्ति देहिषु ॥ ६८ ॥
+
+**Translation 4.68.** The joy you experienced in risking your life for others is seldom found among embodied creatures, who cling to life when it is in danger.
+
+**4.69 — Devanagari mūla**
+
+परार्थैकान्त-कल्याणी स्वाश्रयात्यन्त-निष्ठुरा ॥  
+त्वय्य् एव केवलं राजन् करुणा करुणायते ॥ ६९ ॥
+
+**Translation 4.69.** Compassion, exclusively concerned with the welfare of others and completely severe toward its own possessor, has become truly compassion in you alone, king.
+
+*Textual reading (transcript → adopted):* `निदुरा` → `निष्ठुरा`.
+
+**4.70 — Devanagari mūla**
+
+स्व-कर्म-पाशैः सुबद्धं कृत्स्नम् इदं जगत् ॥  
+त्वं जगद्-दुःख-मोक्षार्थं बद्धः करुणया नृप ॥ ७० ॥
+
+**Translation 4.70.** This whole world is tightly bound by the nooses of its own deeds; you, king, are bound by compassion for the release of the world from suffering.
+
+*Textual reading (transcript → adopted):* `सुरर्वद्ध` → `सुबद्धं`; `करुणाया` → `करुणया`.
+
+**4.71 — Devanagari mūla**
+
+यथा सर्वात्मना वापि दुःखेषु प्रहितं मनः ॥  
+तथा चैवात्म-संख्याने वासनापि न शोषिता ॥ ७१ ॥
+
+**Translation 4.71.** Your mind has been entirely directed toward the suffering of others, while even the trace of self-regarding inclination has withered [reading uncertain].
+
+**4.72 — Devanagari mūla**
+
+प्रकृत्या हि विशुद्धेषु न हीनान् अवमन्य च ॥  
+अगत्वा सदृशैः स्पर्द्धां त्वं लोकोत्तरतां गतः ॥ ७२ ॥
+
+**Translation 4.72.** Pure by nature, you do not despise those beneath you or contend with your equals; thus you have risen beyond ordinary people.
+
+*Textual reading (transcript → adopted):* `प्रकृतेर्ष्या` → `प्रकृत्या हि`; `स्पर्द्धा` → `स्पर्द्धां`.
+
+**4.73 — Devanagari mūla**
+
+परोपकार-जन्मानो विधात्रा विहितास् त्रयः ॥  
+सजला जलदास् त्वं च सफलाश् च महा-द्रुमाः ॥ ७३ ॥
+
+**Translation 4.73.** The Creator made three kinds of beings to help others: rain-filled clouds, you, and great trees laden with fruit.
+
+**4.74 — Devanagari mūla**
+
+आत्म-प्राणैः पर-प्राणान् यो नरः परिरक्षति ॥  
+स याति तत् परं स्थानं यतो नावर्तते पुनः ॥ ७४ ॥
+
+**Translation 4.74.** Whoever saves the lives of others with his own life reaches the supreme state from which there is no return.
+
+**4.75 — Devanagari mūla**
+
+प्राणैर् अपि त्वया राजन् रक्षितः कृपणो जनः ॥  
+स्व-मांसान्य् अपि दत्तानि द्रव्येष्व् अन्येषु का कथा ॥ ७५ ॥
+
+**Translation 4.75.** You have protected a helpless being even at the cost of your life and given flesh from your body; what need is there to speak of lesser possessions?
+
+*Textual reading (transcript → adopted):* `राजत्रक्षितः` → `राजन् रक्षितः`.
+
+**4.76 — Devanagari mūla**
+
+पशवो ऽपि हि जीवन्ति केवलात्मोदरं-भराः ॥  
+स पुनर् जीवति श्लाघ्यो यः परार्थे हि जीवति ॥ ७६ ॥
+
+**Translation 4.76.** Even animals live merely to fill their own bellies. Truly worthy of praise is one who lives for others.
+
+**4.77 — Devanagari mūla**
+
+किमत्र चित्रं यत् सन्तः परानुग्रह-तत्पराः ॥  
+न हि स्व-देह-शीताय जायन्ते चन्दन-द्रुमाः ॥ ७७ ॥
+
+**Translation 4.77.** What wonder is it that good people devote themselves to benefiting others? Sandalwood trees do not grow merely to cool their own trunks.
+
+**4.78 — Devanagari mūla**
+
+परोपकार-व्यापार-परो यः पुरुषः सदा ॥  
+स पदं तद् अवाप्नोति पराद् अपि हि यत् परम् ॥ ७८ ॥
+
+**Translation 4.78.** He who is constantly devoted to helping others attains a station higher even than what is called the highest.
+
+*Textual reading (transcript → adopted):* `अवाप्रोति` → `अवाप्नोति`.
+
+**4.79 — Devanagari mūla**
+
+परोपकारैक-धियः स्व-सुखाय गतस्पृहाः ॥  
+जगद्-हिताय जायन्ते साधवस् त्वादृशा भुवि ॥ ७९ ॥
+
+**Translation 4.79.** The good, like you, born for the welfare of the world and without desire for personal pleasure, arise upon the earth with their minds fixed on helping others.
+
+**4.80 — Devanagari mūla**
+
+यत् ते मांसानि गात्रेभ्यः समुत्कृत्तानि पार्थिव ॥  
+एषा ते शाश्वती कीर्तिर् लोकान् अनुगमिष्यति ॥ ८० ॥
+
+**Translation 4.80.** Because the flesh was cut from your limbs, king, your everlasting fame shall follow you through the worlds.
+
+*Textual reading (transcript → adopted):* `गांत्रेभ्यः` → `गात्रेभ्यः`.
+
+**4.81 — Devanagari mūla**
+
+दिव्य-रूप-धरश् चैव पालयित्वा च मेदिनीम् ॥  
+सर्वान् लोकान् अतिक्रम्य ब्रह्म-लोकं गमिष्यसि ॥ ८१ ॥
+
+**Translation 4.81.** After ruling the earth, you shall bear a divine form, pass beyond all worlds, and reach Brahmā's abode.
+
+**4.82 — Devanagari mūla**
+
+रोमश उवाच ॥  
+एवम् उक्त्वा तम् इन्द्राग्नी जग्मतुस् त्रिदशालयम् ॥  
+राजापि क्रतुम् इष्ट्वा हि मुमुदे देववच् चिरम् ॥ ८२ ॥
+
+**Translation 4.82.** Romaśa said: 'Having spoken thus, Indra and Agni went to the abode of the gods. The king completed his sacrifice and rejoiced for a long time like a god.'
+
+*Textual reading (transcript → adopted):* `तमिंद्रामी` → `इन्द्राग्नी`.
+
+**4.83 — Devanagari mūla**
+
+य इदं शृणुयान् नित्यं शिव-चरितम् उत्तमम् ॥  
+स विधूयेह पापानि प्रयाति त्रिदिवं नरः ॥ ८३ ॥
+
+**Translation 4.83.** Whoever regularly hears this excellent account of Śibi's deeds shakes off sins here and goes to heaven.
+
+*Textual reading (transcript → adopted):* `शिवेश्वरितमुत्तमम्` → `शिव-चरितम् उत्तमम्`.
+
+**4.84 — Devanagari mūla**
+
+विचित्य राजा स्व-शरीरम् अध्रुवं यशश् च सर्वस्य जन-रम्यं दुर्लभम् । शरीर-दानात् परिरक्षणं तथा विधाय लोक-त्रय-भूषणं ययौ ॥ ८४ ॥
+
+**Translation 4.84.** The king recognized the instability of his own body and the rare, universally delightful glory of a good name. By giving his body to save another, he became an ornament of the three worlds.
+
+*Textual reading (transcript → adopted):* `लोकत्रयभू- बणं` → `भूषणं`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये औशीनरोपाख्यानं नाम चतुर्थो ऽध्यायः ॥ ४ ॥
+
+**Translation of colophon.** Thus ends Chapter 4, concerning King Śibi, son of Uśīnara, and the dove, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 5 — The greatness of the Gaṅgā**
+**गङ्गा-माहात्म्योपाख्यानम्**
+
+**5.1 — Devanagari mūla**
+
+वैशंपायन उवाच ॥  
+बृहस्पति-समं बुद्ध्वा शक्र-तुल्य-पराक्रमम् ॥  
+शर-तल्प-गतं भीष्मम् ऋषयो द्रष्टुम् आययुः ॥ १ ॥
+
+**Translation 5.1.** Vaiśampāyana said: 'Knowing that Bhīṣma on his bed of arrows was equal to Bṛhaspati in wisdom and to Indra in valor, the seers came to see him.'
+
+*Textual reading (transcript → adopted):* `बुद्धा` → `बुद्ध्वा`.
+
+**5.2 — Devanagari mūla**
+
+अत्रिर् वशिष्ठश् च भृगुः पुलस्त्यः पुलहः क्रतुः ॥  
+अङ्गिरा गौतमो ऽगस्त्यो मनुः कात्यायनस् तथा ॥ २ ॥
+
+**Translation 5.2.** There came Atri, Vasiṣṭha, Bhṛgu, Pulastya, Pulaha, Kratu, Aṅgiras, Gautama, Agastya, Manu, and Kātyāyana.
+
+**5.3 — Devanagari mūla**
+
+विश्वामित्रः स्थूल-शिराः संवर्तः प्रति-मर्दनः ॥  
+रेभ्यो बृहस्पतिर् व्यासश् च्यवनः कश्यपो ध्रुवः ॥ ३ ॥
+
+**Translation 5.3.** Also Viśvāmitra, Sthūlaśiras, Saṃvarta, Pratimardana, Raibhya, Bṛhaspati, Vyāsa, Cyavana, Kaśyapa, and Dhruva.
+
+**5.4 — Devanagari mūla**
+
+दुर्वासा जमदग्नश् च मार्कण्डेयो ऽथ गालवः ॥  
+उशना च भरद्वाजो यवक्रीतस् त्रितस् तथा ॥ ४ ॥
+
+**Translation 5.4.** There came Durvāsas, Jamadagni, Mārkaṇḍeya, Gālava, Uśanas, Bharadvāja, Yavakrīta, and Trita.
+
+*Textual reading (transcript → adopted):* `उशनाथ` → `उशना च`.
+
+**5.5 — Devanagari mūla**
+
+स्थूलाक्षः प्रकटाक्षश् च कण्वो मेधातिथिस् तथा ॥  
+नारदः पर्वतश् चैव वसुधन्वा तथा द्विजः ॥ ५ ॥
+
+**Translation 5.5.** Also Sthūlākṣa, Prakaṭākṣa, Kaṇva, Medhātithi, Nārada, Parvata, and the Brahmin Vasudhanvan.
+
+**5.6 — Devanagari mūla**
+
+मित्रभूर् यवनो धौम्यः शतानन्दो ऽकृतव्रणः ॥  
+जामदग्न्यस् तथा रामः कचश् चेत्य् एवम्-आदयः ॥ ६ ॥
+
+**Translation 5.6.** Mitrabhū, Yavana, Dhaumya, Śatānanda, Akṛtavraṇa, Rāma son of Jamadagni, Kaca, and others like them came.
+
+*Textual reading (transcript → adopted):* `शतानंदोऽकृतत्रणः` → `शतानन्दो ऽकृतव्रणः`; `जामदश्यस्तथा` → `जामदग्न्यस् तथा`.
+
+**5.7 — Devanagari mūla**
+
+तान् प्रणम्य यथा-न्यायं धर्म-पुत्रः सहानुजः ॥  
+पूजयामास विधिवज् जगत्-पूज्यान् सुतेजसः ॥ ७ ॥
+
+**Translation 5.7.** The son of Dharma and his younger brothers bowed to them properly, honoring these radiant sages revered by the world according to prescribed rites.
+
+**5.8 — Devanagari mūla**
+
+ते पूजिता महात्मानः सुखासीनास् तपोधनाः ॥  
+भीष्माश्रिताः कथाश् चक्रुर् दिव्या धर्माश्रितास् तथा ॥ ८ ॥
+
+**Translation 5.8.** The great ascetics, duly honored and comfortably seated near Bhīṣma, engaged in divine conversations concerning righteousness.
+
+*Textual reading (transcript → adopted):* `कथाश्वकुर्दिव्या` → `कथाश् चक्रुर् दिव्या`.
+
+**5.9 — Devanagari mūla**
+
+कथान्ते तु ततस् तेषाम् ऋषीणां भावितात्मनाम् । प्रणम्य शिरसा भीष्मं पप्रच्छेदं युधिष्ठिरः ॥ ९ ॥
+
+**Translation 5.9.** When their stories ended, Yudhiṣṭhira bowed his head to Bhīṣma and asked him a question.
+
+**5.10 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+के देशाः के जनपदाः का नद्यः के च पर्वताः ॥  
+सेव्या धर्मार्थिभिर् नित्यं तन् मे ब्रूहि पितामह ॥ १० ॥
+
+**Translation 5.10.** Yudhiṣṭhira said: 'Grandfather, what lands, regions, rivers, and mountains should seekers of righteousness constantly visit? Please tell me.'
+
+**5.11 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अत्रैवोदाहरन्त्य् इमम् इतिहासम् पुरातनम् ॥  
+शिलोञ्छ-वृत्तेः संवादं सिद्धस्य च महात्मनः ॥ ११ ॥
+
+**Translation 5.11.** Bhīṣma said: 'An ancient account is told here of a conversation between a householder living by gleaning and a great perfected sage.'
+
+*Textual reading (transcript → adopted):* `शिलो छवृत्तेः` → `शिलोञ्छ-वृत्तेः`.
+
+**5.12 — Devanagari mūla**
+
+कश्चित् सिद्धः परिक्रम्य समस्तां पृथिवीम् इमाम् ॥  
+उञ्छ-वृत्तेर् गृहस्थस्य गृहं प्राप्तो महात्मनः ॥ १२ ॥
+
+**Translation 5.12.** A certain perfected being had wandered over the whole earth and reached the house of that noble householder who lived by gleaning.
+
+*Textual reading (transcript → adopted):* `कश्वित्सिद्धः` → `कश्चित् सिद्धः`; `उंछवृत्तेर्गृहस्थस्य` → `उञ्छ-वृत्तेर् गृहस्थस्य`.
+
+**5.13 — Devanagari mūla**
+
+स तु सम्यक् कृतातिथ्यं सुखासीनं गतज्वरम् ॥  
+पृष्टवान् इमम् एवार्थं यन् मां त्वं परिपृच्छसि ॥ १३ ॥
+
+**Translation 5.13.** The householder gave him due hospitality; when the guest was seated at ease and his fatigue dispelled, he asked precisely the question you have asked me.
+
+*Textual reading (transcript → adopted):* `सम्यकू` → `सम्यक्`; `पृष्टवानिममेवार्थे` → `पृष्टवान् इमम् एवार्थं`.
+
+**5.14 — Devanagari mūla**
+
+शिलोञ्छवृत्तिर् उवाच ॥  
+के देशाः सुमहा-पुण्याः के शैलाः के तथाश्रमाः ॥  
+पुण्याः पुण्योदकाश् चैव ज्ञेया नद्यस् तद् उच्यताम् ॥ १४ ॥
+
+**Translation 5.14.** The gleaner said: 'Tell me which regions, mountains, and hermitages are especially holy, and which rivers are sacred and possess purifying waters.'
+
+*Textual reading (transcript → adopted):* `शिलोंछवृत्तिरुवाच` → `शिलोञ्छवृत्तिर् उवाच`.
+
+**5.15 — Devanagari mūla**
+
+सिद्ध उवाच ॥  
+ते देशास् ते जनपदास् ते शैलास् ते ऽपि चाश्रमाः ॥  
+पुण्यास् त्रिपथगा येषां मध्ये याति सरिद्-वरा ॥ १५ ॥
+
+**Translation 5.15.** The perfected sage said: 'Those regions, lands, mountains, and hermitages are holy through which the excellent river Gaṅgā, flowing in three courses, passes.'
+
+**5.16 — Devanagari mūla**
+
+तपसा ब्रह्मचर्येण यज्ञैस् त्यागेन वा पुनः ॥  
+गतिं यां लभते जन्तुर् गङ्गां संसेव्य तां लभेत् ॥ १६ ॥
+
+**Translation 5.16.** The destination attained by austerity, chastity, sacrifice, or renunciation can also be attained by serving the Gaṅgā.
+
+*Textual reading (transcript → adopted):* `जंतुर्गगां` → `गङ्गां`.
+
+**5.17 — Devanagari mūla**
+
+खातानां शुचिभिस् तोयैः गाङ्गेयैर् नियतात्मनाम् ॥  
+तुष्टिर् भवति या पुंसां न सा ऋतु-शतैर् अपि ॥ १७ ॥
+
+**Translation 5.17.** The contentment obtained by self-controlled people from the pure water of the Gaṅgā surpasses what could be gained by hundreds of seasons [reading uncertain].
+
+*Textual reading (transcript → adopted):* `शुचिभिस्तायै` → `तोयैः`.
+
+**5.18 — Devanagari mūla**
+
+अपहृत्य तमस् तीव्रं यथा भात्य् उदये रविः ॥  
+तथापहृत्य पापानि भाति गङ्गा-जलाप्लुतः ॥ १८ ॥
+
+**Translation 5.18.** Just as the rising sun shines after driving away dense darkness, one who bathes in Gaṅgā water shines after his sins have been removed.
+
+*Textual reading (transcript → adopted):* `तमस्तीनं` → `तीव्रं`.
+
+**5.19 — Devanagari mūla**
+
+अग्निं प्राप्य यथा क्षिप्रं तूल-राशिर् विनश्यति ॥  
+गङ्गावगाहनाच् चैव सर्व-पापं प्रणश्यति ॥ १९ ॥
+
+**Translation 5.19.** As a heap of cotton immediately perishes when cast into fire, so every sin perishes upon immersion in the Gaṅgā.
+
+*Textual reading (transcript → adopted):* `तुलराशिर्विनश्यति` → `तूल-राशिर् विनश्यति`; `गंगावगाड़नाञ्चैव` → `गङ्गावगाहनाच् चैव`.
+
+**5.20 — Devanagari mūla**
+
+यस् तु सूर्याङ्शु-संतप्तं गाङ्गेयं सलिलं पिबेत् ॥  
+स योनि-शत-निर्मुक्तो विष्णोर् लोके वसेच् चिरम् ॥ २० ॥
+
+**Translation 5.20.** One who drinks Gaṅgā water warmed by the sun's rays is freed from hundreds of births and lives for a long time in Viṣṇu's world.
+
+**5.21 — Devanagari mūla**
+
+चान्द्रायण-सहस्रं तु यश् चरेत् काय-शोधनम् ॥  
+पिबेद् यश् चापि गङ्गाम्भः समौ स्याताम् उभौ हि वै ॥ २१ ॥
+
+**Translation 5.21.** Someone who performs a thousand Cāndrāyaṇa vows for bodily purification and someone who drinks the Gaṅgā's water are said to be equal.
+
+*Textual reading (transcript → adopted):* `पिवेद्यश्वापि` → `पिबेद् यश् चापि`.
+
+**5.22 — Devanagari mūla**
+
+तिष्ठेद् युग-सहस्रं तु एक-पादेन यः पुमान् ॥  
+पिबेद् यथेष्टं गङ्गाम्भो यो नरः स विशिष्यते ॥ २२ ॥
+
+**Translation 5.22.** Even if someone stood on one foot for a thousand ages, the man who drinks Gaṅgā water to his satisfaction would excel him.
+
+*Textual reading (transcript → adopted):* `पिवेद्यथेष्ठं` → `पिबेद् यथेष्टं`.
+
+**5.23 — Devanagari mūla**
+
+लम्बेद् अधः-शिरो यस् तु वर्षाणाम् अयुतं नरः ॥  
+मासम् एकं तु गङ्गाम्भः सेवते ताव् उभौ समौ ॥ २३ ॥
+
+**Translation 5.23.** Someone who hangs head-down for ten thousand years and someone who serves the Gaṅgā for one month are considered equal.
+
+**5.24 — Devanagari mūla**
+
+भूतानाम् इह सर्वेषां दुःखाभिहृत-चेतसाम् ॥  
+गतिं समीच्छतां पुंसां नास्ति गङ्गा-समा गतिः ॥ २४ ॥
+
+**Translation 5.24.** For all beings whose minds are overcome by suffering and who seek a higher destination, there is no refuge equal to the Gaṅgā.
+
+*Textual reading (transcript → adopted):* `भूतानिह` → `भूतानाम् इह`.
+
+**5.25 — Devanagari mūla**
+
+महद्भिर् अशुभैर् ग्रस्तान् अनेकैर् इह मानवान् ॥  
+पततो नरके घोरे गङ्गा हरति सेविता ॥ २५ ॥
+
+**Translation 5.25.** When men are burdened with many great sins and falling into dreadful hell, the Gaṅgā, when honored, carries them away from it.
+
+*Textual reading (transcript → adopted):* `महद्भिरशुभैर्ब्रस्ताननेकैरिह` → `ग्रस्तान् अनेकैर् इह`.
+
+**5.26 — Devanagari mūla**
+
+ते पूज्यन्ते हि मुदिता नूनं देवैः सवासवैः ॥  
+ये यान्ति नियतात्मानो गङ्गां देव-निषेविताम् ॥ २६ ॥
+
+**Translation 5.26.** The self-controlled who go to the Gaṅgā, frequented by the gods, are surely honored joyfully by the gods together with Indra.
+
+**5.27 — Devanagari mūla**
+
+यथोपजीविता वेदा देवादीनां पराः स्मृताः ॥  
+तथैव देहिनां गङ्गा सर्व-काम-फल-प्रदा ॥ २७ ॥
+
+**Translation 5.27.** As the Vedas are held to be supreme sources of support for the gods and others, so the Gaṅgā grants every cherished fruit to embodied beings [reading uncertain].
+
+*Textual reading (transcript → adopted):* `तहैव` → `तथैव`.
+
+**5.28 — Devanagari mūla**
+
+जाह्नवी-तीर-संभूतां मृदं मूर्ध्नि विभर्ति यः ॥  
+विभर्ति रूपं सो ऽर्कस्य तमो-नाशाय केवलम् ॥ २८ ॥
+
+**Translation 5.28.** Whoever wears on his head earth taken from the banks of the Jāhnavī bears the likeness of the sun, solely for destroying darkness.
+
+**5.29 — Devanagari mūla**
+
+सप्तापरान् सप्तपूर्वान् पितॄंस् तेभ्यश् च ये परे ॥  
+नरांस् तान् तारयेद् गङ्गा दृष्टा स्पृष्टावगाहिता ॥ २९ ॥
+
+**Translation 5.29.** If the Gaṅgā is seen, touched, or entered, she delivers seven generations of ancestors and seven generations of descendants, and those beyond them.
+
+**5.30 — Devanagari mūla**
+
+दर्शनात् स्पर्शनात् पानात् तथा गङ्गेति कीर्तनात् ॥  
+पुनात्य् अपुण्यान् पुरुषाञ् छतशो ऽथ सहस्रशः ॥ ३० ॥
+
+**Translation 5.30.** By seeing, touching, drinking, or simply uttering 'Gaṅgā,' she purifies hundreds and thousands of people who have committed impure deeds.
+
+*Textual reading (transcript → adopted):* `दर्शनात्स्पर्शनात्पाना-` → `दर्शनात् स्पर्शनात् पानात्`.
+
+**5.31 — Devanagari mūla**
+
+स्व-पितॄंस् तर्पयेद् गङ्गाम् अभिगम्य सुरांस् तथा ॥  
+श्रुताथ कीर्तिता ध्याता दृष्टा पीतावगाहिता ॥ ३१ ॥
+
+**Translation 5.31.** One should go to the Gaṅgā and offer libations there to one's ancestors and the gods; she sanctifies when heard of, praised, contemplated, seen, drunk, or entered [construction uncertain].
+
+*Textual reading (transcript → adopted):* `स्वपितृस्तर्पयेद्गामभिगम्य` → `स्व-पितॄंस् तर्पयेद् गङ्गाम् अभिगम्य`.
+
+**5.32 — Devanagari mūla**
+
+य इच्छेत् सफलं जन्म जीवितं श्रुतम् एव वा ॥  
+स वसेज् जाह्नवी-तीरे तत्-तोयैः स्नानम् आचरेत् ॥  
+गङ्गा तारयते नृणाम् उभौ वंशौ विशेषतः ॥ ३२ ॥
+
+**Translation 5.32.** Whoever desires that his birth, life, and study should bear fruit should live on the Jāhnavī's bank and bathe in her waters. The Gaṅgā especially saves both lines of a person's family.
+
+*Textual reading (transcript → adopted):* `तत्तायैः` → `तत्-तोयैः`.
+
+**5.33 — Devanagari mūla**
+
+जात्यन्धैर् इह तुल्यास् ते तथा पङ्गुभिर् एव वा ॥  
+समर्थ ये न पश्यन्ति गङ्गां पुण्य-जलां शुभाम् ॥ ३३ ॥
+
+**Translation 5.33.** Those who can do so but fail to behold the auspicious, holy waters of the Gaṅgā are like those born blind or unable to walk.
+
+**5.34 — Devanagari mūla**
+
+त्रिकाल-दर्शिभिर् नित्यं सेविताम् ऋषि-सत्तमैः । देवैः सेन्द्रैश् च को गङ्गां नोपसेवेत मानवः ॥ ३४ ॥
+
+**Translation 5.34.** What human would not serve the Gaṅgā, continually frequented by the foremost seers who see all three times and by the gods with Indra?
+
+*Textual reading (transcript → adopted):* `मोपसेवेत` → `नोपसेवेत`.
+
+**5.35 — Devanagari mūla**
+
+वानप्रस्थैश् च यतिभिर् गृहस्थैर् ब्रह्म-वादिभिः ॥  
+विद्वद्भिः सेवितां गङ्गां पुमान् को नाम नाश्रयेत् ॥ ३५ ॥
+
+**Translation 5.35.** What man would not seek the Gaṅgā, revered by forest-dwellers, renunciants, householders, teachers of Brahman, and learned people?
+
+**5.36 — Devanagari mūla**
+
+मनो-वाक्-काय-जैस् तप्तः पापैर् बहुभिर् आवृतः ॥  
+वीक्ष्य गङ्गां भवेत् पूतः पुरुषो नात्र संशयः ॥ ३६ ॥
+
+**Translation 5.36.** Even a man tormented and covered with many sins of mind, speech, and body is purified by beholding the Gaṅgā; of this there is no doubt.
+
+*Textual reading (transcript → adopted):* `मनोवाक्का- यजेर्थस्तः` → `मनो-वाक्-काय-जैस् तप्तः`.
+
+**5.37 — Devanagari mūla**
+
+उत्क्रामद्भिश् च यः प्राणैर् ह्रियते श्रद्धयान्वितः ॥  
+चिन्तयेन् मनसा गङ्गां सो ऽपि गच्छेत् परं गतिम् ॥ ३७ ॥
+
+**Translation 5.37.** Even one whose life-breaths are departing, if filled with faith and remembering the Gaṅgā in his mind, goes to the highest destination.
+
+**5.38 — Devanagari mūla**
+
+यावद् अस्थि मनुष्याणां गङ्गा-तोयेषु तिष्ठति ॥  
+तावद् वर्ष-सहस्राणि स्वर्ग-लोके महीयते ॥ ३८ ॥
+
+**Translation 5.38.** For as many thousands of years as human bones remain in the waters of the Gaṅgā, the person is honored in heaven.
+
+**5.39 — Devanagari mūla**
+
+पूर्वे वयसि कर्माणि कृत्वा पापानि ये नराः ॥  
+पश्चाद् गङ्गां निषेवन्ते ते ऽपि यान्ति परं गतिम् ॥ ३९ ॥
+
+**Translation 5.39.** Even those who committed sins early in life go to the highest destination if they afterwards serve the Gaṅgā.
+
+*Textual reading (transcript → adopted):* `पश्वाद्गां` → `पश्चाद् गङ्गां`; `निषेवते` → `निषेवन्ते`.
+
+**5.40 — Devanagari mūla**
+
+गङ्गा-जलोर्मिभिर् धूतः पुरुषः पावनः स्मृतः ॥  
+न स्पृशन्त्य् अस्य पापानि सद्य एवापमार्जति ॥ ४० ॥
+
+**Translation 5.40.** A person washed by Gaṅgā's waves is declared pure: sins do not cling to him, but are immediately washed away.
+
+*Textual reading (transcript → adopted):* `गंगाजलोमिभिधतः` → `गङ्गा-जलोर्मिभिर् धूतः`; `न स्पृशेत्तंस्य` → `न स्पृशन्त्य् अस्य`.
+
+**5.41 — Devanagari mūla**
+
+गङ्गां च सुमहा-पुण्यां पतन्तीं यां महेश्वरः ॥  
+दधार शिरसा देवीं तां गङ्गां न को संश्रयेत् ॥ ४१ ॥
+
+**Translation 5.41.** Who would not seek refuge in the supremely holy goddess Gaṅgā, whom the great Lord Śiva caught upon his head when she descended?
+
+*Textual reading (transcript → adopted):* `गंग` → `गङ्गां`; `नुः` → `न`.
+
+**5.42 — Devanagari mūla**
+
+त्रिषु लोकेषु पुण्यत्वाद् गङ्गायाः प्रथितं यशः ॥  
+या पुत्रान् सगरस्यैतान् भस्मी-भूतान् नयद् दिवम् ॥ ४२ ॥
+
+**Translation 5.42.** The glory of Gaṅgā's holiness is renowned throughout the three worlds, for she carried the sons of Sagara to heaven when they had been reduced to ashes.
+
+*Textual reading (transcript → adopted):* `पुण्यत्वाद्गायाः` → `गङ्गायाः`.
+
+**5.43 — Devanagari mūla**
+
+अन्धाः क्लीबा जडा व्यङ्गाः पतिता रोगिणो ऽन्त्यजाः ॥  
+गङ्गां संसेव्य पुरुषाः सुरैर् गच्छन्ति तुल्यताम् ॥ ४३ ॥
+
+**Translation 5.43.** The blind, impotent, dull, disabled, fallen, sick, and socially excluded become equal to the gods by serving the Gaṅgā [the verse reflects the categories of its period].
+
+**5.44 — Devanagari mūla**
+
+समाराध्य स्वतपसा गङ्गां देवीं भगीरथः ॥  
+पूर्वजानुग्रहार्थाय आनयद् देवलोकतः ॥  
+देवेभ्यः कष्टतो लब्धां को न स्पर्शयते हि ताम् ॥ ४४ ॥
+
+**Translation 5.44.** Having propitiated the goddess Gaṅgā through austerity, Bhagīratha brought her from heaven to benefit his ancestors. Who would not touch her when she was obtained from the gods with such difficulty?
+
+*Textual reading (transcript → adopted):* `देवलोकततः` → `आनयद् देवलोकतः`.
+
+**5.45 — Devanagari mūla**
+
+आनीयमाना रुद्रेण ग्रस्ता भूत् तेजसा पुरा ॥  
+तस्माद् भगीरथः केशैर् लेभे नियमतः शुचिः ॥ ४५ ॥
+
+**Translation 5.45.** When she was brought down, Rudra first seized her through his power; Bhagīratha, through discipline and purity, obtained her from the locks of his hair [reading uncertain].
+
+**5.46 — Devanagari mūla**
+
+पुनर् जह्नु-सकाशाच् च पुण्यां भागीरथीं किल ॥  
+यानीता तपसा सा हि कथं गङ्गां न सेव्यते ॥ ४६ ॥
+
+**Translation 5.46.** Then, through austerity, the sacred Bhāgīrathī was brought forth from the presence of Jahnu. How could one not serve the Gaṅgā?
+
+*Textual reading (transcript → adopted):* `पुनर्जहुसकाशाच्च` → `पुनर् जह्नु-सकाशाच् च`.
+
+**5.47 — Devanagari mūla**
+
+पापात् पुनाति कामं तु नरं पाप-विनिश्चयम् ॥  
+तां पुण्यां सरितां श्रेष्ठां को न सेवेत कामदाम् ॥ ४७ ॥
+
+**Translation 5.47.** She purifies even a man fixed on sin. Who would not serve that holy, wish-fulfilling river, best among streams?
+
+**5.48 — Devanagari mūla**
+
+आराध्य तां वै तपसोग्र्येण भगीरथः पूर्वजानुग्रहार्थम् ॥  
+गङ्गां देवीम् आनयद् देवलोकात् कस् तां नरो नाश्रयेत् सिद्धिकामः ॥ ४८ ॥
+
+**Translation 5.48.** Having propitiated her by intense austerity for the good of his ancestors, Bhagīratha brought goddess Gaṅgā down from heaven. What man seeking fulfillment would not resort to her?
+
+*Textual reading (transcript → adopted):* `तपसोग्रजेन` → `तपसोग्र्येण`.
+
+**5.49 — Devanagari mūla**
+
+शिवां सिद्धां धर्म-मूलां स्रवन्तीं दक्षां ख्यातां बृहतीं विश्वरूपाम् ॥  
+हिताम् अमृतां सुरसां सुप्रसन्नां विभास्वतीं सर्व-भूत-प्रतिष्ठाम् ॥ ४९ ॥
+
+**Translation 5.49.** She is auspicious, perfected, the source of righteousness, flowing, capable, renowned, vast, universal in form, beneficial, deathless, delightful, gracious, radiant, and the support of all beings.
+
+*Textual reading (transcript → adopted):* `खवंती` → `स्रवन्तीं`.
+
+**5.50 — Devanagari mūla**
+
+गङ्गां गता ये त्रिदिवं गतास् ते ऋषि-स्तुतां विष्णुपदीं पुराणाम् ॥  
+सुपुण्य-तोयाम् अमृतं त्रिमार्गगां सर्वात्मना जाह्नवीं ये प्रपन्नाः ॥ ५० ॥
+
+**Translation 5.50.** Those who resort wholeheartedly to the ancient Jāhnavī, praised by seers, sprung from Viṣṇu's feet, full of sacred, nectar-like water, and flowing through three realms, have reached heaven.
+
+*Textual reading (transcript → adopted):* `ऋषिष्टुतां` → `ऋषि-स्तुतां`; `चिमार्गगां` → `त्रिमार्गगां`.
+
+**5.51 — Devanagari mūla**
+
+तत्-तोय-स्नानतः शुद्ध-गात्राः प्रयान्ति ते वै ब्रह्मणो धाम रम्यम् ॥ ५१ ॥
+
+**Translation 5.51.** With bodies purified by bathing in her waters, they proceed to the delightful abode of Brahman.
+
+*Textual reading (transcript → adopted):* `तत्तोयज्ञानतः` → `तत्-तोय-स्नानतः`.
+
+**5.52 — Devanagari mūla**
+
+हरस्य गात्र-संपर्कात् पवित्रत्वम् उपागताम् ॥  
+को नाम नाश्रयेद् गङ्गाम् अशेष-दुरितापहाम् ॥ ५२ ॥
+
+**Translation 5.52.** Who would not resort to Gaṅgā, made holy by contact with Śiva's body and removing every sin?
+
+*Textual reading (transcript → adopted):* `रहस्यगात्रसंपर्कात्पवित्र- त्वमुपागताम्` → `हरस्य गात्र-संपर्कात् पवित्रत्वम् उपागताम्`; `नाश्रयेद्गामशेषदुरितापहाम्` → `गङ्गाम् अशेष-दुरितापहाम्`.
+
+**5.53 — Devanagari mūla**
+
+गङ्गायां मरणं चैव दृढा भक्तिस् तु केशवे ॥  
+ब्रह्म-विद्या-प्रबोधश् च नाल्पस्य तपसः फलम् ॥ ५३ ॥
+
+**Translation 5.53.** Dying in the Gaṅgā, steadfast devotion to Keśava, and awakening to knowledge of Brahman are not the fruit of a little austerity.
+
+*Textual reading (transcript → adopted):* `ब्रह्मविद्याप्रबोधश्व` → `ब्रह्म-विद्या-प्रबोधश् च`.
+
+**5.54 — Devanagari mūla**
+
+काङ्क्षन्ति पितरः पुंसां पूर्वेषां द्विज-पुङ्गव ॥  
+मद्राजस् तु धर्मात्मा कदा गङ्गां गमिष्यति ॥ ५४ ॥
+
+**Translation 5.54.** The ancestors of men long for the day when their righteous descendant will go to the Gaṅgā [a personal name in the verse is uncertain].
+
+*Textual reading (transcript → adopted):* `कांक्षति` → `काङ्क्षन्ति`; `मई- राजस्तु` → `मद्राजस् तु`.
+
+**5.55 — Devanagari mūla**
+
+गङ्गोदकैर् यदा मर्त्यः स्व-पितॄंस् तर्पयिष्यति ॥  
+तदा तज्-जन्म-साफल्यं स धन्यः पुरुषोत्तमः ॥ ५५ ॥
+
+**Translation 5.55.** When a mortal offers water of the Gaṅgā to his ancestors, his birth has borne fruit; that excellent man is blessed.
+
+*Textual reading (transcript → adopted):* `पुरुषोत्तमम्` → `पुरुषोत्तमः`.
+
+**5.56 — Devanagari mūla**
+
+सुदूरस्थो ऽपि यो ब्रूयात् त्रिसन्ध्यं नियतः शुचिः ॥  
+गङ्गा गङ्गेति गङ्गेति सो ऽपि गच्छेत् परं गतिम् ॥ ५६ ॥
+
+**Translation 5.56.** Even one far away, who is disciplined and pure and says 'Gaṅgā, Gaṅgā, Gaṅgā' at the three daily junctures, attains the highest destination.
+
+**5.57 — Devanagari mūla**
+
+मरणे स्मरणं विष्णोः कथ्यते ऽत्यन्त-दुर्लभम् ॥  
+तद् अल्पेनैव कालेन गङ्गा संसेव्य लभ्यते ॥ ५७ ॥
+
+**Translation 5.57.** Remembering Viṣṇu at death is said to be exceedingly rare; serving the Gaṅgā enables one to attain that remembrance in a short time.
+
+**5.58 — Devanagari mūla**
+
+गुणानाम् एक-देशो ऽयम् गङ्गायाः कथितो मया । समस्तान् इह तान् वक्तुं शक्तो वक्त्र-शतैर् अपि ॥ ५८ ॥
+
+**Translation 5.58.** I have described only a small part of Gaṅgā's virtues; even with a hundred mouths one could not recount them all [the transmitted negative is likely defective].
+
+*Textual reading (transcript → adopted):* `शक्रो वक्रशतैरपि` → `शक्तो वक्त्र-शतैर् अपि`.
+
+**5.59 — Devanagari mūla**
+
+यथार्णव-उत्थ-रत्नानि मेरोश् च कनकोपलाः ॥  
+प्रसंख्यातुं न शक्यन्ते भागीरथ्यास् तथा गुणाः ॥ ५९ ॥
+
+**Translation 5.59.** As one cannot count the jewels born in the ocean or the golden stones of Mount Meru, so one cannot count the virtues of the Bhāgīrathī.
+
+**5.60 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इति परम-मतिर् गुणान् अनेकान् शिलोञ्छ-वृत्तिस् त्रिदशापगानुरूपान् ॥  
+बहुविधम् अभिधाय तत्त्व-रूपान् गगन-तलं द्युतिमान् विवेश सिद्धः ॥ ६० ॥
+
+**Translation 5.60.** Bhīṣma said: 'Having thus described the many true and divine virtues of the heavenly river to the gleaner, the radiant perfected sage rose into the sky.'
+
+**5.61 — Devanagari mūla**
+
+शिलोञ्छ-वृत्तिः शुद्धात्मा एवं सम्बोधितस् तदा ॥  
+गङ्गाम् उपास्य विधिवत् सिद्धिं प्राप सुदुर्लभाम् ॥ ६१ ॥
+
+**Translation 5.61.** The gleaner, pure in heart and thus instructed, worshiped the Gaṅgā according to rule and attained a perfection exceedingly hard to obtain.
+
+*Textual reading (transcript → adopted):* `विधिवत्सिद्धि` → `सिद्धिं`.
+
+**5.62 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र श्रद्धया परयान्वितः ॥  
+गङ्गाम् एव निषेवस्व ततः सिद्धिमवाप्स्यसि ॥ ६२ ॥
+
+**Translation 5.62.** Therefore you too, great king, should serve the Gaṅgā with great faith; thus you will attain fulfillment.
+
+**5.63 — Devanagari mūla**
+
+इतिहासम् इमं पुण्यं गङ्गा-माहात्म्यम् उत्तमम् ॥  
+यः पठेच् छृणुयाद् वापि स गच्छेत् परमां गतिम् ॥ ६३ ॥
+
+**Translation 5.63.** Whoever reads or hears this excellent, holy account of the greatness of Gaṅgā reaches the highest destination.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये गङ्गा-माहात्म्योपाख्यानं नाम पञ्चमो ऽध्यायः ॥ ५ ॥
+
+**Translation of colophon.** Thus ends Chapter 5, concerning The greatness of the Gaṅgā, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 6 — The poor Brahmin’s meal and the golden mongoose**
+**मौद्गल्योपाख्यानम्**
+
+**6.1 — Devanagari mūla**
+
+जनमेजय उवाच ॥  
+पितामहस्य मे यज्ञे धर्मराजस्य धीमतः ॥  
+यद् आश्चर्यम् अभूत् किञ्चित् तन् मे ब्रूहि तपोधन ॥ १ ॥
+
+**Translation 6.1.** Janamejaya said: 'Ascetic, tell me of any wonder that occurred at the great sacrifice of my wise ancestor, King Yudhiṣṭhira.'
+
+**6.2 — Devanagari mūla**
+
+वैशंपायन उवाच ॥  
+शृणु तत्र महा-यज्ञे यद् आश्चर्यम् अभून् महत् । तर्पितेषु द्विजाग्र्येषु दीनान्ध-कृपणेषु च ॥ २ ॥
+
+**Translation 6.2.** Vaiśampāyana said: 'Listen to the great wonder that occurred at that sacrifice, after the foremost Brahmins, the poor, the blind, and the helpless had been fed.'
+
+**6.3 — Devanagari mūla**
+
+घुष्यमाणे महा-नादे दिक्षु सर्वासु मानवैः ॥  
+पतत्सु पुष्प-वर्षेषु धर्मराजस्य मूर्द्धनि ॥ ३ ॥
+
+**Translation 6.3.** A great clamor of praise resounded in every direction and showers of flowers fell upon the head of the righteous king.
+
+**6.4 — Devanagari mūla**
+
+बिलान् निःसृत्य नकुलः काञ्चनार्ध-तनुर् महान् ॥  
+दृष्ट्या वाचम् उवाचेमां मानुषीं सुमहा-स्वनः ॥ ४ ॥
+
+**Translation 6.4.** Then a large mongoose, half of whose body was golden, came out of its hole and loudly addressed the assembly in a human voice.
+
+**6.5 — Devanagari mūla**
+
+नकुल उवाच ॥  
+सक्तु-प्रस्थेन वो नायं यज्ञस् तुल्यो ऽस्ति चानघ ॥  
+उञ्छ-वृत्तेर् द्विजाग्र्यस्य कुरुक्षेत्र-निवासिनः ॥ ५ ॥
+
+**Translation 6.5.** The mongoose said: 'Sinless ones, this sacrifice of yours is not equal to the gift of a measure of barley meal made by a foremost Brahmin living by gleaning in Kurukṣetra.'
+
+*Textual reading (transcript → adopted):* `सक्कुप्रस्थेन` → `सक्तु-प्रस्थेन`; `यज्ञस्तुल्लोऽस्ति` → `यज्ञस् तुल्यो ऽस्ति`; `उञ्छवृतेर्द्विजा- ग्रस्य` → `उञ्छ-वृत्तेर् द्विजाग्र्यस्य`.
+
+**6.6 — Devanagari mūla**
+
+तस्य तद् वचनं श्रुत्वा विस्मितास् ते द्विजोत्तमाः ॥  
+समुत्थाय आदृताः सर्वे तम् अपृच्छन् कुतूहलात् ॥ ६ ॥
+
+**Translation 6.6.** Hearing this, the excellent Brahmins were astonished. They all rose respectfully and questioned the creature with curiosity.
+
+*Textual reading (transcript → adopted):* `समुत्थायाहताः` → `समुत्थाय आदृताः`.
+
+**6.7 — Devanagari mūla**
+
+ब्राह्मणा ऊचुः ॥  
+कस् त्वम् अत्यद्भुताकारः कुतो वागतो भवान् ॥  
+किमर्थं वा महा-यज्ञम् इमं राज्ञो विगर्हसे ॥ ७ ॥
+
+**Translation 6.7.** The Brahmins said: 'Who are you, with such a marvelous appearance? Where have you come from, and why do you criticize the king's great sacrifice?'
+
+*Textual reading (transcript → adopted):* `वेागतो` → `वागतो`.
+
+**6.8 — Devanagari mūla**
+
+नकुल उवाच ॥  
+नैतन् मर्षान् मया प्रोक्तं न द्वेषान् न च मत्सरात् ॥  
+यत् पुरा-वृत्तं तत् सर्वं शृणुत द्विजाः ॥ ८ ॥
+
+**Translation 6.8.** The mongoose said: 'I spoke neither in anger, nor hatred, nor envy. Listen, Brahmins, to everything that happened long ago.'
+
+**6.9 — Devanagari mūla**
+
+नकुल उवाच ॥  
+उञ्छवृत्तिर् द्विजः कश्चित् कुरुक्षेत्रे ऽवसत् पुरा । षष्ठ-कालिको नित्यं सभार्यः ससुत-स्नुषः ॥ ९ ॥
+
+**Translation 6.9.** There once lived in Kurukṣetra a Brahmin who supported himself by gleaning and ate only at the prescribed sixth mealtime, together with his wife, son, and daughter-in-law.
+
+*Textual reading (transcript → adopted):* `षष्ठा-` → `षष्ठ-`.
+
+**6.10 — Devanagari mūla**
+
+तस्याथ वसतस् तत्र दुर्भिक्षम् अभवन् महत् ॥  
+कृच्छ्र-प्राणो ह्यभूत् तत्र सर्व-लोकः क्षुधान्वितः ॥ १० ॥
+
+**Translation 6.10.** A great famine arose in that region, and all the people, stricken with hunger, could barely sustain their lives.
+
+*Textual reading (transcript → adopted):* `ह्यसूत्तत्र` → `ह्यभूत् तत्र`.
+
+**6.11 — Devanagari mūla**
+
+स तदा क्लिश्यमानस् तु स-कुटुम्बो महा-तपाः ॥  
+काले काले तु संप्राप्ते नाशनं किं विहाय सः ॥ ११ ॥
+
+**Translation 6.11.** That great ascetic and his family suffered terribly, unable to find food when their appointed mealtime arrived [reading uncertain].
+
+**6.12 — Devanagari mūla**
+
+कदाचिद् अथ कृच्छ्रेण यव-प्रस्थम् उपार्जयत् ॥  
+कृत्वा सक्तूंश् च विधिवच् चतुर्धा व्यभजत् तदा ॥ १२ ॥
+
+**Translation 6.12.** Once, with great difficulty, he obtained a measure of barley. He prepared it as meal according to rule and divided it into four portions.
+
+*Textual reading (transcript → adopted):* `संकूंश्च` → `सक्तूंश् च`.
+
+**6.13 — Devanagari mūla**
+
+तदा क्षुत्-क्षाम-देहानां तेषां तत्र बुभुक्षताम् ॥  
+तन्-मात्र-गृह-वासानाम् अतिथिः कश्चिद् आययौ ॥ १३ ॥
+
+**Translation 6.13.** While their bodies were emaciated by hunger and all four were eager to eat the small amount in their home, a guest appeared.
+
+*Textual reading (transcript → adopted):* `तन्मात्रगृहसासणामतिथिः` → `तन्-मात्र-गृह-वासानाम् अतिथिः`; `कश्विदाययौ` → `कश्चिद् आययौ`.
+
+**6.14 — Devanagari mūla**
+
+तं पूजयित्वा विधिवत् स विप्रः प्रीत-मानसः । प्रोवाच मधुरं वाक्यं मनः-प्रह्लाद-कारकम् ॥ १४ ॥
+
+**Translation 6.14.** The Brahmin honored him properly and spoke words sweet and gladdening to the heart.
+
+**6.15 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+धन्यो ऽस्म्य् अनुगृहीतो ऽस्मि यन् नश् चिन्तयतां भवान् ॥  
+संप्राप्तो ऽतिथि-वेलायां धर्मात् तस्यैव तोषदः ॥ १५ ॥
+
+**Translation 6.15.** The Brahmin said: 'Blessed and favored are we that you, whom we had been thinking of, have arrived at the proper hour for receiving a guest, as if to please Dharma himself [reading uncertain].'
+
+*Textual reading (transcript → adopted):* `यन्नश्विन्तयतां` → `यन् नश् चिन्तयतां`.
+
+**6.16 — Devanagari mūla**
+
+स्वागतं ते मुनि-श्रेष्ठ भूयः सु-स्वागतं तु ते ॥  
+सनाथः क्रियतां ब्रह्मन्न् उटजो ऽयं प्रविश्यताम् ॥ १६ ॥
+
+**Translation 6.16.** Welcome, foremost of sages, a thousand welcomes! Enter this humble hut, Brahmin, and make it fortunate by your presence.
+
+*Textual reading (transcript → adopted):* `ब्रह्म- लुटजोऽयं` → `ब्रह्मन्न् उटजो ऽयं`.
+
+**6.17 — Devanagari mūla**
+
+ते गृहा गृहिणां सत्या येषु मार्ग-श्रमातुराः ॥  
+स्व-गृहेष्व् इव विश्वस्ता विश्राम्यन्ति भवादृशाः ॥ १७ ॥
+
+**Translation 6.17.** Those are truly householders' homes in which travelers exhausted by the road rest in confidence, as though in their own homes, when guests like you arrive.
+
+*Textual reading (transcript → adopted):* `विश्राम्यति` → `विश्राम्यन्ति`.
+
+**6.18 — Devanagari mūla**
+
+अहो ऽतीव सभाग्यास् ते निःस्वो ऽपि गृह-मेधिनः ॥  
+येषाम् अशून्य-दिवसा गच्छन्त्य् अतिथि-पूजने ॥ १८ ॥
+
+**Translation 6.18.** Fortunate indeed are householders who, even though they possess nothing, never let a day pass without honoring a guest.
+
+**6.19 — Devanagari mūla**
+
+तृणानि भूमिर् उदकं वाक् चतुर्थी च सूनृता ॥  
+एतानि च सतां गेहे नोच्छिद्यन्ते कदाचन ॥ १९ ॥
+
+**Translation 6.19.** Grass for sitting, the earth, water, and fourthly a pleasant word are never lacking in the homes of good people.
+
+**6.20 — Devanagari mūla**
+
+नकुल उवाच ॥  
+एवम् उक्त्वा स धर्मात्मा तम् अभ्यर्च्य यथाविधि ॥  
+स्व-भागं प्रददौ हृष्टो न चातृप्यद् हि तेन सः ॥ २० ॥
+
+**Translation 6.20.** The mongoose said: 'Having spoken thus, that righteous man honored the guest according to rule and joyfully gave him his own portion, but the guest was not satisfied.'
+
+**6.21 — Devanagari mūla**
+
+ततो ऽस्य भार्या क्षुत्-क्षामा वृद्धा म्लाना तपस्विनी ॥  
+त्वग्-अस्थि-भूता वेपन्ती भर्तारम् इदम् अब्रवीत् ॥ २१ ॥
+
+**Translation 6.21.** Then his elderly ascetic wife, thin as skin and bone, faded, trembling, and wasted by hunger, addressed her husband.
+
+**6.22 — Devanagari mūla**
+
+ब्राह्मण्य् उवाच ॥  
+किं विवक्षसि धर्म-ज्ञ विद्यमानेषु सक्तुषु ॥  
+तृप्त्य्-अर्थम् अतिथेर् अस्य मद्-भागो विप्र दीयताम् ॥ २२ ॥
+
+**Translation 6.22.** The Brahmin woman said: 'Knower of righteousness, what is there to debate while meal is still available? Give my portion to this guest to satisfy him.'
+
+*Textual reading (transcript → adopted):* `ब्राह्म- प्युवाच` → `ब्राह्मण्य् उवाच`; `सकुषु` → `सक्तुषु`; `तुष्ट्यर्थमति- थेरस्य` → `तृप्त्य्-अर्थम् अतिथेर् अस्य`.
+
+**6.23 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+अपि कीट-पतङ्गानां मृगादीनां च शोभने ॥  
+स्त्रियो रक्ष्याश् च पोष्याश् च तन् नैवं कर्तुम् अर्हसि ॥ २३ ॥
+
+**Translation 6.23.** The Brahmin said: 'Good woman, even among insects, birds, deer, and other animals, females must be protected and sustained. You should not act thus.'
+
+**6.24 — Devanagari mūla**
+
+धर्मार्थ-काम-कार्याणि शुश्रूषा कुल-नन्दिनि ॥  
+दारेष्व्-धीनः स्वर्गश् च पितॄणाम् आत्मनस् तथा ॥ २४ ॥
+
+**Translation 6.24.** My duties relating to righteousness, prosperity, desire, and service, joy of our lineage, and the heavenly welfare of myself and the ancestors, all depend upon the wife [reading uncertain].
+
+*Textual reading (transcript → adopted):* `दारेष्य-` → `दारेष्व्-`.
+
+**6.25 — Devanagari mūla**
+
+ब्राह्मण्युवाच ॥  
+सह-धर्म-चरौ धात्रा सृष्टौ भार्या-पती द्विज ॥  
+तस्मान् महति धर्मे मां मा बाह्यां कर्तुम् अर्हसि ॥ २५ ॥
+
+**Translation 6.25.** The Brahmin woman said: 'Brahmin, the Creator made husband and wife to practice righteousness together. Do not exclude me from this great righteous act.'
+
+*Textual reading (transcript → adopted):* `संहधर्म-` → `सह-धर्म-`.
+
+**6.26 — Devanagari mūla**
+
+पतिर् भार्या-परो धर्मः पतिरेव हि दैवतम् ॥  
+पतिरेव परो बन्धुः पतिरेव परा गतिः ॥ २६ ॥
+
+**Translation 6.26.** For a wife the husband is supreme righteousness, the husband indeed is her divinity, her greatest relative, and her highest refuge [traditional formulation].
+
+**6.27 — Devanagari mūla**
+
+धर्मम् अर्थे च कामं च यशः स्वर्गतिम् एव च ॥  
+पत्यौ प्रसन्ने स्त्री सर्वम् एतत् प्राप्नोत्य् असंशयम् ॥ २७ ॥
+
+**Translation 6.27.** When her husband is pleased, a wife surely obtains righteousness, prosperity, desire, fame, and the way to heaven.
+
+*Textual reading (transcript → adopted):* `पत्यो` → `पत्यौ`.
+
+**6.28 — Devanagari mūla**
+
+कर्मणा मनसा वाचा या स्त्री पतिम् अनुव्रता ॥  
+इहैव च महा-भागा सा देवैर् अपि पूज्यते ॥ २८ ॥
+
+**Translation 6.28.** A woman devoted to her husband in action, thought, and speech is honored even by the gods while here on earth.
+
+**6.29 — Devanagari mūla**
+
+न मया भुज्यते किञ्चित् त्वय्य् अभुक्ते कदाचन ॥  
+व्रतम् एतत् विदित्वा मे त्वं सक्तून् दातुम् अर्हसि ॥ २९ ॥
+
+**Translation 6.29.** I never eat anything before you have eaten. Knowing this is my vow, you should give away my portion of the meal.
+
+*Textual reading (transcript → adopted):* `सजून` → `सक्तून्`.
+
+**6.30 — Devanagari mūla**
+
+नकुल उवाच ॥  
+एवं श्रुत्वा गृहीत्वा तान् सक्तून् सो ऽतिथये ददौ ॥  
+भक्षयित्वातिथिस् तांश् च नैव तृप्तो ऽभवत् तदा ॥ ३० ॥
+
+**Translation 6.30.** The mongoose said: 'Hearing this, the Brahmin accepted her portion and gave it to the guest. The guest ate it but still remained unsatisfied.'
+
+*Textual reading (transcript → adopted):* `सतून्` → `सक्तून्`.
+
+**6.31 — Devanagari mūla**
+
+ततः पुत्रो विनीतात्मा पितरं प्राह धर्म-वित् ॥  
+पुत्र उवाच ॥  
+तृप्त्य्-अर्थम् अतिथेर् अस्य मद्-भागो ऽपि प्रदीयताम् ॥ ३१ ॥
+
+**Translation 6.31.** Then the well-behaved son, who knew righteousness, said to his father: 'Let my portion too be given to satisfy this guest.'
+
+*Textual reading (transcript → adopted):* `तृत्यर्थमतिथेरस्य` → `तृप्त्य्-अर्थम् अतिथेर् अस्य`.
+
+**6.32 — Devanagari mūla**
+
+किं तस्य जीवित-फलं प्राप्तो यस्याशयातिथिः ॥  
+शून्याद् इव गृहाद् दीनो निराशः प्रतिगच्छति ॥ ३२ ॥
+
+**Translation 6.32.** What is the use of a man's life if a guest who has come to his home returns disappointed and dejected, as if from an empty house?
+
+**6.33 — Devanagari mūla**
+
+कुटुम्बं पीडयित्वापि त्यक्त्वा लोभं विमत्सरः ॥  
+ददाति यो ऽतिथेर् अन्नं स प्राप्नोति परां गतिम् ॥ ३३ ॥
+
+**Translation 6.33.** He who feeds a guest, overcoming greed and envy even at the cost of distress to his household, attains the highest destination.
+
+**6.34 — Devanagari mūla**
+
+पितोवाच ॥  
+अपि वर्ष-शतायुस् त्वं बाल एव मतो मम ॥  
+बालानां क्षुद्-बलिष्ठा च तस्मात् त्वं भुंक्ष्व पुत्रक ॥ ३४ ॥
+
+**Translation 6.34.** The father said: 'Even if you lived a hundred years, I would regard you as a child. Hunger has great power over the young. Eat your food, my son.'
+
+**6.35 — Devanagari mūla**
+
+पुत्रेण लोकाञ् जयति श्रुतिरेषा सनातनी ॥  
+त्वया तु जीवता वत्स लोकाः स्यूर् विधृता मम ॥ ३५ ॥
+
+**Translation 6.35.** The eternal teaching says that one conquers worlds through a son. While you live, my son, my worlds remain secure.
+
+**6.36 — Devanagari mūla**
+
+तपो मे सुमहत् तप्तं हुता विधिवद् अग्नयः ॥  
+सन्ततिस् त्वं च मे पुत्र नाहं मृत्योर् विभेम्य् अतः ॥ ३६ ॥
+
+**Translation 6.36.** I have performed great austerities and duly offered into the sacred fires. You are my continuation, my son, so I have no fear of death.
+
+*Textual reading (transcript → adopted):* `नाई` → `नाहं`.
+
+**6.37 — Devanagari mūla**
+
+प्रायशः पाप-कारित्वान् मृत्योर् उद्विजते जनः ॥  
+कृतकृत्याः प्रतीक्षन्ते मृत्युं प्रियम् इवातिथिम् ॥ ३७ ॥
+
+**Translation 6.37.** People often fear death because they have committed wrongdoing; those who have fulfilled their duties await death as though it were a welcome guest.
+
+*Textual reading (transcript → adopted):* `प्रतीक्षते` → `प्रतीक्षन्ते`.
+
+**6.38 — Devanagari mūla**
+
+पुत्र उवाच ॥  
+पिता गुरुः पिता देवः पिता धर्मः सनातनः । पितरि प्रीतिम् आपन्ने प्रीताः स्युः सर्व-देवताः ॥ ३८ ॥
+
+**Translation 6.38.** The son said: 'The father is teacher, god, and eternal righteousness; when the father is pleased, all the gods are pleased.'
+
+**6.39 — Devanagari mūla**
+
+शरीरं संपदो दाराः श्रुतं लोकाः सनातनाः ॥  
+यस्य प्रसादात् प्राप्यन्ते को ऽन्यः पूज्यतमस् ततः ॥ ३९ ॥
+
+**Translation 6.39.** Whose favor grants one a body, prosperity, a wife, learning, and eternal worlds? Who could be more worthy of honor than he?
+
+**6.40 — Devanagari mūla**
+
+पूर्वे वयसि पुष्णाति पिता पुत्रम् इति श्रुतिः ॥  
+उत्तरे पितरं पुत्रः तस्मात् सक्तून् प्रयच्छ मे ॥ ४० ॥
+
+**Translation 6.40.** The teaching says that a father sustains his son in childhood and a son sustains his father in old age. Therefore give me the meal so that I may give it away.
+
+*Textual reading (transcript → adopted):* `सत्तून्प्र-` → `सक्तून् प्र`.
+
+**6.41 — Devanagari mūla**
+
+नकुल उवाच ॥  
+इत्य् उक्तः स गृहीत्वा तु संपूज्यातिथये ददौ ॥  
+भुक्त्वा तानपि सर्वास् तु नैव तृप्तिम् अवाप्तवान् ॥ ४१ ॥
+
+**Translation 6.41.** The mongoose said: 'Thus addressed, the Brahmin took and respectfully offered his son's portion to the guest. Even after eating it all, the guest was not satisfied.'
+
+**6.42 — Devanagari mūla**
+
+ततः प्रीता स्नुषा प्राह श्वशुरं विनयान्विता ॥  
+मद्-भागो ऽपि महा-भाग द्विजस्यास्य प्रदीयताम् ॥ ४२ ॥
+
+**Translation 6.42.** Then the delighted daughter-in-law respectfully spoke to her father-in-law: 'Noble one, let my portion also be given to this Brahmin.'
+
+**6.43 — Devanagari mūla**
+
+श्वशुर उवाच ॥  
+बाला योषित् स्नुषा साध्वी नियम-व्रत-कर्शिता ॥  
+कुले सन्तति-हेतुश् च रक्षा त्वं सर्वथैव मे ॥ ४३ ॥
+
+**Translation 6.43.** The father-in-law said: 'You are young, virtuous, exhausted by vows and disciplines, and the means by which the family line will continue. It is my duty to protect you in every way.'
+
+*Textual reading (transcript → adopted):* `नियमत्रतकर्शिता` → `नियम-व्रत-कर्शिता`.
+
+**6.44 — Devanagari mūla**
+
+गुरु-शुश्रूषया श्रान्तां क्षुत्-क्षामां तपसि स्थिताम् ॥  
+त्वां दृष्ट्वा म्लान-वदनां पीड्यते च मनो मम ॥ ४४ ॥
+
+**Translation 6.44.** My heart suffers to see you, weary from serving your elders, emaciated by hunger, established in austerity, and pale of face.
+
+**6.45 — Devanagari mūla**
+
+भृत्यानाम् उपरोधेन यो धर्मः क्रियते शुभे ॥  
+न तं सन्तः प्रशंसन्ति नृशंस-जन-सेवितम् ॥ ४५ ॥
+
+**Translation 6.45.** Good woman, the virtuous do not praise a righteous act that oppresses dependents; such conduct is practiced by cruel people.
+
+*Textual reading (transcript → adopted):* `प्रशंसति` → `प्रशंसन्ति`; `वृशंसजनसेवितम्` → `नृशंस-जन-सेवितम्`.
+
+**6.46 — Devanagari mūla**
+
+स्नुषोवाच ॥  
+भृत्या यत्रावरुष्यन्ते तत्रायं विहितो विधिः ॥  
+मन्यते ऽनु-ग्रहो यत्र तत्र दोषो न कश्चन ॥ ४६ ॥
+
+**Translation 6.46.** The daughter-in-law said: 'In a place where servants are restrained, that rule applies; but where one regards the act as a favor, no fault exists [reading uncertain].'
+
+**6.47 — Devanagari mūla**
+
+मम त्वं स्वामिनः स्वामी देवतायाश् च दैवतम् ॥  
+गुरोर् गुरुर् गरीयांश् च नैवं त्वं वक्तुम् अर्हसि ॥ ४७ ॥
+
+**Translation 6.47.** You are the lord of my lord, the god of my divinity, the teacher of my teacher, and greater than the great; you should not speak thus.
+
+**6.48 — Devanagari mūla**
+
+अनुकम्प्येति सञ्चित्य दृढ-भक्तेति वा पुनः ॥  
+प्रयच्छ भगवन् सक्तून् दीनाम् अनुगृहाण माम् ॥ ४८ ॥
+
+**Translation 6.48.** Regard me as worthy of compassion, or as steadfastly devoted. Lord, give the meal away and favor me in my distress.
+
+**6.49 — Devanagari mūla**
+
+नकुल उवाच ॥  
+ततस् तान् अपि सक्तून् स गृहीत्वातिथये ददौ ॥  
+बुभुजे चातिथिः सर्वान्न त्वसौ बुभुजे द्विजः ॥ ४९ ॥
+
+**Translation 6.49.** The mongoose said: 'The Brahmin took her portion too and offered it to the guest, who ate all of it; the Brahmin himself ate nothing.'
+
+*Textual reading (transcript → adopted):* `सन्स` → `सक्तून् स`.
+
+**6.50 — Devanagari mūla**
+
+अनुग्रहं मन्यमानः स-कुटुम्बो महा-तपाः ॥  
+धर्म-वर्त्मनि युक्तात्मा न चचालाचलोपमः ॥  
+तं शुद्ध-भावम् आज्ञाय प्रीतः प्रोवाच सो ऽतिथिः ॥ ५० ॥
+
+**Translation 6.50.** The great ascetic and his family regarded it as a blessing. Fixed on the path of righteousness, they did not waver, like an immovable mountain. Recognizing their pure intention, the guest spoke with pleasure.
+
+**6.51 — Devanagari mūla**
+
+अतिथिरुवाच ॥  
+धर्मो ऽहं द्विज-रूपेण त्वां जिज्ञासुर् इहागतः ॥  
+दमस् तपो दया दानम् इत्य् एतास् तनवो मम ॥ ५१ ॥
+
+**Translation 6.51.** The guest said: 'I am Dharma, come in Brahmin form to test you. Self-restraint, austerity, compassion, and giving are my very forms.'
+
+*Textual reading (transcript → adopted):* `द्विनरूपेण` → `द्विज-रूपेण`.
+
+**6.52 — Devanagari mūla**
+
+यो वै नित्यम् अनायासैर् भक्त्या मां भजते नरः ॥  
+तस्मै भक्तिमतस् तुष्टो गतिम् इष्टां ददाम्य् अहम् ॥ ५२ ॥
+
+**Translation 6.52.** He who continually worships me with devotion, without undue strain, receives from me, pleased with his devotion, the destination he desires.
+
+**6.53 — Devanagari mūla**
+
+यस्माच् च शुद्ध-भावेन दत्तं कष्टार्जितं त्वया ॥  
+कृच्छ्र-प्राप्तेन सर्वस्वं तस्मात् स्वर्गम् इतो व्रज ॥ ५३ ॥
+
+**Translation 6.53.** Since you have given with a pure heart all that you possessed, earned with hardship and obtained in distress, go now from here to heaven.
+
+*Textual reading (transcript → adopted):* `व्रजं` → `व्रज`.
+
+**6.54 — Devanagari mūla**
+
+स्वर्ग-स्थास् त्रिदशाः सर्वे दिव्या ब्रह्म-र्षयस् तथा ॥  
+स्तुवन्ति दानम् एतत् ते विस्मयाविष्ट-चेतसः ॥ ५४ ॥
+
+**Translation 6.54.** All the gods dwelling in heaven and the divine Brahmin seers, overcome with wonder, are praising this gift of yours.
+
+*Textual reading (transcript → adopted):* `ब्रह्म- प्रेयस्तथा` → `ब्रह्म-र्षयस् तथा`.
+
+**6.55 — Devanagari mūla**
+
+सक्तु-प्रस्थ-परित्यागाच् छुद्धेनाग्रिम-जन्मना ॥  
+यशो महज्-जलौघेन लोकाः संप्लावितास् त्वया ॥ ५५ ॥
+
+**Translation 6.55.** Through your pure-hearted relinquishment of one measure of meal, you have flooded the worlds with the great stream of your fame [one expression is uncertain].
+
+*Textual reading (transcript → adopted):* `सक्कु-` → `सक्तु-`; `यशेो` → `यशो`.
+
+**6.56 — Devanagari mūla**
+
+सफलं भवतो जन्म ब्राह्मण्यं सफलं च ते ॥  
+गगनात् पुष्प-वृष्टिश् च पतिता तव मूर्धनि ॥ ५६ ॥
+
+**Translation 6.56.** Your birth has borne fruit, and your standing as a Brahmin has borne fruit. A shower of flowers has fallen upon your head from the sky.
+
+**6.57 — Devanagari mūla**
+
+तेजः प्रज्ञां बलं धैर्यं क्षुन् नाशयति देहिनाम् ॥  
+यो दुर्जयां तां जयति तेनस्वर्गो जितो भवेत् ॥ ५७ ॥
+
+**Translation 6.57.** Hunger destroys the energy, wisdom, strength, and courage of embodied beings. He who conquers it, so hard to conquer, conquers heaven.
+
+*Textual reading (transcript → adopted):* `दुर्जयो` → `दुर्जयां`.
+
+**6.58 — Devanagari mūla**
+
+भार्या पुत्रः स्नुषा साध्वी तथैवात्मा सुदुस्त्यजः ॥  
+सर्वाण्य् एतानि धर्मार्थे त्यक्तानि तृणवत् त्वया ॥ ५८ ॥
+
+**Translation 6.58.** Your wife, son, virtuous daughter-in-law, and your own life, so difficult to give up—you have set all these aside like grass for righteousness.
+
+*Textual reading (transcript → adopted):* `स्रुषा` → `स्नुषा`.
+
+**6.59 — Devanagari mūla**
+
+न तथा प्रीयते धर्मो दानैर् दत्तैर् महा-धनैः ॥  
+न्याय-लब्धैर् यथात्यल्पैः श्रद्धा-दत्तैः स तुष्यति ॥ ५९ ॥
+
+**Translation 6.59.** Dharma is not pleased as much by gifts of immense wealth as by even very small amounts rightly acquired and given in faith.
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मो`; `श्रद्धा- दत्तः` → `श्रद्धा-दत्तैः`.
+
+**6.60 — Devanagari mūla**
+
+अश्रद्धा परमं पापं श्रद्धा पाप-प्रणाशिनी ॥  
+जहाति पापं श्रद्धा वा जीर्णां त्वचम् इवोरगः ॥ ६० ॥
+
+**Translation 6.60.** Lack of faith is the greatest sin, while faith destroys sin, as a serpent casts off its worn-out skin.
+
+*Textual reading (transcript → adopted):* `जीणी` → `जीर्णां`.
+
+**6.61 — Devanagari mūla**
+
+बह्व् अप्य् अश्रद्धया दत्तं नष्टम् आहुर् मनीषिणः ॥  
+वार्य् अपि श्रद्धया दत्तम् अनन्तायोपकल्पते ॥ ६१ ॥
+
+**Translation 6.61.** The wise call even a great gift made without faith wasted; even a little water given with faith leads to an infinite result.
+
+*Textual reading (transcript → adopted):* `श्रद्धयां` → `श्रद्धया`.
+
+**6.62 — Devanagari mūla**
+
+रन्तिदेवस् तु धर्मात्मा पुरा निष्किञ्चनो ऽभवत् ॥  
+श्रद्धायुक्तः स दत्त्वापो नाक-पृष्ठम् इतो गतः ॥ ६२ ॥
+
+**Translation 6.62.** Long ago the righteous Rantideva was impoverished; with faith he gave away water and rose from here to the summit of heaven.
+
+*Textual reading (transcript → adopted):* `रेतिदेवस्तु` → `रन्तिदेवस् तु`; `निष्कििचनोऽभवत्` → `निष्किञ्चनो ऽभवत्`; `श्रद्धायुक्तो` → `श्रद्धायुक्तः`.
+
+**6.63 — Devanagari mūla**
+
+आत्म-मांस-प्रदानेन शिबिर् औशीनरस् तथा ॥  
+सर्व-दुःख-विनिर्मुक्तो मुमुदे देववच् चिरम् ॥ ६३ ॥
+
+**Translation 6.63.** Likewise Śibi, son of Uśīnara, through the gift of his own flesh was freed from all suffering and rejoiced for a long time like a god.
+
+**6.64 — Devanagari mūla**
+
+न राजसूया विहिता नाश्वमेध-शतान्य् अपि ॥  
+सक्तु-प्रस्थ-प्रदानस्य तुल्याण्य् एतानि यान्ति च ॥ ६४ ॥
+
+**Translation 6.64.** Neither royal sacrifices nor a hundred horse sacrifices equal the gift of this measure of barley meal.
+
+*Textual reading (transcript → adopted):* `विचिता` → `विहिता`; `सक्कुप्रस्थप्रदानस्य` → `सक्तु-प्रस्थ-प्रदानस्य`.
+
+**6.65 — Devanagari mūla**
+
+पश्य दिव्यं विमानं ते स्वर्गात् प्राप्तम् इदं द्विज ॥  
+दिव्यं विमानम् आरुह्य स-कुटुम्बो दिवं व्रज ॥ ६५ ॥
+
+**Translation 6.65.** Look, Brahmin: a divine chariot has come for you from heaven. Mount it and go to heaven with your family.
+
+**6.66 — Devanagari mūla**
+
+नकुल उवाच ॥  
+इत्य् उक्तं परितुष्टेन साक्षाद् धर्मेण स द्विजः ॥  
+दिव्यं विमानम् आरुह्य स-कुटुम्बो दिवं ययौ ॥ ६६ ॥
+
+**Translation 6.66.** The mongoose said: 'Thus addressed by Dharma himself, who was wholly pleased, the Brahmin mounted the celestial chariot and went to heaven with his family.'
+
+*Textual reading (transcript → adopted):* `थयौ` → `ययौ`.
+
+**6.67 — Devanagari mūla**
+
+ततो ऽहं तेषु यातेषु बिलान् निःसृत्य सत्वरः ॥  
+दिव्य-पुष्प-समाकीर्णे स-तोये व्यचेष्टितम् ॥ ६७ ॥
+
+**Translation 6.67.** When they had departed, I hurried out of my hole and rolled about on the ground strewn with heavenly flowers and dampened with water.
+
+**6.68 — Devanagari mūla**
+
+अथ धर्म-प्रसादान् मे मुनेस् तस्य च तेजसा ॥  
+दिव्य-पुष्पावमर्दाच् च हैमं पार्श्वम् अजायत ॥ ६८ ॥
+
+**Translation 6.68.** Through Dharma's grace, through that sage's splendor, and by contact with those divine flowers, one side of my body became golden.
+
+**6.69 — Devanagari mūla**
+
+द्वितीयं तु कथं पार्श्वं हैमं स्याद् इति चिन्तयन् ॥  
+तपोवनानि तीर्थानि यज्ञांश् चाप्य् अगमं तथा ॥ ६९ ॥
+
+**Translation 6.69.** Wondering how to make the other side golden too, I traveled to hermitages, sacred bathing places, and sacrifices.
+
+*Textual reading (transcript → adopted):* `हेमं` → `हैमं`.
+
+**6.70 — Devanagari mūla**
+
+ततो यज्ञम् इमं श्रुत्वा धर्म-राजस्य धीमतः ॥  
+आशया परया प्राप्तो न च काञ्चनतां गतः ॥ ७० ॥
+
+**Translation 6.70.** Hearing of this sacrifice of wise King Yudhiṣṭhira, I came with great hope, but my other side has not turned golden.
+
+**6.71 — Devanagari mūla**
+
+ततः समक्षं भवतां वाक्यम् उक्तम् इदं नृप ॥  
+सक्तु-प्रस्थेन वो नायं यज्ञस् तुल्यस् तवानघ ॥ ७१ ॥
+
+**Translation 6.71.** Therefore I have told you before the whole assembly, O sinless king: this sacrifice of yours is not equal to the gift of a measure of meal.
+
+*Textual reading (transcript → adopted):* `सक्कुप्रस्थेन` → `सक्तु-प्रस्थेन`; `तवा- नव` → `तवानघ`.
+
+**6.72 — Devanagari mūla**
+
+वैशंपायन उवाच ॥  
+इत्य् एवम् कथयित्वा तु द्विजानां नकुलस् तथा ॥  
+ययौ यथागतं राजन् ते ऽपि विप्रा गृहान् ययुः ॥ ७२ ॥
+
+**Translation 6.72.** Vaiśampāyana said: 'After telling this to the Brahmins, the mongoose departed the way he had come, and the Brahmins returned to their homes.'
+
+**6.73 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं यन् मां त्वं परिपृच्छसि ॥  
+अश्वमेधे महा-यज्ञे महाश्चर्यम् अभूत् तदा ॥ ७३ ॥
+
+**Translation 6.73.** I have told you everything you asked, concerning the great wonder that occurred at the horse sacrifice.
+
+**6.74 — Devanagari mūla**
+
+तस्मान् न विस्मयः कार्यः त्वया यज्ञेषु पार्थिव ॥  
+विनैव यज्ञैर् मुनयस् तपोभिस् त्रिदिवं गताः ॥ ७४ ॥
+
+**Translation 6.74.** Therefore do not be astonished at sacrifices, O king; sages have gone to heaven through austerities even without sacrifices.
+
+**6.75 — Devanagari mūla**
+
+अद्रोहःसर्वभूतेषु सन्तोषः सत्यम् आर्जवम् ॥  
+सर्वेन्द्रिय-जयः क्षान्तिस् तपश् च स्वर्ग-साधनम् ॥ ७५ ॥
+
+**Translation 6.75.** Harmlessness toward every being, contentment, truth, straightforwardness, mastery of all the senses, patience, and austerity are means of attaining heaven.
+
+**6.76 — Devanagari mūla**
+
+स्वम् एव दुःखार्जितम् अल्प-मुद्गलो ददाति राजन् ददतो महा-फलम् ॥  
+विहाय सक्तून् स्व-कुटुम्ब-निःस्पृहो जगाम स वै त्रिदिवं स तु द्विजः ॥ ७६ ॥
+
+**Translation 6.76.** The Brahmin, having given away the little food so painfully acquired without selfish thought for his household, obtained great reward and went to heaven, O king.
+
+*Textual reading (transcript → adopted):* `सवैस्त्रिदिवं` → `स वै त्रिदिवं`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये मौद्गल्योपाख्यानं नाम षष्ठो ऽध्यायः ॥ ६ ॥
+
+**Translation of colophon.** Thus ends Chapter 6, concerning The poor Brahmin’s meal and the golden mongoose, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 7 — Heaven and hell**
+**स्वर्ग-नरकोपाख्यानम्**
+
+**7.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+कीदृशैः कर्मभिर् बद्धा गच्छन्ति नरकं नराः ॥  
+स्वर्गे वा कीदृशैस् तात तन् मे त्वं वक्तुम् अर्हसि ॥ १ ॥
+
+**Translation 7.1.** Yudhiṣṭhira said: By what kinds of deeds do people become bound and go to hell, and by what kinds do they reach heaven? Father, please tell me this.
+
+*Textual reading (transcript → adopted):* `वे` → `वा`.
+
+**7.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ब्राह्मण्यं पुण्यम् उत्सृज्य ये द्विजा लोभ-मोहिताः ॥  
+कुकर्मणोपजीवन्ति ते वै नरक-गामिनः ॥ २ ॥
+
+**Translation 7.2.** Bhīṣma said: Twice-born men who abandon the sacred duties of their station, are deluded by greed, and live by evil deeds go to hell.
+
+*Textual reading (transcript → adopted):* `कुकर्मणोपजी- वति` → `कुकर्मणोपजीवन्ति`.
+
+**7.3 — Devanagari mūla**
+
+ब्राह्मणेभ्यः प्रतिश्रुत्य न प्रयच्छन्ति ये धनम् ॥  
+ब्रह्म-स्वानां च हर्तारो नरा निरय-गामिनः ॥ ३ ॥
+
+**Translation 7.3.** Those who promise money to Brahmins but do not give it, and those who steal property belonging to Brahmins, go to hell.
+
+*Textual reading (transcript → adopted):* `प्रयच्छति` → `प्रयच्छन्ति`.
+
+**7.4 — Devanagari mūla**
+
+आगतान् नु भोजनार्थाय ब्राह्मणान् वृत्ति-कर्शितान् ॥  
+परीक्षां ये च कुर्वन्ति ते वै निरय-गामिनः ॥ ४ ॥
+
+**Translation 7.4.** Those who put hungry Brahmins who have come seeking food through an examination [before feeding them] go to hell.
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`; `निरयगामिनंः` → `निरय-गामिनः`.
+
+**7.5 — Devanagari mūla**
+
+पुरुषाः पिशुनाश् चैव मानिनो ऽनृत-वादिनः ॥  
+अति-बद्ध-प्रलापाश् च नरा नरक-गामिनः ॥ ५ ॥
+
+**Translation 7.5.** Slanderers, the arrogant, liars, and those given to excessive, senseless talk go to hell.
+
+*Textual reading (transcript → adopted):* `अंतिबद्धप्रलापाश्च` → `अति-बद्ध-प्रलापाश् च`.
+
+**7.6 — Devanagari mūla**
+
+ये परस्वापहर्तारः पर-स्वानां च सूचकाः ॥  
+पर-श्रियाभितप्यन्ते नरा नरक-गामिनः ॥ ६ ॥
+
+**Translation 7.6.** Those who seize another's property, point out another's possessions [to thieves], or burn with envy at another's prosperity go to hell.
+
+*Textual reading (transcript → adopted):* `परश्रियाभितप्यते` → `पर-श्रियाभितप्यन्ते`.
+
+**7.7 — Devanagari mūla**
+
+प्राणिनां प्राणि-हिंसायां ये नरा निरताः सदा ॥  
+प्रव्रज्यावसिता ये च नरा निरय-गामिनः ॥ ७ ॥
+
+**Translation 7.7.** People continually devoted to injuring living beings, and those who have abandoned the renunciant life [after undertaking it], go to hell.
+
+*Textual reading (transcript → adopted):* `प्रवर्ज्यावसिता` → `प्रव्रज्यावसिता`.
+
+**7.8 — Devanagari mūla**
+
+कूपानां च तडागानां विप्राणां च परन्तप ॥  
+रथ्यानां च प्रभेत्तारो नरा निरय-गामिनः ॥ ८ ॥
+
+**Translation 7.8.** Destroyers of wells, tanks, [the livelihood of] Brahmins, and public roads, O scorcher of foes, go to hell.
+
+**7.9 — Devanagari mūla**
+
+विभजन्ति च ये सर्वाञ् छिशून् भृत्यातिथींस् तथा ॥  
+उच्छिन्न-पितृ-देवास् ते वै नरक-गामिनः ॥ ९ ॥
+
+**Translation 7.9.** Those who exclude children, servants, and guests when distributing food, thereby neglecting the ancestors and gods, go to hell.
+
+*Textual reading (transcript → adopted):* `उच्छिन्नपितृदेवा- यस्ते` → `उच्छिन्न-पितृ-देवास् ते`.
+
+**7.10 — Devanagari mūla**
+
+व्रतीनां दूषका राजन् यतीनां दूषकास् तथा ॥  
+वेदानां दूषकाश् चैव नरा नरक-गामिनः ॥ १० ॥
+
+**Translation 7.10.** Those who vilify persons observing vows, renunciants, or the Vedas, O king, go to hell.
+
+**7.11 — Devanagari mūla**
+
+आद्यं पुरुषम् ईशानं सर्व-लोक-महेश्वरम् ॥  
+न चिन्तयन्ति ये विष्णुं ते वै नरक-गामिनः ॥ ११ ॥
+
+**Translation 7.11.** Those who give no thought to Viṣṇu, the primal Person, Lord, and supreme Lord of all worlds, go to hell.
+
+*Textual reading (transcript → adopted):* `चिंतयति` → `चिन्तयन्ति`.
+
+**7.12 — Devanagari mūla**
+
+ब्राह्मणानां गवां चैव कन्यानां सुहृदांस् तथा ॥  
+ये वैरंयान्ति कार्येषु ते वै नरक-गामिनः ॥ १२ ॥
+
+**Translation 7.12.** Those who act with hostility toward Brahmins, cows, maidens, and friends in their affairs go to hell.
+
+**7.13 — Devanagari mūla**
+
+काष्ठैर् वा शङ्कुभिर् वापि कण्टकैरुपलैस् तथा ॥  
+पन्थानम् उपरुन्धन्ति ते वै नरक-गामिनः ॥ १३ ॥
+
+**Translation 7.13.** Those who obstruct pathways with logs, stakes, thorns, or stones go to hell.
+
+*Textual reading (transcript → adopted):* `कंटकैरुपलेस्तथा` → `कण्टकैरुपलैस् तथा`; `पंस्थानमुपरुषंति` → `पन्थानम् उपरुन्धन्ति`.
+
+**7.14 — Devanagari mūla**
+
+सर्व-भूतेष्व् अविश्वस्ताः सर्व-भूतेषु निर्दयाः ॥  
+सर्व-भूतेषु जिह्माश् च नरा निरय-गामिनः ॥ १४ ॥
+
+**Translation 7.14.** Those who distrust all creatures, show compassion to none, and behave deceitfully toward all go to hell.
+
+*Textual reading (transcript → adopted):* `जिह्माश्व` → `जिह्माश् च`.
+
+**7.15 — Devanagari mūla**
+
+क्षेत्र-वृत्तिं गृह-च्छेदं प्रीति-च्छेदं च ये नराः ॥  
+आशा-च्छेदं च कुर्वन्ति ते वै नरक-गामिनः ॥ १५ ॥
+
+**Translation 7.15.** Those who cut off another's agricultural livelihood, destroy a home, sever affection, or crush someone's hopes go to hell.
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`.
+
+**7.16 — Devanagari mūla**
+
+आशया समनुप्राप्तान् क्षुत्-तृष्णा-श्रम-कर्शितान् ॥  
+ये ऽतिथीन् अवमन्यन्ते नरा नरक-गामिनः ॥ १६ ॥
+
+**Translation 7.16.** Those who despise guests arriving in hope, exhausted by hunger, thirst, and fatigue, go to hell.
+
+*Textual reading (transcript → adopted):* `येऽतिथी` → `ये ऽतिथीन्`; `नवमन्यते` → `अवमन्यन्ते`.
+
+**7.17 — Devanagari mūla**
+
+मद्य-पान-रता नित्यं गीत-वाद्य-रतास् तथा ॥  
+द्यूत-स्तेय-रताश् चैव नरा नरक-गामिनः ॥ १७ ॥
+
+**Translation 7.17.** Those constantly addicted to liquor, absorbed in song and musical instruments, or given to gambling and theft go to hell.
+
+**7.18 — Devanagari mūla**
+
+रागान्धास् तु नरा नारीं भुञ्जते च रजस्वलाम् ॥  
+पर्वस्व् अपि दिवा चैव नरा नरक-गामिनः ॥ १८ ॥
+
+**Translation 7.18.** Those blinded by passion who have intercourse with a menstruating woman, or engage in intercourse on sacred days or by day, go to hell.
+
+**7.19 — Devanagari mūla**
+
+अनन्य-शरणां भार्याम् ऋतु-काल-व्यतिक्रमाम् ॥  
+ये च कुर्वन्ति विद्वेषात् ते वै नरक-गामिनः ॥ १९ ॥
+
+**Translation 7.19.** Those who out of hostility neglect the proper season of a wife who has no other refuge [in them] go to hell.
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`.
+
+**7.20 — Devanagari mūla**
+
+अयोनौ च वियोनौ च पशु-योनौ च भारत ॥  
+ये क्षिपन्ति नराः शुक्रं ते वै नरक-गामिनः ॥ २० ॥
+
+**Translation 7.20.** Those who discharge semen in improper places, in an unnatural womb, or in that of an animal, O Bhārata, go to hell.
+
+*Textual reading (transcript → adopted):* `वियोनो` → `वियोनौ`; `क्षिपति` → `क्षिपन्ति`.
+
+**7.21 — Devanagari mūla**
+
+स्त्री-धनेनोपजीवन्ति ये नराः स्त्री-जितास् तथा ॥  
+स्त्रियं चैव न रक्षन्ति ते वै नरक-गामिनः ॥ २१ ॥
+
+**Translation 7.21.** Those who live on women's wealth, are mastered by women, or fail to protect a woman go to hell.
+
+*Textual reading (transcript → adopted):* `स्त्रीघ- नेनोपजीवांत` → `स्त्री-धनेनोपजीवन्ति`; `रक्षति` → `रक्षन्ति`.
+
+**7.22 — Devanagari mūla**
+
+शस्त्राणां चैव कर्तारः शल्यानां धनुषस् तथा ॥  
+विक्रेतारश् च राजेन्द्र ते वै नरक-गामिनः ॥ २२ ॥
+
+**Translation 7.22.** Makers and sellers of weapons, darts, and bows, O king, go to hell.
+
+**7.23 — Devanagari mūla**
+
+अनाथं विकलं दीनं रोगातं बालम् एव च ॥  
+नानुकम्पन्ति ये मूढास् ते वै नरक-गामिनः ॥ २३ ॥
+
+**Translation 7.23.** Fools who show no compassion for the orphaned, disabled, destitute, sick, or children go to hell.
+
+*Textual reading (transcript → adopted):* `रोगातै` → `रोगातं`.
+
+**7.24 — Devanagari mūla**
+
+न्यास-अपहारिणं लुब्धं नास्तिकं लोक-भक्षकम् ॥  
+नृशंसं पिशुनं जिह्मं परदाराभिमर्शिनम् ॥ २४ ॥
+
+**Translation 7.24.** One who steals entrusted property, is greedy, denies sacred truths, devours the wealth of others, is cruel, slanderous, crooked, or violates another's wife—
+
+*Textual reading (transcript → adopted):* `नास्तिके` → `नास्तिकं`; `लोकभकम्` → `लोक-भक्षकम्`; `जिल` → `जिह्मं`.
+
+**7.25 — Devanagari mūla**
+
+विश्वास-घातकं क्षुद्रं कृतघ्नं पाप-निर्भयम् ॥  
+ईदृशं पुरुषं दृष्ट्या नरको ऽपि जुगुप्सते ॥ २५ ॥
+
+**Translation 7.25.** —and is treacherous, base, ungrateful, and unafraid of sin: hell itself shrinks in disgust at the sight of such a man.
+
+**7.26 — Devanagari mūla**
+
+इत्येते कथिता राजन् नरा नरक-गामिनः ॥  
+भागिनः स्वर्ग-लोकस्य प्रोक्ता ये तान् निबोध मे ॥ २६ ॥
+
+**Translation 7.26.** Thus I have told you, O king, which people go to hell. Now hear from me those said to partake of heaven.
+
+**7.27 — Devanagari mūla**
+
+सत्येन तपसा क्षान्त्या दानेनाध्ययनेन च ॥  
+ये धर्मम् अनुवर्तन्ते ते नराः स्वर्ग-गामिनः ॥ २७ ॥
+
+**Translation 7.27.** Those who follow dharma through truth, austerity, patience, charity, and study go to heaven.
+
+**7.28 — Devanagari mūla**
+
+ये च होम-जप-स्नान-देवतार्चन-तत्पराः ॥  
+श्रद्दधाना महात्मानस् ते नराः स्वर्ग-गामिनः ॥ २८ ॥
+
+**Translation 7.28.** The faithful and noble who are devoted to fire-offerings, recitation, bathing, and worship of the deity go to heaven.
+
+*Textual reading (transcript → adopted):* `देवता चैनत- त्पराः` → `देवतार्चन-तत्पराः`.
+
+**7.29 — Devanagari mūla**
+
+माता-पित्रोश् च शुश्रूषां ये कुर्वन्त्य् आदृताः नराः ॥  
+वर्जयन्ति दिवा-स्वापं ते नराः स्वर्ग-गामिनः ॥ २९ ॥
+
+**Translation 7.29.** Those who attentively serve their mother and father and avoid sleeping by day go to heaven.
+
+*Textual reading (transcript → adopted):* `कुर्वत्याहता` → `कुर्वन्त्य् आदृताः`.
+
+**7.30 — Devanagari mūla**
+
+सर्व-हिंसा-निवृत्ताश् च नित्यं सर्व-सहाश् च ये ॥  
+सर्व-स्याश्रय-भूताश् च ते नराः स्वर्ग-गामिनः ॥ ३० ॥
+
+**Translation 7.30.** Those who abstain from every kind of violence, constantly endure all things, and provide refuge to all go to heaven.
+
+**7.31 — Devanagari mūla**
+
+शुश्रूषाभिस् तपोभिश् च श्रुतम् आदाय भारत ॥  
+ये प्रतिग्रह-निस्नेहास् ते नराः स्वर्ग-गामिनः ॥ ३१ ॥
+
+**Translation 7.31.** Those who acquire scriptural learning through service and austerity but remain unattached to accepting gifts go to heaven, O Bhārata.
+
+**7.32 — Devanagari mūla**
+
+भीतान् पापात् तथा शोकाद् दारिद्र्य-व्याधि-कर्शितान् ॥  
+विमोचयन्ति ये जन्तूस् ते नराः स्वर्ग-गामिनः ॥ ३२ ॥
+
+**Translation 7.32.** Those who rescue beings afflicted by fear, sin, grief, poverty, and sickness go to heaven.
+
+**7.33 — Devanagari mūla**
+
+सहस्र-परिवेष्टारस् तथैव च सहस्रशः ॥  
+त्रातारश् च सहस्राणां ते नराः स्वर्ग-गामिनः ॥ ३३ ॥
+
+**Translation 7.33.** Those who feed thousands and shelter or save thousands of others go to heaven.
+
+**7.34 — Devanagari mūla**
+
+आढ्याश् च रूपवन्तश् च यौवन-स्थाश् च भारत । ये वै जितेन्द्रिया धीराः पुरुषाः स्वर्ग-गामिनः ॥ ३४ ॥
+
+**Translation 7.34.** Those who, despite wealth, beauty, and youth, are wise and masters of their senses go to heaven, O Bhārata.
+
+**7.35 — Devanagari mūla**
+
+ये याचिताः प्रहृष्यन्ति प्रियं दत्त्वा वदन्ति च ॥  
+व्यक्त-दान-फलेच्छाश् च ते नराः स्वर्ग-गामिनः ॥ ३५ ॥
+
+**Translation 7.35.** Those who rejoice when asked for alms, give willingly, and speak kindly, openly seeking the reward of giving [the precise reading is uncertain], go to heaven.
+
+**7.36 — Devanagari mūla**
+
+निवेशनानां धान्यानां रसानां च परन्तप ॥  
+स्वयम् उत्पाद्य दातारः पुरुषाः स्वर्ग-गामिनः ॥ ३६ ॥
+
+**Translation 7.36.** Those who themselves produce and generously provide dwellings, grain, and nourishing foods go to heaven, O scorcher of foes.
+
+**7.37 — Devanagari mūla**
+
+द्विषताम् अपि जन्तूनां न द्विषन्ति कदाचन ॥  
+कीर्तयन्ति नराश् चैव ते नराः स्वर्ग-गामिनः ॥ ३७ ॥
+
+**Translation 7.37.** Those who never hate even hostile beings, and speak well of others [reading uncertain], go to heaven.
+
+**7.38 — Devanagari mūla**
+
+प्रवृत्तौ च निवृत्तौ च वेद-शास्त्रोक्त-वर्त्म च ॥  
+आचरन्ति महात्मानस् ते नराः स्वर्ग-गामिनः ॥ ३८ ॥
+
+**Translation 7.38.** The great souls who observe the paths prescribed in Veda and śāstra, whether of engagement in action or withdrawal from action, go to heaven.
+
+**7.39 — Devanagari mūla**
+
+ये परेषां श्रियं दृष्ट्या न तप्यन्ति विमत्सराः ॥  
+प्रहृष्टाश्चाभिनन्दन्ति ते नराः स्वर्ग-गामिनः ॥ ३९ ॥
+
+**Translation 7.39.** Those free of envy who are not pained on seeing the prosperity of others, but delight in it and offer congratulations, go to heaven.
+
+*Textual reading (transcript → adopted):* `तपति` → `तप्यन्ति`.
+
+**7.40 — Devanagari mūla**
+
+वापी-कूप-तडागानां प्रपाणां देव-सद्मनाम् ॥  
+आरामाणां च कर्तारस् ते नराः स्वर्ग-गामिनः ॥ ४० ॥
+
+**Translation 7.40.** Those who construct reservoirs, wells, tanks, drinking-water stations, temples, and gardens go to heaven.
+
+**7.41 — Devanagari mūla**
+
+असत्येष्व् अपि सत्याश् च ऋजवो ऽनार्जवेष्व् अपि ॥  
+अरिष्टे ऽपि हितेच्छाश् च ते नराः स्वर्ग-गामिनः ॥ ४१ ॥
+
+**Translation 7.41.** Those who are truthful even among liars, straightforward among the crooked, and wish good even to the unfriendly go to heaven.
+
+**7.42 — Devanagari mūla**
+
+यस्मिन् कुले नरा जाता बहुच्छत्राः शतायुषः ॥  
+सानुक्रोशाः सदाचारास् ते नराः स्वर्ग-गामिनः ॥ ४२ ॥
+
+**Translation 7.42.** Those born into families marked by generosity, longevity, compassion, and good conduct go to heaven [the compound 'bahucchatrāḥ' is uncertain].
+
+**7.43 — Devanagari mūla**
+
+अरण्ये विजने दृष्ट्या पर-स्वम् अकुतोभयम् ॥  
+मनसापि न सेवन्ते ते नराः स्वर्ग-गामिनः ॥ ४३ ॥
+
+**Translation 7.43.** Those who come across another's belongings in an uninhabited forest and will not even think of taking them, though there is nothing to fear, go to heaven.
+
+*Textual reading (transcript → adopted):* `सेवते` → `सेवन्ते`.
+
+**7.44 — Devanagari mūla**
+
+अवन्ध्यं दिवसं कुर्युर् धर्मेणैकेन सर्वदा ॥  
+व्रतं गृह्णन्ति ये नित्यं ते नराः स्वर्ग-गामिनः ॥ ४४ ॥
+
+**Translation 7.44.** Those who never let a day pass fruitlessly but observe vows and are continually engaged in dharma go to heaven.
+
+*Textual reading (transcript → adopted):* `गृह्णति` → `गृह्णन्ति`.
+
+**7.45 — Devanagari mūla**
+
+परैः परिगृहीतं तु तृणम् अप्य् अटवी-गतम् ॥  
+मनसापि न गृह्णन्ति ते नराः स्वर्ग-गामिनः ॥ ४५ ॥
+
+**Translation 7.45.** Those who would not even mentally claim a blade of grass belonging to someone else, even if it lies in a forest, go to heaven.
+
+*Textual reading (transcript → adopted):* `गृह्णति` → `गृह्णन्ति`.
+
+**7.46 — Devanagari mūla**
+
+आक्रोशन्तं स्तुवन्तं वा तुल्यं पश्यन्ति ये नराः ॥  
+शान्तात्मानो जितात्मानस् ते नराः स्वर्ग-गामिनः ॥ ४६ ॥
+
+**Translation 7.46.** Those who regard a person who insults them and one who praises them with equal mind, being peaceful and self-controlled, go to heaven.
+
+**7.47 — Devanagari mūla**
+
+तारुण्येन परान् दारान् क्षमयन्ति गृहागतान् ॥  
+न कामयन्ति सत्त्वस्थास् ते नराः स्वर्गगामिनः ॥ ४७ ॥
+
+**Translation 7.47.** Those who, steadfast in virtue, refrain from desiring the wives of others, even when youth and opportunity bring them into their homes, go to heaven [reading uncertain].
+
+**7.48 — Devanagari mūla**
+
+आहवेषु च ये शूराः स्वाम्यर्थे त्यक्तजीविताः ॥  
+मातृभक्ताः कृतज्ञाश् च ते नराः स्वर्गगामिनः ॥ ४८ ॥
+
+**Translation 7.48.** Those who are brave in battle, sacrifice their lives for their master, are devoted to their mother, and show gratitude go to heaven.
+
+**7.49 — Devanagari mūla**
+
+गंगायां पुष्करे तीर्थे गयायां च विशेषतः ॥  
+पितृपिण्ड-प्रदातारस् ते नराः स्वर्गगामिनः ॥ ४९ ॥
+
+**Translation 7.49.** Those who offer ancestral rice-balls at the Gaṅgā, at Puṣkara, and especially at Gayā go to heaven.
+
+**7.50 — Devanagari mūla**
+
+मनसश्चेन्द्रियाणां च नित्यं संयमने रताः ॥  
+त्यक्त-लोभ-भय-क्रोधास् ते नराः स्वर्गगामिनः ॥ ५० ॥
+
+**Translation 7.50.** Those constantly devoted to restraining mind and senses, who have abandoned greed, fear, and anger, go to heaven.
+
+*Textual reading (transcript → adopted):* `मनसवेंद्रियाणां` → `मनसश्चेन्द्रियाणां`; `त्यक्तलोभभयत्रोधास्ते` → `त्यक्त-लोभ-भय-क्रोधास् ते`.
+
+**7.51 — Devanagari mūla**
+
+ये दस्यु-भय-सन्त्रस्तान् ब्राह्मणान् गाः स्त्रियस् तथा ॥  
+परिरक्षन्ति स्वार्थवत् ते नराः स्वर्गगामिनः ॥ ५१ ॥
+
+**Translation 7.51.** Those who protect Brahmins, cows, and women terrified of robbers, caring for them as for their own affairs, go to heaven.
+
+*Textual reading (transcript → adopted):* `परिरक्षांत` → `परिरक्षन्ति`.
+
+**7.52 — Devanagari mūla**
+
+तीर्थानि च यथोक्तेन विधिना संविशन्ति ये ॥  
+सर्वद्वंद्वसहा दान्तास् ते नराः स्वर्गगामिनः ॥ ५२ ॥
+
+**Translation 7.52.** Those who visit holy waters according to prescribed rites and patiently endure all opposites go to heaven.
+
+**7.53 — Devanagari mūla**
+
+यूका-मत्कुण-दंशादीन् ये जन्तूंन् खादतस् तनुम् ॥  
+पुत्रवत् परिरक्षन्ति ते नराः स्वर्गगामिनः ॥ ५३ ॥
+
+**Translation 7.53.** Those who protect like their own children even lice, bedbugs, biting flies, and other creatures feeding on their bodies go to heaven.
+
+*Textual reading (transcript → adopted):* `परिरक्षति` → `परिरक्षन्ति`.
+
+**7.54 — Devanagari mūla**
+
+तीर्थ-सेवा-रता दान्ताः साधु-सेवा-रतास् तथा ॥  
+सर्वद्वंद्वसहा धीरास् ते नराः स्वर्ग-गामिनः ॥ ५४ ॥
+
+**Translation 7.54.** Those devoted to holy places and the service of the good, self-controlled, steadfast, and patient under contrary experiences, go to heaven.
+
+**7.55 — Devanagari mūla**
+
+अर्थान् नूनं यथोक्तेन विधिना सञ्चयन्ति च ॥  
+ये दान्ताः पर-दारांश् च कर्मणा मनसा गिरा ॥  
+रमयन्ति न सत्त्वस्थास् ते नराः स्वर्गगामिनः ॥ ५५ ॥
+
+**Translation 7.55.** Those who amass wealth in the prescribed way but, established in virtue, do not seek pleasure with another's wife in deed, thought, or speech go to heaven.
+
+*Textual reading (transcript → adopted):* `संचयांत` → `सञ्चयन्ति`; `परदारांश्व` → `पर-दारांश् च`.
+
+**7.56 — Devanagari mūla**
+
+निषिद्धानि न कुर्वन्ति विहितानि च कुर्वते ॥  
+आत्मशक्तिं च विज्ञाय ते नराः स्वर्गगामिनः ॥ ५६ ॥
+
+**Translation 7.56.** Those who refrain from what is forbidden, do what is enjoined, and understand the measure of their own capacity go to heaven.
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`.
+
+**7.57 — Devanagari mūla**
+
+एतत् ते कथितं सर्वं मया तत्त्वेन पार्थिव ॥  
+दुर्गतिः सुगतिश् चैव प्राप्यते कर्मभिर् यथा ॥ ५७ ॥
+
+**Translation 7.57.** Thus, O king, I have truly explained to you how evil and good destinies arise from one's deeds.
+
+*Textual reading (transcript → adopted):* `तत्वेन` → `तत्त्वेन`.
+
+**7.58 — Devanagari mūla**
+
+नरः परेषां प्रतिकूलम् आचरन् प्रयाति घोरं नरकं सुदुःसहम् ॥  
+सहानुकूलस्य नरस्य जीवतः सुखावहा मुक्तिर् अदूरतः स्थिता ॥ ५८ ॥
+
+**Translation 7.58.** A person who acts adversely toward others goes to a dreadful, unbearable hell; for the living person who acts for others' benefit, bliss-giving liberation stands not far away.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये स्वर्गनरकोपाख्यानं नाम सप्तमोऽध्यायः ॥ ७ ॥
+
+**Translation of colophon.** Thus ends Chapter 7, concerning Heaven and hell, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 8 — The story of the pigeons**
+**कपोताख्यानम्**
+
+**8.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+पितामह महाप्राज्ञ सर्वशास्त्रविशारद ॥  
+शरणं पालयमानस्य यो धर्मस् तं वदस्व मे ॥ १ ॥
+
+**Translation 8.1.** Yudhiṣṭhira said: Wise grandfather, versed in every scripture, tell me the dharma of one who protects a person seeking refuge.
+
+*Textual reading (transcript → adopted):* `पालयांनस्य` → `पालयमानस्य`.
+
+**8.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+महाधर्मो ऽक्षयफलः शरणागतपालने ॥  
+धर्म-निश्चय-तत्त्वज्ञा एवमाहुर् म-नीषिणः ॥ २ ॥
+
+**Translation 8.2.** Bhīṣma said: Protecting one who seeks refuge is a great dharma of imperishable fruit. So declare those wise in the determination of dharma.
+
+*Textual reading (transcript → adopted):* `धर्मनिश्वयतत्वज्ञा` → `धर्म-निश्चय-तत्त्वज्ञा`.
+
+**8.3 — Devanagari mūla**
+
+शिवि-प्रभृतयो राजन् राजानः शरणागतान् ॥  
+परिपाल्य महात्मानः संसिद्धिं परमां गताः ॥ ३ ॥
+
+**Translation 8.3.** Magnanimous kings beginning with Śibi protected those who sought their refuge and attained the highest perfection.
+
+**8.4 — Devanagari mūla**
+
+श्रूयते हि कपोतेन शत्रुः शरणम् आगतः ॥  
+स्वमांसैः पूजितः काष्ठैः स पक्षी प्राप्तवान् गतिम् ॥ ४ ॥
+
+**Translation 8.4.** We hear of a pigeon that honored an enemy who came for shelter with its own flesh; having entered a fire of wood, that bird attained the highest goal.
+
+**8.5 — Devanagari mūla**
+
+शृणु राजन् कथाम् एतां सर्वपापप्रणाशिनीम् ॥  
+नृपतिर् मुचुकुन्दस्य कथिता भार्गवेण या ॥ ५ ॥
+
+**Translation 8.5.** Listen, O king, to this story that destroys all sins, which a descendant of Bhṛgu once told King Mucukunda.
+
+*Textual reading (transcript → adopted):* `शृणुः` → `शृणु`.
+
+**8.6 — Devanagari mūla**
+
+कश्चित् क्षुद्र-समाचारः प्राणिनां कालसंमतः ॥  
+विचचार महारण्ये घोरः शकुनिलुब्धकः ॥ ६ ॥
+
+**Translation 8.6.** A dreadful fowler of wicked conduct, a veritable death to living creatures, wandered through a great forest.
+
+**8.7 — Devanagari mūla**
+
+काक-कोकिल-कृष्णाङ्गो रूक्ष-वाचा समन्वितः ॥  
+यवमध्यः कृशग्रीवो ह्रस्वपादो महोदरः ॥ ७ ॥
+
+**Translation 8.7.** He was black like a crow or cuckoo, harsh-voiced, narrow-waisted, thin-necked, short-legged, and large-bellied.
+
+*Textual reading (transcript → adopted):* `रुक्षवाचा:` → `रूक्ष-वाचा`.
+
+**8.8 — Devanagari mūla**
+
+नैवम् तस्य सुहृत् कश्चिन् न सम्बन्धी न बान्धवः ॥  
+जनैः सर्वैः परित्यक्तस् तेन रौद्रेण कर्मणा ॥ ८ ॥
+
+**Translation 8.8.** He had neither friend, relation, nor kinsman. Because of his cruel occupation he was abandoned by everyone.
+
+**8.9 — Devanagari mūla**
+
+स वै जालकम् आदाय वने हत्वा च पक्षिणः ॥  
+चकार विक्रयं तेषां पतगानां नराधिप ॥ ९ ॥
+
+**Translation 8.9.** He carried a net, killed birds in the forest, and sold them, O ruler of men.
+
+**8.10 — Devanagari mūla**
+
+एवं प्रवर्त्तमानस्य महान् कालो न बुध्यते ॥  
+तस्य भार्या-सहायस्य शाश्वतं भ्रमतस् तदा ॥  
+दैवयोगविमूढस्य नान्या वृत्तिर् अभून् नृप ॥ १० ॥
+
+**Translation 8.10.** Long years passed as he and his wife wandered ceaselessly in this way. Bewildered by fate, he knew no other livelihood, O king.
+
+**8.11 — Devanagari mūla**
+
+ये नृशंसा दुरात्मानः प्राणिप्राणहरा नराः ॥  
+उद्वेजनीया भूतानां व्याला इव भवन्ति ते ॥ ११ ॥
+
+**Translation 8.11.** Cruel, evil-minded men who take the lives of living beings become terrifying to creatures, like beasts of prey.
+
+**8.12 — Devanagari mūla**
+
+ततः कदाचिद् अस्याथ वनस्थस्याभवत् तदा ॥  
+शातयन्न् इव वृक्षाग्रान् सुमहान् वातसंभ्रमः ॥ १२ ॥
+
+**Translation 8.12.** Once, while he was in the forest, a violent wind arose, seeming to break the treetops.
+
+**8.13 — Devanagari mūla**
+
+मेघसंकुलम् आकाशं विद्युन्मण्डल-मण्डितम् ॥  
+सजलं च मुहूर्तेन नौसार्थेनैव सागरः ॥ १३ ॥
+
+**Translation 8.13.** The sky was covered with clouds and lit by lightning; in a moment it seemed a sea crowded with ships [image and reading uncertain].
+
+**8.14 — Devanagari mūla**
+
+वारिधारासमूहांश् च सम्प्रावर्षच् छतक्रतुः ॥  
+क्षणेन पूरयामास सलिलेन वसुन्धराम् ॥ १४ ॥
+
+**Translation 8.14.** Indra poured down masses of rain and in an instant filled the earth with water.
+
+*Textual reading (transcript → adopted):* `क्षणेन:` → `क्षणेन`.
+
+**8.15 — Devanagari mūla**
+
+ततो धाराकुले काले सो ऽयम् आसीत् तु विह्वलः ॥  
+शीतार्तश् च वने तस्मिन्न् आकुलेनान्तरात्मना ॥  
+उच्चं निम्नं स्थलं वापि न च वेद विहङ्गहा ॥ १५ ॥
+
+**Translation 8.15.** In the torrent the bird-killer became bewildered and tormented by cold. He could no longer tell high ground from low ground.
+
+*Textual reading (transcript → adopted):* `निनं` → `निम्नं`.
+
+**8.16 — Devanagari mūla**
+
+पूरितो हि जलौघेन तस्य मार्गो वनस्य तु ॥  
+पक्षिणो वातवर्षेण भीता लिल्युस् तथापरे ॥  
+मृग-सिंह-वराहाश् च स्थलम् आश्रित्य शेरते ॥ १६ ॥
+
+**Translation 8.16.** Floodwaters submerged his path; frightened birds hid from the wind and rain, while deer, lions, and boars sought higher ground and lay down.
+
+**8.17 — Devanagari mūla**
+
+महता वातवर्षेण त्रासितास् ते वनौकसः ॥  
+भयार्तश् च क्षुधार्तश् च स बभ्राम तदा वने ॥ १७ ॥
+
+**Translation 8.17.** As the forest creatures were frightened by the heavy rain and wind, he wandered there suffering from both fear and hunger.
+
+**8.18 — Devanagari mūla**
+
+सो ऽपश्यत् पतितां भूमौ कपोतीं शीतविह्वलाम् ॥  
+लुब्धकस् तु गृहीत्वा तां कपोतीं पञ्जरे ऽक्षिपत् ॥  
+स्वयं दुःखाभिभूतो ऽपि दुःखं यत् कुरुते परे ॥ १८ ॥
+
+**Translation 8.18.** Seeing a female pigeon fallen on the ground and stupefied by cold, the hunter caught her and put her in a cage, although he himself was overwhelmed by suffering; even sufferers sometimes cause suffering to others.
+
+*Textual reading (transcript → adopted):* `भूमो` → `भूमौ`; `कुरुतेः` → `कुरुते`.
+
+**8.19 — Devanagari mūla**
+
+पापात्मा पापकारित्वात् स प्रसङ्गाद् विमुच्यते ॥  
+स तु शीतैस् तथा गात्रैर् जगामैको वनेचरः ॥  
+सो ऽपश्यद् वन-खण्डं वै नीलमेघसमप्रभम् ॥ १९ ॥
+
+**Translation 8.19.** Because of his sinful acts that evil-minded man was drawn into further calamity [reading uncertain]. Chilled to the bone, the lone wanderer came upon a grove dark as a rain-cloud.
+
+**8.20 — Devanagari mūla**
+
+सेव्यमानं खगानीकैश् छाया-वास-फलार्थिभिः ॥  
+धात्रा तु प्रचुरोत्कृष्ट-प्रयासैः साधु निर्मितम् ॥ २० ॥
+
+**Translation 8.20.** Birds frequented it for shade, lodging, and fruit; it seemed to have been admirably created by the Maker with exceptional care.
+
+*Textual reading (transcript → adopted):* `खगानीके` → `खगानीकैश्`.
+
+**8.21 — Devanagari mūla**
+
+अथाभवत् क्षणेनैव वियद् विमल-तारकम् ॥  
+महत् सर इवोत्फुल्लं कुमुदैश् चारुणोदयम् ॥  
+तारका-कुसुमाकारम् आकाशं निर्मलं महत् ॥ २१ ॥
+
+**Translation 8.21.** Soon the sky grew clear and full of stars, like a great lake blooming with white water lilies at the coming of dawn; the stars were its flowers.
+
+**8.22 — Devanagari mūla**
+
+घनैर्-मुक्तं तदा वा लुब्धकः शीतविह्वलः ॥  
+दिशो ऽवलोकयामास वेलां चैव दुरात्मवान् ॥ २२ ॥
+
+**Translation 8.22.** With the clouds dispersed, the cold-stricken hunter looked in every direction and considered the hour.
+
+*Textual reading (transcript → adopted):* `घनै- तं` → `घनैर्-मुक्तं`.
+
+**8.23 — Devanagari mūla**
+
+दूरे ग्रामनिवासं च तस्माद् देशाद् इति प्रभो ॥  
+कृतबुद्धिर् वने तस्मिन्न् न्यवसद् रजनीं ततः ॥ २३ ॥
+
+**Translation 8.23.** Realizing that the nearest village was far away, he resolved to spend the night in that forest.
+
+**8.24 — Devanagari mūla**
+
+सो ऽञ्जलिं शिरसा कृत्वा वाक्यम् आह वनस्पतिम् ॥  
+शरणं हि गतो ऽस्म्य अद्य देवतास्व् इह भारत ॥ २४ ॥
+
+**Translation 8.24.** Raising his joined hands to his head, he addressed the tree: 'Today, O deities dwelling here, I have sought refuge with you.'
+
+*Textual reading (transcript → adopted):* `न्याप्य्` → `पि च`.
+
+**8.25 — Devanagari mūla**
+
+स शिलायां शिरः कृत्वा पर्णान् आस्तीर्य भूतले ॥  
+प्रसुप्तो लुब्धकस् तत्र शीतार्तश् च तथा क्षुधा ॥ २५ ॥
+
+**Translation 8.25.** He spread leaves over the ground, laid his head upon a stone, and lay down there, afflicted by cold and hunger.
+
+**8.26 — Devanagari mūla**
+
+अथ तस्य तरोः स्कन्धे कपोतः सुचिरोषितः ॥  
+भार्यायां चिरयातायां दुःखितः पर्यदेवयत् ॥ २६ ॥
+
+**Translation 8.26.** On the branch of that tree lived a male pigeon who had long dwelt there. He lamented because his wife had been absent so long.
+
+**8.27 — Devanagari mūla**
+
+वातवर्षो महान् आसीन् न वागच्छति मे प्रिया ॥  
+गृहे तु गृहिणी न स्याद् वनेन सदृशं गृहम् ॥ २७ ॥
+
+**Translation 8.27.** A terrible rainstorm has arisen, and my beloved does not return. Without its mistress, a house is no better than a forest.
+
+**8.28 — Devanagari mūla**
+
+यदि सा रक्त-नेत्रान्ता चित्राङ्गी मधुरस्वरा ॥  
+नाद्यागच्छति मे कान्ता त्यक्ष्ये ऽहं जीवितं ततः ॥ २८ ॥
+
+**Translation 8.28.** If my lovely, red-eyed, beautifully marked, sweet-voiced mate does not return today, I shall give up my life.
+
+**8.29 — Devanagari mūla**
+
+न भुंक्ते मय्य् अभुङ्क्ते तु नाश्नाति स्वामितत्परा ॥  
+तिष्ठत्य् उत्तिष्ठमाने च शेते च शयिते तथा ॥ २९ ॥
+
+**Translation 8.29.** When I do not eat, she does not eat, devoted as she is to her husband; she stands when I stand and lies down when I lie down.
+
+**8.30 — Devanagari mūla**
+
+हृष्टे मयि सुसन्दृष्टा दुःखिते मयि दुःखिता ॥  
+संरुष्टे दीनवदना क्रुद्धे च प्रियवादिनी ॥ ३० ॥
+
+**Translation 8.30.** When I rejoice, she rejoices; when I suffer, she suffers. When I become angry her face falls, yet she speaks affectionately even then.
+
+*Textual reading (transcript → adopted):* `सुरुष्टे` → `संरुष्टे`.
+
+**8.31 — Devanagari mūla**
+
+पतिव्रता पतिप्राणा भर्तुः प्रियहिते रता ॥  
+यस्य स्यात् तादृशी भार्या स धन्यः पुरुषो भुवि ॥ ३१ ॥
+
+**Translation 8.31.** Chaste, devoted to her husband as her very life and intent upon his welfare—blessed is a man who has such a wife on earth.
+
+**8.32 — Devanagari mūla**
+
+वृक्षमूले ऽपि दयिता यदि तिष्ठति तद् गृहम् ॥  
+प्रासादो ऽपि तया हीनः कान्ताराद् अतिरिच्यते ॥ ३२ ॥
+
+**Translation 8.32.** Even the root of a tree is a home if the beloved dwells there; without her even a palace is worse than a wilderness.
+
+*Textual reading (transcript → adopted):* `कांतार।दतिरिच्यते` → `कान्ताराद् अतिरिच्यते`.
+
+**8.33 — Devanagari mūla**
+
+धर्मकामार्थकार्येषु भार्या पुंसः सहायिनी ॥  
+विदेशगमने चास्य सैव विश्वासकारिणी ॥ ३३ ॥
+
+**Translation 8.33.** A wife helps a man in the duties of dharma, desire, and wealth; when he travels abroad, she alone is his trusted companion.
+
+**8.34 — Devanagari mūla**
+
+नास्ति विद्यासमो बन्धुर् नास्ति भार्यासमः सखा ॥  
+नास्ति भार्यासमं लोके नरस्यास्य भेषजम् ॥ ३४ ॥
+
+**Translation 8.34.** No kinsman equals knowledge; no friend equals a wife; in this world no medicine for a man equals his wife.
+
+*Textual reading (transcript → adopted):* `नरस्था- तस्य` → `नरस्यास्य`.
+
+**8.35 — Devanagari mūla**
+
+यस्य भार्या गृहे नास्ति सुप्रिया प्रियवादिनी ॥  
+अरण्ये तेन गन्तव्यं यथारण्यं तथा गृहम् ॥ ३५ ॥
+
+**Translation 8.35.** A man whose dear, sweet-speaking wife is absent from home should go to the forest: to him, home and forest are alike.
+
+**8.36 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं विलपतस् तस्य श्रुत्वा च करुणं बहु ॥  
+गृहीता शकुनिघ्नेन कपोती वाक्यम् अब्रवीत् ॥ ३६ ॥
+
+**Translation 8.36.** Bhīṣma said: Hearing his many pitiful laments, the female pigeon, held captive by the bird-killer, spoke.
+
+*Textual reading (transcript → adopted):* `शकुनिधेन` → `शकुनिघ्नेन`.
+
+**8.37 — Devanagari mūla**
+
+कपोत्युवाच ॥  
+अहो ऽतीव सभाग्याहं यस्या मे दैवतः पतिः ॥  
+असतो वा सतो वापि गुणान् एवम् प्रभाषते ॥ ३७ ॥
+
+**Translation 8.37.** The female pigeon said: How fortunate I am that my husband, whom I regard as my deity, speaks so kindly of my qualities whether they exist or not.
+
+**8.38 — Devanagari mūla**
+
+न सा स्त्रीत्य् अभिभाष्येत यस्या भर्त्ता न तुष्यति ॥  
+तुष्टे भर्तरि नारीणां तुष्टाः स्युः सर्वदेवताः ॥ ३८ ॥
+
+**Translation 8.38.** A woman whose husband is not content with her is not truly called a wife; when the husband is content, all the gods are pleased with the woman [as asserted in the text].
+
+**8.39 — Devanagari mūla**
+
+दावाग्निनैव निर्दग्धा सपुष्पस्तबका लता ॥  
+भस्मीभवतु सा नारी यस्या भर्ता न तुष्यति ॥ ३९ ॥
+
+**Translation 8.39.** Let the woman whose husband is displeased with her be reduced to ashes like a flower-laden creeper burned by a forest fire [the verse's emphatic comparison].
+
+**8.40 — Devanagari mūla**
+
+शृणुष्वावहितः कान्त यत् ते वक्ष्याम्य् अहम् हितम् ॥  
+प्राणैर् अपि त्वया नित्यं संरक्ष्यः शरणागतः ॥ ४० ॥
+
+**Translation 8.40.** Listen attentively, beloved, to what I shall tell you for your good. One who has sought refuge must always be protected, even at the cost of one's life.
+
+*Textual reading (transcript → adopted):* `वक्षाम्यहं` → `वक्ष्याम्य् अहम्`.
+
+**8.41 — Devanagari mūla**
+
+एष शाकुनिकः शेते तव वासं समाश्रितः ॥  
+शीतार्तश् च क्षुधार्तश् च पूजाम् अस्मै समाचर ॥ ४१ ॥
+
+**Translation 8.41.** That bird-catcher sleeps beneath your shelter. He is tormented by cold and hunger; offer him hospitality.
+
+**8.42 — Devanagari mūla**
+
+यो हि कश्चिद् द्विजं हन्याद् हन्याद् गां वा लोकमातरम् ॥  
+शरणागतं तु यो हन्यात् तयोस तुल्यं च पातकम् ॥ ४२ ॥
+
+**Translation 8.42.** The sin of killing one who seeks refuge is said to equal the sin of killing a Brahmin or a cow, the mother of the world.
+
+*Textual reading (transcript → adopted):* `हन्याद्वावं` → `हन्याद् गां`.
+
+**8.43 — Devanagari mūla**
+
+यः सायम् अतिथिं प्राप्तं यथाशक्ति न पूजयेत् ॥  
+स तस्य पुण्यम् आदाय दुष्कृतं च प्रयच्छति ॥ ४३ ॥
+
+**Translation 8.43.** Whoever fails to honor at evening an arriving guest according to his means gives the guest his own merit and receives the guest's demerit.
+
+**8.44 — Devanagari mūla**
+
+सर्वात्मना गृहस्थेन सम्पूज्यो ऽतिथिर् आगतः ॥  
+स हि तस्य परो धर्म इति धर्मव्यवस्थितिः ॥ ४४ ॥
+
+**Translation 8.44.** An arriving guest must be honored by a householder with his whole being, for that is the householder's foremost duty according to the established law of dharma.
+
+**8.45 — Devanagari mūla**
+
+मां चास्य त्वं कृथा द्वेषं मद्-बन्धन-समुद्भवम् ॥  
+स्वकर्मणैव बद्धाहं प्राक्तनैः कर्म-बन्धनैः ॥ ४५ ॥
+
+**Translation 8.45.** Do not hate him on account of my captivity. I am bound by my own past deeds and the bonds of former action.
+
+*Textual reading (transcript → adopted):* `मइंधनसमुद्भवम्` → `मद्-बन्धन-समुद्भवम्`.
+
+**8.46 — Devanagari mūla**
+
+दारिद्र्यरोगदुःखानि बन्धनव्यसनानि च ॥  
+आत्मापराध-वृक्षस्य फलान्येतानि देहिनाम् ॥ ४६ ॥
+
+**Translation 8.46.** Poverty, disease, sorrow, captivity, and calamity are fruits borne by the tree of one's own misdeeds.
+
+**8.47 — Devanagari mūla**
+
+न दाता सुखदुःखानां नापहर्तास्ति कश्चन ॥  
+भुञ्जते स्वकृतान्य् एव तस्मात्त्वं दुःखम् उत्सृज ॥ ४७ ॥
+
+**Translation 8.47.** No one else gives or takes away our happiness and suffering: people experience what they themselves have done. Therefore abandon grief.
+
+**8.48 — Devanagari mūla**
+
+तस्मात्त्वं दुःखम् उत्सृज्य मद्-बन्धन-समुद्भवम् ॥  
+धर्मे मनः समाधाय पूजयैनं यथाविधि ॥ ४८ ॥
+
+**Translation 8.48.** Put away your sorrow over my imprisonment, set your mind upon dharma, and honor him in the prescribed manner.
+
+*Textual reading (transcript → adopted):* `महूं- धनसमुद्भवम्` → `मद्-बन्धन-समुद्भवम्`.
+
+**8.49 — Devanagari mūla**
+
+उपकारिषु यः साधु साधुत्वे तस्य को गुणः ॥  
+अपकारिषु यः साधुः स साधुः सद्भिरुच्यते ॥ ४९ ॥
+
+**Translation 8.49.** What merit is there in behaving well to benefactors alone? The good call a person truly good who behaves well even to those who harm him.
+
+**8.50 — Devanagari mūla**
+
+अपकारिष्व् अपि साधुः साधुत्वम् अनुवर्तते ॥  
+छेत्तारम् अपि गन्धेन सुखयत्य् एव चन्दनम् ॥ ५० ॥
+
+**Translation 8.50.** A good man continues to act rightly even toward wrongdoers. Sandalwood gladdens even the person who cuts it with its fragrance.
+
+**8.51 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+स्वपत्न्यास् तद्-वचः श्रुत्वा हितं धर्मसमन्वितम् ॥  
+उपगम्य ततो हृष्टः कपोतः प्राह लुब्धकम् ॥ ५१ ॥
+
+**Translation 8.51.** Bhīṣma said: Hearing these beneficial and righteous words of his mate, the delighted pigeon approached the hunter and spoke.
+
+*Textual reading (transcript → adopted):* `रुष्टः` → `हृष्टः`.
+
+**8.52 — Devanagari mūla**
+
+कपोत उवाच ॥  
+भद्रं सुस्वागतं ते ऽस्तु ब्रूहि किं करवाणि ते ॥  
+सन्तापश् च न कर्तव्यः स्वगृहे वर्तते भवान् ॥ ५२ ॥
+
+**Translation 8.52.** The pigeon said: Blessings upon you; you are most welcome. Tell me what I may do for you. Do not distress yourself: you are in your own home.
+
+**8.53 — Devanagari mūla**
+
+पथि श्रान्तम् अविज्ञातम् अतिथिं क्षुत्पिपासितम् ॥  
+यो न पूजयते भक्त्या तम् आहुर् ब्रह्म-घातकम् ॥ ५३ ॥
+
+**Translation 8.53.** Whoever fails to honor with devotion an unknown, hungry, thirsty traveler weary from the road is called a Brahmin-killer.
+
+**8.54 — Devanagari mūla**
+
+तन् मे ब्रूहि भवान् क्षिप्रं किं करोमी किमिच्छसि ॥  
+प्रयत्नेन ब्रवीमि त्वां त्वं हि नः शरणागतः ॥ ५४ ॥
+
+**Translation 8.54.** Tell me at once what you want and what I should do. I shall earnestly do it, for you have come to us for refuge.
+
+**8.55 — Devanagari mūla**
+
+शरणागतस्य कर्तव्यम् आतिथ्यम् इह जानता ॥  
+पञ्चयज्ञ-प्रणीतेन गृहस्थेन विशेषतः ॥ ५५ ॥
+
+**Translation 8.55.** One who knows dharma, particularly a householder engaged in the five great sacrifices, should offer hospitality to a person seeking refuge.
+
+**8.56 — Devanagari mūla**
+
+पञ्चयज्ञांस् तु यो मोहान् न करोति गृहाश्रमी ॥  
+तस्य नायं परो लोकस् ततो भवति शाश्वतः ॥ ५६ ॥
+
+**Translation 8.56.** The householder who out of delusion neglects the five sacrifices has neither this world nor the next [the final expression is uncertain].
+
+*Textual reading (transcript → adopted):* `पचयज्ञांस्तु` → `पञ्चयज्ञांस् तु`.
+
+**8.57 — Devanagari mūla**
+
+तद् ब्रूहि त्वं हि विस्रब्धो यन् मह्यं वक्तुम् अर्हसि ॥  
+तत् करिष्याम्य् अहं सर्वं मा च शोके मनः कृथाः ॥ ५७ ॥
+
+**Translation 8.57.** Therefore speak without fear of what you may rightly ask of me. I shall do everything; do not let your mind turn to grief.
+
+**8.58 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तस्य तद्-वचनं श्रुत्वा प्रत्युवाच विहङ्गहा ॥  
+कपोत खलु शीतं मे तस्मात् त्राणं विधीयताम् ॥ ५८ ॥
+
+**Translation 8.58.** Bhīṣma said: Hearing those words, the bird-killer replied: 'Pigeon, I am terribly cold. Provide me with warmth.'
+
+**8.59 — Devanagari mūla**
+
+स त्व् अङ्गारकम् आदाय चानयामास पावकम् ॥  
+ततः शुष्केषु पर्णेषु समदीपयत स्वयं ॥ ५९ ॥
+
+**Translation 8.59.** The pigeon fetched a glowing ember, brought fire, and kindled it himself among dry leaves.
+
+**8.60 — Devanagari mūla**
+
+सुसन्दीप्तं ततः कृत्वा तम् आह शरणागतम् ॥  
+सन्तापयस्व विश्रब्धस् त्वं गात्राण्य् अकुतोभयः ॥ ६० ॥
+
+**Translation 8.60.** When he had made a bright blaze, he said to the refugee: 'Warm your limbs without fear or hesitation.'
+
+*Textual reading (transcript → adopted):* `गा त्राण्यकुतोभयः` → `गात्राण्य् अकुतोभयः`.
+
+**8.61 — Devanagari mūla**
+
+एवमुक्त्वा ततः पक्षी पर्णान् आस्तीर्य भूतले ॥  
+तेन चोक्ते तथेत्य् उक्त्वा व्याधो गात्राण्य् अतापयत् ॥ ६१ ॥
+
+**Translation 8.61.** Having said this, the bird spread leaves on the ground. The hunter agreed and warmed his body by the fire.
+
+**8.62 — Devanagari mūla**
+
+अग्नि-प्रत्यागत-प्राणस् ततः प्राह विहङ्गहा ॥  
+लुब्धक उवाच ॥  
+आहारं देहि मे शीघ्रम् एषा क्षुन् मां हि बाधते ॥  
+स तद्-वचः प्रतिश्रुत्य वाक्यम् आह विहङ्गमः ॥ ६२ ॥
+
+**Translation 8.62.** With his life restored by the fire, the fowler spoke: 'Give me food quickly; hunger torments me.' On hearing him, the bird replied.
+
+*Textual reading (transcript → adopted):* `वाक्यमाड़` → `वाक्यम् आह`.
+
+**8.63 — Devanagari mūla**
+
+कपोत उवाच ॥  
+उपलभ्यं हि जीवामो वयं नित्यं वनेचराः ॥  
+न चास्ति विभवः कश्चिद् येन ते नाशये क्षुधाम् ॥ ६३ ॥
+
+**Translation 8.63.** The pigeon said: We forest-dwellers live on whatever we find. I have no possessions with which to satisfy your hunger.
+
+*Textual reading (transcript → adopted):* `कश्विद्येन` → `कश्चिद् येन`.
+
+**8.64 — Devanagari mūla**
+
+सञ्चयो नास्ति चास्माकं मुनीनाम् इव कानने ॥  
+करोमि प्रत्यहं तात चञ्चु-स्वोदर-पूरणम् ॥ ६४ ॥
+
+**Translation 8.64.** Like the forest ascetics we store nothing. Each day, dear guest, I fill only my own belly with what my beak can gather.
+
+*Textual reading (transcript → adopted):* `चंचुस्वोदरपूरणम्` → `चञ्चु-स्वोदर-पूरणम्`.
+
+**8.65 — Devanagari mūla**
+
+निःस्वस्यागाध-दुःखं तद् अर्थितस्योपजायते ॥  
+यद्य् अर्थिनो भवेत् तादृग् जीवेद् दुःखतरं ततः ॥ ६५ ॥
+
+**Translation 8.65.** A destitute person suffers profound grief when somebody asks for aid; if the petitioner is in like want, the misery becomes still greater [reading uncertain].
+
+*Textual reading (transcript → adopted):* `भवेत्ताहग्जीवे-` → `भवेत् तादृग् जीवेद्`.
+
+**8.66 — Devanagari mūla**
+
+धिङ् मां दुष्कृतकर्माणं कृपणं व्यर्थजीवितम् ॥  
+यो ऽहं विधात्रा विहितः केवलात्मोदरम्भरिः ॥ ६६ ॥
+
+**Translation 8.66.** Shame on my wretched, fruitless life and evil fortune! The Creator has fashioned me solely to fill my own belly.
+
+**8.67 — Devanagari mūla**
+
+सहस्रं भरते कश्चिच् छतम् अन्ये दशापरे ॥  
+मम त्व् अकृतपुण्यस्य दीनस्यात्मापि दुर्भरः ॥ ६७ ॥
+
+**Translation 8.67.** One man sustains a thousand, others a hundred or ten; but I, bereft of merit and helpless, can hardly support even myself.
+
+**8.68 — Devanagari mūla**
+
+पत्रपुष्पफलच्छायामूलपल्लवदारुभिः ॥  
+धन्या महीरुहा येषां विमुखा यान्ति नार्थिनः ॥ ६८ ॥
+
+**Translation 8.68.** Blessed are trees, from which seekers never depart empty-handed: they supply leaves, flowers, fruit, shade, roots, shoots, and wood.
+
+**8.69 — Devanagari mūla**
+
+एकस्याप्य् अतिथेर् अन्नं यः प्रदातुं न शक्नुयात् ॥ ६९ ॥
+
+**Translation 8.69.** [The verse as transmitted breaks off:] 'One who cannot give food to even a single guest ...'
+
+*Textual reading (transcript → adopted):* `शत्रु-` → `शक्नु`.
+
+**8.70 — Devanagari mūla**
+
+न तथा साधयाम्य् एतच् छरीरं व्यर्थजीवितम् ॥  
+यथा न भूयो वक्ष्यामी नास्तीत्य् अतिथिम् आगतम् ॥ ७० ॥
+
+**Translation 8.70.** I shall not preserve this useless life in such a manner that I must again tell a guest who comes to me, 'There is nothing.'
+
+**8.71 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+स निवेद्यैवम् आत्मानं ततस् तं लुब्धकं पुनः ॥  
+उवाच तर्पयिष्ये त्वां स्वधर्मं परिपालयन् ॥ ७१ ॥
+
+**Translation 8.71.** Bhīṣma said: After reproaching himself thus, he spoke again to the hunter: 'I shall satisfy you while fulfilling my own duty.'
+
+**8.72 — Devanagari mūla**
+
+देवतानाम् ऋषीणां च संवादेषु पुनः पुनः ॥  
+श्रुतपूर्वो मया धर्मो महान् अतिथि-पूजने ॥ ७२ ॥
+
+**Translation 8.72.** I have repeatedly heard in the conversations of gods and sages that honoring guests is a great dharma.
+
+**8.73 — Devanagari mūla**
+
+स्वगृहान् आशया प्राप्तं क्षुत्तृष्णाश्रमकर्शितम् ॥  
+पूजयेद् यो ऽतिथिं सम्यग् भवेत् पूतक्रतुर् हि सः ॥ ७३ ॥
+
+**Translation 8.73.** Whoever properly honors a guest who comes hoping for help, exhausted by hunger, thirst, and travel, gains the purity of a completed sacrifice.
+
+*Textual reading (transcript → adopted):* `स्वगृहानाशया प्राप्तः` → `स्वगृहान् आशया प्राप्तं`.
+
+**8.74 — Devanagari mūla**
+
+एवमुक्त्वा स धर्मात्मा प्रहृष्टेनान्तरात्मना ॥  
+तमग्निं त्रिः परिक्रम्य प्रविवेश स्ववेश्मवत् ॥ ७४ ॥
+
+**Translation 8.74.** With his mind filled with joy, the righteous bird said this, circled the fire three times, and entered it as though entering his own home.
+
+**8.75 — Devanagari mūla**
+
+ततस् तं लुब्धको दृष्ट्वा कृपया भृश-पीडितः ॥  
+कपोतम् अग्निं पतितं वाक्यम् एतद् अभाषत ॥ ७५ ॥
+
+**Translation 8.75.** Seeing the pigeon fall into the flames, the hunter was overcome with compassion and said these words.
+
+**8.76 — Devanagari mūla**
+
+लुब्धक उवाच ॥  
+किम् ईदृशं नृशंसेन मया कृतम् अबुद्धिना ॥  
+यावज्जीवम् इदं पापं हृदयं मे धक्ष्यति ॥ ७६ ॥
+
+**Translation 8.76.** The hunter said: What a dreadful deed I, a senseless and cruel man, have committed! This sin will burn in my heart as long as I live.
+
+*Textual reading (transcript → adopted):* `प्रक्ष्यति` → `धक्ष्यति`.
+
+**8.77 — Devanagari mūla**
+
+यः करोति नरः पापं न तस्यात्मा ध्रुवं प्रियः ॥  
+आत्मना च कृतं पापम् आत्मनैवोपभुज्यते ॥ ७७ ॥
+
+**Translation 8.77.** A person who commits sin surely cannot love his own self, for whatever sin one does oneself, one must oneself experience its fruits.
+
+**8.78 — Devanagari mūla**
+
+पापं चिन्तयते यस् तु ब्रवीति च करोति च ॥  
+स पापनिरतो नित्यं पाप-योनिषु जायते ॥ ७८ ॥
+
+**Translation 8.78.** Whoever thinks, speaks, and acts sinfully and is always devoted to sin is born among sinful kinds of beings.
+
+**8.79 — Devanagari mūla**
+
+पूर्व प्रदेशाः शुचयः परिहर्तव्यतां गताः ॥  
+अस्य देहस्य दौरात्म्याच् छ्मशानान्ताः स्थलादयः ॥ ७९ ॥
+
+**Translation 8.79.** Places once regarded as pure come to be avoided because of the wickedness of this body, even as places [are avoided] at the edge of a cremation-ground [reading uncertain].
+
+**8.80 — Devanagari mūla**
+
+ये पापाचरणान्य् एव मूर्ध्नि कुर्युर् अशङ्किताः ॥  
+स कायः परिपीडायै धार्यताम् इह को ऽनयः ॥ ८० ॥
+
+**Translation 8.80.** If people fearlessly heap sinful deeds upon this body, what reason can there be to maintain that body only for suffering [reading uncertain]?
+
+**8.81 — Devanagari mūla**
+
+सो ऽहं पाप-मतिश् चैव पापाचार-रतस् तथा ॥  
+पतिष्यामी महाघोरे नरके नात्र संशयः ॥ ८१ ॥
+
+**Translation 8.81.** I am evil in thought and devoted to evil conduct; I shall surely fall into a most dreadful hell.
+
+*Textual reading (transcript → adopted):* `महाचोरे` → `महाघोरे`.
+
+**8.82 — Devanagari mūla**
+
+कृमयो भस्म विष्ठा च यस्यावस्थेयम् ईदृशी ॥  
+कथं कायस्य तस्यार्थे पापं वै कुरुते नरः ॥ ८२ ॥
+
+**Translation 8.82.** This body ends as worms, ashes, or filth; how does a person commit sin for the sake of a body that has such a fate?
+
+*Textual reading (transcript → adopted):* `कुमयो` → `कृमयो`.
+
+**8.83 — Devanagari mūla**
+
+कथं तु पापकर्माणो नरा रात्रिषु शेरते ॥  
+मरणान्तरिता येषां नरके तीव्रवेदना ॥ ८३ ॥
+
+**Translation 8.83.** How do sinners sleep at night when, after death, they face the terrible agonies of hell?
+
+**8.84 — Devanagari mūla**
+
+अहो खलु कपोतेन स्वदेहं संप्रयच्छता ॥  
+आतिथ्य-धर्मः सुमहान् दर्शितो गृहमेधिनाम् ॥ ८४ ॥
+
+**Translation 8.84.** How great is the householder's duty of hospitality which that pigeon has shown by giving his very body!
+
+*Textual reading (transcript → adopted):* `कंपोतेन` → `कपोतेन`.
+
+**8.85 — Devanagari mūla**
+
+धिङ् मां दुष्कृत-कर्माणं पापेषु कृतनिश्चयम् ॥  
+शुभं कर्म परित्यज्य यो ऽहं हिंसारतः सदा ॥ ८५ ॥
+
+**Translation 8.85.** Shame on me, whose acts are wicked and whose mind is fixed on sin, for I abandoned good deeds and always delighted in violence.
+
+**8.86 — Devanagari mūla**
+
+यो हिंसकानि भूतानि हिनस्त्य् आत्मसुखेच्छया ॥  
+स जीवंश् च मृतश् चैव न किञ्चित् सुखम् एधते ॥ ८६ ॥
+
+**Translation 8.86.** One who harms other living beings for his own pleasure finds no happiness, either in life or after death.
+
+**8.87 — Devanagari mūla**
+
+ूनं मम नृशंसस्य कपोतेन महात्मना ॥  
+प्रयच्छता स्वमांसानि प्रत्यादेशः प्रदर्शितः ॥ ८७ ॥
+
+**Translation 8.87.** Surely that magnanimous pigeon, offering his own flesh, has shown a rebuke and a lesson to cruel me.
+
+**8.88 — Devanagari mūla**
+
+अद्यप्रभृति देहं स्वं सर्वभोगविवर्जितम् ॥  
+तोय-स्वल्पम् इव ग्रीष्मः शोधयिष्याम्य् अहम् स्वयं ॥ ८८ ॥
+
+**Translation 8.88.** From this very day I shall purify my body by renouncing all enjoyments, as the summer heat dries up a little water.
+
+**8.89 — Devanagari mūla**
+
+शीतवातातपसहः कृशो ऽथ मलिनस् तथा ॥  
+उपवासैर् बहुविधैश् चरिष्ये धर्मम् उत्तमम् ॥ ८९ ॥
+
+**Translation 8.89.** Enduring cold, wind, and heat, becoming emaciated and covered in dust, I shall practice the highest dharma through many kinds of fasting.
+
+**8.90 — Devanagari mūla**
+
+नापः पुनन्ति पापानि न शिला नापि चाश्रमाः ॥  
+आत्मा पुनाति स्वात्मानं यदि पापान् निवर्तते ॥ ९० ॥
+
+**Translation 8.90.** Neither water, stones, nor hermitages cleanse sins. The self purifies itself when it ceases from sinful acts.
+
+**8.91 — Devanagari mūla**
+
+आत्मैव स्वात्मनो बन्धुर् आत्मैव रिपुर् आत्मनः ॥  
+बन्धुर् आत्मात्मनस् तस्य येनैवात्मात्मना जितः ॥ ९१ ॥
+
+**Translation 8.91.** The self is its own friend and its own enemy; the self becomes its own friend when it is conquered by itself.
+
+**8.92 — Devanagari mūla**
+
+आत्मनैव यदात्मानम् अहितभ्यो निवारयेत् ॥  
+को ऽन्यो ऽधिकतरस् तस्माद् आत्मानं वारयिष्यति ॥ ९२ ॥
+
+**Translation 8.92.** When one restrains oneself from harmful acts by one's own effort, what other restrainer could be better than oneself?
+
+**8.93 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्थं धर्मप्रभावेण धार्मिकेण समागमात् ॥  
+धर्मे बभूवास्य मतिः पापस्यापि युधिष्ठिर ॥ ९३ ॥
+
+**Translation 8.93.** Bhīṣma said: Thus, O Yudhiṣṭhira, through the influence of dharma and contact with a righteous being, even that sinner turned his mind toward righteousness.
+
+**8.94 — Devanagari mūla**
+
+ततो यष्टिं शलाकां च जालकं पञ्जरं तथा ॥  
+बभञ्ज लुब्धको दीनां कपोतीं च मुमोच ह ॥ ९४ ॥
+
+**Translation 8.94.** The hunter broke his staff, pegs, net, and cage, and released the suffering female pigeon.
+
+**8.95 — Devanagari mūla**
+
+लुब्धकेन ततो मुक्ता दृष्ट्वाग्नौ पतितं पतिम् ॥  
+कपोती विललापार्ता शोक-संविग्न-मानसा ॥ ९५ ॥
+
+**Translation 8.95.** Freed by the hunter and seeing her mate fallen into the fire, the female pigeon lamented, distraught with grief.
+
+**8.96 — Devanagari mūla**
+
+कपोत्युवाच ॥  
+नाहं ते विप्रियं कान्त कदाचिद् अपि संस्मरे ॥  
+सभाग्या लभते नारी गुणाढ्यं त्वादृशं पतिम् ॥ ९६ ॥
+
+**Translation 8.96.** The female pigeon said: Beloved, I can never remember you doing anything displeasing to me. Fortunate is the woman who obtains a husband rich in virtues like you.
+
+**8.97 — Devanagari mūla**
+
+पुष्पितेषु वनान्तेषु नदीनां पुलिनेषु च ॥  
+केदारेषु च शैलानां रमिताहं त्वया सह ॥ ९७ ॥
+
+**Translation 8.97.** In flowering forests, on the sandy banks of rivers, and in the valleys of mountains, I delighted in your company.
+
+*Textual reading (transcript → adopted):* `वनायेषु` → `वनान्तेषु`.
+
+**8.98 — Devanagari mūla**
+
+न कार्यम् अद्य मे नाथ जीवितेन त्वया विना ॥  
+दीनायाः पतिहीनायाः किं तस्या जीविते फलम् ॥ ९८ ॥
+
+**Translation 8.98.** Without you, my lord, life now has no use for me. What benefit can life have for a miserable woman bereft of her husband?
+
+**8.99 — Devanagari mūla**
+
+मितं ददाति हि पिता मितं भ्राता मितं सुतः ॥  
+अमितस्य हि दातारं भर्त्तारं का न पूजयेत् ॥ ९९ ॥
+
+**Translation 8.99.** A father, brother, or son gives only in limited measure. What woman would not honor a husband who gives without measure?
+
+**8.100 — Devanagari mūla**
+
+अपि कोटिधना नारी बहु-पुत्र-सुहृद्-वृता ॥  
+शोच्या भवति बन्धूनां पतिहीना विहङ्गम ॥ १०० ॥
+
+**Translation 8.100.** Even a woman of immense wealth, surrounded by many sons and friends, is an object of pity to her relatives when she has lost her husband, O bird.
+
+*Textual reading (transcript → adopted):* `बहुपुत्रसुद्ध- द्वता` → `बहु-पुत्र-सुहृद्-वृता`.
+
+**8.101 — Devanagari mūla**
+
+गन्धैर् माल्यैस् तथा धूपैर् विचित्रैर् भूषणैर् अपि ॥  
+वासोभिः शयनीयैश् च विधवा किं करिष्यति ॥ १०१ ॥
+
+**Translation 8.101.** What can a widow do with fragrances, garlands, incense, varied jewels, fine clothes, or beds?
+
+**8.102 — Devanagari mūla**
+
+वैधव्यसदृशं दुःखं स्त्रीणामन्यन् न विद्यते ॥  
+धन्यास् ता योषितो यास् तु म्रियन्ते भर्तुर् अग्रतः ॥ १०२ ॥
+
+**Translation 8.102.** For women there is no sorrow like widowhood. Blessed, the verse says, are those women who die before their husbands.
+
+*Textual reading (transcript → adopted):* `म्रियते` → `म्रियन्ते`.
+
+**8.103 — Devanagari mūla**
+
+कीदृशं नाम तद्-दुःखं... मतः कष्टतरं खलु ॥  
+भविष्यत्य् अपरं यन् मे प्राणान् अपहरिष्यति ॥ १०३ ॥
+
+**Translation 8.103.** What might that sorrow be, still more terrible than death, which will snatch away my life? [This line is defective in the supplied text.]
+
+**8.104 — Devanagari mūla**
+
+नातंत्री वाद्यते वीणा नाचको भ्रमते रथः ॥  
+नापतिः सुखम् आप्नोति नारी बंधुशतैरपि ॥ १०४ ॥
+
+**Translation 8.104.** A lute does not sound without strings, nor does a chariot move without its driver. A woman, the verse says, gains no happiness without her husband, even amid a hundred relatives.
+
+**8.105 — Devanagari mūla**
+
+दरिद्रो व्यसनी वृद्धो व्याधितो विकलस् तथा ॥  
+पतितः कृपणो दीनः स्त्रीणां भर्त्ता परा गतिः ॥ १०५ ॥
+
+**Translation 8.105.** Whether poor, unfortunate, old, sick, disabled, fallen, helpless, or distressed, a husband is the supreme refuge for women [as voiced by the speaker].
+
+**8.106 — Devanagari mūla**
+
+नास्ति भर्तृ-समो धर्मो नास्ति धर्म-समः सुहृत् ॥  
+नास्ति धर्म-समो नाथो नास्ति भर्तृ-समा गतिः ॥ १०६ ॥
+
+**Translation 8.106.** No dharma equals devotion to a husband, no friend equals dharma; no protector equals dharma, and no goal equals the husband [as the speaker declares].
+
+**8.107 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं विलप्य बहुशः कृपणं भृश-दुःखितां ॥  
+पति-व्रताथ संदीप्तं तम् एवाग्निं विवेश सा ॥ १०७ ॥
+
+**Translation 8.107.** Bhīṣma said: Having repeatedly lamented thus, in utter distress the devoted wife entered the very fire in which her husband had burned.
+
+*Textual reading (transcript → adopted):* `वात्रिं` → `वाग्निं`.
+
+**8.108 — Devanagari mūla**
+
+ततो दिव्याम्बर-धरं दिव्याभरण-भूषितम् ॥  
+दिवि दिव्य-विमान-स्थं भर्तारं स्वं ददर्श सा ॥ १०८ ॥
+
+**Translation 8.108.** There she saw her husband in heaven, wearing celestial garments and ornaments and seated upon a heavenly chariot.
+
+**8.109 — Devanagari mūla**
+
+कपोतेन च सा दृष्टा कपोती दिव्य-रूपिणी ॥  
+हर्षेण महताविष्टः परिष्वज्येदम् अब्रवीत् ॥ १०९ ॥
+
+**Translation 8.109.** The pigeon saw his mate in divine form, embraced her with great joy, and spoke.
+
+**8.110 — Devanagari mūla**
+
+कपोत उवाच ॥  
+अहो माम् अनुगच्छन्त्या कृतं साधु त्वया शुभे ॥  
+क्षण-मात्रेण दुःखेन सुखम् अत्यंतम् ऊर्जितम् ॥ ११० ॥
+
+**Translation 8.110.** The pigeon said: Noble one, you have done well to follow me. Through a moment's pain, you have won exceedingly great and lasting happiness.
+
+**8.111 — Devanagari mūla**
+
+तिस्रः कोट्यो ऽर्द्ध-कोटी च यानि रोमाणि मानुषे ॥  
+तावत्-कालं वसेत्स्वर्गे भर्त्तारं यानुगच्छति ॥ १११ ॥
+
+**Translation 8.111.** For as long as the three and a half crores of hairs said to be upon a human body [serve as a measure], a wife who follows her husband is said to dwell in heaven.
+
+**8.112 — Devanagari mūla**
+
+व्याल-ग्राही यथा व्यालं बलाद् उद्धरते बिलात् ॥  
+तथा स्त्री पतिम् उद्धृत्य तेनैव सह मोदते ॥ ११२ ॥
+
+**Translation 8.112.** As a snake-catcher pulls a snake forcibly from its hole, so a wife rescues her husband and rejoices together with him.
+
+*Textual reading (transcript → adopted):* `बुद्धत्य` → `उद्धृत्य`.
+
+**8.113 — Devanagari mūla**
+
+दुर्वृत्तं वा सुवृत्तं वा सर्व-पाप-रतं तथा ॥  
+भर्त्तारं तारयत्य् एषा भार्या धर्म-विनिश्चया ॥ ११३ ॥
+
+**Translation 8.113.** Whether a husband is ill-conducted or well-conducted, or given to every sin, a wife steadfast in her duty delivers him [as asserted within the narrative].
+
+*Textual reading (transcript → adopted):* `निश्वया` → `निश्चया`.
+
+**8.114 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवम् उक्त्वा स धर्मात्मा कपोतः सह भार्यया ॥  
+दिव्यं विमानम् आरुह्य मुमुदे देववच् चिरम् ॥ ११४ ॥
+
+**Translation 8.114.** Bhīṣma said: Having spoken, the righteous pigeon boarded a celestial chariot with his wife and rejoiced long like a god.
+
+**8.115 — Devanagari mūla**
+
+लुब्धको ऽपि ततो राजन् वैराग्यं परमाश्रितः ॥  
+महा-प्रस्थानम् आश्रित्य जगाम दिशम् उत्तराम् ॥ ११५ ॥
+
+**Translation 8.115.** The hunter too, O king, embraced supreme renunciation, entered upon the Great Departure, and went northward.
+
+**8.116 — Devanagari mūla**
+
+त्यक्त्वा कामं भयं लोभं दंभं क्रोधं मदं तथा ॥  
+अहंकारम् असूयां च मानं मत्सरम् एव च ॥ ११६ ॥
+
+**Translation 8.116.** He relinquished desire, fear, greed, hypocrisy, anger, pride, egoism, malice, conceit, and envy.
+
+**8.117 — Devanagari mūla**
+
+सम-दुःख-सुखो भूत्वा सम-लोष्टाश्म-कांचनः ॥  
+अभयं सर्व-भूतेभ्यो दत्त्वा वाक्चित्त-कर्मभिः ॥ ११७ ॥
+
+**Translation 8.117.** He became equal-minded in pleasure and pain, held clay, stone, and gold alike, and offered fearlessness to every being in speech, thought, and deed.
+
+*Textual reading (transcript → adopted):* `क्वित्त` → `क्चित्त`.
+
+**8.118 — Devanagari mūla**
+
+एवं स कृत्वा संकल्पं निर्द्वन्द्वः संयतेंद्रियः ॥  
+विवेश तद् वनं घोरं बहु-व्याल-समाकुलम् ॥ ११८ ॥
+
+**Translation 8.118.** Having resolved thus, free from the pairs of opposites and with senses restrained, he entered the dreadful forest filled with wild animals.
+
+*Textual reading (transcript → adopted):* `द्वद्रः` → `द्वन्द्वः`.
+
+**8.119 — Devanagari mūla**
+
+स-कंटक-विभिन्नांगो लोहितो विकृत-च्छविः ॥  
+विचचार वने तस्मिञ् जडो ऽन्ध-बधिराकृतिः ॥ ११९ ॥
+
+**Translation 8.119.** His limbs were cut by thorns and stained with blood, his appearance disfigured; he wandered the forest unresponsive, as if blind and deaf.
+
+**8.120 — Devanagari mūla**
+
+तदोत्थितो महांस् तत्र वेणु-संघर्ष-जो ऽनलः ॥  
+स तद् वने ददाहाशु युगांताग्निसमप्रभः ॥ १२० ॥
+
+**Translation 8.120.** Then a great fire arose from bamboo rubbing against bamboo and quickly burned through the forest, bright as the fire at the end of an age.
+
+**8.121 — Devanagari mūla**
+
+तं दृष्ट्वाद्भुतम् आयांतं दावाग्निम् अति-भीषणम् ॥  
+लुब्धको ऽभिमुखः प्रायात् प्रहृष्टान्तरात्मना ॥ १२१ ॥
+
+**Translation 8.121.** Seeing the marvelous, terrifying forest fire approaching, the hunter went joyfully toward it.
+
+*Textual reading (transcript → adopted):* `हृ- नांतरात्मना` → `हृष्टान्तरात्मना`.
+
+**8.122 — Devanagari mūla**
+
+ततस् तेनाग्निना दग्धः स सद्यः क्षीण-किल्विषः ॥  
+दिव्यं विमानम् आस्थाय जगाम त्रिदशालयम् ॥ १२२ ॥
+
+**Translation 8.122.** Burned by that fire, with his sins at once exhausted, he mounted a celestial chariot and reached the dwelling of the gods.
+
+**8.123 — Devanagari mūla**
+
+एवं खलु कपोतश् च कपोती च पतिव्रता ॥  
+लुब्धकश् च गतः स्वर्गे धर्मं कृत्वा सु-दुष्करम् ॥ १२३ ॥
+
+**Translation 8.123.** Thus the pigeon, its devoted mate, and the hunter all reached heaven through the performance of most difficult dharma.
+
+**8.124 — Devanagari mūla**
+
+वैशंपायन उवाच ॥  
+यापि च एवं-विधा नारी भर्तारम् अनुगच्छति ॥  
+सा भर्तृ-सहिता स्वर्गे कपोतीव विराजते ॥ १२४ ॥
+
+**Translation 8.124.** Vaiśampāyana said: A woman who likewise follows her husband is resplendent in heaven together with him, like the female pigeon [the transmitted verse numeral is defective].
+
+*Textual reading (transcript → adopted):* `२४ (transmitted verse number)` → `१२४ (sequence-restored verse number)`.
+
+**8.125 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवम् एषा पुरा राजन् लुब्धकस्य महात्मनः ॥  
+कपोतस्य च संसर्गाद् गतिः पूज्येन कर्मणा ॥ १२५ ॥
+
+**Translation 8.125.** Bhīṣma said: Thus, O king, the destiny of that hunter was transformed through contact with the great-souled pigeon and through a deed worthy of honor.
+
+*Textual reading (transcript → adopted):* `तक- न्य` → `तस्य च`.
+
+**8.126 — Devanagari mūla**
+
+युधिष्ठिर महान् एव धर्मो धर्म-भृतां वर ॥  
+कथितस् ते महाबाहो सर्व-पाप-प्रणाशनः ॥ १२६ ॥
+
+**Translation 8.126.** Yudhiṣṭhira, mighty-armed best of those who uphold dharma, I have explained to you this great dharma, which destroys all sins.
+
+**8.127 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेंद्र धर्म-निष्ठित-मानसः । सर्व-भूत-हितार्थाय कुरु कार्यम् अतन्द्रितः ॥ १२७ ॥
+
+**Translation 8.127.** Therefore, O king, with your mind firmly fixed on dharma, diligently perform deeds for the welfare of every living being.
+
+**8.128 — Devanagari mūla**
+
+य इदम् शृणुयान् नित्यं कपोताख्यानम् उत्तमम् ॥  
+विमुक्तः सर्व-पापेभ्यो विष्णु-लोकं स गच्छति ॥ १२८ ॥
+
+**Translation 8.128.** Whoever regularly hears this excellent story of the pigeon is freed from all sins and reaches Viṣṇu's world.
+
+**8.129 — Devanagari mūla**
+
+कपोतम् अग्नौ पतितं निराकुलं निरीक्ष्य शांतिं प्रययौ स लुब्धकः ॥  
+ततः कपोती च ययौ तदा दिवं स चापि चैवं सु-महात्म-संगमात् ॥ १२९ ॥
+
+**Translation 8.129.** Watching the undisturbed pigeon fall into the fire, the hunter attained peace. The female pigeon then went to heaven, and he too reached it through association with a great soul.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये कपोताख्यानं नामाष्टमो ऽध्यायः ॥ ८ ॥
+
+**Translation of colophon.** Thus ends Chapter 8, concerning The story of the pigeons, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 9 — Crossing beyond difficulties**
+**दुर्गा-तितरणोपाख्यानम्**
+
+**9.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+क्लिश्यमानेषु भूतेषु तैस्तैर्भावैस्ततस्ततः ॥  
+दुर्गाण्य् अभितरेत्केन तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 9.1.** Yudhiṣṭhira said: When living beings suffer from one misfortune after another, through what means may they cross such difficulties? Tell me, grandfather.
+
+**9.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+आश्रमेषु यथोक्तेषु यथोक्तं वै द्विजातयः ॥  
+वर्तते संयतात्मानो दुर्गाण्य् अतितरंति ते ॥ २ ॥
+
+**Translation 9.2.** Bhīṣma said: Twice-born people who live with self-restraint according to the rules laid down for their respective stages of life cross beyond difficulties.
+
+**9.3 — Devanagari mūla**
+
+ये न हिंसन्ति भूतानि कर्मणा मनसा गिरा ॥  
+आनृशंस्य-रतात्मानो दुर्गाण्य् अतितरंति ते ॥ ३ ॥
+
+**Translation 9.3.** Those who injure no living being by deed, thought, or word and are devoted to compassion cross beyond difficulties.
+
+**9.4 — Devanagari mūla**
+
+ये ऽग्निहोत्र-परा नित्यं नित्यं चातिथि-पूजकाः ॥  
+नित्यं स्वाध्याय-शीलाश् च दुर्गाण्य तितरंति ते ॥ ४ ॥
+
+**Translation 9.4.** Those constantly devoted to the sacred fire-offering, to honoring guests, and to Vedic self-study cross beyond difficulties.
+
+**9.5 — Devanagari mūla**
+
+ये न मानम् इहेच्छंति मानयंति च ये परान् ॥  
+व्यथिता नावमानेन दुर्गाण्य् अतितरंति ते ॥ ५ ॥
+
+**Translation 9.5.** Those who do not desire honors for themselves but honor others, and who are not distressed by disrespect, cross beyond difficulties.
+
+**9.6 — Devanagari mūla**
+
+ये वासुदेवम् अर्चन्ति कर्मणा मनसा गिरा ॥  
+सर्व-पाप-विनिर्मुक्ता दुर्गाण्य् अतितरंति ते ॥ ६ ॥
+
+**Translation 9.6.** Those who worship Vāsudeva in deed, thought, and word, becoming freed from all sins, cross beyond difficulties.
+
+*Textual reading (transcript → adopted):* `मचैति` → `अर्चन्ति`.
+
+**9.7 — Devanagari mūla**
+
+धर्मार्थ जीवितं येषां संतानार्थं च मैथुनम् ॥  
+कायार्थं भोजनं चैव दुर्गाण्य् अतितरंति ते ॥ ७ ॥
+
+**Translation 9.7.** Those whose lives are for dharma, whose sexual union is for children, and whose eating is for bodily maintenance cross beyond difficulties.
+
+**9.8 — Devanagari mūla**
+
+मातृवत्-स्वसृवच् चापि तथा दुहितृवच् च ये ॥  
+पर-दारेषु वर्तते दुर्गाण्य् अतितरंति ते ॥ ८ ॥
+
+**Translation 9.8.** Those who regard other men's wives as they would their mother, sister, or daughter cross beyond difficulties.
+
+**9.9 — Devanagari mūla**
+
+ये सदा शांत-मनसो योग-ध्यान-परायणाः ॥  
+सत्ये स्थिता महा-भागा दुर्गाण्य् अतितरंति ते ॥ ९ ॥
+
+**Translation 9.9.** The noble who always have peaceful minds, are devoted to meditation and yoga, and stand firm in truth cross beyond difficulties.
+
+**9.10 — Devanagari mūla**
+
+ये ऽधिक्षिप्ता न कुप्यंति न हिंसन्ति च हिंसिताः ॥  
+सर्व-भूत-सहा दांता दुर्गाण्य् अतितरंति ते ॥ १० ॥
+
+**Translation 9.10.** Those who do not grow angry when insulted, nor injure those who injure them, who endure all beings and master themselves, cross beyond difficulties.
+
+*Textual reading (transcript → adopted):* `हिंसति` → `हिंसन्ति`.
+
+**9.11 — Devanagari mūla**
+
+कृच्छ्रेण वर्तमानाश् च ये न याचंति कञ्चन ॥  
+संतोषाभिरता धीरा दुर्गाण्य् अतितरंति ते ॥ ११ ॥
+
+**Translation 9.11.** Those who do not beg from anyone even in hardship, but remain steadfast and contented, cross beyond difficulties.
+
+**9.12 — Devanagari mūla**
+
+आहवेषु च ये शूरास् त्यक्त्वा मरणजं भयम् ॥  
+धर्मेण जयम् इच्छंति दुर्गाण्य् अतितरंति ते ॥ १२ ॥
+
+**Translation 9.12.** Heroes who in battle abandon the fear of death and seek victory in accordance with dharma cross beyond difficulties.
+
+**9.13 — Devanagari mūla**
+
+ये तपांसि च तप्यंति कौमारे ब्रह्मचारिणः ॥  
+जितेंद्रिया जित-क्रोधा दुर्गाण्य् अतितरंति ते ॥ १३ ॥
+
+**Translation 9.13.** Those who practice austerities and celibacy from youth and conquer their senses and anger cross beyond difficulties.
+
+**9.14 — Devanagari mūla**
+
+येभ्यो न केचित् त्रस्यंति न त्रस्यंति कुतश् च ये ॥  
+येषाम् आत्म-समो लोको दुर्गाण्य् अतितरन्ति ते ॥ १४ ॥
+
+**Translation 9.14.** Those whom no one fears and who themselves fear no one, and to whom the world is as dear as their own self, cross beyond difficulties.
+
+**9.15 — Devanagari mūla**
+
+ये पापानि न कुर्वन्ति कर्मणा मनसा गिरा ॥  
+कर्मैक-निष्ठ-मनसो दुर्गाण्य् अतितरंति ते ॥ १५ ॥
+
+**Translation 9.15.** Those who commit no sin through thought, word, or deed and keep their minds fixed upon their proper duty cross beyond difficulties.
+
+*Textual reading (transcript → adopted):* `कुर्वेति` → `कुर्वन्ति`.
+
+**9.16 — Devanagari mūla**
+
+ये निवृत्ताः परस्वेभ्यो मनो-वाक्कायतः सदा ॥  
+पर-श्रिया न तप्यन्ते दुर्गाण्य् अतितरंति ते ॥ १६ ॥
+
+**Translation 9.16.** Those who always refrain from taking others' property by mind, speech, or body, and do not envy another's prosperity, cross beyond difficulties.
+
+*Textual reading (transcript → adopted):* `वाह्नायतः` → `वाक्कायतः`.
+
+**9.17 — Devanagari mūla**
+
+निवृत्ता ये च मांसेभ्यः पृषन्-मांसेभ्य एव च ॥  
+निवृत्ता ये च मद्येभ्यो दुर्गाण्य् अतितरंति ते ॥ १७ ॥
+
+**Translation 9.17.** Those who abstain from meat, including [a particular kind of] flesh, and from intoxicating liquor cross beyond difficulties [the expression 'pṛṣan-māṃsa' is uncertain].
+
+**9.18 — Devanagari mūla**
+
+ये वदंतीह सत्यानि प्राण-त्यागे ऽप्य् उपस्थिते ॥  
+प्रमाण-भूता भूतानां दुर्गाण्य् अतितरंति ते ॥ १८ ॥
+
+**Translation 9.18.** Those who speak the truth even when facing the sacrifice of their lives and whose word is a standard for other beings cross beyond difficulties.
+
+**9.19 — Devanagari mūla**
+
+दुर्बलार्थं बलं येषामर्थो दानार्थम् एव च ॥  
+अरत्य्-अर्थम् अधीतं च दुर्गाण्य् अतितरंति ते ॥ १९ ॥
+
+**Translation 9.19.** Those whose strength serves the weak, whose wealth serves giving, and whose learning is for overcoming discontent [reading uncertain] cross beyond difficulties.
+
+**9.20 — Devanagari mūla**
+
+परैः परिगृहीतं यत् तृणम् अप्य् अटवी-गतम् ॥  
+काष्ठं वा नोपगृहंति दुर्गाण्य् अतितरंति ते ॥ २० ॥
+
+**Translation 9.20.** Those who take neither grass nor wood claimed by another, even when found in a wilderness, cross beyond difficulties.
+
+**9.21 — Devanagari mūla**
+
+अनादि-निधने ये च जगतां प्रभवाप्यये ॥  
+भक्ता नारायणे देवे दुर्गाण्य् अतितरंति ते ॥ २१ ॥
+
+**Translation 9.21.** Those devoted to the deity Nārāyaṇa, without beginning or end and the source and dissolution of the worlds, cross beyond difficulties.
+
+**9.22 — Devanagari mūla**
+
+मंगल्ये मांगले चैव सर्व-पाप-प्रणाशने ॥  
+भक्तास् त्रिविक्रमे देवे दुर्गाण्य् अतितरंति ते ॥ २२ ॥
+
+**Translation 9.22.** Those devoted to the auspicious deity Trivikrama, who removes all sins, cross beyond difficulties.
+
+**9.23 — Devanagari mūla**
+
+दुःखावर्तेतमोधारे धर्माधर्म-जले तथा ॥  
+क्रोध-पङ्के मद-ग्राहे लोभ-बुद्बुद-संकुले ॥ २३ ॥
+
+**Translation 9.23.** In the ocean of worldly existence there are whirlpools of suffering, currents of darkness, waters of dharma and adharma, mud of anger, crocodiles of pride, and bubbles of greed.
+
+*Textual reading (transcript → adopted):* `वतें` → `वर्ते`; `पके` → `पङ्के`; `बुद्धद` → `बुद्बुद`.
+
+**9.24 — Devanagari mūla**
+
+मोह-गंभीर-पाताले काम-यान-विभूषिते ॥  
+मज्जन्तं तारयत्य् एको विष्णुः संसार-सागरे ॥ २४ ॥
+
+**Translation 9.24.** Its abyss is delusion, and desire is its vessel [image uncertain]. Viṣṇu alone rescues the one drowning in that ocean of worldly existence.
+
+**9.25 — Devanagari mūla**
+
+दुर्गा-तितरणं चेदं ये पठन्ति सदादृताः ॥  
+श्रावयन्ति च विप्रेभ्यो दुर्गाण्य् अतितरन्ति ते ॥ २५ ॥
+
+**Translation 9.25.** Those who read this account of crossing difficulties with constant devotion and recite it to Brahmins cross beyond difficulties.
+
+*Textual reading (transcript → adopted):* `तिं` → `ति`; `पठति` → `पठन्ति`; `श्रावयति` → `श्रावयन्ति`.
+
+**9.26 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं मया तत्त्वेन भारत । यथा तरन्ति दुर्गाणि कर्मभिः प्रेत्य मानवाः ॥ २६ ॥
+
+**Translation 9.26.** Thus, O Bhārata, I have faithfully told you how human beings through their deeds cross beyond misfortunes after death.
+
+*Textual reading (transcript → adopted):* `तरांत` → `तरन्ति`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये दुर्गा-तितरणोपाख्यानं नाम नवमो ऽध्यायः ॥ ९ ॥
+
+**Translation of colophon.** Thus ends Chapter 9, concerning Crossing beyond difficulties, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 10 — The seven sages and Indra**
+**सप्तर्षि-वासव-संवादोपाख्यानम्**
+
+**10.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+किमर्थं क्लिश्यमाना वै ब्राह्मणाः शंसित-व्रताः ॥  
+न राज्ञां प्रतिगृह्णन्ति तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 10.1.** Yudhiṣṭhira said: Why do Brahmins, firm in their vows, refuse gifts from kings even when suffering? Tell me, grandfather.
+
+**10.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+राजानः प्रायशो राजन् राज्यैश्वर्य-मदान्विताः ॥  
+स्वधर्मे नावतिष्ठन्ते स्वातन्त्र्याद् वर्जयन्त्य् उत ॥ २ ॥
+
+**Translation 10.2.** Bhīṣma said: Kings, O king, are often intoxicated with their sovereignty and power. Exercising unrestricted freedom, they do not remain established in their own dharma.
+
+*Textual reading (transcript → adopted):* `स्वाधर्मे` → `स्वधर्मे`.
+
+**10.3 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+वृषादर्भिश् च संवादं सप्तर्षीणां च भारत ॥ ३ ॥
+
+**Translation 10.3.** On this point an ancient story is told: the dialogue between King Vṛṣādarbhi and the seven sages, O Bhārata.
+
+*Textual reading (transcript → adopted):* `दर्भेश्व` → `दर्भिश् च`.
+
+**10.4 — Devanagari mūla**
+
+कश्यपो ऽत्रि-वसिष्ठश् च भरद्वाजो ऽथ गौतमः ॥  
+विश्वामित्रो जमदग्निः साध्वी चैवाप्य् अरुंधती ॥ ४ ॥
+
+**Translation 10.4.** The seven were Kaśyapa, Atri, Vasiṣṭha, Bharadvāja, Gautama, Viśvāmitra, and Jamadagni, together with the virtuous Arundhatī.
+
+*Textual reading (transcript → adopted):* `सिष्ठश्व` → `सिष्ठश् च`.
+
+**10.5 — Devanagari mūla**
+
+नाम्ना चण्डीति विख्याता स्वधर्म-निरता सदा ॥  
+सर्वेषाम् अपि तेषां तु सैवाभूत् परिचारिका ॥  
+शूद्रः पशु-सखश् चैव तस्या भर्ता बभूव ह ॥ ५ ॥
+
+**Translation 10.5.** A woman called Caṇḍī, always attentive to her duty, served them all. Her husband was the Śūdra Paśusakha.
+
+*Textual reading (transcript → adopted):* `हः` → `ह`.
+
+**10.6 — Devanagari mūla**
+
+अथ सर्वे तपस्यन्तः पुरा चेरुर् महीम् इमाम् ॥  
+समाधिना जिगीषंतो ब्रह्मलोकं सनातनम् ॥ ६ ॥
+
+**Translation 10.6.** Once they wandered over the earth practicing austerities and striving through contemplation to conquer the eternal world of Brahman.
+
+*Textual reading (transcript → adopted):* `तपस्यतः` → `तपस्यन्तः`.
+
+**10.7 — Devanagari mūla**
+
+अथाभवद् अनावृष्टिः कदाचिन् महती तथा ॥  
+कृच्छ्र-प्राणे त्व् अभूत् तत्र सर्वलोकः क्षुधान्वितः ॥ ७ ॥
+
+**Translation 10.7.** Then a terrible drought occurred. The whole population was hungry and could barely sustain its life.
+
+**10.8 — Devanagari mūla**
+
+ततो निरन्ने लोके ऽस्मिन्न् आत्मानं ते परीप्सवः ॥  
+मृतं कुमारम् आदाय कृच्छ्र-प्राणास् तदापचन् ॥ ८ ॥
+
+**Translation 10.8.** With no food remaining, seeking to preserve their lives, they took a dead child and in their extremity began cooking it.
+
+**10.9 — Devanagari mūla**
+
+अथ पर्य्यचरंस् तत्र क्लिश्यमानान् हि तान् ऋषीन् ॥  
+दृष्ट्वा राजा वृषादर्भिः प्रोवाचेदं वचस्तदा ॥ ९ ॥
+
+**Translation 10.9.** As the suffering sages moved about there, King Vṛṣādarbhi saw them and spoke.
+
+**10.10 — Devanagari mūla**
+
+वृषादर्भिर् उवाच ॥  
+प्रतिग्रहो ब्राह्मणानां दृष्टा वृत्तिर् अनिंदिता ॥  
+तस्मात् प्रतिग्रहो युक्तो गृह्णीध्वं मुनिपुंगवाः ॥ १० ॥
+
+**Translation 10.10.** Vṛṣādarbhi said: Accepting gifts is a recognized, blameless livelihood for Brahmins. Therefore gifts are proper for you; accept mine, best of sages.
+
+**10.11 — Devanagari mūla**
+
+पुरान् ग्रामान् ब्रीहि-यवान् रसांश् च रत्नादिकं कांचनं गां च धेनुम् ॥  
+एतत् सर्वं तद् अहं वो ददामि न चाभक्ष्यं भक्षयध्वं शवं हि ॥ ११ ॥
+
+**Translation 10.11.** I offer you cities, villages, rice and barley, juices, gems, gold, bulls, and cows; do not eat that inedible corpse.
+
+*Textual reading (transcript → adopted):* `श्रामान्` → `ग्रामान्`.
+
+**10.12 — Devanagari mūla**
+
+ऋषय ऊचुः ॥  
+राजन् प्रतिग्रहो राज्ञां मध्व्-आस्वादो विषोपमः ॥  
+तज् जानन्न् एव कस्मात् त्वं कुरुषे नः प्रलोभनम् ॥ १२ ॥
+
+**Translation 10.12.** The sages said: King, gifts from rulers taste like honey but are comparable to poison. Knowing this, why do you try to tempt us?
+
+*Textual reading (transcript → adopted):* `मंध्या- स्वादो` → `मध्व्-आस्वादो`.
+
+**10.13 — Devanagari mūla**
+
+दश-सूना-समश् चक्री दश-चक्रिसमो ध्वजी ॥  
+दश-ध्वजिसमा वेश्या दश-वेश्या-समो नृपः ॥ १३ ॥
+
+**Translation 10.13.** A single oil-press is equated with ten slaughterhouses; one banner-bearing establishment with ten presses; a prostitute with ten such establishments; and a king with ten prostitutes [the comparisons are traditional and the referent of 'dhvajī' is uncertain].
+
+**10.14 — Devanagari mūla**
+
+यो राज्ञः प्रतिगृह्णाति ब्राह्मणो लोभ-मोहतः ॥  
+तामिस्रादिषु चोरेषु नरकेषु पचन्ति ते ॥ १४ ॥
+
+**Translation 10.14.** A Brahmin who greedily accepts a king's gifts is cooked in the hells of darkness and other terrible places [reading uncertain].
+
+*Textual reading (transcript → adopted):* `प्रतिगृह्णति` → `प्रतिगृह्णाति`; `ब्राह्मण` → `ब्राह्मणो`.
+
+**10.15 — Devanagari mūla**
+
+तद् गच्छ कुशलं ते ऽस्तु सह दानेन पार्थिव ॥  
+अर्थिभ्यो दीयताम् एतद् इत्य् उक्त्वा ते वनं ययुः ॥ १५ ॥
+
+**Translation 10.15.** Go, king; may you fare well with your gifts. Give them to those who ask for them. Having spoken thus, the sages went into the forest.
+
+**10.16 — Devanagari mūla**
+
+अथ राज्ञः समादेशाद् गता तत्रास्य मंत्रिणः ॥  
+औदुंबराणि व्यकिरन् हेम-गर्भाणि भूतले ॥ १६ ॥
+
+**Translation 10.16.** At the king's command, his ministers went there and scattered fruits of the udumbara fig tree filled with gold upon the ground.
+
+**10.17 — Devanagari mūla**
+
+ततो वन्यान् विचिन्वंतस् ते ऽगृह्णन् तत्र तान्यपि ॥  
+गुरूणीति विदित्वा तु न ग्राह्याण्य् अत्रिर् अब्रवीत् ॥ १७ ॥
+
+**Translation 10.17.** While searching for forest food, the sages picked up those fruits, but when they felt their heaviness, Atri said, 'These must not be taken.'
+
+*Textual reading (transcript → adopted):* `गृह-` → `गृह्णन्`.
+
+**10.18 — Devanagari mūla**
+
+अत्रिरुवाच ॥  
+न स्मो मूढ-विज्ञाना न स्मो मन्द-बुद्धयः ॥  
+हैमानीमानि जानीमः प्रतिबुद्धाः स्म स्वप्नतः ॥ १८ ॥
+
+**Translation 10.18.** Atri said: We are neither confused nor dull-witted. We know these to be golden; it is as though we have awakened from sleep.
+
+*Textual reading (transcript → adopted):* `स्महे` → `स्मो`; `स्महे` → `स्मो`.
+
+**10.19 — Devanagari mūla**
+
+इह त्व् एतद् उपादत्तं प्रेत्य तत्-कटुकोदयम् ॥  
+तस्मान् न ग्राह्यम् एतद् वै सुखम् अत्यंतम् इच्छता ॥ १९ ॥
+
+**Translation 10.19.** What is taken here yields bitter results after death. Therefore one seeking supreme happiness must not accept such things.
+
+**10.20 — Devanagari mūla**
+
+यत् पृथिव्यां व्रीहि-यवं । हिरण्यं पशवः स्त्रियः ॥  
+नालम् एकस्य तत्-सर्वम् इति मत्वा समं व्रजेत् ॥ २० ॥
+
+**Translation 10.20.** All the grain, barley, gold, cattle, and women on the earth would not satisfy a single person. Knowing this, one should go onward with an even mind.
+
+**10.21 — Devanagari mūla**
+
+वसिष्ठ उवाच ॥  
+धर्म-अर्थ संचयो यस्य द्रव्याणां नात्र शस्यते ॥  
+तपः-संचय एवेह विशिष्टो द्रव्य-संचयात् ॥ २१ ॥
+
+**Translation 10.21.** Vasiṣṭha said: Here amassing possessions for the sake of wealth is not praised; accumulating austerity is superior to collecting property.
+
+**10.22 — Devanagari mūla**
+
+त्यजतः संचयान् सर्वान् यांति नाशम् उपद्रवाः ॥  
+न हि संचयवान् कश्चिद् दृश्यते निरुपद्रवः ॥ २२ ॥
+
+**Translation 10.22.** When a person relinquishes all accumulations, troubles disappear. No hoarder is ever seen to be entirely free from troubles.
+
+**10.23 — Devanagari mūla**
+
+यथा यथा न गृह्णन्ति ब्राह्मणाः सत्-प्रतिग्रहान् । तथा तथा हि संतोषाद् ब्राह्मं तेजो विवर्द्धते ॥ २३ ॥
+
+**Translation 10.23.** The more Brahmins decline even legitimate gifts, the more their sacred radiance grows through contentment.
+
+*Textual reading (transcript → adopted):* `गृह्णति` → `गृह्णन्ति`; `द्वाह्मं` → `ब्राह्मं`.
+
+**10.24 — Devanagari mūla**
+
+अकिंचनत्वं राज्यं च तुल्या समतोलयत् ॥  
+अकिंचनत्वम् अधिकं राज्याद् अपि दुरात्मनः ॥ २४ ॥
+
+**Translation 10.24.** Weigh possessionlessness against kingship in an equal balance: being without possessions is better even than the rule of an evil-minded king [the wording is uncertain].
+
+**10.25 — Devanagari mūla**
+
+कश्यप उवाच ॥  
+अनर्थो ब्रह्मर्षयः स्वार्थस्य निचयो महान् ॥  
+अर्थैश्वर्य-विमूढो हि श्रेयसो भ्रश्यते द्विजः ॥ २५ ॥
+
+**Translation 10.25.** Kaśyapa said: Great sages, excessive accumulation of wealth for oneself is a misfortune. A Brahmin bewildered by riches and power falls away from the highest good.
+
+**10.26 — Devanagari mūla**
+
+अर्थ-संपद्-विमोहाय विमोहो नरकाय च ॥  
+तस्माद् अर्थम् अनर्थाख्यं श्रेयो ऽर्थी दूरतस्त्यजेत् ॥ २६ ॥
+
+**Translation 10.26.** Wealth leads to delusion, and delusion to hell. Therefore whoever seeks the highest good should keep far away from wealth so called, which is truly misfortune.
+
+**10.27 — Devanagari mūla**
+
+यस्य धर्मार्थम् अर्थेहा तस्य हानिर्हि शोभना ॥  
+प्रक्षालनाद् धि पंकस्य दूराद् अस्पर्शनं वरम् ॥ २७ ॥
+
+**Translation 10.27.** Even when wealth is sought for dharma, its loss may be desirable. Better not to touch mud from afar than to soil oneself and wash afterward.
+
+*Textual reading (transcript → adopted):* `मर्थेड़ा` → `अर्थेहा`.
+
+**10.28 — Devanagari mūla**
+
+यो ऽर्थेन साध्यते धर्मः क्षयिष्णुः स प्रकीर्तितः ॥  
+यः परो ऽर्थ-परित्यागात् सो ऽक्षयो मुक्ति-लक्षणः ॥ २८ ॥
+
+**Translation 10.28.** The dharma accomplished through wealth is said to perish; that higher dharma achieved by relinquishing wealth is imperishable and bears the mark of liberation.
+
+**10.29 — Devanagari mūla**
+
+भरद्वाजो उवाच ॥  
+जीर्यन्ति जीर्यतः केशा दंता जीर्यन्ति जीर्यतः ॥  
+चक्षुःश्रोत्राणि जीर्यन्ति तृष्णैका तरुणायते ॥ २९ ॥
+
+**Translation 10.29.** Bharadvāja said: As a person ages, the hair, teeth, sight, and hearing age; craving alone becomes ever younger.
+
+*Textual reading (transcript → adopted):* `जीयति` → `जीर्यन्ति`; `जीर्यति` → `जीर्यन्ति`; `जीर्यति` → `जीर्यन्ति`.
+
+**10.30 — Devanagari mūla**
+
+सूच्या सूत्रं यथा वस्त्रे संचारयति सूचिकः ॥  
+तद्वत् संसार-सूत्रे च तृष्णा-सूच्या निबध्यते ॥ ३० ॥
+
+**Translation 10.30.** As a tailor carries thread through a cloth with a needle, so craving threads beings together in the fabric of saṃsāra.
+
+**10.31 — Devanagari mūla**
+
+यथा चाङ्गरुहो जातो वर्द्धमानस्य वर्द्धते ॥  
+तथैव तृष्णा वित्तेन वर्द्धमानेन वर्द्धते ॥ ३१ ॥
+
+**Translation 10.31.** Just as the nails grow as the body grows, craving increases as wealth increases.
+
+**10.32 — Devanagari mūla**
+
+अनंतपारा दुष्पूरा तृष्णा दुःख-शतावहा ॥  
+अधर्मबहुला चैव तस्मात् ताम् परिवर्जयेत् ॥ ३२ ॥
+
+**Translation 10.32.** Craving has no discernible limit, cannot be filled, brings hundreds of sorrows, and is full of unrighteousness. Therefore one must abandon it.
+
+*Textual reading (transcript → adopted):* `वड़ा` → `वहा`.
+
+**10.33 — Devanagari mūla**
+
+गौतम उवाच ॥  
+संतुष्टः को न शक्नोति फल-मूलैश् च वर्तितुम् ॥  
+सर्वस् त्विन्द्रिय-लोभेन संकटान्य् अवगाहते ॥ ३३ ॥
+
+**Translation 10.33.** Gautama said: Who, if content, cannot live on fruits and roots? It is greed of the senses that plunges everyone into trouble.
+
+*Textual reading (transcript → adopted):* `त्विद्विय` → `त्विन्द्रिय`.
+
+**10.34 — Devanagari mūla**
+
+सर्वत्र संपदस्तस्य संतुष्टं यस्य मानसम् ॥  
+ऊढोपानत्क-पादस्य ननु चर्मास्तृतेव भूः ॥ ३४ ॥
+
+**Translation 10.34.** To one whose mind is content, prosperity is everywhere. To a person who wears shoes, the whole earth seems covered with leather.
+
+**10.35 — Devanagari mūla**
+
+संतोषामृत-तृप्तानां यत्सुखं शांत-चेतसाम् ॥  
+कुतस् तद् धन-लुब्धानाम् इतश् चेतश् च धावताम् ॥ ३५ ॥
+
+**Translation 10.35.** Where can those running hither and thither in greed for riches find the happiness experienced by peaceful people satisfied with the nectar of contentment?
+
+**10.36 — Devanagari mūla**
+
+असंतोषः परं दुःखं संतोषः परमं सुखम् ॥  
+तस्मात् सुखार्थी पुरुषः संतुष्टः सततं भवेत् ॥ ३६ ॥
+
+**Translation 10.36.** Discontent is supreme misery and contentment supreme happiness. Therefore a person desiring happiness should always be content.
+
+**10.37 — Devanagari mūla**
+
+विश्वामित्र उवाच ॥  
+कामं कामयमानस्य यद् धि कामः स सिध्यति ॥  
+ततो ऽपि परमं कामं भूयो विंदति मानवः ॥ ३७ ॥
+
+**Translation 10.37.** Viśvāmitra said: When a desired object is attained by one who desires it, the person discovers yet another desire, greater than the first.
+
+**10.38 — Devanagari mūla**
+
+न जातु कामः कामानाम् उपभोगेन शाम्यति ॥  
+हविषा कृष्ण-वर्त्मैव भूय एवाभिवर्द्धते ॥ ३८ ॥
+
+**Translation 10.38.** Desire is never satisfied by indulging desirable things; rather, like fire fed with clarified butter, it grows all the more.
+
+*Textual reading (transcript → adopted):* `वत्मैव` → `वर्त्मैव`.
+
+**10.39 — Devanagari mūla**
+
+कामान् अभिलषन् मोहान् नश्वरं सुखम् एधते ॥  
+श्येनालय-तरु-च्छायां व्रजन्न् इव कपिंजलः ॥ ३९ ॥
+
+**Translation 10.39.** A person hankering after objects, bewildered, pursues fleeting happiness like a partridge flying to the shade of a tree where a hawk nests [reading uncertain].
+
+**10.40 — Devanagari mūla**
+
+चतुः-सागर-पर्यंतां भुंक्ते यो पृथिवीम् इमाम् ॥  
+तुल्याश्म-कांचनो यश्च स कृतार्थो न पार्थिवः ॥ ४० ॥
+
+**Translation 10.40.** One who enjoys the whole earth extending to the four oceans is not fulfilled; rather, the one who regards stone and gold alike is fulfilled, O king.
+
+*Textual reading (transcript → adopted):* `कृतार्थों` → `कृतार्थो`; `नं` → `न`.
+
+**10.41 — Devanagari mūla**
+
+जमदग्निरुवाच ॥  
+प्रतिग्रहस्य संत्यागाद् यत् तपो वर्द्धते महत् ॥  
+तद् तपः ब्राह्मणस्येह धन-लोभात् परिस्रवेत् ॥ ४१ ॥
+
+**Translation 10.41.** Jamadagni said: Through renouncing gifts a Brahmin's great austerity increases, but through craving wealth that austerity drains away.
+
+**10.42 — Devanagari mūla**
+
+यो ऽर्थं प्राप्य नृपाद् विप्रः शोचितव्ये प्रहृष्यति ॥  
+न पश्यति विमूढात्मा नरके-यातना-भयम् ॥ ४२ ॥
+
+**Translation 10.42.** A Brahmin who rejoices on receiving a king's money, when he should grieve, fails in his delusion to see the danger of torment in hell.
+
+*Textual reading (transcript → adopted):* `अर्थ` → `र्थं`.
+
+**10.43 — Devanagari mūla**
+
+प्रतिग्रह-समर्थो ऽपि न प्रसज्जेत् प्रतिग्रहे ॥  
+प्रतिग्रहेण विप्राणां ब्राह्मं तेजः प्रशाम्यति ॥ ४३ ॥
+
+**Translation 10.43.** Even one qualified to accept gifts should not become attached to receiving them, for receiving gifts diminishes the sacred radiance of Brahmins.
+
+**10.44 — Devanagari mūla**
+
+प्रतिग्रह-समर्थानां निवृत्तानां प्रतिग्रहात् ॥  
+परेभ्यो ददतां धर्मः स एवाप्रतिगृह्णताम् ॥ ४४ ॥
+
+**Translation 10.44.** The dharma of those eligible to receive but abstaining from gifts and giving to others is the same as the dharma of accepting nothing.
+
+*Textual reading (transcript → adopted):* `वाप्रतिगृह्णाम् ८` → `वाप्रतिगृह्णताम्`.
+
+**10.45 — Devanagari mūla**
+
+अरुन्धत्युवाच ॥  
+बिस-तंतुर् यथा नित्यं मध्यस्थः सर्वतो वसेत् ॥  
+तृष्णा-तंतुर् अनाद्यंतस् तथा देह-गतः सदा ॥ ४५ ॥
+
+**Translation 10.45.** Arundhatī said: As a lotus fiber lies within the lotus stalk, so the beginningless and endless thread of craving remains within the body.
+
+*Textual reading (transcript → adopted):* `मध्यस्थानसंत तान्वि - शेत्` → `मध्यस्थः सर्वतो वसेत्`.
+
+**10.46 — Devanagari mūla**
+
+या दुस्त्यजा दुर्मतिभिर् या न जीर्यति जीर्यतः ॥  
+या सा प्राणान्तको रोगस् तां तृष्णां त्यजतः सुखम् ॥ ४६ ॥
+
+**Translation 10.46.** Craving is hard for the foolish to relinquish; it does not grow old as the person grows old. Whoever abandons this deadly illness finds happiness.
+
+*Textual reading (transcript → adopted):* `यासो` → `या सा`.
+
+**10.47 — Devanagari mūla**
+
+तेनाधीतं श्रुतं तेन तेन सर्वम् अनुष्ठितम् ॥  
+येनाशां पृष्ठतः कृत्वा नैराश्यम् अवलंबितम् ॥ ४७ ॥
+
+**Translation 10.47.** The person who has placed hopes behind him and embraced freedom from expectation has truly studied, learned, and performed everything.
+
+*Textual reading (transcript → adopted):* `अनुष्टितम्` → `अनुष्ठितम्`.
+
+**10.48 — Devanagari mūla**
+
+चण्ड्युवाच ॥  
+उग्राद् दण्ड-भयाद् यस्माद् विभ्यतीमे महर्षयः ॥  
+बलीयांसो दुर्बलत्वात् ततो ऽतीव बिभेम्य् अहम् ॥ ४८ ॥
+
+**Translation 10.48.** Caṇḍī said: Since these great sages fear the king's harsh threat of punishment despite their strength, how much more should I, who am weak, be afraid!
+
+*Textual reading (transcript → adopted):* `उग्रादितो- भयाद्यस्माद्विभ्यतीमे` → `उग्राद् दण्ड-भयाद् यस्माद् विभ्यतीमे`; `वलीयांसो` → `बलीयांसो`.
+
+**10.49 — Devanagari mūla**
+
+पशुसख उवाच ॥  
+यद् आचरंति विद्वांसः सदा धर्म-परायणाः ॥  
+तद् एव विदुषा कार्यम् आत्मनो हितम् इच्छता ॥ ४९ ॥
+
+**Translation 10.49.** Paśusakha said: One who seeks one's own welfare should do what the wise, always devoted to dharma, do.
+
+**10.50 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् उक्त्वा हेम-गर्भाणि त्यक्त्वा तानि फलानि ते ॥  
+ऋषयो जग्मुर् अन्यत्र सर्व एव दृढ-व्रताः ॥ ५० ॥
+
+**Translation 10.50.** Bhīṣma said: Having spoken, the steadfast sages left the gold-filled fruits and went elsewhere.
+
+**10.51 — Devanagari mūla**
+
+ततस् ते विचरंतो वै वने मूल-फलाशनाः ॥  
+ददृशुः सहसा प्राप्तं परिव्राजं शुनः-सखम् ॥ ५१ ॥
+
+**Translation 10.51.** As they roamed the forest eating roots and fruit, they suddenly saw a wandering mendicant called Śunaḥsakha approach.
+
+*Textual reading (transcript → adopted):* `परित्राजं` → `परिव्राजं`.
+
+**10.52 — Devanagari mūla**
+
+ते तेन सहिताः सर्वे गत्वा किंचिद् वनान्तरम् ॥  
+सरो ऽपश्यन् सु-विस्तीर्णं पद्मोत्पल-कुलावृतम् ॥ ५२ ॥
+
+**Translation 10.52.** All together with him they entered deeper into the forest and found a broad lake covered with lotuses and water lilies.
+
+*Textual reading (transcript → adopted):* `पइयन्` → `पश्यन्`.
+
+**10.53 — Devanagari mūla**
+
+ततो ऽवतीर्य कृत्त्वा च ते बिसानि च तापसाः ॥  
+तीरे निक्षिप्य सरसश् चक्रुः पुण्य-जले क्रियाः ॥ ५३ ॥
+
+**Translation 10.53.** The ascetics entered the water and gathered lotus stalks, put them on the bank, and performed their sacred rites in the lake.
+
+**10.54 — Devanagari mūla**
+
+अथोत्तीर्य जलात् तस्मात् ते समेत्य परस्परम् ॥  
+बिसानि तान्य् अपश्यंत इदं वचनम् अब्रुवन् ॥ ५४ ॥
+
+**Translation 10.54.** When they emerged and gathered again, they could not find their lotus stalks and spoke.
+
+**10.55 — Devanagari mūla**
+
+ऋषय ऊचुः ॥  
+केन कृच्छ्राभितप्तानाम् अस्माकं पाप-कर्मणा ॥  
+नृशंसेनापनीतानि बिसान्य् आहार-कर्मणा ॥ ५५ ॥
+
+**Translation 10.55.** The sages said: Which wicked, cruel person has stolen the lotus stalks gathered for food by us, who are afflicted by hardship?
+
+**10.56 — Devanagari mūla**
+
+वयम् एवेह नान्यो ऽस्ति लोपितानि बिसानि च ॥  
+तस्मान् नान्य-कृतं त्वेतद् अस्मास्वेव विचित्यताम् ॥ ५६ ॥
+
+**Translation 10.56.** Only we ourselves are here; there is no one else, and the stalks are gone. So we must look for the culprit among ourselves.
+
+*Textual reading (transcript → adopted):* `त्वेत्तदस्मास्वेव` → `त्वेतद् अस्मास्वेव`.
+
+**10.57 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ते शंकमानास् त्व् अन्योन्यं पप्रच्छुर् द्विज-सत्तमाः ॥  
+चक्रुश् च निश्चयं सर्वे शपथं प्रति भारत ॥ ५७ ॥
+
+**Translation 10.57.** Bhīṣma said: Suspecting one another, those foremost Brahmins questioned each other and agreed to take solemn oaths, O Bhārata.
+
+*Textual reading (transcript → adopted):* `निश्वयं` → `निश्चयं`.
+
+**10.58 — Devanagari mūla**
+
+ब्रह्मण्यं वरदं विष्णुं सर्व-देव-नमस्कृतम् ॥  
+त्रैलोक्य-स्थिति-संहार-सृष्टि-हेतुं तम् ईश्वरम् ॥ ५८ ॥
+
+**Translation 10.58.** May whoever steals the lotus stalks abandon Viṣṇu, giver of boons and worthy of all the gods' worship, the Lord who causes the creation, maintenance, and destruction of the three worlds—
+
+**10.59 — Devanagari mūla**
+
+धातारं च विधातारं संधातारं जगद्-गुरुम् ॥  
+विहाय च भजत्य् अन्यं बिस-स्तेयं बिस-स्तेयं करोति यः ॥ ५९ ॥
+
+**Translation 10.59.** —Viṣṇu, the Creator, Ordainer, Sustainer, and Teacher of the world—and worship another deity instead [the oath continues across verses 58–59].
+
+**10.60 — Devanagari mūla**
+
+सर्वत्र प्राणि-हंता च न्यास-लोपं करोति यः ॥  
+कूट-साक्षित्वम् अभ्येतु बिस-स्तेयं करोति यः ॥ ६० ॥
+
+**Translation 10.60.** May the one who stole the stalks kill living beings everywhere, betray entrusted property, and bear false witness.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.61 — Devanagari mūla**
+
+दंभेन धर्मं चरतु राजानं चोपसेवताम् ॥  
+मधु मांसं च सो ऽश्नातु बिस-स्तेयं करोति यः ॥ ६१ ॥
+
+**Translation 10.61.** May the thief practice dharma hypocritically, serve kings, and eat honey and flesh.
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मं`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.62 — Devanagari mūla**
+
+कश्यप उवाच ॥  
+पर-निंदापरो यस्तु वैष्णवान् अवमन्यताम् । अध्यात्म-विद्या-विमुखो बिस-स्तैन्यं करोति यः ॥ ६२ ॥
+
+**Translation 10.62.** Kaśyapa said: May the thief be devoted to slandering others, despise Vaiṣṇavas, and turn away from knowledge of the self.
+
+*Textual reading (transcript → adopted):* `पति` → `पर`; `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.63 — Devanagari mūla**
+
+अधीत्य वेदांस् त्यजतु त्रीनग्नीनपविध्यतु ॥  
+द्विजाञ् जयतु वादेन बिस-स्तैन्यं करोति यः ॥ ६३ ॥
+
+**Translation 10.63.** After studying the Vedas, may the thief abandon the three sacred fires, and use learning merely to defeat Brahmins in disputation.
+
+*Textual reading (transcript → adopted):* `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.64 — Devanagari mūla**
+
+अनृतं भाषतु सदा वर्द्धकेनापि जीवतु ॥  
+ददातु कन्यां शुल्केन बिस-स्तेयं करोति यः ॥ ६४ ॥
+
+**Translation 10.64.** May the thief always speak falsehood, live by carpentry [reading uncertain], and give a daughter in marriage for a fee.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.65 — Devanagari mūla**
+
+वशिष्ठ उवाच ॥  
+इतिहास-कथाः श्रुत्वा पर-निंदा-वशो भवेत् ॥  
+धर्मोपदेशम् अल्पं तु बिस-स्तेयं करोति यः ॥ ६५ ॥
+
+**Translation 10.65.** Vasiṣṭha said: On hearing accounts of history, may the thief fall into slander of others and belittle teaching on dharma.
+
+*Textual reading (transcript → adopted):* `धर्मोपदेशर्मल्पं` → `धर्मोपदेशम् अल्पं`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.66 — Devanagari mūla**
+
+इतिहास-पुराणानि धर्म-शास्त्राणि सर्वदा ॥  
+न शृणोतु स दुर्बुद्धिर् बिस-स्तेयं करोति यः ॥ ६६ ॥
+
+**Translation 10.66.** May that foolish thief never listen to the Itihāsas, Purāṇas, or Dharmaśāstras.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.67 — Devanagari mūla**
+
+अनृतौ मैथुनं यातु मार्जारादि-पालकः ॥  
+अन्योन्यं चातिथिः सो ऽस्तु बिस-स्तेयं करोति यः ॥ ६७ ॥
+
+**Translation 10.67.** May the thief have intercourse outside the proper season, keep cats and such animals [in a prohibited manner], and be a guest improperly among others [reading uncertain].
+
+*Textual reading (transcript → adopted):* `अनृतो` → `अनृतौ`; `कपा- लकः` → `पालकः`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.68 — Devanagari mūla**
+
+एक-कूपोदक-ग्रामे ब्राह्मणो वृषली-पतिः ॥  
+तयोः सलोकतां यातु बिस-स्तेयं करोति यः ॥ ६८ ॥
+
+**Translation 10.68.** May the thief share the world of a Brahmin who lives in a village with one well and who is married to a Śūdra woman [the syntax and social context are uncertain].
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.69 — Devanagari mūla**
+
+भरद्वाज उवाच ॥  
+श्रुत्वा तु धर्म-शास्त्राणि पुनः पापं निषेवताम् ॥  
+त्याग-शक्ति-विहीनो ऽस्तु बिस-स्तेयं करोति यः ॥ ६९ ॥
+
+**Translation 10.69.** Bharadvāja said: May the thief hear the Dharmaśāstras and yet return to sin, lacking the strength to renounce it.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.70 — Devanagari mūla**
+
+विष्णु-वृत्ति-परो न स्याद् विद्या धर्म-पराङ्मुखः ॥  
+अधर्म-व्रत-शीलः स्याद् बिस-स्तेयं करोति यः ॥ ७० ॥
+
+**Translation 10.70.** May the thief turn away from conduct honoring Viṣṇu, knowledge, and dharma, and observe vows of unrighteousness.
+
+*Textual reading (transcript → adopted):* `वि- शस्तेयं` → `बिस-स्तेयं`.
+
+**10.71 — Devanagari mūla**
+
+नृशंसः सो ऽस्तु सर्वेषु समृद्धो वाप्य् अहंकृतः ॥  
+मत्सरी पिशुनश् चैव बिस-स्तेयं करोति यः ॥ ७१ ॥
+
+**Translation 10.71.** May the thief be cruel to all, proud of prosperity, envious, and slanderous.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.72 — Devanagari mūla**
+
+प्रत्याक्रोशेद् इहाक्रुष्टस् ताडितैः प्रति-ताडितः ॥  
+विक्रीणातु रसांश् चापि बिस-स्तेयं करोति यः ॥ ७२ ॥
+
+**Translation 10.72.** May the thief answer abuse with abuse and blows with blows, and sell liquids [a prohibited commodity in this context].
+
+*Textual reading (transcript → adopted):* `विक्रीणांतु` → `विक्रीणातु`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.73 — Devanagari mūla**
+
+गौतम उवाच ॥  
+अतिथिं त्यजतु प्राप्तं पाक-भेदं करोतु सः ॥  
+शूद्रान्नं स सदाश्नातु बिस-स्तेयं करोति यः ॥ ७३ ॥
+
+**Translation 10.73.** Gautama said: May the thief reject a guest who arrives, prepare food separately [for himself], and constantly eat food associated with Śūdras.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.74 — Devanagari mūla**
+
+विश्वास-घातकः सो ऽस्तु वंचनाभिरतः सदा ॥  
+कूट-कर्म-रतः सो ऽस्तु बिस-स्तेयं करोति यः ॥ ७४ ॥
+
+**Translation 10.74.** May the thief betray confidence, constantly delight in trickery, and be devoted to fraud.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.75 — Devanagari mūla**
+
+अन्तर्-दुष्टो बहिः शांतो ब्रह्म-विद्वेष-तत्परः ॥  
+धर्म-निंदा-परः सो ऽस्तु बिस-स्तेयं करोति यः ॥ ७५ ॥
+
+**Translation 10.75.** May the thief be corrupt within but calm outwardly, hate sacred knowledge, and continually denounce dharma.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.76 — Devanagari mūla**
+
+नित्यानुष्ठान-संसक्तान् सिद्धान्त-ज्ञान-दुर्बलान् ॥  
+व्यामोहयतु दुर्बुद्धिर् बिस-स्तेयं करोति यः ॥ ७६ ॥
+
+**Translation 10.76.** May that foolish thief mislead people who are devoted to daily observances but weak in their understanding of doctrine.
+
+*Textual reading (transcript → adopted):* `वि- शस्तेयं` → `बिस-स्तेयं`.
+
+**10.77 — Devanagari mūla**
+
+तीर्थ-यात्रोपरोद्धास् तु तीर्थानां चैव दूषकः ॥  
+तीर्थेषु पापकारी स्याद् बिस-स्तेयं करोति यः ॥ ७७ ॥
+
+**Translation 10.77.** May the thief hinder pilgrimages, defile holy places, and commit sins at those very holy places.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.78 — Devanagari mūla**
+
+पाखण्ड-धर्म-शीलो ऽस्तु तत्पराणां च साधकः । ब्राह्मण्य-दूषको ऽनार्ये बिस-स्तैन्यं करोति यः ॥ ७८ ॥
+
+**Translation 10.78.** May the thief follow false religious practices, promote their followers, and dishonor Brahminical observance [reading uncertain].
+
+*Textual reading (transcript → adopted):* `नायें` → `नार्ये`; `विश- स्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.79 — Devanagari mūla**
+
+अविज्ञातश् च मूर्खश् च तथा नक्षत्र-सूचकः ॥  
+निन्दिताशन-शीलो ऽस्तु बिस-स्तैन्यं करोति यः ॥ ७९ ॥
+
+**Translation 10.79.** May the thief be ignorant and foolish, practice fortune-telling by the stars, and habitually eat condemned foods.
+
+*Textual reading (transcript → adopted):* `दिता` → `न्दिता`; `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.80 — Devanagari mūla**
+
+काम-रतः सो ऽस्तु दिवा सेवतु मैथुनम् ॥  
+नित्यं च वंचकः सो ऽस्तु बिस-स्तैन्यं करोति यः ॥ ८० ॥
+
+**Translation 10.80.** May the thief be addicted to lust, have intercourse by day, and always engage in deceit.
+
+*Textual reading (transcript → adopted):* `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.81 — Devanagari mūla**
+
+रस-विक्रयकश् चास्तु केश-विक्रयकस् तथा ॥  
+विष-विक्रयकश् चास्तु बिस-स्तैन्यं करोति यः ॥ ८१ ॥
+
+**Translation 10.81.** May the thief trade in liquids, hair, and poison.
+
+*Textual reading (transcript → adopted):* `विशस्तेन्यं` → `बिस-स्तैन्यं`.
+
+**10.82 — Devanagari mūla**
+
+परापवादं वदतु पर-दारांश् च सेवताम् ॥  
+परस्वानि हरेद् वापि बिस-स्तेयं करोति यः ॥ ८२ ॥
+
+**Translation 10.82.** May the thief defame others, consort with others' wives, and steal others' property.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.83 — Devanagari mūla**
+
+आत्मार्थम् अन्नं पचतु त्यक्त्वा भृत्यातिथींस् तथा ॥  
+पतितान्नं च सो ऽश्नातु बिस-स्तेयं करोति यः ॥ ८३ ॥
+
+**Translation 10.83.** May the thief cook food for himself while neglecting servants and guests, and eat food from fallen persons.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.84 — Devanagari mūla**
+
+जमदग्निरुवाच ॥  
+देव-निंदा-परः सो ऽस्तु द्विज-निंदा-परस् तथा ॥  
+पशु-पीडा-रतः सो ऽस्तु बिस-स्तैन्यं करोति यः ॥ ८४ ॥
+
+**Translation 10.84.** Jamadagni said: May the thief continually slander gods and Brahmins and delight in causing animals pain.
+
+*Textual reading (transcript → adopted):* `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.85 — Devanagari mūla**
+
+चौर्य-कर्म-रतः सो ऽस्तु चौराणां चैव सूचकः ॥  
+मिथ्यापवादं वहतु बिस-स्तेयं करोति यः ॥ ८५ ॥
+
+**Translation 10.85.** May the thief be given to theft, become an informer about thieves, and spread false accusations.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.86 — Devanagari mūla**
+
+वेद-निंदा-परः सो ऽस्तु ग्राम-निंदा-परस् तथा ॥  
+राज्ञो निंदा-परश् चैव बिस-स्तेयं करोति यः ॥ ८६ ॥
+
+**Translation 10.86.** May the thief slander the Vedas, the village, and the king.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.87 — Devanagari mūla**
+
+मातरं पितरं चैव सो ऽवमत्य तु दुर्मतिः ॥  
+श्वशुरादत्त-वृत्तिः स्याद् बिस-स्तैन्यं करोति यः ॥ ८७ ॥
+
+**Translation 10.87.** May the wicked thief disrespect his mother and father and live on support furnished by his father-in-law.
+
+*Textual reading (transcript → adopted):* `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.88 — Devanagari mūla**
+
+पर-पाकं सदाश्नातु दिवा चरतु मैथुनम् ॥  
+वेद-विक्रयकश् चास्तु बिस-स्तेयं करोति यः ॥ ८८ ॥
+
+**Translation 10.88.** May the thief always eat food cooked by others, have intercourse by day, and sell Vedic teaching.
+
+*Textual reading (transcript → adopted):* `श्रातु` → `श्नातु`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.89 — Devanagari mūla**
+
+अतिक्लेशाद् अधर्माच् च शत्रूणां प्रतिपादनात् ॥  
+अर्थार्जन-परः सो ऽस्तु बिस-स्तेयं करोति यः ॥ ८९ ॥
+
+**Translation 10.89.** May the thief strive to earn money through extreme hardship, unrighteousness, and betraying enemies [reading uncertain].
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.90 — Devanagari mūla**
+
+अरुंधत्युवाच ॥  
+पर-वाद-परः सो ऽस्तु पर-द्वेषण-तत्परः ॥  
+पर-वेश्म-रतः सो ऽस्तु बिस-स्तैन्यं करोति यः ॥ ९० ॥
+
+**Translation 10.90.** Arundhatī said: May the thief be devoted to gossip and hatred of others, and attached to living in others' homes.
+
+*Textual reading (transcript → adopted):* `विशस्तैन्यं` → `बिस-स्तैन्यं`.
+
+**10.91 — Devanagari mūla**
+
+इतिहास-पुराणोक्तं धर्म-शास्त्रोक्तम् एव वा ॥  
+उत्सृज्य धर्मं चरतु बिस-स्तेयं करोति यः ॥ ९१ ॥
+
+**Translation 10.91.** May the thief abandon the dharma taught in Itihāsa, Purāṇa, and Dharmaśāstra and pursue [an invented] dharma instead.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.92 — Devanagari mūla**
+
+भर्तारं पितृ-मित्राणि सुहृदो मित्र-बांधवान् । परित्यज्यान्य-भावाद् वा बिस-स्तेयं करोति यः ॥ ९२ ॥
+
+**Translation 10.92.** May the thief forsake husband, parents, friends, kindred, and companions through attachment elsewhere [female speaker; grammatical reading uncertain].
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.93 — Devanagari mūla**
+
+श्वश्रूर्विवादं जयतु भर्तृहीना च जीवतु ॥  
+एका वै स्वादम-श्नातु बिस-स्तेयं करोति यः ॥ ९३ ॥
+
+**Translation 10.93.** May the thief quarrel with her mother-in-law, live without her husband, and eat delicious food alone.
+
+*Textual reading (transcript → adopted):* `श्रातु` → `श्नातु`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.94 — Devanagari mūla**
+
+दरिद्रं विकलं हीनं रोगार्त्त वृद्धम् एव वा ॥  
+सो ऽवमन्यतु भर्तारं बिस-स्तेयं करोति यः ॥ ९४ ॥
+
+**Translation 10.94.** May the thief disrespect her husband if he is poor, disabled, lowly, ill, or aged.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.95 — Devanagari mūla**
+
+चण्ड्य् उवाच ॥  
+शूद्रा भवतु सा नारी शूद्रेभ्यो दातुम् इच्छतु ॥  
+शूद्र-प्रेक्षा सदा वास्तॄ बिस-स्तेयं करोति या ॥ ९५ ॥
+
+**Translation 10.95.** Caṇḍī said: May the woman who stole the stalks become a Śūdra woman, wish to give herself to Śūdras, and always look toward Śūdras [reading uncertain; the text expresses a historical social taboo].
+
+*Textual reading (transcript → adopted):* `चंडयुवाच` → `चण्ड्य् उवाच`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.96 — Devanagari mūla**
+
+स्वामिनः प्रतिकूलास् तु विभ्राणा तेजो ऽन्यतः ॥  
+देवतास््व् अनमस्कारा बिस-स्तेयं करोति या ॥ ९६ ॥
+
+**Translation 10.96.** May she go against her husband, draw strength from another, and refrain from bowing to the gods.
+
+*Textual reading (transcript → adopted):* `तेज अन्यतः` → `तेजो ऽन्यतः`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.97 — Devanagari mūla**
+
+पशुसख उवाच ॥  
+आगच्छन्त्याः पुरो नार्या मार्ग-स्थानं न वर्जयेत् ॥  
+नियोगं वंचयित्वैव बिस-स्तेयं करोति यः ॥ ९७ ॥
+
+**Translation 10.97.** Paśusakha said: May the thief refuse to step aside for a woman who approaches and evade duties assigned to him.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.98 — Devanagari mūla**
+
+हीन-जाति-परो भृत्यः सो ऽस्तु जन्मनि जन्मनि ॥  
+सर्व-धर्म-क्रिया-हीनो बिस-स्तेयं करोति यः ॥ ९८ ॥
+
+**Translation 10.98.** May the thief be a servant of low rank, birth after birth, and bereft of all religious duties.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.99 — Devanagari mūla**
+
+शुनःसख उवाच ॥  
+न्यायेन वेदान् अध्येतु गृहस्थो ऽस्तु प्रियातिथिः ॥  
+सत्यं वदतु वादेषु बिस-स्तेयं करोति यः ॥ ९९ ॥
+
+**Translation 10.99.** Śunaḥsakha said: May the thief study the Vedas properly, be a hospitable householder, and speak truthfully in debates.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.100 — Devanagari mūla**
+
+अग्नीन् उपास्य विधिवद् यज्वा भवतु नित्यशः ॥  
+ब्रह्मणः सदनं यातु बिस-स्तेयं करोति यः ॥ १०० ॥
+
+**Translation 10.100.** May the thief tend the sacred fires according to rule, be ever a sacrificer, and reach Brahmā's abode.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.101 — Devanagari mūla**
+
+राग-द्वेषादि-रहितः सदा पर-हिते रतः ॥  
+संग्रामे स्थिरतां यातु ध्यान-योग-परायणः ॥ १०१ ॥
+
+**Translation 10.101.** May the thief be free from passion and hatred, always devoted to others' welfare, firm in battle, and intent on meditation and yoga.
+
+**10.102 — Devanagari mūla**
+
+अध्यात्म-विद्या-निरतो विषयेष्व् अपि निःस्पृहः ॥  
+सर्व-द्वन्द्व-सहो दांतः सम-लोष्टाश्म-कांचनः ॥ १०२ ॥
+
+**Translation 10.102.** May the thief delight in spiritual knowledge, be indifferent to sense objects, endure all opposites, be self-controlled, and regard clay, stone, and gold alike.
+
+*Textual reading (transcript → adopted):* `लोष्ट । इम` → `लोष्टाश्म`.
+
+**10.103 — Devanagari mūla**
+
+एकाकी परमार्थ-ज्ञः सर्व-सङ्ग-विवर्जितः ॥  
+ब्रह्म-सायुज्यतां यातु बिस-स्तेयं करोति यः ॥ १०३ ॥
+
+**Translation 10.103.** Alone, knowing the supreme reality and free from every attachment, may the thief attain union with Brahman.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.104 — Devanagari mūla**
+
+सर्वालंकरणोपेतां कन्याम् आप्नोत्य् अनुत्तमाम् ॥  
+शुभां स ऋत्विङ्-मुख्याच् च बिस-स्तेयं करोति यः ॥ १०४ ॥
+
+**Translation 10.104.** May the thief receive an excellent, auspicious, richly adorned maiden from the foremost officiating priest [the verse appears to introduce a separate blessing].
+
+*Textual reading (transcript → adopted):* `मानोत्य` → `आप्नोत्य्`; `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.105 — Devanagari mūla**
+
+ऋषय ऊचुः ॥  
+इष्टम् एतद् द्विजातीनां यो ऽयं ते शपथः कृतः ॥  
+त्वया कृतं बिस-स्तेयं सर्वेषां नः शुनः-सख ॥ १०५ ॥
+
+**Translation 10.105.** The sages said: This oath of yours is precisely what twice-born men desire! You, Śunaḥsakha, must have stolen all our lotus stalks.
+
+*Textual reading (transcript → adopted):* `विशस्तेयं` → `बिस-स्तेयं`.
+
+**10.106 — Devanagari mūla**
+
+शुनः-सख उवाच ॥  
+मया त्व् अन्तर्हितानीह बिसानीमानि वो द्विजाः । धर्मं वै श्रोतु-कामेन जानीध्वं मां च वासवम् ॥ १०६ ॥
+
+**Translation 10.106.** Śunaḥsakha said: I did hide these stalks because I wished to hear your teachings on dharma. Know me to be Vāsava, Indra himself.
+
+*Textual reading (transcript → adopted):* `ंतर्हितान्यास` → `अन्तर्हितानीह`; `विसानीमानि` → `बिसानीमानि`.
+
+**10.107 — Devanagari mūla**
+
+अलोभाद् अक्षया लोका जिता वो मुनि-सत्तमाः ॥  
+विमानान्य् अधितिष्ठध्वं गच्छामस् त्रिदशालयम् ॥ १०७ ॥
+
+**Translation 10.107.** Through freedom from greed you have won imperishable worlds, greatest of sages. Ascend these heavenly chariots, and let us go to the abode of the gods.
+
+**10.108 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ततो महर्षयस् ते तु तं विज्ञाय पुरंदरम् ॥  
+तेनैव सह सुप्रीतास् तदा जग्मुस् त्रिविष्टपम् ॥ १०८ ॥
+
+**Translation 10.108.** Bhīṣma said: Recognizing him as Purandara, Indra, those great sages rejoiced and went with him to heaven.
+
+**10.109 — Devanagari mūla**
+
+राज्ञः प्रतिग्रहं घोरं जानतो मुनि-पुंगवाः ॥  
+अभक्षयित्वा विषं याता न च तृष्णा-जडी-कृताः ॥ १०९ ॥
+
+**Translation 10.109.** Knowing the fearful danger of accepting a king's gifts, those eminent sages escaped without swallowing poison and without being stupefied by craving.
+
+*Textual reading (transcript → adopted):* `भचयित्वा विशं` → `अभक्षयित्वा विषं`.
+
+**10.110 — Devanagari mūla**
+
+एवं विलोभ्यमानास् ते भोगैर् बहु-विधैर् अपि ॥  
+नैव लोभं तदा चक्रुस् ततो जग्मुस् त्रिविष्टपम् ॥ ११० ॥
+
+**Translation 10.110.** Although tempted by many kinds of enjoyments, they never yielded to greed, and thus they reached heaven.
+
+**10.111 — Devanagari mūla**
+
+य इदम् शृणुयान् नित्यम् ऋषीणां चरितं महत् ॥  
+विमुक्तः सर्व-पापेभ्यः स्वर्ग-लोकं स गच्छति ॥ १११ ॥
+
+**Translation 10.111.** Whoever constantly hears this noble conduct of the sages becomes free from all sins and reaches the heavenly world.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये सप्तर्षि-वासव-संवादोपाख्यानं नाम दशमो ऽध्यायः ॥ १० ॥
+
+**Translation of colophon.** Thus ends Chapter 10, concerning The seven sages and Indra, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 11 — The causes of sin**
+**पाप-कारणोपाख्यानम्**
+
+**11.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+पापस्य किम् अधिष्ठानं का प्रसूतिश् च भारत ॥  
+किं चास्य कारणं प्रोक्तं तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 11.1.** Yudhiṣṭhira said: What is the basis of sin, O Bhārata, what gives birth to it, and what is said to be its cause? Tell me, grandfather.
+
+**11.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+लोभः प्रतिष्ठा पापस्य प्रसूतिर् लोभ एव च ॥  
+अत्र ते संशयो मा भूल् लोभः पापस्य कारणम् ॥ २ ॥
+
+**Translation 11.2.** Bhīṣma said: Greed is the foundation of sin; greed itself gives birth to it. Have no doubt: greed is the cause of sin.
+
+*Textual reading (transcript → adopted):* `लोंभ` → `लोभ`; `भूलोभः` → `भूल् लोभः`.
+
+**11.3 — Devanagari mūla**
+
+लोभात् क्रोधः प्रभवति लोभाद् द्रोहः प्रवर्तते ॥  
+लोभान् मोहश् च माया च मानो मत्सर एव च ॥ ३ ॥
+
+**Translation 11.3.** From greed arises anger, from greed proceeds hostility, and from greed come delusion, deceit, conceit, and envy.
+
+**11.4 — Devanagari mūla**
+
+नाथैः पूरयितुं शक्यो लोभो बहु-विधैर् अपि ॥  
+नित्यं गंभीर-तोयाभिर् आपगाभिर् इवार्णवः ॥ ४ ॥
+
+**Translation 11.4.** Greed cannot be filled even by many kinds of possessions, just as the ocean cannot be filled by rivers constantly carrying deep waters.
+
+**11.5 — Devanagari mūla**
+
+अद्वीपान्य् अश्नन् पुरूरवाः ॥  
+तुतोष नैव रत्नानां लोभाद् इति हि नः श्रुतम् ॥ ५ ॥
+
+**Translation 11.5.** We have heard that Purūravas, despite consuming [or conquering] islands, was never satisfied because of his greed for jewels [the initial words of the verse are damaged].
+
+**11.6 — Devanagari mūla**
+
+सर्व-भूतेष्व् अविश्वस्तः सर्व-भूतेषु हिंसकः ॥  
+सर्व-भूतेष्व् अमित्रस् तु लुब्धो भवति भारत ॥ ६ ॥
+
+**Translation 11.6.** A greedy person distrusts all beings, harms all beings, and acts as an enemy toward all beings, O Bhārata.
+
+**11.7 — Devanagari mūla**
+
+उत्पद्यते यदा भक्तिर् विष्णु-पादाम्बुजार्चने ॥  
+तदा लोभः क्षयं याति सा त्व् अत्यंतं सुदुर्लभा ॥ ७ ॥
+
+**Translation 11.7.** When devotion arises to the worship of the lotus feet of Viṣṇu, greed declines; but such devotion is extraordinarily rare.
+
+**11.8 — Devanagari mūla**
+
+सुमहांत्य् अपि शास्त्राणि धारयंते बहुश्रुताः ॥  
+छेत्तारः संशयानां च लोभ-ग्रस्ता व्रजंत्य् अधः ॥ ८ ॥
+
+**Translation 11.8.** Even people who have studied much, mastered immense scriptures, and dispelled doubts fall downward when seized by greed.
+
+**11.9 — Devanagari mūla**
+
+लोभ-क्षये क्षयं यांति सर्व-पापानि देहिनाम् ॥  
+लोभ-वृद्धौ च वर्धते नृपते नात्र संशयः ॥ ९ ॥
+
+**Translation 11.9.** When greed is extinguished, all the sins of embodied beings are extinguished; when greed grows, those sins grow too, O king; of this there is no doubt.
+
+**11.10 — Devanagari mūla**
+
+यदा लोभः क्षयं याति यांति नाशम् उपद्रवाः ॥  
+ततस् तु जायते पुंसां धर्मे बुद्धिः सुदुर्लभा ॥ १० ॥
+
+**Translation 11.10.** When greed dies away, calamities perish, and there arises in people a rare inclination toward dharma.
+
+**11.11 — Devanagari mūla**
+
+धर्मार्थ-काम-मोक्षाणां चतुर्णाम् इह साधनम् ॥  
+धर्मम् एव परं प्राहुर् मुनयस् तत्त्व-दर्शिनः ॥ ११ ॥
+
+**Translation 11.11.** Of the four human aims—dharma, wealth, pleasure, and liberation—the sages who have seen reality declare dharma alone the supreme means of attainment here.
+
+**11.12 — Devanagari mūla**
+
+न चास्ति धर्म-संबंधो लोभ-भ्रान्तस्य देहिनः ॥  
+स एव धर्म-विध्वंसी लोभः परम-दारुणः ॥ १२ ॥
+
+**Translation 11.12.** A person bewildered by greed has no connection with dharma. Greed itself, exceedingly terrible, destroys dharma.
+
+*Textual reading (transcript → adopted):* `लोभात्रांतस्य` → `लोभ-भ्रान्तस्य`.
+
+**11.13 — Devanagari mūla**
+
+तस्मात् सर्व-प्रयत्नेन त्यज लोभं युधिष्ठिर ॥  
+यदीच्छसि महाराज शाश्वतीं गतिम् आत्मनः ॥ १३ ॥
+
+**Translation 11.13.** Therefore, Yudhiṣṭhira, abandon greed by every effort if you desire an eternal destiny for yourself, great king.
+
+**11.14 — Devanagari mūla**
+
+विनष्ट-लोभा विषयेषु निःस्पृहाः प्रशांत-चित्ताः परिहीन-मत्सराः ॥  
+व्रजंति विष्णोः परम् एव तत्पदं सनातनं यत्प्रवदंति योगिनः ॥ १४ ॥
+
+**Translation 11.14.** Those who have destroyed greed, are indifferent to objects, peaceful in mind, and free from envy attain Viṣṇu's supreme, eternal abode, which yogins proclaim.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये पाप-कारणोपाख्यानं नामैकादशो ऽध्यायः ॥ ११ ॥
+
+**Translation of colophon.** Thus ends Chapter 11, concerning The causes of sin, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 12 — The story of Jājali**
+**जाजल्युपाख्यानम्**
+
+**12.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+शमस्य तपसो वापि किं तु श्रेष्ठतमं मतम् ॥  
+एतं मे संशयं तात यथावद् वक्तुम् अर्हसि ॥ १ ॥
+
+**Translation 12.1.** Yudhiṣṭhira said: Which is regarded as superior, tranquility or austerity? Father, explain this doubt to me exactly as it is.
+
+*Textual reading (transcript → adopted):* `वकुमर्हसि` → `वक्तुम् अर्हसि`.
+
+**12.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+विविधा विधयः प्रोक्ता धर्मस्येह महर्षिभिः ॥  
+स्वं स्वं विज्ञानम् आश्रित्य शमस् तेषां परायणम् ॥ २ ॥
+
+**Translation 12.2.** Bhīṣma said: Great sages have prescribed diverse rules of dharma, each according to his understanding; tranquility is their supreme destination.
+
+**12.3 — Devanagari mūla**
+
+शमः पवित्रम् अतुलं शमः पुण्यम् अनुत्तमम् ॥  
+शमः सुखं शमः सत्यं शमः पाप-हरः स्मृतः ॥ ३ ॥
+
+**Translation 12.3.** Tranquility is incomparable purification, unsurpassed merit, happiness, and truth; tranquility is remembered as destroying sin.
+
+**12.4 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+तुला-धारस्य संवादं जाजलेश् च महात्मनः ॥ ४ ॥
+
+**Translation 12.4.** An ancient history is recounted on this very matter: the dialogue of the merchant Tulādhāra and the great-souled Jājali.
+
+**12.5 — Devanagari mūla**
+
+पुरा हि सागरापांते जाजलिर् नामतो द्विजः ॥  
+तपस् तेपे महाघोरं वायु-भक्षः समाहितः ॥ ५ ॥
+
+**Translation 12.5.** Long ago, on the shore of the sea, a Brahmin named Jājali practiced most severe austerity, composed in mind and living on air.
+
+*Textual reading (transcript → adopted):* `हाघारें` → `हाघोरं`.
+
+**12.6 — Devanagari mūla**
+
+तस्य वर्षाण्य् अनेकानि स्थाणु-भूतस्य तिष्ठतः ॥  
+कुलिंग-शकुनाव् एत्य नीडं शिरसि चक्रतुः ॥ ६ ॥
+
+**Translation 12.6.** He stood motionless like a post for many years; then two small birds came and built their nest on his head.
+
+*Textual reading (transcript → adopted):* `कुलिंगो` → `कुलिंग-`.
+
+**12.7 — Devanagari mūla**
+
+स तौ दयावान् ब्रह्मर्षिर् उपेक्षत दम्पती ॥  
+ततस् तौ मिथुनी-भूतो तत्राण्डान्य् अवमुञ्चतः ॥ ७ ॥
+
+**Translation 12.7.** Compassionate toward the pair, the Brahmin sage left them undisturbed, and they mated and laid eggs there.
+
+*Textual reading (transcript → adopted):* `उपमैक्षत` → `उपेक्षत`.
+
+**12.8 — Devanagari mūla**
+
+अण्डेभ्यस् त्व् अथ पुष्टेभ्यस् त्व् अजायन्त शकुन्तकाः ॥  
+व्यवर्धन्त च तत्रैव न चचाल स जाजलिः ॥ ८ ॥
+
+**Translation 12.8.** Young birds hatched from the maturing eggs and grew there, while Jājali did not move.
+
+*Textual reading (transcript → adopted):* `व्यव- द्वैताथ` → `व्यवर्धन्त च`.
+
+**12.9 — Devanagari mūla**
+
+कदाचिद् जात-पक्षास् ते खम् उत्पत्य विहंगमाः ॥  
+नैवाजग्मुर् यदा राजंस् ततः स प्रययौ नृप ॥ ९ ॥
+
+**Translation 12.9.** At last the birds developed wings, flew into the sky, and ceased returning; only then did Jājali depart, O king.
+
+**12.10 — Devanagari mūla**
+
+अथास्वनन् मदाविष्टः प्रोवाच न मया समः ॥  
+लोके ऽस्मिंस् तपसा कश्चित् ततः खे वाक्यम् अब्रवीत् ॥ १० ॥
+
+**Translation 12.10.** Full of pride he loudly declared, 'In this world no one equals me in austerity!' Then a voice spoke from the sky.
+
+**12.11 — Devanagari mūla**
+
+वाराणस्यां निवसति तुला-धारो महामतिः ॥  
+सो ऽप्य् एवम् न हि ते वक्तुं यथा त्वं भाषसे द्विज ॥ ११ ॥
+
+**Translation 12.11.** In Vārāṇasī lives the intelligent Tulādhāra. Even he would not say what you, O Brahmin, have said about yourself.
+
+**12.12 — Devanagari mūla**
+
+तच्छ्रुत्वा वचनं तस्य तुलाधार-दिदृक्षया ॥  
+अचिरेणैव कालेन प्राप्तो वाराणसी-पुरीम् ॥ १२ ॥
+
+**Translation 12.12.** Hearing those words and wishing to see Tulādhāra, Jājali reached the city of Vārāṇasī in a short time.
+
+**12.13 — Devanagari mūla**
+
+तत्रापश्यत् तुलाधारं विक्रीणतं रसान् बहून् । तुलाधारो ऽपि तं दृष्ट्वा प्रतिपूज्य अब्रवीद् इदम् ॥ १३ ॥
+
+**Translation 12.13.** There he found Tulādhāra selling many kinds of liquids or substances. Seeing Jājali, the merchant received him respectfully and spoke.
+
+*Textual reading (transcript → adopted):* `नवी-दिदम्` → `अब्रवीद् इदम्`.
+
+**12.14 — Devanagari mūla**
+
+तुलाधार उवाच ॥  
+अनाख्यातो ऽपि विदितो मम त्वं द्विज-सत्तम ॥  
+यच् चेहागमने कार्यं तद् अप्य् अवगतं मया ॥ १४ ॥
+
+**Translation 12.14.** Tulādhāra said: Even without being told, I recognize you, foremost Brahmin, and I understand the purpose of your arrival.
+
+**12.15 — Devanagari mūla**
+
+तप्यतस् ते समुद्रान्ते जाता मूर्ध्नि शकुन्तकाः ॥  
+ततस् त्वां विस्मयाविष्टं वाग् उवाचाशरीरिणी ॥ १५ ॥
+
+**Translation 12.15.** As you practiced austerity on the sea's edge, birds were born upon your head; afterward an incorporeal voice addressed you in your amazement.
+
+**12.16 — Devanagari mūla**
+
+तां च श्रुत्वा महर्षे त्वं मां दिदृक्षुर् इहागतः ॥  
+तद् वदाशु द्विज-श्रेष्ठ प्रियं किं करवाणि ते ॥ १६ ॥
+
+**Translation 12.16.** Having heard it, great sage, you came here to see me. Tell me quickly, eminent Brahmin, what kindness I can do for you.
+
+*Textual reading (transcript → adopted):* `दिक्षुरिहागतः` → `दिदृक्षुर् इहागतः`.
+
+**12.17 — Devanagari mūla**
+
+जाजलिरुवाच ॥  
+विक्रीणतः सर्व-रसान् सर्व-गन्धांश् च नित्यशः ॥  
+कथं ते नैष्ठिको धर्मो विदितस् तद् वदस्व मे ॥ १७ ॥
+
+**Translation 12.17.** Jājali said: Since you constantly sell all kinds of liquids and fragrances, how have you come to know the ultimate dharma? Tell me.
+
+**12.18 — Devanagari mūla**
+
+तुलाधार उवाच ॥  
+न मे ऽधीतानि शास्त्राणि नोपात्ताश् चापि तद्विदुः । पूर्वाभ्यासाद् अयम् विप्र धर्मः प्रादुर् अभून् मम ॥ १८ ॥
+
+**Translation 12.18.** Tulādhāra said: I have not studied the scriptures, nor learned them from their specialists [reading uncertain]. Through practice from the past, this dharma arose in me, O Brahmin.
+
+**12.19 — Devanagari mūla**
+
+कर्मणा मनसा वाचा यं नित्यं सेवते नरः ॥  
+तद्-अभ्यासो भवेन् नित्यं मा भूत् ते तत्र संशयः ॥ १९ ॥
+
+**Translation 12.19.** What a person continuously cultivates by deed, thought, and word becomes a settled habit. Have no doubt of it.
+
+**12.20 — Devanagari mūla**
+
+यो दुःखितानि भूतानि दृष्ट्वा भवति दुःखितः ॥  
+सुखितानि सुखी चैव स वै वेद च नैष्ठिकम् ॥ २० ॥
+
+**Translation 12.20.** Whoever grieves on seeing suffering creatures and rejoices when they are happy truly knows the highest dharma.
+
+**12.21 — Devanagari mūla**
+
+अद्रोहेणैव भूतानाम् अल्प-द्रोहेण वा पुनः ॥  
+या वृत्तिः स परो धर्मस् तेन जानामि जाजले ॥ २१ ॥
+
+**Translation 12.21.** That livelihood which harms beings not at all, or as little as possible, is the highest dharma. By this I know it, Jājali.
+
+**12.22 — Devanagari mūla**
+
+परिश्रिते काष्ठ-तृणैर् मयेदं शरणं कृतम् ॥  
+विक्रीणामि रसांश् चापि मद्य-वर्ज्यं न मायया ॥ २२ ॥
+
+**Translation 12.22.** I have made myself a shelter under a cover of wood and grass. I sell various substances, but not liquor, and do not use deceit.
+
+*Textual reading (transcript → adopted):* `परिष्ठिते` → `परिश्रिते`.
+
+**12.23 — Devanagari mūla**
+
+यः करोति जडान्धानां वणिक्-कर्मणि वंचनम् ॥  
+स याति निरयं घोरं धनं तस्यापि हीयते ॥ २३ ॥
+
+**Translation 12.23.** A merchant who cheats the dull, blind, and helpless in trade goes to terrible hell, and his wealth also disappears.
+
+**12.24 — Devanagari mūla**
+
+सर्वेषां यः सुहृन् नित्यं सर्वेषां च हिते रतः ॥  
+कर्मणा मनसा वाचा स धर्मं वेद जाजले ॥ २४ ॥
+
+**Translation 12.24.** One who is always everyone's friend and devoted to the welfare of all by deed, thought, and word knows dharma, Jājali.
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मं`.
+
+**12.25 — Devanagari mūla**
+
+पापाद् उद्विजते लोकः सर्वो मृत्यु-मुखाद् इव ॥  
+वाङ्मनःकर्मभिश्चैव स तां गतिम् अवाप्नुयात् ॥ २५ ॥
+
+**Translation 12.25.** All the world recoils from sin as from the jaws of death; by speech, thought, and action one should attain that state [the pronoun's reference is uncertain].
+
+**12.26 — Devanagari mūla**
+
+नाहं परेषां कर्माणि स्तौमि निंदामि वा पुनः ॥  
+समो ऽस्मि सर्व-भूतानां पश्य मे जाजले व्रतम् ॥ २६ ॥
+
+**Translation 12.26.** I neither praise nor condemn the actions of others. I am equal toward all beings: behold my vow, Jājali.
+
+**12.27 — Devanagari mūla**
+
+यथा पंग्व्-अंध-बधिराः क्लीब-मूक-जडादयः ॥  
+दैवेनापादित-द्वाराः सोपमा विषयेषु मे ॥ २७ ॥
+
+**Translation 12.27.** Just as the lame, blind, deaf, impotent, mute, and dull are prevented by fate from certain objects, so do objects of enjoyment appear to me [the text is difficult].
+
+**12.28 — Devanagari mūla**
+
+यथा क्षुधातुर-कृशा निस्पृहा विषयान् प्रति ॥  
+तथैव काम-भोगेषु मम वै जाजले व्रतम् ॥ २८ ॥
+
+**Translation 12.28.** Just as the emaciated and hunger-stricken may become indifferent toward objects [reading uncertain], so is my vow toward enjoyments of desire, Jājali.
+
+**12.29 — Devanagari mūla**
+
+सर्व-भूतात्म-भूतस्य समं सर्वत्र पश्यतः ॥  
+देवा अपि मार्गे सुचंत ह्य् अपदस्य पदैषिणः ॥ २९ ॥
+
+**Translation 12.29.** For one who has become the self of all beings and sees everything equally, even the gods seek the path, though he leaves no tracks [damaged wording].
+
+**12.30 — Devanagari mūla**
+
+यदा हि कुरुते भावं सर्व-भूतेष्व् अपापकम् ॥  
+कर्मणा मनसा वाचा ब्रह्म संपद्यते तदा ॥ ३० ॥
+
+**Translation 12.30.** When one maintains a harmless disposition toward all beings in deed, thought, and speech, one becomes Brahman.
+
+**12.31 — Devanagari mūla**
+
+यः स्तोति यश् च मां द्वेष्टि ताव् उभाव् अपि मे समौ ॥  
+राग-द्वेष-विहीनस्य समाव् एव प्रियाप्रियौ ॥ ३१ ॥
+
+**Translation 12.31.** He who praises me and he who hates me are equal to me. To one free of attachment and aversion, the pleasant and unpleasant are alike.
+
+*Textual reading (transcript → adopted):* `दोष्ट` → `द्वेष्टि`.
+
+**12.32 — Devanagari mūla**
+
+सर्वा नद्यः सरस्वत्यः सर्वे पुण्याः शिलोच्चयाः ॥  
+शमो हि जाजले तीर्थं मा स्म ते संशयो भवेत् ॥ ३२ ॥
+
+**Translation 12.32.** All rivers are Sarasvatīs and all mountains are holy; tranquility itself, Jājali, is the sacred ford. Do not doubt this.
+
+*Textual reading (transcript → adopted):* `स्मं` → `स्म`.
+
+**12.33 — Devanagari mūla**
+
+शम एव परं तीर्थं शम एव परं तपः ॥  
+शम एव परं ज्ञानं शमो योगः परस्तथा ॥ ३३ ॥
+
+**Translation 12.33.** Tranquility alone is the supreme place of pilgrimage, the highest austerity, the highest knowledge, and the highest yoga.
+
+**12.34 — Devanagari mūla**
+
+ब्रह्मचारी गृहस्थो वा वानप्रस्थो यतिस्तथा ॥  
+सर्वे ते ऽथ शमेनैव प्राप्नुवंति परां गतिम् ॥ ३४ ॥
+
+**Translation 12.34.** Whether celibate student, householder, forest-dweller, or renunciant, all reach the supreme goal through tranquility alone.
+
+**12.35 — Devanagari mūla**
+
+दानम् इज्या तपः शौचं तीर्थं सेवा तथा श्रुतम् ॥  
+अशांत-मनसः पुंसः सर्वम् एतद् अनर्थकम् ॥ ३५ ॥
+
+**Translation 12.35.** Giving, sacrifice, austerity, purity, pilgrimage, service, and learning are all fruitless for a person whose mind is not tranquil.
+
+**12.36 — Devanagari mūla**
+
+राग-द्वेषानृत-क्रोध-लोभ-मोह-मदादिभिः ॥  
+सर्व-दोषैर् विनिर्मुक्तो यः स शांत इति स्मृतः ॥ ३६ ॥
+
+**Translation 12.36.** One freed from attachment, hatred, falsehood, anger, greed, delusion, pride, and all other faults is called tranquil.
+
+**12.37 — Devanagari mūla**
+
+शम-अर्थे सर्व-शास्त्राणि विहितानि मनीषिभि ॥  
+तस्मात् स सर्व-शास्त्रज्ञो यस्य शांतं मनः सदा ॥ ३७ ॥
+
+**Translation 12.37.** The wise have prescribed all the scriptures for the sake of tranquility. Therefore the one whose mind is always tranquil knows all the scriptures.
+
+*Textual reading (transcript → adopted):* `नी- पिभिः` → `नीषिभि`.
+
+**12.38 — Devanagari mūla**
+
+यत् श्रुतं न विरागाय न धर्माय न शांतये ॥  
+संबद्धम् अपि शब्देन काक-वासितम् एव तत् ॥ ३८ ॥
+
+**Translation 12.38.** Learning that does not lead to dispassion, dharma, or tranquility, however finely expressed in words, is merely the cawing of a crow.
+
+**12.39 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं धर्मस् तुलाधारः कथयित्वा तु जाजलिम् ॥  
+ततो ऽस्य दर्शयामास समीप-स्थाञ् छकुन्तकान् ॥ ३९ ॥
+
+**Translation 12.39.** Bhīṣma said: After teaching Jājali dharma in this way, Tulādhāra showed him the birds that were nearby.
+
+*Textual reading (transcript → adopted):* `धर्मोस्तुलाधारः . कथयित्वा` → `धर्मस् तुलाधारः कथयित्वा`.
+
+**12.40 — Devanagari mūla**
+
+तुलाधार उवाच ॥  
+एते शकुन्तका विप्र प्रभूता मूर्ध्नि वै तव ॥  
+आह्वयैतान् द्विज-श्रेष्ठ त्वम् एषां धर्मतः पिता ॥ ४० ॥
+
+**Translation 12.40.** Tulādhāra said: Brahmin, these are the birds that grew upon your head. Call them, foremost Brahmin; by dharma you are their father.
+
+**12.41 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ततो जाजलिना तेन समाहूता विहंगमाः ॥  
+वाचं प्रोचुश् च ते दिव्यां धर्मस्य वचनात् किल ॥ ४१ ॥
+
+**Translation 12.41.** Bhīṣma said: Called by Jājali, those birds spoke divine speech, as though at dharma's prompting.
+
+**12.42 — Devanagari mūla**
+
+शकुंता ऊचुः ॥  
+त्यज स्पर्द्धाम् इमां ब्रह्मन् विस्मयं च परित्यज ॥  
+शमे मनः समाधत्स्व ततो ज्ञास्यसि तत्परम् ॥ ४२ ॥
+
+**Translation 12.42.** The birds said: Brahmin, abandon this rivalry and give up your pride. Settle your mind in tranquility, and then you will know the supreme truth.
+
+**12.43 — Devanagari mūla**
+
+सुदुःखार्जितम् एतद् ते तपः परम-विस्मयात् ॥  
+तपस्य् अरक्षिते चैव न प्राप्स्यति परां गतिम् ॥ ४३ ॥
+
+**Translation 12.43.** Your austerity, gained with great hardship, has been endangered by your exceeding pride. Unless protected, it will not bring you the supreme goal.
+
+**12.44 — Devanagari mūla**
+
+तद् विस्मयं परित्यज्य तपसः क्षय-कारणम् ॥  
+शमे मनः समाधाय ध्यान-योग-परो भव ॥ ४४ ॥
+
+**Translation 12.44.** Therefore abandon the pride which destroys austerity. Fix your mind on tranquility and devote yourself to meditative yoga.
+
+**12.45 — Devanagari mūla**
+
+चीर-वासा जटी वापि त्रि-दण्डी मुण्ड एव च ॥  
+वृद्धो ऽपि क्लिश्यति ब्रह्मन्न् उपशांतं न मानसम् ॥ ४५ ॥
+
+**Translation 12.45.** Whether wearing bark-cloth, matted hair, carrying a triple staff, or shaving one's head, even an aged ascetic suffers if the mind has not been quieted.
+
+**12.46 — Devanagari mūla**
+
+भूषितो ऽपि चरेद् धर्मं तत्र तत्राश्रमे रतः ॥  
+शमः सर्वेषु भूतेषु न लिंगं धर्म-कारणम् ॥ ४६ ॥
+
+**Translation 12.46.** Even one wearing ornaments may practice dharma in whatever stage of life one inhabits. Tranquility toward all beings, not external insignia, is the basis of dharma.
+
+**12.47 — Devanagari mūla**
+
+वने ऽपि दोषाः प्रभवंति रागिणां गृहे ऽपि पञ्चेन्द्रिय-निग्रहस्तपः ॥  
+अकुत्सिते कर्मणि यः प्रवर्त्तते निवृत्त-रागस्य गृहं तपोवनम् ॥ ४७ ॥
+
+**Translation 12.47.** Faults arise even in the forest for those enslaved by passion; even at home, control of the five senses is austerity. For one who performs blameless deeds and has abandoned passion, home itself is an ascetic grove.
+
+**12.48 — Devanagari mūla**
+
+वयं स्नेहाद् इह प्राप्तास् तव धर्म-विवक्षया ॥  
+शाँतो भव त्यज स्पर्द्धाम् इत्य् उक्त्वा ते वनं ययुः ॥ ४८ ॥
+
+**Translation 12.48.** We have come out of affection, wishing to explain dharma to you. Become tranquil, abandon rivalry. Having said this, the birds went into the forest.
+
+**12.49 — Devanagari mūla**
+
+एवं तैर् अनुशिष्टो वै तुलाधारेण च द्विजः ॥  
+शमम् आस्थाय नियतो जगाम परमां गतिम् ॥ ४९ ॥
+
+**Translation 12.49.** Thus instructed by the birds and by Tulādhāra, the Brahmin established himself in tranquility, became disciplined, and attained the supreme goal.
+
+*Textual reading (transcript → adopted):* `झममास्थाय` → `शमम् आस्थाय`.
+
+**12.50 — Devanagari mūla**
+
+तस्माद् विद्धि महाराज तपसः शमम् उत्तमम् ॥  
+तपस्वी स्वर्गम् आप्नोति शांतात्मा ब्रह्मणः पदम् ॥ ५० ॥
+
+**Translation 12.50.** Therefore, great king, know tranquility to be superior to austerity. An ascetic reaches heaven, but the tranquil-souled reaches the abode of Brahman.
+
+**12.51 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं मया तत्त्वेन भारत । शमे मनः समाधाय ध्यान-योग-परो भव ॥ ५१ ॥
+
+**Translation 12.51.** Thus have I truly told you everything, O Bhārata. Set your mind in tranquility and devote yourself to meditation and yoga.
+
+**12.52 — Devanagari mūla**
+
+य इदं शृणुयान् नित्यं पुण्यम् आख्यानम् उत्तमम् ॥  
+यः पठेत् प्राञ्जलिर् भूत्वा स गच्छेत् परमां गतिम् ॥ ५२ ॥
+
+**Translation 12.52.** Whoever constantly hears this excellent sacred account or reads it with folded hands reaches the supreme goal.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये जाजल्य्-उपाख्यानं नाम द्वादशो ऽध्यायः ॥ १२ ॥
+
+**Translation of colophon.** Thus ends Chapter 12, concerning The story of Jājali, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 13 — The story of Kuṇḍadhāra**
+**कुण्डधारोपाख्यानम्**
+
+**13.1 — Devanagari mūla**
+
+भीष्म उवाच — मानुष्यं मुनयो वित्तं सर्वम् आहुर् अशाश्वतम् । दैवम् आहुस् तथा वित्तं धर्मं दिव्यं सुखप्रदम् ॥ १ ॥
+
+**Translation 13.1.** Bhīṣma said: Sages declare human life and wealth to be entirely impermanent; they also speak of divine fortune and of dharma, which is heavenly and gives happiness.
+
+*Textual reading (transcript → adopted):* `धर्म` → `धर्मं`.
+
+**13.2 — Devanagari mūla**
+
+युधिष्ठिर उवाच — केचिद् अर्थं प्रशंसन्ति केचिद् धर्मं तथापरे । तयोः कश्चोत्तमो लोके तन् मे ब्रूहि पितामह ॥ २ ॥
+
+**Translation 13.2.** Yudhiṣṭhira said: Some praise wealth and others praise dharma. Which of the two is better in this world? Tell me, grandfather.
+
+*Textual reading (transcript → adopted):* `कश्वोत्तमो` → `कश्चोत्तमो`.
+
+**13.3 — Devanagari mūla**
+
+भीष्म उवाच — अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् । कुण्डधारेण यत् प्रीत्या भक्त्या चोपकृतः पुरा ॥ ३ ॥
+
+**Translation 13.3.** Bhīṣma said: An ancient history is told on this matter: how Kuṇḍadhāra once benefited a devotee through affection and devotion.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहरंतीममिति- हासं` → `अत्रैवोदाहरन्तीमम् इतिहासम्`.
+
+**13.4 — Devanagari mūla**
+
+अघनो ब्राह्मणः कश्चिद् धनार्थे लोभ-मोहितः । देवम् आराधयामास न च प्राप धनं किञ्चित् ॥ ४ ॥
+
+**Translation 13.4.** There was a penniless Brahmin who, bewildered by longing for money, worshiped a deity for wealth but obtained none.
+
+*Textual reading (transcript → adopted):* `कंचित्` → `किञ्चित्`.
+
+**13.5 — Devanagari mūla**
+
+ततश् चिन्तापरो भूत्वा का नु सा देवता भवेत् । या मे शीघ्रं प्रसीदेद् वै मानुषैर् अजडीकृता ॥ ५ ॥
+
+**Translation 13.5.** Overcome by worry, he wondered: 'Which deity, unwearied by human worshipers, might soon be pleased with me?'
+
+**13.6 — Devanagari mūla**
+
+सो ऽथ अपश्यत् कुण्डधारं देवानुचरम् अन्तिके । तं दृष्ट्वा चिन्तयित्वाथ श्रेयो ऽयम् मे विधास्यति ॥ ६ ॥
+
+**Translation 13.6.** He then saw Kuṇḍadhāra, an attendant of the gods, nearby. On seeing him, he thought, 'This one will bring about my welfare.'
+
+**13.7 — Devanagari mūla**
+
+सन्निकृष्टश् च देवानां न चान्यैर् मानुषैर् वृतः । एष मे दास्यति धनं प्रभूतं शीघ्रम् एव च ॥ ७ ॥
+
+**Translation 13.7.** He is near the gods and not surrounded by other human supplicants. He will give me abundant wealth without delay.
+
+**13.8 — Devanagari mūla**
+
+युग-कोटि-सहस्राणि विष्णुम् आराध्य पद्मभूः । पुनर् त्रैलोक्य-धातृत्वं प्राप्तवान् इति शुश्रुम ॥ ८ ॥
+
+**Translation 13.8.** We have heard that the lotus-born Brahmā worshiped Viṣṇu for thousands of millions of ages before regaining the power to create the three worlds.
+
+**13.9 — Devanagari mūla**
+
+तं विष्णुम् अल्प-कालेन प्रसादयितुम् उद्यतः । समुद्रं बाहुभिस् तीर्त्वा परं पारं च काङ्क्षति ॥ ९ ॥
+
+**Translation 13.9.** Whoever sets out to win Viṣṇu's favor in a short time is like one who hopes to cross the ocean with his arms and reach its far shore.
+
+**13.10 — Devanagari mūla**
+
+तेनाहम् अल्प-कालेन कुण्डधारं यथाविधि । आराधयितुम् इच्छामि तत्-प्रसादाय सर्वथा ॥ १० ॥
+
+**Translation 13.10.** Therefore I wish to worship Kuṇḍadhāra properly for a short time, so that he will be pleased with me in every way.
+
+**13.11 — Devanagari mūla**
+
+ततः सुगन्धैर् माल्यैश् च धूपैर् उच्चावचैर् अपि । बलिभिश् चोपहारैश् च पूजयामास तं द्विजः ॥ ११ ॥
+
+**Translation 13.11.** The Brahmin worshiped him with fragrant substances, garlands, various kinds of incense, offerings, and gifts.
+
+**13.12 — Devanagari mūla**
+
+ततः स्वल्पेन कालेन प्रीतस् तस्मै स कुण्डधृक । तस्योपकार-निरतां वाणीं शान्ताम् उवाच सः ॥ १२ ॥
+
+**Translation 13.12.** After a short time Kuṇḍadhāra was pleased and spoke peaceful words intent on benefiting his devotee.
+
+**13.13 — Devanagari mūla**
+
+ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते तथा । निष्कृतिर् विहिता सद्भिः कृतघ्ने नास्ति निष्कृतिः ॥ १३ ॥
+
+**Translation 13.13.** For the killer of a Brahmin, the drinker of liquor, the thief, and the breaker of vows, the good prescribe expiation; for ingratitude there is no expiation.
+
+*Textual reading (transcript → adopted):* `भग्नवते` → `भग्नव्रते`; `निष्कुर्विहिता` → `निष्कृतिर् विहिता`; `कृतघ्न्ने` → `कृतघ्ने`.
+
+**13.14 — Devanagari mūla**
+
+कीर्तनं दर्शनं स्पर्शो भाषणं स्मरणं तथा । कृतघ्नस्य न कार्यं वै श्वपाक-सदृशो हि सः ॥ १४ ॥
+
+**Translation 13.14.** One should neither recount, see, touch, converse with, nor remember an ungrateful person; such a person is compared to an outcaste [the text's term is 'śvapāka'].
+
+*Textual reading (transcript → adopted):* `कृतघ्न्नस्य` → `कृतघ्नस्य`.
+
+**13.15 — Devanagari mūla**
+
+एवम् उक्त्वा तु देवानां समाजम् उपगम्य सः । पपात शिरसा भूमौ तेषाम् एवाग्रतस् तदा ॥ १५ ॥
+
+**Translation 13.15.** Having spoken thus, he approached an assembly of gods and prostrated himself before them, his head upon the ground.
+
+**13.16 — Devanagari mūla**
+
+ततस् तं देव-वचनान् मणिभद्रो महाद्युतिः । उवाच पतितं भूमौ कुण्डधार इच्छतीति किम् ॥ १६ ॥
+
+**Translation 13.16.** Then the radiant Maṇibhadra, speaking at the gods' command, addressed Kuṇḍadhāra as he lay on the ground: 'What do you desire?'
+
+**13.17 — Devanagari mūla**
+
+कुण्डधार उवाच — यदि प्रसन्ना देवा मे भक्तस्याराधनेन हि । तस्यानुग्रहम् इच्छामि कृतं देवैर् अहं ततः ॥ १७ ॥
+
+**Translation 13.17.** Kuṇḍadhāra said: If the gods are pleased with me by my devotee's worship, I ask that they confer their favor upon him.
+
+**13.18 — Devanagari mūla**
+
+तच् छ्रुत्वा मणिभद्रस् तु पुनर् वचनम् अब्रवीत् । देवानाम् एव वचनात् कुण्डधारम् उपागतम् ॥ १८ ॥
+
+**Translation 13.18.** Hearing this, Maṇibhadra again spoke, having come to Kuṇḍadhāra with the gods' own message.
+
+**13.19 — Devanagari mūla**
+
+मणिभद्र उवाच — उत्तिष्ठोत्तिष्ठ भद्रं ते कुण्डधार सुखी भव । यावद् वरं प्रार्थयसे तावद् एव ददाम्य् अहम् ॥ १९ ॥
+
+**Translation 13.19.** Maṇibhadra said: Rise, rise, Kuṇḍadhāra! Blessings and happiness to you. Whatever boon you seek, I shall grant.
+
+**13.20 — Devanagari mūla**
+
+विचार्य कुण्डधारस् तु मानुष्यं धनम् अध्रुवम् । ततो ऽथ प्रार्थयामास धर्मे बुद्धिं सुदुर्लभाम् ॥ २० ॥
+
+**Translation 13.20.** Kuṇḍadhāra reflected that human life and wealth are impermanent and therefore asked for the exceedingly rare inclination toward dharma.
+
+**13.21 — Devanagari mūla**
+
+कुण्डधार उवाच — महान्तं धन-राशिं वा पृथिवीं राज्यम् एव वा । भक्ताय नाहम् इच्छामि भृशम् अस्तु स धार्मिकः ॥ २१ ॥
+
+**Translation 13.21.** Kuṇḍadhāra said: I do not wish a mountain of wealth, the earth, or a kingdom for my devotee. Rather, let him be thoroughly righteous.
+
+*Textual reading (transcript → adopted):* `धन- राशि` → `धन-राशिं`.
+
+**13.22 — Devanagari mūla**
+
+विद्या तपो धनं शौर्यं कुलीनत्वम् अरोगता । राज्यं स्वर्गश् च मोक्षश् च सर्वं धर्माद् अवाप्यते ॥ २२ ॥
+
+**Translation 13.22.** Learning, austerity, wealth, heroism, noble birth, health, kingship, heaven, and liberation—all are obtained through dharma.
+
+*Textual reading (transcript → adopted):* `शौर्य` → `शौर्यं`; `सर्व` → `सर्वं`.
+
+**13.23 — Devanagari mūla**
+
+नार्थ-लोभान् न च स्नेहान् न क्रोधान् न च मत्सरात् । न कामान् न भयाद् वापि धर्मं प्राज्ञः परित्यजेत् ॥ २३ ॥
+
+**Translation 13.23.** A wise person should never abandon dharma through greed for wealth, affection, anger, envy, desire, or fear.
+
+*Textual reading (transcript → adopted):* `परित्यजेत` → `परित्यजेत्`.
+
+**13.24 — Devanagari mūla**
+
+यस् तु धर्मं परित्यज्य लोभाद् अर्थान् परीप्स्यति । स हेम-राशिम् उत्सृज्य पांसु-राशिं जिघृक्षति ॥ २४ ॥
+
+**Translation 13.24.** One who forsakes dharma and seeks riches out of greed is like someone who throws away a heap of gold to seize a heap of dust.
+
+*Textual reading (transcript → adopted):* `धर्म` → `धर्मं`; `लोभादार्थान्` → `लोभाद् अर्थान्`; `पांसुराशि` → `पांसु-राशिं`.
+
+**13.25 — Devanagari mūla**
+
+देवता मुनयो नागा गन्धर्वा गुह्यकास् तथा । धार्मिकं पूजयन्तीह न धनाढ्यं न कामुकम् ॥ २५ ॥
+
+**Translation 13.25.** Gods, sages, Nāgas, Gandharvas, and Guhyakas honor a righteous person, not merely a rich or lustful one.
+
+**13.26 — Devanagari mūla**
+
+अर्थहीनो ऽपि धर्मात्मा स्वर्गं गच्छति मानवः । अर्थवान् धर्म-हीनस् तु नरकं प्रतिपद्यते ॥ २६ ॥
+
+**Translation 13.26.** A righteous person without money reaches heaven; one who possesses wealth but lacks dharma goes to hell.
+
+**13.27 — Devanagari mūla**
+
+किम् अनेन विपन्नस्य यद् अन्यैः परिभुज्यते । परो धर्म-कृतो यस् तु मृतम् अप्य् अनुगच्छति ॥ २७ ॥
+
+**Translation 13.27.** What use is wealth to someone after death, when others enjoy it? The highest merit made through dharma follows its maker even after death.
+
+**13.28 — Devanagari mūla**
+
+तस्माद् भक्तस् त्वसौ विप्रो नित्यं धर्म-परायणः । धर्माच् च सिद्धिम् आप्नोतु ममैवो ऽनुग्रहो मतः ॥ २८ ॥
+
+**Translation 13.28.** Therefore let this devoted Brahmin be ever intent on dharma and attain perfection through it. Such is the blessing I ask for him.
+
+**13.29 — Devanagari mūla**
+
+मणिभद्र उवाच — यदा धर्म-फलं राज्यं सुखानि विविधानि च । तत्-फलान्य् एव सो ऽश्नातु काय-क्लेश-विवर्जितः ॥ २९ ॥
+
+**Translation 13.29.** Maṇibhadra said: If kingship and many kinds of pleasures are fruits of dharma, let him enjoy those fruits without bodily hardship.
+
+**13.30 — Devanagari mūla**
+
+भीष्म उवाच — असकृत् प्रोच्यमानो ऽपि कुण्डधारो ऽधनं प्रति । प्रार्थयद् धर्मम् एवासौ ततस् तुष्टास् तु देवताः ॥ ३० ॥
+
+**Translation 13.30.** Bhīṣma said: Although repeatedly urged on behalf of the destitute Brahmin, Kuṇḍadhāra asked only for dharma. Then the gods were satisfied.
+
+*Textual reading (transcript → adopted):* `प्रार्थयुद्धर्ममेवासौ` → `प्रार्थयद् धर्मम् एवासौ`.
+
+**13.31 — Devanagari mūla**
+
+प्राहुस् ता देवताः सर्वास् तस्य चैव द्विजन्मनः । भविष्यति च धर्मात्मा धर्मात् सिद्धिं च यास्यति ॥ ३१ ॥
+
+**Translation 13.31.** All those deities declared of the Brahmin: 'He will become righteous and will attain perfection through dharma.'
+
+**13.32 — Devanagari mūla**
+
+कुण्डधारस् तु प्रीतो वरं लब्ध्वा सुदुर्लभम् । चिन्तयामास तस्यैव निर्वेदोपायम् आत्मनः ॥ ३२ ॥
+
+**Translation 13.32.** Kuṇḍadhāra, delighted to receive the rare boon, considered how to bring about his devotee's dispassion.
+
+*Textual reading (transcript → adopted):* `कुंडधारस्तुतः` → `कुण्डधारस् तु प्रीतो`.
+
+**13.33 — Devanagari mūla**
+
+चिन्तयित्वा तम् आहूय धन-चिन्ता-परिक्षितम् । चीराण्य् आदाय सूक्ष्माणि चक्रे पार्श्वे द्विजस्य सः ॥ ३३ ॥
+
+**Translation 13.33.** Having thought it through, he summoned the Brahmin, worn out by anxiety over wealth, and placed fine bark garments beside him.
+
+*Textual reading (transcript → adopted):* `धनचितापरिक्षितम्` → `धन-चिन्ता-परिक्षितम्`.
+
+**13.34 — Devanagari mūla**
+
+स दृष्ट्वा तानि चीराणि पार्श्वस्थानि द्विजोत्तमः । निर्वेदं परमापन्नः प्रोवाचेदं वचस् तदा ॥ ३४ ॥
+
+**Translation 13.34.** Seeing the bark garments lying by his side, the excellent Brahmin was overcome by profound dispassion and spoke.
+
+**13.35 — Devanagari mūla**
+
+ब्राह्मण उवाच — अयं नः सुकृतं वेत्ति न चान्यो वेत्ति तादृशम् । तथाप्य् अनुग्रहं कर्तुम् अद्य तेन च चिन्तितम् ॥ ३५ ॥
+
+**Translation 13.35.** The Brahmin said: This being knows our meritorious acts as no other does. Even now he has thought how to show us favor.
+
+*Textual reading (transcript → adopted):* `वोत्ते` → `वेत्ति`.
+
+**13.36 — Devanagari mūla**
+
+तस्मात् पापीयसीं हित्वा धनेच्छां दुःख-दायिनीम् । गच्छामि वनम् एवाहं परं धर्मं निषेवितुम् ॥ ३६ ॥
+
+**Translation 13.36.** Therefore I shall abandon the ignoble longing for wealth which brings sorrow and go to the forest to practice the highest dharma.
+
+**13.37 — Devanagari mūla**
+
+अनादृत्य तु यो धर्मम् अर्थार्थं क्लिश्यते नरः । सागराद् इव तृष्णार्तः मृगतृष्णां स धावति ॥ ३७ ॥
+
+**Translation 13.37.** One who neglects dharma and suffers in pursuit of money is like a man tormented by thirst who, leaving the ocean, runs toward a mirage.
+
+*Textual reading (transcript → adopted):* `तृष्णात्त` → `तृष्णार्तः`.
+
+**13.38 — Devanagari mūla**
+
+अभावी न भवत्य् अर्थो नाशो वै नास्ति भाविनः । एतद् वदन्तो विबुधाः क्लिश्यन्ते देव-मोहिताः ॥ ३८ ॥
+
+**Translation 13.38.** Wealth not destined to arise does not arise; what is destined to arise does not fail. Even the learned, saying these things, suffer when bewildered by fate.
+
+**13.39 — Devanagari mūla**
+
+यः पुरा कृतवान् धर्मं स चार्थम् इह विन्दते । येनासौ न कृतः पूर्वं कुतस् तस्यार्थ-सम्पदः ॥ ३९ ॥
+
+**Translation 13.39.** One who practiced dharma previously gains wealth here; how can prosperity come to one who did not perform it before?
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मं`.
+
+**13.40 — Devanagari mūla**
+
+प्रत्याख्यातस्य दैवेन सर्वो व्यर्थः परिश्रमः । तुल्ये सति परिक्लेशे कः प्रदेशस् तपोवने ॥ ४० ॥
+
+**Translation 13.40.** All effort is fruitless for one rejected by fate. Where else, with equal hardship, should one be except in the ascetic forest? [The final question is uncertain.]
+
+*Textual reading (transcript → adopted):* `परिक्केशे` → `परिक्लेशे`.
+
+**13.41 — Devanagari mūla**
+
+अत्यन्त-विमुखे देवे व्यर्थे जाते तु पौरुषे । मनस्विनो दरिद्रस्य वनाद् अन्यत् कुतः सुखम् ॥ ४१ ॥
+
+**Translation 13.41.** When fortune has turned utterly away and human effort has proved vain, where other than the forest can an honorable poor person find happiness?
+
+**13.42 — Devanagari mūla**
+
+साधयिष्ये तथात्मानम् उग्रेण तपसा भृशम् । यथा न भूयः कृपणो यास्यामि क्वचिद् अर्थिताम् ॥ ४२ ॥
+
+**Translation 13.42.** I shall refine myself with most severe austerity so that never again, wretched and needy, shall I have to beg anything anywhere.
+
+**13.43 — Devanagari mūla**
+
+यत्किञ्चित् त्रिषु लोकेषु प्रार्थनां नराः सुखम् । तत् सर्वं तपसा साध्यं तपो हि दुरतिक्रमम् ॥ ४३ ॥
+
+**Translation 13.43.** Whatever happiness people seek in the three worlds can be achieved through austerity, for austerity is very difficult to overcome.
+
+**13.44 — Devanagari mūla**
+
+तपसा दिवि देवत्वं देवाः सम्प्रतिपेदिरे । तपसैव हि संसिद्धिम् ऋषयः परमां गताः ॥ ४४ ॥
+
+**Translation 13.44.** Through austerity the gods attained godhood in heaven; through austerity the sages also reached the highest perfection.
+
+**13.45 — Devanagari mūla**
+
+भीष्म उवाच — एवम् उक्त्वा स चीराणि गृहीत्वा तानि वै द्विजः । वनं प्रविश्य सुमहत् तपस् तेपे सुदुष्करम् ॥ ४५ ॥
+
+**Translation 13.45.** Bhīṣma said: After saying this, the Brahmin took the bark garments, entered a vast forest, and practiced very difficult austerity.
+
+**13.46 — Devanagari mūla**
+
+पूर्वं मूल-फलाहारः पश्चात् पर्णाशनो ऽभवत् । त्यक्त्वा च तान्य् अपि ततो वायुभक्षो ऽभवच् चिरम् ॥ ४६ ॥
+
+**Translation 13.46.** At first he lived on roots and fruits, later on leaves; then he abandoned even these and lived for a long time upon air.
+
+*Textual reading (transcript → adopted):* `पूर्व` → `पूर्वं`.
+
+**13.47 — Devanagari mūla**
+
+तस्य धर्म-परस्यासीद् वन्य-मूल-फलाशिनः । कुण्डधार-प्रसादेन बुद्धिस् तत्त्वार्थ-दर्शिनी ॥ ४७ ॥
+
+**Translation 13.47.** By Kuṇḍadhāra's grace the man, devoted to dharma and living on forest roots and fruit, acquired insight that perceived the true nature of reality.
+
+**13.48 — Devanagari mūla**
+
+सो ऽचिन्तयत् कदाचिन् मे यदि दद्याद् अयं धनम् । राज्यं च मम सन्तुष्टः कथं जीवामि दुःखभाक् ॥ ४८ ॥
+
+**Translation 13.48.** One day he thought: 'Suppose this deity had given me riches, or even a kingdom—how would I have lived, burdened by suffering?'
+
+**13.49 — Devanagari mūla**
+
+ततः प्रादुरभूत् तस्य कुण्डधारो महामतिः । ज्ञात्वा कृतकृतान्तस्य परमार्थ-विशारदः ॥ ४९ ॥
+
+**Translation 13.49.** Knowing that the Brahmin had fulfilled his purpose and become versed in the supreme truth, intelligent Kuṇḍadhāra appeared to him.
+
+**13.50 — Devanagari mūla**
+
+तं दृष्ट्वा कुण्डधारं तु प्रीतात्मा प्रत्यपूजयत् । अथास्य दर्शयामास गतिं राज्ञां सुदुःसहाम् ॥ ५० ॥
+
+**Translation 13.50.** The Brahmin happily honored Kuṇḍadhāra when he saw him. Then Kuṇḍadhāra showed him the kings' most dreadful destiny.
+
+**13.51 — Devanagari mūla**
+
+पश्य राज्ञां गतिं विप्र त्वं हि प्रार्थितवान् पुरा । नास्मात् कष्टतरं लोके विद्यते कटुकोदयम् ॥ ५१ ॥
+
+**Translation 13.51.** Look, Brahmin, at the destiny of kings, for that is what you once sought. There is nothing more grievous in this world or more bitter in its outcome.
+
+**13.52 — Devanagari mūla**
+
+ततो राज्ञां सहस्राणि पतन्ति निरये ऽशुचौ । दूराद् अपश्यद् विप्रो ऽसौ तदा दिव्येन चक्षुषा ॥ ५२ ॥
+
+**Translation 13.52.** With divine sight the Brahmin saw from afar thousands of kings falling into an impure hell.
+
+*Textual reading (transcript → adopted):* `चक्षुपा` → `चक्षुषा`.
+
+**13.53 — Devanagari mūla**
+
+कुण्डधार उवाच — यदि त्वं पूजयित्वा मां प्राप्नुयाद् गतिम् ईदृशीम् । ततस् तव मया विप्र कः कृतो ऽनुग्रहो भवेत् ॥ ५३ ॥
+
+**Translation 13.53.** Kuṇḍadhāra said: If, after worshiping me, you had attained such a destiny, what favor would I have done you, Brahmin?
+
+**13.54 — Devanagari mūla**
+
+पश्य पश्य च भूयस् त्वं यैर् इदं जगद् आवृतम् । स्वर्ग-द्वारं निरुद्धं च समन्ताद् अकृतात्मभिः ॥ ५४ ॥
+
+**Translation 13.54.** Look again at those unrestrained beings who crowd this world and block the gates of heaven on every side.
+
+*Textual reading (transcript → adopted):* `भूयांस्त्वं` → `भूयस् त्वं`.
+
+**13.55 — Devanagari mūla**
+
+सर्व एव हि लोको ऽयम् यदि स्याद् धर्म-तत्परः । ततो निरन्तरं स्वर्गो भवेच् शून्या च मेदिनी ॥ ५५ ॥
+
+**Translation 13.55.** If everyone in the world were intent on dharma, heaven would be perpetually full and the earth empty.
+
+**13.56 — Devanagari mūla**
+
+ततो ऽपश्यत् स कामं च क्रोधं लोभं भयं मदम् । निद्रां मन्सरम् आलस्यं स्थितान्य् आवृत्य देहिनम् ॥ ५६ ॥
+
+**Translation 13.56.** Then he saw lust, anger, greed, fear, pride, sleep, jealousy, and laziness standing around and enveloping embodied beings.
+
+**13.57 — Devanagari mūla**
+
+एतैर् लोकाः संनिरुद्धा देवानां मानुषाद् भयात् । देवादेशाद् अमी तस्माद् विघ्नं कुर्वन्ति देहिनाम् ॥ ५७ ॥
+
+**Translation 13.57.** By these the people are obstructed, the gods fearing humans [who might rise to their state]; at the gods' command these impediments trouble embodied beings [reading uncertain].
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`.
+
+**13.58 — Devanagari mūla**
+
+भीष्म उवाच — ततः पपात शिरसा कुण्डधाराय स द्विजः । उवाचैनं च सुप्रीतो महान् मे ऽनुग्रहः कृतः ॥ ५८ ॥
+
+**Translation 13.58.** Bhīṣma said: Then the Brahmin bowed his head before Kuṇḍadhāra and said with delight, 'You have shown me a very great favor.'
+
+**13.59 — Devanagari mūla**
+
+मनसापि न काङ्क्षन्ति यान् कामान् अनुजीविनः । सम्पादयन्ति तांस् तेषां स्वामिनो भक्त-वत्सलाः ॥ ५९ ॥
+
+**Translation 13.59.** Affectionate masters secure for their dependents things those dependents would not dare to desire even in their thoughts.
+
+**13.60 — Devanagari mūla**
+
+अर्थ-लोभाभिभूतेन यन् मया त्वम् असूयता । परां प्रीतिम् अविज्ञाय तत् सर्वं क्षन्तुम् अर्हसि ॥ ६० ॥
+
+**Translation 13.60.** Overcome by greed for money, I was envious of you and failed to understand your supreme kindness. Please forgive all of that.
+
+*Textual reading (transcript → adopted):* `त्वमसूयतः` → `त्वम् असूयता`.
+
+**13.61 — Devanagari mūla**
+
+क्षान्तम् एव मयेत्य् उक्त्वा कुण्डधारो द्विजोत्तमम् । सम्परिष्वज्य बाहुभ्यां तत्रैवान्तर्दधे नृप ॥ ६१ ॥
+
+**Translation 13.61.** Kuṇḍadhāra replied, 'It is already forgiven,' embraced the excellent Brahmin in his arms, and vanished there, O king.
+
+**13.62 — Devanagari mūla**
+
+ततस् तस्य प्रसादेन देवानां च विशेषतः । धर्माज् ज्ञानं ततः प्राप्य सम-लोष्टाश्म-काञ्चनः ॥ ६२ ॥
+
+**Translation 13.62.** Then, by his grace and especially by the gods' favor, the Brahmin gained knowledge through dharma and regarded earth, stone, and gold alike.
+
+*Textual reading (transcript → adopted):* `समलोष्टाइमकांचनः` → `सम-लोष्टाश्म-काञ्चनः`.
+
+**13.63 — Devanagari mūla**
+
+राग-द्वेषादि-रहितः सदा ध्यान-परायणः । अचिरेणैव कालेन प्राप्तवान् वैष्णवं पदम् ॥ ६३ ॥
+
+**Translation 13.63.** Free from attachment, aversion, and other faults, always devoted to meditation, he soon attained the state of Viṣṇu.
+
+**13.64 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं यन् मां त्वं परिपृष्टवान् । धर्माद् अर्थश् च कामश् च प्राप्यते परमा गतिः ॥ ६४ ॥
+
+**Translation 13.64.** I have answered everything you asked me. Through dharma are obtained wealth, desire, and the highest destiny.
+
+**13.65 — Devanagari mūla**
+
+एतस्माद् हि महाराज चिन्तयेद् धर्मम् अनुत्तमम् । धर्मात् स्वर्गश् च मोक्षश् च प्राप्यते वैष्णवं पदम् ॥ ६५ ॥
+
+**Translation 13.65.** Therefore, great king, one should attend to unsurpassed dharma: from dharma come heaven, liberation, and Viṣṇu's abode.
+
+*Textual reading (transcript → adopted):* `चिन्तेद्धर्ममनुत्तमम्` → `चिन्तयेद् धर्मम् अनुत्तमम्`.
+
+**13.66 — Devanagari mūla**
+
+इतिहासम् इमं पुण्यं प्रातर् उत्थाय मानवः । श्रावयेद् धर्म-भागी स्याद् अमृतत्वं च गच्छति ॥ ६६ ॥
+
+**Translation 13.66.** Whoever rises in the morning and recites this sacred history will share in dharma and attain immortality.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहाससमुच्चये कुण्डधारोपाख्यानं नाम त्रयोदशो ऽध्यायः ॥ १३ ॥
+
+**Translation of colophon.** Thus ends Chapter 13, concerning The story of Kuṇḍadhāra, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 14 — The story of Maṅki**
+**मङ्क्युपाख्यानम्**
+
+**14.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच — ईहमानः समारम्भं यदि नासादयेद् धनम् । नरस् तृष्णाभिभूतस् तु पुनः किं सुखम् आप्नुयात् ॥ १ ॥
+
+**Translation 14.1.** Yudhiṣṭhira said: If a man strives to begin an enterprise but obtains no wealth, and craving overcomes him, how may he regain happiness?
+
+**14.2 — Devanagari mūla**
+
+भीष्म उवाच — सर्व-साम्यम् अनायासः सत्य-वाक्यं च भारत । निर्वेदश् च चिकित्सा च यस्य स्यात् स सुखी नरः ॥ २ ॥
+
+**Translation 14.2.** Bhīṣma said: One who has equanimity toward all, freedom from strain, truthful speech, detachment, and discernment is happy, O Bhārata.
+
+*Textual reading (transcript → adopted):* `सर्वसौ- रूपमनायासः` → `सर्व-साम्यम् अनायासः`; `निर्वेदश्व` → `निर्वेदश् च`; `स्पात्स` → `स्यात् स`.
+
+**14.3 — Devanagari mūla**
+
+एतान्य् एव पदान्य् आहुः सर्व-तृष्णा-प्रशान्तये । एवं स्वर्गश् च मोक्षश् च सुखं चानुत्तमं स्मृतम् ॥ ३ ॥
+
+**Translation 14.3.** These very conditions are said to quiet all craving; they are held to lead to heaven, liberation, and unsurpassed happiness.
+
+**14.4 — Devanagari mūla**
+
+यस्यैतानि पदानि स्युस् तस्यैतत् सचराचरम् । तस्यैतद् विष्णु-सालोक्यं तस्य विष्णौ स्थिरा मतिः ॥ ४ ॥
+
+**Translation 14.4.** The one who possesses these qualities possesses this world of moving and unmoving beings, shares Viṣṇu's world, and has a mind established in Viṣṇu.
+
+**14.5 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् । निर्वेदान् मङ्किना गीतं तन् निबोध युधिष्ठिर ॥ ५ ॥
+
+**Translation 14.5.** On this point an ancient story is told: a song sung by Maṅki upon attaining dispassion. Hear it, Yudhiṣṭhira.
+
+**14.6 — Devanagari mūla**
+
+ईहमानो धनं मङ्की भग्नेहश् च पुनः पुनः । केनचिद् धन-लोभेन क्रीतवान् दम्य-गो-द्वयम् ॥ ६ ॥
+
+**Translation 14.6.** Maṅki sought wealth, but his attempts were repeatedly frustrated. Greedy for money, he purchased a pair of young oxen to train.
+
+*Textual reading (transcript → adopted):* `भनेहश्च` → `भग्नेहश् च`.
+
+**14.7 — Devanagari mūla**
+
+ततस् तौ दम्यमानौ तु तेन दम्यौ सुसंयतौ । आसीनाव् उष्ट्र-मध्ये तु सहसैवाभ्यधावताम् ॥ ७ ॥
+
+**Translation 14.7.** While he was training the two well-controlled young oxen, they suddenly rushed toward a camel sitting between them [the positioning is uncertain].
+
+**14.8 — Devanagari mūla**
+
+अथोष्ट्रस् तूर्णम् उत्थाय दम्याव् उत्क्षिप्य तौ तदा । काकतालीय-वीर्येण तस्य देव-विपर्ययात् ॥ ८ ॥
+
+**Translation 14.8.** The camel quickly rose and lifted both oxen off the ground, through an unforeseen accident and the reversal of Maṅki's fortune.
+
+*Textual reading (transcript → adopted):* `तौं` → `तौ`.
+
+**14.9 — Devanagari mūla**
+
+ताव् उभौ हियमाणौ च तेनोष्ट्रेण बलीयसा । निरीक्ष्य म्रियमाणौ तु मङ्किस् तत्राब्रवीद् इदम् ॥ ९ ॥
+
+**Translation 14.9.** Seeing the two oxen carried away by the powerful camel and seemingly dying, Maṅki spoke these words.
+
+**14.10 — Devanagari mūla**
+
+प्राज्ञेन तु समर्थेन नित्योद्योग-परेण तु । प्राप्तुं न विहितं शक्यं दक्षेणापि धनं क्वचित् ॥ १० ॥
+
+**Translation 14.10.** Even one who is wise, capable, skillful, and constantly industrious cannot always obtain wealth if it is not allotted to him.
+
+**14.11 — Devanagari mūla**
+
+पौरुषे नित्य-युक्तस्य नित्यार्थम् अनुतिष्ठतः । तस्यैष समनुप्राप्तो मम दैवाद् उपप्लवः ॥ ११ ॥
+
+**Translation 14.11.** Although I was always diligent and strove for gain, this calamity has befallen me through destiny.
+
+*Textual reading (transcript → adopted):* `ममं` → `मम`.
+
+**14.12 — Devanagari mūla**
+
+अन्यथा चिन्तितास् त्व् अर्थाः नरैर् आज्ञा-परायणैः । अन्यथैवेह गच्छन्ति दैवाद् इति मतिर् मम ॥ १२ ॥
+
+**Translation 14.12.** Men who carefully plan their affairs find them turning out otherwise; I believe this is the work of fate.
+
+*Textual reading (transcript → adopted):* `चिंतिता त्वर्था` → `चिन्तितास् त्व् अर्थाः`; `नरैराज्ञापरायणैः` → `नरैर् आज्ञा-परायणैः`.
+
+**14.13 — Devanagari mūla**
+
+दुष्करं बत कुर्वन्ति सन्तो ऽर्थान् वै त्यजन्ति ये । वयम् एतान् अपि त्यक्तुम् असतो ऽपि न शक्नुमः ॥ १३ ॥
+
+**Translation 14.13.** How difficult is the act of the good who renounce their wealth! We cannot abandon even the little we never truly possessed.
+
+*Textual reading (transcript → adopted):* `कुवैति` → `कुर्वन्ति`; `त्यजति` → `त्यजन्ति`.
+
+**14.14 — Devanagari mūla**
+
+कृताः कृताः समारम्भा भवन्ति विफला मम । नूनं हि क्लेश-भूयिष्ठा सृष्टिर् एषा ममेदृशी ॥ १४ ॥
+
+**Translation 14.14.** All the undertakings I begin become fruitless. Surely this kind of life allotted to me is filled with hardship.
+
+*Textual reading (transcript → adopted):* `केशभूयिष्ठा` → `क्लेश-भूयिष्ठा`.
+
+**14.15 — Devanagari mūla**
+
+बलवान् अपि नाप्नोति धनं भाग्य-विवर्जितः । दृश्यन्ते ऽर्थाः सभाग्येषु बाल-स्त्री-वृद्ध-रोगिषु ॥ १५ ॥
+
+**Translation 14.15.** A strong person lacking good fortune may not obtain wealth, while wealth is seen among the fortunate, whether children, women, the aged, or the sick.
+
+*Textual reading (transcript → adopted):* `दृश्यतेऽर्थाः` → `दृश्यन्ते ऽर्थाः`; `वृंद्धरो- गिषु` → `बाल-स्त्री-वृद्ध-रोगिषु`.
+
+**14.16 — Devanagari mūla**
+
+बाल-स्त्री-वृद्ध-रुग्णानां किम् ऐश्वर्येषु पौरुषम् । अज्ञानात् क्लिश्यते लोकः पुण्यैः सर्वम् अवाप्यते ॥ १६ ॥
+
+**Translation 14.16.** What personal exertion in gaining riches can children, women, old people, and the sick perform? Through ignorance the world suffers; everything is obtained through accumulated merit.
+
+**14.17 — Devanagari mūla**
+
+न मन्त्र-बल-वीर्येण प्रज्ञया पौरुषेण च । नालभ्यं लभते मर्त्यस् तत्र का परिदेवना ॥ १७ ॥
+
+**Translation 14.17.** Neither mantras, strength, heroic power, intelligence, nor human effort allows a mortal to gain what is not destined to be gained. Why grieve over it?
+
+**14.18 — Devanagari mūla**
+
+अथार्थे यानि कर्माणि करोति कृपणो जनः । ताण्य् एव यदि धर्मार्थे कुर्यात् को दुःख-भाग् भवेत् ॥ १८ ॥
+
+**Translation 14.18.** If a poor man were to put into dharma the very labor he puts into obtaining money, who would still be subject to misery?
+
+**14.19 — Devanagari mūla**
+
+अर्थानाम् अर्जने दुःखम् अर्जितानां च रक्षणे । त्यागे दुःखं व्यये दुःखं धिग् अर्थं दुःख-भाजनम् ॥ १९ ॥
+
+**Translation 14.19.** There is pain in earning wealth, pain in guarding it, pain in parting with it, and pain in spending it. Shame on wealth, this storehouse of suffering!
+
+*Textual reading (transcript → adopted):* `धिगर्थे` → `धिग् अर्थं`.
+
+**14.20 — Devanagari mūla**
+
+यश् चार्थ-पतिर् उद्विग्नो यश् च सर्वार्थ-निःस्पृहः । तयोर् अर्थ-पतिर् दुःखी सर्वार्थ-निःस्पृहः सुखी ॥ २० ॥
+
+**Translation 14.20.** Between a troubled master of riches and one indifferent to all riches, the rich man suffers, while the indifferent one is happy.
+
+*Textual reading (transcript → adopted):* `यश्वार्थपतिरुद्विग्नो` → `यश् चार्थ-पतिर् उद्विग्नो`; `यश्व` → `यश् च`.
+
+**14.21 — Devanagari mūla**
+
+तस्मात् त्यक्तार्थ-सङ्कल्पो यथालब्धेन वर्तयन् । नार्थ-लोभाद् इहात्मानं क्लेशयिष्याम्य् अहम् पुनः ॥ २१ ॥
+
+**Translation 14.21.** Therefore I shall abandon plans for money, live on whatever I obtain, and never again torment myself here through greed for wealth.
+
+*Textual reading (transcript → adopted):* `तस्मात्यक्तार्थसंकल्पो` → `तस्मात् त्यक्तार्थ-सङ्कल्पो`; `केशयिष्याम्यहं` → `क्लेशयिष्याम्य् अहम्`.
+
+**14.22 — Devanagari mūla**
+
+तथा मनः समाधाय चरिष्ये धर्मम् आत्मना । यथा भूयो न जननं प्राप्स्यामि क्लेश-भाजनम् ॥ २२ ॥
+
+**Translation 14.22.** With my mind thus composed, I shall practice dharma so as not to be born again into a life of suffering.
+
+**14.23 — Devanagari mūla**
+
+अहो सम्यक् शुकेनोक्तं मुक्त-सङ्गेन सर्वतः । उत्तिष्ठता तदा राजन् कस्यचिद् विनिवेशनात् ॥ २३ ॥
+
+**Translation 14.23.** Ah, how rightly Śuka, who was free from all attachment, once spoke as he rose from someone's dwelling, O king [context uncertain].
+
+**14.24 — Devanagari mūla**
+
+यः कामान् प्राप्नुयात् सर्वान् यश् चैतान् केवलांस् त्यजेत् । प्रायेण सर्व-कामानां परित्यागो विशिष्यते ॥ २४ ॥
+
+**Translation 14.24.** Between one who gains every object of desire and one who renounces them all, renunciation of all desires is generally superior.
+
+**14.25 — Devanagari mūla**
+
+यदि त्यजति कामांस् तु स सुखेनापि पूर्यते । कामानुसारी पुरुषः कामाद् अनुविनश्यति ॥ २५ ॥
+
+**Translation 14.25.** If a person abandons desires, he is filled with happiness; one who follows desires perishes through desire itself.
+
+**14.26 — Devanagari mūla**
+
+नातः परतरं किञ्चित् त्रिषु लोकेषु विद्यते ॥  
+वीत-कामस्य तृष्णाभ्यो जायते किल यत् सुखम् ॥ २६ ॥
+
+**Translation 14.26.** Nothing in the three worlds is higher than the happiness that arises in one who is freed from desire and craving.
+
+**14.27 — Devanagari mūla**
+
+तत् तस्यैव च मन्यामो महर्षेर् भावितात्मनः । प्रभवं सर्व-दुःखानां कामं त्यक्ष्यामि अशेषतः ॥ २७ ॥
+
+**Translation 14.27.** So I think of that great sage who had purified himself. I too shall utterly abandon desire, the source of every sorrow.
+
+**14.28 — Devanagari mūla**
+
+कामो बन्धनम् एवैषां किम् अन्यल् लोक-बन्धनम् । काम-बन्धन-मुक्तो हि नेह भूयो ऽभिजायते ॥ २८ ॥
+
+**Translation 14.28.** Desire itself is the bondage of beings; what else binds people in this world? One freed from the bonds of desire is not born here again.
+
+**14.29 — Devanagari mūla**
+
+काम जानामि ते मूलं सङ्कल्पात् त्वं हि जायसे । न त्वां सङ्कल्पयिष्यामि समूलो न भविष्यसि ॥ २९ ॥
+
+**Translation 14.29.** Desire, I know your root: you arise from imagining and planning. I shall not dwell on you, and you will cease to exist, root and all.
+
+*Textual reading (transcript → adopted):* `सूलं` → `मूलं`; `जायते` → `जायसे`.
+
+**14.30 — Devanagari mūla**
+
+नैवं त्वं वेत्सि सुलभं नैवं त्वं वेत्सि दुर्लभम् । पातालम् इव दुष्पूरं मां हि क्लेशयसे सदा ॥ ३० ॥
+
+**Translation 14.30.** You recognize neither what is easily gained nor what is difficult to obtain; like a bottomless abyss, never filled, you torment me constantly [addressed to craving].
+
+*Textual reading (transcript → adopted):* `केशयसे` → `क्लेशयसे`.
+
+**14.31 — Devanagari mūla**
+
+जिते त्वयि जितं सर्वं भवतीति विदुर् बुधाः । तस्मात् त्वाम् अद्य जेष्यामि दुर्जयं शत्रुम् आत्मनः ॥ ३१ ॥
+
+**Translation 14.31.** The wise know that conquering you is conquering everything. Therefore today I shall defeat you, my almost unconquerable enemy.
+
+**14.32 — Devanagari mūla**
+
+निर्ममत्वं परं सौख्यम् इति ज्ञातं चिरान् मया । दम्य-नाशे निराशो ऽयम् शमिष्यामि गतज्वरः ॥ ३२ ॥
+
+**Translation 14.32.** For a long time I have known that freedom from possessiveness is supreme happiness. With the oxen lost and hopes abandoned, I shall become peaceful and free of fever.
+
+*Textual reading (transcript → adopted):* `दम्भनाशे` → `दम्य-नाशे`.
+
+**14.33 — Devanagari mūla**
+
+क्षमिष्ये क्षम्यमाणानां न हिनस्मि च हिंसकान् । द्वेषं मुक्त्वा प्रियं वक्ष्ये त्व् अनादृत्य तद् अप्रियम् ॥ ३३ ॥
+
+**Translation 14.33.** I shall answer those worthy of forgiveness with forgiveness; I shall not injure even those who harm me. Casting away hatred, I shall speak kindly and set aside unpleasant words.
+
+*Textual reading (transcript → adopted):* `द्वेषमुक्ते` → `द्वेषं मुक्त्वा`.
+
+**14.34 — Devanagari mūla**
+
+संतोषम् आर्जवं क्षान्तिस् तपः सत्यं धृतिः शमः । सर्वभूत-दयां चाहम् अद्येव शरणं गतः ॥ ३४ ॥
+
+**Translation 14.34.** Today I take refuge in contentment, straightforwardness, patience, austerity, truthfulness, steadfastness, tranquility, and compassion for all beings.
+
+*Textual reading (transcript → adopted):* `शमम्` → `शमः`.
+
+**14.35 — Devanagari mūla**
+
+यच् च काम-सुखं लोके यच् च दिव्यं महत् सुखम् । तृष्णा-क्षय-सुखस्यैते षोडशीं नार्हतः कलाम् ॥ ३५ ॥
+
+**Translation 14.35.** All the pleasure of desire in this world and all great heavenly happiness are not worth a sixteenth part of the bliss of ending craving.
+
+*Textual reading (transcript → adopted):* `तृष्णासुख- क्षयस्यैते` → `तृष्णा-क्षय-सुखस्यैते`.
+
+**14.36 — Devanagari mūla**
+
+तृष्णे लोक-द्वयस्यास्य निर्वेद-परिपन्थिनि । यैस् त्वं निर्माल्यवत् त्यक्ता ते ऽत्यन्त-सुखिनो नराः ॥ ३६ ॥
+
+**Translation 14.36.** O Craving, enemy of renunciation in both worlds, those who have discarded you like a withered garland are utterly happy.
+
+*Textual reading (transcript → adopted):* `येस्त्वं` → `यैस् त्वं`.
+
+**14.37 — Devanagari mūla**
+
+त्यक्त्वा कामं भयं क्रोधं लोभं द्रोहं च मत्सरम् । एकं ब्रह्म प्रविष्टो ऽहं ग्रीष्मे शीतमिव ह्रदम् ॥ ३७ ॥
+
+**Translation 14.37.** Abandoning desire, fear, anger, greed, hostility, and envy, I enter the one Brahman as one enters a cool lake in the summer.
+
+*Textual reading (transcript → adopted):* `हृदम्` → `ह्रदम्`.
+
+**14.38 — Devanagari mūla**
+
+त्यक्त्वा च सुखम् आप्नोति न त्यक्त्वा विन्दते नरः । नात्यक्त्वा निर्भयः शेते सर्वं त्यक्त्वा सुखी भवेत् ॥ ३८ ॥
+
+**Translation 14.38.** It is through relinquishment that a person gains happiness; without relinquishment he does not. One who has not renounced cannot sleep without fear; by renouncing everything one becomes happy.
+
+**14.39 — Devanagari mūla**
+
+पापात्मनो निरुत्साहो हृदयाच् च क्षयं गतम् । एतज् ज्ञानं च ध्यानं च शेषा अन्ये ग्रन्थ-विस्तराः ॥ ३९ ॥
+
+**Translation 14.39.** [The beginning of the verse is defective:] May the sinful disposition and dejection depart from the heart and perish. This is knowledge and meditation; the rest is expansion into many books.
+
+*Textual reading (transcript → adopted):* `शेषान्ये` → `शेषा अन्ये`.
+
+**14.40 — Devanagari mūla**
+
+सर्वान् कामान् परित्यज्य संनियम्य मनो हृदि । प्राप्स्यामि परमं ब्रह्म यत् काङ्क्षन्ति मुमुक्षवः ॥ ४० ॥
+
+**Translation 14.40.** Abandoning all desires and restraining the mind in the heart, I shall attain the supreme Brahman sought by those desiring liberation.
+
+*Textual reading (transcript → adopted):* `यत्कांक्षांति` → `यत् काङ्क्षन्ति`.
+
+**14.41 — Devanagari mūla**
+
+आत्मनः सहजं कामं जित्वा शत्रुम् अनुत्तमम् । प्राप्स्यामि तत् परं ब्रह्म तद् अद्यैवाहं सुखे स्थितः ॥ ४१ ॥
+
+**Translation 14.41.** Conquering desire, the supreme enemy born together with oneself, I shall attain that highest Brahman; even today I abide in happiness.
+
+*Textual reading (transcript → adopted):* `त्वद्यैवाहं` → `तद् अद्यैवाहं`.
+
+**14.42 — Devanagari mūla**
+
+भीष्म उवाच — इत्य् एवं दम्य-नाशेन मङ्की निर्वेदम् आश्रितः । सर्वान् कामान् परित्यज्य ब्रह्म प्राप परं तथा ॥ ४२ ॥
+
+**Translation 14.42.** Bhīṣma said: Thus Maṅki, through the loss of his oxen, gained detachment, abandoned every desire, and attained the supreme Brahman.
+
+*Textual reading (transcript → adopted):* `दम्भनाशेन` → `दम्य-नाशेन`.
+
+**14.43 — Devanagari mūla**
+
+विमुञ्चति यदा कामान् सर्वाश् च हृदि संस्थितान् । तदामृतत्वम् आप्नोति पुरुषो नात्र संशयः ॥ ४३ ॥
+
+**Translation 14.43.** When a person abandons all the desires lodged in the heart, he attains immortality; there is no doubt.
+
+**14.44 — Devanagari mūla**
+
+अतीव दुःखजं तं वै दम्यनाशं विचिन्त्य मङ्की विगतार्थ-सङ्गतिः । तथैहिकामुष्मिक-सम्पदावहे चचार धर्मं विषयेषु निःस्पृहः ॥ ४४ ॥
+
+**Translation 14.44.** Considering the deeply painful loss of the oxen, Maṅki gave up attachment to wealth and practiced dharma, which brings welfare in this world and beyond, indifferent to sensual objects.
+
+*Textual reading (transcript → adopted):* `अतीव दुःख : जैतदम्भनाशनं विचित्य` → `अतीव दुःखजं तं वै दम्यनाशं विचिन्त्य`; `धर्म` → `धर्मं`.
+
+**14.45 — Devanagari mūla**
+
+ततश् च धर्मार्जित-बोध-साधनं पुरा कृतेनापि विशुद्ध-कर्मणा । जगाम विष्णोः पदम् एव तद् ध्रुवं किम् अस्ति दुष्प्रापम् अहो महात्मनाम् ॥ ४५ ॥
+
+**Translation 14.45.** Then, by the awareness born of dharma, through actions purified even by former merit, he reached Viṣṇu's steadfast abode. What is unattainable to great souls?
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहाससमुच्चये मङ्क्य्-उपाख्यानं नाम चतुर्दशो ऽध्यायः ॥ १४ ॥
+
+**Translation of colophon.** Thus ends Chapter 14, concerning The story of Maṅki, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 15 — The dialogue of Bodhya and Nahuṣa**
+**बोध्य-नहुष-संवादोपाख्यानम्**
+
+**15.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+तपसा श्रद्धया वापि दानैर्वापि परंतप ॥  
+स्वयम् उत्पद्यते ज्ञानं ब्रूहि किञ्चित्पितामह ॥ १ ॥
+
+**Translation 15.1.** Yudhiṣṭhira said: Does knowledge arise of itself through austerity, faith, or gifts, O scorcher of foes? Tell me something of this, grandfather.
+
+*Textual reading (transcript → adopted):* `स्वय- सुत्पद्यते` → `स्वयम् उत्पद्यते`.
+
+**15.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+जन्मान्तर-सहस्रेषु या बुद्धिः सत्त्वसंयुता ॥  
+तया स्वधर्मे तिष्ठन् ब्रह्म सम्पद्यते तदा ॥ २ ॥
+
+**Translation 15.2.** Bhīṣma said: By understanding endowed with purity cultivated through thousands of past births, a person established in his own dharma then attains Brahman.
+
+*Textual reading (transcript → adopted):* `जन्मां- . तरसहस्रेषु` → `जन्मान्तर-सहस्रेषु`; `तिष्ठतं` → `तिष्ठन्`.
+
+**15.3 — Devanagari mūla**
+
+नहुषो नाम राजर्षिः पूर्वेषां मम पूर्वजः ॥  
+बोध्यं शान्तं च शास्त्रज्ञं पृष्टवान् इति शुश्रुम ॥ ३ ॥
+
+**Translation 15.3.** We have heard that a royal sage named Nahuṣa, an ancestor of my ancestors, once questioned the peaceful, scripture-knowing Bodhya.
+
+*Textual reading (transcript → adopted):* `शांत च` → `शान्तं च`.
+
+**15.4 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+किम् उवाच महाराजः किं जगाद महामतिः ॥  
+कथं निर्वेदम् आपन्नस् तन् मे विस्तरतो वद ॥ ४ ॥
+
+**Translation 15.4.** Yudhiṣṭhira said: What did the great king ask, and what did that wise man answer? How did he attain dispassion? Explain it to me at length.
+
+*Textual reading (transcript → adopted):* `निर्वेदमापन्नस्तन्मे` → `निर्वेदम् आपन्नस् तन् मे`.
+
+**15.5 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ॥  
+बोध्यं शान्तम् ऋषिं ज्ञात्वा पप्रच्छ नहुषो यथा ॥ ५ ॥
+
+**Translation 15.5.** Bhīṣma said: An ancient account is told here: how Nahuṣa questioned the peaceful sage Bodhya.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहतीममितिहासं` → `अत्रैवोदाहरन्तीमम् इतिहासं`; `शांतमृषिं` → `शान्तम् ऋषिं`.
+
+**15.6 — Devanagari mūla**
+
+नहुष उवाच ॥  
+कां त्वं बुद्धिं समास्थाय लोके चरसि मुक्तवत् ॥  
+निस्पृहः सर्वकामेभ्यस् तन् मे ब्रूहि तपोधन ॥ ६ ॥
+
+**Translation 15.6.** Nahuṣa said: With what understanding do you wander through the world like a liberated man, free from longing for every pleasure? Tell me, treasure of austerity.
+
+**15.7 — Devanagari mūla**
+
+बोध्य उवाच ॥  
+पिङ्गला कुररः सर्पः सारङ्गो ऽन्वेषतो वने ॥  
+इषुकारः कुमारी च षडेते गुरवो मम ॥ ७ ॥
+
+**Translation 15.7.** Bodhya said: Piṅgalā, the osprey, the serpent, the deer [or bee], the arrow-maker, and the maiden—these six are my teachers.
+
+*Textual reading (transcript → adopted):* `सारंगोऽन्वेषतो` → `सारङ्गो ऽन्वेषतो`.
+
+**15.8 — Devanagari mūla**
+
+सङ्केते पिङ्गला वेश्या कान्तेनाशा-विनाकृता ॥  
+साथ कृच्छ्रगता शान्ता बुद्धिम् आस्थाय सात्त्विकीम् ॥ ८ ॥
+
+**Translation 15.8.** Piṅgalā, a courtesan, waited for an appointed meeting but her lover dashed her hopes. In her distress she grew peaceful by embracing a pure understanding.
+
+*Textual reading (transcript → adopted):* `कांतेनाशांविना` → `कान्तेनाशा-विनाकृता`; `सत्विकीम्` → `सात्त्विकीम्`.
+
+**15.9 — Devanagari mūla**
+
+आशा हि परमं दुःखं नैराश्यं परमं सुखम् ॥  
+आशां निराशां कृत्वा च सुखं स्वपिति पिङ्गला ॥ ९ ॥
+
+**Translation 15.9.** Hope is the greatest suffering, freedom from expectation the greatest happiness. Casting away hope, Piṅgalā slept happily.
+
+**15.10 — Devanagari mūla**
+
+सामिषं कुररं दृष्ट्वा वध्यमानं निरामिषैः ॥  
+तद्-आमिष-परित्यागात्कुररः सुखमेधते ॥ १० ॥
+
+**Translation 15.10.** Seeing a bird of prey carrying flesh attacked by other birds without flesh, I learned that the bird obtained peace by relinquishing the meat.
+
+*Textual reading (transcript → adopted):* `सुखमेवते` → `सुखमेधते`.
+
+**15.11 — Devanagari mūla**
+
+गृहारम्भो ऽतिदुःखाय न सुखाय कदाचन ॥  
+सर्पः परकृतं वेश्म प्रविश्य सुखमेधते ॥ ११ ॥
+
+**Translation 15.11.** Building a home is extremely painful and never a source of lasting happiness; a serpent dwells happily in a dwelling made by another.
+
+**15.12 — Devanagari mūla**
+
+अणुभ्यश् च महद्भ्यश् च शास्त्रेभ्यो मतिमान्नरः ॥  
+सारम् आदद्यात् पुष्पेभ्य इव षट्पदः ॥ १२ ॥
+
+**Translation 15.12.** As a six-legged bee takes essence from flowers, an intelligent person should gather what is essential from scriptures, great and small.
+
+*Textual reading (transcript → adopted):* `शास्त्र- भ्यो` → `शास्त्रेभ्यो`; `सारमादद्यात्पुष्पभ्य` → `सारम् आदद्यात् पुष्पेभ्य`.
+
+**15.13 — Devanagari mūla**
+
+इषुकारो नरः कश्चिद् इषौ हि गतमानसः ॥  
+समीपेनापि गच्छन्तं राजानं नावबुध्यत ॥ १३ ॥
+
+**Translation 15.13.** An arrow-maker, his whole mind absorbed in an arrow, did not notice even a king passing close beside him.
+
+*Textual reading (transcript → adopted):* `कश्विदिषौ` → `कश्चिद् इषौ`.
+
+**15.14 — Devanagari mūla**
+
+बहूनां कलहो नित्यं द्वाभ्यां सङ्कथनं ध्रुवम् ॥  
+एकाकी विचरेत् तस्मात् कुमार्या इव कङ्कणः ॥ १४ ॥
+
+**Translation 15.14.** Among many people there is constant quarrel, and with two, conversation; therefore one should wander alone, like the maiden who wore a single bracelet [the full parable is compressed in this verse].
+
+*Textual reading (transcript → adopted):* `विचरेत्तस्माकुमार्या` → `तस्मात् कुमार्या`; `कंकणः` → `कङ्कणः`.
+
+**15.15 — Devanagari mūla**
+
+इत्येतत् चेष्टितं तेषाम् अनुतिष्ठन् समाहितः ॥  
+सर्वान् कामान् परित्यज्य विचरामीह मुक्तवत् ॥ १५ ॥
+
+**Translation 15.15.** Following the conduct of these teachers with a composed mind, I have abandoned all desires and wander in this world as though liberated.
+
+**15.16 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्येतत् कथयित्वा तु पार्थिवेन्द्राय स द्विजः ॥  
+जगाम स्वाश्रमं प्रीतो राजापि स्वपुरं ययौ ॥ १६ ॥
+
+**Translation 15.16.** Bhīṣma said: After telling the king this, the delighted Brahmin returned to his hermitage, and the king went back to his city.
+
+**15.17 — Devanagari mūla**
+
+अवेहि राजन् पुरुषार्थ-काङ्क्षिणो भवन्ति लोके गुरवश् च सम्मताः ॥  
+तथापि बोध्यो विचरन् यथासुखं समेयिवान् ब्रह्मपदं सनातनम् ॥ १७ ॥
+
+**Translation 15.17.** Know, O king, that those who pursue human aims are accepted as teachers in this world; Bodhya nevertheless wandered at ease and attained the eternal abode of Brahman.
+
+*Textual reading (transcript → adopted):* `भवति` → `भवन्ति`; `समोयवान` → `समेयिवान्`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमदितिहाससमुच्चये बोध्यनहुषसंवादोपाख्यानं नाम पञ्चदशोऽध्यायः ॥ १५ ॥
+
+**Translation of colophon.** Thus ends Chapter 15, concerning The dialogue of Bodhya and Nahuṣa, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 16 — The dialogue of Indra and Kaśyapa**
+**इन्द्र-कश्यप-संवादोपाख्यानम्**
+
+**16.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सर्वेषामेव लाभानां को लाभः परमो मतः ॥  
+विद्वन् छेत्तुम् अर्हस्य् अशेषतः ॥ १ ॥
+
+**Translation 16.1.** Yudhiṣṭhira said: Of all gains, what is held to be the greatest gain? Wise one, you should remove my doubt completely [the question is partially lost in the text].
+
+*Textual reading (transcript → adopted):* `विद्वञ्छेत्तुमर्हस्यशेषतः` → `विद्वन् छेत्तुम् अर्हस्य् अशेषतः`.
+
+**16.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+प्रज्ञा-लाभात् परो लाभो न कश्चिदिह विद्यते ॥  
+प्रज्ञावान् सुखम् आप्नोति पुमानिह परत्र च ॥ २ ॥
+
+**Translation 16.2.** Bhīṣma said: In this world there is no gain higher than gaining wisdom. A wise man finds happiness both here and hereafter.
+
+**16.3 — Devanagari mūla**
+
+प्रज्ञया निर्वृतिं प्राप्तो बलिर् ऐश्वर्य-संक्षयात् ॥  
+प्रह्लादो नमुचिर् मङ्की तस्मात् किं विद्यते परम् ॥ ३ ॥
+
+**Translation 16.3.** Through wisdom Bali found peace after losing dominion; so also Prahlāda, Namuci, and Maṅki. What could be higher than wisdom?
+
+*Textual reading (transcript → adopted):* `मकी` → `मङ्की`; `कि` → `किं`.
+
+**16.4 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ॥  
+इन्द्रकश्यप-संवादं तन्निबोध युधिष्ठिर ॥ ४ ॥
+
+**Translation 16.4.** There is an ancient history on this point, the dialogue of Indra and Kaśyapa. Listen to it, Yudhiṣṭhira.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहरंती- ममितिहासं` → `अत्रैवोदाहरन्तीमम् इतिहासं`.
+
+**16.5 — Devanagari mūla**
+
+वैश्यः कश्चिद्रथं यान्तं कश्यपं नामतो द्विजम् ॥  
+रथान् निपातयामास धनैश्वर्य-मदान्वितः ॥ ५ ॥
+
+**Translation 16.5.** A wealthy Vaiśya, arrogant through riches and power, struck a Brahmin named Kaśyapa with his chariot and knocked him down.
+
+*Textual reading (transcript → adopted):* `रथांनि- पातयामास` → `रथान् निपातयामास`.
+
+**16.6 — Devanagari mūla**
+
+स निःश्वसन् सुदुःखार्तो निर्वेदाद् इदम् अब्रवीत् ॥  
+मरिष्याम्य् अधनस्येह को ऽप्य् अर्थो जीवितेन मे ॥ ६ ॥
+
+**Translation 16.6.** Sighing in great sorrow and despair, Kaśyapa said: 'I shall die. What use has life to me here, being without wealth?'
+
+*Textual reading (transcript → adopted):* `निर्दे- दादिदमब्रवीत्` → `निर्वेदाद् इदम् अब्रवीत्`; `कोऽप्यर्थों` → `को ऽप्य् अर्थो`.
+
+**16.7 — Devanagari mūla**
+
+तं मृत्युकृत-सङ्कल्पं विह्वलं दीनमानसम् ॥  
+इन्द्रः शृगालरूपेण समेत्य प्रत्यबोधयत् ॥ ७ ॥
+
+**Translation 16.7.** To the miserable man determined to die, Indra came in the form of a jackal and instructed him.
+
+**16.8 — Devanagari mūla**
+
+यदा स्वम् अपि ते चेतो नानुकूलं हितं प्रति ॥  
+परेण प्रतिकूलेन किमर्थं परितप्यसे ॥ ८ ॥
+
+**Translation 16.8.** When even your own mind is sometimes not disposed toward your welfare, why torment yourself over another who behaves adversely toward you?
+
+**16.9 — Devanagari mūla**
+
+आत्मनः प्रतिकूलानि परेभ्यो यदि नेच्छसि ॥  
+परेभ्यः प्रतिकूलेभ्यो निवर्त्तय ततो मनः ॥ ९ ॥
+
+**Translation 16.9.** If you do not wish unpleasant treatment from others, turn your own mind away from hostility toward them.
+
+**16.10 — Devanagari mūla**
+
+यत्कृतं हि पुरा येन ध्रुवं तदिह सोऽश्नुते ॥  
+तद्-दुःखं स्वकृतं प्राप्तं परितापे कृते नु किम् ॥ १० ॥
+
+**Translation 16.10.** Whatever deed one performed in the past one surely experiences here. This suffering has arisen from your own acts; what use is grief?
+
+**16.11 — Devanagari mūla**
+
+पीड्यमानो भृशं दुःखैर्वृथा किमनुतप्यसे ॥  
+सर्व-दुःखौषधं धर्मं मूढ किं न करोषि तम् ॥ ११ ॥
+
+**Translation 16.11.** When grievous sufferings afflict you, why lament in vain? Dharma is the remedy for every sorrow; foolish man, why do you not practice it?
+
+*Textual reading (transcript → adopted):* `धर्म` → `धर्मं`; `मूठ` → `मूढ`.
+
+**16.12 — Devanagari mūla**
+
+धर्मं कर्तुमशक्ता ये तान् हि शोचन्ति पण्डिताः ॥  
+किन्तु धर्मक्रियासक्तो विप्रत्वे किं विमुह्यसि ॥ १२ ॥
+
+**Translation 16.12.** The learned grieve for those who cannot practice dharma. But you, a Brahmin engaged in dharma, why are you bewildered?
+
+**16.13 — Devanagari mūla**
+
+मानुष्यं प्राप्यते ब्रह्मन् पुण्यैर् बहुविधैरिह ॥  
+मानुष्यत्वेऽपि विप्रत्वं तस्माच् छ्रोत्रियता तथा ॥ १३ ॥
+
+**Translation 16.13.** Brahmin, human birth is won here through many kinds of merit; within human birth, Brahminhood is attained, and then Vedic learning.
+
+**16.14 — Devanagari mūla**
+
+तद् भवान् उत्तमं लब्ध्वा श्रोत्रियत्वं सुदुर्लभम् ॥  
+कथं तु निर्धनोऽस्मीति निर्वेदान् मर्तुम् इच्छसि ॥ १४ ॥
+
+**Translation 16.14.** Having attained that supremely rare state of being learned in the Veda, how can you desire death out of despair, saying, 'I am poor'?
+
+**16.15 — Devanagari mūla**
+
+अधोऽधोदर्शने कस्य महिमा नोपजायते ॥  
+उपर्युपरि पश्यन्तः सर्व एव सुदुःखिताः ॥ १५ ॥
+
+**Translation 16.15.** Who does not appreciate his own greatness when looking at those in a worse condition? All who continually look above themselves are unhappy.
+
+*Textual reading (transcript → adopted):* `सुदु- खिताः` → `सुदुःखिताः`.
+
+**16.16 — Devanagari mūla**
+
+प्रार्थयन्ति धनं विप्र पुरुषा विषयात्मकाः ॥  
+धनं च विषयांश्चैव त्यजन्ति कृतबुद्धयः ॥ १६ ॥
+
+**Translation 16.16.** Men attached to sense objects seek wealth, Brahmin; those of established understanding abandon wealth and sense objects alike.
+
+**16.17 — Devanagari mūla**
+
+सद्भिर् विगर्हितातीव दुःख-दात्री धनस्पृहा ॥  
+सन्तुष्टो यः स्वधर्मस्थः सो ऽत्यन्तं दिवि मोदते ॥ १७ ॥
+
+**Translation 16.17.** Longing for wealth, severely censured by the good, is a source of suffering. The person content in his own dharma rejoices greatly in heaven.
+
+**16.18 — Devanagari mūla**
+
+धनवान्पुरुषो लोके धनं त्यजति तत्कृतम् ॥  
+अवश्यम् एव त्यागोऽस्ति तस्मात्किं धनतृष्णया ॥ १८ ॥
+
+**Translation 16.18.** A wealthy man must ultimately part with his wealth. Since relinquishment is inevitable, why crave wealth?
+
+*Textual reading (transcript → adopted):* `घनं` → `धनं`; `अवश्यमेवं` → `अवश्यम् एव`.
+
+**16.19 — Devanagari mūla**
+
+स्पृहयन्ति त्वसन्तुष्टा धनिनश्च धनानि च ॥  
+सन्तोषाद् अक्षय-कोशस्य किं धनैर् धनदेन वा ॥ १९ ॥
+
+**Translation 16.19.** The dissatisfied long for riches even when rich. What use has the person with an inexhaustible treasury of contentment for wealth or Kubera, the giver of riches?
+
+*Textual reading (transcript → adopted):* `स्पृहयति` → `स्पृहयन्ति`; `संतोषाक्षयकोशस्य` → `सन्तोषाद् अक्षय-कोशस्य`; `किं धनैधर्नदेन` → `किं धनैर् धनदेन`.
+
+**16.20 — Devanagari mūla**
+
+धनेषु त्यक्त-सङ्गानां यत्सुखं शान्त-चेतसाम् ॥  
+कुतस् तद्-धनलुब्धानाम् इतश् चेतश् च धावताम् ॥ २० ॥
+
+**Translation 16.20.** Where can those who run here and there greedy for money find the happiness of quiet-minded people who have abandoned attachment to possessions?
+
+*Textual reading (transcript → adopted):* `त्यक्त- संगानां` → `त्यक्त-सङ्गानां`.
+
+**16.21 — Devanagari mūla**
+
+अपि चेदम्बुधिनेमिः समस्ता भूः प्राप्यते येन ॥  
+न स धनेन च तेन तृप्यति तर्हि किं नु धनलाभैः ॥ २१ ॥
+
+**Translation 16.21.** Even one who possesses the entire earth encircled by the ocean remains unsatisfied by that wealth. What good, then, is acquiring riches?
+
+*Textual reading (transcript → adopted):* `भूहि` → `भूः`.
+
+**16.22 — Devanagari mūla**
+
+मम मित्रमसौ मम पुत्रो मम जननीयमिति प्रवदन्तः ॥  
+सहजात-गृहिण्युपसर्गैः सर्वमिदं हि जगद्-व्यवहारम् ॥ २२ ॥
+
+**Translation 16.22.** People say, 'This is my friend, my son, my mother'; in this way the world's affairs are carried on amid the afflictions surrounding family and household life [reading uncertain].
+
+*Textual reading (transcript → adopted):* `सहजातगृहिण्युप- सगै` → `सहजात-गृहिण्युपसर्गैः`.
+
+**16.23 — Devanagari mūla**
+
+नार्थं विना भवेद् धर्मो नार्थं धर्मं विना भवेत् ॥  
+तस्माद्धर्मपराधीने स्पृहामर्थे परित्यज ॥ २३ ॥
+
+**Translation 16.23.** Without wealth, dharma may not be sustained, yet wealth ought not exist apart from dharma. Therefore abandon desire for money that is not governed by dharma [wording uncertain].
+
+*Textual reading (transcript → adopted):* `नार्थे` → `नार्थं`; `नाथ` → `नार्थं`.
+
+**16.24 — Devanagari mūla**
+
+महद् दुःखम् अर्थप्राप्तौ ततोऽधिकम् ॥  
+सञ्जातेष्व् अपि चार्थेषु विप्रयोगे महत्तरम् ॥ २४ ॥
+
+**Translation 16.24.** There is great suffering in acquiring wealth, even greater in having acquired it, and greatest when one is separated from it [the first half is incomplete].
+
+*Textual reading (transcript → adopted):* `महद्दुः खमर्थप्राप्तौ` → `महद् दुःखम् अर्थप्राप्तौ`.
+
+**16.25 — Devanagari mūla**
+
+अर्थोपार्जनसक्तो हि न श्रेयो विन्दते नरः ॥  
+तस्य चार्थागमाः सर्वे मनोमोह-विवर्द्धनाः ॥ २५ ॥
+
+**Translation 16.25.** One absorbed in earning wealth does not find the highest good; every new acquisition merely increases the delusion of his mind.
+
+**16.26 — Devanagari mūla**
+
+राजतः सलिलाद् अग्नेश् चोरतः स्वजनादपि ॥  
+भयमर्थवतां नित्यं मृत्योः प्राणभृतामिव ॥ २६ ॥
+
+**Translation 16.26.** The wealthy always fear kings, water, fire, thieves, and even their own relatives, as living beings fear death.
+
+*Textual reading (transcript → adopted):* `सलिला- दग्नेश्वोरतः` → `अग्नेश् चोरतः`.
+
+**16.27 — Devanagari mūla**
+
+यथामिषं जले मत्स्यैर्भक्ष्यते श्वापदैः ध्रुवम् ॥  
+आकाँशे पक्षिभिश्चैव तथा सर्वत्र वित्तवान् ॥ २७ ॥
+
+**Translation 16.27.** Just as bait is devoured by fish in water, beasts on earth, and birds in the sky, so the wealthy are prey everywhere.
+
+*Textual reading (transcript → adopted):* `स्वापदे` → `श्वापदैः`.
+
+**16.28 — Devanagari mūla**
+
+दरिद्रः प्रार्थयत्यर्थमर्थवान् राज्यमिच्छति ॥  
+राजापि पृथिवीशत्वं पृथ्वीशश् चक्रवर्तिताम् ॥ २८ ॥
+
+**Translation 16.28.** A poor man wishes for money, a wealthy man for kingship, a king for lordship over the earth, and a ruler of the earth for universal sovereignty.
+
+*Textual reading (transcript → adopted):* `पृथ्वीशश्वक्रवर्तिताम्` → `पृथ्वीशश् चक्रवर्तिताम्`.
+
+**16.29 — Devanagari mūla**
+
+इन्द्रत्वं चक्रवर्ती च तथासौ ब्रह्मणः पदम् ॥  
+तस्माद् अपि पुनस्तस्मात्तस्मादपि पुनः पुनः ॥ २९ ॥
+
+**Translation 16.29.** The universal monarch desires Indra's rank, then Brahmā's abode, and beyond that still something higher, again and again.
+
+*Textual reading (transcript → adopted):* `तस्मा- दपि` → `तस्माद् अपि`.
+
+**16.30 — Devanagari mūla**
+
+एवं नान्तं हि तृष्णाया गताः पूर्वे हि केचन ॥  
+तस्माद् दुरन्तां दुष्पूरां धनतृष्णामिमां त्यज ॥ ३० ॥
+
+**Translation 16.30.** Thus no one in former times ever reached the limit of craving. Therefore abandon this endless, unfillable hunger for wealth.
+
+**16.31 — Devanagari mūla**
+
+महद्भिरिह सम्प्राप्तैस् तृष्णा नार्थैः प्रशाम्यति ॥  
+सम्प्रज्वलति सा भूयः समिद्भिरिव पावकः ॥ ३१ ॥
+
+**Translation 16.31.** Craving is not quieted by gaining even enormous riches; it burns brighter, as fire fed with fuel.
+
+*Textual reading (transcript → adopted):* `नाथैः` → `नार्थैः`; `सामद्भिरिव` → `समिद्भिरिव`.
+
+**16.32 — Devanagari mūla**
+
+स्वप्नलब्धा लाभाः क्षणमेव सुखावहाः ॥  
+तद्वत्ता हि द्विजश्रेष्ठ नराणाम् अर्थ-सम्पदः ॥ ३२ ॥
+
+**Translation 16.32.** Gains obtained in dreams bring happiness for only a moment; so too, foremost Brahmin, do human riches.
+
+*Textual reading (transcript → adopted):* `स्वप्रलब्धा` → `स्वप्नलब्धा`; `लाभा` → `लाभाः`.
+
+**16.33 — Devanagari mūla**
+
+सम्पदो ऽनिल-धूताम्बु-तरङ्ग-क्षण-भङ्गुराः ॥  
+कस् ताः आशीविषावास-तरुच्छाया इवाश्रयेत् ॥ ३३ ॥
+
+**Translation 16.33.** Prosperities are fleeting as waves stirred by the wind. Who would take shelter beneath them, like the shade of a tree sheltering a venomous snake?
+
+*Textual reading (transcript → adopted):* `क- स्ता` → `कस् ताः`.
+
+**16.34 — Devanagari mūla**
+
+कार्पण्यं मत्सरो दम्भः क्रोधस्तृष्णा भयं मदः ॥  
+अर्थजानि विदुः प्राज्ञा दुःखान्येतानि देहिनाम् ॥ ३४ ॥
+
+**Translation 16.34.** Miserliness, envy, hypocrisy, anger, thirst for more, fear, and pride are known by the wise as sufferings arising from wealth.
+
+**16.35 — Devanagari mūla**
+
+तदेवं बहुदोषस्य निन्दितस्य मनीषिभिः ॥  
+अर्थस्यार्थे कथं नाम प्राणांस् त्वं त्यक्तुम् अर्हसि ॥ ३५ ॥
+
+**Translation 16.35.** How, then, could you abandon your life for the sake of wealth, so faulty and censured by the wise?
+
+**16.36 — Devanagari mūla**
+
+आत्मप्राणपरित्यागं विगर्हन्ति विपश्चितः ॥  
+अप्य् अन्त्यजातेः पापस्य किमुत ब्रह्मवादिनः ॥ ३६ ॥
+
+**Translation 16.36.** The wise condemn taking one's own life even in one of despised birth or guilty conduct; how much more in one devoted to Brahman!
+
+*Textual reading (transcript → adopted):* `विगर्हेति` → `विगर्हन्ति`; `विप श्वितः` → `विपश्चितः`.
+
+**16.37 — Devanagari mūla**
+
+अज्ञान-निद्रया सुप्तस्त्वं दुःखप्रतिबोधया ॥  
+चिरं जातो ऽसि दुर्बुद्धे प्रतिबुध्यस्व साम्प्रतम् ॥ ३७ ॥
+
+**Translation 16.37.** You have slept for a long time in the sleep of ignorance, awakening only to suffering. Foolish man, wake up now.
+
+**16.38 — Devanagari mūla**
+
+ब्राह्मण्यं प्राप्यते ब्रह्मंस्तपोभिर्बहुभिर्यतः ॥  
+तल् लब्ध्वा यदि संसारान् नापक्रामसि संयतः ॥ ३८ ॥
+
+**Translation 16.38.** Brahminhood is obtained through many austerities, O Brahmin. Having gained it, if you do not withdraw from saṃsāra with self-restraint [the argument continues].
+
+*Textual reading (transcript → adopted):* `तह- ब्ध्वा` → `तल् लब्ध्वा`.
+
+**16.39 — Devanagari mūla**
+
+अहो सिद्धार्थता तेषां येषां सन्तीह पाणयः ॥  
+पाणिमद्भ्यः स्पृहास्माकं वनाय भवतो यथा ॥ ३९ ॥
+
+**Translation 16.39.** How fortunate are those who possess hands! We who lack hands long for them just as you long for wealth.
+
+**16.40 — Devanagari mūla**
+
+अपाणित्वाद्वयं ब्रह्मन् कण्टकान् नोद्धरामहे ॥  
+जन्तूंश् च तुदतो देहं न निषेद्धुं हि शक्नुमः ॥ ४० ॥
+
+**Translation 16.40.** Because we have no hands, Brahmin, we cannot remove thorns or ward off the creatures that bite our bodies.
+
+*Textual reading (transcript → adopted):* `देहूं` → `देहं`.
+
+**16.41 — Devanagari mūla**
+
+तथापि नात्मनः प्राणांस् त्यक्तुम् इच्छाम्य् अहं द्विज ॥  
+नास्मात्पापतरां योनिं प्रतिप्राणपराम् इह ॥ ४१ ॥
+
+**Translation 16.41.** Yet I do not desire to cast away my life, Brahmin; here I know of no birth more sinful than one devoted to taking its own life [reading uncertain].
+
+*Textual reading (transcript → adopted):* `प्राणांस्त्यतुमिच्छाम्यहं` → `प्राणांस् त्यक्तुम् इच्छाम्य् अहं`; `योनि` → `योनिं`; `पतिप्राणपरामिह` → `प्रतिप्राणपराम् इह`.
+
+**16.42 — Devanagari mūla**
+
+न दंष्ट्रिणः शृगालत्वे न कृमीन् न च मूषकान् ॥  
+न सर्पान् न च मण्डूकान् शक्तो वारयितुं क्वचित् ॥ ४२ ॥
+
+**Translation 16.42.** As a jackal, I cannot ward off beasts with fangs, worms, mice, snakes, or frogs.
+
+**16.43 — Devanagari mūla**
+
+पङ्ग्वन्धबधिरव्यङ्गा अनाथा रोगिणस्तथा ॥  
+मर्तुम् इच्छन्ति ते ब्रह्मन् कथञ्चिद् अपि ते स्वयम् ॥  
+अव्यङ्गस् त्वम् अरोगश् च हाहा धन्यो ऽसि काश्यप ॥ ४३ ॥
+
+**Translation 16.43.** The lame, blind, deaf, disabled, helpless, and sick may wish to die, O Brahmin, yet somehow they live on. You are whole and healthy—ah, how fortunate you are, Kaśyapa!
+
+*Textual reading (transcript → adopted):* `मर्छु- मिच्छन्ति` → `मर्तुम् इच्छन्ति`.
+
+**16.44 — Devanagari mūla**
+
+ततस्तेनैव लाभेन सुदृढां तुष्टिम् अर्हसि ॥  
+किं पुनर्यो ऽसि सत्त्वानां सर्वेषामुत्तमो द्विज ॥ ४४ ॥
+
+**Translation 16.44.** You should be firmly content with that gain alone; all the more because, as a Brahmin, you are foremost among beings [according to the speaker's values].
+
+**16.45 — Devanagari mūla**
+
+शृणोषि यदि मे ब्रह्मन् भावितं श्रद्दधासि च ॥  
+ततो यतस्व धर्मार्थम् आत्मानं त्यक्तुम् अर्हसि ॥ ४५ ॥
+
+**Translation 16.45.** If you hear and trust what I have reflected upon, Brahmin, strive for dharma; do not abandon yourself [the transmitted line reads 'you should abandon yourself,' contrary to the argument, and is uncertain].
+
+*Textual reading (transcript → adopted):* `श्रदधासि` → `श्रद्दधासि`.
+
+**16.46 — Devanagari mūla**
+
+धर्मम् आचर ते वृत्तिर्यदि नोपगमिष्यति ॥  
+न हि नाम शिलोञ्छानि शाकमप्युपपत्स्यते ॥ ४६ ॥
+
+**Translation 16.46.** Practice dharma. If your livelihood does not present itself, can you not obtain even gleaned grains or vegetables?
+
+**16.47 — Devanagari mūla**
+
+जीवतः शिल-वृत्त्यापि धर्मो यस्य न सीदति ॥  
+अरण्ये वसतो नित्यं धर्मवित्ता हि साधवः ॥ ४७ ॥
+
+**Translation 16.47.** Living even by gleaning, the practice of dharma need not decline; the righteous who dwell continually in forests know the way of dharma.
+
+*Textual reading (transcript → adopted):* `धर्मों` → `धर्मो`.
+
+**16.48 — Devanagari mūla**
+
+स्वाध्यायमग्निसंस्कारं ब्रह्मचर्यं शमं तपः ॥  
+अस्तेयम् अनसूयां च क्षमां चैवानुपालय ॥ ४८ ॥
+
+**Translation 16.48.** Maintain Vedic self-study, sacred fire rites, celibacy, tranquility, austerity, non-stealing, freedom from envy, and forgiveness.
+
+*Textual reading (transcript → adopted):* `अस्तेय- अनसूयां` → `अस्तेयम् अनसूयां`.
+
+**16.49 — Devanagari mūla**
+
+असंतोषं तथा हिंसामसत्यं चाप्यनार्जवम् ॥  
+नास्तिक्यं मानमिच्छां च विषयांश्च परित्यज ॥ ४९ ॥
+
+**Translation 16.49.** Abandon discontent, violence, falsehood, crookedness, unbelief, arrogance, craving, and attachment to sense objects.
+
+**16.50 — Devanagari mūla**
+
+विषयासक्तचित्तानां धनं बहुमतं नृणाम् ॥  
+निवृत्तविषयेच्छानां किं धनेन मनीषिणाम् ॥ ५० ॥
+
+**Translation 16.50.** People whose minds cling to objects of enjoyment prize wealth; what use is wealth to the wise who have relinquished craving for such objects?
+
+**16.51 — Devanagari mūla**
+
+परित्यक्तुं न शक्नोति विषयान् विषयात्मकः ॥  
+त्यज तेषु ततः सङ्गं भव चाध्यात्मिको वरः ॥ ५१ ॥
+
+**Translation 16.51.** A person absorbed in objects cannot cast them away. Abandon attachment to them and become excellent in knowledge of the self.
+
+**16.52 — Devanagari mūla**
+
+न हि खल्व् अप्य् असङ्गस्य कामुकत्वं विजायते ॥  
+स्पर्शनाद् वापि श्रवणाच्च प्रजायते ॥ ५२ ॥
+
+**Translation 16.52.** One free of attachment does not become lustful; desire arises through touch or hearing [the first half is elliptical].
+
+*Textual reading (transcript → adopted):* `स्पर्शनात्वापि` → `स्पर्शनाद् वापि`.
+
+**16.53 — Devanagari mūla**
+
+तद् त्वं स्मरसि तारुण्यात्षट्पदानां च पक्षिणाम् ॥  
+तेभ्यश् चाभ्यधिको भिक्षुर्न कश्चिदिह विद्यते ॥ ५३ ॥
+
+**Translation 16.53.** Recall what you have seen since youth of insects and birds [the precise example is corrupt]; no one here excels the mendicant in freedom from such demands [reading uncertain].
+
+*Textual reading (transcript → adopted):* `तेभ्य- वाभ्यधिको` → `तेभ्यश् चाभ्यधिको`.
+
+**16.54 — Devanagari mūla**
+
+यानि यान्यतिदूरेषु भक्ष्यभोज्यानि केवलम् ॥  
+तेषामभुक्तपूर्वत्वान् नित्यम् अस्मृतिर् एव च ॥ ५४ ॥
+
+**Translation 16.54.** Edible things far away, never eaten before, are not continually remembered precisely because they have never been experienced.
+
+**16.55 — Devanagari mūla**
+
+अदर्शनैर् असंसर्गैर् अस्पर्श-श्रवणैस् तथा ॥  
+विरागम् एति पुरुषः शान्तिम् एति तथा पुनः ॥ ५५ ॥
+
+**Translation 16.55.** By not seeing, associating with, touching, or hearing about objects, a person grows dispassionate and thereby finds peace.
+
+*Textual reading (transcript → adopted):* `अदर्शनैर पत्राणैर स्पर्शश्रवणैस्तथा` → `अदर्शनैर् असंसर्गैर् अस्पर्श-श्रवणैस् तथा`.
+
+**16.56 — Devanagari mūla**
+
+यतो यतो निवर्तेत तत्ततो हि विमुच्यते ॥  
+निवर्तनाद् हि सर्वत्र परं सुखम् उपाश्नुते ॥ ५६ ॥
+
+**Translation 16.56.** From whatever a person withdraws, from that he becomes free; by withdrawal on every side, he tastes the highest happiness.
+
+**16.57 — Devanagari mūla**
+
+तस्मात्त्वं विषयांस्त्यक्त्वा विषमांश् च सुदुर्गमान् ॥  
+हृदि कृत्वेन्द्रिय-ग्रामं शकुन्तान् इव पञ्जरे ॥ ५७ ॥
+
+**Translation 16.57.** Therefore abandon the difficult and dangerous objects of sense and confine the whole host of senses within the heart, as birds within a cage.
+
+**16.58 — Devanagari mūla**
+
+इन्द्रियैर्निहितैर्देही क्षीराब्धिरिव तिष्ठति ॥  
+लोकेषु चिरमात्मानं लोकान् पश्यति चात्मनि ॥ ५८ ॥
+
+**Translation 16.58.** With senses restrained, the embodied one stands like the ocean of milk; for long he sees the self in the worlds and the worlds in the self.
+
+**16.59 — Devanagari mūla**
+
+इन्द्रियाणि समस्तानि नियच्छ मनसा हृदि ॥  
+मनो बुद्धौ समाधत्स्व बुद्धिं च परमात्मनि ॥ ५९ ॥
+
+**Translation 16.59.** Restrain all the senses with the mind in the heart, settle the mind in the intellect, and the intellect in the supreme Self.
+
+*Textual reading (transcript → adopted):* `प्रमात्मनि` → `परमात्मनि`.
+
+**16.60 — Devanagari mūla**
+
+एवं बुद्धिं समास्थाय परमात्मनि निश्चलाम् ॥  
+क्षिप्रं यास्यसि निर्वाणम् निरिन्धन इव अनलः ॥ ६० ॥
+
+**Translation 16.60.** Establishing your intellect immovably in the supreme Self, you will quickly attain release, like a fire that goes out when its fuel is exhausted.
+
+*Textual reading (transcript → adopted):* `निरिंघन इवानलः` → `निरिन्धन इव अनलः`.
+
+**16.61 — Devanagari mūla**
+
+अथ चैनं न शक्नोषि परमात्मानमच्युतम् ॥  
+साकारं वा निराकारं यथारुचि तमात्मनः ॥ ६१ ॥
+
+**Translation 16.61.** If, however, you cannot hold to the supreme imperishable Self, then contemplate it in whatever form pleases you, with form or without form [the sentence continues].
+
+**16.62 — Devanagari mūla**
+
+नारायणं जगद्योनिं सर्व-लोकमहेश्वरम् ॥  
+ये चिन्तयन्ति मनसा न तेषां विद्यते भयम् ॥ ६२ ॥
+
+**Translation 16.62.** Those who mentally contemplate Nārāyaṇa, the source of the universe and supreme Lord of all worlds, have no fear.
+
+**16.63 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+श्रुत्वैतत्स द्विजः सर्वं शृगालं प्राह विस्मितः ॥  
+विष्णुर् महेन्द्रो रुद्रो वा ब्रूहि कस्त्वं महामते ॥ ६३ ॥
+
+**Translation 16.63.** Bhīṣma said: Hearing all this, the astonished Brahmin said to the jackal: 'Tell me, wise one, are you Viṣṇu, mighty Indra, or Rudra?'
+
+*Textual reading (transcript → adopted):* `विष्णु- महेंद्र` → `विष्णुर् महेन्द्रो`.
+
+**16.64 — Devanagari mūla**
+
+शृगाल उवाच ॥  
+इन्द्रो ऽहम् इह संप्राप्तो विप्रानुग्रहकाम्यया ॥  
+त्यक्त्वा लोभं तदुत्तिष्ठ चर धर्मम् अनुत्तमम् ॥ ६४ ॥
+
+**Translation 16.64.** The jackal said: I am Indra, come here wishing to favor a Brahmin. Therefore abandon greed, rise, and practice the unsurpassed dharma.
+
+**16.65 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं समनुशास्येन्द्रस् तं द्विजं त्रिदिवं गतः ॥  
+कश्यपो ऽपि तथोक्तं तु कृत्वा मुक्तिमवाप्तवान् ॥ ६५ ॥
+
+**Translation 16.65.** Bhīṣma said: After instructing the Brahmin thus, Indra went to heaven. Kaśyapa did as he was told and attained liberation.
+
+*Textual reading (transcript → adopted):* `संमनुशास्येंद्रस्तं` → `समनुशास्येन्द्रस् तं`.
+
+**16.66 — Devanagari mūla**
+
+तस्माच्च सर्वलाभानां प्रज्ञालाभः परो मतः ॥  
+प्रज्ञावान् सुखम् आप्नोति पुमानिह परत्र च ॥ ६६ ॥
+
+**Translation 16.66.** Therefore, of all gains, the gain of wisdom is regarded as highest. A wise person finds happiness both here and hereafter.
+
+**16.67 — Devanagari mūla**
+
+प्रज्ञामूलमिदं सर्वं दृष्टादृष्टविचेष्टितम् ॥  
+तस्मादुभय-सिद्धयर्थं कुर्वन् प्राज्ञो विशिष्यते ॥ ६७ ॥
+
+**Translation 16.67.** All activity concerned with what is seen and unseen has wisdom as its root. Therefore the wise person excels by working for success in both spheres.
+
+*Textual reading (transcript → adopted):* `- द्वयर्थं` → `सिद्धयर्थं`.
+
+**16.68 — Devanagari mūla**
+
+सनातनं गुणरहितं निरञ्जनं नमामि तं त्रिभुवनलोकनायकम् ॥  
+पुनर्भवव्यसनभयापहं सदा निराकुलं सकलदम् अव्ययं हरिम् ॥ ६८ ॥
+
+**Translation 16.68.** I bow to Hari, the eternal, stainless, changeless Lord of the three worlds, free of limiting qualities, who banishes the fear of repeated birth and its miseries, is untroubled, gives all blessings, and is imperishable.
+
+**16.69 — Devanagari mūla**
+
+पराभव-व्यथितम् अहार्थ-निश्चयं प्रबोधयन् भुवि पतितं द्विजोत्तमम् ॥  
+शृगालतामुपगतवान्पुरन्दरो महात्मनां भवति महाननुग्रहः ॥ ६९ ॥
+
+**Translation 16.69.** Purandara, Indra, assumed the form of a jackal to awaken the excellent Brahmin who had fallen to the ground, distressed by defeat and confused about wealth. Great is the favor that great souls confer.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमदितिहाससमुच्चय इन्द्रकश्यपसंवादोपाख्यानं नाम १६-शोऽध्यायः ॥ १६ ॥
+
+**Translation of colophon.** Thus ends Chapter 16, concerning The dialogue of Indra and Kaśyapa, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 17 — Dialogue between father and son**
+**पितृ-पुत्र-संवादोपाख्यानम्**
+
+**17.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+काले ऽस्मिन् सर्वभूत-क्षयावहे ॥  
+किं कर्त्तव्यं परं श्रेयस्तन् नो ब्रूहि पितामह ॥ १ ॥
+
+**Translation 17.1.** Yudhiṣṭhira said: In this age, when all beings are subject to destruction, tell us, grandfather, what is the highest good to be done.
+
+*Textual reading (transcript → adopted):* `कालेऽस्मिन्सर्वभूतक्षयावड़े` → `काले ऽस्मिन् सर्वभूत-क्षयावहे`.
+
+**17.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+सर्वभूत-दयालुत्वं सर्वेन्द्रियविनिग्रहः ॥  
+सदा श्रेयसि बुद्धिश च परमम् इह स्मृतम् ॥ २ ॥
+
+**Translation 17.2.** Bhīṣma said: Compassion toward all beings, restraint of all the senses, and a mind constantly directed toward the good are held to be supreme here.
+
+*Textual reading (transcript → adopted):* `परमिं` → `परमम् इह`.
+
+**17.3 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासं पुरातनम् ॥  
+पितुः पुत्रेण संवादं तन्निबोध युधिष्ठिर ॥ ३ ॥
+
+**Translation 17.3.** In this connection they recount an ancient history, a conversation between a father and his son. Listen to it, Yudhiṣṭhira.
+
+*Textual reading (transcript → adopted):* `पुत्रेणः` → `पुत्रेण`.
+
+**17.4 — Devanagari mūla**
+
+द्विजातेः कस्यचित्पुत्रो मेधावी नामतो ऽभवत् ॥  
+सोऽब्रवीत्पितरं प्राज्ञं स्वाध्यायाध्ययने रतम् ॥ ४ ॥
+
+**Translation 17.4.** A certain twice-born man's son was named Medhāvin. Wise himself, he addressed his father, who was devoted to studying and reciting the Veda.
+
+*Textual reading (transcript → adopted):* `प्राज्ञः` → `प्राज्ञं`.
+
+**17.5 — Devanagari mūla**
+
+पुत्र उवाच ॥  
+धीमन् किं नु तात कुर्याच्छुभार्थं क्षिप्रं चायुः क्षीयते मानवानाम् ॥  
+पितः समाचक्ष्व मम त्वमाशु यथा परं धर्ममहं चरेयम् ॥ ५ ॥
+
+**Translation 17.5.** The son said: Wise father, what should one do for the good when human life passes so quickly? Tell me at once how I may practice the highest dharma.
+
+*Textual reading (transcript → adopted):* `धीरः किंचित्तात` → `धीमन् किं नु तात`; `मनवानाम्` → `मानवानाम्`.
+
+**17.6 — Devanagari mūla**
+
+पिता उवाच ॥  
+अधीत्य वेदान् ब्रह्मचर्येण पुत्र पुत्रान् इच्छन् पावनार्थं पितॄणाम् ॥  
+अग्नीनाधाय विधिवच् इष्टयज्ञो वनं प्रविश्याशु मुनिर्बभूव ॥ ६ ॥
+
+**Translation 17.6.** The father said: Having studied the Vedas as a celibate student, my son, one should desire sons to purify the ancestors, establish the sacred fires, offer the prescribed sacrifices, and then enter the forest and become a sage.
+
+*Textual reading (transcript → adopted):* `वेदान्त्रह्मचर्येण` → `वेदान् ब्रह्मचर्येण`; `चेष्टयज्ञो` → `इष्टयज्ञो`; `अध्यायः १७ । पितोवाच (heading intrusion)` → `पिता उवाच`.
+
+**17.7 — Devanagari mūla**
+
+पुत्र उवाच ॥  
+मृत्युनाभ्याहते लोके जरया परिपीडिते ॥  
+व्याधिभिर्ग्रस्यमाने च किं स्वस्थ इव भाषसे ॥ ७ ॥
+
+**Translation 17.7.** The son said: When the world is attacked by death, oppressed by old age, and consumed by disease, how can you speak as if all were well?
+
+**17.8 — Devanagari mūla**
+
+रात्र्यां रात्र्याम् अतीतायाम् आयुर् अल्पतरं यदि ॥  
+गाधोदक-स्थ-मत्स्यस्य धृतिं विन्देद् बुधः कथम् ॥ ८ ॥
+
+**Translation 17.8.** When life becomes shorter with each passing night, how can an intelligent man remain composed like a fish in water that is steadily growing shallow?
+
+*Textual reading (transcript → adopted):* `राज्यां` → `रात्र्यां`; `विदेदुधः` → `विन्देद् बुधः`.
+
+**17.9 — Devanagari mūla**
+
+सर्वोपायैर्यदा नास्ति मर्त्तव्यस्य प्रतिक्रिया ॥  
+सोऽहं कथं प्रतीक्षिष्ये जालेनैवावृतश् चिरम् ॥ ९ ॥
+
+**Translation 17.9.** Since there is no means whatever of preventing the death of one who must die, how can I wait for long, as though already caught in a net?
+
+*Textual reading (transcript → adopted):* `जालेनैवावृत्तश्विरम्` → `जालेनैवावृतश् चिरम्`.
+
+**17.10 — Devanagari mūla**
+
+कुतो न खलु दीर्घत्वमायुषस्तात देहिनाम् ॥  
+आदित्यरथवेगेन क्षीयते हि प्रतिक्षणम् ॥ १० ॥
+
+**Translation 17.10.** Whence can embodied creatures obtain a long life, father? It is diminished each instant by the speed of the sun's chariot.
+
+**17.11 — Devanagari mūla**
+
+प्रतिक्षणमयं कालः क्षीयमाणो न लक्ष्यते ॥  
+आमकुम्भ इवाम्भस्थो विशीर्णः सन्विभाव्यते ॥ ११ ॥
+
+**Translation 17.11.** Time passes away every instant without being perceived, just as an unbaked clay jar set in water is noticed only when it has dissolved.
+
+*Textual reading (transcript → adopted):* `क्षीयमाणेन` → `क्षीयमाणो न`.
+
+**17.12 — Devanagari mūla**
+
+अश्वत्थचलपत्राग्रलीनतोय इव स्थिते ॥  
+स्थिराशा जीविते यस्य तत्तुल्यो नास्त्य् अचेतनः ॥ १२ ॥
+
+**Translation 17.12.** If a person hopes securely for life while it rests like a drop of water on the tip of a trembling peepal leaf, there is none more unthinking than he.
+
+**17.13 — Devanagari mūla**
+
+जातम् एवान्तको ऽन्वेति जरा चान्वेति देहिनम् ॥  
+अनुषक्तावुभौ तात दृष्टौ जगति सम्प्रति ॥ १३ ॥
+
+**Translation 17.13.** Death follows a being from its very birth, and old age follows its body; both are seen clinging closely to creatures in this world.
+
+*Textual reading (transcript → adopted):* `जातमेवात को ऽन्वेति` → `जातम् एवान्तको ऽन्वेति`; `दृष्टो` → `दृष्टौ`.
+
+**17.14 — Devanagari mūla**
+
+दूरस्थमेति भावित्वाद्विनाशं यात्युपस्थितम् ॥  
+अयमेति हि कालो यः पूर्वमासीदनागतः ॥ १४ ॥
+
+**Translation 17.14.** What is far away comes near as its appointed time arrives, while what has come near passes into destruction; the time that was once future is arriving now.
+
+**17.15 — Devanagari mūla**
+
+आसन्नतरतां याति मृत्युर् जन्तोर् दिने दिने प्रक्षीणायुष एवेह बध्यस्येव पदे पदे ॥ १५ ॥
+
+**Translation 17.15.** Death approaches every creature more closely day after day, just as the executioner advances step by step upon one whose life is nearly spent.
+
+*Textual reading (transcript → adopted):* `मृत्युर्जतोर्दिने` → `जन्तोर् दिने`.
+
+**17.16 — Devanagari mūla**
+
+उत्थायोत्थाय बोद्धव्यं महद् भयम् उपस्थितम् ॥  
+मरणं व्याधिशोकादि किमद्य निपतिष्यति ॥ १६ ॥
+
+**Translation 17.16.** Awakening again and again, one should understand that a great danger is at hand: will death, disease, sorrow, or another affliction fall today?
+
+*Textual reading (transcript → adopted):* `उत्योत्थाय` → `उत्थायोत्थाय`.
+
+**17.17 — Devanagari mūla**
+
+न तं पश्यामि लोकेऽस्मिन्यो जातो न मरिष्यति ॥  
+इति संचिन्तयन्बुद्ध्या स्वस्थो जातु च ना भवेत् ॥ १७ ॥
+
+**Translation 17.17.** I see no one born in this world who will not die. Reflecting on this with discernment, how can a person ever feel entirely secure?
+
+*Textual reading (transcript → adopted):* `स्वस्थ` → `स्वस्थो`.
+
+**17.18 — Devanagari mūla**
+
+न व्याधयो न च यमः श्रेयः प्राप्तं प्रतीक्षते ॥  
+यावदेव भवेत्कल्पस्तावच्छ्रेयः समाचरेत् ॥ १८ ॥
+
+**Translation 17.18.** Neither diseases nor Yama wait until a man has attained his highest good; while he is still able, he should do what is beneficial.
+
+**17.19 — Devanagari mūla**
+
+बाल एव चरेद् धर्मम् अनित्यं खलु जीवितम् ॥  
+फलानामिव पक्कानां शश्वत्पतनतो भयम् ॥ १९ ॥
+
+**Translation 17.19.** One should practice dharma while still a child, for life is impermanent, and ripe fruit is always in danger of falling.
+
+**17.20 — Devanagari mūla**
+
+युवत्वापेक्षया बालो वृद्धत्वापेक्षया युवा ॥  
+मृत्योर् उत्सङ्गम् आरूढः स्थविरः किमपेक्षते ॥ २० ॥
+
+**Translation 17.20.** A child looks toward youth, and a youth toward old age; but what can an old man, already seated in death's lap, look forward to?
+
+*Textual reading (transcript → adopted):* `वालो` → `बालो`.
+
+**17.21 — Devanagari mūla**
+
+धर्मं परिहरन्मन्द आत्मानं परिपालयेत् ॥  
+वर्षासु जीर्णैध इव तिष्ठन्न् एवावसीदति ॥ २१ ॥
+
+**Translation 17.21.** The foolish man who neglects dharma merely to preserve his body sinks even while standing, like decayed firewood in the rains.
+
+**17.22 — Devanagari mūla**
+
+व्रजन्ति न निवर्तन्ते तोयानि सरिताम् इव ॥  
+आयुर् आदाय मर्त्यानां रात्र्यो ऽहानि पुनः पुनः ॥ २२ ॥
+
+**Translation 17.22.** Nights and days repeatedly carry away the lives of mortals and never return, just as river waters flow onward.
+
+*Textual reading (transcript → adopted):* `ते` → `न्ते`.
+
+**17.23 — Devanagari mūla**
+
+अहोरात्राणि मासाश् च क्षणाः काष्ठाः कला लवाः ॥  
+संपीडयन्ति वृद्धं हि काष्ठं वै वार्षिका यथा ॥ २३ ॥
+
+**Translation 17.23.** Days and nights, months, moments, smaller divisions of time and instants wear down a man, as floodwaters wear away wood. [The simile is uncertain in the transmitted reading.]
+
+*Textual reading (transcript → adopted):* `यंति` → `यन्ति`.
+
+**17.24 — Devanagari mūla**
+
+यथाङ्गारं दृढं स्थूणे जीर्णे भिन्ने च सीदति ॥  
+तथा च सीदन्ति नराः कालस्य वशम् आगताः ॥ २४ ॥
+
+**Translation 17.24.** Just as a strong post eventually collapses when aged and broken, so men who have come under the power of Time fall away.
+
+*Textual reading (transcript → adopted):* `ंगारं` → `ङ्गारं`; `ंति` → `न्ति`.
+
+**17.25 — Devanagari mūla**
+
+कालस्य वशम् आयान्ति विवशाः सर्वदेहिनः ॥  
+न चैवम् अवगच्छन्ति विषयासक्तचेतसः ॥ २५ ॥
+
+**Translation 17.25.** All embodied beings unwillingly fall into Time's power, but those whose minds are attached to pleasures do not realize it.
+
+*Textual reading (transcript → adopted):* `ंति` → `न्ति`.
+
+**17.26 — Devanagari mūla**
+
+अतीते दिवसे यस्मिन् न किञ्चिच् छुभम् आचरेत् ॥  
+तम् एव वन्ध्यं दिवसम् इति विद्याद् विचक्षणः ॥ २६ ॥
+
+**Translation 17.26.** A discerning person should regard as barren every day that passes without the performance of anything good.
+
+**17.27 — Devanagari mūla**
+
+भार्या मे पुत्रो मे विभवो मे बान्धवाः स्युस् तथा सुहृदः ॥  
+एवं वदन्तम् एनं पशुम् इव मृत्युर् नरं नयति ॥ २७ ॥
+
+**Translation 17.27.** “My wife, my son, my wealth, my kinsmen and my friends”—while a man speaks in this fashion, death leads him away like an animal.
+
+*Textual reading (transcript → adopted):* `नैरं` → `र् नरं`.
+
+**17.28 — Devanagari mūla**
+
+मृत्यु-रोग-जरा-शोकान् वीक्षमाणः प्रतिक्षणम् ॥  
+अजरामरवत् तात कथं तिष्ठति निर्भयः ॥ २८ ॥
+
+**Translation 17.28.** Seeing death, disease, old age and grief at every moment, father, how can one stand fearless as though immune to age and death?
+
+**17.29 — Devanagari mūla**
+
+अद्यैवासौ मया दृष्टो हा कष्टं स कथं गतः ॥  
+मृत्युना हियमाणानां प्रलापः श्रूयते नृणाम् ॥ २९ ॥
+
+**Translation 17.29.** “Alas! I saw him only today—how has he gone?” Such cries are heard from men whose loved ones death has taken away.
+
+**17.30 — Devanagari mūla**
+
+का जानीते कदा कस्य मृत्युः कालो भविष्यति ॥  
+युवैव धर्मशीलः स्याद् यतो ऽनित्यं हि जीवितम् ॥ ३० ॥
+
+**Translation 17.30.** Who knows when or for whom the time of death will come? One should therefore be established in dharma while still young, for life is transient.
+
+*Textual reading (transcript → adopted):* `वः` → `व`.
+
+**17.31 — Devanagari mūla**
+
+जीवितं जरान्तं हि जरान्तं रूपयौवनम् ॥  
+संपदश् च विनाशान्ता जानन् को धृतिम् आप्नुयात् ॥ ३१ ॥
+
+**Translation 17.31.** Life ends in old age; beauty and youth likewise end in old age; possessions end in loss. Knowing this, who can rest complacently?
+
+*Textual reading (transcript → adopted):* `मामुयात्` → `म् आप्नुयात्`.
+
+**17.32 — Devanagari mūla**
+
+यस्य वा मृत्युना सख्यं यो वा स्याद् अजरामरः ॥  
+तस्येदं युज्यते वक्तुम् इदं वो मे भविष्यति ॥ ३२ ॥
+
+**Translation 17.32.** Only one who is death's friend or is himself ageless and immortal could fittingly say, “This will certainly be mine.”
+
+**17.33 — Devanagari mūla**
+
+इदं वो नेदम् अद्येति नैतन् मर्त्यस्य युज्यते ॥  
+अवश्यंभाविता हि श्वो न तस्मिन् भविता भवान् ॥ ३३ ॥
+
+**Translation 17.33.** It does not befit a mortal to say, “I will do this, but not that, tomorrow”; tomorrow may surely arrive when you do not.
+
+**17.34 — Devanagari mūla**
+
+न कश्चिद् अपि जानीते किं कस्य श्वो भविष्यति ॥  
+तस्माच् छ्वः-करणीयानि कुर्याद् अद्यैव बुद्धिमान् ॥ ३४ ॥
+
+**Translation 17.34.** No one knows what tomorrow will bring to anyone. Therefore a wise man should do today what he meant to do tomorrow.
+
+*Textual reading (transcript → adopted):* `छुः` → `छ्वः`.
+
+**17.35 — Devanagari mūla**
+
+श्वः-कार्यम् अद्य कुर्वीत पूर्वाह्णे चापराह्णिकम् ॥  
+न हि प्रतीक्ष्यते मृत्युः कृतं वाप्य् अथवा कृतम् ॥  
+एवं विचिन्त्य यः कुर्यात् स कृतार्थो भवेन् नरः ॥ ३५ ॥
+
+**Translation 17.35.** Do tomorrow's task today, and the afternoon's task in the morning. Death does not wait to see whether one's work is finished or unfinished. Whoever acts with this in mind fulfills life's purpose.
+
+**17.36 — Devanagari mūla**
+
+इदं कृतम् इदं कार्यम् इदम् अन्यत् कृताकृतम् ॥  
+एवम् ईहासमायुक्तं कृतान्तः कुरुते वशम् ॥ ३६ ॥
+
+**Translation 17.36.** “This has been accomplished, this remains to be done, and another thing is only partly done”—Death brings under his sway one absorbed in such projects.
+
+**17.37 — Devanagari mūla**
+
+मोहेन हि समायुक्तः पुत्र-दारार्थम् उद्यतः ॥  
+कृत्वा कार्यम् अकार्यं वा पुष्टिम् एषां प्रयच्छति ॥ ३७ ॥
+
+**Translation 17.37.** Deluded, a man exerts himself for the sake of wife and children and nourishes them by performing what should or should not be done.
+
+*Textual reading (transcript → adopted):* `मोहन` → `मोहेन`.
+
+**17.38 — Devanagari mūla**
+
+तं पुत्र-पशु-मित्रार्थे संसक्त-मनसं नरम् ॥  
+व्याघ्रः पशु-मिवारण्ये मृत्युर् आदाय खादति ॥ ३८ ॥
+
+**Translation 17.38.** Death seizes and devours the man whose mind is attached to children, cattle and friends, like a tiger carrying off an animal in the forest.
+
+*Textual reading (transcript → adopted):* `व्यात्रः` → `व्याघ्रः`.
+
+**17.39 — Devanagari mūla**
+
+मस्तकस्थायिनं मृत्युं यद् अपश्यद् अयं जनः ॥  
+आहारो ऽपि न रोचेत कामतः कार्यकारिता ॥ ३९ ॥
+
+**Translation 17.39.** If people could see death standing upon their heads, how could food remain agreeable or the pursuit of desired undertakings seem worthwhile? [The Sanskrit is strained.]
+
+**17.40 — Devanagari mūla**
+
+स्नेह-पाशैर् बहु-विधैर् आबद्ध-मनसो नराः ॥  
+अकृतार्थाश् च सीदन्ति सिकता-सेतवो यथा ॥ ४० ॥
+
+**Translation 17.40.** Men whose minds are bound by countless nooses of affection collapse without accomplishing their goal, like embankments of sand.
+
+*Textual reading (transcript → adopted):* `ति` → `न्ति`.
+
+**17.41 — Devanagari mūla**
+
+अपर्यन्तस्य कालस्य किं तस्य शरदां शतम् ॥  
+तन्-मात्र-परमायुर् यः कथं स्वस्थः स तिष्ठति ॥ ४१ ॥
+
+**Translation 17.41.** What are a hundred years to boundless Time? How can a man whose whole life is limited to that measure regard himself as secure?
+
+*Textual reading (transcript → adopted):* `ंतस्य` → `न्तस्य`.
+
+**17.42 — Devanagari mūla**
+
+शतवर्षं षोडशाब्दं जीवेद् विंशतिम् एव वा ॥  
+सर्वे वर्ष-शताद् ऊर्ध्वं न भविष्यन्ति मानवाः ॥ ४२ ॥
+
+**Translation 17.42.** One may live a hundred years, sixteen years, or only twenty; none of humankind will live beyond the limit of a hundred years, says this verse.
+
+**17.43 — Devanagari mūla**
+
+संपदः स्वप्नसंकाशा यौवनं स्वप्न-कौतुकम् ॥  
+सुखं ख-पुष्प-संकाशं शश्वद् एतं विचारयेत् ॥ ४३ ॥
+
+**Translation 17.43.** Fortunes resemble dreams, youth resembles an amusement in a dream, and happiness resembles a flower in the sky. One should reflect on this constantly.
+
+*Textual reading (transcript → adopted):* `प्र` → `प्न`; `द्वि` → `वि`.
+
+**17.44 — Devanagari mūla**
+
+जरान्ते दुःखदा चैव दारैर् अति-निराकृतिः ॥  
+भोगे रोगभयं नृणाम् आशा-पाश-यितात्मनाम् ॥ ४४ ॥
+
+**Translation 17.44.** Old age brings suffering; attachment to spouses brings rejection [or distress]; enjoyment brings fear of illness to those whose souls are tied by the bonds of desire. [Reading uncertain.]
+
+**17.45 — Devanagari mūla**
+
+तडिच्चञ्चलम् आयुश् च कस्य स्याज् जानतो धृतिः ॥  
+किम् अनेन करिष्यामो जरा-मरण-भीरुणा ॥ ४५ ॥
+
+**Translation 17.45.** When life flickers like lightning, what informed person can remain complacent? What can we achieve with this body, vulnerable to age and death?
+
+*Textual reading (transcript → adopted):* `चंचल` → `च्चञ्चल`.
+
+**17.46 — Devanagari mūla**
+
+अध्रुवेण शरीरेण मृत्यु-च्छन्दानुवर्तिना ॥  
+तृणानिल-नदी-वेग-स्वप्न-संकाश-वृत्तिषु ॥ ४६ ॥
+
+**Translation 17.46.** With an uncertain body that follows death's will, and amid activities as fleeting as grass before the wind, a rushing stream, and dreams—
+
+**17.47 — Devanagari mūla**
+
+आयुर्-यौवन-भोगेषु प्राज्ञः को नाम विश्वसेत् ॥  
+विश्वासम् इह कः कुर्याद् भोगायुर्यौवनादिषु ॥ ४७ ॥
+
+**Translation 17.47.** —what wise person would rely upon life, youth and pleasures? Who would place trust in enjoyment, length of life, youth, and the rest?
+
+**17.48 — Devanagari mūla**
+
+दृष्ट्वानाथम् इवाक्रन्दद् ध्रियमाणम् इदं जगत् ॥  
+इदं हि मरणावर्त्ते संसाराब्धौ निराश्रये ॥ ४८ ॥
+
+**Translation 17.48.** Look at this world, crying out and carried away as if helpless: in the ocean of saṃsāra, without refuge, it is caught in the whirlpool of death.
+
+*Textual reading (transcript → adopted):* `कंद` → `क्रन्द`; `भिय` → `ध्रिय`.
+
+**17.49 — Devanagari mūla**
+
+जगन् न स्थानम् आप्नोति भ्राम्यमानं स्वकर्मभिः ॥ ४९ ॥
+
+**Translation 17.49.** Driven around by its own deeds, this world finds no place where it can rest. [This continues the thought of the preceding verse.]
+
+*Textual reading (transcript → adopted):* `स्वर्कर्मभिः` → `स्वकर्मभिः`.
+
+**17.50 — Devanagari mūla**
+
+इदम् एव करिष्यामि तत एतद् भविष्यति ॥  
+संकल्पः क्रियते यो ऽयं न तं मृत्युः प्रतीक्षते ॥ ५० ॥
+
+**Translation 17.50.** “I shall do this, and then that will happen”—death does not wait for the person forming such plans.
+
+**17.51 — Devanagari mūla**
+
+अहम् एको न मे कश्चिन् नाहम् अन्यस्य कस्यचित् ॥  
+न तं पश्यामि यस्याहं तं न पश्यामि यो मम ॥ ५१ ॥
+
+**Translation 17.51.** I stand alone; no one belongs to me, nor do I belong to another. I see no one whose possession I am, and no one who is mine.
+
+**17.52 — Devanagari mūla**
+
+एकः प्रसूयते जन्तुर् एक एव प्रलीयते ॥  
+एको हि भुङ्क्ते सुकृतम् एकश् चान्यो ऽतिदुष्कृतम् ॥ ५२ ॥
+
+**Translation 17.52.** A creature is born alone and perishes alone; alone it experiences the fruits of good deeds and alone the effects of grave wrongdoing.
+
+**17.53 — Devanagari mūla**
+
+मृतं शरीरम् उत्सृज्य काष्ठ-लोष्ट-समं क्षितौ ॥  
+विमुखा बान्धवा यान्ति धर्मस् तम् अनुगच्छति ॥ ५३ ॥
+
+**Translation 17.53.** Leaving the dead body upon the earth like wood or a lump of clay, relatives turn away and depart, but dharma accompanies the departed one.
+
+**17.54 — Devanagari mūla**
+
+बलिनो मृत्यु-सिंहस्य संसार-वन-चारिणः ॥  
+शृण्वन् व्याधि-जरा-नादं कथं तिष्ठसि निर्भयः ॥ ५४ ॥
+
+**Translation 17.54.** Hearing the roar of disease and old age from death, the mighty lion roaming the forest of worldly existence, how can you remain unafraid?
+
+**17.55 — Devanagari mūla**
+
+स-पुत्र-दार-भृत्यस्य स-पशु-द्रविणस्य च ॥  
+कियन्तो दिवसास् तात यास्यन्ति कुशलेन ते ॥ ५५ ॥
+
+**Translation 17.55.** With your children, wife, servants, cattle and riches, how many days, father, will pass safely for you?
+
+**17.56 — Devanagari mūla**
+
+यावन् न गृह्यसे रोगैर् यावन् नाभ्येति ते जरा ॥  
+यावन् न क्षीयते त्व् आयुस् तावच् छ्रेयः समाचर ॥ ५६ ॥
+
+**Translation 17.56.** Before diseases seize you, before old age arrives, and before your life runs out, pursue the highest good.
+
+**17.57 — Devanagari mūla**
+
+पुत्र-दार-कुटुम्बेषु सक्ताः सीदन्ति जन्तवः ॥  
+सरः-पङ्कार्णवे भग्ना जीर्णा वनगजा इव ॥ ५७ ॥
+
+**Translation 17.57.** Beings immersed in attachment to children, spouses and households sink like old forest elephants trapped in the mud of a lake.
+
+*Textual reading (transcript → adopted):* `ंांति` → `न्ति`.
+
+**17.58 — Devanagari mūla**
+
+लोह-दारु-मयैः पाशैर् दृढबद्धो विमुच्यते ॥  
+पुत्र-दार-मयैः पाशैः पुमान् बद्धो न मुच्यते ॥ ५८ ॥
+
+**Translation 17.58.** A man firmly tied by bonds of iron and wood may be freed, but one bound by ties of wife and children cannot easily escape.
+
+*Textual reading (transcript → adopted):* `ईटबद्धो` → `दृढबद्धो`.
+
+**17.59 — Devanagari mūla**
+
+न च तेषु प्रकर्त्तव्या कर्त्तव्या बुद्धिर् ईदृशी ॥  
+कथं नु कृपणा ह्येते वर्तिष्यन्ते मया विना ॥ ५९ ॥
+
+**Translation 17.59.** One should not think of them in this possessive way: “How will these helpless people live without me?” [The first clause of the Sanskrit is corrupt.]
+
+*Textual reading (transcript → adopted):* `- व्यंते` → `ष्यन्ते`.
+
+**17.60 — Devanagari mūla**
+
+संगत्या जठरे व्यस्तं रेतो-बिन्दुम् अचेतनम् ॥  
+कथं यत्नेन जीवन्तं गर्भं तम् इह पश्यसि ॥ ६० ॥
+
+**Translation 17.60.** A lifeless drop of seed, placed in the womb through union, is seen to become a living embryo; consider how it is sustained there.
+
+**17.61 — Devanagari mūla**
+
+अन्नपानानि जीर्यन्ते यत्र भक्षीश् च भक्षिताः ॥  
+तस्मिन्न् एवोदरे गर्भं किं नाम न तु जीर्यते ॥ ६१ ॥
+
+**Translation 17.61.** Food and drink are digested in the belly, even what consumes and what is consumed; why then is the embryo within that very belly not digested?
+
+*Textual reading (transcript → adopted):* `ते` → `न्ते`.
+
+**17.62 — Devanagari mūla**
+
+यो गर्भे योजयत्य् अन्नं यश् च संवर्द्धयत्य् अपि ॥  
+तद् एवास्य कृतं कर्म सुख-दुःखोपपादने ॥ ६२ ॥
+
+**Translation 17.62.** The agency that supplies nourishment to the womb and makes the embryo grow is its own previously performed action, which determines its pleasure and pain.
+
+**17.63 — Devanagari mūla**
+
+स्वयं मृत्पिण्ड-भूतस्य परतन्त्रस्य सर्वदा ॥  
+स्वरक्षणे ऽप्रसक्तस्य को हेतुश् चान्यरक्षणे ॥  
+स्वकृतैर् जीयते जन्तुः स्वकृतैश् च विवर्द्धते ॥ ६३ ॥
+
+**Translation 17.63.** How can one who is himself like a dependent lump of clay, unable entirely to protect himself, be the guarantor of another's safety? By his own deeds a creature lives and develops.
+
+**17.64 — Devanagari mūla**
+
+सुख-दुःखे तथा मर्त्यः स्वकृते एव विन्दते ॥  
+काहं कुत्र गमिष्यामि कस्याहं किम् इहागतः ॥  
+को बन्धुर् मम कश् चाहम् इत्यात्मानं विचिन्तय ॥ ६४ ॥
+
+**Translation 17.64.** Likewise, a mortal experiences pleasure and pain through deeds of his own. Ask yourself: “Who am I, where shall I go, to whom do I belong, why have I come here, who is my kinsman, and what am I?”
+
+**17.65 — Devanagari mūla**
+
+न बन्धुर् अस्ति ते कश्चिन् न त्वं बन्धुश् च कस्यचित् ॥  
+पथि सङ्गतम् एव इदं दारा बन्धु-सुहृज्-जनाः ॥ ६५ ॥
+
+**Translation 17.65.** You have no permanent kinsman, nor are you permanently another's kinsman. Wife, relatives and friends are companions met along the road.
+
+**17.66 — Devanagari mūla**
+
+पुरासीत् स्वजनस् ते ऽन्यः साम्प्रतं वर्तते ऽपरः ॥  
+देहान्ते भविता अन्यस्य तस्माच् च परतो ऽपरः ॥ ६६ ॥
+
+**Translation 17.66.** In former times you had one set of kin; now you have another; at the end of this body you will belong to others, and after them to still others.
+
+**17.67 — Devanagari mūla**
+
+एवं व्यवस्थिते लोके कः कस्य स्वजनो जनः ॥  
+को वा परजनः कस्य मोह एव च केवलम् ॥ ६७ ॥
+
+**Translation 17.67.** When the world is so constituted, who is whose own person, and who is a stranger to whom? It is only delusion.
+
+**17.68 — Devanagari mūla**
+
+पुत्र-दारार्थम् अनिशं मोहजैः कर्म-तन्तुभिः ॥  
+कोशकार इवात्मानं चेष्टयन्न् अवबुध्यसे ॥ ६८ ॥
+
+**Translation 17.68.** Working ceaselessly for wife and children, you wind the threads of action born of delusion around yourself like a silkworm making its cocoon.
+
+**17.69 — Devanagari mūla**
+
+दह्यमाने ऽपि लोके ऽस्मिन् महता काल-वह्निना ॥  
+को लभेत धृतिं प्राज्ञः प्रदीप्त इव वेश्मनि ॥ ६९ ॥
+
+**Translation 17.69.** When this world itself burns in the great fire of Time, how can a wise man remain complacent, as though inside a blazing house?
+
+**17.70 — Devanagari mūla**
+
+किं ते धनैर् वा किं दारैः किं पुत्रैर् वा तथा द्विज ॥  
+सर्वम् एतद् यतो ऽवश्यं मृत्यु-ग्रस्तं प्रजायते ॥ ७० ॥
+
+**Translation 17.70.** What use are riches, wife or children to you, twice-born one, since all of them are inevitably seized by death?
+
+**17.71 — Devanagari mūla**
+
+न माता न पिता कश्चित् कस्यचिच् चापपद्यते ॥  
+दानम् अध्ययनं जन्तुः स्वकर्म-फलम् अश्नुते ॥ ७१ ॥
+
+**Translation 17.71.** Neither mother nor father ultimately belongs to anyone; a creature experiences the result of its own actions, including gifts and study. [Syntax compressed.]
+
+**17.72 — Devanagari mūla**
+
+बलिनां दुर्बलानां च ह्रस्वानां महताम् अपि ॥  
+अपक्रामति नो कश्चिज् जरां मृत्युं च मानवः ॥ ७२ ॥
+
+**Translation 17.72.** Neither strong nor weak, small nor great—no mortal escapes old age and death.
+
+**17.73 — Devanagari mūla**
+
+अपि सागर-पर्यन्तां विजित्येमां वसुन्धराम् ॥  
+मृत्युं नैव विजेष्यन् कः पुमान् धृतिमान् भवेत् ॥ ७३ ॥
+
+**Translation 17.73.** Even after conquering the earth to the ocean's edge, a man cannot conquer death; how then can he rest secure?
+
+*Textual reading (transcript → adopted):* `ंतं` → `न्`.
+
+**17.74 — Devanagari mūla**
+
+स्वकर्म-फल-विक्षेपं विधात्रा विधि-निर्मितम् ॥  
+भूत-ग्रामम् इमं कालः समन्ताद् उपकर्षति ॥ ७४ ॥
+
+**Translation 17.74.** Time draws the entire multitude of beings toward itself, according to the distribution of results of deeds ordained by the Creator.
+
+**17.75 — Devanagari mūla**
+
+हा तात हा स्वकान्तेति क्रन्दन्न् एव सुदुःखितः ॥  
+मण्डूक इव सर्पेण मृत्युना ग्रस्यते जनः ॥ ७५ ॥
+
+**Translation 17.75.** Crying “Alas, father! Alas, my beloved!” a person in intense suffering is swallowed by death like a frog by a snake.
+
+**17.76 — Devanagari mūla**
+
+अस्मिन् संसार-विपिने लोभ-मोह-द्रुमावृते ॥  
+जरामृत्यू हि भूतानां खादितारौ वृकाव् इव ॥ ७६ ॥
+
+**Translation 17.76.** In this forest of saṃsāra covered by trees of greed and delusion, old age and death devour beings like a pair of wolves.
+
+**17.77 — Devanagari mūla**
+
+त्यजतो नैवम् अत्यन्तं पक्षयोः शुक्लकृष्णयोः ॥  
+जातं मृत्युर् जरयति निर्मितं नातिवर्तते ॥ ७७ ॥
+
+**Translation 17.77.** Through the passing bright and dark fortnights, death ages what is born; no being can overstep what has been ordained. [The first phrase is damaged.]
+
+*Textual reading (transcript → adopted):* `क्कु` → `क्ल`.
+
+**17.78 — Devanagari mūla**
+
+निमेषादिर् अयं कालः शीघ्रगः सर्वदेहिनाम् ॥  
+हरत्य् आयुर् द्विजश्रेष्ठ नदीवेग इव ध्रुवम् ॥ ७८ ॥
+
+**Translation 17.78.** This swiftly moving Time, counted in blinks and other measures, unfailingly carries away the life of every embodied creature like a river's current.
+
+**17.79 — Devanagari mūla**
+
+निमेष-मात्रम् अपि ते वयो गच्छन् न तिष्ठति ॥  
+तस्माद् देहेष्व् अनित्येषु यन् नित्यं तत्समाचर ॥ ७९ ॥
+
+**Translation 17.79.** Your lifetime never pauses, even for the blink of an eye. Therefore, in impermanent bodies, undertake what is everlasting.
+
+**17.80 — Devanagari mūla**
+
+अनित्ये सति मानुष्ये विद्युद्-आलोल-चञ्चले ॥  
+ये रमन्ते नमस्तेभ्यः साहसं किम् अतः परम् ॥ ८० ॥
+
+**Translation 17.80.** Hail to those who delight in human life so unstable and flickering as lightning! What greater recklessness could there be?
+
+**17.81 — Devanagari mūla**
+
+अतः परं किम् अन्यत् ते कथयामि पुनः पुनः ॥  
+अनित्यं सर्वम् एव इदं यत्किञ्चिद् इह पश्यसि ॥ ८१ ॥
+
+**Translation 17.81.** What more can I say to you again and again? Absolutely everything you see here is impermanent.
+
+**17.82 — Devanagari mūla**
+
+तद् ईदृशम् इति ज्ञात्वा सर्वभोगेष्व् अनित्यताम् ॥  
+सर्वारम्भान् परित्यज्य भविष्यस्य् आत्म-योग-वित् ॥ ८२ ॥
+
+**Translation 17.82.** Recognizing thus the impermanence of every pleasure, abandon worldly undertakings and become one who knows union with the Self.
+
+*Textual reading (transcript → adopted):* `ईहंश- मिटि` → `ईदृशम् इति`.
+
+**17.83 — Devanagari mūla**
+
+आत्म-ज्ञानम् अधीयानो यजन्न् आत्मानम् आत्मना ॥  
+आत्म-प्रज्ञो भविष्यामि न मां तारयति प्रजा ॥ ८३ ॥
+
+**Translation 17.83.** “Studying knowledge of the Self and worshipping the Self by the Self, I shall become self-knowing; progeny cannot carry me across.”
+
+**17.84 — Devanagari mūla**
+
+पशुयज्ञैः कथं हिंस्रैर् मादृशो यष्टुम् अर्हति ॥  
+अन्तवद्भिः कृतैः प्राज्ञः कथं न स्यात् पिशाचवत् ॥ ८४ ॥
+
+**Translation 17.84.** “How could someone like me appropriately sacrifice with violent animal rites? How can a wise man cling to actions that have an end and not behave like a ghoul?” [The wording is compressed.]
+
+*Textual reading (transcript → adopted):* `हिंखैः` → `हिंस्रैर्`.
+
+**17.85 — Devanagari mūla**
+
+सो ऽहं हिंस्रैः सत्यात्मा काम-क्रोध-विवर्जितः ॥  
+जितेन्द्रियः समो भूत्वा मृत्युं जेष्याम्य् अमर्त्यवत् ॥ ८५ ॥
+
+**Translation 17.85.** “I shall become established in truth, free from desire and anger, master of my senses and impartial; thus I shall conquer death like an immortal.” [The word for “violent” remains awkward in the text.]
+
+**17.86 — Devanagari mūla**
+
+अन्तर्वेदि च यत्किञ्चिन् मनो-न्यासङ्ग-कारकम् ॥  
+तत्सर्वं संपरित्यज्य ध्याने धास्ये मनः सदा ॥ ८६ ॥
+
+**Translation 17.86.** “I shall wholly abandon whatever within the sacrificial enclosure leads my mind into attachment, and fix my mind always on meditation.”
+
+*Textual reading (transcript → adopted):* `र्वेद्दिश्व` → `र्वेदि च`.
+
+**17.87 — Devanagari mūla**
+
+मनसश् चेन्द्रियाणां वै कृत्वैकत्वं समाहितः ॥  
+तावत् स्थास्यामि नियतो यावत्त्यक्ष्ये कलेवरम् ॥ ८७ ॥
+
+**Translation 17.87.** “Unifying mind and senses in concentration, I shall remain disciplined until I cast off this body.”
+
+**17.88 — Devanagari mūla**
+
+विमुक्त-विषयासङ्गं संनिरुध्य मनो हृदि ॥  
+यदा यात्य् उन्मनो-भावं तदा निर्वाणम् ऋच्छति ॥ ८८ ॥
+
+**Translation 17.88.** “Restraining the mind within the heart, free from attachment to objects, one attains liberation when the mind passes beyond ordinary mental activity.”
+
+**17.89 — Devanagari mūla**
+
+काम-क्रोध-भयेनेह तमसा हृतचेतसः ॥  
+पिशुनाश् च कृतघ्नाश् च नास्तिका भिन्नवृत्तयः ॥ ८९ ॥
+
+**Translation 17.89.** Those whose understanding is stolen by the darkness of desire, anger and fear—slanderers, ingrates, unbelievers and those of corrupt conduct—
+
+**17.90 — Devanagari mūla**
+
+एतन् मूढा न पश्यन्ति मोक्ष-द्वारम् अपावृतम् ॥  
+अश्वमेध-सहस्राणि वाजपेय-शतानि च ॥ ९० ॥
+
+**Translation 17.90.** —these foolish people fail to see the gate of liberation standing open. A thousand horse sacrifices and hundreds of Vājapeya sacrifices—
+
+**17.91 — Devanagari mūla**
+
+ध्यान-यज्ञ-ज-कर्माणि कलां नार्हति षोडशीम् ॥  
+भीष्म उवाच ॥  
+पुत्रस्येदं वचः श्रुत्वा मोक्ष-धर्मविद् अदा ॥  
+तथा स कृतवान् विप्रो यथा सो ऽप्य् अवदत् सुतः ॥ ९१ ॥
+
+**Translation 17.91.** —are not worth even a sixteenth part of acts born of the sacrifice of meditation. Bhīṣma said: Having heard his son's teaching on the dharma of liberation, that Brahmin did just as his son had advised.
+
+**17.92 — Devanagari mūla**
+
+सशङ्ख-चक्रं रवि-मण्डले स्थितं कुशेशयाक्रान्तम् अनन्तम् अच्युतम् ॥  
+जगाम बुद्ध्या तपनीयरूपिणं द्विजोत्तमश् चित्र-विभूषणोज्ज्वलम् ॥ ९२ ॥
+
+**Translation 17.92.** By contemplation that foremost Brahmin attained the endless, imperishable Lord, bearing conch and discus, situated in the solar sphere upon a lotus, radiant like gold and splendid with wondrous ornaments.
+
+*Textual reading (transcript → adopted):* `त्रांत` → `क्रान्त`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये पितृ-पुत्र-संवादोपाख्यानं नाम सप्तदशो ऽध्यायः ॥ १७ ॥
+
+**Translation of colophon.** Thus ends Chapter 17, concerning Dialogue between father and son, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 18 — Vyāsa and Śuka**
+**व्यास-शुकोपाख्यानम्**
+
+**18.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+कथं निर्वेदम् आपन्नः शुको वैयासकिः पुरा ॥  
+एतन् मे पृच्छतः सर्वं त्वम् आचक्ष्व पितामह ॥ १ ॥
+
+**Translation 18.1.** Yudhiṣṭhira said: How did Śuka, Vyāsa's son, come to detachment in former times? Tell me all of this, grandfather, since I ask you.
+
+**18.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+प्राक्तनेन सुवृत्तेन चरन्तम् अकुतोभयम् ॥  
+स्वाध्याय-अभ्यास-रहितं पुत्रं व्यासो ऽब्रवीत् तदा ॥ २ ॥
+
+**Translation 18.2.** Bhīṣma said: Vyāsa then addressed his son, who by previous good conduct lived without fear but was neglecting the regular study and recitation of scripture.
+
+*Textual reading (transcript → adopted):* `त` → `न्त`.
+
+**18.3 — Devanagari mūla**
+
+व्यास उवाच ॥  
+धर्मं पुत्र निषेवस्व शुचौ देशे वसन् सदा ॥  
+हिमातपौ क्षुत्पिपासे कामं त्यज जितेन्द्रियः ॥ ३ ॥
+
+**Translation 18.3.** Vyāsa said: My son, practice dharma, always dwelling in a pure place. Master your senses and endure heat, cold, hunger, thirst, and desire.
+
+*Textual reading (transcript → adopted):* `स्य` → `स्व`.
+
+**18.4 — Devanagari mūla**
+
+धर्मादपेतं यत्कर्म यद्यपि स्यान् महाफलम् ॥  
+न तत्सेवेत मेधावी न हि यद्धितम् उच्यते ॥ ४ ॥
+
+**Translation 18.4.** A wise man should never resort to an action contrary to dharma, even if it promises great results, for that is not said to be beneficial.
+
+**18.5 — Devanagari mūla**
+
+एक एव सुहृद् धर्मो निधने ऽप्य् अनुयाति यः ॥  
+शरीरेण समं नाशं सर्वम् अन्यद् हि गच्छति ॥ ५ ॥
+
+**Translation 18.5.** Dharma alone is a friend who follows one even in death; everything else perishes along with the body.
+
+**18.6 — Devanagari mūla**
+
+नामुत्र च सहाय्यार्थे पिता माता च तिष्ठतः ॥  
+न पुत्र-दारा न ज्ञातिर् धर्मस् त्व् अवति केवलम् ॥ ६ ॥
+
+**Translation 18.6.** Neither father nor mother stands ready to help in the next world, nor children, spouse or relatives; dharma alone protects one.
+
+**18.7 — Devanagari mūla**
+
+धर्मे हि ये ऽभ्यसूयन्ति बुद्धि-मोहान्विता नराः ॥  
+अपथं गच्छतां तेषाम् अनुपातः पदे पदे ॥ ७ ॥
+
+**Translation 18.7.** Men blinded in understanding who find fault with dharma fall at every step as they follow a wrong road.
+
+**18.8 — Devanagari mūla**
+
+शक्तिमान् अप्य् अशक्तो ऽसौ धनवान् अपि निर्धनः ॥  
+श्रुतवान् अपि मूर्खश् च यो धर्म-विमुखो नरः ॥ ८ ॥
+
+**Translation 18.8.** A man who turns away from dharma is powerless though strong, poor though wealthy, and a fool though learned.
+
+**18.9 — Devanagari mūla**
+
+कुलत्था इव धान्येषु पुत्तिका इव पक्षिषु ॥  
+तादृशास् ते मनुष्येषु येषां धर्मो न कारणम् ॥ ९ ॥
+
+**Translation 18.9.** Among men, those for whom dharma counts for nothing are like inferior pulses among grains or tiny worthless birds among birds. [The comparison of birds is textually uncertain.]
+
+**18.10 — Devanagari mūla**
+
+धर्मो माता पिता चैव धर्मो बन्धुः सुहृत् तथा ॥  
+धर्मः स्वर्गस्य सोपानं धर्मात् स्वर्गम् अवाप्नुयात् ॥ १० ॥
+
+**Translation 18.10.** Dharma is mother and father, kinsman and friend. Dharma is the stairway to heaven; through dharma one reaches heaven.
+
+**18.11 — Devanagari mūla**
+
+धर्मे चिन्तयमानो ऽपि यदि प्राणैर् वियुज्यते ॥  
+ततः स्वर्गम् अवाप्नोति धर्मस्यैतत् फलं स्मृतम् ॥ ११ ॥
+
+**Translation 18.11.** If a man dies even while reflecting upon dharma, he attains heaven. This is declared to be dharma's fruit.
+
+**18.12 — Devanagari mūla**
+
+यश्च विष्णुपरो धर्मो यो वा नारायणे रतः ॥  
+येन विष्णुर् अमेयात्मा प्रसादम् अधिगच्छति ॥ १२ ॥
+
+**Translation 18.12.** The dharma directed toward Viṣṇu, devotion to Nārāyaṇa, and that by which the immeasurable Viṣṇu becomes gracious—
+
+**18.13 — Devanagari mūla**
+
+स एव परमो धर्मो मम विष्णोः परायणम् ॥  
+तेन सर्वम् इदं पुत्र ध्यायते सचराचरम् ॥ १३ ॥
+
+**Translation 18.13.** —that alone is the supreme dharma; taking refuge in Viṣṇu is my highest end. Through him, son, this entire world, moving and unmoving, is contemplated [or sustained; reading uncertain].
+
+**18.14 — Devanagari mūla**
+
+स चिन्तितश् चाप्य् अनुमोदितश् च दृष्टः श्रुतः सङ्कथितः श्रुतो वा ॥  
+सर्वाणि पापान्य् अपहन्ति धर्मो निशा-तमांसीव सहस्र-रश्मिः ॥ १४ ॥
+
+**Translation 18.14.** Contemplated, approved, seen, heard, discussed or recited, this dharma destroys all sins as the thousand-rayed sun scatters the darkness of night.
+
+**18.15 — Devanagari mūla**
+
+तस्मात् सर्वात्मना तात सर्वथा धर्मम् आचर ॥  
+यो धर्म-विमुखः प्रेत्य तमस्य् अन्धे पतिष्यति ॥ १५ ॥
+
+**Translation 18.15.** Therefore, dear son, practice dharma in every possible way and with your whole being. One who turns away from dharma falls after death into blind darkness.
+
+**18.16 — Devanagari mūla**
+
+ये सन्तुष्टाः श्रुतोपेताः सत्यार्जवदयापराः ॥  
+जितेन्द्रिया जित-क्रोधास् तान् उपास्य च पृच्छ च ॥ १६ ॥
+
+**Translation 18.16.** Serve and question those who are contented, learned, devoted to truth, straightforwardness and compassion, self-controlled and free from anger.
+
+**18.17 — Devanagari mūla**
+
+अवधार्य मतं तेषां दान्तानां धर्मशालिनाम् ॥  
+नियच्छ परया बुद्ध्या मन उत्पथ-गामि ते ॥ १७ ॥
+
+**Translation 18.17.** Having carefully understood the judgment of those disciplined and righteous people, govern with higher wisdom your mind that strays along wrong paths.
+
+**18.18 — Devanagari mūla**
+
+मनो हि सर्वभूतानां सञ्चिनोति शुभाशुभम् ॥  
+अशुभेभ्यस् तद् आक्षिप्य शुभेष्व् एवावधारय ॥ १८ ॥
+
+**Translation 18.18.** For the mind gathers good and evil on behalf of every being; draw it back from evil and establish it in what is good.
+
+*Textual reading (transcript → adopted):* `सांच- नोति` → `सञ्चिनोति`.
+
+**18.19 — Devanagari mūla**
+
+कामं क्रोधं भयं लोभं दम्भं मोहं मदं तथा ॥  
+निद्रां मत्सरम् आलस्यं नास्तिक्यं च परित्यज ॥ १९ ॥
+
+**Translation 18.19.** Abandon lust, anger, fear, greed, hypocrisy, delusion, pride, excessive sleep, envy, laziness and disbelief.
+
+*Textual reading (transcript → adopted):* `आ- लक्ष्यं` → `आलस्यं`.
+
+**18.20 — Devanagari mūla**
+
+सत्यम् आर्जवम् अस्तेयम् आनृशंस्यं परन्तप ॥  
+ब्रह्मचर्यमहिंसां च क्षमां चैवानुपालय ॥ २० ॥
+
+**Translation 18.20.** Uphold truth, uprightness, nonstealing, noncruelty, celibate restraint, nonviolence and forgiveness, O scorcher of foes.
+
+**18.21 — Devanagari mūla**
+
+सोपान-भूतं स्वर्गस्य मानुष्यं प्राप्य दुर्लभम् ॥  
+तथात्मानं समाधत्स्व भ्रश्यन्तम् अपुनर्भवम् ॥ २१ ॥
+
+**Translation 18.21.** Having obtained a human birth, so rare and a stairway to heaven, collect yourself and do not fall away from the state beyond rebirth. [The syntax of the final phrase is uncertain.]
+
+**18.22 — Devanagari mūla**
+
+क्रोध-लोभ-परो नित्यं निद्रालस्य-परस् तथा ॥  
+विषयेच्छा-परश् चैव श्रेयसो भ्रश्यते द्विजः ॥ २२ ॥
+
+**Translation 18.22.** A twice-born man given to anger and greed, sleep and indolence, and longing for sense objects falls away from the highest good.
+
+**18.23 — Devanagari mūla**
+
+यथा यथा निषेवन्ते विषयान् विषयात्मकाः ॥  
+तथा तथा कुशलता तेषां तेषूपजायते ॥ २३ ॥
+
+**Translation 18.23.** The more men devoted to sensual things enjoy their objects, the more expert they grow in enjoying precisely those objects.
+
+*Textual reading (transcript → adopted):* `ते` → `न्ते`.
+
+**18.24 — Devanagari mūla**
+
+ते मूढा हारिभिर् नित्यं विषयैर् हृतचेतसः ॥  
+संप्राप्नुवन्ति दुःखानि योनि-भूतासु योनिषु ॥ २४ ॥
+
+**Translation 18.24.** Those foolish people, whose hearts are constantly stolen by enticing objects, incur suffering in birth after birth among the different wombs.
+
+*Textual reading (transcript → adopted):* `यौनभू-` → `योनि-भू`.
+
+**18.25 — Devanagari mūla**
+
+विषयेषु प्रसक्तो हि नरः किल्विषम् अश्नुते ॥  
+तस्मात् सर्वात्मना पुत्र विषयान् विषवत् त्यज ॥ २५ ॥
+
+**Translation 18.25.** One attached to sense objects incurs sin; therefore, my son, reject objects of the senses as you would poison, with your entire being.
+
+*Textual reading (transcript → adopted):* `पुत्रं` → `पुत्र`.
+
+**18.26 — Devanagari mūla**
+
+जन्मान्तर-शतात् त्यक्ता विषयेषु मतिर् नृणाम् ॥  
+दुष्टा गौरिव शस्येभ्यो दुःखेन विनिवार्यते ॥ २६ ॥
+
+**Translation 18.26.** The attachment to objects amassed through hundreds of previous births is hard to restrain, like a troublesome cow kept from standing grain.
+
+**18.27 — Devanagari mūla**
+
+निवर्त्य विषयासक्तिर् इन्द्रियाणां प्रमाथिनीम् ॥  
+देवतातिथि-शेषेण यात्रां प्राणस्य पारय ॥ २७ ॥
+
+**Translation 18.27.** Having withdrawn the senses' turbulent attraction to objects, sustain your life on what remains after offerings to the gods and guests.
+
+**18.28 — Devanagari mūla**
+
+ब्राह्मणस्य च देहो ऽयं नोपभोगाय जायते ॥  
+इह क्लेशाय महते प्रेत्यानन्त-सुखाय च ॥ २८ ॥
+
+**Translation 18.28.** This body of a Brahmin is not born for indulgence; it is meant for great effort here and unending happiness beyond death.
+
+*Textual reading (transcript → adopted):* `केशाय` → `क्लेशाय`.
+
+**18.29 — Devanagari mūla**
+
+प्रशस्तानि निषेवस्व स्वकर्माणि प्रयत्नतः ॥  
+एतावद् धर्म-सर्वस्वं निन्दितानि विनिर्जय ॥ २९ ॥
+
+**Translation 18.29.** Diligently perform the duties commended for your station, and overcome condemned actions: this is the essence of dharma.
+
+**18.30 — Devanagari mūla**
+
+ब्रह्मचारी गृहस्थश् च वानप्रस्थो ऽथ भिक्षुकः ॥  
+यथोक्तकारिणः सर्वे गच्छन्ति परमां गतिम् ॥ ३० ॥
+
+**Translation 18.30.** The celibate student, householder, forest-dweller and mendicant, when they act as prescribed, all reach the highest goal.
+
+*Textual reading (transcript → adopted):* `ति` → `न्ति`.
+
+**18.31 — Devanagari mūla**
+
+शुचिस् तपस्यः सन्तुष्टः सुधीः सत्यो जितेन्द्रियः ॥  
+दाता दान्तो दयावांश् च ब्राह्मणो नावसीदति ॥ ३१ ॥
+
+**Translation 18.31.** A pure, austere, contented, discerning, truthful, self-controlled, generous, restrained and compassionate Brahmin does not come to ruin.
+
+*Textual reading (transcript → adopted):* `तर्पस्यः` → `तपस्यः`.
+
+**18.32 — Devanagari mūla**
+
+मया प्रदर्शितः पन्था एष धर्मस्य पुत्रक ॥  
+अप्रमत्तो विजानीहि मा गमस् त्वं कुवर्त्मनि ॥ ३२ ॥
+
+**Translation 18.32.** This, dear son, is the path of dharma I have shown you. Understand it vigilantly and do not take the wrong road.
+
+**18.33 — Devanagari mūla**
+
+इहैव नरक-व्याधेश् चिकित्सां न करोति यः ॥  
+गत्वा निरौषधं स्थानं सरुजः किं करिष्यति ॥ ३३ ॥
+
+**Translation 18.33.** If one does not treat the disease of hell while here, what will he do when he has reached a place where there is no medicine and he is already afflicted?
+
+**18.34 — Devanagari mūla**
+
+पारुष्यम् अनृतं हिंसां परस्वं परयोषितः ॥  
+पैशुन्यं लोकवार्त्ता च पाप-शिक्षां च वर्जय ॥ ३४ ॥
+
+**Translation 18.34.** Avoid harsh speech, lying, violence, another's property or spouse, slander, idle worldly gossip, and instruction in wrongdoing.
+
+**18.35 — Devanagari mūla**
+
+यो न साधयते धर्मं काम-क्रोधौ तदाश्रयौ ॥  
+महामोह-विमूढेन तेनात्मा वञ्चितो ध्रुवम् ॥ ३५ ॥
+
+**Translation 18.35.** One who does not accomplish dharma, taking shelter instead in lust and anger, surely cheats himself through profound delusion.
+
+*Textual reading (transcript → adopted):* `विसूढेन` → `विमूढेन`.
+
+**18.36 — Devanagari mūla**
+
+न तां वाचं वदेत् प्राज्ञः परलोक-विरोधिनीम् ॥  
+परलोकहितं तात शश्वद् उत्थाय चिन्तय ॥  
+इह ते कर्मणाम् एव विपाकश् चिन्तयिष्यते ॥ ३६ ॥
+
+**Translation 18.36.** A wise man should not speak words opposed to welfare in the next world. Dear son, rise each day and think of that welfare; here itself the ripening of your deeds must be considered. [The final line is awkward in the source.]
+
+*Textual reading (transcript → adopted):* `यिष्यति` → `यिष्यते`.
+
+**18.37 — Devanagari mūla**
+
+पूर्वे वयसि यो धर्मं न करोत्य् अपवित्र-धीः ॥  
+स पश्चात् तप्यते सुप्तो भ्रष्ट-सार्थ इवाध्वगः ॥ ३७ ॥
+
+**Translation 18.37.** One of impure understanding who does not practice dharma early in life burns with regret later, like a traveler who wakes to discover his caravan has gone.
+
+**18.38 — Devanagari mūla**
+
+ग्रामे वा नगरे वापि तीर्थेष्व् आयतने तथा ॥  
+न पुत्र तत्र वस्तव्यं यत्राधर्म-परो जनः ॥ ३८ ॥
+
+**Translation 18.38.** My son, do not live in a village, city, place of pilgrimage or shrine where people are devoted to unrighteousness.
+
+**18.39 — Devanagari mūla**
+
+अप्रमत्तेन सततं धर्मः कार्यो विजानता ॥  
+सद्य आमरणे प्राप्ते धर्मः कर्तुं न शक्यते ॥ ३९ ॥
+
+**Translation 18.39.** He who understands must tirelessly practice dharma, for when death suddenly arrives one can no longer perform it.
+
+**18.40 — Devanagari mūla**
+
+अद्यैव कुरु तच् छ्रेयो मा स्म कालो ऽत्यगाद् अयम् ॥  
+अकृतेष्व् एव कार्येषु मृत्युर् वै सम्प्रकर्षति ॥ ४० ॥
+
+**Translation 18.40.** Do that good today: do not let time go by! Death draws near while undertakings remain unfinished.
+
+*Textual reading (transcript → adopted):* `गादयम्` → `ऽत्यगाद् अयम्`.
+
+**18.41 — Devanagari mūla**
+
+जरां व्याधिं च मृत्युं च को हि जानन्न् अचेतनः ॥  
+स्वस्थस् तिष्ठेन् निषीदेच् च स्वयं कालः पुनर्वसेत् ॥ ४१ ॥
+
+**Translation 18.41.** Knowing old age, disease and death, what senseless person would remain carefree or sit idly, as though Time would wait for him?
+
+*Textual reading (transcript → adopted):* ` :` → `ं`.
+
+**18.42 — Devanagari mūla**
+
+जन्म-व्याधि-जरा-दुःख-वेदनाभिर् उपद्रुतः ॥  
+समुद्रम् इव दुष्पारं संसारं त्यज पुत्रक ॥ ४२ ॥
+
+**Translation 18.42.** Dear son, beset by birth, disease, old age, pain and suffering, leave this saṃsāra, an ocean so difficult to cross.
+
+**18.43 — Devanagari mūla**
+
+भूत-जीवितम् अत्यल्पं निद्रा तस्यार्द्ध-हारिणी ॥  
+बाल्य-शोक-जरा-दुःखैर् अलं तद् अपि निष्फलम् ॥ ४३ ॥
+
+**Translation 18.43.** Life among living creatures is very short, and sleep steals half of it. Childhood, grief, old age and suffering make even the remainder fruitless.
+
+**18.44 — Devanagari mūla**
+
+म्रियन्ते जन्मने मूढा जायन्ते मरणाय च ॥  
+न धर्माय न मोक्षाय तृणानीवेतरे जनाः ॥ ४४ ॥
+
+**Translation 18.44.** Fools die only to be born and are born only to die, like grass and other common growths, neither for dharma nor for liberation.
+
+*Textual reading (transcript → adopted):* `श्रयंते` → `म्रियन्ते`; `सूढा` → `मूढा`.
+
+**18.45 — Devanagari mūla**
+
+कुलं जातिर् वयो रूपं हतं पश्यामि मृत्युना ॥  
+न च नामास्ति ते त्रासो लोहं तु हृदयं तव ॥ ४५ ॥
+
+**Translation 18.45.** I see family, birth, age and beauty overcome by death. Have you no fear? Your heart must be iron.
+
+**18.46 — Devanagari mūla**
+
+आशासानाम् इदं पुंसां मृत्युर् आशु प्रवर्तते ॥  
+तोय-फेनोपमे देहे जीवे शकुनिवत् स्थिते ॥ ४६ ॥
+
+**Translation 18.46.** While men go on hoping, death arrives swiftly; the body resembles foam upon water, and the living soul rests in it like a bird.
+
+**18.47 — Devanagari mūla**
+
+अनित्ये प्रिय-संवासे सुखं स्वपिति पुत्र! कः ॥ ४७ ॥
+
+**Translation 18.47.** Who, my son, can sleep happily when loving companionship is impermanent?
+
+**18.48 — Devanagari mūla**
+
+अहितेन हितज्ञस् त्वम् अध्रुवे ध्रुव-संज्ञकः ॥  
+अनर्थे चार्थ-संज्ञानं स्वधर्मं नावबुध्यसे ॥ ४८ ॥
+
+**Translation 18.48.** Although you know what is beneficial, you follow what harms; you call the impermanent permanent and what is worthless valuable, and fail to understand your own dharma.
+
+**18.49 — Devanagari mūla**
+
+पुत्र-दार-कुटुम्बानि शरीरं सञ्चयाश् च ये ॥ ४९ ॥
+
+**Translation 18.49.** Children, wife, family, body and accumulated possessions—
+
+**18.50 — Devanagari mūla**
+
+परेषाम् अध्रुवं सर्वं स्वं तु सुकृत-दुष्कृते ॥ ५० ॥
+
+**Translation 18.50.** —all are unstable and belong ultimately to others; only your own merit and demerit belong to you.
+
+*Textual reading (transcript → adopted):* `स्वतिं` → `स्वं तु`.
+
+**18.51 — Devanagari mūla**
+
+सुख-दुःखानि भूतानाम् अजरो जरयन्न् असौ ॥  
+आदित्यो ह्य् अस्तम् अभ्येति पुनः पुनरुदेति च ॥ ५१ ॥
+
+**Translation 18.51.** The ageless sun sets and rises again and again, aging beings and bringing them pleasure and pain. [The transmitted juxtaposition is obscure.]
+
+*Textual reading (transcript → adopted):* `पुनःरुदेति` → `पुनरुदेति`.
+
+**18.52 — Devanagari mūla**
+
+तृष्णा-सूचि-विनिर्भिन्नं सिक्तं विषय-सर्पिषा ॥  
+राग-द्वेषानले पक्वं मृत्युर् अश्नाति मानवम् ॥ ५२ ॥
+
+**Translation 18.52.** Pierced by the needle of craving, drenched in the ghee of sense objects and cooked in the fire of attachment and aversion, man is eaten by death.
+
+*Textual reading (transcript → adopted):* `पक्कं` → `पक्वं`.
+
+**18.53 — Devanagari mūla**
+
+जगन्ति वन-खण्डानि जातैर् जातैर् दिनच्छलैः ॥  
+आयुधैश् छिद्यमानानि मृत्युना किं न पश्यसि ॥ ५३ ॥
+
+**Translation 18.53.** Do you not see death cutting down worlds like groves of trees with the weapons of days that arise one after another?
+
+*Textual reading (transcript → adopted):* `दिनच्छले:` → `दिनच्छलैः`.
+
+**18.54 — Devanagari mūla**
+
+बहुकृत्ये निरुद्योगो जागर्तव्ये प्रसुप्तकः ॥  
+विश्वस्तः को भयस्थाने हा पुत्रक विहन्यसे ॥ ५४ ॥
+
+**Translation 18.54.** There is so much to do, yet you are inactive; you sleep when you ought to wake. Trusting in a place of danger, alas, dear child, you are being ruined!
+
+**18.55 — Devanagari mūla**
+
+अविश्राम्यम् अनालम्ब्यम् अपाथेयम् अदेशिकम् ॥  
+तमः-कान्तारम् अध्वानं कथम् एको गमिष्यसि ॥ ५५ ॥
+
+**Translation 18.55.** How will you travel alone that road through a dark wilderness, without a resting place, support, provisions or guide?
+
+**18.56 — Devanagari mūla**
+
+सत्याधारस् तपस्-तैलो दया-वर्तिः क्षमा-शिखः ॥  
+नान्धकारः प्रवेष्टव्यो दीपो ऽयं चेन् न धार्यते ॥ ५६ ॥
+
+**Translation 18.56.** Unless you carry this lamp—truth its support, austerity its oil, compassion its wick, forgiveness its flame—you should not enter the darkness.
+
+*Textual reading (transcript → adopted):* `ंते` → `ते`.
+
+**18.57 — Devanagari mūla**
+
+यदि सर्वं परित्यज्य गन्तु-कामो वनं न चेत् ॥  
+स कथं धृतिम् आप्नोति मृगः पाशैर् इवावृतः ॥ ५७ ॥
+
+**Translation 18.57.** If one does not wish to depart for the forest after abandoning all possessions, how can he find peace, bound like an animal in snares? [Reading uncertain.]
+
+*Textual reading (transcript → adopted):* `सबै` → `सर्वं`; `आ- प्रोति` → `आप्नोति`.
+
+**18.58 — Devanagari mūla**
+
+मृत्युर् जरा च रोगाश् च दुःखानि विविधानि च ॥  
+अनुषक्तानि ते देहे स्वस्थः किम् अनुतिष्ठति ॥ ५८ ॥
+
+**Translation 18.58.** Death, old age, diseases and manifold sufferings cling to your body; how then can you remain inactive and at ease?
+
+*Textual reading (transcript → adopted):* `ते` → `ति`.
+
+**18.59 — Devanagari mūla**
+
+तिष्ठन्तं च शयानं च मृत्युर् अन्वेषते सदा ॥  
+निर्वृतिं लभसे कस्माज् जालान् मीन इवोद्धृतः ॥ ५९ ॥
+
+**Translation 18.59.** Death is always seeking you, whether standing or lying down. How can you find ease, like a fish drawn out of its net?
+
+*Textual reading (transcript → adopted):* `तं` → `न्तं`.
+
+**18.60 — Devanagari mūla**
+
+राग-दर्शित-पन्थानं प्रचण्ड-व्याधि-सैनिकम् ॥  
+मृत्यु-शत्रुम् अभिप्रेप्सुम् आयान्तं किं न पश्यसि ॥ ६० ॥
+
+**Translation 18.60.** Do you not see death, the approaching enemy, coming along the path shown by attachment and accompanied by an army of fierce diseases?
+
+**18.61 — Devanagari mūla**
+
+यतस् त्वाम् अपि यास्यन्तं न कश्चिद् अनुयास्यति ॥  
+एकाकिना ते गन्तव्यं समादाय शुभाशुभम् ॥ ६१ ॥
+
+**Translation 18.61.** When you too depart, no one will follow you; you must travel alone, carrying your own good and bad deeds.
+
+*Textual reading (transcript → adopted):* `तं` → `न्तं`.
+
+**18.62 — Devanagari mūla**
+
+शुभाशुभं समादाय पुमान् अन्यत्र गच्छति ॥  
+अन्यत्र वास्य गच्छन्ति सुहृत्-स्वजन-बान्धवाः ॥ ६२ ॥
+
+**Translation 18.62.** Taking his merit and demerit, a man goes elsewhere; his friends, relatives and kinsmen go in another direction.
+
+**18.63 — Devanagari mūla**
+
+नैनं सुहृत् समुपयाति न बन्धु-वर्गाः रायः प्रयत्न-रचिताः न च पुत्र-दाराः ॥  
+तस्मिन् क्षणे प्रिय-शतानि च वर्जयित्वा प्राणाः स्वकर्म-फल-पुण्य-भुजः प्रयान्ति ॥ ६३ ॥
+
+**Translation 18.63.** Neither friend nor relations, neither hard-earned riches nor children and wife accompany him. At that moment, leaving hundreds of dear objects, his life-breath departs to experience the fruits of his own deeds.
+
+*Textual reading (transcript → adopted):* `रचिता` → `रचिताः`; `यति` → `यान्ति`.
+
+**18.64 — Devanagari mūla**
+
+मातृ-पितृ-सहस्राणि पुत्र-दार-शतानि च ॥  
+अनेकशो व्यतीतानि कस्य त्वं तानि कस्य च ॥ ६४ ॥
+
+**Translation 18.64.** Thousands of mothers and fathers and hundreds of children and wives have passed through your lives repeatedly. Whose are they, and whose are you?
+
+**18.65 — Devanagari mūla**
+
+न तेषां भवता कार्यं न कार्यं तव तैरपि ॥  
+स्वकृतैस् तानि जातानि त्वम् अप्य् एको गमिष्यसि ॥ ६५ ॥
+
+**Translation 18.65.** You have no permanent business with them, nor they with you. They arise through their own past deeds, and you also must depart alone.
+
+*Textual reading (transcript → adopted):* `े` → `ं`.
+
+**18.66 — Devanagari mūla**
+
+वर्षास्व् एतत् करिष्यामि ग्रीष्म-हेमन्तयोर् इदम् ॥  
+इत्य् एवं चिन्तयन् मूढो नान्तरायं प्रपश्यति ॥ ६६ ॥
+
+**Translation 18.66.** “I shall do this during the rains and that in summer or winter.” Thinking thus, the fool sees no possible interruption.
+
+*Textual reading (transcript → adopted):* `प- इयति` → `पश्यति`.
+
+**18.67 — Devanagari mūla**
+
+पश्यन्न् अपि प्रस्खलसि शृण्वन्न् अपि न बुध्यसे ॥  
+सर्वैस् त्वम् इन्द्रियैर् एभिर् बुद्धिमान् अपि बध्यसे ॥ ६७ ॥
+
+**Translation 18.67.** Even seeing, you stumble; even hearing, you fail to understand. Though intelligent, you are bound through all these senses.
+
+**18.68 — Devanagari mūla**
+
+महा-जाल-समाकृष्टान् स्थले मत्स्यान् इवोद्धृतान् ॥  
+मोह-जाल-समाकृष्टान् पश्य जन्तून् अतिदुःखितान् ॥ ६८ ॥
+
+**Translation 18.68.** See living beings, dragged by the net of delusion and suffering greatly, like fish pulled from a great net and cast upon dry ground.
+
+*Textual reading (transcript → adopted):* `असुदुःखितान्न` → `अतिदुःखितान्`.
+
+**18.69 — Devanagari mūla**
+
+निबन्धनी रज्जुर् एव ग्रामे च वसतो रतिः ॥  
+भित्त्वैतां सुकृती याति छिनत्त्य् एनां न दुष्कृती ॥ ६९ ॥
+
+**Translation 18.69.** Delight in village life is itself the rope that ties one down. A man of merit breaks it and departs; a man of evil deeds does not sever it.
+
+**18.70 — Devanagari mūla**
+
+अहिंसा-सत्य-सन्तोष-क्षमार्जव-तपोमयीम् ॥  
+नावम् आरुह्य यत्नेन संसारार्णवम् उत्तर ॥ ७० ॥
+
+**Translation 18.70.** Board the boat made of nonviolence, truth, contentment, forgiveness, uprightness and austerity, and strive to cross the ocean of saṃsāra.
+
+*Textual reading (transcript → adopted):* `सज्य` → `सत्य`.
+
+**18.71 — Devanagari mūla**
+
+प्रयास्यता किम् आस्यते समुत्थिते महाभये ॥  
+अतिप्रमाथि दारुणं तपो महत् समाचर ॥ ७१ ॥
+
+**Translation 18.71.** Why sit idle when a great danger has arisen? Practice powerful, severe austerity that overcomes obstacles.
+
+**18.72 — Devanagari mūla**
+
+न पुत्र-बान्धवा दारा न समस्तः प्रियो जनः ॥  
+नानुव्रजति सङ्कष्टे व्रजन्तं चैकयायिनम् ॥ ७२ ॥
+
+**Translation 18.72.** Neither children, relatives, spouses nor all the people dear to one follow a solitary traveler at that terrible passage.
+
+*Textual reading (transcript → adopted):* `द्वारा` → `दारा`.
+
+**18.73 — Devanagari mūla**
+
+व्रजेत् स्वकर्म केवलं स्वयं कृतं शुभाशुभम् ॥  
+तदेव पुत्र सार्थिकं भवेत् परत्र गच्छतः ॥ ७३ ॥
+
+**Translation 18.73.** Only the deeds he himself performed, good or bad, accompany him, son; they alone are a true companion upon the journey beyond.
+
+*Textual reading (transcript → adopted):* `ब्रजेत्` → `व्रजेत्`.
+
+**18.74 — Devanagari mūla**
+
+न तत्र संविभज्यन्ते स्वकर्मभिः परस्परम् ॥  
+यथा कृतं शुभाशुभं स्वयं तथोपभुज्यते ॥ ७४ ॥
+
+**Translation 18.74.** There, the fruits of one's actions are not divided among people: one experiences for oneself the good or evil one has done.
+
+*Textual reading (transcript → adopted):* `ते` → `न्ते`.
+
+**18.75 — Devanagari mūla**
+
+यथा पथि प्रगच्छतः न याति को ऽपि पृष्ठतः ॥  
+तथा गतिं गमिष्यतः किम् आत्मजैः परेण वा ॥ ७५ ॥
+
+**Translation 18.75.** Just as no one necessarily walks behind a traveler on the road, what can sons or other people do for one who must go on his final journey?
+
+*Textual reading (transcript → adopted):* `ते` → `तः`.
+
+**18.76 — Devanagari mūla**
+
+न यावद् एव पच्यते महाजनः स्वपातकैः ॥  
+न तावद् एव मुच्यते पुरा कृतैः कश्चिन् नरः ॥ ७६ ॥
+
+**Translation 18.76.** So long as the multitude is not consumed by its sins, no man is freed from the consequences of what he has done before. [The reading is difficult.]
+
+*Textual reading (transcript → adopted):* `सुच्यते` → `मुच्यते`; `कचिन्नरः` → `कश्चिन् नरः`.
+
+**18.77 — Devanagari mūla**
+
+त्वरा-गतिं निरीक्षते ध्रुवो ऽसि पञ्चविंशकः ॥  
+कुरुष्व धर्म-सञ्चयं वयो हि ते विवर्द्धते ॥ ७७ ॥
+
+**Translation 18.77.** Time hastens on and you are fixed [in the twenty-fifth year, according to the damaged text]. Accumulate dharma, for your age is advancing.
+
+**18.78 — Devanagari mūla**
+
+इदं जरा-कलेवरं विजर्जरीकरोति ते ॥  
+बलाङ्गरूपनाशिनी विन्दस्व सौकृतं निधिम् ॥ ७८ ॥
+
+**Translation 18.78.** Old age makes your body worn and feeble, destroying strength, limbs and beauty. Acquire the treasure of good deeds.
+
+*Textual reading (transcript → adopted):* `ंग` → `ङ्ग`; `विधस्त्व` → `विन्दस्व`.
+
+**18.79 — Devanagari mūla**
+
+धनस्य यस्य राजतो भयं न चास्ति चौरतः ॥  
+मृतं च यं न मुञ्चति समर्जयस्व तद् धनम् ॥ ७९ ॥
+
+**Translation 18.79.** Amass that wealth which is not threatened by kings or thieves and which will not leave you even when you die.
+
+*Textual reading (transcript → adopted):* `घनस्य` → `धनस्य`.
+
+**18.80 — Devanagari mūla**
+
+सहस्रशो ब्रवीमि ते हितं भवेच् च यद् वचः ॥  
+अशाश्वतं हि जीवितं कुरुष्व धर्मम् आदृतः ॥ ८० ॥
+
+**Translation 18.80.** A thousand times I tell you words that will benefit you: life is impermanent, so practice dharma with reverence.
+
+**18.81 — Devanagari mūla**
+
+यास्यन्न् एवायतो मृत्योर् यो धर्मं नाचरेन् नरः ॥  
+अजागलस्तनस्येव तस्य जन्म निरर्थकम् ॥ ८१ ॥
+
+**Translation 18.81.** The life of a man who approaches death yet practices no dharma is as useless as the teat beneath a goat's neck.
+
+*Textual reading (transcript → adopted):* `यों` → `र् यो`.
+
+**18.82 — Devanagari mūla**
+
+निभृतेनापि ते नित्यं कर्तव्यो धर्म-सञ्चयः ॥  
+मेघिबद्धः परिभ्राम्यन् घास-ग्रासं करोति गौः ॥ ८२ ॥
+
+**Translation 18.82.** Quietly and constantly build up your store of dharma. A cow tethered to a peg circles about and takes mouthfuls of grass. [The illustrative connection is uncertain.]
+
+*Textual reading (transcript → adopted):* `परिभ्राभ्यन्यास` → `परिभ्राम्यन् घास`.
+
+**18.83 — Devanagari mūla**
+
+एकस्मिन्न् अप्य् अतिक्रान्ते दिने धर्म-विवर्जिते ॥  
+दस्युभिर् मुषितस् त्व् एवं मूर्ख आक्रन्दते भृशम् ॥ ८३ ॥
+
+**Translation 18.83.** Even a single day passed without dharma is like being robbed by bandits; then the fool cries loudly over his loss.
+
+*Textual reading (transcript → adopted):* `मुक्त` → `मूर्ख`.
+
+**18.84 — Devanagari mūla**
+
+प्रायशः क्षीण-पापस्य नित्यं धर्म-रतस्य च ॥  
+नरस्योत्पद्यते ज्ञानं ज्ञानान् मोक्षं च गच्छति ॥ ८४ ॥
+
+**Translation 18.84.** Knowledge generally arises in a person whose sins have waned and who is always devoted to dharma; through knowledge he attains liberation.
+
+**18.85 — Devanagari mūla**
+
+कर्मणा मनसा वाचा यो धर्म-निरतः सदा ॥  
+अफलाकाङ्क्षि-चित्तश् च स मोक्षम् अधिगच्छति ॥ ८५ ॥
+
+**Translation 18.85.** One who practices dharma constantly by deed, mind and speech, with no desire for its fruit, obtains liberation.
+
+**18.86 — Devanagari mūla**
+
+श्रीशुक उवाच ॥  
+श्रुता मे विविधा धर्माः प्राणिनां चाप्यनित्यता ॥  
+साम्प्रतं मोक्ष-तत्त्वार्थं भगवन् वक्तुम् अर्हसि ॥ ८६ ॥
+
+**Translation 18.86.** Śuka said: I have heard many kinds of dharma and the impermanence of living beings. Lord, now please explain the true meaning of liberation.
+
+*Textual reading (transcript → adopted):* `वकुमईसि` → `वक्तुम् अर्हसि`.
+
+**18.87 — Devanagari mūla**
+
+श्रीवेदव्यास उवाच ॥  
+नान्यद् आत्म-विद्या-तपसो यश् चेन्द्रिय-विनिग्रहात् ॥  
+नान्यत् स्वधर्माचरणात् मोक्षं विन्देत् स मानवः ॥ ८७ ॥
+
+**Translation 18.87.** Śrī Vyāsa said: A human being finds liberation only through knowledge of the Self, austerity, restraint of the senses and performance of his own dharma; there is no other way. [The negative construction is slightly defective.]
+
+*Textual reading (transcript → adopted):* `न्यात्मविद्यात्तपसो` → `न्यद् आत्म-विद्या-तपसो`.
+
+**18.88 — Devanagari mūla**
+
+जीवितं यस्य धर्मार्थं धर्मो ज्ञानार्थम् एव च ॥  
+ज्ञानं च ध्यान-योगार्थं सर्वपापैः स मुच्यते ॥ ८८ ॥
+
+**Translation 18.88.** For one whose life serves dharma, whose dharma serves knowledge, and whose knowledge serves meditative yoga, all sins are removed.
+
+*Textual reading (transcript → adopted):* `घर्मो` → `धर्मो`.
+
+**18.89 — Devanagari mūla**
+
+सर्व-सङ्ग-परित्यागः सर्व-द्वन्द्व-सहिष्णुता ॥  
+सर्व-द्वन्द्व-समत्वं च मोक्षस्य विधिर् उत्तमः ॥ ८९ ॥
+
+**Translation 18.89.** Complete renunciation of attachment, patience with every pair of opposites and equal-mindedness amid all dualities are the supreme discipline of liberation.
+
+**18.90 — Devanagari mūla**
+
+इन्द्रियाणि मनश् चैव पिण्डीकृत्य मनो हृदि ॥  
+एकाकी नित्यम् आस्थेयः परं ब्रह्माधिगच्छति ॥ ९० ॥
+
+**Translation 18.90.** Gather together the senses and mind, concentrate the mind in the heart, and abide constantly in solitude; thus one reaches the supreme Brahman.
+
+**18.91 — Devanagari mūla**
+
+न पद्मासनतो योगो न नासाग्र-निरीक्षणात् ॥  
+मनसश् चेन्द्रियाणां च संयोगो योग उच्यते ॥ ९१ ॥
+
+**Translation 18.91.** Yoga does not consist merely in sitting in the lotus pose or looking at the tip of the nose. Yoga is said to be the union of mind and senses.
+
+**18.92 — Devanagari mūla**
+
+कर्मणा मनसा वाचा वासुदेवम् अतन्द्रितः ॥  
+भजते सर्वलोकेशं स मोक्षम् अधिगच्छति ॥ ९२ ॥
+
+**Translation 18.92.** One who tirelessly worships Vāsudeva, Lord of all worlds, in action, thought and speech reaches liberation.
+
+*Textual reading (transcript → adopted):* `तद्वितः` → `अतन्द्रितः`.
+
+**18.93 — Devanagari mūla**
+
+एतद् एव परं ज्ञानम् एतद् एव परं तपः ॥  
+एतद् एव परो योग एतत् स्वर्गस्य साधनम् ॥ ९३ ॥
+
+**Translation 18.93.** This is indeed the supreme knowledge, the highest austerity, the highest yoga and the means of attaining heaven.
+
+*Textual reading (transcript → adopted):* `साघनम्` → `साधनम्`.
+
+**18.94 — Devanagari mūla**
+
+यदास्य युञ्जतो योगं याति भावो ऽप्य् अभावताम् ॥  
+तदा भवति योगस्थः शेषं तत्-प्राप्ति-साधनम् ॥ ९४ ॥
+
+**Translation 18.94.** When even mental becoming passes into non-becoming for one practicing yoga, he is established in yoga; the rest consists of means to reach it. [Interpretation uncertain.]
+
+**18.95 — Devanagari mūla**
+
+अस्मिन्न् एव समाधाने धारय त्वं मनः सदा ॥  
+नान्वेष्टव्या विशेषेण विशेषा विघ्नकारकाः ॥ ९५ ॥
+
+**Translation 18.95.** Keep your mind always fixed in this concentration. Do not seek unusual distinctions in particular, for such distinctions cause obstacles.
+
+**18.96 — Devanagari mūla**
+
+एतद् द्वैपायन-वचो निशम्य च मनोगतम् ॥  
+परित्यज्य स्वपितरं शुको मोक्षम् उपागमत् ॥ ९६ ॥
+
+**Translation 18.96.** Having listened to these words of Dvaipāyana, Śuka abandoned attachments held in his mind, left his father and attained liberation.
+
+**18.97 — Devanagari mūla**
+
+प्रणम्य विष्णोश् चरणाम्बुजाभ्यां तत्रैव पुत्रो मुनि-पुङ्गवस्य ॥  
+सुखं प्रयतेन्द्रिय-चित्त-वृत्तिर् ययौ महात्मा पुरुषार्थ-काङ्क्षी ॥ ९७ ॥
+
+**Translation 18.97.** Bowing at the lotus feet of Viṣṇu, the excellent sage's son, that great soul, his senses and mental movements purified, joyfully went toward the supreme human goal.
+
+*Textual reading (transcript → adopted):* `त्तें- ` → `तेन्द्रिय-`.
+
+**18.98 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तथा त्वं हि महाराज योगयुक्तः सदा भव ॥  
+शुकानुशासनं त्व् एतद् अमृतत्वम् अवाप्स्यसि ॥ ९८ ॥
+
+**Translation 18.98.** Bhīṣma said: Likewise, great king, remain always joined in yoga. Following Śuka's instruction, you will obtain immortality.
+
+**18.99 — Devanagari mūla**
+
+य इदं शृणुयान् नित्यं व्यासेन परिकीर्तितम् ॥  
+विमुक्तः सर्वपापेभ्यो विष्णु-लोकं स गच्छति ॥ ९९ ॥
+
+**Translation 18.99.** Whoever regularly hears this teaching proclaimed by Vyāsa becomes free from every sin and goes to Viṣṇu's world.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये व्यासशुकोपाख्यानं नामाष्टादशो ऽध्यायः ॥ १८ ॥
+
+**Translation of colophon.** Thus ends Chapter 18, concerning Vyāsa and Śuka, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 19 — The merit of donating land**
+**भूदान-महिमोपाख्यानम्**
+
+**19.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+देयम् इदं देयम् इदम् इति संश्रुत्य वेदानाम् ॥  
+बहु-देयाश् च राजानस् ते देयं किं विशिष्यते ॥ १ ॥
+
+**Translation 19.1.** Yudhiṣṭhira said: We hear in the Vedas again and again, “This should be given, that should be given,” and kings make many gifts. Which gift is foremost among them?
+
+*Textual reading (transcript → adopted):* `वेदनाम्` → `वेदानाम्`.
+
+**19.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+सर्वेषम् एव दानानां भूमिदानं परं स्मृतम् ॥  
+सर्व-पाप-हरं तद्वत् स्वर्ग्यम् आहुर् मनीषिणः ॥ २ ॥
+
+**Translation 19.2.** Bhīṣma said: Of all gifts, the gift of land is reckoned supreme. The wise declare that it removes all sins and leads to heaven.
+
+**19.3 — Devanagari mūla**
+
+भूमेः सर्वाणि दानानि सम्भवन्ति न संशयः ॥  
+तस्माद् भूमि-प्रदो राजन् सर्वतः प्रोच्यते बुधैः ॥ ३ ॥
+
+**Translation 19.3.** There is no doubt that every kind of gift arises from the earth. Therefore the learned speak of a donor of land as giving everything.
+
+**19.4 — Devanagari mūla**
+
+सुवर्णं रजतं वस्त्रं धान्यानि विविधानि च ॥  
+सर्वम् एव महीपाल ददाति वसुधां ददत् ॥ ४ ॥
+
+**Translation 19.4.** Gold, silver, garments and many kinds of grain—all these, king, are given when one gives the earth.
+
+**19.5 — Devanagari mūla**
+
+तडागान् उदपानानि नगान् पुष्प-फल-प्रदान् ॥  
+यः स सर्व-रसांश् चैव ददाति वसुधां ददत् ॥ ५ ॥
+
+**Translation 19.5.** One who gives land thereby gives ponds, wells, trees bearing blossoms and fruits, and all the flavors of the earth.
+
+**19.6 — Devanagari mūla**
+
+भूमिं सर्वगुणोपेतां यो दद्यात् सस्यमालिनीम् ॥  
+न तस्य लोकाह क्षीयन्ते यावत् तिष्ठति भूर् इयम् ॥ ६ ॥
+
+**Translation 19.6.** One who gives productive land endowed with every virtue, rich with growing crops, will find his heavenly worlds inexhaustible as long as this earth endures.
+
+*Textual reading (transcript → adopted):* `प` → `पेतां`; `ः` → `ह`.
+
+**19.7 — Devanagari mūla**
+
+अग्निष्टोमादिभिर् यज्ञैर् इष्ट्वा विपुल-दक्षिणैः ॥  
+न तत् फलम् अवाप्नोति भूमिदानाद् यद् आप्यते ॥ ७ ॥
+
+**Translation 19.7.** Even after performing sacrifices beginning with Agniṣṭoma and giving abundant sacrificial fees, one does not obtain the reward received from donating land.
+
+**19.8 — Devanagari mūla**
+
+तपस्विनो ऽथ यज्वानः सत्यवन्तो बहुश्रुताः ॥  
+गुरु-देव-रताश् चैव नातिक्रामन्ति भूमिदम् ॥ ८ ॥
+
+**Translation 19.8.** Ascetics, sacrificers, truthful and widely learned men and those devoted to teachers and gods do not surpass a giver of land.
+
+**19.9 — Devanagari mūla**
+
+भर्तुर् निःश्रेयसे युक्ता महात्मानो रहो गताः ॥  
+स्वर्ग-लोक-गताः सन्तो नातिक्रामन्ति भूमिदम् ॥ ९ ॥
+
+**Translation 19.9.** Even the great souls devoted to their husbands' highest welfare, dwelling in seclusion and established in heavenly worlds, do not surpass a giver of land. [The identities implied by the Sanskrit are unclear.]
+
+*Textual reading (transcript → adopted):* `ति` → `न्ति`.
+
+**19.10 — Devanagari mūla**
+
+अत्र गाथां पुरा गीतां कीर्तयन्ति पुराविदः ॥  
+यां श्रुत्वा जामदग्न्येन प्रदत्ता कश्यपाय भूः ॥ १० ॥
+
+**Translation 19.10.** Those versed in ancient lore recite a song sung long ago, upon hearing which the son of Jamadagni gave the earth to Kaśyapa.
+
+*Textual reading (transcript → adopted):* `ति` → `न्ति`.
+
+**19.11 — Devanagari mūla**
+
+माम् अदत्त्वा न सम्पत्स्ये मां दत्त्वा माम् अवाप्स्यसि ॥  
+अस्मिन् लोके परे चैव ततो ददत मां जनाः ॥ ११ ॥
+
+**Translation 19.11.** “Without giving me you will not prosper; by giving me you will gain me. I benefit one in this world and in the next; therefore give me away, O people.” [The earth speaks.]
+
+**19.12 — Devanagari mūla**
+
+सो ऽत्र धीरः स पुरुषः स विद्वान् स च पुण्यकृत् ॥  
+स दान्तो स च विक्रान्तो यो ददाति वसुन्धराम् ॥ १२ ॥
+
+**Translation 19.12.** He who gives the earth is steadfast, truly human, learned, meritorious, restrained and courageous.
+
+**19.13 — Devanagari mūla**
+
+मृत्योर् वै किङ्करा दह्यास् तपो-वह्नेः सुदारुणाः ॥  
+घोराश् च दारुणाः पापा नोपसर्पन्ति भूमिदम् ॥ १३ ॥
+
+**Translation 19.13.** The terrible, harsh, sinful servants of Death, like dreadful fires of austerity, do not approach one who gives land. [The description is difficult.]
+
+**19.14 — Devanagari mūla**
+
+ब्राह्मणाय महीं दत्त्वा सर्व-काम-फलान्विताम् ॥  
+स सर्वान् लभते कामान् यावद् आस्ते च मेदिनी ॥ १४ ॥
+
+**Translation 19.14.** Having given a Brahmin land rich in every desired fruit, a person obtains all his desires for as long as the earth exists.
+
+*Textual reading (transcript → adopted):* `सर्वोभते` → `सर्वान् लभते`.
+
+**19.15 — Devanagari mūla**
+
+श्रोत्रियाय दरिद्राय बहुभृत्याय सीदते ॥  
+दत्त्वा भूमिं गुणोपेतां सर्वान् कामान् अवाप्नुयात् ॥ १५ ॥
+
+**Translation 19.15.** Whoever gives productive land to a learned but poor Brahmin struggling to maintain many dependents obtains every desired thing.
+
+**19.16 — Devanagari mūla**
+
+क्षुत्क्षामाय च दान्ताय वैष्णवाय युधिष्ठिर ॥  
+प्रदत्ता येन सा भूमिः सो ऽक्षयं फलम् अश्नुते ॥ १६ ॥
+
+**Translation 19.16.** He who gives land to a hungry, emaciated, self-controlled devotee of Viṣṇu, Yudhiṣṭhira, enjoys an imperishable reward.
+
+*Textual reading (transcript → adopted):* `सो` → `सा`; `अश्रुते` → `अश्नुते`.
+
+**19.17 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+बृहस्पतेश् च संवादम् इन्द्रस्य च युधिष्ठिर ॥ १७ ॥
+
+**Translation 19.17.** Here too they recount an ancient history, the dialogue between Indra and Bṛhaspati, Yudhiṣṭhira.
+
+**19.18 — Devanagari mūla**
+
+इन्द्र उवाच ॥  
+भगवन् केन दानेन स्वर्गतः फलम् अश्नुते ॥  
+यद् अक्षयं फलं प्राहुस् तन् मे त्वं वक्तुम् अर्हसि ॥ १८ ॥
+
+**Translation 19.18.** Indra said: Lord, through which gift does one attain and enjoy heaven? Please tell me the gift whose fruit is called imperishable.
+
+*Textual reading (transcript → adopted):* `महसि` → `अर्हसि`.
+
+**19.19 — Devanagari mūla**
+
+बृहस्पतिर् उवाच ॥  
+भूमिदानात् परं दानं नापरं विद्यते क्वचित् ॥  
+एवम् आह पुरा पृष्टो भगवान् मां पितामहः ॥ १९ ॥
+
+**Translation 19.19.** Bṛhaspati said: Nowhere is there a donation superior to land. Such was the reply Lord Brahmā gave when I questioned him long ago.
+
+**19.20 — Devanagari mūla**
+
+त्वं च पूर्वान् हि पुरुषान् अथो षट् तथा परान् ॥  
+एकादश परित्रायी समस्तां वसुधां ददत् ॥ २० ॥
+
+**Translation 19.20.** One who gives the entire earth rescues ten ancestors before him and six descendants after him—eleven [in all, according to the defective number] are saved. [The numerical wording is internally inconsistent.]
+
+*Textual reading (transcript → adopted):* `नृनथो` → `अथो`; `पट्` → `षट्`; `समस्यां` → `समस्तां`.
+
+**19.21 — Devanagari mūla**
+
+इक्षुभिः सहितां भूमिं यव-गोधूम-शाद्वलाम् ॥  
+यो ददाति द्विजश्रेष्ठ न स प्रच्यवते दिवः ॥ २१ ॥
+
+**Translation 19.21.** He who gives land planted with sugarcane, barley, wheat and grass never falls away from heaven, best of the twice-born.
+
+*Textual reading (transcript → adopted):* `श्रेष्ठे` → `श्रेष्ठ`.
+
+**19.22 — Devanagari mūla**
+
+शय्या सिंहासनं छत्रं वराश्वा वरवारणाः ॥  
+भूमिदानस्य पुण्यानां फलं स्वर्गे पुरन्दर ॥ २२ ॥
+
+**Translation 19.22.** Beds, thrones, parasols, noble horses and excellent elephants are among the heavenly rewards of donating land, O Purandara.
+
+**19.23 — Devanagari mūla**
+
+यथा चन्द्रमसो वृद्धिरहन्यहनि जायते ॥  
+तथा कृतं भूमिदानं शश्वद् एव विवर्द्धते ॥ २३ ॥
+
+**Translation 19.23.** Just as the moon increases day after day, so the merit of a gift of land grows forever.
+
+**19.24 — Devanagari mūla**
+
+यत्किञ्चित् पुरुषः पापं कुरुते वृत्तिकर्शितः ॥  
+तत्सर्वं भूमिदानेन स्वल्पेनाप्य् अस्य नश्यति ॥ २४ ॥
+
+**Translation 19.24.** Whatever sins a person commits through the hardships of earning a livelihood are all destroyed even by a small gift of land.
+
+**19.25 — Devanagari mūla**
+
+मुच्यते ब्रह्महा गोघ्नः पितृहा गुरुतल्पगः ॥  
+भूमिं सर्वगुणोपेतां दत्त्वा नात्र विचारणा ॥ २५ ॥
+
+**Translation 19.25.** Even a killer of a Brahmin or a cow, a killer of his father, or one who has violated his teacher's bed is declared freed by giving land endowed with every excellence; there is no doubt about this [according to the text].
+
+*Textual reading (transcript → adopted):* `पितृनो` → `पितृहा`.
+
+**19.26 — Devanagari mūla**
+
+सीदते बहुभृत्याय श्रोत्रियायाहिताग्नये ॥  
+भूमिं वृत्तिकरीं दत्त्वा सुखी भवति मानवः ॥ २६ ॥
+
+**Translation 19.26.** One who gives livelihood-sustaining land to a distressed, learned maintainer of sacred fires with many dependents becomes happy.
+
+**19.27 — Devanagari mūla**
+
+कृत्वा च सुमहद् पापं भूमिं दत्त्वा द्विजातये ॥  
+समुत्सृजति तत्सर्वं जीर्णां त्वचम् इवोरगः ॥ २७ ॥
+
+**Translation 19.27.** After committing even a very great sin, one who gives land to a twice-born man casts off his sins as a serpent sheds its old skin.
+
+*Textual reading (transcript → adopted):* `जीर्णी` → `जीर्णां`.
+
+**19.28 — Devanagari mūla**
+
+यस्य विष्णोः परं ज्ञानं यस्य विष्णौ परं मनः ॥  
+यस्य विष्णु-परं ध्यानं वासुदेवो हृदि स्थितः ॥ २८ ॥
+
+**Translation 19.28.** To him whose knowledge has Viṣṇu for its supreme object, whose mind is wholly fixed on Viṣṇu, whose meditation is directed to Viṣṇu and whose heart contains Vāsudeva—
+
+**19.29 — Devanagari mūla**
+
+तस्मै देया महाबाहो भूमिः सर्वफलान्विता ॥  
+तस्मान् न भूमिदानस्य पात्रम् अस्तीति मे मतिः ॥ २९ ॥
+
+**Translation 19.29.** —to that man, mighty-armed one, should land yielding every fruit be given. I believe there is no recipient of a gift of land superior to him. [The transmitted negative in the last phrase is obscure.]
+
+*Textual reading (transcript → adopted):* `नं` → `न`.
+
+**19.30 — Devanagari mūla**
+
+कल्पान्तरम् इदं प्राहुर् धर्मज्ञाः परमर्षयः ॥  
+स यजेद् अश्वमेधेन यश् च दद्याद् वसुन्धराम् ॥ ३० ॥
+
+**Translation 19.30.** The great seers conversant with dharma declare an equivalence between one who performs the horse sacrifice and one who gives away the earth.
+
+**19.31 — Devanagari mūla**
+
+विमानं कामगं दिव्यं दिव्य-स्त्री-शत-सेवितम् ॥  
+उपतिष्ठति देवेन्द्र स्वर्ग-लोके धराप्रदम् ॥ ३१ ॥
+
+**Translation 19.31.** In heaven, O king of the gods, there awaits the donor of land a divine, wish-traveling aerial car attended by hundreds of celestial women.
+
+**19.32 — Devanagari mūla**
+
+वैष्णवान् व्रत-सम्पन्नान् आहिताग्नीन् दृढ-व्रतान् ॥  
+दीक्षितान् प्रतिगृह्य एतैर् न याति यमशासनम् ॥ ३२ ॥
+
+**Translation 19.32.** Through giving to [or associating with] devotees of Viṣṇu possessed of vows, established sacred fires and firm observances, and consecrated for worship, one avoids Yama's commands. [The grammar of the recipients is imperfect.]
+
+*Textual reading (transcript → adopted):* `त्रत` → `व्रत`; `अथैर्न` → `एतैर् न`.
+
+**19.33 — Devanagari mūla**
+
+ये ऽपि संकीर्यमाणा हि कुजनाः पापचेतसः ॥  
+ते ऽपि दत्त्वा महीं सद्यो मुच्यन्ते सर्व-किल्बिषैः ॥ ३३ ॥
+
+**Translation 19.33.** Even disreputable persons of sinful mind, derided by others, become freed from all transgressions at once by giving land.
+
+*Textual reading (transcript → adopted):* `ते` → `न्ते`.
+
+**19.34 — Devanagari mūla**
+
+नास्ति भूमि-समं दानं नास्ति भूमि-समों निधिः ॥  
+न भूदान-समो धर्मो न पापम् अनृतात् परम् ॥ ३४ ॥
+
+**Translation 19.34.** No gift equals land, no treasure equals land; no dharma equals the gift of land, and no sin exceeds falsehood.
+
+**19.35 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् एवं भूमि-दानास्य फलं श्रुत्वा तु वासवः ॥  
+वसुधां वसुसम्पन्नां कृत्स्नाम् अङ्गिरसे ददौ ॥ ३५ ॥
+
+**Translation 19.35.** Bhīṣma said: Hearing thus the reward of donating land, Vāsava gave the entire earth, rich in treasures, to Aṅgiras.
+
+**19.36 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र स्ववीर्येणार्जितां महीम् ॥  
+स्वाध्याय-व्रतयुक्तेभ्यो द्विजेभ्यो देहि नित्यशः ॥ ३६ ॥
+
+**Translation 19.36.** Therefore, king, continually give the land won by your own valor to twice-born men devoted to scriptural study and observances.
+
+**19.37 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+श्रुता मे कुरु-शार्दूल भूमिदानस्य ये गुणाः ॥  
+अपहारेषु ये दोषाः स्युस् तान् त्वं वक्तुम् अर्हसि ॥ ३७ ॥
+
+**Translation 19.37.** Yudhiṣṭhira said: I have heard, tiger of the Kurus, the benefits of giving land. Now tell me the faults attached to taking it away.
+
+**19.38 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+षष्टिं वर्ष-सहस्राणि स्वर्गे वसति भूमिदः ॥  
+आहर्ता चानुमन्ता च तान्येव नरके वसेत् ॥ ३८ ॥
+
+**Translation 19.38.** A donor of land dwells in heaven for sixty thousand years; one who seizes it or approves its seizure dwells in hell for as many years.
+
+**19.39 — Devanagari mūla**
+
+विन्ध्याटवीष्व् अतोयासु शुष्क-कोटर-वासिनः ॥  
+कृष्णसर्पाः प्रजायन्ते ब्रह्मदायापहारिणः ॥ ३९ ॥
+
+**Translation 19.39.** Those who seize gifts made to Brahmins are born as black snakes in dry hollows of the waterless Vindhya forests.
+
+**19.40 — Devanagari mūla**
+
+न छिन्द्यात् स्पर्शितां भूमिं परेण वसुधाधिप ॥  
+श्रोत्रिये च दरिद्रे च बहुभृत्ये च भारत ॥ ४० ॥
+
+**Translation 19.40.** Ruler of the earth, do not take away land assigned by another to a poor, learned Brahmin with many dependents.
+
+**19.41 — Devanagari mūla**
+
+द्विजे सम्पादितां भूमिं हर्तुर् जन्म न मानुषम् ॥  
+जात्यन्ध-क्लीब-पङ्गुत्वं भवेत् कीट-पतङ्गता ॥ ४१ ॥
+
+**Translation 19.41.** The person who seizes land established for a twice-born man will not gain human birth: congenital blindness, impotence, lameness, or birth as insects and moths may result.
+
+*Textual reading (transcript → adopted):* `ंधक्कीव` → `न्ध-क्लीब-`.
+
+**19.42 — Devanagari mūla**
+
+श्रुताचरण-वृद्धानां दीनानाम् अवसीदताम् ॥  
+निराशानां हृते क्षेत्रे पतते सकलं कुलम् ॥ ४२ ॥
+
+**Translation 19.42.** When the field of venerable, learned, destitute and despairing persons is seized, the entire family [of the wrongdoer] falls.
+
+**19.43 — Devanagari mūla**
+
+महताम् अपि पापानां दृष्टा शास्त्रेषु निष्कृतिः ॥  
+ब्रह्मदायापहर्तॄणां न दृष्टा निष्कृतिः क्वचित् ॥ ४३ ॥
+
+**Translation 19.43.** Scripture describes expiations even for very grave sins, but nowhere has an expiation been seen for those who confiscate a Brahmin's endowment.
+
+**19.44 — Devanagari mūla**
+
+स्वदत्तां परदत्तां वा यो हरेच् च वसुन्धराम् ॥  
+षष्टिं वर्ष-सहस्राणि विष्ठायां जायते कृमिः ॥ ४४ ॥
+
+**Translation 19.44.** One who takes back land donated by himself or bestowed by another is born as a worm in excrement for sixty thousand years.
+
+**19.45 — Devanagari mūla**
+
+स तिर्यक्त्वम् अवाप्नोति जायमानः पुनः पुनः ॥  
+स-शैल-नगर-ग्रामा स-सरिद्-वन-कानना ॥ ४५ ॥
+
+**Translation 19.45.** Again and again he is born among lower animals. This earth, with its mountains, towns, villages, rivers, forests and groves—
+
+**19.46 — Devanagari mūla**
+
+तान् इदानीं न पश्यामि यैर् भुक्तेयम् वसुन्धरा ॥  
+आसीद् इयम् पुरा राजन् दिलीप-नहुषस्य च ॥ ४६ ॥
+
+**Translation 19.46.** —I do not now see those who once enjoyed possession of it. Once, king, it belonged to Dilīpa and Nahuṣa;
+
+*Textual reading (transcript → adopted):* `इदानों` → `इदानीं`.
+
+**19.47 — Devanagari mūla**
+
+ययातेर् अम्बरीषस्य मान्धातुर् भरतस्य च ॥ ४७ ॥
+
+**Translation 19.47.** to Yayāti, Ambarīṣa, Māndhātṛ and Bharata;
+
+*Textual reading (transcript → adopted):* `ः` → `र् अम्`.
+
+**19.48 — Devanagari mūla**
+
+अन्येषां च सहस्राणां यान् न सङ्ख्यातुम् उत्सहे ॥  
+तेभ्यस् त्वयापि सम्प्राप्ता त्वत्तश् चान्यं समेष्यति ॥ ४८ ॥
+
+**Translation 19.48.** and to thousands of others whom I cannot count. From them it has come into your possession, and from you it will pass to another.
+
+**19.49 — Devanagari mūla**
+
+तथाप्येतां महाराज राजानो मदमोहिताः ॥  
+न प्रयच्छन्ति विप्रेभ्यो दत्ताम् अपहरन्ति च ॥ ४९ ॥
+
+**Translation 19.49.** Even so, great king, kings deluded by pride neither give land to Brahmins nor refrain from seizing land already donated.
+
+*Textual reading (transcript → adopted):* ` मपहरांति` → `म् अपहरन्ति`.
+
+**19.50 — Devanagari mūla**
+
+पूर्वैर दत्तां द्विजातिभ्यो भूमिम् अन्ये हरन्ति च ॥  
+पूर्वदत्तां द्विजातिभ्यो रक्ष तस्माद् युधिष्ठिर ॥ ५० ॥
+
+**Translation 19.50.** Others take land that earlier kings gave to twice-born men. Therefore, Yudhiṣṭhira, protect land previously given to them. [The source repeats the number 51 here; 50 has been restored to preserve sequence.]
+
+*Textual reading (transcript → adopted):* `५१ (transmitted verse number)` → `५० (sequence-restored verse number)`.
+
+**19.51 — Devanagari mūla**
+
+महीं भूमिपतिश्रेष्ठ दानाच् छ्रेयो ऽनुपालनम् ॥  
+बहुभिर् वसुधा भुक्ता राजभिः सगरादिभिः ॥ ५१ ॥
+
+**Translation 19.51.** Greatest of rulers, protecting land already given is better even than giving it. Many kings, including Sagara, have enjoyed the earth.
+
+*Textual reading (transcript → adopted):* `मह्या भूमिप्रतिश्रेष्ठ` → `भूमिपतिश्रेष्ठ`; `सुक्ता` → `भुक्ता`.
+
+**19.52 — Devanagari mūla**
+
+यस्य यस्य यदा भूमिस् तस्य तस्य तदा फलम् ॥  
+तस्मात् त्वया न हर्त्तव्या भूर् द्विजानां कदाचन ॥ ५२ ॥
+
+**Translation 19.52.** At each time the earth yields its fruit to the one who holds it; therefore you must never seize the land of Brahmins.
+
+**19.53 — Devanagari mūla**
+
+यदीच्छसि महाराज शाश्वतीं गतिम् आत्मनः ॥  
+सीमाविवादे सम्प्राप्ते सीम्नः सूक्ष्मात् सुदर्शनात् ॥ ५३ ॥
+
+**Translation 19.53.** If you wish an everlasting destiny for yourself, great king, then when a dispute arises even over a fine and subtle boundary—
+
+*Textual reading (transcript → adopted):* `सीनः` → `सीम्नः`.
+
+**19.54 — Devanagari mūla**
+
+दातव्या सा न हर्तव्या हरणे किल्विषी भवेत् ॥ ५४ ॥
+
+**Translation 19.54.** —that land should be given, not taken. The person who seizes it incurs guilt.
+
+**19.55 — Devanagari mūla**
+
+दानात् स्वर्गः कुरुश्रेष्ठ हरणान् नरको ध्रुवम् ॥  
+तस्मात् सीमा न हर्तव्या न पापम् अधिकं ततः ॥ ५५ ॥
+
+**Translation 19.55.** The gift brings heaven, best of Kurus; seizure surely leads to hell. Therefore do not appropriate even a boundary; there is no greater wrong.
+
+**19.56 — Devanagari mūla**
+
+यः पठेच् छ्राद्ध-काले तु भूमिदानस्य संस्तवम् ॥  
+अक्षय्यम् अन्न-दानं तु पितॄंस् तस्योपतिष्ठति ॥ ५६ ॥
+
+**Translation 19.56.** Whoever reads this praise of the gift of land at the time of a śrāddha has an unfailing gift of food reach his ancestors.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये भूदान-महिमोपाख्यानं नामैकोनविंशो ऽध्यायः ॥ १९ ॥
+
+**Translation of colophon.** Thus ends Chapter 19, concerning The merit of donating land, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 20 — The greatness of donating cows**
+**गोदान-माहात्म्योपाख्यानम्**
+
+**20.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+गवां दानं महापुण्यम् एवम् आहुर् मनीषिणः ॥  
+विस्तरेण महाप्राज्ञ तन् मह्यं वक्तुम् अर्हसि ॥ १ ॥
+
+**Translation 20.1.** Yudhiṣṭhira said: The wise declare that donating cows is highly meritorious. Explain it to me at length, most learned one.
+
+**20.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+न गोदानात् परं दानं किञ्चिद् अस्तीति मे मतिः ॥  
+सा गौर् न्यायार्जिता दत्ता कृत्स्नं तारयते कुलम् ॥ २ ॥
+
+**Translation 20.2.** Bhīṣma said: I hold that no gift is higher than the gift of cows. A cow rightly acquired and given away saves the donor's entire family.
+
+**20.3 — Devanagari mūla**
+
+अमृतं वै गवां क्षीरम् इत्य् उवाच प्रजापतिः ॥  
+तस्माद् ददाति यो धेनुं मम लोकं स गच्छति ॥ ३ ॥
+
+**Translation 20.3.** Prajāpati said, “The milk of cows is indeed nectar.” Therefore whoever gives a milch cow attains my world.
+
+**20.4 — Devanagari mūla**
+
+समानवत्सां कपिलां दत्त्वा धेनुं गुणान्विताम् ॥  
+सवत्सां हेमशृङ्गीं नरः स्वर्गे महीयते ॥ ४ ॥
+
+**Translation 20.4.** A man is honored in heaven for giving a fine tawny cow, with her calf, adorned with golden horns and possessing excellent qualities. [The first adjective is uncertain.]
+
+*Textual reading (transcript → adopted):* `ंगायां` → `ङ्गीं`.
+
+**20.5 — Devanagari mūla**
+
+यावद् अर्ध-प्रसूता गौस् तावत् सा पृथिवी-समा ॥  
+पृथिवी तेन दत्ता स्यात् तादृशीं गां ददाति यः ॥ ५ ॥
+
+**Translation 20.5.** For as long as a cow is in the process of giving birth, she is equal in merit to the earth; one who gives such a cow has given the earth itself.
+
+*Textual reading (transcript → adopted):* `अर्घ` → `अर्ध`.
+
+**20.6 — Devanagari mūla**
+
+एकां च दशगुर् दद्याद् दश दद्याच् च गोशती ॥  
+शतं सहस्रगुर् दद्यात् सर्वास् तुल्य-फला हि ताः ॥ ६ ॥
+
+**Translation 20.6.** One possessing ten cows should give one; one with a hundred should give ten; one with a thousand should give a hundred. The gifts bear equivalent proportional merit.
+
+**20.7 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+देयाः किं-लक्षणा गावः काश् चापि परिवर्जिताः ॥  
+कीदृशाय प्रदातव्या न देया कीदृशाय च ॥ ७ ॥
+
+**Translation 20.7.** Yudhiṣṭhira said: What qualities should cows given in charity have, and which should be avoided? To what sort of person should they be given, and to whom not?
+
+**20.8 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तरुणी रूप-सम्पन्ना सुशीला सुपयस्विनी ॥  
+न्यायार्जिता सवत्सा च प्रदेया ब्राह्मणाय गौः ॥ ८ ॥
+
+**Translation 20.8.** Bhīṣma said: One should give a Brahmin a young, beautiful, gentle, abundant-milk cow, lawfully acquired and accompanied by her calf.
+
+**20.9 — Devanagari mūla**
+
+वृद्धा सरोगा हीनाङ्गा वन्ध्या दुष्टा मृतप्रजा ॥  
+दूरस्थान्याय लब्धा वा न देया गौः कदाचन ॥ ९ ॥
+
+**Translation 20.9.** Never give an aged, diseased, maimed, barren, vicious, or calf-losing cow, or one obtained unjustly or from far away [by doubtful means].
+
+**20.10 — Devanagari mūla**
+
+सीदते बहु-भृत्याय श्रोत्रियायाहिताग्नये ॥  
+अतिथि-प्रियाय दान्ताय धेनुर् देया गुणान्विता ॥ १० ॥
+
+**Translation 20.10.** A fine cow should be given to a distressed learned Brahmin who tends sacred fires, maintains many dependents, loves guests and controls himself.
+
+**20.11 — Devanagari mūla**
+
+अकुलीनाय मूर्खाय लुब्धाय पिशुनाय च ॥  
+हव्यकव्य-व्यपेताय न देया गौः कदाचन ॥ ११ ॥
+
+**Translation 20.11.** Never give a cow to a person of bad lineage, a fool, a greedy man, a slanderer, or one who neglects offerings to gods and ancestors.
+
+**20.12 — Devanagari mūla**
+
+प्रासादा यत्र सौवर्णाः शय्या-रत्नोज्ज्वलास् तथा ॥  
+वराश् चाप्सरसो यत्र तत्र गच्छन्ति गो-प्रदाः ॥ १२ ॥
+
+**Translation 20.12.** Those who give cows reach the place where palaces are made of gold, jeweled beds sparkle, and excellent celestial nymphs dwell.
+
+*Textual reading (transcript → adopted):* `वराश्चाप्स- रसो` → `चाप्सरसो`.
+
+**20.13 — Devanagari mūla**
+
+गो-प्रदानान् नरो याति ब्रह्म-लोकं सनातनम् ॥  
+विमानेनार्क-वर्णेन दिव्य-रत्न-विराजता ॥ १३ ॥
+
+**Translation 20.13.** Through giving cows a man goes to the eternal world of Brahmā in a sun-colored aerial chariot gleaming with divine jewels.
+
+**20.14 — Devanagari mūla**
+
+सुरूपयुक्ताः सुश्रोण्यो ऽसिताक्ष्यो वर-योषितः ॥  
+रमयन्ति विमान-स्थं दिव्याभरण-भूषिताः ॥ १४ ॥
+
+**Translation 20.14.** Beautiful, shapely, dark-eyed celestial women, adorned with heavenly ornaments, delight him as he travels in that chariot.
+
+**20.15 — Devanagari mūla**
+
+वेणूनां वल्लकीनां च नूपूराणां च शिञ्जितैः । गीतैश् च हरिणाक्षीणां सुप्तः सन् प्रतिबुध्यते ॥ १५ ॥
+
+**Translation 20.15.** Sleeping there, he awakes to the ringing of flutes, lutes and anklets and to the songs of doe-eyed celestial women.
+
+*Textual reading (transcript → adopted):* `शिजितैः` → `शिञ्जितैः`.
+
+**20.16 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+उद्दालकर्षेर् वाक्यं नासिकेतस्य चोभयोः ॥ १६ ॥
+
+**Translation 20.16.** Here they tell an ancient history: the words of the sage Uddālaka and Nāsiketa.
+
+*Textual reading (transcript → adopted):* `अत्रैवोदाहरंतीममि- तिहासं` → `अत्रैवोदाहरन्तीमम् इतिहासम्`; `उद्दालकऋषेर्वाक्यं` → `उद्दालकर्षेर् वाक्यं`.
+
+**20.17 — Devanagari mūla**
+
+ऋषिर् उद्दालको दीक्षम् अधिगम्य ततः सुतम् ॥  
+त्वं माम् उपचरस्वेति नासिकेतम् अभाषत ॥ १७ ॥
+
+**Translation 20.17.** The sage Uddālaka undertook a consecrated observance and said to his son Nāsiketa, “Attend upon me.”
+
+**20.18 — Devanagari mūla**
+
+समाप्ते नियमे तस्मिन् स मुनिः प्राह तं सुतम् ॥  
+उपस्पर्शन-युक्तस्य स्वाध्याय-निरतस्य च ॥ १८ ॥
+
+**Translation 20.18.** After completing the observance, the sage addressed his son while engaged in ritual cleansing and Vedic study:
+
+**20.19 — Devanagari mūla**
+
+एधा दर्भाः सुमनसः स्थापिता मे जलांतिके ॥  
+विस्मृतास् तान् समादातुं नदी-तीरम् इतो व्रज ॥ १९ ॥
+
+**Translation 20.19.** “I left firewood, darbha grass and flowers beside the water and forgot them. Go from here to the riverbank and fetch them.”
+
+**20.20 — Devanagari mūla**
+
+स गत्वाप्राप्य तत् सर्वं नदीवेग-समाप्लुतम् ॥  
+न दृष्टं तन् मया तत्र पितरं प्रत्यभाषत ॥ २० ॥
+
+**Translation 20.20.** He went and found that the river's current had washed everything away. Returning, he told his father, “I did not find them there.”
+
+**20.21 — Devanagari mūla**
+
+क्षुत्पिपासा-समायुक्तो मुनिर् उद्दालकस् तदा ॥  
+यमं पश्येति तं पुत्रम् अशपत् क्रोध-मूर्च्छितः ॥ २१ ॥
+
+**Translation 20.21.** Overcome with hunger and thirst, the sage Uddālaka grew furious and cursed his son: “May you see Yama!”
+
+*Textual reading (transcript → adopted):* `क्रोधमू- च्छितः` → `क्रोध-मूर्च्छितः`.
+
+**20.22 — Devanagari mūla**
+
+ततः स पित्रा निहतो वाग्-वज्रेण कृताञ्जलिः ॥  
+प्रसीदति ब्रुवन्न् एव गतसत्त्वो ऽपतद् भुवि ॥ २२ ॥
+
+**Translation 20.22.** Struck down by the thunderbolt of his father's words, the boy fell lifeless upon the ground, still folding his hands and begging forgiveness.
+
+**20.23 — Devanagari mūla**
+
+तं दृष्ट्वा पतितं पुत्रं स मुनिः क्रोध-मूर्च्छितः ॥  
+किं मया कृतम् इत्य्-उक्त्वा परिष्वज्य रुरोद तम् ॥ २३ ॥
+
+**Translation 20.23.** Seeing his fallen son, the anger-stricken sage cried, “What have I done?” Embracing him, he wept.
+
+**20.24 — Devanagari mūla**
+
+तच् छ्रुत्वा मुनयः सर्वे तपोवन-निवासिनः । ते च आगत्य दुःखार्ता परिवार्योपतस्थिरे ॥ २४ ॥
+
+**Translation 20.24.** All the forest-dwelling ascetics heard and came, distressed, to stand around them.
+
+**20.25 — Devanagari mūla**
+
+पितुर् अश्रु-प्रपातेन नासिकेतम् उपस्थितम् ॥  
+उदतिष्ठत् प्रभावाद् हि दृष्ट्वा सस्यम् इवाप्लुतम् ॥ २५ ॥
+
+**Translation 20.25.** By the force of the father's falling tears, Nāsiketa arose, as though watered like a field of growing grain. [The source's simile is damaged.]
+
+**20.26 — Devanagari mūla**
+
+तं सुतं सो ऽपि पप्रच्छ क्षीणस्वप्नम् इवोत्थितम् ॥  
+यद् दृष्टं तत्र ते पुत्र तत् सर्वं कथयस्व नः ॥ २६ ॥
+
+**Translation 20.26.** The sage questioned his son, who had risen as if from an exhausted dream: “Tell us everything you saw there, son.”
+
+**20.27 — Devanagari mūla**
+
+नासिकेत उवाच ॥  
+दृष्ट्वा तु मां तत्र गतं स देवो यमं प्रपश्येत्य्-आह पिता भवन्तम् ॥  
+न चैतच् छक्यम् अनृतं विप्र कर्तुं दृष्टश् च अहं प्रतिगच्छेति सौम्य ॥ २७ ॥
+
+**Translation 20.27.** Nāsiketa said: When I arrived, the god [Yama] saw me and said, “Your father has told you to see me. A Brahmin's word cannot be made false. Now that you have seen me, return, gentle one.”
+
+**20.28 — Devanagari mūla**
+
+शोचत्य् असौ यस् तव देह-कर्ता करोमि किं वा मनसः प्रियं ते । प्रियातिथे वरम् इष्टं वृणीष्वेत्य्-उक्तस् त्व् अहम् धर्म-राजं ययाचे ॥ २८ ॥
+
+**Translation 20.28.** “Your bodily father grieves; what may I do to please you? Dear guest, choose the boon you wish.” Thus addressed, I asked Dharmarāja for a boon.
+
+**20.29 — Devanagari mūla**
+
+यदि प्रसन्नो भगवन् ममाद्य स्थानानि मे दर्शय गो-प्रदातुः । ततः समारोप्य स मां विमानम् अत्यद्भुतान् दर्शयामास लोकान् ॥ २९ ॥
+
+**Translation 20.29.** I said: “If you are pleased with me today, Lord, show me the abodes of those who give cows.” Then he took me into a chariot and showed me wonderful realms.
+
+*Textual reading (transcript → adopted):* `अत्यहुतान्` → `अत्यद्भुतान्`.
+
+**20.30 — Devanagari mūla**
+
+अथापश्यम् अहम् तत्र विमानानि सहस्रशः ॥  
+बह्व्-आश्चर्य-प्रकाशानि जाम्बूनदमयानि च ॥ ३० ॥
+
+**Translation 20.30.** There I saw thousands of aerial palaces, bright with many marvels and made of the finest gold.
+
+*Textual reading (transcript → adopted):* `तंत्र` → `तत्र`.
+
+**20.31 — Devanagari mūla**
+
+दिव्यरत्न-विचित्राणि सेवितान्य् अप्सरो-गणैः ॥  
+सर्वकाम-समृद्धानि काम-गानि स्थिराणि च ॥ ३१ ॥
+
+**Translation 20.31.** They were decorated with divine jewels, frequented by celestial nymphs, supplied with every desirable thing, stable yet moving at will.
+
+**20.32 — Devanagari mūla**
+
+मधु-क्षीर-वहा नद्यो दधि-सर्पिर्-वहास् तथा ॥  
+भक्ष-भोज्य-वहाश् चैव शैलाः शत-सहस्रशः ॥ ३२ ॥
+
+**Translation 20.32.** There were rivers flowing with honey and milk, others with curds and clarified butter, and hundreds of thousands of mountains yielding foods of every kind.
+
+*Textual reading (transcript → adopted):* `दधिसर्पिर्वास्तथा` → `दधि-सर्पिर्-वहास् तथा`.
+
+**20.33 — Devanagari mūla**
+
+सर्वं दृष्ट्वा तम् अहम् धर्म-राजम् अवोचम् एतद् विस्मयाविष्टचेताः ॥  
+क्षीरस्यैताः सर्पिषश् चैव नद्यः शश्वत्स्रोतांसि कस्य शिष्टस्य दिष्टाः ॥ ३३ ॥
+
+**Translation 20.33.** Seeing all this, I asked Dharmarāja in amazement: “For which virtuous people are these ever-flowing rivers of milk and clarified butter destined?”
+
+*Textual reading (transcript → adopted):* `मवोचमेतद्विविस्मयाविष्टचेताः` → `अवोचम् एतद् विस्मयाविष्टचेताः`; `शश्वत्स्त्रोताः ति` → `शश्वत्स्रोतांसि`.
+
+**20.34 — Devanagari mūla**
+
+यमो ऽब्रवीद् द्विज भोज्यं च ह्य् एतद् ये दातारः साधवो गो-रसानाम् ॥ ३४ ॥
+
+**Translation 20.34.** Yama replied: “Brahmin, these foods belong to the good men who have generously given the products of cows.”
+
+**20.35 — Devanagari mūla**
+
+लोकाश् चैते शाश्वता वीतशोका गो-दानां यत्र ते वै श्रयन्ते ॥ ३५ ॥
+
+**Translation 20.35.** “These eternal, sorrowless realms are the homes to which donors of cows resort.”
+
+*Textual reading (transcript → adopted):* `के श्रयन्ते` → `वै श्रयन्ते`.
+
+**20.36 — Devanagari mūla**
+
+अलाभे यो गवां दद्यात् तिल-धेनुं यथाविधि ॥  
+सर्वकाम-वहाम् दिव्याम् स नदीं समुपाश्नुते ॥ ३६ ॥
+
+**Translation 20.36.** One unable to give a living cow who properly donates a cow represented by sesame obtains that heavenly river that yields every desired thing.
+
+**20.37 — Devanagari mūla**
+
+तिलालाभे च यो दद्याद् घृत-धेनुम् अथापि वा ॥  
+जल-धेनुं तथा चैव न स प्रच्यवते दिवः ॥ ३७ ॥
+
+**Translation 20.37.** If sesame is unavailable, a person may donate a cow represented by clarified butter, or a water-cow; he does not fall from heaven.
+
+**20.38 — Devanagari mūla**
+
+जितेन्द्रियाय शान्ताय वैष्णवाय यथाविधि ॥  
+धेनुं दत्त्वा घृत-मयीं विष्णु-सालोक्यम् अश्नुते ॥ ३८ ॥
+
+**Translation 20.38.** One who properly gives a ghee-cow to a peaceful, self-controlled devotee of Viṣṇu obtains residence in the same world as Viṣṇu.
+
+**20.39 — Devanagari mūla**
+
+पितरं चैव धर्मात्मा पितामहम् अथापि वा ॥ ३९ ॥
+
+**Translation 20.39.** A righteous man thereby protects his father and grandfather as well—
+
+**20.40 — Devanagari mūla**
+
+घृत-धेन्वा परिपाति सप्त सप्त च सप्त च च ॥ ४० ॥
+
+**Translation 20.40.** —through the gift of a ghee-cow, seven generations in each of three directions. [These two verse-lines make one sentence; the numeric formula is terse.]
+
+*Textual reading (transcript → adopted):* `निः` → `च`.
+
+**20.41 — Devanagari mūla**
+
+एतत् सर्वं दर्शयित्वा प्रहृष्टः पुनः पुनः प्राह वैवस्वतो माम् ॥  
+दानेनातः प्रयतो भूः सदैव विशेषतो गाश् च दद्याद् गुणाढ्याः ॥ ४१ ॥
+
+**Translation 20.41.** After showing me all this, Vaivasvata [Yama] happily repeated: “Be ever diligent in giving, and especially give cows rich in good qualities.”
+
+**20.42 — Devanagari mūla**
+
+दद्याद् धेनुं सद्गुणां कांस्य-दोहां यो हेम-शृङ्गीं वसनोत्तरीयैः ॥  
+यावति रोमाणि भवन्ति तस्यास् तावद्-वर्षाणि स्वर्ग-लोकं भुनक्ति ॥ ४२ ॥
+
+**Translation 20.42.** He who gives an excellent cow with golden horns, a bronze milking vessel and fine clothing enjoys heaven for as many years as there are hairs on her body.
+
+**20.43 — Devanagari mūla**
+
+तथाऽनडुहं श्रोत्रियाय प्रदद्याद् दान्तं धुर्यं बलवन्तं युवानम् ॥  
+कुलाजीव्यं वीर्यवन्तं महान्तं प्राप्नोति लोकान् अमलान् सुदिव्यान् ॥ ४३ ॥
+
+**Translation 20.43.** Similarly, one should give a young, strong, disciplined, sturdy draught bull to a learned Brahmin, suitable for bearing burdens and sustaining a household; one obtains pure and splendid divine worlds.
+
+*Textual reading (transcript → adopted):* `तथानड्राहं` → `तथाऽनडुहं`.
+
+**20.44 — Devanagari mūla**
+
+इत्युक्तो ऽहं धर्म-राजेन तात धर्मात्मानं तं शिरसा प्रणम्य । अनुज्ञातस् तेन चैवम् ततो ऽहं प्रत्यागमं भवतः पाद-मूलम् ॥ ४४ ॥
+
+**Translation 20.44.** “Thus Dharmarāja spoke to me, father. Bowing my head to that righteous lord, I received his permission and returned to your feet.”
+
+*Textual reading (transcript → adopted):* `इत्यु- कोऽहं` → `इत्युक्तो ऽहं`.
+
+**20.45 — Devanagari mūla**
+
+शप्तो ऽप्य् अहं भवतो ऽनुग्रहाद् वै प्राप्तो मया तत्र दृष्टः स देवः ॥  
+दानात् पुष्टिं तत्र दृष्ट्वागमं च निःसन्दिग्धं गाः सदाहं प्रदास्ये ॥ ४५ ॥
+
+**Translation 20.45.** “Though cursed by you, through your grace I went there and saw that god. Having witnessed the prosperity bestowed by giving, I will assuredly give cows always.”
+
+**20.46 — Devanagari mūla**
+
+गावो देव्यश् चाशु देवस्य तुष्ट्यै लोकान् प्राप्तुं वैष्णवान् वैष्णवेभ्यः ॥  
+एतत् पुण्यं ब्रूहि विद्वन् नराणाम् इत्यादेशं त्व् अब्रवीद् धर्म-राजः ॥ ४६ ॥
+
+**Translation 20.46.** “Cows are divine; to please the Lord and attain the worlds of Viṣṇu, give them to devotees of Viṣṇu. Tell men this holy teaching, O learned one”—such was Dharmarāja's command. [The syntax is imperfect.]
+
+*Textual reading (transcript → adopted):* `देव्यंश्चाशु` → `देव्यश् चाशु`; `तुष्टचै` → `तुष्ट्यै`.
+
+**20.47 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एतच् छ्रुत्वा तु मुनयः सर्वे ते विस्मयं गताः ॥  
+गवां स्तुवन्तो माहात्म्यं जग्मुः स्वानाश्- रमान् प्रति ॥ ४७ ॥
+
+**Translation 20.47.** Bhīṣma said: Having heard this, all the sages marveled. Praising the greatness of cows, they returned to their hermitages.
+
+**20.48 — Devanagari mūla**
+
+एतच् छ्रुत्वा तु कौन्तेय गवां माहात्म्यम् उत्तमम् ॥  
+गावः प्रदक्षिणी-कार्या दातव्याश् च प्रयत्नतः ॥ ४८ ॥
+
+**Translation 20.48.** Hearing of this supreme greatness of cows, son of Kuntī, one should reverently circumambulate them and strive to give them.
+
+**20.49 — Devanagari mūla**
+
+शीलोपपन्नां वसनोत्तरीयां कांस्योपदोहां कनकाग्र-शृङ्गीम् ॥  
+विप्राय दत्त्वा भगवत्-प्रियाय प्राप्नोति लोकान् पुरुषः सुपुण्यान् ॥ ४९ ॥
+
+**Translation 20.49.** One who gives a Brahmin dear to the Lord a gentle cow with fine clothing, a bronze milk vessel and gold-tipped horns obtains very holy worlds.
+
+*Textual reading (transcript → adopted):* `दत्वा` → `दत्त्वा`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमदितिहाससमुच्चये गोदानमाहात्म्योपाख्यानं नाम विंशो ऽध्यायः ॥ २० ॥
+
+**Translation of colophon.** Thus ends Chapter 20, concerning The greatness of donating cows, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 21 — The merit of giving food**
+**अन्नदान-महिमोपाख्यानम्**
+
+**21.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सर्वेषामेव दानानां यद्-दानं सु-महाफलम् ॥  
+सद्यः प्रीति-करं चैव तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 21.1.** Yudhiṣṭhira said: Grandfather, tell me which among all gifts yields an especially great reward and brings immediate delight.
+
+**21.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इमम् अर्थं पुरा पृष्टो देवर्षिर् नारदो मया ॥  
+यद् उक्तवान् असौ विप्रस् तन् मे निगदतः शृणु ॥ २ ॥
+
+**Translation 21.2.** Bhīṣma said: Long ago I asked the divine sage Nārada this same question. Hear what that Brahmin told me.
+
+**21.3 — Devanagari mūla**
+
+नारद उवाच ॥  
+नान्न-दानात् परं दानं किंचिद् अस्ति नरेश्वर ॥  
+अन्नेन धार्यते कृत्स्नं चराचरम् इदं जगत् ॥ ३ ॥
+
+**Translation 21.3.** Nārada said: No gift, king, excels the gift of food, for food sustains this entire world, moving and unmoving.
+
+**21.4 — Devanagari mūla**
+
+अन्नं वै प्राणिनां प्राणा इत्य् उवाच बृहस्पतिः ॥  
+तस्माद् अन्न-प्रदो राजन् प्राण-दः प्रोच्यते बुधैः ॥ ४ ॥
+
+**Translation 21.4.** Bṛhaspati said, “Food is indeed the life of living beings.” Therefore the learned call one who gives food a giver of life.
+
+**21.5 — Devanagari mūla**
+
+अन्न-दः पशुमान् लोके धनवान् रूपवान् अपि ॥  
+आयुष्मान् बलवांश् चैव सुखी प्रेत्य च जायते ॥ ५ ॥
+
+**Translation 21.5.** The giver of food is reborn with cattle, wealth, beauty, long life, strength and happiness, here and hereafter.
+
+*Textual reading (transcript → adopted):* `पशुमलोके` → `पशुमान् लोके`.
+
+**21.6 — Devanagari mūla**
+
+नित्यं ददाति यच् चान्नम् अतिथिभ्यः समाहितः । स याति ब्रह्म-सालोक्यम् एवम् आह पराशरः ॥ ६ ॥
+
+**Translation 21.6.** One who attentively serves food to guests every day attains residence in Brahmā's realm; so said Parāśara.
+
+**21.7 — Devanagari mūla**
+
+अन्नेन सदृशं दानं न भूतं न भविष्यति । तस्माद् अन्नं विशेषेण दातुम् इच्छन्ति साधवः ॥ ७ ॥
+
+**Translation 21.7.** No gift equal to food has existed or will exist; therefore good people are especially eager to give food.
+
+**21.8 — Devanagari mūla**
+
+कृत्वापि च महत् पापं यः पश्चाद् अन्न-दो भवेत् ॥  
+दुर्वृत्तः साधु-वृत्तो वा मूर्खः पण्डित एव वा ॥  
+विमुक्तः सर्व-पापेभ्यः स्वर्ग-लोकं स गच्छति ॥ ८ ॥
+
+**Translation 21.8.** Even if a person has committed grave sins, whether his conduct has been bad or good, whether foolish or learned, if he afterwards gives food he is freed from every sin and reaches heaven.
+
+*Textual reading (transcript → adopted):* `सांधुवृत्तो` → `साधु-वृत्तो`.
+
+**21.9 — Devanagari mūla**
+
+आशंसन्तीह पितरः सुवृष्टिम् इव कर्षकाः ॥  
+अस्माकम् अपि पुत्रो वा पौत्रो वान्नं प्रदास्यति ॥ ९ ॥
+
+**Translation 21.9.** Ancestors long for gifts of food as farmers long for good rain, thinking, “May a son or grandson of ours also offer food!”
+
+**21.10 — Devanagari mūla**
+
+यो दद्याद् अपरिक्लिष्टम् अन्नम् अध्वनि वर्तते ॥  
+श्रांतायादृष्टपूर्वाय स पुण्यां गतिम् आप्नुयात् ॥ १० ॥
+
+**Translation 21.10.** One who offers good, unspoiled food to a weary stranger he has never seen before, traveling along the road, obtains a holy destiny.
+
+**21.11 — Devanagari mūla**
+
+न पृच्छेद् गोत्र-चरणं न स्वाध्यायं श्रुतं न वा ॥  
+याचते ब्राह्मणाय त्व् अन्नं दद्याद् एव अविचारयन् ॥ ११ ॥
+
+**Translation 21.11.** One should not question a begging Brahmin about his lineage, school, scriptural study or learning, but should give him food without hesitation.
+
+*Textual reading (transcript → adopted):* `न पृच्छगोत्राचरणं` → `न पृच्छेद् गोत्र-चरणं`; `ब्रह्मणे` → `ब्राह्मणाय`; `त्वन्न` → `त्व् अन्नं`.
+
+**21.12 — Devanagari mūla**
+
+अदृष्टो दृष्ट-पूर्वी वा मित्रो वा यदि वा सुहृत् ॥  
+यः प्राप्ते वैश्वदेवांते सो ऽतिथिः स्वर्ग-संक्रमः ॥ १२ ॥
+
+**Translation 21.12.** Whether previously seen or unknown, whether friend or companion, one who arrives at the close of the Vaiśvadeva offering is a guest and a pathway to heaven.
+
+**21.13 — Devanagari mūla**
+
+ब्राह्मणान् भोजयेन् नित्यं शान्तान् शील-समन्वितान् ॥  
+न यन्त्री न चतुर्वेदी सर्वांशी सर्व-विक्रयी ॥ १३ ॥
+
+**Translation 21.13.** One should regularly feed calm Brahmins of good conduct, not [merely] a ritual technician or a four-Veda scholar who is greedy and sells everything. [The negative qualifications are obscure.]
+
+*Textual reading (transcript → adopted):* `शान्ता छीलसमन्विताम्` → `शान्तान् शील-समन्वितान्`; `ना यंत्री` → `न यन्त्री`.
+
+**21.14 — Devanagari mūla**
+
+गायत्री-सार-मात्रो ऽपि वरं विप्रः सुयन्त्रितः ॥  
+ईश्वरः सर्व-भूतानां हृदये समवस्थितः ॥ १४ ॥
+
+**Translation 21.14.** Even a Brahmin who knows only the essence of the Gāyatrī but is well disciplined is preferable. The Lord of all beings resides in every heart.
+
+**21.15 — Devanagari mūla**
+
+तस्माद् अतिथये कार्यो भावो यो ऽयम् इहागतः ॥  
+पाद-अभ्यङ्गैः शिरो-ऽभ्यङ्गैर् दान-मान-अर्चनादिभिः ॥ १५ ॥
+
+**Translation 21.15.** Therefore one should cultivate this attitude toward the guest who has come, and honor him by washing and anointing feet and head, gifts and respectful worship.
+
+*Textual reading (transcript → adopted):* `शिरोभ्यंगैर्` → `शिरो-ऽभ्यङ्गैर्`.
+
+**21.16 — Devanagari mūla**
+
+मृष्ट-वाक्यैर् विशेषेण पूजनीयो द्विजोत्तमः ॥  
+अन्नं हि दत्त्वातिथये सम्यक् श्रद्धा-समन्वितः ॥  
+दाता स्वर्गम् अवाप्नोति देवैर् एव अभिपूज्यते ॥ १६ ॥
+
+**Translation 21.16.** Especially with pleasant words should an excellent Brahmin be honored. A donor who reverently feeds a guest properly attains heaven and is honored even by the gods.
+
+**21.17 — Devanagari mūla**
+
+प्रीयतां विष्णुर् इत्य्-उक्त्वा वैष्णवं शान्त-मानसम् ॥  
+भोजयेन् मिष्टम् एव अन्नं यथाशक्ति-समन्वितः ॥ १७ ॥
+
+**Translation 21.17.** Saying, “May Viṣṇu be pleased,” one should according to one's ability feed a serene-minded devotee of Viṣṇu with delicious food.
+
+*Textual reading (transcript → adopted):* `भोजेयन्मिष्टमेवान्नं` → `भोजयेन् मिष्टम् एव अन्नं`.
+
+**21.18 — Devanagari mūla**
+
+आराध्य वै हरिं शान्तं सदा तद्-भाव-निष्ठितम् । प्रीयतां भगवान् विष्णुर् इति सङ्कल्प्य भोजयेत् ॥ १८ ॥
+
+**Translation 21.18.** Having worshipped the peaceful Lord Hari, who is always established in that state, one should feed others with the resolve, “May Lord Viṣṇu be pleased.” [The syntax of the object is uncertain.]
+
+**21.19 — Devanagari mūla**
+
+मिष्टान्नम् अपरिक्लिष्टं शर्कराढ्यं घृत-प्लुतम् ॥  
+दध्युत्तरं यथाशक्ति दातव्यं भूतिम् इच्छता ॥ १९ ॥
+
+**Translation 21.19.** One who desires prosperity should, to the best of his means, give delicious, wholesome food rich in sugar, flooded with clarified butter and accompanied by curds.
+
+*Textual reading (transcript → adopted):* `दव्युत्तरं` → `दध्युत्तरं`.
+
+**21.20 — Devanagari mūla**
+
+ब्राह्मणेभ्यः प्रतिश्रुत्य न दद्याद् यो ऽन्नम् अल्प-धीः ॥  
+स याति नरकं घोरं तिर्यग्योनिषु जायते ॥ २० ॥
+
+**Translation 21.20.** A foolish man who promises food to Brahmins but does not give it goes to a terrible hell and is reborn in animal wombs.
+
+*Textual reading (transcript → adopted):* `तीर्यग्योनिषु` → `तिर्यग्योनिषु`.
+
+**21.21 — Devanagari mūla**
+
+प्रियातिथिर् गृहस्थो यः सन्तुष्टो विजितेन्द्रियः ॥  
+तपः-स्वाध्याय-निरतः स्वर्गस् तस्य न दूरतः ॥ २१ ॥
+
+**Translation 21.21.** For a householder who welcomes guests, is contented, controls his senses and is devoted to austerity and Vedic study, heaven is not far away.
+
+**21.22 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+नारदेनैवम् उक्तस् तु प्रादाद् अन्नम् अहं सदा ॥  
+अन्नं प्राणास् त्वम् अप्य् अन्नं तस्माद् देहि युधिष्ठिर ॥ २२ ॥
+
+**Translation 21.22.** Bhīṣma said: Thus instructed by Nārada, I always gave food. Food is life; therefore you too should give food, Yudhiṣṭhira. [The transmitted phrase “you are food” is evidently defective.]
+
+**21.23 — Devanagari mūla**
+
+अन्ने दत्ते मनुष्येषु प्राणा दत्ता भवन्त्युत ॥  
+प्राण-दानात् परं दानं नैवान्यद् भुवि विद्यते ॥ २३ ॥
+
+**Translation 21.23.** When food is given to humans, life itself is given; nowhere on earth is a gift greater than giving life.
+
+*Textual reading (transcript → adopted):* `भवत्युत` → `भवन्त्युत`.
+
+**21.24 — Devanagari mūla**
+
+श्रुतं ते मानवै राजन् प्राणा दत्ता भवन्त्युत ॥  
+प्राण-दानात् परं दानं नैवान्यद् भुवि विद्यते ॥ २४ ॥
+
+**Translation 21.24.** You have heard, king, that in giving to humans one gives life itself. No gift on earth surpasses the gift of life. [This repeats the preceding verse in the transmitted text.]
+
+*Textual reading (transcript → adopted):* `भवत्युत` → `भवन्त्युत`.
+
+**21.25 — Devanagari mūla**
+
+तादृशीं पुरुष-व्याघ्र स प्रेत्य लभते गतिम् ॥  
+श्रद्धया सन्ततं यो ऽन्नम् अतिथिभ्यः प्रयच्छति ॥  
+स याति परमं स्थानं दुष्प्रापं यद् सुरैर् अपि ॥ २५ ॥
+
+**Translation 21.25.** Whoever constantly provides food for guests with faith obtains after death such a destiny: he reaches the supreme abode difficult even for the gods to attain.
+
+**21.26 — Devanagari mūla**
+
+ददाति यो ऽअन्नं सघृतं सुसंस्कृतं दध्ना सुपूर्णं परितो ऽपि शोभितम् ॥  
+द्विजेन्द्र-मुख्याय सुपूर्ण-वत्सरं न तस्य लोकाः परिहानिम् अन्वयुः ॥ २६ ॥
+
+**Translation 21.26.** He who for an entire year gives a foremost Brahmin well-cooked food enriched with ghee, replete with curds and beautifully prepared never loses his heavenly worlds.
+
+*Textual reading (transcript → adopted):* `द्विजेंद्रमुख्याय` → `द्विजेन्द्र-मुख्याय`.
+
+**21.27 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+बहोश् चक्षोश् च संवादं तन् मे निगदतः शृणु ॥ २७ ॥
+
+**Translation 21.27.** Bhīṣma said: In this connection they recount the ancient dialogue between Bahu and Cakṣus. Hear it from me.
+
+*Textual reading (transcript → adopted):* `बहोश्वक्षोश्व` → `बहोश् चक्षोश् च`.
+
+**21.28 — Devanagari mūla**
+
+चक्षुस्तपोग्रं सङ्गम्य चिरं तिष्ठत्य् उपोषितः ॥  
+तस्य शिष्यो बहुर् नाम परिचर्यां चकार सः ॥ २८ ॥
+
+**Translation 21.28.** Cakṣus, practicing fierce austerity, remained fasting for a long time at a meeting place; his disciple named Bahu attended on him.
+
+*Textual reading (transcript → adopted):* `चकुः प्रयोगं` → `चक्षुस्तपोग्रं`; `परिंनर्यो` → `परिचर्यां`.
+
+**21.29 — Devanagari mūla**
+
+समपृच्छद् गुरुं तत्र क्षुत्क्षामं कर्शितं मुनिम् ॥  
+आख्याहि भगवन् सत्यं कृत्वा व्याधेश् च वेदनाम् ॥ २९ ॥
+
+**Translation 21.29.** He asked his teacher, an emaciated sage consumed by hunger: “Lord, tell me truthfully about the pain of this affliction.”
+
+*Textual reading (transcript → adopted):* `व्याघ्रेश्व` → `व्याधेश् च`.
+
+**21.30 — Devanagari mūla**
+
+चक्षुर् उवाच ॥  
+शक्ति-शूल-गदा-चक्र-खड्ग-तोमर-सायकैः ॥  
+अभिन्नवेदनो यस् तु कृपया सो ऽपि निर्जितः ॥ ३० ॥
+
+**Translation 21.30.** Cakṣus said: A person may overcome wounds and pains from spears, tridents, clubs, discs, swords, javelins and arrows through endurance [or compassion]. [The verse is damaged.]
+
+**21.31 — Devanagari mūla**
+
+श्वासकासोद्भवा यैस तु ज्वरापस्मार-सम्भवाः । व्याधयो निर्जिताः सर्वे क्षुधया ते ऽपि निर्जिताः ॥ ३१ ॥
+
+**Translation 21.31.** He may overcome illnesses born of breathlessness, coughing, fever and seizures, yet even such a person is defeated by hunger.
+
+**21.32 — Devanagari mūla**
+
+रत्नहेम-विचित्राङ्गो भ्रुकुटीभृतकुण्डलः ॥  
+क्षुधया न विराजेत प्रेतवद् दृश्यते नरः ॥ ३२ ॥
+
+**Translation 21.32.** A man decorated with gems and gold and wearing splendid earrings does not shine when hungry; he looks like a corpse.
+
+*Textual reading (transcript → adopted):* `सुकुटी भृतकुंडलः` → `भ्रुकुटीभृतकुण्डलः`.
+
+**21.33 — Devanagari mūla**
+
+यथा भूमिगतं तोयं सूर्य-गोभिः प्रशुष्यति । शरीर-स्थास् तथा धातून् अग्निः शोषति जाठरः ॥ ३३ ॥
+
+**Translation 21.33.** Just as the sun's rays dry up water hidden in the earth, so the digestive fire dries the bodily constituents within.
+
+*Textual reading (transcript → adopted):* `नाठरः` → `जाठरः`.
+
+**21.34 — Devanagari mūla**
+
+न शृणोति न चाश्नाति चक्षुषा च न पश्यति ॥  
+ध्वंसते वेपते मूढो मुह्यति क्षुधयान्वितः ॥ ३४ ॥
+
+**Translation 21.34.** Overcome by hunger a man neither hears nor eats nor sees clearly; he collapses, trembles, loses judgment and becomes bewildered.
+
+*Textual reading (transcript → adopted):* `चात्राति` → `चाश्नाति`.
+
+**21.35 — Devanagari mūla**
+
+न पूर्वी दक्षिणां वापि पश्चिमां नोत्तरां दिशम् ॥  
+क्षुधाविष्टो न जानाति मुह्यति मुहुर्-मुहुः ॥ ३५ ॥
+
+**Translation 21.35.** He cannot distinguish east, south, west or north and repeatedly falls into confusion.
+
+*Textual reading (transcript → adopted):* `मोहमति` → `मुह्यति`.
+
+**21.36 — Devanagari mūla**
+
+मूकत्वं बधिरत्वं च जडाङ्गम् अपि पङ्गुताम् ॥  
+शौच-भ्रष्टम् अमर्यादं क्षुधा सर्वं करोति हि ॥ ३६ ॥
+
+**Translation 21.36.** Hunger makes one mute, deaf, stiff-limbed or lame and leads to loss of cleanliness and proper conduct.
+
+*Textual reading (transcript → adopted):* `पंगुलम्` → `पङ्गुताम्`.
+
+**21.37 — Devanagari mūla**
+
+जनयित्रीं च जनकं भार्या दुहितरं तथा ॥  
+भ्रातरं बन्धु-वर्गं च हिनस्तीह क्षुधान्वितः ॥ ३७ ॥
+
+**Translation 21.37.** A person tormented by hunger may even injure mother, father, wife, daughter, brother and other kinsmen.
+
+**21.38 — Devanagari mūla**
+
+न पितॄन् पूजयेत् सम्यग् गुरुं न च देवताम् ॥  
+कार्यं कर्तुम् अशक्तश् च क्षुधया क्षामतां गतः ॥ ३८ ॥
+
+**Translation 21.38.** Emaciated by hunger he cannot properly honor ancestors, teacher or deity, and cannot perform his work.
+
+**21.39 — Devanagari mūla**
+
+एवं-विधानि दुःखानि जायन्ते क्षुधया नृप ॥  
+भवन्ति विपरीतानि तृष्णा चैतानि पुत्रक ॥ ३९ ॥
+
+**Translation 21.39.** Such sufferings arise from hunger, child, and their reversals [or a similar set] from thirst. [The final clause is uncertain.]
+
+**21.40 — Devanagari mūla**
+
+बहुर् उवाच ॥  
+कथनीया त्वया तात क्षुधाया वेदना तु या ॥  
+माहात्म्यम् अपि चान्नस्य श्रोतुम् इच्छामि तत्त्वतः ॥ ४० ॥
+
+**Translation 21.40.** Bahu said: Father, you have described the pain of hunger; I wish also to hear the greatness of food as it truly is.
+
+**21.41 — Devanagari mūla**
+
+चक्षुर् उवाच ॥  
+अन्नात् परतरं लोके न भूतं न भविष्यति ॥  
+अन्न-मूलं जगत् सर्वं ह्य् अन्ने चैव प्रतिष्ठितम् ॥  
+पितरो देव-दैत्याश् च सर्वे ऽप्य् अन्नमुपाश्रिताः ॥ ४१ ॥
+
+**Translation 21.41.** Cakṣus said: Nothing greater than food has ever existed or will exist. The whole world is rooted in food and established in it. Ancestors, gods, demons and all others depend on food.
+
+*Textual reading (transcript → adopted):* `अन्नसुपाश्रिताः` → `अन्नमुपाश्रिताः`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमदितिहाससमुच्चये अन्नदानमहिमोपाख्यानं नामैकविंशो ऽध्यायः ॥ २१ ॥
+
+**Translation of colophon.** Thus ends Chapter 21, concerning The merit of giving food, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 22 — The merit of giving sesame**
+**तिलदान-महिमोपाख्यानम्**
+
+**22.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+तिलान् पवित्रम् अतुलं प्रवदन्ति मनीषिणः । प्रदाने यत् फलं तेषां तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 22.1.** Yudhiṣṭhira said: The wise declare sesame seeds to be incomparably purifying. Tell me, grandfather, the reward for giving them.
+
+*Textual reading (transcript → adopted):* `प्रवदति` → `प्रवदन्ति`.
+
+**22.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+सर्वेषामेव दानानां तिल-दानं परं स्मृतम् ॥  
+सर्व-पाप-हरं तद् हि पवित्रं स्वर्ग्यम् एव च ॥ २ ॥
+
+**Translation 22.2.** Bhīṣma said: Among all gifts, the gift of sesame is considered foremost: it removes all sins, purifies and leads to heaven.
+
+**22.3 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+ब्राह्मणस्य सुसंवादं यमस्य च महात्मनः ॥ ३ ॥
+
+**Translation 22.3.** Here they relate an ancient history, a notable conversation between a Brahmin and the great Yama.
+
+**22.4 — Devanagari mūla**
+
+मध्य-देशे महाग्रामो ब्राह्मणानां युधिष्ठिर ॥  
+गङ्गा-यमुनयोर् मध्ये यामुनस्य गिरेरधः ॥ ४ ॥
+
+**Translation 22.4.** In the middle country, Yudhiṣṭhira, between the Gaṅgā and Yamunā, below a mountain near the Yamunā, there stood a large Brahmin village.
+
+*Textual reading (transcript → adopted):* `गिरेरघः` → `गिरेरधः`.
+
+**22.5 — Devanagari mūla**
+
+पर्णशाल इति ख्यातः प्रभूत-अम्बु-समित्-कुशः ॥  
+विद्वांसस् तत्र भूयिष्ठा ब्राह्मणाश्चावसंस् तदा ॥ ५ ॥
+
+**Translation 22.5.** Known as Parṇaśāla, it abounded in water, firewood and kuśa grass. Many learned Brahmins lived there.
+
+*Textual reading (transcript → adopted):* `भूयिष्टा` → `भूयिष्ठा`; `ब्राह्मणाश्वावसंस्तदा` → `ब्राह्मणाश्चावसंस् तदा`.
+
+**22.6 — Devanagari mūla**
+
+अथ प्राह यमः कञ्चित् पुरुषं कृष्ण-पिङ्गलम् ॥  
+रक्ताक्षं मूर्ध-रोमाणं काक-जङ्घाङ्घ्रि-नासिकम् ॥ ६ ॥
+
+**Translation 22.6.** Then Yama said to a certain dark-tawny man, red-eyed and bristly-haired, with legs, feet and nose like a crow's:
+
+*Textual reading (transcript → adopted):* `रक्ताक्षमूर्द्धरोमाणं` → `रक्ताक्षं मूर्ध-रोमाणं`.
+
+**22.7 — Devanagari mūla**
+
+गच्छ त्वं ब्राह्मण-ग्रामं तत्र गत्वा तम् आनय ॥  
+अगस्त्य-गोत्र-जं विप्रं नामतश् चापि शर्मिलम् ॥ ७ ॥
+
+**Translation 22.7.** “Go to the Brahmin village, and bring here the Brahmin named Śarmila, born of the Agastya lineage.”
+
+*Textual reading (transcript → adopted):* `ब्राह्मणयामं` → `ब्राह्मण-ग्रामं`.
+
+**22.8 — Devanagari mūla**
+
+न चान्यम् आनयेथास् त्वं सगोत्रं तत्र पार्श्वतः ॥  
+तुल्य-धान्य-धनं तत्र तुल्य-रूप-गुणं तथा ॥ ८ ॥
+
+**Translation 22.8.** “Do not bring the other man of the same lineage who lives nearby and possesses equal grain, wealth, appearance and virtues.”
+
+**22.9 — Devanagari mūla**
+
+स गत्वा विप्र-कुलं तु यम-दूतश् चकार तत् ॥  
+तं मोहाद् आनयामास प्रतिषिद्धो यमेन यः ॥ ९ ॥
+
+**Translation 22.9.** Yama's messenger went to the Brahmin settlement but in confusion brought the very person whom Yama had forbidden him to bring.
+
+*Textual reading (transcript → adopted):* `विप्रकूलं` → `विप्र-कुलं`.
+
+**22.10 — Devanagari mūla**
+
+स दृष्ट्वा द्विजम् आयान्तं पूजयामास तं यतः ॥  
+प्रोवाच नीयताम् एष सो ऽन्य आनीयताम् इति ॥ १० ॥
+
+**Translation 22.10.** Seeing that Brahmin approach, Yama honored him and said, “Take this one back and bring the other.”
+
+**22.11 — Devanagari mūla**
+
+प्रत्युवाच यमं विप्रो निर्विण्णो ऽध्ययनेन सः ॥  
+स नः कालो भवेच्छिष्ट इत्य् उक्तस् तं यमो ऽब्रवीत् ॥ ११ ॥
+
+**Translation 22.11.** The Brahmin, weary of study [or unwilling to return], spoke to Yama: “May my appointed time be here.” Yama replied to him:
+
+*Textual reading (transcript → adopted):* `कालैर्भवेच्छिष्ट` → `कालो भवेच्छिष्ट`.
+
+**22.12 — Devanagari mūla**
+
+यम उवाच ॥  
+अकाल-विहितं नाहं प्रापयामीह कञ्चन ॥  
+यस् तु धर्मं त्यजेत् कश्चित् तं तु जानामी केवलम् ॥ १२ ॥
+
+**Translation 22.12.** Yama said: “I do not bring anyone here before his appointed time. I know only those who depart from dharma [or I judge those who abandon it].”
+
+**22.13 — Devanagari mūla**
+
+गच्छ शीघ्रं त्वम् अद्यैव स्वगृहं द्विज-सत्तम ॥  
+तद् वदस्व यथाकामं प्रियं किं करवाणि ते ॥ १३ ॥
+
+**Translation 22.13.** “Return to your own home at once, best of Brahmins. Tell me what you would like me to do for your pleasure.”
+
+**22.14 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+यत् कृत्वा सुमहत् पुण्यं तन् मे त्वं वक्तुम् अर्हसि ॥  
+प्रमाणं त्वं हि लोकानां धर्माधर्म-विनिर्णये ॥ १४ ॥
+
+**Translation 22.14.** The Brahmin said: “Tell me what deed produces very great merit. You are the authority for all worlds in determining dharma and adharma.”
+
+**22.15 — Devanagari mūla**
+
+यम उवाच ॥  
+आनृशंस्यं क्षमा सत्यम् अहिंसा सत्यम् आर्जवम् ॥  
+दानं प्रसादो माधुर्यं मार्दवं च यमा दश ॥ १५ ॥
+
+**Translation 22.15.** Yama said: “Noncruelty, forgiveness, truth, nonviolence, truthfulness, uprightness, generosity, graciousness, gentleness of speech and tenderness are the ten restraints (yamas).” [The transmitted list repeats “truth.”]
+
+**22.16 — Devanagari mūla**
+
+शौचम् इज्या तपः सत्यं स्वाध्याय-उपस्थ-निग्रहौ ॥  
+व्रतोपवासो मौनं च स्नानं च नियमा दश ॥ १६ ॥
+
+**Translation 22.16.** “Purity, worship, austerity, truthfulness, recitation, restraint of the sexual organ, vows, fasting, silence and bathing are the ten observances (niyamas).”
+
+*Textual reading (transcript → adopted):* `नियंमा` → `नियमा`.
+
+**22.17 — Devanagari mūla**
+
+यमैश् च नियमैश् चैव यः करोत्य् आत्म-संयम् ॥  
+अद्यैवेह मां ब्रह्मन् ब्रह्म-लोकं स गच्छति ॥ १७ ॥
+
+**Translation 22.17.** “One who restrains himself through these restraints and observances, Brahmin, reaches Brahmā's world even now [or upon leaving this world].” [The temporal wording is uncertain.]
+
+*Textual reading (transcript → adopted):* `अद्वैवेह` → `अद्यैवेह`.
+
+**22.18 — Devanagari mūla**
+
+शृणु धर्म-रहस्यं च यद् अन्यत् कथयामी ते ॥  
+तिलाः पवित्रम् अतुलं मा ते भूद् अत्र संशयः ॥ १८ ॥
+
+**Translation 22.18.** “Hear also the secret of dharma that I shall now explain. Sesame is incomparably purifying: have no doubt of it.”
+
+**22.19 — Devanagari mūla**
+
+महर्षेः कश्यपस्यैते गात्रेभ्यः प्रच्युताः पुरा ॥  
+तेन दिव्यं गता भावं प्रदाने चोत्तमाः स्मृताः ॥ १९ ॥
+
+**Translation 22.19.** “In ancient times these seeds fell from the limbs of the great sage Kaśyapa; thereby they acquired a divine character and are regarded as supreme offerings.”
+
+**22.20 — Devanagari mūla**
+
+तिला भक्षयितव्याश् च शास्त्र-प्रोक्त-विधानतः ॥  
+विप्रेभ्यश् च प्रदातव्याः श्रेयस्-कामैर् नरैर् इह ॥ २० ॥
+
+**Translation 22.20.** “Sesame should be eaten in accordance with scriptural injunction and given to Brahmins by people who seek the highest good.”
+
+**22.21 — Devanagari mūla**
+
+माघ-मासे तु संप्राप्ते पूर्व-पक्षे द्विजोत्तम । गोमयं मण्डलं कृत्वा चतुरस्रं महामते ॥ २१ ॥
+
+**Translation 22.21.** “When the month of Māgha arrives, during its first fortnight, best of Brahmins, make a square mandala of cow dung.”
+
+**22.22 — Devanagari mūla**
+
+नवं वस्त्रं समास्तीर्य कृष्णाजिन-समन्वितम् ॥  
+स-हिरण्यं तिलास् तत्र निधाय वसनोपरि ॥ २२ ॥
+
+**Translation 22.22.** “Spread a new cloth with a black antelope skin; on the cloth place sesame seeds together with gold.”
+
+**22.23 — Devanagari mūla**
+
+निष्क-त्रयं सुवर्णस्य स्थापयेत् कर्णिकोपरि । पूजयेद् विभवैः सम्यग् गन्ध-पुष्पादिभिस् तथा ॥ २३ ॥
+
+**Translation 22.23.** “Place three gold niṣkas upon the central lotus pericarp and worship properly with whatever resources are available, perfumes, flowers and the like.”
+
+**22.24 — Devanagari mūla**
+
+तैल-प्रस्थं घृत-प्रस्थं दद्याच् च क्रमतः परम् ॥  
+स्थापयेत् पार्श्वतस् तस्य धान्य-पात्राणि षोडश ॥ २४ ॥
+
+**Translation 22.24.** “Give one prastha of oil and one prastha of clarified butter in order, and place sixteen vessels of grain beside it.”
+
+*Textual reading (transcript → adopted):* `दद्याञ्च` → `दद्याच् च`.
+
+**22.25 — Devanagari mūla**
+
+एवम् आराध्य तत् पद्मं तिल-द्रोण-मयं शुभम् ॥  
+एक-रात्रं द्वि-रात्रं वा त्रि-रात्रम् अथ वा द्विज ॥ २५ ॥
+
+**Translation 22.25.** “Having worshipped this auspicious lotus formed from a droṇa of sesame, for one, two or three nights, Brahmin—”
+
+**22.26 — Devanagari mūla**
+
+तिलाहारो भवेत् पूर्वम् उपवासम् अथापि वा ॥  
+कुर्यात् स्वकाय-शुद्ध्यर्थं वासुदेवम् अनुस्मरन् ॥ २६ ॥
+
+**Translation 22.26.** “—eat only sesame or undertake a fast to purify the body, remembering Vāsudeva.”
+
+*Textual reading (transcript → adopted):* `तिलहारो` → `तिलाहारो`.
+
+**22.27 — Devanagari mūla**
+
+हिरण्यगर्भम् अमृतं श्रीगर्भं परतः परम् ॥  
+शङ्ख-चक्र-गदा-पाणिं पीतवाससम् अच्युतम् ॥ २७ ॥
+
+**Translation 22.27.** “Meditate on the immortal Hiraṇyagarbha, the divine source of Śrī, who is beyond the beyond, the imperishable Lord holding conch, discus and mace, clad in yellow.”
+
+*Textual reading (transcript → adopted):* `श्रीगर्भे` → `श्रीगर्भं`.
+
+**22.28 — Devanagari mūla**
+
+श्रीवत्साङ्कं जगद्-बीजं सर्वकारण-कारणम् ॥  
+कविं पुराणं विश्वेशं पुण्डरीक-निभेक्षणम् ॥ २८ ॥
+
+**Translation 22.28.** “He bears the Śrīvatsa mark, is the seed of the universe, the cause of every cause, the ancient seer, Lord of all, whose eyes resemble lotuses.”
+
+**22.29 — Devanagari mūla**
+
+आसीनं कर्णिका-मध्ये सर्वशक्ति-समन्वितम् ॥  
+कृताञ्जलि-पुटो भूत्वा नमस्कृत्य पुनः पुनः ॥ २९ ॥
+
+**Translation 22.29.** “Visualize him seated in the lotus's central pericarp, possessing every power; then join your palms and bow again and again.”
+
+**22.30 — Devanagari mūla**
+
+जितेन्द्रियाय शान्ताय प्रसन्नायात्म-वेदिने ॥  
+राग-द्वेष-विहीनाय वैष्णवाय विशेषतः ॥ ३० ॥
+
+**Translation 22.30.** “Especially to a self-controlled, tranquil, gracious knower of the Self, free of attachment and aversion, and a devotee of Viṣṇu—”
+
+**22.31 — Devanagari mūla**
+
+प्रीयतां माधवो देव इत्य् उक्त्वा तम् अनुस्मरन् ॥  
+दद्यात् तिल-मयं पद्मं शुचिर् भूत्वा समाहितः ॥ ३१ ॥
+
+**Translation 22.31.** “—give the sesame lotus, pure and concentrated, remembering the Lord and saying, ‘May the god Mādhava be pleased.’”
+
+**22.32 — Devanagari mūla**
+
+हिरण्यगर्भ देवेश पद्म-नाभ जनार्दन ॥  
+हिरण्याक्ष गुणाधार सर्वरत्न-मयेश्वर ॥ ३२ ॥
+
+**Translation 22.32.** “O Hiraṇyagarbha, Lord of gods, Padmanābha, Janārdana, Hiraṇyākṣa, support of all virtues, Lord filled with every jewel—”
+
+**22.33 — Devanagari mūla**
+
+धन-धान्य-समृद्धिं च सर्व-दुःख-विवर्जितम् ॥  
+पुत्र-पौत्रादि-संयुक्तं दासी-दास-समन्वितम् ॥ ३३ ॥
+
+**Translation 22.33.** “—[grant] prosperity of wealth and grain, freedom from all suffering, sons and grandsons, and attendants both female and male.”
+
+**22.34 — Devanagari mūla**
+
+इत्थं प्रसाद्य देवेशं वासुदेवं सनातनम् ॥  
+दद्यात् तिल-मयं पद्मं सर्वसम्पत्-समृद्धये ॥ ३४ ॥
+
+**Translation 22.34.** “Thus, having propitiated Vāsudeva, the eternal Lord of gods, one should give the sesame lotus to obtain every kind of prosperity.”
+
+**22.35 — Devanagari mūla**
+
+एवं तिल-मयं पद्मं यो ददाति विधानतः ॥  
+बहु-जन्तु-समाकीर्णं नरकं स न पश्यति ॥ ३५ ॥
+
+**Translation 22.35.** “Whoever gives a sesame lotus according to this procedure does not behold hell, crowded with living beings.”
+
+*Textual reading (transcript → adopted):* `बहु- जंतुसमाकीर्ण` → `बहु-जन्तु-समाकीर्णं`.
+
+**22.36 — Devanagari mūla**
+
+स्वयं भवति पूतात्मा पितॄन् अथ पितामहान् ॥  
+आत्मानं चैव धर्मात्मा तारयत्य् अखिलं कुलम् ॥ ३६ ॥
+
+**Translation 22.36.** “The righteous donor becomes pure and carries across his ancestors, grandfathers, himself and his entire lineage.”
+
+*Textual reading (transcript → adopted):* `पितृनथ` → `पितॄन् अथ`.
+
+**22.37 — Devanagari mūla**
+
+धर्मार्थी धर्मम् आप्नोति धनार्थी धनम् आप्नुयात् ॥  
+मोक्षार्थी मोक्षम् आप्नोति नात्र कार्या विचारणा ॥ ३७ ॥
+
+**Translation 22.37.** “One seeking dharma gains dharma; one seeking wealth gains wealth; one seeking liberation gains liberation. There should be no doubt.”
+
+*Textual reading (transcript → adopted):* `धमार्थी` → `धर्मार्थी`.
+
+**22.38 — Devanagari mūla**
+
+ब्रह्म-हा मुच्यते पापात् पितृ-घ्नो गुरु-तल्प-गः ॥  
+सर्व-पाप-रतो वापि मुच्यते नात्र संशयः ॥ ३८ ॥
+
+**Translation 22.38.** “Even a killer of a Brahmin, a killer of his father or a violator of his teacher's bed, or one immersed in every sin, is freed, without doubt [as the text proclaims].”
+
+**22.39 — Devanagari mūla**
+
+इच्छन्ति पितरः पुत्रान् पौत्रांस् तद्-वंश-सम्भवान् ॥  
+अस्मद्-वंशे भवेत् कश्चित् तिल-पद्मं प्रदास्यति ॥ ३९ ॥
+
+**Translation 22.39.** “Ancestors desire sons and grandsons born in their family, thinking, ‘May someone in our lineage give a lotus made of sesame!’”
+
+**22.40 — Devanagari mūla**
+
+यस् तु राजा धन-पतिर् विश्रुतो ऽतीव धार्मिकः ॥  
+आराध्य विप्रं विधिना वस्त्रालङ्कार-भूषणैः ॥ ४० ॥
+
+**Translation 22.40.** “Even if a king, a wealthy and famed man of great piety, properly honors a Brahmin with garments, ornaments and decorations—”
+
+**22.41 — Devanagari mūla**
+
+वाहनादिभिर् अन्यैश् च ग्राम-क्षेत्रादिकैस् तथा ॥  
+यत् फलं जायते तस्य तिल-दान-रतस्य च ॥  
+परिच्छिन्नं भवेत् तस्य नात्र कार्या विचारणा ॥ ४१ ॥
+
+**Translation 22.41.** “—and with vehicles, villages, fields and other gifts, the reward accruing from these offerings is finite. [The comparison of gifts is compressed and difficult.]
+
+**22.42 — Devanagari mūla**
+
+यस् त्व् एवम् विधिना दद्यात् तिल-पद्मं च धार्मिकः ॥  
+तस्य दान-फलं यत् स्यात् तस्य चान्तो न विघ्ते ॥ ४२ ॥
+
+**Translation 22.42.** “But when a righteous man gives a sesame lotus by this very procedure, the fruit of that gift has no end.”
+
+**22.43 — Devanagari mūla**
+
+वक्तुं न शक्तः पुरुषो बहु-वर्ष-शतैर् अपि । तिल-पद्मस्य माहात्म्यम् अनन्त-31 -फलदं स्मृतम् ॥ ४३ ॥
+
+**Translation 22.43.** “No man could describe the greatness of the sesame lotus even in many hundreds of years; its fruit is said to be infinite.”
+
+**22.44 — Devanagari mūla**
+
+तिला नित्यं प्रदातव्या यथा-शक्ति द्विजोत्तमे ॥  
+नित्य-दानात् सर्व-कामान् प्राप्नुवन्ति न संशयः ॥ ४४ ॥
+
+**Translation 22.44.** “Sesame should always be given to excellent Brahmins according to one's means; through such regular giving every desire is attained, without doubt.”
+
+**22.45 — Devanagari mūla**
+
+कृष्णाजिने तिलान् कृत्वा स-सर्पिर्-मधु-काञ्चनान् ॥  
+यः प्रयच्छति विप्राय सो ऽपि पापैः प्रमुच्यते ॥ ४५ ॥
+
+**Translation 22.45.** “One who places sesame on a black antelope skin along with ghee, honey and gold and gives it to a Brahmin is also freed from sins.”
+
+**22.46 — Devanagari mūla**
+
+सर्वात्मना च सततं देयं पानीयम् एव च ॥  
+ग्रामे वा नगरे वापि मार्गे वै तोय-वर्जिते ॥  
+प्रयत्नं कारयेद् भक्त्या स गतिम् आप्नुयात् ॥ ४६ ॥
+
+**Translation 22.46.** “One should always give drinking water wholeheartedly. In a village, town, or waterless road, one should devotedly make efforts to provide it and thereby attain a good destiny.”
+
+*Textual reading (transcript → adopted):* `गति- मानुयात्` → `गतिम् आप्नुयात्`.
+
+**22.47 — Devanagari mūla**
+
+एतत् सुदुर्लभम् आह मम लोके द्विजोत्तम ॥  
+तस्माद् वापीश् च कूपांश् च तडागान् अपि खानय ॥ ४७ ॥
+
+**Translation 22.47.** “This gift is said to be very rare in my world, best of Brahmins. Therefore have reservoirs, wells and ponds dug.”
+
+*Textual reading (transcript → adopted):* `एतत्सुदुर्लभामह` → `एतत् सुदुर्लभम् आह`.
+
+**22.48 — Devanagari mūla**
+
+सान्नाः आपश् च कर्तव्या भूतानां हित-काम्यया ॥  
+ग्रामे वा नगरे वापि वने वा तोय-वर्जिते ॥ ४८ ॥
+
+**Translation 22.48.** “For the welfare of creatures, provide water accompanied by food in villages, towns and dry forests.”
+
+*Textual reading (transcript → adopted):* `सान्ना` → `सान्नाः`; `तोयवज्र्जिते` → `तोय-वर्जिते`.
+
+**22.49 — Devanagari mūla**
+
+अन्नं दत्त्वा तु सम्पूर्णं पात्री-कृतम् अकल्मषम् ॥  
+दधि-मिश्रं घृताक्तं तु पायसं वा यथा-विधि ॥ ४९ ॥
+
+**Translation 22.49.** “Give a full measure of pure food, properly presented in a vessel, mixed with curd, anointed with ghee, or prepared as milk-rice according to rule.”
+
+*Textual reading (transcript → adopted):* `संपूर्ण` → `सम्पूर्णं`.
+
+**22.50 — Devanagari mūla**
+
+वात-वर्षातप-त्राणं छत्रं दद्याद् द्विजातये ॥  
+स सर्व-व्याधि-रहितः श्रियं पुत्रांश् च विन्दति ॥ ५० ॥
+
+**Translation 22.50.** “One who gives a Brahmin a parasol sheltering from wind, rain and sun becomes free from disease and obtains prosperity and sons.”
+
+**22.51 — Devanagari mūla**
+
+गृहोपकरणं वापि गृहं वा स-परिच्छदम् ॥  
+वैवाहिक-प्रदाने च यो ददाति दया-परः ॥ ५१ ॥
+
+**Translation 22.51.** “One who compassionately provides household articles or a furnished home, or gives gifts on the occasion of a wedding—”
+
+**22.52 — Devanagari mūla**
+
+विचित्रेण विमानेन किङ्किणी-जाल-मालिना ॥  
+महेन्द्र-भवनं याति सेव्यमानो ऽप्सरोगणैः ॥ ५२ ॥
+
+**Translation 22.52.** “—goes to Indra's mansion in a variegated aerial chariot adorned with networks of tinkling bells, attended by hosts of celestial nymphs.”
+
+**22.53 — Devanagari mūla**
+
+दह्यमानाय विप्राय यः प्रयच्छत्य् उपानहौ ॥  
+न तस्य ग्रीष्म-जो दाहः कदाचिद् अपि जायते ॥ ५३ ॥
+
+**Translation 22.53.** “One who gives sandals to a Brahmin scorched by heat will never suffer burning from the summer sun.”
+
+**22.54 — Devanagari mūla**
+
+यानं वत्सतरी-युक्तं तस्य हेम-मयं शुभम् ॥  
+उपतिष्ठति विप्रेन्द्र सर्व-रत्न-विभूषितम् ॥ ५४ ॥
+
+**Translation 22.54.** “A beautiful golden vehicle with a heifer harnessed to it, decorated with every gem, awaits that donor, best of Brahmins.”
+
+*Textual reading (transcript → adopted):* `उपतिष्टति` → `उपतिष्ठति`.
+
+**22.55 — Devanagari mūla**
+
+यस् तापनार्थं काष्ठानि ब्राह्मणेभ्यः प्रयच्छति ॥  
+सर्वार्थास् तस्य सिध्यन्ति तेजस्वी चापि जायते ॥ ५५ ॥
+
+**Translation 22.55.** “For one who gives firewood to Brahmins for warming themselves, every undertaking succeeds, and he becomes radiant.”
+
+*Textual reading (transcript → adopted):* `काष्टानि` → `काष्ठानि`.
+
+**22.56 — Devanagari mūla**
+
+हेमन्ते शिशिरे चैव पुण्याग्नीन् यः प्रयच्छति ॥  
+सर्व-लोक-प्रतापार्थं स पुण्यां गतिम् आप्नुयात् ॥ ५६ ॥
+
+**Translation 22.56.** “He who provides sacred fires for warmth in winter and the cold season, for the comfort of all people, attains a meritorious destiny.”
+
+**22.57 — Devanagari mūla**
+
+ताम्बूलं च स्रजं चैव स स्वर्गं लभते नरः । तिलान् सुवर्णं पानीयं दीपम् अन्नं च यच्छति ॥ ५७ ॥
+
+**Translation 22.57.** “A man who gives betel and garlands gains heaven; he also gives sesame, gold, water, lamps and food.” [The source shifts subjects abruptly.]
+
+*Textual reading (transcript → adopted):* `खजश्चैव` → `स्रजं चैव`; `स स्वर्ग` → `स स्वर्गं`.
+
+**22.58 — Devanagari mūla**
+
+सतां स्वर्गार्थिनाम् एव समस्तेषु च वस्तुषु ॥  
+यद् यद् इष्टतमं लोके यद् अन्यद् उपकारकम् ॥  
+तत् तद् एव द्विजातिभ्यः प्रदेयं हितम् इच्छता ॥ ५८ ॥
+
+**Translation 22.58.** “Those good men who desire heaven should give twice-born men whatever objects are most beloved and most useful in the world, if they seek their welfare.”
+
+**22.59 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् उक्तो धर्म-राजेन प्रीतात्मा स्व-गृहं द्विजः ॥  
+आनीतो यम-दूतेन यथोक्तं तेन चाकरोत् ॥ ५९ ॥
+
+**Translation 22.59.** Bhīṣma said: Thus instructed by Dharmarāja [Yama], the Brahmin returned joyfully to his house, brought back by Yama's messenger, and performed all that was prescribed.
+
+**22.60 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र तिल-दान-परो भव ॥  
+तिलेभ्यः प्राप्यते सर्वं स्वर्गो मोक्षश् च भारत ॥ ६० ॥
+
+**Translation 22.60.** Therefore you too, king, should be devoted to gifts of sesame. From sesame one obtains everything, even heaven and liberation, descendant of Bharata.
+
+*Textual reading (transcript → adopted):* `सवै` → `सर्वं`; `स्वर्गे` → `स्वर्गो`.
+
+**22.61 — Devanagari mūla**
+
+वासुदेवं समुद्दिश्य सर्व-दानानि भारत । वैष्णवेभ्यः प्रयत्नेन दातव्यानि मनीषिभिः ॥ ६१ ॥
+
+**Translation 22.61.** Wise men should diligently give every kind of gift to devotees of Viṣṇu, dedicating it to Vāsudeva, O descendant of Bharata.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये तिलदान-महिमोपाख्यानं नाम द्वाविंशो ऽध्यायः ॥ २२ ॥
+
+**Translation of colophon.** Thus ends Chapter 22, concerning The merit of giving sesame, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 23 — The story of King Nṛga**
+**नृगोपाख्यानम्**
+
+**23.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+अपहृत्य नरो यो गां ब्राह्मणाय प्रयच्छति ॥  
+तस्य पुण्य-फलं यत् स्यात् तन् मे ब्रूहि पितामह ॥ १ ॥
+
+**Translation 23.1.** Yudhiṣṭhira said: Grandfather, tell me what merit accrues to a man who takes another's cow and gives it to a Brahmin.
+
+**23.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अपहृत्य नरो राजन् गां ददाति द्विजातये ॥  
+तस्य दान-फलं नास्ति नरकं चैव गच्छति ॥ २ ॥
+
+**Translation 23.2.** Bhīṣma said: King, a man who seizes a cow and gives it to a twice-born man gains no merit from the gift and goes to hell.
+
+**23.3 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+वासुदेवस्य संवादं नृगस्य च महात्मनः ॥ ३ ॥
+
+**Translation 23.3.** Here they relate an ancient history, a dialogue between Vāsudeva and the great King Nṛga.
+
+**23.4 — Devanagari mūla**
+
+निवसन्ति पुरा राजन् द्वारावत्यां च मानवाः ॥  
+सिद्धैः साध्यैश् च देवैश् च नरैः पुण्य-कृतैः सह ॥ ४ ॥
+
+**Translation 23.4.** In ancient times, king, men lived in Dvāravatī together with perfected beings, celestial Sādhyas, gods and other people of merit.
+
+*Textual reading (transcript → adopted):* `पुण्यकृतेः` → `पुण्य-कृतैः`.
+
+**23.5 — Devanagari mūla**
+
+तस्मिन्न् एव हि देशे तु महान् कूपो व्यवस्थितः । अदृश्यत महा-रूपस् तृण-वीरुत्-समाकुलः ॥ ५ ॥
+
+**Translation 23.5.** In that region stood a great well, overgrown with grasses and creepers, so deep that its interior could scarcely be seen.
+
+**23.6 — Devanagari mūla**
+
+पुरातनेष्टका-युक्तः पाताल इव दुर्दृशः ॥  
+एकस्मिन् दिवसे तत्र यदुदेव-कुमारकाः ॥ ६ ॥
+
+**Translation 23.6.** Built of old bricks, it was hard to look into, like the netherworld. One day the young princes of the Yadu family came there.
+
+**23.7 — Devanagari mūla**
+
+सत्त्वं पतितम् आलोक्य बभूवुः करुणान्विताः । तस्य चोद्धरणे यत्नं चक्रुस् ते चाप्य् अनेकशः ॥ ७ ॥
+
+**Translation 23.7.** They saw a creature that had fallen into it and were moved to pity. Repeatedly they tried to draw it out.
+
+*Textual reading (transcript → adopted):* `बभ्रुवुः` → `बभूवुः`.
+
+**23.8 — Devanagari mūla**
+
+ते तु चर्म-मयैः पाशैस् तं बद्ध्वा पर्वतोपमम् ॥  
+नाशक्नुवन् समुद्धर्तुं ततः कृष्णं न्यवेदयन् ॥ ८ ॥
+
+**Translation 23.8.** They bound the mountain-sized creature with leather ropes but could not lift it. So they reported the matter to Kṛṣṇa.
+
+*Textual reading (transcript → adopted):* `बद्धा` → `बद्ध्वा`.
+
+**23.9 — Devanagari mūla**
+
+स वासुदेवेन समुद्धृतस् तदा पृष्टश् च तस्मै प्रणिपत्य राजन् ॥  
+निवेदयामास जनार्दनाय कथां मयीं चात्ममयीं नृगाख्याम् ॥ ९ ॥
+
+**Translation 23.9.** Vāsudeva then drew it out. Questioned by him, the being bowed and related to Janārdana his own story, the story of Nṛga.
+
+*Textual reading (transcript → adopted):* `कथामयीं` → `कथां मयीं`.
+
+**23.10 — Devanagari mūla**
+
+तथा ब्रुवाणं तम् उवाच माधवः शुभं त्वया कर्म कृतं न पापकम् ॥  
+कथं भवान् दुर्गतिम् ईदृशीं गतः सहस्र-संख्या-नियुतं तथायुतम् ॥ १० ॥
+
+**Translation 23.10.** Mādhava said: “You performed good deeds, not evil. How did you fall into such misery, after gifts counted by thousands, millions and tens of millions?”
+
+**23.11 — Devanagari mūla**
+
+परं च कोटी-शतमर्बुदोत्तरं त्वया पुरा दत्तम् इतीह शुश्रुम ॥  
+क्व तन् महा-दान-फलं गतं तव त्वया यद् ईदृग्-व्यसनं समाश्रितम् ॥ ११ ॥
+
+**Translation 23.11.** “We have heard that you gave away hundreds of crores and countless other treasures. Where has all the fruit of your great charity gone, since such disaster has overtaken you?” [The number terms are hyperbolic.]
+
+*Textual reading (transcript → adopted):* `क` → `क्व`.
+
+**23.12 — Devanagari mūla**
+
+नृग उवाच ॥  
+द्विजस्य गौः परिभ्रष्टा समेता मम गो-धनैः ॥  
+अजानता मया दत्ता विप्रस्यान्यस्य माधव ॥ १२ ॥
+
+**Translation 23.12.** Nṛga said: A Brahmin's cow strayed into my herds, Mādhava, and without knowing it I gave that cow to another Brahmin.
+
+**23.13 — Devanagari mūla**
+
+सो ऽपश्यत् पथि गच्छन्तीं तां गां पर-गृहे द्विजः ॥  
+ममेयम् इति चोवाच प्रथमं यस्य साभवत् ॥ १३ ॥
+
+**Translation 23.13.** The original owner saw his cow passing along the road toward another man's home and said, “This is mine.”
+
+**23.14 — Devanagari mūla**
+
+ताव् उभौ समनुप्राप्तौ विवदन्तौ ममान्तिके ॥  
+भवान् दातापहर्ता च माम् एव पुनर् ऊचतुः ॥ १४ ॥
+
+**Translation 23.14.** Both Brahmins came before me in dispute, saying to me, “You are both the giver and the taker of this cow.”
+
+**23.15 — Devanagari mūla**
+
+ततः सहस्र-संख्येन गवां विनिमयेन तम् ॥  
+याचे प्रतिग्रहीतारं स तु माम् अब्रवीद् इदम् ॥ १५ ॥
+
+**Translation 23.15.** I pleaded with the recipient to exchange it for thousands of cows, but he answered me:
+
+**23.16 — Devanagari mūla**
+
+धन्या धेनुर् बहु-क्षीरा सुरूपा बल-संयुता ॥  
+न सा शक्या मया त्यक्तुं सम्पीत्वा च पयो नृप ॥ १६ ॥
+
+**Translation 23.16.** “This blessed cow gives abundant milk, is beautiful and strong. Having drunk her milk, king, I cannot relinquish her.”
+
+**23.17 — Devanagari mūla**
+
+ततस् तम् अपरं विप्रं ययाचे नियमं प्रति ॥  
+गवां सहस्रं धेनूनां नियुतं प्रतिगृह्यताम् ॥ १७ ॥
+
+**Translation 23.17.** Then I begged the other Brahmin to accept instead a thousand cows, indeed ten million milch cows [according to the text].
+
+**23.18 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+न राजन् प्रतिगृह्णामि शक्तो ऽहं स्वस्य कर्मणा ॥  
+सैषा गौर् दीयतां मह्यम् इत्य् उक्त्वा मां स जग्मिवान् ॥ १८ ॥
+
+**Translation 23.18.** The Brahmin said: “No, king, I shall not accept them. I am capable of living by my own work. Give me back this very cow!” So saying, he went away.
+
+**23.19 — Devanagari mūla**
+
+नृग उवाच ॥  
+परस्पर-विवादेन स्पर्द्धाक्रान्तौ द्विजोत्तमौ ॥  
+विगणय्य तु मां कृष्ण प्रयातौ स्व-गृहं प्रति ॥ १९ ॥
+
+**Translation 23.19.** Nṛga said: Those two excellent Brahmins, contending with one another, paid me no heed, Kṛṣṇa, and went to their respective homes.
+
+*Textual reading (transcript → adopted):* `स्पर्द्धाकांतौ` → `स्पर्द्धाक्रान्तौ`.
+
+**23.20 — Devanagari mūla**
+
+एतस्मिन्न् एव काले तु नोदितः काल-कर्मणा ॥  
+यम-लोकम् इतः प्राप्तो धर्म-राजम् उपागतः ॥ २० ॥
+
+**Translation 23.20.** At that time I too, impelled by Time and the fruits of my deeds, departed this world and came before Dharmarāja in Yama's realm.
+
+**23.21 — Devanagari mūla**
+
+ततः स पूजयित्वा मां प्रोवाच भगवान् यमः ॥  
+नान्तः संख्यायते राजंस् तव पुण्यस्य कर्मणः ॥ २१ ॥
+
+**Translation 23.21.** Lord Yama honored me and said: “There is no end that can be counted to your meritorious deeds, king.”
+
+**23.22 — Devanagari mūla**
+
+यावत्यः सिकता भूमौ यावत्यो दिवि तारकाः ॥  
+यावत्यो वर्ष-धाराश् च तावतीर् गा भवान् ददौ ॥ २२ ॥
+
+**Translation 23.22.** “As numerous as grains of sand upon earth, stars in the sky, and showers of rain are the cows you have given.”
+
+**23.23 — Devanagari mūla**
+
+अस्ति चैव कृतं पापम् अज्ञानात् तद् अपि त्वया ॥  
+तद् भुङ्क्ष्व पातकं पूर्वं पश्चाद् अपि यथेच्छसि ॥ २३ ॥
+
+**Translation 23.23.** “But you have also committed an evil deed unknowingly. Choose to experience that sin first, or the reward of your virtue, as you desire.”
+
+*Textual reading (transcript → adopted):* `तद्भुदेव` → `तद् भुङ्क्ष्व`.
+
+**23.24 — Devanagari mūla**
+
+शुभाशुभानां राजेन्द्र नास्ति नाशो हि कर्मणाम् ॥  
+प्रायश्चित्तं मुनि-प्रोक्तं तत्रैव कुरुते च यः ॥  
+तस्य तत्रैव तत् पापं विनाशम् उपगच्छति ॥ २४ ॥
+
+**Translation 23.24.** “Good and bad actions do not simply vanish, great king; yet the one who performs the expiation prescribed by sages sees the relevant sin destroyed.”
+
+**23.25 — Devanagari mūla**
+
+अक्षयं भवतो पुण्यं न चास्ते क्षय-कारकम् ॥  
+धर्मं भुक्त्वा तथा पूर्वं ततः पापम् अवाप्स्यसि ॥ २५ ॥
+
+**Translation 23.25.** “Your merit is imperishable and has no natural terminus. You may first enjoy the reward of righteousness and afterwards suffer the fruit of sin.” [This seems to qualify the foregoing description.]
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मं`.
+
+**23.26 — Devanagari mūla**
+
+नृग उवाच ॥  
+प्राक् तु पापम् उपभोक्ष्ये ऽहं पश्चाच् छुभम् अपि प्रभो ॥  
+रक्षतो न क्षयो ऽस्य स्याद् भुञ्जानस्य क्षयो हि सः ॥ २६ ॥
+
+**Translation 23.26.** Nṛga said: “I will suffer the sin first and receive the good later, lord. A treasure preserved is not depleted, but one enjoyed is spent.”
+
+*Textual reading (transcript → adopted):* `प्राक्कू` → `प्राक् तु`; `स्यालुंजानस्य` → `भुञ्जानस्य`; `क्षयों हसः` → `क्षयो हि सः`.
+
+**23.27 — Devanagari mūla**
+
+भोक्ष्ये ऽहं पापम् एवाहं पूर्वं सज्जन-गर्हितम् ॥  
+धर्म-राजं ब्रुवन्न् एवं पतितो ऽस्कि मही-तले ॥ २७ ॥
+
+**Translation 23.27.** “Let me first suffer the blameworthy sin.” As I was saying this to Dharmarāja, I fell to the surface of the earth.
+
+**23.28 — Devanagari mūla**
+
+अश्रौषं पृष्ठतश् चाहं यमस्योच्चैः पुनः पुनः ॥  
+वासुदेवः समुद्धर्ता पापान्ते भविता तव ॥ २८ ॥
+
+**Translation 23.28.** Again and again I heard Yama call out behind me: “When that sin is exhausted, Vāsudeva will become your deliverer.”
+
+**23.29 — Devanagari mūla**
+
+कूपे त्व् अहम् अथात्मानम् अपश्यं पतितं ततः ॥  
+तिर्यग्योनिम् अनुप्राप्तं न तु माम् अजहात् स्मृतिः ॥ २९ ॥
+
+**Translation 23.29.** I found myself fallen into a well and had entered the womb of an animal, yet my memory did not leave me.
+
+**23.30 — Devanagari mūla**
+
+दानं स्वत्व-निवृत्ते स्यात् पर-स्वत्वोपपादने ॥  
+विपरीतं ततः कृत्वा पतितं पश्य मां विभो ॥ ३० ॥
+
+**Translation 23.30.** A donation occurs when ownership passes from oneself to another. Behold me fallen, Lord, because I acted contrary to that principle.
+
+**23.31 — Devanagari mūla**
+
+त्वया तु तारितो ह्य् अद्य देव-देव जगत्-पते ॥  
+दामोदर हृषीकेश पद्म-नाभ जनार्दन ॥ ३१ ॥
+
+**Translation 23.31.** Today you have delivered me, Lord of gods and of the universe—Dāmodara, Hṛṣīkeśa, Padmanābha, Janārdana!
+
+**23.32 — Devanagari mūla**
+
+नारायण सहस्राक्ष सर्व-लोक-परायण । अनुजानीहि मां कृष्ण गच्छामि त्रिदशालयम् ॥ ३२ ॥
+
+**Translation 23.32.** Nārāyaṇa, thousand-eyed Lord, refuge of every world, grant me permission, Kṛṣṇa, to proceed to heaven.
+
+**23.33 — Devanagari mūla**
+
+ततस् त्रैलोक्य-नाथेन सो ऽनुज्ञातः प्रणम्य तम् ॥  
+दिव्यं विमानम् आरुह्य दिव्य-रूपो दिवं ययौ ॥ ३३ ॥
+
+**Translation 23.33.** The Lord of the three worlds granted permission. Bowing to him, Nṛga assumed a divine form, mounted a celestial chariot and went to heaven.
+
+**23.34 — Devanagari mūla**
+
+अथ तस्मिन् दिवं याते विमानेन नृगे नृपे ॥  
+वासुदेवो जगादेदं स्व-कुमारान् जगत्-पतिः ॥ ३४ ॥
+
+**Translation 23.34.** When King Nṛga had departed in his chariot, Vāsudeva, Lord of the universe, addressed his own sons.
+
+**23.35 — Devanagari mūla**
+
+श्रीभगवान् उवाच ॥  
+ब्राह्मण-स्वं न हर्तव्यं पुरुषेण कदाचन ॥  
+ब्राह्मण-स्वं हृतं हन्याद् एनं ब्राह्मण-गौरिव ॥ ३५ ॥
+
+**Translation 23.35.** The Blessed Lord said: A person must never seize the property of a Brahmin. Stolen Brahmin property destroys the taker like [the offense involving] a Brahmin's cow. [The comparison is defective.]
+
+*Textual reading (transcript → adopted):* `इन्यालगं` → `हन्याद् एनं`.
+
+**23.36 — Devanagari mūla**
+
+शतं गवां च यो दद्याद् एकाम् अपि हरेत् तु यः ॥  
+वरम् एका च नो दत्ता न तु दत्तं गवां शतम् ॥ ३६ ॥
+
+**Translation 23.36.** Even if a man gives a hundred cows but steals one, it would have been better for him not to have given the hundred.
+
+**23.37 — Devanagari mūla**
+
+ब्रह्म-स्वेन तु पुष्टानि वाहनानि बलानि च ॥  
+विनाशम् उपगच्छन्ति शनैर् मेघा इवाम्बरे ॥ ३७ ॥
+
+**Translation 23.37.** Vehicles and armies sustained by confiscated Brahmin property gradually perish, like clouds dissipating in the sky.
+
+**23.38 — Devanagari mūla**
+
+महान् अपि दहन् वह्निः सलिलेन प्रशाम्यति ॥  
+ब्रह्म-स्व-वह्नेर् दहतः शमोपायो न विद्यते ॥ ३८ ॥
+
+**Translation 23.38.** Even a great blazing fire can be extinguished with water; but no means is known to quench the burning fire of stolen Brahmin property.
+
+**23.39 — Devanagari mūla**
+
+ब्रह्म-स्वं प्रणयाद् भुक्तं दहत्य् आ-सप्तमं कुलम् ॥  
+विक्रमेण तु भुक्तं तद् दश पूर्वान् दशापरान् ॥ ३९ ॥
+
+**Translation 23.39.** Brahmin property appropriated under the guise of affection burns a family to the seventh generation; taken by force it burns ten ancestors and ten descendants.
+
+**23.40 — Devanagari mūla**
+
+षष्टिर् वर्ष-सहस्राणि षष्टिर् वर्ष-शतानि च ॥  
+ब्रह्म-स्व-हारी पुरुषो विष्ठायां जायते कृमिः ॥ ४० ॥
+
+**Translation 23.40.** The man who steals a Brahmin's property is born as a worm in excrement for sixty thousand years and six thousand more. [The duration follows the source's wording.]
+
+**23.41 — Devanagari mūla**
+
+अश्मानम् अप्य् उपायेन लोहं वा जरयेन् नरः । न तु कश्चिद् उपायो ऽस्ति ब्रह्म-स्वं येन जीर्यति ॥ ४१ ॥
+
+**Translation 23.41.** A man may by some means digest even stone or iron; there is no means by which stolen Brahmin property can be digested.
+
+**23.42 — Devanagari mūla**
+
+ब्रह्म-स्वाद् दुर्जरतरं नान्यल् लोके ऽस्ति किञ्चन । अमन्त्रकम् अभैषज्यं तद् धि हालाहलं विषम् ॥ ४२ ॥
+
+**Translation 23.42.** Nothing in the world is harder to digest than Brahmin property. It is a halāhala poison without mantra or medicine.
+
+*Textual reading (transcript → adopted):* `ब्रह्मस्वाहुज्र्जरतरं` → `ब्रह्म-स्वाद् दुर्जरतरं`; `नान्यलोकेऽस्ति` → `नान्यल् लोके ऽस्ति`; `अमंत्र कम भैषज्यं` → `अमन्त्रकम् अभैषज्यं`.
+
+**23.43 — Devanagari mūla**
+
+हालाहलाद् अपि विषाद् ब्रह्म-स्वं कष्टम् उच्यते ॥  
+विषम् एकाकिनं हन्ति ब्रह्म-स्वं पुत्र-पौत्रकम् ॥ ४३ ॥
+
+**Translation 23.43.** Stolen Brahmin property is said to be even more terrible than halāhala poison: poison kills the one person, but this property destroys sons and grandsons too.
+
+*Textual reading (transcript → adopted):* `विषमेकाकिनं इति` → `हन्ति`.
+
+**23.44 — Devanagari mūla**
+
+वने वन-तरून् अग्निर् दहन् मूलानि रक्षति ॥  
+कुलं समूलं दहति ब्रह्म-स्वारणि-पावकः ॥ ४४ ॥
+
+**Translation 23.44.** Fire burning the trees of a forest leaves their roots, but the fire kindled from Brahmin property burns a family down to its roots.
+
+**23.45 — Devanagari mūla**
+
+तस्माद् दावाग्निवद् दाहि विषवच् च सुदुर्जरम् ॥  
+ब्रह्म-स्वं नापहर्तव्यं पुरुषेण हितैषिणा ॥ ४५ ॥
+
+**Translation 23.45.** Therefore a person who seeks his own welfare must never seize Brahmin property, which burns like wildfire and is exceedingly hard to digest like poison.
+
+**23.46 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् उक्त्वा पुण्डरीकाक्षो भगवान् भुवनेश्वरः ॥  
+पावनः सर्व-भूतानां ययौ द्वारावतीं पुरीम् ॥ ४६ ॥
+
+**Translation 23.46.** Bhīṣma said: Having spoken thus, the lotus-eyed Blessed Lord, sovereign of worlds and purifier of all creatures, returned to the city of Dvāravatī.
+
+**23.47 — Devanagari mūla**
+
+सद्भिः समागमः पार्थ कदाचिन् नाफलो भवेत् ॥  
+विमुक्तो नरकाद् राजा नृगः साधु-समागमात् ॥ ४७ ॥
+
+**Translation 23.47.** An encounter with good people, Pārtha, is never fruitless. Through contact with a holy person, King Nṛga was freed from his hellish condition.
+
+**23.48 — Devanagari mūla**
+
+साधूनां दर्शनं स्पर्शः कीर्तनं स्मरणं तथा ॥  
+तीर्थाणाम् इव पुण्यानां सर्वम् एवेह पावनम् ॥ ४८ ॥
+
+**Translation 23.48.** The sight, touch, praise and remembrance of the good are all purifying here, just like sacred places of pilgrimage.
+
+**23.49 — Devanagari mūla**
+
+एतज् ज्ञात्वा त्वया सन्तः उपास्या हि प्रयत्नतः ॥  
+ब्रह्म-स्वं न च हर्तव्यं यदीच्छसि परां गतिम् ॥ ४९ ॥
+
+**Translation 23.49.** Knowing this, you should diligently attend upon the good; and if you wish for the highest destiny, do not seize Brahmin property.
+
+**23.50 — Devanagari mūla**
+
+स्वम् एव दद्यात् सुपरीक्ष्य धर्म-वित् पर-स्व-दानं हि परत्र नाशनम् ॥  
+द्विजोत्तम-स्वं हरतः सुदुर्मतेर् विशेषतः कष्ट-गतिं विचिन्तय ॥ ५० ॥
+
+**Translation 23.50.** The knower of dharma should examine carefully and give only what belongs to him; donating another's property leads to ruin beyond death. Consider especially the miserable fate of the foolish man who takes an excellent Brahmin's possessions.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये नृगोपाख्यानं नाम त्रयोविंशो ऽध्यायः ॥ २३ ॥
+
+**Translation of colophon.** Thus ends Chapter 23, concerning The story of King Nṛga, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 24 — The dialogue of Cyavana and Nahuṣa**
+**च्यवन-नहुष-संवादोपाख्यानम्**
+
+**24.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+साधूनां सङ्गमे वासे के गुणाः परिकीर्तिताः ॥  
+महा-भागवतानां यत् तद् ब्रूहि त्वं पितामह ॥ १ ॥
+
+**Translation 24.1.** Yudhiṣṭhira said: What benefits are said to come from meeting and dwelling with holy people, especially the great devotees of the Lord? Tell me, grandfather.
+
+**24.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+नहुषस्य च संवादं महर्षेश् च्यवनस्य च ॥ २ ॥
+
+**Translation 24.2.** Bhīṣma said: Here they relate an ancient history, the dialogue between Nahuṣa and the great sage Cyavana.
+
+*Textual reading (transcript → adopted):* `महर्षे च्यवनस्य` → `महर्षेश् च्यवनस्य`.
+
+**24.3 — Devanagari mūla**
+
+भार्गवश् च्यवनो नाम महर्षिः सुमहातपाः । उदवास-समारम्भो बभूव किल भारत ॥ ३ ॥
+
+**Translation 24.3.** There lived a great, intensely austere sage of the Bhṛgu lineage named Cyavana, descendant of Bharata, who undertook a discipline of dwelling in water.
+
+**24.4 — Devanagari mūla**
+
+निहत्य कामं क्रोधं च द्रोहं निद्रां मदं तथा ॥  
+गङ्गा-यमुनयोर् मध्ये विवेश सलिलाशये ॥ ४ ॥
+
+**Translation 24.4.** Having conquered desire, anger, malice, sleep and pride, he entered a pool between the Gaṅgā and the Yamunā.
+
+*Textual reading (transcript → adopted):* `कोधं` → `क्रोधं`; `द्रोह` → `द्रोहं`.
+
+**24.5 — Devanagari mūla**
+
+तं गङ्गा यमुना चैव सरितश् चानुगास् तथा ॥  
+प्रदक्षिणम् ऋषिं चक्रुर् न चैनं प्रत्य् अपीडयन् ॥ ५ ॥
+
+**Translation 24.5.** The Gaṅgā, Yamunā and the streams flowing into them went around the sage respectfully and did not disturb him.
+
+**24.6 — Devanagari mūla**
+
+ततः कदाचित् तं देशम् अगमन् मत्स्य-जीविनः ॥  
+प्रसार्य जालं सुमहत् सर्वं चाकृष्य जलात् ॥ ६ ॥
+
+**Translation 24.6.** One day fishermen came to that spot, spread a very large net and drew it all up from the water.
+
+*Textual reading (transcript → adopted):* `चाचक्षुर्जलात्` → `चाकृष्य जलात्`.
+
+**24.7 — Devanagari mūla**
+
+अथ ते सह मत्स्यैस् तु निषादा बल-दर्पिताः ॥  
+तस्माद् उत्तारयामासुः सलिलाद् भृगु-नन्दनम् ॥ ७ ॥
+
+**Translation 24.7.** Together with the fish, those strong, confident fishermen drew the descendant of Bhṛgu out of the river.
+
+**24.8 — Devanagari mūla**
+
+तं दृष्ट्वा दीर्घ-तपसं कैवर्त्ता भय-पीडिताः ॥  
+शिरोभिः प्रणिपत्योर्व्याम् इदं वचनम् अब्रुवन् ॥ ८ ॥
+
+**Translation 24.8.** Seeing the sage of long austerities, the fishermen were terrified, bowed their heads to the ground and addressed him:
+
+**24.9 — Devanagari mūla**
+
+कैवर्त्ता ऊचुः ॥  
+अज्ञानात् कृत-पापानाम् अस्माकं क्षन्तुम् अर्हसि ॥  
+कुर्मः प्रियं ते ऽद्य तस्मात् त्वम् आज्ञापय पुत्रकान् ॥ ९ ॥
+
+**Translation 24.9.** The fishermen said: “Forgive us for the sin committed in ignorance. We wish to please you today; command us, your children.”
+
+*Textual reading (transcript → adopted):* `क्षेतुमर्ह सि` → `क्षन्तुम् अर्हसि`.
+
+**24.10 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+स मुनिस् तन् महद् दृष्ट्वा मत्स्यानां कदनं कृतम् ॥  
+कृपया परयाविष्टस् तान् उवाच सुदुःखितः ॥ १० ॥
+
+**Translation 24.10.** Bhīṣma said: The sage saw the great destruction wrought among the fish and, overwhelmed with profound compassion, spoke to them in sorrow.
+
+**24.11 — Devanagari mūla**
+
+मरणं विक्रयं वापि मत्स्यैर् यास्याम्य् अहं सह ॥  
+संवासान् नोत्सहे त्यक्तुं दीनान् एतान् सुदुःखितान् ॥ ११ ॥
+
+**Translation 24.11.** “I shall undergo death or sale together with the fish; I cannot bring myself to abandon these miserable creatures after sharing their dwelling.”
+
+**24.12 — Devanagari mūla**
+
+दुःखितानीह भूतानि पश्यन् दुःखैः पृथग्-विधैः ॥  
+केवलात्म-हितेच्छुर् यः को नृशंसतरस् ततः ॥ १२ ॥
+
+**Translation 24.12.** “What man could be more cruel than one who watches creatures endure many kinds of suffering yet desires only his own welfare?”
+
+*Textual reading (transcript → adopted):* `केवलात्महितेच्छो यः` → `केवलात्म-हितेच्छुर् यः`.
+
+**24.13 — Devanagari mūla**
+
+अहो सर्वेषु कारुण्यम् आत्मार्थे सुखम् इच्छताम् ॥  
+ज्ञानिनाम् अपि यच् चैतत् केवलात्म-हितोद्यमः ॥ १३ ॥
+
+**Translation 24.13.** “Alas, how little compassion there is for all beings among those seeking happiness for themselves, even among the learned who busy themselves only with their own good!” [The construction is somewhat corrupt.]
+
+**24.14 — Devanagari mūla**
+
+ज्ञानिनो ऽपि यदा स्वार्थम् आश्रित्य ध्यानम् आस्थिताः ॥  
+तदा संसार-दुःखार्त्ताः कं यान्ति शरणं प्रजाः ॥ १४ ॥
+
+**Translation 24.14.** “If even those who know the truth take up meditation seeking their own advantage alone, to whom will the people afflicted by the suffering of saṃsāra turn for refuge?”
+
+*Textual reading (transcript → adopted):* `यदापार्थमाश्रित्य` → `यदा स्वार्थम् आश्रित्य`.
+
+**24.15 — Devanagari mūla**
+
+अहो मीनाः स्फुरन्त्य् एते लुठन्ति च तथा तथा ॥  
+बलिनो ऽपि महा-कायाः सूर्यांशु-परिपीडिताः ॥ १५ ॥
+
+**Translation 24.15.** “See these fish writhing and thrashing. Even the powerful, large-bodied ones are distressed by the sun's rays.”
+
+**24.16 — Devanagari mūla**
+
+दृष्ट्वा च बधिर-व्यङ्गान् अनाथान् रोगिणस् तथा ॥  
+दया न जायते यस्य मूढः सो ऽतीव मे मतः ॥ १६ ॥
+
+**Translation 24.16.** “One who sees the deaf, disabled, helpless and sick yet feels no pity is, in my opinion, utterly foolish.”
+
+**24.17 — Devanagari mūla**
+
+प्राण-संशयम् आपन्नं प्राणिनं भय-विह्वलम् ॥  
+यो न रक्षेत् समर्थः सन् स पापां गतिम् आप्नुयात् ॥ १७ ॥
+
+**Translation 24.17.** “Whoever can rescue a living creature in danger of death, overcome by fear, but fails to do so, obtains an evil destiny.”
+
+**24.18 — Devanagari mūla**
+
+अपहृत्यार्तिं मत्स्यानां सुखं यद् उपजायते ॥  
+तस्य स्वर्गापवर्गौ वा कलां नार्हति षोडशीम् ॥ १८ ॥
+
+**Translation 24.18.** “The happiness gained by relieving the suffering of fish is worth more than even a sixteenth part of heaven or liberation. [The transmitted comparison is grammatically reversed and uncertain.]”
+
+*Textual reading (transcript → adopted):* `अपहृत्यार्ति` → `अपहृत्यार्तिं`.
+
+**24.19 — Devanagari mūla**
+
+तस्माद् एतान् अहं दीनांस् त्यक्त्वा मीनान् सुदुःखितान् ॥  
+ब्रह्मणो ऽपि पदं नोश्मः किं पुनस् त्रिदशालयम् ॥ १९ ॥
+
+**Translation 24.19.** “Thus I do not desire even Brahmā's realm if I must abandon these poor, terribly suffering fish, much less the dwelling of the gods.”
+
+**24.20 — Devanagari mūla**
+
+न करिष्ये च युष्माकम् आशा-च्छेदं कदाचन ॥  
+निवेदयत मां राज्ञः स च मूल्यं प्रदास्यति ॥ २० ॥
+
+**Translation 24.20.** “Nor shall I ever frustrate your hopes. Report my case to the king; he will pay a price for me.”
+
+*Textual reading (transcript → adopted):* `शुस्माकमाशाच्छेदं` → `युष्माकम् आशा-च्छेदं`.
+
+**24.21 — Devanagari mūla**
+
+एवं निशम्य वचनं निषादा जात-सम्भ्रमाः ॥  
+गत्वा राज्ञे च तत् सर्वं नहुषाय न्यवेदयन् ॥ २१ ॥
+
+**Translation 24.21.** Hearing these words, the frightened fishermen went to King Nahuṣa and related everything.
+
+**24.22 — Devanagari mūla**
+
+इति संश्रुत्य धर्मात्मा धर्म-भक्ति-समन्वितः ॥  
+भयेन च समाविष्टो मुनि-प्रवर-शङ्कया ॥ २२ ॥
+
+**Translation 24.22.** The righteous king, devoted to dharma, heard this and was filled with fear at the thought of offending the eminent sage.
+
+**24.23 — Devanagari mūla**
+
+विसृज्य सेनां तत्रैव राज्याश्रम-परिच्छदम् ॥  
+त्वरितः प्रययौ तत्र सहामात्य-पुरोहितैः ॥ २३ ॥
+
+**Translation 24.23.** Leaving his army and the apparatus of kingship where they were, he hurried there with his ministers and priest.
+
+**24.24 — Devanagari mūla**
+
+स दृष्ट्वा सूर्य-संकाशं च्यवनं शंसित-व्रतम् ॥  
+ज्ञात्वा भार्गवम् एकाग्रं ध्यान-योग-परायणम् ॥ २४ ॥
+
+**Translation 24.24.** He beheld Cyavana, radiant as the sun, faithful to his vows, and recognized the Bhārgava sage, absorbed in meditation and yoga.
+
+**24.25 — Devanagari mūla**
+
+स पूजयित्वा विधिवद् वेद-कल्पं नराधिपः ॥  
+प्रोवाच भगवन् ब्रूहि किं करोमि तवाज्ञया ॥ २५ ॥
+
+**Translation 24.25.** Having honored him properly, the king, who revered the Vedas, said, “Lord, command me; what shall I do?”
+
+**24.26 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+श्रमेण महता युक्ताः कैवर्त्ता दुःख-जीविनः ॥  
+मम तुल्यं प्रयच्छैभ्यो यथावद् राज-सत्तम ॥ २६ ॥
+
+**Translation 24.26.** Cyavana said: “These fishermen toil greatly and gain their living with difficulty. Give them my full equivalent value, best of kings.”
+
+*Textual reading (transcript → adopted):* `प्रयच्छेभ्यो` → `प्रयच्छैभ्यो`.
+
+**24.27 — Devanagari mūla**
+
+तथा मूल्य-प्रदानेन मत्स्यांस् त्वं धर्मम् आश्रितः ॥  
+एभ्यो मुञ्च यथा-कामं मा कार्षीस् त्वं ततो ऽन्यथा ॥ २७ ॥
+
+**Translation 24.27.** “Upon paying the proper price, release the fish to these men as you choose in accordance with dharma; do not act otherwise.”
+
+**24.28 — Devanagari mūla**
+
+यथा मूल्य-प्रदानेन करोम्य् आत्म-विमोचनम् । ततो मीनांश् च रक्षामि तन् मे मनसि निश्चितम् ॥ २८ ॥
+
+**Translation 24.28.** “It is my firm determination to redeem myself by a fair payment and then protect these fish.”
+
+**24.29 — Devanagari mūla**
+
+नहुष उवाच ॥  
+सहस्राणां शतं मूल्यं निषादेभ्यः प्रदीयताम् ॥  
+निष्क्रयाय भगवतो यथाहं भृगु-नन्दन ॥ २९ ॥
+
+**Translation 24.29.** Nahuṣa said: “Let a hundred thousand [coins] be given to the fishermen as the price of the venerable descendant of Bhṛgu.”
+
+*Textual reading (transcript → adopted):* `निष्क्रयायै` → `निष्क्रयाय`.
+
+**24.30 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+नाहं शत-स- सहस्रेण निष्क्रेयः पार्थिव त्वया ॥  
+सदृशं दीयतां मूल्यम् अमात्यैः परिचिन्तय ॥ ३० ॥
+
+**Translation 24.30.** Cyavana said: “You cannot redeem me for a hundred thousand, king. Consult your ministers and give a price equal to my worth.”
+
+*Textual reading (transcript → adopted):* `हस्रेण` → `सहस्रेण`.
+
+**24.31 — Devanagari mūla**
+
+नहुष उवाच ॥  
+यद् एतद् एव नो मूल्यं ततो भूयः प्रदीयताम् ॥ ३१ ॥
+
+**Translation 24.31.** Nahuṣa said: “If that is not our proper price, let more than that be given.”
+
+**24.32 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+आत्ममूल्यं न वक्तव्यं न तं लोकः प्रशंसति ॥  
+तस्मान् नाहं प्रवक्ष्यामि विद्मश् च नात्मनः स्तुतिम् ॥ ३२ ॥
+
+**Translation 24.32.** Cyavana said: “One should not declare one's own price; people do not praise such conduct. Therefore I will not name it, for we do not wish to praise ourselves.”
+
+**24.33 — Devanagari mūla**
+
+नाहं लक्षेण वा कोट्या ह्यर्थानाम् अधिकैस् तथा ॥  
+सदृशं दीयतां मूल्यं ब्राह्मणैः सह चिन्तय ॥ ३३ ॥
+
+**Translation 24.33.** “I am not to be purchased for a lakh, a crore, or still larger sums of wealth. Consult the Brahmins and offer an equivalent price.”
+
+*Textual reading (transcript → adopted):* `द्यर्थानाम्` → `ह्यर्थानाम्`.
+
+**24.34 — Devanagari mūla**
+
+नहुष उवाच ॥  
+अर्द्धराज्यं समस्तं वा निषादेभ्यः प्रदीयताम् ॥  
+एतन् मूल्यम् अहम् मन्ये किमल्पं मन्यसे द्विज ॥ ३४ ॥
+
+**Translation 24.34.** Nahuṣa said: “Let half the kingdom, or the entire kingdom, be given to the fishermen. I think that is your price; do you consider it too little, Brahmin?”
+
+**24.35 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+अर्द्धराज्यं समस्तं वा नाहम् अर्हामि पार्थिव ॥  
+सदृशं दीयतां मूल्यं मुनिभिः सह चिन्तय ॥ ३५ ॥
+
+**Translation 24.35.** Cyavana said: “Neither half the kingdom nor the whole kingdom is equal to my worth, king. Consult the sages and give an appropriate price.”
+
+*Textual reading (transcript → adopted):* `नाहमहमि` → `नाहम् अर्हामि`.
+
+**24.36 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+महर्षेस् तद्-वचः श्रुत्वा नहुषो भृश-दुःखितः ॥  
+चिन्तयामास दुःखार्तः सहामात्य-पुरोहितैः ॥ ३६ ॥
+
+**Translation 24.36.** Bhīṣma said: Hearing the great sage's words, Nahuṣa was deeply distressed and deliberated in anxiety with his ministers and priest.
+
+**24.37 — Devanagari mūla**
+
+गत्वा कश्चिद् ऋषिस् तत्र गविजात इति श्रुतः ॥  
+प्रोवाच नहुषं मा भैस् तोषयिष्याम्य् अहम् मुनिम् ॥ ३७ ॥
+
+**Translation 24.37.** Then there came a sage known as Gavijāta, who told Nahuṣa, “Have no fear. I shall satisfy the sage.”
+
+*Textual reading (transcript → adopted):* `कश्विदृषिस्तत्र` → `कश्चिद् ऋषिस् तत्र`.
+
+**24.38 — Devanagari mūla**
+
+नहुष उवाच ॥  
+ब्रूहि त्वं भगवन् मूल्यं मुनेर् अस्य महात्मनः ॥  
+परित्रायस्व माम् अस्माद् विषयं कुलं च मे ॥ ३८ ॥
+
+**Translation 24.38.** Nahuṣa said: “Tell me, lord, the value of this great sage. Save me, my domain and my family from this danger.”
+
+*Textual reading (transcript → adopted):* `तुलं` → `कुलं`.
+
+**24.39 — Devanagari mūla**
+
+हन्युर् द्विजाः सुसंक्रुद्धास् त्रैलोक्यम् अपि सेश्वरम् ॥  
+किं पुनर् मां तपोहीनं बाहुवीर्यपरायणम् ॥ ३९ ॥
+
+**Translation 24.39.** “Enraged Brahmins could destroy even the three worlds with their Lord; how much more easily could they destroy me, devoid of austerity and reliant upon the strength of my arms!”
+
+*Textual reading (transcript → adopted):* `पुनर्मी` → `पुनर् मां`.
+
+**24.40 — Devanagari mūla**
+
+गविजात उवाच ॥  
+तुल्या एते महाराज जगत्पूज्या द्विजोत्तमाः ॥  
+गावश् च देवास् तस्माद् गौ-मूल्यम् अस्य प्रदीयताम् ॥ ४० ॥
+
+**Translation 24.40.** Gavijāta said: “Great king, these foremost Brahmins are worthy of the world's reverence, and so are cows, who are divine. Therefore give a cow as his price.” [The equality expressed in the first clause is condensed.]
+
+*Textual reading (transcript → adopted):* `तस्माद्दौ-` → `तस्माद् गौ-`.
+
+**24.41 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तच् छ्रुत्वा वचनं राजा सहामात्य-पुरोहितैः ॥  
+हर्षेण महताविष्टः प्रोवाचेदं वचो मुनिम् ॥ ४१ ॥
+
+**Translation 24.41.** Bhīṣma said: Hearing these words, the king and his ministers and priest were overjoyed, and the king spoke to the sage.
+
+**24.42 — Devanagari mūla**
+
+नहुष उवाच ॥  
+उत्तिष्ठोत्तिष्ठ विप्रेंद्र गवा क्रीतो ऽसि भार्गव ॥  
+एतन्-मूल्यम् अहम् मन्ये तव धर्मभृतां वर ॥ ४२ ॥
+
+**Translation 24.42.** Nahuṣa said: “Rise, rise, excellent Brahmin! Descendant of Bhṛgu, you have been purchased for a cow. I deem this to be your fitting price, foremost supporter of dharma.”
+
+**24.43 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+उत्तिष्ठाम्य् एष राजेंद्र समं क्रीतो ऽस्मि ते ऽनघ । गोभिस् तुलं न जानामि पवित्रं परमं भुवि ॥ ४३ ॥
+
+**Translation 24.43.** Cyavana said: “I shall rise, king. You have purchased me for my proper equivalent, sinless one. I know nothing on earth more pure or equal to cows.”
+
+**24.44 — Devanagari mūla**
+
+गावः प्रदक्षिणीकार्या वंदनीयाश् च नित्यशः ॥  
+मंगलायतनं दध्युः सृष्टा ह्येताः स्वयंभुवा ॥ ४४ ॥
+
+**Translation 24.44.** “Cows should always be reverently circumambulated and honored. The self-born Creator made them an abode of auspiciousness.” [The transmitted word resembling “curds” is corrupt.]
+
+**24.45 — Devanagari mūla**
+
+अग्न्यागाराणि विप्राणां देवतायतनानि च । दीप्यंते पयसा यासां किं भूतमधिकं ततः ॥ ४५ ॥
+
+**Translation 24.45.** “The sacrificial firehouses of Brahmins and the temples of the gods shine through their milk. What being could be greater than a cow?”
+
+**24.46 — Devanagari mūla**
+
+गोमूत्रं गोमयं क्षीरं दधि सर्पिस् तथैव च ॥  
+गवां पञ्च पवित्राणि पुनन्ति सकलं जगत् ॥ ४६ ॥
+
+**Translation 24.46.** “Cow urine, dung, milk, curds and clarified butter are the five purifying substances of cows, and they purify the whole world.”
+
+*Textual reading (transcript → adopted):* `दघि` → `दधि`.
+
+**24.47 — Devanagari mūla**
+
+गावो ममाग्रतः सन्तु गावो मे सन्तु पृष्ठतः ॥  
+गावो मे हृदये चैव गवां मध्ये वसाम्य् अहम् ॥ ४७ ॥
+
+**Translation 24.47.** “May cows stand before me, may cows stand behind me; may cows dwell in my heart, and may I dwell among cows.”
+
+**24.48 — Devanagari mūla**
+
+एतन् नरो जपन् मन्त्रं त्रिसन्ध्यं नियतः शुचिः ॥  
+सर्व-दुःख-विनिर्मुक्तः सुखम् अत्यन्तम् अश्नुते ॥ ४८ ॥
+
+**Translation 24.48.** “A man who recites this mantra, restrained and pure, at the three junctions of the day becomes freed of every sorrow and enjoys supreme happiness.”
+
+*Textual reading (transcript → adopted):* `सुख- मत्यंतमक्षुते` → `सुखम् अत्यन्तम् अश्नुते`.
+
+**24.49 — Devanagari mūla**
+
+ग्रासम् अन्नं तृणैः सार्द्धं गवां दद्याच् चरुं सदा ॥  
+अकृत्वा स्वयम् आहारं स्वर्गलोकं स गच्छति ॥ ४९ ॥
+
+**Translation 24.49.** “He who gives cows a mouthful of food and grass, before eating himself, goes to heaven.” [The Sanskrit's additional word *caru* is uncertain.]
+
+*Textual reading (transcript → adopted):* `अक्कृत्वा` → `अकृत्वा`.
+
+**24.50 — Devanagari mūla**
+
+तेनाग्नयो हुताः सम्यक् पितरश् चैव तर्पिताः । देवाश् च पूजिताः सर्वे यो दद्याद् ग्रास-मात्रकम् ॥ ५० ॥
+
+**Translation 24.50.** “The man who gives even one mouthful to cows has thereby properly offered into the sacred fires, satisfied the ancestors and honored all the gods.”
+
+*Textual reading (transcript → adopted):* `दद्याद्रासमात्र- कम्` → `ग्रास-मात्रकम्`.
+
+**24.51 — Devanagari mūla**
+
+आदौ गावो हि यज्ञस्य मध्ये चान्ते च पार्थिव ॥  
+क्षरन्ति भागं देवानां क्षीराज्यम् अमृतं सदा ॥ ५१ ॥
+
+**Translation 24.51.** “Cows are at the beginning, middle and end of sacrifice, king, continually yielding to the gods their share in milk and clarified butter, like nectar.”
+
+**24.52 — Devanagari mūla**
+
+तस्माद् गावः प्रदातव्याः पूजनीयाश् च नित्यशः ॥  
+स्वर्गस्य संगमायैताः सोपानानीव निर्मिताः ॥ ५२ ॥
+
+**Translation 24.52.** “Therefore cows should regularly be honored and given away; they are as it were steps constructed to reach heaven.”
+
+*Textual reading (transcript → adopted):* `तस्माद्वावः` → `गावः`.
+
+**24.53 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एतच् छ्रुत्वा निषादास् ते गवां माहात्म्यम् उत्तमम् ॥  
+प्रणिपत्य महात्मानं ततस् तम् ऋषिम् अब्रुवन् ॥ ५३ ॥
+
+**Translation 24.53.** Bhīṣma said: Hearing this supreme greatness of cows, the fishermen bowed to the great sage and addressed him.
+
+**24.54 — Devanagari mūla**
+
+निषादा ऊचुः ॥  
+संभाषो दर्शन-स्पर्शः कीर्तनं स्मरणं तथा । पावनानि किलैतानि साधूनाम् इति शुश्रुम ॥ ५४ ॥
+
+**Translation 24.54.** The fishermen said: “We have heard that conversation with, sight of, touch of, praise of and remembrance of holy people are purifying.”
+
+**24.55 — Devanagari mūla**
+
+संभाषो दर्शनं चैव सहास्माभिः कृतं त्वया ॥  
+प्रसीद भगवंस् तस्माद् गौर् एषा प्रतिगृह्यताम् ॥ ५५ ॥
+
+**Translation 24.55.** “We have conversed with you and seen you. Therefore be gracious, lord, and accept this cow.”
+
+*Textual reading (transcript → adopted):* `द्वैौरेषा` → `गौर् एषा`.
+
+**24.56 — Devanagari mūla**
+
+च्यवन उवाच ॥  
+एष वः प्रतिगृह्णामि गाम् एतां मुक्त-किल्विषाः ॥  
+निषादा गच्छत स्वर्गे मत्स्यैः सार्द्धं जलोद्धृतैः ॥ ५६ ॥
+
+**Translation 24.56.** Cyavana said: “I accept this cow from you. Fishermen, freed from transgression, go to heaven together with the fish drawn from the water.”
+
+**24.57 — Devanagari mūla**
+
+यन् मया सुकृतं किंचिन् मनो-वाक-काय-कर्मभिः ॥  
+दुःखार्ता जन्तवः सर्वे तेन सन्तु सुखान्विताः ॥ ५७ ॥
+
+**Translation 24.57.** “Through whatever good I have performed in thought, speech or bodily action, may all suffering creatures obtain happiness!”
+
+**24.58 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ततस् तस्य प्रसादेन महर्षेर् भावितात्मनः ॥  
+निषादास् तेन वाक्येन सह कायैर् दिवं गताः ॥ ५८ ॥
+
+**Translation 24.58.** Bhīṣma said: By the grace and words of that spiritually accomplished great sage, the fishermen went to heaven with their bodies.
+
+**24.59 — Devanagari mūla**
+
+तान् दृष्ट्वा व्रजतः स्वर्गं निषादान् मत्स्यजीविनः ॥  
+सामात्य-भृत्य-सहितो ययौ परमं विस्मयम् ॥ ५९ ॥
+
+**Translation 24.59.** The king and all his ministers and attendants were astonished to see the fishermen go to heaven.
+
+*Textual reading (transcript → adopted):* `व्ययौ` → `ययौ`.
+
+**24.60 — Devanagari mūla**
+
+सेव्याः श्रेयो ऽर्थिभिः सन्तः पुण्य-तीर्थ-जलाश्रयाः ॥  
+क्षणोपासन-योगो ऽपि न तेषां निष्फलो भवेत् ॥ ६० ॥
+
+**Translation 24.60.** Holy people, dwelling like sacred bodies of water, should be served by those seeking the highest good; even a moment of serving them is not fruitless.
+
+**24.61 — Devanagari mūla**
+
+साधूंनां दर्शनं पुण्यं तीर्थभूता हि साधवः ॥  
+कालेन फलते तीर्थं सद्यः साधु-समागमः ॥ ६१ ॥
+
+**Translation 24.61.** The sight of a holy person is meritorious, for holy people are themselves sacred fords. A pilgrimage place yields its fruit in due time; association with a holy person yields fruit at once.
+
+**24.62 — Devanagari mūla**
+
+अथर्षि-च्यवनो धीमान् गविजातो महातपाः ॥  
+वराभ्यां च यथेच्छाभ्यां छन्दयामासतुर् नृपम् ॥ ६२ ॥
+
+**Translation 24.62.** Then the wise sage Cyavana and the great ascetic Gavijāta offered the king two boons of his own choosing.
+
+**24.63 — Devanagari mūla**
+
+ततः स वरयामास धर्मे बुद्धिं सुदुर्लभाम् ॥  
+तथेत्य् उक्त्वा ततः प्रीतौ तं नृपं प्रशशंसतुः ॥ ६३ ॥
+
+**Translation 24.63.** He chose a mind firmly set on dharma, something very difficult to obtain. Saying, “So be it,” the two were pleased and praised him.
+
+*Textual reading (transcript → adopted):* `प्रीतो` → `प्रीतौ`.
+
+**24.64 — Devanagari mūla**
+
+अहो धन्यो ऽसि राजेंद्र यत् ते धर्मे धृता मतिः ॥  
+धर्मे धीदुर्लभा पुंसां विशेषेण महीक्षिताम् ॥ ६४ ॥
+
+**Translation 24.64.** “How blessed you are, great king, that your mind is fixed on dharma! Such an inclination is rare among men, especially rulers.”
+
+**24.65 — Devanagari mūla**
+
+ध्रुवो राज्यान् मदो राज्ञां मोहश् च अपि मदाद् ध्रुवः ॥  
+मोहाद् ध्रुवश् च नरको राज्यं निन्दन्त्य् अतः बुधाः ॥ ६५ ॥
+
+**Translation 24.65.** “Kingship certainly brings pride, pride brings delusion, and delusion brings hell. Therefore the wise censure the allure of royal power.”
+
+*Textual reading (transcript → adopted):* `मदादद्ध्रुवः` → `मदाद् ध्रुवः`; `मोहाद्र्ध्रुवश्च` → `मोहाद् ध्रुवश् च`; `निदत्यतो` → `निन्दन्त्य् अतः`.
+
+**24.66 — Devanagari mūla**
+
+राज्यं हि बहु मन्यन्ते नरा विषयलोलुपाः ॥  
+मनीषिणस् तु पश्यन्ति तद् एव नरकोपमम् ॥ ६६ ॥
+
+**Translation 24.66.** “Men greedy for enjoyment place great value on rule, but the wise see that very kingship as resembling hell.”
+
+**24.67 — Devanagari mūla**
+
+तस्माल् लोक-द्वय-ध्वंसी न कर्तव्यो मदस् त्वया ॥  
+यदीच्छसि महाराज शाश्वतीं गतिम् आत्मनः ॥ ६७ ॥
+
+**Translation 24.67.** “Therefore you must not yield to pride, which ruins both this world and the next, if you seek an eternal destiny.”
+
+*Textual reading (transcript → adopted):* `तस्माल्लोकदय-` → `लोक-द्वय-`.
+
+**24.68 — Devanagari mūla**
+
+किं तु लोक-द्वय-ध्वंसी मदः परम-दारुणः ॥  
+भविष्यति महाराज तव नैवात्र संशयः ॥ ६८ ॥
+
+**Translation 24.68.** “Indeed this terribly destructive pride, ruinous to both worlds, will not be yours, great king; of this there is no doubt.” [The Sanskrit omits an expected negative, restored contextually.]
+
+**24.69 — Devanagari mūla**
+
+अतो हि मोक्ष्यसे राजन् प्रसादाद् आवयोर् ध्रुवम् ॥  
+यस्मात् प्रार्थितवान् आवां धर्मे बुद्धिं सुदुर्लभाम् ॥ ६९ ॥
+
+**Translation 24.69.** “You will surely escape such pride through our grace, king, because you asked us for that rare inclination toward dharma.”
+
+**24.70 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् उक्त्वा तौ महात्मानौ जग्मतुः स्व-स्वम् आश्रमम् ॥  
+नहुषो ऽपि वरं लब्ध्वा प्रहृष्टः प्राविशत् पुरम् ॥ ७० ॥
+
+**Translation 24.70.** Bhīṣma said: Having spoken thus, the two great souls returned to their own hermitages. Nahuṣa rejoiced at his boon and entered his city.
+
+**24.71 — Devanagari mūla**
+
+एतत् ते कथिता राजन् गुणाः सत्सु समागमे ॥  
+माहात्म्यं हि गवां चैव किं भूयः श्रोतुम् इच्छसि ॥ ७१ ॥
+
+**Translation 24.71.** “Thus I have told you, king, the benefits of associating with the good and the greatness of cows. What else would you like to hear?”
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये च्यवन-नहुष-संवादोपाख्यानं नाम चतुर्विंशोऽध्यायः ॥ २४ ॥
+
+**Translation of colophon.** Thus ends Chapter 24, concerning The dialogue of Cyavana and Nahuṣa, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 25 — Mental pilgrimage to sacred places**
+**मानस-तीर्थोपाख्यानम्**
+
+**25.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+मानसानीह तीर्थानि प्रशंसन्ति महर्षयः ॥  
+तानि मे कुरु-शार्दूल यथावद् वक्तुम् अर्हसि ॥ १ ॥
+
+**Translation 25.1.** Yudhiṣṭhira said: The great sages praise certain sacred bathing places of the mind. Explain these to me accurately, tiger of the Kurus.
+
+**25.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अत्राप्युदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+जनकस्य च संवादं रोमशस्य महात्मनः ॥ २ ॥
+
+**Translation 25.2.** Bhīṣma said: Here too they relate an ancient history, the dialogue between Janaka and the great Romasa.
+
+**25.3 — Devanagari mūla**
+
+ऋषिः परम-धर्मात्मा ध्यान-योग-परायणः ॥  
+तपस्वी सत्य-सम्पन्नो ऽज्ञात-संकल्प-कल्मषः ॥ ३ ॥
+
+**Translation 25.3.** There was an intensely righteous sage, devoted to meditative yoga, ascetic, truthful and free from the blemishes of impure intentions.
+
+**25.4 — Devanagari mūla**
+
+तीर्थयात्राम् अनुचरन् रोमशो नाम नामतः ॥  
+कदाचित् प्राप्तवान् राजन् जनकस्य निवेशने ॥ ४ ॥
+
+**Translation 25.4.** His name was Romasa. Once, while traveling on pilgrimage, he came to King Janaka's residence.
+
+**25.5 — Devanagari mūla**
+
+तं दृष्ट्वा जनको राजा रोमशं समुपस्थितम् ॥  
+पूजयित्वा यथान्यायम् उपावेशयद् आसनम् ॥ ५ ॥
+
+**Translation 25.5.** Seeing Romasa arrive, King Janaka duly honored him and offered him a seat.
+
+**25.6 — Devanagari mūla**
+
+ततश् च अवसरं लब्ध्वा प्रणिपत्य तपोनिधिम् ॥  
+पृष्टवान् इमम् एवार्थं यन् मां त्वं परिपृच्छसि ॥ ६ ॥
+
+**Translation 25.6.** Then, when he had the opportunity, he bowed to the treasure of austerity and asked the very question you are asking me.
+
+**25.7 — Devanagari mūla**
+
+मानसानीह तीर्थानि प्रशंसन्ति विपश्चितः ॥  
+विस्तरेण महाप्राज्ञ तानि त्वं वक्तुम् अर्हसि ॥ ७ ॥
+
+**Translation 25.7.** “The discerning praise the sacred places of the mind. Great sage, please tell me about them in detail.”
+
+**25.8 — Devanagari mūla**
+
+रोमश उवाच ॥  
+शृणु तीर्थानि गदतो मानसानि ममानघ ॥  
+येषु सम्यङ् नरः स्नात्वा प्रयान्ति परमां गतिम् ॥ ८ ॥
+
+**Translation 25.8.** Romasa said: “Hear, sinless one, as I tell you of the mental holy places; by bathing properly in them a person reaches the supreme destiny.”
+
+**25.9 — Devanagari mūla**
+
+ज्ञानं तीर्थं क्षमा तीर्थं तीर्थम् इन्द्रिय-निग्रहः ॥  
+शमस् तीर्थं दया तीर्थं सत्यं तीर्थम् अथार्जवम् ॥ ९ ॥
+
+**Translation 25.9.** “Knowledge is a sacred ford; forgiveness is a sacred ford; restraint of the senses is a ford; tranquility is a ford, compassion a ford, truth a ford and uprightness a ford.”
+
+*Textual reading (transcript → adopted):* `शमस्तीर्थे` → `शमस् तीर्थं`.
+
+**25.10 — Devanagari mūla**
+
+दानं तीर्थं दमस् तीर्थं सन्तोषस् तीर्थम् उच्यते ॥  
+ब्रह्मचर्यं परं तीर्थम् अहिंसा तीर्थम् उच्यते ॥ १० ॥
+
+**Translation 25.10.** “Giving is a sacred ford, discipline a sacred ford, and contentment is called a sacred ford; celibacy is a supreme ford, and nonviolence too is a sacred ford.”
+
+*Textual reading (transcript → adopted):* `ब्रह्मचयै` → `ब्रह्मचर्यं`.
+
+**25.11 — Devanagari mūla**
+
+अस्तेयं तु परं तीर्थम् अद्रोहस् तीर्थम् उत्तमम् ॥  
+श्रद्धां तीर्थं धृतिस् तीर्थं तपस् तीर्थम् उदाहृतम् ॥  
+तीर्थानाम् अपि तत् तीर्थं विशुद्धिर् मनसः परा ॥ ११ ॥
+
+**Translation 25.11.** “Nonstealing is a supreme ford and freedom from malice an excellent ford; faith, fortitude and austerity are sacred fords. Beyond even these fords is the supreme purity of the mind.”
+
+**25.12 — Devanagari mūla**
+
+न जलाप्लुत-देहस् तु स्नात इत्य् अभिधीयते ॥  
+सुस्नातो यो दमस्नातः स तु शुद्धतमो मतः ॥ १२ ॥
+
+**Translation 25.12.** “A person is not called bathed merely because water has covered his body. He who has bathed in self-restraint is truly bathed and is regarded as most pure.”
+
+*Textual reading (transcript → adopted):* `स्त्रात` → `स्नात`; `सुखातो` → `सुस्नातो`; `दमस्त्रातः` → `दमस्नातः`.
+
+**25.13 — Devanagari mūla**
+
+यो लुब्धः पिशुनः क्रूरो नास्तिको विषयात्मकः ॥  
+सर्व-तीर्थेष्व् अपि स्नातकः पापो मलिन एव सः ॥ १३ ॥
+
+**Translation 25.13.** “A greedy, slanderous, cruel, unbelieving person enslaved to objects remains sinful and stained even after bathing in every pilgrimage place.”
+
+**25.14 — Devanagari mūla**
+
+न शरीर-मल-त्यागान् नरो भवति निर्मलः ॥  
+मानसैस् तु मलैर् मुक्तो भवत्य् अत्यन्त-निर्मलः ॥ १४ ॥
+
+**Translation 25.14.** “A person does not become spotless merely by removing the dirt of the body; released from the stains of the mind, he becomes completely pure.”
+
+**25.15 — Devanagari mūla**
+
+नैव गच्छन्ति ते स्वर्गम् अविशुद्ध-मनो-मलाः ॥  
+विषयेष्व् अपि संयोगान् मानसः मल उच्यते ॥  
+तेष्व् एव च विरागो हि निर्मलत्वम् उदाहृतम् ॥ १५ ॥
+
+**Translation 25.15.** “Those whose minds remain stained and unpurified do not reach heaven. Attachment to sense objects is called mental impurity; dispassion toward those same objects is called purity.”
+
+**25.16 — Devanagari mūla**
+
+चित्तम् अन्तर्गतं दुष्टं तीर्थ-स्नानैर् न शुद्ध्यति ॥  
+शतशो ऽथ जलैर् धौतं सुरा-भाण्डम् इवाशुचिः ॥ १६ ॥
+
+**Translation 25.16.** “A wicked mind within is not purified by bathing at pilgrimage places, just as a liquor vessel remains impure though washed a hundred times with water.”
+
+*Textual reading (transcript → adopted):* `जलैघौतं` → `जलैर् धौतं`.
+
+**25.17 — Devanagari mūla**
+
+दानम् इज्या तपः शौचं तीर्थं वेदाः श्रुतं तथा ॥  
+सर्वाण्य् एतानि तीर्थानि यदि भावो ऽस्ति निर्मलः ॥ १७ ॥
+
+**Translation 25.17.** “Giving, worship, austerity, purity, pilgrimage and learning of the Vedas—these all become sacred fords when one's inner disposition is spotless.”
+
+**25.18 — Devanagari mūla**
+
+निगृहीतेन्द्रिय-ग्रामी यत्र यत्र वसेन् नरः ॥  
+तत्र तत्र कुरुक्षेत्रं नैमिषं पुष्कराणि च ॥ १८ ॥
+
+**Translation 25.18.** “Wherever a person lives after controlling the multitude of his senses, there he has Kurukṣetra, Naimiṣa and Puṣkara.”
+
+**25.19 — Devanagari mūla**
+
+ज्ञान-ह्रदे ध्यान-जले राग-द्वेष-मलापहे ॥  
+यः स्नाति मानसे तीर्थे स याति परमां गतिम् ॥ १९ ॥
+
+**Translation 25.19.** “Whoever bathes in the mental holy place, the lake of knowledge filled with the water of meditation, washing away the dirt of attachment and aversion, reaches the highest destiny.”
+
+*Textual reading (transcript → adopted):* `स्वाति` → `स्नाति`.
+
+**25.20 — Devanagari mūla**
+
+ये भजन्ति जगद्-योनिं वासुदेवं जगद्-गुरुम् ॥  
+न तेभ्यो विद्यते तीर्थम् अधिकं राज-सत्तम ॥ २० ॥
+
+**Translation 25.20.** “For those who worship Vāsudeva, origin of the world and teacher of the universe, there is no pilgrimage place greater than that devotion, best of kings.”
+
+*Textual reading (transcript → adopted):* `भजति` → `भजन्ति`.
+
+**25.21 — Devanagari mūla**
+
+ये च भागवतं स्नानं कुर्वन्ति विमलाशयाः ॥  
+तीर्थानाम् अधिकं विद्धि सर्व-पापापनोदकम् ॥ २१ ॥
+
+**Translation 25.21.** “Those of pure mind who practice the cleansing connected with the Blessed Lord possess a bathing place greater than all others, removing every sin.” [*Bhāgavata-snāna* is retained in sense rather than treated as a physical bath.]
+
+**25.22 — Devanagari mūla**
+
+यत्र रागादि-रहिता वासुदेव-परायणाः ॥  
+तत्र सन्निहितो विष्णुर् वसन्ते यत्र वैष्णवाः ॥ २२ ॥
+
+**Translation 25.22.** “Where devotees of Vāsudeva live, free from attachment and the rest, Viṣṇu is present, for he dwells where devotees of Viṣṇu dwell.”
+
+**25.23 — Devanagari mūla**
+
+न सुगन्धैस् तथा लेपैर् न पुष्पैः सुमनोहरैः ॥  
+सान्निध्यं कुरुते विष्णुर् यत्र सन्ति न वैष्णवाः ॥ २३ ॥
+
+**Translation 25.23.** “Viṣṇu does not make his presence felt through fragrances, unguents or beautiful flowers where there are no devotees of Viṣṇu.”
+
+**25.24 — Devanagari mūla**
+
+बलिभिश् चोपहारैश् च नृत्य-गेयादिभिस् तथा ॥  
+नित्यम् आराध्यम् आप्नोति तत्र विष्णुर् न हृष्यति ॥ २४ ॥
+
+**Translation 25.24.** “Nor does Viṣṇu rejoice there merely in offerings, gifts, dances, songs and the like, even when worship is carried out continually.” [Reading and syntax uncertain.]
+
+**25.25 — Devanagari mūla**
+
+तस्मात् तेन महाभागा वैष्णवा वीत-कल्मषाः ॥  
+पुनन्ति सकलान् लोकान् किं भूतम् अधिकं ततः ॥ २५ ॥
+
+**Translation 25.25.** “Therefore those blessed, sinless devotees of Viṣṇu purify all worlds; what could be greater than that?”
+
+**25.26 — Devanagari mūla**
+
+शूद्रं वा भगवद्-भक्तं निषादं श्वपचं तथा ॥  
+सामान्येनेक्षते यस् तु स याति नरकं नरः ॥ २६ ॥
+
+**Translation 25.26.** “A man who treats a devoted worshipper of the Blessed Lord—whether Śūdra, Niṣāda or outcaste dog-cooker—as merely ordinary goes to hell.” [This verse condemns failure to honor devotees regardless of social status.]
+
+*Textual reading (transcript → adopted):* `सामान्यनेक्षते` → `सामान्येनेक्षते`.
+
+**25.27 — Devanagari mūla**
+
+तस्माद् विष्णु-प्रसादाय वैष्णवान् परितोषयेत् ॥  
+प्रसाद-सुमुखो विष्णुस् तेनैव स्याद् असंशयः ॥ २७ ॥
+
+**Translation 25.27.** “Therefore, to obtain Viṣṇu's grace, one should please the devotees of Viṣṇu. Viṣṇu himself will certainly become gracious and favorably disposed thereby.”
+
+**25.28 — Devanagari mūla**
+
+एतत् ते कथितं राजन् मानसं तीर्थ-लक्षणम् ॥  
+भौमानाम् अपि तीर्थानां पुण्यत्वे कारणं शृणु ॥ २८ ॥
+
+**Translation 25.28.** “I have explained to you, king, the nature of the mental sacred ford. Now hear why earthly pilgrimage places are also holy.”
+
+**25.29 — Devanagari mūla**
+
+यथा शरीरस्योद्देशाः केचिन् मेध्यतमाः स्मृताः ॥  
+तथा भूमेर् अपि प्रोक्ता मुनिभिस् तत्त्व-दर्शिभिः ॥ २९ ॥
+
+**Translation 25.29.** “Just as certain regions of the body are regarded as especially pure, so do the truth-seeing sages say of particular regions of the earth.”
+
+**25.30 — Devanagari mūla**
+
+प्रभावाद् अद्भूताद् भूमेः सलिलस्यैव तेजसा ॥  
+परिग्रहान् मुनीनां च तीर्थानां पुण्यता स्मृता ॥ ३० ॥
+
+**Translation 25.30.** “The sanctity of pilgrim places is held to arise from the earth's wondrous power, the splendor of its water and the residence of sages there.”
+
+*Textual reading (transcript → adopted):* `प्रभावादनुताद्भूमेः` → `अद्भूताद् भूमेः`.
+
+**25.31 — Devanagari mūla**
+
+तस्माद् भौमेषु तीर्थेषु मानसेषु च नित्यशः ॥  
+उभयेष्व् अपि यः स्नातः स शीघ्रं सिद्धिम् ऋच्छति ॥ ३१ ॥
+
+**Translation 25.31.** “Therefore one who bathes continually in both the terrestrial and mental holy places speedily attains perfection.”
+
+**25.32 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् एवम् उक्त्वा नृपतिं महामतिर् यथागतं स प्रययौ महायशाः ॥  
+तथैव कृत्वा जनको महामतिः प्रयातवान् सिद्धिम् इतो ऽन्य-दुर्लभाम् ॥ ३२ ॥
+
+**Translation 25.32.** Bhīṣma said: After speaking thus to the king, the wise and illustrious sage departed as he had come. The wise Janaka practiced accordingly and attained a perfection difficult for others to attain.
+
+**25.33 — Devanagari mūla**
+
+न चैव तीर्थानि तथैव भूपते न चैव दानं न तपो न सत्क्रियाः ॥  
+यदा प्रसन्नं हृदयं सुनिर्मलम् । तदास्य सर्वाणि फलन्ति नान्यथा ॥ ३३ ॥
+
+**Translation 25.33.** Neither holy places, nor gifts, austerity, nor good deeds bear their full fruit, king, unless the heart is serene and perfectly pure. Only then are they fruitful.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये मानसतीर्थोपाख्यानं नाम पञ्चविंशोऽध्यायः ॥ २५ ॥
+
+**Translation of colophon.** Thus ends Chapter 25, concerning Mental pilgrimage to sacred places, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 26 — The dialogue of the jackal and the monkey**
+**शृगाल-वानर-संवादोपाख्यानम्**
+
+**26.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+अहत्वा ब्राह्मणान् येन कर्मणा ब्रह्महा भवेत् ॥  
+एतन् मे पृच्छतस्तात यथावद् वक्तुम् अर्हसि ॥ १ ॥
+
+**Translation 26.1.** Yudhiṣṭhira said: Father, tell me properly by what action a person can incur the guilt of killing a Brahmin without actually having killed a Brahmin.
+
+*Textual reading (transcript → adopted):* `षड़िशोऽध्यायः` → `षड्विंशो ऽध्यायः`.
+
+**26.2 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इमम् अर्थं मया पृष्टः कृष्णद्वैपायनो मुनिः ॥  
+यद् असौ कथयामास तन् मे निगदतः शृणु ॥ २ ॥
+
+**Translation 26.2.** Bhīṣma said: I asked the sage Kṛṣṇa Dvaipāyana this very question. Hear what he explained to me.
+
+**26.3 — Devanagari mūla**
+
+ब्राह्मणं स्वयम् आहूय याचमानम् अकिंचनम् ॥  
+पश्चात् नास्तीति यो ब्रूयात् तं विद्याद् ब्रह्म-घातकम् ॥ ३ ॥
+
+**Translation 26.3.** One who himself summons a destitute Brahmin asking for help and afterwards says, “There is nothing,” should be regarded as guilty of Brahmin-killing.
+
+*Textual reading (transcript → adopted):* `पश्चा` → `पश्चात्`.
+
+**26.4 — Devanagari mūla**
+
+अधर्मे निरतो मूढो मिथ्या-योगो द्विजातिषु ॥  
+दद्यान् मर्मादिकं दोषं तं विद्याद् ब्रह्म-घातकम् ॥ ४ ॥
+
+**Translation 26.4.** One who delights in unrighteousness, foolishly deceives the twice-born and maliciously accuses them of faults or wounds them deeply is to be regarded as guilty of Brahmin-killing. [The expression for the accusation is corrupt.]
+
+**26.5 — Devanagari mūla**
+
+आत्मजां गुण-सम्पन्नां महतीं सदृशे वरे ॥  
+न प्रयच्छति यः कन्यां तं विद्याद् ब्रह्म-घातकम् ॥ ५ ॥
+
+**Translation 26.5.** He who fails to give his grown, virtuous daughter in marriage to a suitable groom should be regarded as guilty of Brahmin-killing [according to the source's social prescription].
+
+*Textual reading (transcript → adopted):* `आत्मनां` → `आत्मजां`.
+
+**26.6 — Devanagari mūla**
+
+न्यायेनोपार्जितं वित्तं विप्रस्य हरते च यः ॥  
+स्वाध्याय-व्रत-युक्तस्य तं विद्याद् ब्रह्म-घातकम् ॥ ६ ॥
+
+**Translation 26.6.** He who steals wealth lawfully acquired by a Brahmin devoted to study and sacred vows should be regarded as guilty of Brahmin-killing.
+
+**26.7 — Devanagari mūla**
+
+गोकुलस्य तृषार्त्तस्य जलार्थम् अभिधावतः ॥  
+उत्पादयेद् यो विघ्नं तं विद्याद् ब्रह्म-घातकम् ॥ ७ ॥
+
+**Translation 26.7.** He who obstructs a thirsty herd of cows rushing to obtain water should be regarded as guilty of Brahmin-killing.
+
+**26.8 — Devanagari mūla**
+
+पङ्गोर् अन्धस्य दीनस्य व्याधितस्य जडस्य च ॥  
+हरेच् च यो वै सर्वस्वं तं विद्याद् ब्रह्म-घातकम् ॥ ८ ॥
+
+**Translation 26.8.** He who seizes the entire property of a lame, blind, destitute, sick or mentally impaired person should be regarded as guilty of Brahmin-killing.
+
+**26.9 — Devanagari mūla**
+
+यः प्रसिद्धां श्रुतिं सत्यां शास्त्रं वा मुनिभिः कृतम् ॥  
+यो दूषयेद् अभिज्ञानं तं विद्याद् ब्रह्म-घातकम् ॥ ९ ॥
+
+**Translation 26.9.** He who knowingly reviles established, true Vedic revelation or scripture composed by sages should be regarded as guilty of Brahmin-killing.
+
+**26.10 — Devanagari mūla**
+
+नास्तिको भिन्न-मर्यादो देव-ब्राह्मण-दूषकः ॥  
+धर्म-निन्दा-परो नित्यं तं विद्याद् ब्रह्म-घातकम् ॥ १० ॥
+
+**Translation 26.10.** One who is an unbeliever, rejects accepted boundaries of conduct, defames gods and Brahmins and constantly disparages dharma should be regarded as guilty of Brahmin-killing.
+
+**26.11 — Devanagari mūla**
+
+यो दूषयति संमोहाद् वासुदेवं जगत्पतिम् ॥  
+सर्व-लोकस्य कर्त्तारं तं विद्याद् ब्रह्मघातकम् ॥ ११ ॥
+
+**Translation 26.11.** He who deludedly reviles Vāsudeva, Lord of the universe and creator of all worlds, should be regarded as guilty of Brahmin-killing.
+
+*Textual reading (transcript → adopted):* `ब्रह्मपात- कम्` → `ब्रह्मघातकम्`.
+
+**26.12 — Devanagari mūla**
+
+मातृवत् परिरक्षन्तं सृष्टि-संहार-कारकम् ॥  
+यो नार्चयति गोविन्दं तं विद्याद् ब्रह्म-घातकम् ॥ १२ ॥
+
+**Translation 26.12.** He who fails to honor Govinda, protector like a mother and agent of creation and dissolution, should be regarded as guilty of Brahmin-killing.
+
+*Textual reading (transcript → adopted):* `परिरक्षतं` → `परिरक्षन्तं`.
+
+**26.13 — Devanagari mūla**
+
+क्षुधा-संतप्त-देहानां द्विजानां भोक्तुम् इच्छताम् ॥  
+यः समाचरते विघ्नं तं विद्याद् ब्रह्म-घातकम् ॥ १३ ॥
+
+**Translation 26.13.** He who obstructs hungry Brahmins who wish to eat should be regarded as guilty of Brahmin-killing.
+
+**26.14 — Devanagari mūla**
+
+वने वने तृणाहारा प्राणिनो ऽनपराधिनः । हन्तुम् इच्छति यो मोहात् तं विद्याद् ब्रह्म-घातकम् ॥ १४ ॥
+
+**Translation 26.14.** He who deludedly wishes to kill harmless, grass-eating animals in the forests should be regarded as guilty of Brahmin-killing.
+
+*Textual reading (transcript → adopted):* `तुमिच्छति` → `हन्तुम् इच्छति`.
+
+**26.15 — Devanagari mūla**
+
+पिशुनो यश् च लोकानां रन्ध्रान्वेषण-तत्परः ॥  
+उद्वेग-जनकः क्रूरस् तं विद्याद् ब्रह्म-घातकम् ॥ १५ ॥
+
+**Translation 26.15.** One who slanders others, constantly hunts for their weaknesses and cruelly creates distress should be regarded as guilty of Brahmin-killing.
+
+**26.16 — Devanagari mūla**
+
+साक्षी जन- स् तथा पृष्टः साक्षित्वं यो ऽन्यथा वदेत् ॥  
+लोभाद् द्वेषाद् भयाद् वापि तं विद्याद् ब्रह्म-घातकम् ॥ १६ ॥
+
+**Translation 26.16.** A witness who, when questioned, gives false testimony through greed, hatred or fear should be regarded as guilty of Brahmin-killing.
+
+*Textual reading (transcript → adopted):* `स्तथाष्पृष्ठः` → `स् तथा पृष्टः`.
+
+**26.17 — Devanagari mūla**
+
+गोत्रजे वा वने वापि ग्रामे वा नगरे ऽपि वा ॥  
+यो ऽग्निं समुत्सृजेन् मूढस् तं विद्याद् ब्रह्म-घातकम् ॥ १७ ॥
+
+**Translation 26.17.** A fool who abandons the sacred fire, whether among his own clan, in forest, village or town, should be regarded as guilty of Brahmin-killing. [The locative sequence is obscure.]
+
+**26.18 — Devanagari mūla**
+
+मातरं पितरं चैव विकलं नेत्र-दुर्बलम् ॥  
+न यो वै भरते पुत्रस् तं विद्याद् ब्रह्म-घातकम् ॥ १८ ॥
+
+**Translation 26.18.** A son who fails to maintain his mother and father when disabled or weak-sighted should be regarded as guilty of Brahmin-killing.
+
+**26.19 — Devanagari mūla**
+
+ये कुर्वन्ति च भूतानां प्रतिकूलं विहिंसकाः ॥  
+ब्रह्महत्याम् अकृत्वा च ब्रह्म-हत्याम् अवाप्नुयुः ॥ १९ ॥
+
+**Translation 26.19.** Those who act against living beings and harm them incur the guilt of Brahmin-killing without actually committing that killing.
+
+**26.20 — Devanagari mūla**
+
+गच्छतस् तिष्ठतो वापि जाग्रतः स्वपतो ऽपि वा ॥  
+यन् न भूत-हितार्थाय तत् पशोर इव चेष्टितम् ॥ २० ॥
+
+**Translation 26.20.** Whether going, standing, waking or sleeping, action not directed toward the welfare of creatures is like the behavior of an animal.
+
+**26.21 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातं मया तत्त्वेन भारत । अहत्वैव यथा पापं ब्रह्महा पुरुषो भवेत् ॥ २१ ॥
+
+**Translation 26.21.** Thus I have explained truly, descendant of Bharata, how a man can incur the sin of killing a Brahmin without having killed one.
+
+**26.22 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+ब्राह्मणेभ्यः प्रतिश्रुत्य ये नरा लोभ-मोहिताः ॥  
+न प्रयच्छन्ति ते प्रेत्य किं भवन्ति पितामह ॥ २२ ॥
+
+**Translation 26.22.** Yudhiṣṭhira said: Grandfather, what becomes after death of men who, deluded by greed, promise something to Brahmins but fail to give it?
+
+**26.23 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+प्रतिश्रुत्य न यो दद्यात् स्वल्पं वा यदि वा बहु ॥  
+आशा तस्य हृता इति वृत्तिर् इव प्रजाः ॥ २३ ॥
+
+**Translation 26.23.** Bhīṣma said: One who fails to give what he promised, whether little or much, destroys the recipient's hope and, as it were, his means of life. [The second hemistich is defective.]
+
+*Textual reading (transcript → adopted):* `हृता इंति` → `हृता इति`; `की वृत्तिरिव` → `वृत्तिर् इव`.
+
+**26.24 — Devanagari mūla**
+
+जन्म-प्रभृति यच् चापि तेन स्यात् सुकृतं कृतम् ॥  
+सर्वं गच्छति तत् तस्य येनाशा विफलीकृता ॥ २४ ॥
+
+**Translation 26.24.** Whatever good deeds he may have performed from birth onward are all lost because he has disappointed that hope.
+
+**26.25 — Devanagari mūla**
+
+ब्राह्मणस्याशया पूर्वं क्षतया पृथिवीपते ॥  
+सुसमिद्भिर् यथा दीप्तः पावकः स द्विजः स्मृतः ॥ २५ ॥
+
+**Translation 26.25.** A Brahmin whose prior hope has been shattered, ruler of the earth, is likened to a blazing fire fed with abundant fuel.
+
+*Textual reading (transcript → adopted):* `ब्राह्मणस्न्याशया` → `ब्राह्मणस्याशया`.
+
+**26.26 — Devanagari mūla**
+
+यन् निरीक्षयते क्रुद्ध आशया परया युतः ॥  
+निर्दहेत् स हि तं पापं वृक्षं तु हुतभुग् यथा ॥ २६ ॥
+
+**Translation 26.26.** Whatever he looks upon in anger, filled with intense frustrated expectation, may be consumed, as fire consumes a tree. [The construction refers to the wrongdoer.]
+
+**26.27 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+शृगालस्य च संवादं वानरस्य च भारत ॥ २७ ॥
+
+**Translation 26.27.** In this connection they recount an ancient history, descendant of Bharata, a dialogue between a jackal and a monkey.
+
+**26.28 — Devanagari mūla**
+
+श्रूयते हि महाराज वैश्यौ धन-समन्वितौ ॥  
+एकस्याम् एव संजातौ जातौ च महतां कुले ॥ २८ ॥
+
+**Translation 26.28.** Great king, it is said there were once two wealthy Vaiśyas, both born in the same place into distinguished families.
+
+**26.29 — Devanagari mūla**
+
+तौ सखायौ पुरा ह्य् आस्तां मानुषत्वे परंतप ॥  
+अन्य-जातिम् अनुप्राप्तौ शृगालीं वानरीं प्रभो ॥ २९ ॥
+
+**Translation 26.29.** They had been friends while human, scorcher of foes, but afterwards were reborn in other species, one as a jackal and the other as a monkey.
+
+*Textual reading (transcript → adopted):* `शार्गालीं` → `शृगालीं`.
+
+**26.30 — Devanagari mūla**
+
+ततो गतासु-खादन्तं शृगालं वीक्ष्य वानरः ॥  
+श्मशान-मध्ये प्रोवाच पूर्व-जातिम् अनुस्मरन् ॥ ३० ॥
+
+**Translation 26.30.** Seeing the jackal eating a corpse in a cremation ground, the monkey, remembering his previous birth, addressed him:
+
+*Textual reading (transcript → adopted):* `गतासुखादतं` → `गतासु-खादन्तं`.
+
+**26.31 — Devanagari mūla**
+
+किं त्वया पातकं कर्म कृतं पूर्वं सुदारुणम् ॥  
+येन श्मशान-मृतकान् पूतिकान् अत्सि देहिनः ॥ ३१ ॥
+
+**Translation 26.31.** “What very terrible sin did you commit formerly, that you now eat the rotting corpses of dead beings in a cremation ground?”
+
+*Textual reading (transcript → adopted):* `श्मशानमृतंकान्पूतिकानत्सि` → `श्मशान-मृतकान् पूतिकान् अत्सि`.
+
+**26.32 — Devanagari mūla**
+
+शृगाल उवाच ॥  
+ब्राह्मणेभ्यः प्रतिश्रुत्य न प्रदत्तं पुरा मया ॥  
+ततः शृगालतां प्राप्तो गतासून् भक्षयाम्य् अहम् ॥ ३२ ॥
+
+**Translation 26.32.** The jackal said: “I formerly promised gifts to Brahmins but did not fulfill them. Therefore I have become a jackal and feed on the dead.”
+
+**26.33 — Devanagari mūla**
+
+एतन् मया ते कथितं शृगालो ऽहं यथाभवम् ॥  
+त्वं तु वानरतां प्राप्तः कर्मणा येन तद्वद ॥ ३३ ॥
+
+**Translation 26.33.** “I have told you how I came to be a jackal. Now tell me by what deed you obtained birth as a monkey.”
+
+**26.34 — Devanagari mūla**
+
+वानर उवाच ॥  
+पारक्याणि पुरा लोके फलान्य् अपहृतानि मे ॥  
+तेनाहं स्तेय-दोषेण वानरत्वम् उपागतः ॥ ३४ ॥
+
+**Translation 26.34.** The monkey said: “Formerly I stole fruits belonging to others. Through that sin of stealing I attained a monkey's birth.”
+
+*Textual reading (transcript → adopted):* `फलान्युपहतानि` → `फलान्य् अपहृतानि`.
+
+**26.35 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं तौ कथयित्वा तु कर्म-दोषौ परस्परम् ॥  
+शृगालो वानरश् चैव प्रतियातौ यथातथम् ॥ ३५ ॥
+
+**Translation 26.35.** Bhīṣma said: After telling each other the faults of their actions, the jackal and monkey went on their separate ways.
+
+**26.36 — Devanagari mūla**
+
+यद् वा तद् वा पर-द्रव्यम् अपहृत्य बलान् नरः ॥  
+अवश्यं याति तिर्यक्त्वं मा ते भूद् अत्र संशयः ॥ ३६ ॥
+
+**Translation 26.36.** A man who forcibly takes another's property of any kind must be reborn among animals; have no doubt of this [as the story teaches].
+
+**26.37 — Devanagari mūla**
+
+तस्मात् प्रतिश्रुतं यस्य देयं विप्रस्य पार्थिव ॥  
+पर-स्वं च न हर्तव्यं यदीच्छसि परां गतिम् ॥ ३७ ॥
+
+**Translation 26.37.** Therefore, king, what has been promised to a Brahmin must be given, and another's property must not be taken, if you desire the highest destiny.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये शृगाल-वानर-संवादोपाख्यानं नाम षड्विंशोऽध्यायः ॥ २६ ॥
+
+**Translation of colophon.** Thus ends Chapter 26, concerning The dialogue of the jackal and the monkey, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 27 — The prohibition of eating meat**
+**मांस-भक्षण-निषेधोपाख्यानम्**
+
+**27.1 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+प्रायशः पुरुषा लोके नृशंसाः प्राणि-हिंसकाः ॥  
+मांसेषु गृध्रा दृश्यन्ते रौद्रा रक्षो-गणा इव ॥ १ ॥
+
+**Translation 27.1.** Yudhiṣṭhira said: In this world people are often cruel, harming living creatures and greedy for flesh; they appear fierce, like hosts of demons.
+
+**27.2 — Devanagari mūla**
+
+तथैव विविधाहाराः शाकानि च वराणि च ॥  
+नेक्षु-क्षीर-विपाकांश् च यथेच्छन्त्य् आमिषं जनाः ॥ २ ॥
+
+**Translation 27.2.** Although many kinds of food, including excellent vegetables and preparations of sugarcane and milk, are available, people nevertheless desire meat.
+
+*Textual reading (transcript → adopted):* `छाकानि` → `शाकानि`.
+
+**27.3 — Devanagari mūla**
+
+नान्यत् स्वादुतरं लोके किंचिद् अस्तीति ते विदुः ॥  
+ओजः-कान्ति-करं चैव न रोगार्ति-हरं तथा ॥ ३ ॥
+
+**Translation 27.3.** They believe that nothing in the world tastes better, that it produces vigor and beauty and even removes the affliction of disease.
+
+**27.4 — Devanagari mūla**
+
+तस्य ये भक्षणे दोषा मुनिभिः परिकीर्तिताः ॥  
+विभज्यन्ते गुणाश् चैव वक्तुम् अर्हसि तान् मम ॥ ४ ॥
+
+**Translation 27.4.** Tell me separately the faults of eating it, as declared by sages, and also the benefits that people attribute to it.
+
+**27.5 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+अहो न खलु शोच्यास् ते नरा विषय-लोलुपाः ॥  
+सर्व-दोष-करे मांसे मूढाः पश्यन्ति ये गुणान् ॥ ५ ॥
+
+**Translation 27.5.** Bhīṣma said: Alas, those men enslaved by sense objects are indeed pitiable; deluded, they perceive merits in meat, which brings every kind of fault.
+
+**27.6 — Devanagari mūla**
+
+आस्वादस्य हि सर्वस्य जिह्वाग्रे क्षण-संगमः ॥  
+कण्ठ-नाडीम् अतीतस्य सर्वे चैवासमं समम् ॥ ६ ॥
+
+**Translation 27.6.** The enjoyment of any taste lasts only for a moment on the tip of the tongue; once food has passed the throat, its differences are alike [in this respect].
+
+*Textual reading (transcript → adopted):* `जिह्वाये` → `जिह्वाग्रे`.
+
+**27.7 — Devanagari mūla**
+
+यद् अलम् भुज्यते स्वादु कष्टं कद्-अशनं च यत् । तयोः सम्प्राप्तयोः कोष्ठं विपाकः सदृशः स्मृतः ॥ ७ ॥
+
+**Translation 27.7.** Whether delicious food or disagreeable food has been eaten, once either reaches the stomach its digestion is said to be much the same.
+
+**27.8 — Devanagari mūla**
+
+रसनाशन-संयोग-क्षणानन्द-विमोहिताः ॥  
+बडिशेन यथा मीना विनाशं यान्ति बालिशाः ॥ ८ ॥
+
+**Translation 27.8.** Fools, bewildered by the momentary delight of food touching the tongue, perish as fish do when caught by a hook.
+
+*Textual reading (transcript → adopted):* `क्षणानंदद्विमोहिताः` → `क्षणानन्द-विमोहिताः`.
+
+**27.9 — Devanagari mūla**
+
+न मांसम् आयुषो हेतुर् नारोग्यस्य न चौजसः । दैवं कारणम् एतेषां साक्षाद् एवेह दृश्यते ॥ ९ ॥
+
+**Translation 27.9.** Meat is not the cause of longevity, freedom from illness, or vigor; destiny is plainly seen to govern these things.
+
+*Textual reading (transcript → adopted):* `हेतुनांरो- यस्य` → `नारोग्यस्य`.
+
+**27.10 — Devanagari mūla**
+
+मांसाशिनश् च दृश्यन्ते रोगार्त्ता भृश-दुर्बलाः ॥  
+अ-मांसादा निरोगाश् च बलवन्तः सुखान्विताः ॥ १० ॥
+
+**Translation 27.10.** Meat-eaters too are seen to suffer greatly from disease and weakness, while those who abstain may be healthy, strong, and happy.
+
+*Textual reading (transcript → adopted):* `मांसा-शिनब्ध` → `मांसाशिनश् च`.
+
+**27.11 — Devanagari mūla**
+
+किं स्वादु दुष्कृताविष्टा नास्तिका विषयात्मकाः ॥  
+भक्षयन्ति नरा मांसं नृशंसा राक्षसा इव ॥ ११ ॥
+
+**Translation 27.11.** Men corrupted by wrongdoing, unbelieving and given over to sense pleasure, eat meat through a supposed delight in taste, cruel as demons.
+
+**27.12 — Devanagari mūla**
+
+ये भक्षयन्ति मांसानि सत्त्वानां जीवितैषिणाम् ॥  
+भक्ष्यन्ते ते ऽपि तैः सर्वैर् इति ब्रह्मावदत् स्वयम् ॥ १२ ॥
+
+**Translation 27.12.** Those who eat the flesh of living beings that wish to live will themselves be eaten by those beings: thus Brahmā himself declared.
+
+**27.13 — Devanagari mūla**
+
+माम् स भक्षयितामुत्र यस्य मांसम् इहाद्म्य् अहम् ॥  
+एतन् मांसस्य मांसत्वं प्रवदन्ति मनीषिणः ॥ १३ ॥
+
+**Translation 27.13.** “The one whose flesh I eat here will eat me in the next world”: the wise explain the word māṃsa, “meat,” in this way.
+
+*Textual reading (transcript → adopted):* `मांस` → `माम् स`; `मांसमिहायहम्` → `मांसम् इहाद्म्य् अहम्`.
+
+**27.14 — Devanagari mūla**
+
+न हि मांसं तृणात् काष्ठाद् उपलाद् वापि जायते ॥  
+हत्वा जन्तून भवेन् मांसं तस्मात् तत् परिवर्जयेत् ॥ १४ ॥
+
+**Translation 27.14.** Meat is not produced from grass, wood, or stone. It comes from killing creatures; therefore one should refrain from it.
+
+**27.15 — Devanagari mūla**
+
+एतद् एव हि पर्याप्तं मांसस्य परिवर्जनम् ॥  
+यद् अङ्गं दूयते तस्य कण्टकेनापि विक्षतम् ॥ १५ ॥
+
+**Translation 27.15.** This alone is reason enough to renounce meat: even the body of the creature feels pain when wounded by a thorn.
+
+**27.16 — Devanagari mūla**
+
+एकस्य क्षणिका तृप्तिर् एकः प्राणैर् विमुच्यते ॥  
+अहो मांसस्य दौरात्म्यं प्रत्यक्षम् अपि दृश्यते ॥ १६ ॥
+
+**Translation 27.16.** One being obtains an instant of satisfaction, while another loses its life. Alas, the evil of meat-eating is evident before our eyes.
+
+**27.17 — Devanagari mūla**
+
+आत्मोपमेषु भूतेषु समं पश्यति यः सदा ॥  
+सुखं वा यदि वा दुःखं स याति परमां गतिम् ॥ १७ ॥
+
+**Translation 27.17.** Whoever always regards other beings as comparable to oneself, alike in happiness and suffering, attains the supreme state.
+
+**27.18 — Devanagari mūla**
+
+उद्वेजयति यो ऽरण्ये प्राणिनो दुःख-जीविनः ॥  
+उद्विग्न-वासा वसति यत्र यत्राभिजायते ॥ १८ ॥
+
+**Translation 27.18.** Whoever terrifies the creatures of the forest, which struggle to live, is himself born into places where he dwells in fear.
+
+**27.19 — Devanagari mūla**
+
+नरकेषु विपच्यन्ते रौद्राः प्राणि-विहिंसकाः ॥  
+उद्वेजयन्ति भूतानि यथा व्याला ग्रसन्ति ते ॥ १९ ॥
+
+**Translation 27.19.** Fierce men who injure living beings are tormented in hell; having terrified creatures, they are devoured there as by beasts of prey.
+
+*Textual reading (transcript → adopted):* `विपच्यते` → `विपच्यन्ते`.
+
+**27.20 — Devanagari mūla**
+
+यावन्ति पशु-रोमाणि तावद् वर्षाणि मारकः ॥  
+वृथा पशून् आप्नोति प्रेत्य जन्मनि जन्मनि ॥ २० ॥
+
+**Translation 27.20.** For as many hairs as there are on an animal, the wanton killer of animals suffers for so many years in successive births [the construction is uncertain].
+
+*Textual reading (transcript → adopted):* `यावति` → `यावन्ति`; `पशुन` → `पशून्`.
+
+**27.21 — Devanagari mūla**
+
+घाता चैवानुमन्ता च विशस्ता क्रयि-विक्रयी ॥  
+संस्कर्ता चोपकर्ता च खादकश् चाष्ट घातकाः ॥ २१ ॥
+
+**Translation 27.21.** The killer, the one consenting, the butcher, the buyer, the seller, the preparer, the supplier, and the eater: these eight are counted as killers.
+
+*Textual reading (transcript → adopted):* `विशस्ताक्रेयिविक्रयी` → `क्रयि-विक्रयी`.
+
+**27.22 — Devanagari mūla**
+
+धनाय क्रयको हन्ति चोपभोगाय खादकः ॥  
+घातुको धन-बन्धैश् च इत्य् एषां त्रिविधो वधः ॥ २२ ॥
+
+**Translation 27.22.** The butcher kills for money, and the eater for enjoyment; the slaughterer acts through the bonds of gain. Thus killing involves these three motives [reading uncertain].
+
+*Textual reading (transcript → adopted):* `इंतिः` → `हन्ति`.
+
+**27.23 — Devanagari mūla**
+
+स्वमांसं पर-मांसेन यो वर्द्धयितुम् इच्छति । नारदः प्राह धर्मात्मा नरके स विपच्यते ॥ २३ ॥
+
+**Translation 27.23.** The righteous Nārada declared that one who seeks to increase one's own flesh by consuming another creature's flesh is tormented in hell.
+
+**27.24 — Devanagari mūla**
+
+समुत्पत्तिश् च मांसस्य वध-बन्धाद् धि देहिनाम् ॥  
+प्रसमीक्ष्य निवर्तेत सर्व-मांसस्य भक्षणात् ॥ २४ ॥
+
+**Translation 27.24.** Seeing that the production of meat entails killing and binding living beings, one should refrain from eating meat of every kind.
+
+*Textual reading (transcript → adopted):* `प्रसमीक्ष्याभिवर्त्तत` → `प्रसमीक्ष्य निवर्तेत`.
+
+**27.25 — Devanagari mūla**
+
+यदापि वन-जातेन शाकेनापि प्रपूर्य्यते ॥  
+तस्य चैवोदरस्यार्थे कः कुर्याद् असमञ्जसम् ॥ २५ ॥
+
+**Translation 27.25.** When even vegetables growing in the forest can fill the belly, who would commit a wrongful act merely for that same belly's sake?
+
+**27.26 — Devanagari mūla**
+
+ऋषीणाम् अनुसंवादो बभूव बहुशः पुरा ॥  
+तेषां यन् निश्चितं चापि तच् छृणुष्व नराधिप ॥ २६ ॥
+
+**Translation 27.26.** The sages discussed this matter many times of old. Hear, O king, what they determined.
+
+*Textual reading (transcript → adopted):* `यन्निश्वितं` → `यन् निश्चितं`.
+
+**27.27 — Devanagari mūla**
+
+यो ऽहिंसकानि भूतानि हिनस्त्यात्म-सुखेच्छया ॥  
+कृष्णद्वैपायनः प्राह स्थावरत्वं स गच्छति ॥ २७ ॥
+
+**Translation 27.27.** Kṛṣṇa Dvaipāyana declared that one who harms harmless beings for personal pleasure attains the condition of an immobile creature.
+
+**27.28 — Devanagari mūla**
+
+स तप्यति तपो ऽजस्रं यजते च ददाति च ॥  
+मधु-मांसान् निवृत्तो यः प्रोवाचेदं बृहस्पतिः ॥ २८ ॥
+
+**Translation 27.28.** Bṛhaspati declared that one who refrains from honey and meat thereby continually practices austerity, performs sacrifice, and gives gifts.
+
+**27.29 — Devanagari mūla**
+
+यावज् जीवं तु यो मांसं विषवत् परिवर्जयेत् ॥  
+वसिष्ठो भगवानाह स्वर्ग-लोकं स गच्छति ॥ २९ ॥
+
+**Translation 27.29.** The blessed Vasiṣṭha declared that a person who avoids meat throughout life as though it were poison goes to heaven.
+
+**27.30 — Devanagari mūla**
+
+यो भक्षयित्वा मांसानि पश्चाद् अपि निवर्त्तते ॥  
+जमदग्निर् जगादेदं सो ऽपि स्वर्गतिम् आप्नुयात् ॥ ३० ॥
+
+**Translation 27.30.** Jamadagni declared that even one who previously ate meat but later renounces it may attain a heavenly state.
+
+**27.31 — Devanagari mūla**
+
+रूपम् आरोग्यम् ऐश्वर्यं श्रुतिं स्वर्गतिम् एव च ॥  
+प्राप्नोत्य् अहिंस्रः पुरुषः प्राहेदम् उशना मुनिः ॥ ३१ ॥
+
+**Translation 27.31.** The sage Uśanas said that a nonviolent person obtains beauty, health, prosperity, learning, and attainment of heaven.
+
+**27.32 — Devanagari mūla**
+
+सुवर्ण-दानं गो-दानं भूमि-दानं तथैव च ॥  
+नानुत्तमं प्राण-दानाद् इत्य् उवाच पराशरः ॥ ३२ ॥
+
+**Translation 27.32.** Parāśara declared that gifts of gold, cows, and land are not superior to the gift of life.
+
+**27.33 — Devanagari mūla**
+
+एष धर्मो ममाख्यातो मार्कण्डेयेन पार्थिव ॥  
+मनुना चापि यत् प्रोक्तं तद् इदानीं ब्रवीमि ते ॥ ३३ ॥
+
+**Translation 27.33.** O ruler, this dharma was explained to me by Mārkaṇḍeya. I shall now tell you what Manu too declared.
+
+**27.34 — Devanagari mūla**
+
+कर्मणा मनसा वाचा यो हिनस्ति न किञ्चन । तं मित्र-भूतं भूतानां मनुः स्वायम्भुवो ऽब्रवीत् ॥ ३४ ॥
+
+**Translation 27.34.** Svāyambhuva Manu called one who injures no creature by deed, thought, or speech the friend of all beings.
+
+**27.35 — Devanagari mūla**
+
+शाक-मूल-फलैर् मेध्यैर् यः कालं क्षिपते भृशम् ॥  
+स तत्-फलम् अवाप्नोति नात्र कार्या विचारणा ॥ ३५ ॥
+
+**Translation 27.35.** Whoever lives on pure vegetables, roots, and fruits obtains the corresponding fruit of righteousness; there need be no doubt.
+
+**27.36 — Devanagari mūla**
+
+मधु मांसं च ये नित्यं वर्जयन्तीह मानवाः ॥  
+जन्म-प्रभृति मत्स्यांश् च सर्वे ते मुनयः स्मृताः ॥ ३६ ॥
+
+**Translation 27.36.** Those who have always abstained from honey, meat, and fish since birth are all regarded as sages.
+
+**27.37 — Devanagari mūla**
+
+गोमूत्र-यावकाहारो यस् तिष्ठेच् छरदां शतम् ॥  
+न भक्षयेच् च यो मांसम् अमांसादस् तयोर् वरः ॥ ३७ ॥
+
+**Translation 27.37.** Even one who subsists for a hundred autumns on barley prepared with cow's urine is inferior to the person who refrains from meat [the contrast is deliberately severe].
+
+**27.38 — Devanagari mūla**
+
+वध-बन्ध-परिक्लेशं प्राणिनां न करोति यः ॥  
+सर्वस्य च हितं प्रेप्सुः सुखम् अत्यन्तम् अश्नुते ॥ ३८ ॥
+
+**Translation 27.38.** One who neither kills, confines, nor torments living creatures, and desires the welfare of all, enjoys lasting happiness.
+
+*Textual reading (transcript → adopted):* `अञ्जते` → `अश्नुते`.
+
+**27.39 — Devanagari mūla**
+
+भेरी-शङ्ख-मृदङ्गानां वल्लकीनां च निःस्वनम् ॥  
+निषेविष्यन्ति वै मन्दा मांस-भक्षाः कथं दिवि ॥ ३९ ॥
+
+**Translation 27.39.** How could foolish meat-eaters enjoy the sounds of drums, conches, mṛdaṅgas, and lutes in heaven?
+
+**27.40 — Devanagari mūla**
+
+यस् तु वर्ष-शतं सायं तपस् तपति दारुणम् ॥  
+न भक्षयति यो मांसं समाव् एतव् उदाहृतौ ॥ ४० ॥
+
+**Translation 27.40.** One who practices severe austerities every evening for a hundred years and one who abstains from eating meat are declared equal.
+
+**27.41 — Devanagari mūla**
+
+यस् तु वर्जयते मांसं मांसादः पक्षयोर् अपि ॥  
+सो ऽपि स्वर्गम् अवाप्नोति किमुतात्यन्त-वर्जनात् ॥ ४१ ॥
+
+**Translation 27.41.** Even a habitual meat-eater who gives up meat during the two lunar fortnights obtains heaven; how much more one who renounces it altogether.
+
+**27.42 — Devanagari mūla**
+
+यथा नाग-पदे ऽन्यानि पदानि पदम् आविशन् ॥  
+सर्व-धर्मास् तथा राजन् विधीयन्ते त्व् अहिंसया ॥ ४२ ॥
+
+**Translation 27.42.** Just as other footprints are encompassed by an elephant's footprint, so, O king, all dharmas are encompassed by nonviolence.
+
+*Textual reading (transcript → adopted):* `विधीयते` → `विधीयन्ते`.
+
+**27.43 — Devanagari mūla**
+
+तिर्यग्-योनि-सहस्रेषु प्राप्य जन्म पुनः पुनः ॥  
+अन्त्य-जातिषु जायन्ते पुरुषाः प्राणि-हिंसकाः ॥ ४३ ॥
+
+**Translation 27.43.** Men who injure creatures are born repeatedly in thousands of animal wombs and then among the lowest social groups [as stated in the source].
+
+**27.44 — Devanagari mūla**
+
+वर्षे वर्षे ऽश्व-मेधेन यो यजेत शतं समाः ॥  
+मांसं न भक्षयेद् यस् तु तयोः पुण्य-फलं समम् ॥ ४४ ॥
+
+**Translation 27.44.** A man who performs a horse sacrifice annually for a hundred years and a man who never eats meat are said to have equal merit.
+
+**27.45 — Devanagari mūla**
+
+यदि चिन्तयते कार्यं दुष्प्राप्यम् अपि मानवः । तत् प्राप्नोत्य् अ-प्रयत्नेन यो हिनस्ति न कञ्चन ॥ ४५ ॥
+
+**Translation 27.45.** A person who harms no one achieves even a difficult object he has set his heart on, without strenuous effort.
+
+*Textual reading (transcript → adopted):* `चितयते` → `चिन्तयते`.
+
+**27.46 — Devanagari mūla**
+
+काम-गेन विमानेन दिव्य-स्त्री-शत-सेवितः ॥  
+देववन् मोदते स्वर्गे नरो मांस-विवर्जनात् ॥ ४६ ॥
+
+**Translation 27.46.** By abstaining from meat, a man rejoices like a god in heaven, served by hundreds of celestial women and riding an aerial chariot that travels at will.
+
+**27.47 — Devanagari mūla**
+
+ध्यान-योग-परा नित्यं यां गतिं यान्ति योगिनः ॥  
+तथैव याति तां मर्त्यः सर्व-भूत-दया-परः ॥ ४७ ॥
+
+**Translation 27.47.** The mortal who is compassionate to all beings reaches the same state as yogins continually devoted to meditation.
+
+**27.48 — Devanagari mūla**
+
+आत्मा विष्णुः समस्तानां वासुदेवो जगत्-पतिः ॥  
+तस्मान् न वैष्णवैः कार्या पर-हिंसा विशेषतः ॥ ४८ ॥
+
+**Translation 27.48.** Viṣṇu, Vāsudeva, lord of the universe, is the Self of all beings; therefore Vaiṣṇavas in particular should not injure others.
+
+**27.49 — Devanagari mūla**
+
+सर्व-भूत-हितं धर्मम् एतद् आतिष्ठतः सदा ॥  
+ब्रह्म-भूतस्य विप्रस्य स्पृहयन्ति दिवौकसः ॥ ४९ ॥
+
+**Translation 27.49.** The gods themselves long for the position of the Brahmin who has become established in Brahman and always practices this dharma of benefiting all beings.
+
+*Textual reading (transcript → adopted):* `स्पृहयति` → `स्पृहयन्ति`.
+
+**27.50 — Devanagari mūla**
+
+सर्व-वेदाधिगमनं सर्व-तीर्थावगाहनम् ॥  
+सर्व-यज्ञ-फलं चैव नैव तुल्यम् अहिंसया ॥ ५० ॥
+
+**Translation 27.50.** Mastering all the Vedas, bathing in every sacred ford, and receiving the merit of all sacrifices do not equal nonviolence.
+
+**27.51 — Devanagari mūla**
+
+अहिंसा परमं दानम् अहिंसा परमो दमः ॥  
+अहिंसा परमो यज्ञस् तथाहिंसा परं श्रुतम् ॥ ५१ ॥
+
+**Translation 27.51.** Nonviolence is the highest gift, the highest self-restraint, the highest sacrifice, and likewise the highest sacred learning.
+
+**27.52 — Devanagari mūla**
+
+अहिंसा परमो धर्मस् तथाहिंसा परं तपः ॥  
+अहिंसा परमं ज्ञानम् अहिंसा परमार्जवम् ॥ ५२ ॥
+
+**Translation 27.52.** Nonviolence is the highest dharma, the highest austerity, the highest knowledge, and the highest sincerity.
+
+**27.53 — Devanagari mūla**
+
+अहिंस्रस्य तपो ऽक्षय्यम् अहिंस्रो यजते सदा । अहिंस्रः सर्व-भूतानां यथा माता यथा पिता ॥ ५३ ॥
+
+**Translation 27.53.** The nonviolent person's austerity is inexhaustible, and the nonviolent person is always sacrificing; toward every living being such a person is like a mother or father.
+
+**27.54 — Devanagari mūla**
+
+जीवितानित्यं मन्यन्तो बहवः साधवो जनाः ॥  
+स्व-मांसैर् पर-मांसानि परिपाल्य दिवं गताः ॥ ५४ ॥
+
+**Translation 27.54.** Knowing life to be impermanent, many virtuous persons protected the flesh of other beings at the cost of their own flesh and attained heaven.
+
+*Textual reading (transcript → adopted):* `मन्यतो` → `मन्यन्तो`; `स्वमांसः` → `स्व-मांसैर्`.
+
+**27.55 — Devanagari mūla**
+
+तम् एवानुत्तमं धर्मम् अहिंसा-लक्षणं स्मृतम् । ये चरन्ति महात्मानो विष्णु-लोकं व्रजन्ति ते ॥ ५५ ॥
+
+**Translation 27.55.** Great souls who follow that unsurpassed dharma known by the mark of nonviolence go to Viṣṇu's world.
+
+*Textual reading (transcript → adopted):* `चरति` → `चरन्ति`; `व्रजति` → `व्रजन्ति`.
+
+**27.56 — Devanagari mūla**
+
+एतद् आराधनां विष्णोः समुद्दिश्य चरन्ति ये ॥  
+तेषां तु विष्णु-सायुज्यं नृपते नात्र संशयः ॥ ५६ ॥
+
+**Translation 27.56.** Those who practice this as worship of Viṣṇu attain union with Viṣṇu, O king; of this there is no doubt.
+
+**27.57 — Devanagari mūla**
+
+एतत् ते कथितं सर्वम् अहिंसा-गुण-लक्षणम् ॥  
+समस्तानि न शक्यन्ते वक्तुं वर्ष-शतैर् अपि ॥ ५७ ॥
+
+**Translation 27.57.** I have told you the nature and qualities of nonviolence; all its merits could not be recounted even in a hundred years.
+
+**27.58 — Devanagari mūla**
+
+धर्माख्यानम् इदं पुण्यं सर्व-भूत-सुखावहम् ॥  
+यः पठेच् छृणुयाद् वापि स गच्छेत् परमां गतिम् ॥ ५८ ॥
+
+**Translation 27.58.** Whoever reads or hears this blessed account of dharma, which brings happiness to all beings, reaches the highest state.
+
+**27.59 — Devanagari mūla**
+
+न मांस-मद्यैः पुरुषार्थ-साधनं वृथैव वध्यः पशूर् अस्ति दुष्कृतम् ॥  
+न जीव-दानात् परम् अस्ति दानं तथाप्य् अहिंसा-विमुखा विपश्चितः ॥ ५९ ॥
+
+**Translation 27.59.** The goals of human life are not attained by flesh and liquor; slaughtering animals without cause is a sin. No gift surpasses saving life; yet even the learned sometimes turn away from nonviolence.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये मांस-भक्षण-निषेधोपाख्यानं नाम सप्तविंशो ऽध्यायः ॥ २७ ॥
+
+**Translation of colophon.** Thus ends Chapter 27, concerning The prohibition of eating meat, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 28 — The dialogue of Yudhiṣṭhira and Nahuṣa**
+**युधिष्ठिर-नहुष-संवादोपाख्यानम्**
+
+**28.1 — Devanagari mūla**
+
+जनमेजय उवाच ॥  
+कथं नागायुत-प्राणो भीमो भीम-पराक्रमः । जगाम सर्पस्य वशं तन् मे ब्रूहि तपोधन ॥ १ ॥
+
+**Translation 28.1.** Janamejaya said: How did Bhīma, whose strength equaled ten thousand elephants and whose prowess was terrible, fall under a serpent's power? Tell me, O ascetic.
+
+**28.2 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+यदृच्छया कदाचित् स खड्ग-बाण-धनुर्धरः ॥  
+चचार मृगयाम् एको वने तस्मिन् वृकोदरः ॥ २ ॥
+
+**Translation 28.2.** Vaiśampāyana said: Once Vṛkodara, armed with sword, arrows, and bow, happened to wander alone on a hunt in that forest.
+
+*Textual reading (transcript → adopted):* `को- दरः` → `वृकोदरः`.
+
+**28.3 — Devanagari mūla**
+
+सशैल-शिखराकारं कस्मिश्चिद् गिरि-गह्वरे ॥  
+ददर्शाजगरं ग्राहं मूर्तिमन्तम् इवान्तकम् ॥ ३ ॥
+
+**Translation 28.3.** In a mountain cavern he saw a python as huge as a mountain peak, a devourer that seemed to be Death embodied.
+
+*Textual reading (transcript → adopted):* `कस्मिश्चिद्द्विरिगह्वरे` → `कस्मिश्चिद् गिरि-गह्वरे`.
+
+**28.4 — Devanagari mūla**
+
+स तत्र भीमम् अभ्येत्य भुजगो दैव-नोदितः ॥  
+वेष्टयामास कायेन निश्चेष्टम् अकरोद् बली ॥ ४ ॥
+
+**Translation 28.4.** Urged on by destiny, that mighty serpent approached Bhīma, coiled around his body, and rendered him helpless.
+
+**28.5 — Devanagari mūla**
+
+एतस्मिन्न् एव काले तु धर्मराजस्य धीमतः ॥  
+घोर-रूपा महोत्पाताः समुत्तस्थुः समन्ततः ॥ ५ ॥
+
+**Translation 28.5.** At that very moment dreadful and extraordinary portents arose on all sides around the wise Dharmarāja.
+
+**28.6 — Devanagari mūla**
+
+तान् दृष्ट्वा सु-महोत्पातान् उत्थितान् भय-शंसिनः ॥  
+भ्रातृन् विलोकयामास नापश्यच् च वृकोदरम् ॥ ६ ॥
+
+**Translation 28.6.** Seeing the fearful omens, he looked for his brothers and could not find Vṛkodara.
+
+**28.7 — Devanagari mūla**
+
+ततो ऽर्जुनं समादिश्य द्रौपद्या रक्षणं प्रति ॥  
+नकुलं सहदेवं च सम्प्रतस्थे युधिष्ठिरः ॥ ७ ॥
+
+**Translation 28.7.** He charged Arjuna, Nakula, and Sahadeva with protecting Draupadī, and then Yudhiṣṭhira set out.
+
+**28.8 — Devanagari mūla**
+
+स तस्य जङ्घा-पवन-भग्न-पादप-सङ्कुलम् ॥  
+मार्गे जगाम वेगेन धौम्येन सहितस् तदा ॥ ८ ॥
+
+**Translation 28.8.** Accompanied by Dhaumya, he hastened along the path littered with trees broken by his brother's thigh-like force [the expression is uncertain].
+
+**28.9 — Devanagari mūla**
+
+गत्वा तु राज-राजेन्द्रो ददर्श गिरि-कन्दरे ॥  
+भ्रातरं भुजगेन्द्रेण गहने परिवेष्टितम् ॥ ९ ॥
+
+**Translation 28.9.** Entering the mountain cave, the king saw his brother tightly encircled by the great serpent in the wilderness.
+
+**28.10 — Devanagari mūla**
+
+ततः स शोक-दुःखार्त्तो भीमं पप्रच्छ पाण्डवः ॥  
+कथम् एव त्वया प्राप्तः को वायम् भुजगोत्तमः ॥ १० ॥
+
+**Translation 28.10.** Afflicted by sorrow and anguish, the Pāṇḍava asked Bhīma: How did this happen to you, and who is this mighty serpent?
+
+*Textual reading (transcript → adopted):* `शोकदुःखातों` → `शोक-दुःखार्त्तो`.
+
+**28.11 — Devanagari mūla**
+
+एवं दुःख-परीतेन भ्रात्रा पृष्टो वृकोदरः ॥  
+यथावत् तस्य तत्-सर्वं कथयामास चेष्टितम् ॥ ११ ॥
+
+**Translation 28.11.** Asked thus by his distressed brother, Vṛkodara recounted exactly all that had happened to him.
+
+**28.12 — Devanagari mūla**
+
+तच् छ्रुत्वा धर्म-राजस् तु भीमसेनस्य भाषितम् ॥  
+पप्रच्छाजगरं साम्ना कुतूहल-समन्वितः ॥ १२ ॥
+
+**Translation 28.12.** After hearing Bhīmasena, Dharmarāja respectfully questioned the python with curiosity.
+
+*Textual reading (transcript → adopted):* `साना` → `साम्ना`.
+
+**28.13 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+देवो वा मानुषो वापि कस् त्वं कथय पन्नग ॥  
+किमर्थं नु गृहीतस् ते भ्रातायम् अनुजो मम ॥ १३ ॥
+
+**Translation 28.13.** Yudhiṣṭhira said: Are you a god or a human? Tell me, O serpent, who you are and why you have seized my younger brother.
+
+**28.14 — Devanagari mūla**
+
+पन्नग उवाच ॥  
+नहुषो नाम राजाहम् पूर्वेषां पूर्वजस् तव ॥  
+प्रथितः पञ्चमः सोमाद् आयोर् वंश-करः सुतः ॥ १४ ॥
+
+**Translation 28.14.** The serpent said: I am King Nahuṣa, an ancestor of your ancestors, celebrated as the fifth descendant of Soma, a son of Āyu who continued the line.
+
+*Textual reading (transcript → adopted):* `राजाहूं` → `राजाहम्`; `आयोर्वेशकरः` → `आयोर् वंश-करः`.
+
+**28.15 — Devanagari mūla**
+
+तपोभिश् चापि विद्ययाभिजनेन च ॥  
+त्रैलोक्यैश्वर्यम् अतुलं प्राप्तं विक्रमेण च ॥ १५ ॥
+
+**Translation 28.15.** By austerity, learning, noble birth, and valor I acquired incomparable sovereignty over the three worlds.
+
+*Textual reading (transcript → adopted):* `तपाभिः` → `तपोभिश्`.
+
+**28.16 — Devanagari mūla**
+
+अथ सर्व-मदोन्मादो मदो मां समुपाविशत् ॥  
+सहस्रं मुनि-मुख्यानाम् उवाह शिविकां मम ॥ १६ ॥
+
+**Translation 28.16.** Then the frenzy of every kind of pride possessed me, and a thousand eminent sages carried my palanquin.
+
+*Textual reading (transcript → adopted):* `मुनिसुख्यानामुवाह` → `मुनि-मुख्यानाम् उवाह`.
+
+**28.17 — Devanagari mūla**
+
+प्रसङ्ग-कुपितो राजन् मद्-दोषेण गरीयसा ॥  
+अगस्त्यो लोक-विख्यातो प्रदीप्त इव पावकः ॥ १७ ॥
+
+**Translation 28.17.** Because of my grave fault, the world-renowned Agastya became enraged on that occasion, blazing like fire.
+
+*Textual reading (transcript → adopted):* `म- दोषेण` → `मद्-दोषेण`.
+
+**28.18 — Devanagari mūla**
+
+तेन विभ्रंशितश् चाहम् अगस्त्येन महात्मना ॥  
+ईदृशीं प्रापितो ऽवस्थाम् पश्य दैव-बलाद् अहम् ॥ १८ ॥
+
+**Translation 28.18.** That great-souled Agastya cast me down and brought me to this condition. Behold the power of destiny.
+
+**28.19 — Devanagari mūla**
+
+न दैवं प्रज्ञया तात न बलोत्साह-शक्तिभिः ॥  
+न साहस-बलैर् वापि कश्चिच् छक्तो ऽतिवर्तितुम् ॥ १९ ॥
+
+**Translation 28.19.** Neither wisdom, strength, energy, nor daring can enable anyone to overstep destiny, my son.
+
+*Textual reading (transcript → adopted):* `देवं` → `दैवं`.
+
+**28.20 — Devanagari mūla**
+
+न दैवस्यातिभारो ऽस्ति सुख-दुःखोपपादने ॥  
+यद् अहम् देव-राजत्वात् क्षणेनोरगतां गतः ॥ २० ॥
+
+**Translation 28.20.** Destiny has no difficulty bringing about happiness or suffering: in a moment I fell from kingship over the gods into a serpent's condition.
+
+**28.21 — Devanagari mūla**
+
+यदि प्रज्ञा च शौर्यं च सम्पदः कारणं भवेत् ॥  
+प्रज्ञावतां च शूराणां न कदाचिद् असम्पदः ॥ २१ ॥
+
+**Translation 28.21.** If intelligence and courage alone caused prosperity, those endowed with intelligence and courage would never suffer misfortune.
+
+**28.22 — Devanagari mūla**
+
+यदा शूराश् च प्राज्ञाश् च दृश्यन्ते दुःख-जीविनः ॥  
+भीरवो ऽज्ञाश् च सुखिनस् तस्माद् दैवं हि कारणम् ॥ २२ ॥
+
+**Translation 28.22.** Yet the wise and brave are seen to live in misery while the timid and ignorant prosper; thus destiny is a cause.
+
+**28.23 — Devanagari mūla**
+
+पततश् च विमानान् मे मुनीनां मुनि-सत्तमः । कृपां कुरु त्वम् इत्य् उक्तः प्रोवाचेदं दयान्वितः ॥ २३ ॥
+
+**Translation 28.23.** As I fell from my aerial vehicle, I begged the sage, chief among ascetics, to show compassion, and he replied mercifully.
+
+**28.24 — Devanagari mūla**
+
+यस् तव व्याहृतान् प्रश्नान् प्रवक्ष्यति च धर्म-वित् ॥  
+स त्वां मोचयिता शापात् कस्मिंश्चित् काल-पर्यये ॥ २४ ॥
+
+**Translation 28.24.** In the course of time one who knows dharma will answer the questions you ask; he will free you from the curse.
+
+**28.25 — Devanagari mūla**
+
+मम प्रसादेन तव स्मृति-भ्रंशो न वै नृप । बलं स्याद् अ-परिक्षीणं भुजगत्वे ऽपि पूर्ववत् ॥ २५ ॥
+
+**Translation 28.25.** Through my favor, O king, your memory will not fail, and even as a serpent your former strength will remain undiminished.
+
+**28.26 — Devanagari mūla**
+
+बलवान् अपि जन्तुश् च गृहीतो वशम् एष्यति । त्वया च सह संयोगो मत्-प्रसादाद् भविष्यति ॥ २६ ॥
+
+**Translation 28.26.** Even a mighty creature caught by you will come under your power; through my grace you shall have such an encounter [reading uncertain].
+
+**28.27 — Devanagari mūla**
+
+इत्य् एवम् वदतस्तस्य महर्षेर् भावितात्मनः ॥  
+अपश्यं पतितो भूमौ भुजगत्वम् उपागतम् ॥ २७ ॥
+
+**Translation 28.27.** As that self-controlled great sage spoke, I fell to the ground and found that I had become a serpent.
+
+**28.28 — Devanagari mūla**
+
+यदि मे व्याहृतान् प्रश्नाञ् छंसेस् त्वं नृप-सत्तम ॥  
+ततो भ्रातरम् एनं ते मोचयिष्यामि नान्यथा ॥ २८ ॥
+
+**Translation 28.28.** If you answer my questions, best of kings, I shall release this brother of yours, and not otherwise.
+
+**28.29 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+ब्रूहि चापि यथा-कामं त्वं प्रश्नान् मा चिरं कृथाः ॥  
+यथा-ज्ञानम् अहम् तांस् ते प्रतिवक्ष्यामि शक्तितः ॥ २९ ॥
+
+**Translation 28.29.** Yudhiṣṭhira said: Ask whatever questions you wish; do not delay. I shall answer according to my knowledge and ability.
+
+**28.30 — Devanagari mūla**
+
+नहुष उवाच ॥  
+धर्मं सर्वे प्रशंसन्ति देवा ब्रह्मर्षयस् तथा ॥  
+तस्मात् सनातनं धर्मं कथयस्व ममानघ ॥ ३० ॥
+
+**Translation 28.30.** Nahuṣa said: All the gods and Brahmarṣis praise dharma. Tell me, sinless one, what is the eternal dharma.
+
+*Textual reading (transcript → adopted):* `धर्मे` → `धर्मं`; `धर्मे` → `धर्मं`.
+
+**28.31 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सत्यं दमस् तपः शौचं सन्तोषो ह्रीः क्षमार्जवम् । ज्ञानं शमो दया ध्यानम् एष धर्मः सनातनः ॥ ३१ ॥
+
+**Translation 28.31.** Yudhiṣṭhira said: Truthfulness, restraint, austerity, purity, contentment, modesty, patience, uprightness, knowledge, tranquility, compassion, and meditation: these constitute eternal dharma.
+
+**28.32 — Devanagari mūla**
+
+नहुष उवाच ॥  
+सन्तोषः कः परः प्रोक्तः का च ह्रीः परिकीर्तिता ॥  
+क्षमा च का परा प्रोक्ता किं चार्जवम् उदाहृतम् ॥ ३२ ॥
+
+**Translation 28.32.** Nahuṣa said: What is supreme contentment, and what is called modesty? What is the highest patience, and what is uprightness?
+
+**28.33 — Devanagari mūla**
+
+किं सत्यं प्रोच्यते राजन् को दमः परिकीर्तितः ॥  
+तपः किं-लक्षणं प्रोक्तं किं तच् छौचम् उदाहृतम् ॥ ३३ ॥
+
+**Translation 28.33.** What is called truth, O king; what is restraint? What characterizes austerity, and what is purity?
+
+*Textual reading (transcript → adopted):* `किलक्षणं` → `किं-लक्षणं`.
+
+**28.34 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सत्यं भूत-हितं प्रोक्तं मनसो दमनं दमः ॥  
+तपः स्वधर्म-वर्तित्वं शौचं सङ्कर-वर्जितम् ॥ ३४ ॥
+
+**Translation 28.34.** Yudhiṣṭhira said: Truth is speech beneficial to beings; restraint is governing the mind; austerity is adherence to one's own dharma; purity is the avoidance of defilement or improper mixture.
+
+**28.35 — Devanagari mūla**
+
+सन्तोषो विषय-त्यागो ह्रीर् अ-कार्य-निवर्त्तनम् । क्षमा द्वन्द्व-सहिष्णुत्वम् आर्जवम् सम-चित्तता ॥ ३५ ॥
+
+**Translation 28.35.** Contentment is relinquishing sense objects; modesty is refraining from improper deeds; patience is enduring the pairs of opposites; uprightness is evenness of mind.
+
+*Textual reading (transcript → adopted):* `हीर` → `ह्रीर्`.
+
+**28.36 — Devanagari mūla**
+
+नहुष उवाच ॥  
+किं ज्ञानं प्रोच्यते राजन् कः शमः परिकीर्तितः ॥  
+दया च का परा प्रोक्ता किं तद् ध्यानम् उदाहृतम् ॥ ३६ ॥
+
+**Translation 28.36.** Nahuṣa said: What is knowledge, O king? What is tranquility? What is the highest compassion, and what is meditation?
+
+**28.37 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+ज्ञानं तत्त्वार्थ-सम्बन्धः शमश् चित्त-प्रशान्तता ॥  
+दया सर्व-सुखैषित्वं ध्यानं निर्-विषयं मनः ॥ ३७ ॥
+
+**Translation 28.37.** Yudhiṣṭhira said: Knowledge is understanding the nature and relations of reality; tranquility is serenity of mind; compassion is wishing happiness for all; meditation is the mind freed from sense objects.
+
+*Textual reading (transcript → adopted):* `सर्वसुर्खेषित्वं` → `सर्व-सुखैषित्वं`.
+
+**28.38 — Devanagari mūla**
+
+नहुष उवाच ॥  
+कः शत्रुर् दुर्जयः पुंसां कश् च व्याधिर् अनन्तकः ॥  
+कीदृशस् तु स्मृतः साधुर् असाधुः कीदृशः स्मृतः ॥ ३८ ॥
+
+**Translation 28.38.** Nahuṣa said: Which enemy is hardest for people to conquer? What disease has no end? What sort of person is good, and what sort is wicked?
+
+**28.39 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+क्रोधस् तु दुर्जयः शत्रुः लोभो व्याधिर् अनन्तकः ॥  
+सर्व-भूत-हितः साधुर् असाधुर् निर्दयः स्मृतः ॥ ३९ ॥
+
+**Translation 28.39.** Yudhiṣṭhira said: Anger is the enemy hardest to conquer; greed is an endless disease; one who benefits all beings is good, and one who is merciless is wicked.
+
+**28.40 — Devanagari mūla**
+
+नहुष उवाच ॥  
+को मोहः प्रोच्यते राजन् कश् च मानः प्रकीर्तितः ॥  
+किम् आलस्यं च विज्ञेयं कश् च शोक इहोच्यते ॥ ४० ॥
+
+**Translation 28.40.** Nahuṣa said: What is delusion, what is pride, what is sloth, and what is sorrow?
+
+**28.41 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+मोहो हि धर्म-मूढत्वं मानः स्वात्माभिमानता ॥  
+धर्मस्य निष्क्रियालस्यं शोकस् त्व् अज्ञानम् उच्यते ॥ ४१ ॥
+
+**Translation 28.41.** Yudhiṣṭhira said: Delusion is confusion about dharma; pride is exaggerated regard for oneself; sloth is failing to perform dharma; sorrow is said to be ignorance.
+
+*Textual reading (transcript → adopted):* `अज्ञ नमुच्यते` → `अज्ञानम् उच्यते`.
+
+**28.42 — Devanagari mūla**
+
+नहुष उवाच ॥  
+किं स्थैर्यम् ऋषिभिः प्रोक्तं किं तद् धैर्यम् उदाहृतम् ॥  
+स्नानं च किं परं प्रोक्तं किं च दानम् इहोच्यते ॥ ४२ ॥
+
+**Translation 28.42.** Nahuṣa said: What do sages call steadfastness and courage? What is the highest bathing, and what is giving?
+
+**28.43 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+स्वधर्मे स्थिरता स्थैर्यं धैर्यम् इन्द्रिय-निग्रहः ॥  
+स्नानं मनो-मल-त्यागो दानं त्व् अभय-दक्षिणा ॥ ४३ ॥
+
+**Translation 28.43.** Yudhiṣṭhira said: Steadfastness is remaining firm in one's dharma; courage is mastery of the senses; bathing is removing impurity from the mind; giving is offering freedom from fear.
+
+*Textual reading (transcript → adopted):* `इंर्दि- यनिग्रहः` → `इन्द्रिय-निग्रहः`.
+
+**28.44 — Devanagari mūla**
+
+नहुष उवाच ॥  
+कः पुमान् ज्ञेयः कश् च मूर्खो जनेश्वर ॥  
+संसार-हेतुः कश् च स्याद् धृत्तापः कः परः स्मृतः ॥ ४४ ॥
+
+**Translation 28.44.** Nahuṣa said: Who is to be regarded as learned and who as foolish, lord of men? What causes worldly existence, and what is the greatest burning distress of the heart?
+
+*Textual reading (transcript → adopted):* `पुमा` → `पुमान्`.
+
+**28.45 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+धर्मात्मा पण्डितो ज्ञेयो नास्तिको मूर्ख उच्यते ॥  
+कामः संसार-हेतुः स्याद् हृत्तापो मत्सरः स्मृतः ॥ ४५ ॥
+
+**Translation 28.45.** Yudhiṣṭhira said: The righteous person is learned, the unbeliever is called foolish; desire is the cause of saṃsāra, and envy is the heart's burning distress.
+
+*Textual reading (transcript → adopted):* `वृत्तापो` → `हृत्तापो`.
+
+**28.46 — Devanagari mūla**
+
+नहुष उवाच ॥  
+को ऽहङ्कार इति प्रोक्तः कश् च दम्भः प्रकीर्तितः ॥  
+अभ्यसूया च का प्रोक्ता किं तत् पैशून्यम् उच्यते ॥ ४६ ॥
+
+**Translation 28.46.** Nahuṣa said: What is egoism, what is hypocrisy, what is fault-finding, and what is malicious speech?
+
+**28.47 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+मोहो ऽज्ञानम् अहङ्कारो दम्भो धर्म-ध्वजोच्छ्रयः ॥  
+गुण-दोषो ह्य् असूया च पैशून्यं पर-दूषणम् ॥ ४७ ॥
+
+**Translation 28.47.** Yudhiṣṭhira said: Egoism is deluded ignorance; hypocrisy is displaying the banner of religion; envy is the disparagement of another's virtues, and malicious speech is denigrating others [reading uncertain].
+
+*Textual reading (transcript → adopted):* `महंकारी` → `अहङ्कारो`.
+
+**28.48 — Devanagari mūla**
+
+नहुष उवाच ॥  
+धर्मश् च अर्थश् च कामश् च परस्पर-विरोधिनः ॥  
+एषां नित्य-विरोधि- त्वात् कथं स्यात् सङ्गमः सदा ॥ ४८ ॥
+
+**Translation 28.48.** Nahuṣa said: Dharma, wealth, and desire are mutually opposed. Since they always conflict, how can they ever be reconciled?
+
+*Textual reading (transcript → adopted):* `नहुप` → `नहुष`.
+
+**28.49 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सदा भर्ता च भार्या च परस्पर-वशानुगौ । तदा धर्मार्थ-कामानां त्रयाणाम् अपि सङ्गमः ॥ ४९ ॥
+
+**Translation 28.49.** Yudhiṣṭhira said: When husband and wife always act in mutual consideration, these three—dharma, wealth, and desire—can come together.
+
+**28.50 — Devanagari mūla**
+
+नहुष उवाच ॥  
+अक्षयो नरकः कस्य प्रोच्यते भरतर्षभ । एतन् मे पृच्छतः प्रश्नं यथावद् वक्तुम् अर्हसि ॥ ५० ॥
+
+**Translation 28.50.** Nahuṣa said: For whom is endless hell proclaimed, bull of the Bharatas? Answer this question of mine as it truly stands.
+
+*Textual reading (transcript → adopted):* `यथावद्वकुमईसि` → `यथावद् वक्तुम् अर्हसि`.
+
+**28.51 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+ब्राह्मणं स्वयम् आहूय याचमानमकिञ्चनम् । पश्चान् नास्तीति यो ब्रूयात् सो ऽक्षयं नरकं व्रजेत् ॥ ५१ ॥
+
+**Translation 28.51.** Yudhiṣṭhira said: One who personally invites a destitute Brahmin who asks for help but later says, “I have nothing,” goes to an endless hell.
+
+**28.52 — Devanagari mūla**
+
+उद्दिष्टश् चैव यः साक्षी त्वनृतं वक्ति मानवः । स्नेहेन लोभ-मोहाभ्यां सो ऽक्षयं नरकं व्रजेत् ॥ ५२ ॥
+
+**Translation 28.52.** A witness who knowingly speaks falsely out of affection, greed, or delusion enters an endless hell.
+
+*Textual reading (transcript → adopted):* `स्वनृतं` → `त्वनृतं`.
+
+**28.53 — Devanagari mūla**
+
+यः क्षत्रियादिको वर्णो ब्राह्मणी-गमने रतः । तमसावृत-चेतास् तु सो ऽक्षयं नरकं व्रजेत् ॥ ५३ ॥
+
+**Translation 28.53.** A member of another social class, beginning with the Kṣatriya, who is infatuated with approaching a Brahmin woman and whose mind is darkened enters an endless hell [as stated in the source].
+
+*Textual reading (transcript → adopted):* `नरक` → `नरकं`.
+
+**28.54 — Devanagari mūla**
+
+अध्व-श्रान्तम् अविज्ञातम् अतिथिं क्षुत्-पिपासितम् । यो न पूजयते शक्त्या सो ऽक्षयं नरकं व्रजेत् ॥ ५४ ॥
+
+**Translation 28.54.** One who fails, within one's means, to honor an unknown traveler arriving exhausted, hungry, and thirsty goes to an endless hell.
+
+**28.55 — Devanagari mūla**
+
+सङ्गतं वापि यस् त्यक्त्वा बान्धवं नृप-सत्तम । पर-पूजा-रतो मूढः सो ऽक्षयं नरकं व्रजेत् ॥ ५५ ॥
+
+**Translation 28.55.** The fool who abandons a relative or companion while seeking to honor others enters an endless hell, O best of kings.
+
+**28.56 — Devanagari mūla**
+
+छिद्रान्वेषी तु यो नित्यं परेषां मूढ-मानसः । परेणोत्साह-योगेन सो ऽक्षयं नरकं व्रजेत् ॥ ५६ ॥
+
+**Translation 28.56.** One who continually searches with a foolish mind for the faults of others, zealous to expose them, goes to an endless hell [syntax uncertain].
+
+**28.57 — Devanagari mūla**
+
+देवनिन्दा-परश् चैव यति-निन्दा-परस् तथा । वेद-निन्दा-परश् चैव सो ऽक्षयं नरकं व्रजेत् ॥ ५७ ॥
+
+**Translation 28.57.** A person devoted to reviling the gods, ascetics, and Vedas goes to an endless hell.
+
+*Textual reading (transcript → adopted):* `नरक` → `नरकं`.
+
+**28.58 — Devanagari mūla**
+
+विष्णुं ब्रह्मण्य-देवेशं पुराणं पुरुषोत्तमम् । लोक-नाथम् अनाथं तं जगतः कारणं परम् ॥ ५८ ॥
+
+**Translation 28.58.** Viṣṇu is lord of the gods, protector of sacred knowledge, the ancient Supreme Person, refuge of the world and supreme cause of the universe.
+
+**28.59 — Devanagari mūla**
+
+न चार्चयन्ति ये मूढाः परमात्मानम् अव्ययम् । ते यान्ति नरकं घोरं परमं चाक्षयं नराः ॥ ५९ ॥
+
+**Translation 28.59.** Fools who do not worship that imperishable Supreme Self go to a dreadful and endless hell.
+
+*Textual reading (transcript → adopted):* `चार्ययंति` → `चार्चयन्ति`.
+
+**28.60 — Devanagari mūla**
+
+विद्यमाने तथा द्रव्ये दान-धर्म-विवर्जितः । पुरुषो राज-शार्दूल सो ऽक्षयं नरकं व्रजेत् ॥ ६० ॥
+
+**Translation 28.60.** A man who possesses wealth yet neglects the duty of giving, tiger among kings, goes to an endless hell.
+
+**28.61 — Devanagari mūla**
+
+विद्यमाने तथा द्रव्ये प्रतिग्रह-रुचिर् द्विजः । नरकं रौरवं प्राप्य तत्रैव परिपच्यते ॥ ६१ ॥
+
+**Translation 28.61.** A Brahmin who already has means but delights in accepting gifts reaches Raurava hell and is tormented there.
+
+**28.62 — Devanagari mūla**
+
+पिशुनो यस् तु विप्राणां रन्ध्रान्वेषण-तत्परः । तं दृष्ट्वा पुरुष-व्याघ्र सचैलं स्नानम् आचरेत् ॥ ६२ ॥
+
+**Translation 28.62.** A slanderer of Brahmins, intent on seeking their shortcomings, is such that one should bathe with one's clothes upon seeing him, tiger among men.
+
+*Textual reading (transcript → adopted):* `पिशुनों` → `पिशुनो`.
+
+**28.63 — Devanagari mūla**
+
+नीचाभिगमने सक्ता या नारी पुरुषर्षभ । प्रतिकूला तथा भर्तुः साक्षयं नरकं व्रजेत् ॥ ६३ ॥
+
+**Translation 28.63.** A woman attached to relations with base men and hostile toward her husband goes to an endless hell, best of men [as stated in the source].
+
+**28.64 — Devanagari mūla**
+
+आहूता चैवं शयने स्त्री-सौभाग्येन गर्विता । भर्तुः सङ्काशं नायाति साक्षयं नरकं व्रजेत् ॥ ६४ ॥
+
+**Translation 28.64.** A woman who, proud of her good fortune, refuses to approach her husband when called to the bed goes to an endless hell [as stated in the source].
+
+**28.65 — Devanagari mūla**
+
+वञ्चयित्वा प्रियं पुत्रं रसनेन्द्रिय-मोहिता । मिष्टम् अश्नाति या वै साक्षयं च नरकं व्रजेत् ॥ ६५ ॥
+
+**Translation 28.65.** A woman overcome by desire for taste, who deceives her beloved child and eats delicacies herself, goes to an endless hell.
+
+**28.66 — Devanagari mūla**
+
+अतिथिं काल-सम्प्राप्तम् अभ्यागतम् अथापि वा । अवमानपरा या तु साक्षयं नरकं व्रजेत् ॥ ६६ ॥
+
+**Translation 28.66.** A woman who insults a guest or visitor who arrives at the proper time goes to an endless hell.
+
+*Textual reading (transcript → adopted):* `अतिथि` → `अतिथिं`.
+
+**28.67 — Devanagari mūla**
+
+एतत् ते सर्वम् आख्यातम् मया तत्त्वेन भारत । अक्षयो नरको येन प्राप्यते कर्मणा नरैः ॥ ६७ ॥
+
+**Translation 28.67.** I have explained truthfully all the acts by which human beings incur an endless hell, O descendant of Bharata.
+
+*Textual reading (transcript → adopted):* `सर्वमाख्यात` → `सर्वम् आख्यातम्`.
+
+**28.68 — Devanagari mūla**
+
+नहुष उवाच ॥  
+अक्षयं स्वर्गम् आप्नोति कर्मणा येन मानवः । सर्वज्ञं त्वाम् अहम् मन्ये तद् वदस्व ममानघ ॥ ६८ ॥
+
+**Translation 28.68.** Nahuṣa said: By what actions does a person obtain an unfailing heaven? I consider you all-knowing; tell me, sinless one.
+
+**28.69 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+यज्ञ-होम-जप-स्नान-देवतार्चन-तत्परः । नित्यं धर्म-रतश् चापि सो ऽक्षयं स्वर्गम् अश्नुते ॥ ६९ ॥
+
+**Translation 28.69.** Yudhiṣṭhira said: One devoted to sacrifice, offerings in fire, recitation, bathing, worship of deities, and constant righteous conduct enjoys an unfailing heaven.
+
+*Textual reading (transcript → adopted):* `स्वर्गमश्नते` → `स्वर्गम् अश्नुते`.
+
+**28.70 — Devanagari mūla**
+
+गृहे यस्यागतो विद्वान् ब्राह्मणो न च गच्छति । निराशो नर-शार्दूल सो ऽक्षयं स्वर्गम् अश्नुते ॥ ७० ॥
+
+**Translation 28.70.** A man from whose house a learned Brahmin never departs disappointed enjoys an unfailing heaven, tiger among men.
+
+*Textual reading (transcript → adopted):* `निराशों` → `निराशो`; `स्वर्गमञ्जते` → `स्वर्गम् अश्नुते`.
+
+**28.71 — Devanagari mūla**
+
+दोषान् विहाय राजेन्द्र गुणान्वेषण-तत्परः । परेषां सततं यश् च सो ऽक्षयं स्वर्गम् अश्नुते ॥ ७१ ॥
+
+**Translation 28.71.** One who overlooks the faults of others and always seeks out their virtues enjoys an unfailing heaven, O king.
+
+*Textual reading (transcript → adopted):* `स्वर्गमश्नते` → `स्वर्गम् अश्नुते`.
+
+**28.72 — Devanagari mūla**
+
+याचितो यः प्रहृष्येत् तु दत्त्वा च प्रिय-वाग् भवेत् । स्वधर्मान् न प्रमाद्येद् यः स नरः स्वर्गम् आप्नुयात् ॥ ७२ ॥
+
+**Translation 28.72.** One who rejoices when asked for help, speaks kindly after giving, and never neglects one's own dharma reaches heaven.
+
+*Textual reading (transcript → adopted):* `प्रहृष्येतु` → `प्रहृष्येत् तु`.
+
+**28.73 — Devanagari mūla**
+
+गच्छंस् तिष्ठन् स्वपन् जाग्रद् धसन् जल्पञ् श्वसंस् तथा । नरः पर-हितो यश् च सो ऽक्षयं स्वर्गम् अश्नुते ॥ ७३ ॥
+
+**Translation 28.73.** One who benefits others while walking, standing, sleeping, waking, laughing, speaking, or breathing enjoys an unfailing heaven.
+
+*Textual reading (transcript → adopted):* `गच्छंस्तिष्ठन्स्वप अग्रद्धस अल्पभ्छु संस्तथा` → `गच्छंस् तिष्ठन् स्वपन् जाग्रद् धसन् जल्पञ् श्वसंस् तथा`; `स्वर्गमश्रुते` → `स्वर्गम् अश्नुते`.
+
+**28.74 — Devanagari mūla**
+
+पतिव्रता च या नारी मनो-वाक-काय-कर्मभिः । भर्तुः शुश्रूषण-परा साक्षयं स्वर्गम् अश्नुते ॥ ७४ ॥
+
+**Translation 28.74.** A devoted wife who serves her husband in thought, speech, body, and action enjoys an unfailing heaven [as stated in the source].
+
+*Textual reading (transcript → adopted):* `श्रुश्रूषणपरा` → `शुश्रूषण-परा`; `स्वर्गमश्नते` → `स्वर्गम् अश्नुते`.
+
+**28.75 — Devanagari mūla**
+
+यौवने सति राजेन्द्र रूप-द्रव्ये तथैव च । यो वै जितेन्द्रियो धीरः सो ऽक्षयं स्वर्गम् अश्नुते ॥ ७५ ॥
+
+**Translation 28.75.** One who possesses youth, beauty, and wealth yet remains self-controlled and resolute enjoys an unfailing heaven.
+
+*Textual reading (transcript → adopted):* `वे` → `वै`; `स्वर्गमते` → `स्वर्गम् अश्नुते`.
+
+**28.76 — Devanagari mūla**
+
+शूद्रो द्विजाति-वर्गस्य शुश्रूषा-निरतश् च यः । कर्मणा मनसा वाचा सो ऽक्षयं स्वर्गम् अश्नुते ॥ ७६ ॥
+
+**Translation 28.76.** A Śūdra who is devoted to serving twice-born people in deed, mind, and speech enjoys an unfailing heaven [as stated in the source].
+
+*Textual reading (transcript → adopted):* `स्वर्गमनुते` → `स्वर्गम् अश्नुते`.
+
+**28.77 — Devanagari mūla**
+
+एतत् ते कथितं सर्वं मया तत्त्वेन पार्थिव । प्राप्यते कर्मणा येन स्वर्ग-वासो ऽक्षयो नरैः ॥ ७७ ॥
+
+**Translation 28.77.** I have truthfully explained, O king, the deeds through which human beings obtain everlasting residence in heaven.
+
+**28.78 — Devanagari mūla**
+
+नहुष उवाच ॥  
+कथयस्व महा-बाहो यः कालः श्राद्ध-दानयोः । यत्नेन महताविश्य प्रश्नं कथय सुव्रत ॥ ७८ ॥
+
+**Translation 28.78.** Nahuṣa said: Tell me, mighty-armed one, the proper time for ancestral offerings and gifts. Attend closely to this question, virtuous man.
+
+**28.79 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+यत्रैव ब्राह्मणं पश्येच् छ्रोत्रियं नियतेन्द्रियम् । राग-द्वेष-विनिर्मुक्तं वैष्णवं धर्म-तत्परम् ॥ ७९ ॥
+
+**Translation 28.79.** Yudhiṣṭhira said: Wherever one sees a Veda-learned Brahmin with controlled senses, free of attachment and hatred, devoted to Viṣṇu and to dharma—
+
+*Textual reading (transcript → adopted):* `पइयेच्छ्रोत्रियं` → `पश्येच् छ्रोत्रियं`.
+
+**28.80 — Devanagari mūla**
+
+येन केनचिद् आच्छिन्नं यत्र तत्र निवासिनम् । एतं कालम् अहम् मन्ये परमं श्राद्ध-दानयोः ॥ ८० ॥
+
+**Translation 28.80.** —however dressed and wherever dwelling, I consider that encounter the supreme occasion for ancestral rites and giving.
+
+**28.81 — Devanagari mūla**
+
+नहुष उवाच ॥  
+जात्या कुलेन वृत्तेन स्वाध्यायेन श्रुतेन च । ब्राह्मण्यं केन भवति ब्रूह्य... एतत् सु-विनिश्चितम् ॥ ८१ ॥
+
+**Translation 28.81.** Nahuṣa said: Is Brahminhood produced by birth, family, conduct, scriptural study, or learning? Explain this conclusively.
+
+**28.82 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+न जातिर् न कुलं तात न स्वाध्यायो न च श्रुतम् । कारणानि द्विजातेश् च वृत्तम् एव तु कारणम् ॥ ८२ ॥
+
+**Translation 28.82.** Yudhiṣṭhira said: Neither birth nor family, nor recitation nor learning, is the decisive cause of Brahminhood; conduct alone is its cause.
+
+*Textual reading (transcript → adopted):* `श्श्रुतम्` → `श्रुतम्`.
+
+**28.83 — Devanagari mūla**
+
+अनेके मुनयस् तात तिर्यग्-योनि-समुद्भवाः । स्वधर्म-चार-निरता ब्रह्म-लोकम् इतो गताः ॥ ८३ ॥
+
+**Translation 28.83.** Many sages, my son, were born from animal wombs, yet through adherence to their dharma went from this world to Brahmā's abode.
+
+*Textual reading (transcript → adopted):* `अनके` → `अनेके`.
+
+**28.84 — Devanagari mūla**
+
+बहुना किम् अधीतेन नरस्येव दुरात्मनः । तेनाधीतं श्रुतं तेन यो वृत्तम् उपतिष्ठति ॥  
+कपाल-स्थं यथा तोयं श्व-दुष्टं च यथा पयः ॥ ८४ ॥
+
+**Translation 28.84.** What good is much learning to an evil-minded man? Only one who acts according to proper conduct has truly studied and learned. Water held in a skull and milk contaminated by a dog are [similarly regarded as] spoiled.
+
+**28.85 — Devanagari mūla**
+
+दुष्टं स्यात् स्थान-दोषेण वृत्त-हीने तथा श्रुतम् । वृत्तं यत्नेन संरक्षेद् वित्तम् एति च याति च । अक्षीणो वित्ततः क्षीणो वृत्ततस् तु हतो हतः ॥ ८५ ॥
+
+**Translation 28.85.** Learning is spoiled by a defect in its receptacle, namely a person without good conduct. Guard conduct diligently: wealth comes and goes. One deprived of wealth is not ruined, but one bereft of conduct is truly ruined.
+
+*Textual reading (transcript → adopted):* `संरक्षन्वृत्तमति` → `संरक्षेद् वित्तम् एति`; `प्रक्षीणो वृत्ततोऽक्षीणो` → `अक्षीणो वित्ततः क्षीणो`; `हृतो हृतः` → `हतो हतः`.
+
+**28.86 — Devanagari mūla**
+
+किं कुलेनोपदिष्टेन विपुलेन दुरात्मनः । कृमयः किं न जायन्ते कुसुमेषु सुगन्धिषु ॥ ८६ ॥
+
+**Translation 28.86.** What use is an illustrious family to a wicked man? Are not worms born even in sweet-smelling flowers?
+
+**28.87 — Devanagari mūla**
+
+तस्माज् जानीहि राजेन्द्र वृत्तं ब्राह्मण-लक्षणम् । चतुर्वेदो ऽपि दुर्वृत्तः शूद्रात् पापतरः स्मृतः ॥ ८७ ॥
+
+**Translation 28.87.** Therefore know, O king, that conduct is the mark of a Brahmin. One versed in all four Vedas but of evil conduct is held more sinful than a Śūdra.
+
+**28.88 — Devanagari mūla**
+
+यो ऽग्निहोत्र-रतो दान्तो सन्तोष-निरतः शुचिः । तपः-स्वाध्याय-शीलश् च तं देवा ब्राह्मणं विदुः ॥ ८८ ॥
+
+**Translation 28.88.** One dedicated to the fire rite, self-controlled, contented, pure, austere, and given to study is known by the gods as a Brahmin.
+
+**28.89 — Devanagari mūla**
+
+येन केनचिद् आपन्नं येन केनचिद् आश्रितम् । यत्र तत्र शयानं च तं देवा ब्राह्मणं विदुः ॥ ८९ ॥
+
+**Translation 28.89.** One living on whatever comes, resting wherever one finds shelter, and sleeping in whatever place is known by the gods as a Brahmin.
+
+**28.90 — Devanagari mūla**
+
+यस्य नारायणे भक्तिर् यस्मिन्न् एते च सद्गुणाः । सुदुर्लभतरो लोके स पुमान् नात्र संशयः ॥ ९० ॥
+
+**Translation 28.90.** A man devoted to Nārāyaṇa and possessing these virtues is exceedingly rare in the world; there is no doubt.
+
+**28.91 — Devanagari mūla**
+
+सर्व-द्वन्द्व-सहो धीरः सर्व-सङ्ग-विवर्जितः । सर्व-भूत-हिते युक्तस् तं देवा ब्राह्मणं विदुः ॥ ९१ ॥
+
+**Translation 28.91.** The steady one who bears every pair of opposites, is free from all attachment, and benefits every being is known by the gods as a Brahmin.
+
+**28.92 — Devanagari mūla**
+
+यो ऽहेर् इव गुणाद् भीतः सन्मानान् मरणाद् इव । कुणपादिव यः स्त्रीभ्यस् तं देवा ब्राह्मणं विदुः ॥ ९२ ॥
+
+**Translation 28.92.** One who fears honors as one fears death, fears bonds as a serpent's coils [reading uncertain], and regards women as corpses [ascetic imagery of the source], is known by the gods as a Brahmin.
+
+**28.93 — Devanagari mūla**
+
+सत्यं दमस् तपो दानम् अहिंसेन्द्रिय-निग्रहः । दृश्यते यत्र राजेन्द्र स ब्राह्मण इति स्मृतः ॥ ९३ ॥
+
+**Translation 28.93.** Where truth, restraint, austerity, giving, nonviolence, and control of the senses are found, there a Brahmin is recognized, O king.
+
+**28.94 — Devanagari mūla**
+
+शूद्रे चैवं भवेद् वृत्तं ब्राह्मणे न च विद्यते । शूद्रो ऽपि ब्राह्मणो ज्ञेयो ब्राह्मणः शूद्र एव च ॥ ९४ ॥
+
+**Translation 28.94.** If such conduct exists in a Śūdra but not in a Brahmin, the Śūdra should be known as a Brahmin, and the Brahmin as a Śūdra.
+
+**28.95 — Devanagari mūla**
+
+काम-क्रोधानृत-द्रोह-लोभ-मोह-मदादयः । न सन्ति यत्र राजेन्द्र तं देवा ब्राह्मणं विदुः ॥ ९५ ॥
+
+**Translation 28.95.** One in whom lust, anger, falsehood, malice, greed, delusion, pride, and the like do not exist is known by the gods as a Brahmin.
+
+**28.96 — Devanagari mūla**
+
+न जातिर् न कुलं पुंसो गुणाः कल्याण-हेतवः । वृत्तस्थो ऽपि हि चाण्डालः सो ऽपि सद्गतिम् आप्नुयात् ॥ ९६ ॥
+
+**Translation 28.96.** Neither birth nor lineage, but virtues, bring welfare to a person; even a Caṇḍāla who maintains good conduct may attain a blessed destination.
+
+*Textual reading (transcript → adopted):* `सद्गतिमामुयात्` → `सद्गतिम् आप्नुयात्`.
+
+**28.97 — Devanagari mūla**
+
+अदैवं दैवतं कुर्याद् एवं चैवाप्य् अदैवतम् । कैवर्त्त्य् अजनयद् व्यासम् ऋष्यशृङ्गो मृगीसुतः ॥ ९७ ॥
+
+**Translation 28.97.** One not initially divine may become worthy of reverence, and the reverse may happen. A fisherwoman gave birth to Vyāsa, and Ṛṣyaśṛṅga was born of a doe.
+
+*Textual reading (transcript → adopted):* `कैवर्त्यजनयद्वयास मृष्यशृंगो` → `कैवर्त्त्य् अजनयद् व्यासम् ऋष्यशृङ्गो`.
+
+**28.98 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+आमिषी नर-व्याघ्रश् च राक्षसेष्व् अपि पठ्यते । स्वल्पम् अध्ययनं नाम वृत्तं ब्राह्मण-लक्षणम् ॥ ९८ ॥
+
+**Translation 28.98.** Yudhiṣṭhira said: [Even] a flesh-eating tiger among men is spoken of among demons; the amount of study matters little—conduct is the mark of a Brahmin [reading uncertain].
+
+*Textual reading (transcript → adopted):* `पव्यते` → `पठ्यते`; `स्वल्पमध्ययनं` → `स्वल्पम् अध्ययनं`.
+
+**28.99 — Devanagari mūla**
+
+अग्निहोत्रं च वेदाश् च राक्षसानां गृहे गृहे । दयां शौचं च सत्यं च राक्षसेभ्यो निवर्तते ॥ ९९ ॥
+
+**Translation 28.99.** Fire offerings and Vedas may be present in every house of the Rākṣasas, yet compassion, purity, and truth are absent from them.
+
+*Textual reading (transcript → adopted):* `वेदाव` → `वेदाश् च`.
+
+**28.100 — Devanagari mūla**
+
+नहुष उवाच ॥  
+प्रियवादी किं लभते विभृत्य-करः किं लभते । बहु-मित्र-करः किं लभते निज-धर्म-रतः किं लभते ॥ १०० ॥
+
+**Translation 28.100.** Nahuṣa said: What does a pleasant speaker obtain? What does one who supports dependents obtain? What does one with many friends obtain? What does one devoted to one's own dharma obtain?
+
+**28.101 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+प्रिय-वचन-वदः प्रियो भवति विभृत्यः कार्य-करो ऽधिको जयति । बहु-मित्र-करः सुखं लभति निज-धर्म-करः सुखं लभते ॥ १०१ ॥
+
+**Translation 28.101.** Yudhiṣṭhira said: The speaker of pleasant words becomes beloved; one who cares for dependents excels in accomplishing tasks; one who makes many friends gains happiness, and one who performs one's dharma gains happiness.
+
+**28.102 — Devanagari mūla**
+
+नहुष उवाच ॥  
+उक्तास् ते सर्वतः प्रश्ना मम प्रश्नविदां वर । इदानीम् एव मुञ्चामि भ्रातरं ते वृकोदरम् ॥ १०२ ॥
+
+**Translation 28.102.** Nahuṣa said: You have answered all my questions, foremost among those who know how to answer. I shall now release your brother Vṛkodara.
+
+**28.103 — Devanagari mūla**
+
+नहुषेण ततो मुक्तं भीमम् आश्लिष्य सादरम् । युधिष्ठिरो ऽपि धर्मात्मा नहुषं प्रत्यबोधयत् ॥ १०३ ॥
+
+**Translation 28.103.** Nahuṣa released Bhīma; Yudhiṣṭhira embraced him affectionately and then addressed Nahuṣa with a further instruction.
+
+**28.104 — Devanagari mūla**
+
+नहुषो ऽपि मुनेः शापाद् विमुक्तः प्रीत-मानसः । दिव्य-रूप-धरः श्रीमान् प्रत्युवाच युधिष्ठिरम् ॥ १०४ ॥
+
+**Translation 28.104.** Freed from the sage's curse, Nahuṣa joyfully recovered a splendid divine form and replied to Yudhiṣṭhira.
+
+**28.105 — Devanagari mūla**
+
+नहुष उवाच ॥  
+भाषणं साधुभिः पुण्यम् इति सत्य-वती श्रुतिः । सर्पत्वात् पश्य मुक्तो ऽहं त्वया सम्भाष्य साधुना ॥ १०५ ॥
+
+**Translation 28.105.** Nahuṣa said: Scripture truly declares that conversation with the good is meritorious; see how speaking with you, a virtuous man, has released me from serpenthood.
+
+**28.106 — Devanagari mūla**
+
+धर्मं किल नराः कृत्वा लभन्ते सत्-सुतान् इह । धर्मेण कः कृतो धर्मो येन लब्धो भवान् सुतः ॥ १०६ ॥
+
+**Translation 28.106.** Men gain good sons through their merit, it is said. What dharma could Dharma himself have performed to obtain such a son as you?
+
+*Textual reading (transcript → adopted):* `लभते` → `लभन्ते`; `कतः` → `कः`.
+
+**28.107 — Devanagari mūla**
+
+सा केवलं प्रजा धन्या यासां धर्म-परो भवान् । धर्मो हि धन्यो धर्मज्ञो यस्य पुत्रस् त्वम् ईदृशः ॥ १०७ ॥
+
+**Translation 28.107.** Blessed indeed are the people among whom you, devoted to dharma, have appeared; blessed is Dharma, knower of righteousness, whose son you are.
+
+**28.108 — Devanagari mūla**
+
+दृष्टाः श्रुताश् च बहवो नृपा धर्म-परायणाः । न श्रुतो न च दृष्टो मे धर्मज्ञस् त्वादृशो नृपः ॥ १०८ ॥
+
+**Translation 28.108.** I have seen and heard of many righteous kings, but have never seen or heard of a king who knows dharma as you do.
+
+**28.109 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+सन्नम्यो ऽहं महाराज यस्य तुष्टो भवान् गुरुः । महा-भाग्यस्य तुष्यन्ति देव-तुल्या भवादृशाः ॥ १०९ ॥
+
+**Translation 28.109.** Yudhiṣṭhira said: I bow before you, great king, who as my elder teacher are pleased with me. Great good fortune belongs to one with whom godlike persons like you are satisfied.
+
+*Textual reading (transcript → adopted):* `तुष्यति` → `तुष्यन्ति`.
+
+**28.110 — Devanagari mūla**
+
+साधूनां तद् हि साधुत्वं तद्-भूत-गुण-कीर्तनम् । कीर्तयत्य् अगुणान् एव साधवस् ते ऽप्य् असाधवः ॥ ११० ॥
+
+**Translation 28.110.** Such is the virtue of the good: they extol the qualities of others. Even when others have no virtues, good people praise them; the wicked do not [reading uncertain].
+
+**28.111 — Devanagari mūla**
+
+किं तु कौतूहलं किञ्चिन् मम पार्थिव-सत्तम । अतः पृच्छामि मोहात् त्वाम् अहम् नैवाभ्यसूयया ॥ १११ ॥
+
+**Translation 28.111.** Yet I have a question born of curiosity, best of kings; I ask it through bewilderment, not out of a desire to find fault.
+
+**28.112 — Devanagari mūla**
+
+सर्व-शास्त्रार्थ-तत्त्व-ज्ञं त्रैलोक्यैश्वर्य-पूजितम् । कथं त्वाम् आविशन् मोहः प्राकृतं पुरुषं यथा ॥ ११२ ॥
+
+**Translation 28.112.** How did delusion enter you, who knew the essence of all scriptures and were honored with dominion over the three worlds, as though you were an ordinary man?
+
+**28.113 — Devanagari mūla**
+
+नहुष उवाच ॥  
+श्रुत-शीलादि-संयुक्तं धार्मिकं तपसि स्थितम् । सुप्राज्ञम् अपि कौंतेय ऋद्धिर् विमोहयते नरम् ॥ ११३ ॥
+
+**Translation 28.113.** Nahuṣa said: Even an intelligent man endowed with learning, character, righteousness, and austerity can be deluded by prosperity, son of Kuntī.
+
+*Textual reading (transcript → adopted):* `धार्मिक` → `धार्मिकं`; `हृद्विमोहयते` → `ऋद्धिर् विमोहयते`.
+
+**28.114 — Devanagari mūla**
+
+श्रुताभिजन-वृत्तो ऽपि न स राजास्ति कश्चन । यस्य चेतसि राजेन्द्र न करोति मद-स्थितिः ॥ ११४ ॥
+
+**Translation 28.114.** No king, however educated, nobly born, and upright, is immune to the rise of arrogance within his mind.
+
+*Textual reading (transcript → adopted):* `हृदाभिजनवृत्तोऽपि` → `श्रुताभिजन-वृत्तो ऽपि`.
+
+**28.115 — Devanagari mūla**
+
+दुर्जयः सहजः शत्रुर् मदो राज्ञां सुदारुणः । तेनाभिभूता दृश्यन्ते राज्यात् स्वर्गाच् च पातिताः ॥ ११५ ॥
+
+**Translation 28.115.** Pride is the terrible, inborn enemy of kings, hard to conquer; people overcome by it are seen to fall from their kingdoms and from heaven.
+
+**28.116 — Devanagari mūla**
+
+राज्य-स्था यदि राजानः स्वधर्मं कुर्युर् आदृताः । ततः स्वर्गाच् च मोक्षाच् च नान्यां ते गतिम् आप्नुयुः ॥ ११६ ॥
+
+**Translation 28.116.** If kings established in sovereignty diligently performed their own dharma, they would obtain no destination other than heaven and liberation.
+
+*Textual reading (transcript → adopted):* `गतिमानुयुः` → `गतिम् आप्नुयुः`.
+
+**28.117 — Devanagari mūla**
+
+एकेनाह्ना नृपो धर्मम् अधर्मं वा करोति यम् । बहुनापि न कालेन तं करोतीतरो जनः ॥ ११७ ॥
+
+**Translation 28.117.** In a single day a king performs righteousness or unrighteousness on a scale that another person cannot reach even after much time.
+
+**28.118 — Devanagari mūla**
+
+यथाग्नौ ध्रुवम् उष्णत्वम् अनिले चलनं यथा । यथा शशिनि शीतत्वं तथैश्वर्ये ध्रुवो मदः ॥ ११८ ॥
+
+**Translation 28.118.** As heat belongs inevitably to fire, movement to wind, and coolness to the moon, so pride is a constant danger accompanying sovereignty.
+
+**28.119 — Devanagari mūla**
+
+वारुणी-पान-मत्तस् तु क्वचित् किञ्चिद् विबुध्यते । ऐश्वर्य-मद-मत्तस् तु न तत्त्वं वेत्ति कर्हिचित् ॥ ११९ ॥
+
+**Translation 28.119.** A man intoxicated by wine occasionally returns to his senses, but one intoxicated with power never perceives reality.
+
+**28.120 — Devanagari mūla**
+
+ऐश्वर्य-तिमिरं चक्षुर् न हि पश्यति निर्मलम् । पश्चाद् विमलतां याति विनिपाताञ्जनाचितम् ॥ १२० ॥
+
+**Translation 28.120.** Eyes darkened by the blindness of power cannot see clearly; only after a fall does the collyrium of misfortune restore their vision.
+
+**28.121 — Devanagari mūla**
+
+ऐश्वर्य-मोह-तिमिरैर् मदान्धीकृत-लोचनः । पतितः प्राक् स्व-सम्बन्धैः साम्प्रतं बोधितस् त्वया ॥ १२१ ॥
+
+**Translation 28.121.** My eyes were blinded by pride and delusion born of power; my own relations failed to awaken me, but you have now instructed me.
+
+**28.122 — Devanagari mūla**
+
+लोक-द्वय-हितं वक्तुं ज्ञातुं को वा न पण्डितः । त्वत्क्रियानुविधानेन मुनयो ऽपि न पण्डिताः ॥ १२२ ॥
+
+**Translation 28.122.** Who is not learned enough to tell or understand what benefits both worlds? Even sages are not wise by comparison with your conduct [reading uncertain].
+
+*Textual reading (transcript → adopted):* `त्वक्रियानुविधानेन` → `त्वत्क्रियानुविधानेन`.
+
+**28.123 — Devanagari mūla**
+
+पण्डितो ऽपि सुशूरो ऽपि ससहायो ऽपि पार्थिव । मदेन ग्रस्यते ऽवश्यं राहुणेव दिवाकरः ॥ १२३ ॥
+
+**Translation 28.123.** Even a learned, very brave king with allies is inevitably swallowed by pride, as the sun is swallowed by Rāhu.
+
+**28.124 — Devanagari mūla**
+
+तस्माल् लोक-द्वय-ध्वंसी न कार्यो भवता मदः । प्रत्यक्षम् अपि दृश्येत यत् प्राप्तं साम्प्रतं मया ॥ १२४ ॥
+
+**Translation 28.124.** Therefore you should not indulge the pride that destroys both worlds; my present condition supplies a visible example.
+
+**28.125 — Devanagari mūla**
+
+द्विजाश् च नावमन्तव्यास् त्रैलोक्यैश्वर्य-पूजिताः । देववत् पूजनीयाश् च दान-मानार्छनादिभिः ॥ १२५ ॥
+
+**Translation 28.125.** Twice-born men, revered by the rulers of the three worlds, must not be despised; they should be honored like gods with gifts, respect, and worship.
+
+*Textual reading (transcript → adopted):* `द्विजाश्व.` → `द्विजाश् च`.
+
+**28.126 — Devanagari mūla**
+
+यैः कृतः सर्व-भक्षो ऽग्निर् अपेयश् च महोदधिः । क्षयी चाप्यायनश् चन्द्रः को नु पश्येत् प्रकोपितान् ॥ १२६ ॥
+
+**Translation 28.126.** Those whose power made fire consume everything, the ocean undrinkable, and the moon wax and wane—who could face them enraged?
+
+*Textual reading (transcript → adopted):* `यै` → `यैः`.
+
+**28.127 — Devanagari mūla**
+
+यस्यास्येन सदाश्नन्ति हव्यानि च दिवौकसः । कव्यानि चैव पितरः किम्-भूतम् अधिकं ततः ॥ १२७ ॥
+
+**Translation 28.127.** The gods continually consume sacrificial offerings through their mouths, as do the ancestors the ancestral offerings. What could exceed this distinction?
+
+*Textual reading (transcript → adopted):* `यस्यास्येनः सदाश्रांति` → `यस्यास्येन सदाश्नन्ति`.
+
+**28.128 — Devanagari mūla**
+
+ये पूजिताः सुरैः सर्वैर् विबुधैश् चैव पार्थिवैः । तपो-वृत्त-धना ये च कस् तान् जगति नार्चयेत् ॥ १२८ ॥
+
+**Translation 28.128.** Those whom all the gods and kings honor, and whose wealth is austerity and good conduct—who would not honor them in the world?
+
+**28.129 — Devanagari mūla**
+
+पूर्व पीतः समुद्रो यैर् विन्ध्यो वृद्धो निवर्तितः । इच्छया देवताः सृष्टाः कः स्यात् पूज्यतमस् ततः ॥ १२९ ॥
+
+**Translation 28.129.** Those who once drank the ocean, halted the growing Vindhya mountain, and created deities at will—who could be more worthy of honor?
+
+*Textual reading (transcript → adopted):* `यैर्विध्यो` → `यैर् विन्ध्यो`.
+
+**28.130 — Devanagari mūla**
+
+वाक्-शस्त्रा वाग्-विषा राजन् जयन्ते कुपिता द्विजाः । तोषितास् तीर्थ-भूताश् च सर्व-पाप-प्रणाशनाः ॥ १३० ॥
+
+**Translation 28.130.** When angered, Brahmins fight with weapons and poison of speech, O king; when pleased, they become sacred fords that remove all sins.
+
+*Textual reading (transcript → adopted):* `को पिता` → `कुपिता`.
+
+**28.131 — Devanagari mūla**
+
+तथा च देव-देवेन विष्णुना प्रभविष्णुना । उक्तं यद् देव-मध्ये तु द्वारकायां पुरानघ ॥ १३१ ॥
+
+**Translation 28.131.** And hear what the mighty Viṣṇu, God of gods, once said among the deities at Dvārakā, sinless one.
+
+**28.132 — Devanagari mūla**
+
+घ्नन्तं शतं परुषं वदन्तं प्रणमेत् सदा । यो हि मां परया भक्त्या आराधयितुम् इच्छति ॥  
+तेन पूज्याः सदा विप्रास् तेन तुष्टो भवाम्य् अहम् ॥ १३२ ॥
+
+**Translation 28.132.** “Even if a Brahmin strikes or abuses him a hundred times, whoever wishes to worship me with supreme devotion should always bow to and honor Brahmins; thereby I am pleased.”
+
+*Textual reading (transcript → adopted):* `नंतं` → `घ्नन्तं`.
+
+**28.133 — Devanagari mūla**
+
+एवम् उक्त्वा च नहुषो धर्म-राजं दिवं गतः । धर्म-राजो ऽपि भीमेन सहितः स्वाश्रमं ययौ ॥ १३३ ॥
+
+**Translation 28.133.** Having spoken thus to Dharmarāja, Nahuṣa ascended to heaven, while Dharmarāja returned to his hermitage with Bhīma.
+
+*Textual reading (transcript → adopted):* `व्ययौ` → `ययौ`.
+
+**28.134 — Devanagari mūla**
+
+तत्र गत्वा यथा वृत्तं वृत्तान्तं नृप-सत्तमः । मुनीनां कथयामास यमयोर अर्जुनस्य च ॥ १३४ ॥
+
+**Translation 28.134.** There the great king related to the sages, to the twins, and to Arjuna all that had happened.
+
+*Textual reading (transcript → adopted):* `सुनीनां` → `मुनीनां`.
+
+**28.135 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+एतत् ते कथितं राजन् यथा भीमो महाबलः । अरण्ये ऽजगर-ग्रस्तो धर्म-राजेन मोचितः ॥ १३५ ॥
+
+**Translation 28.135.** Vaiśampāyana said: I have told you, O king, how mighty Bhīma, seized by a python in the forest, was released by Dharmarāja.
+
+*Textual reading (transcript → adopted):* `यस्तो` → `ग्रस्तो`.
+
+**28.136 — Devanagari mūla**
+
+एतान् धर्मान् विशेषेण श्रुत्वा वै पाण्डु-नन्दनात् । नहुषः प्राप्तवान् सद्यो ब्रह्म-लोकं सनातनम् ॥ १३६ ॥
+
+**Translation 28.136.** After hearing these teachings on dharma from Pāṇḍu's son, Nahuṣa immediately attained the everlasting world of Brahmā.
+
+**28.137 — Devanagari mūla**
+
+य इदं शृणुयान् नित्यं नहुषाख्यानम् उत्तमम् । सर्व-पाप-विनिर्मुक्तो विष्णु-लोकं स गच्छति ॥ १३७ ॥
+
+**Translation 28.137.** Whoever regularly hears this excellent story of Nahuṣa is freed from every sin and reaches Viṣṇu's world.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये युधिष्ठिर-नहुष-संवादोपाख्यानं नामाष्टाविंशो ऽध्यायः ॥ २८ ॥
+
+**Translation of colophon.** Thus ends Chapter 28, concerning The dialogue of Yudhiṣṭhira and Nahuṣa, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 29 — The story of Bahulā**
+**बहुलोपाख्यानम्**
+
+**29.1 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+शरतल्प-गतं भीष्मं वृद्धं कुरु-पितामहम् । मूर्ध्ना प्रणम्य धर्मात्मा पप्रच्छेदम् युधिष्ठिरः ॥ १ ॥
+
+**Translation 29.1.** Vaiśampāyana said: Righteous Yudhiṣṭhira bowed his head to the aged grandsire Bhīṣma, lying on his bed of arrows, and asked him this question.
+
+*Textual reading (transcript → adopted):* `प्रपच्छेदं` → `पप्रच्छेदम्`.
+
+**29.2 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+भगवञ् छ्रोतुम् इच्छामि सत्य-वाक्यम् अनुत्तमम् । यत् प्राग् बहुलया प्रोक्तं तन् मे व्याख्यातुमर्हसि ॥ २ ॥
+
+**Translation 29.2.** Yudhiṣṭhira said: Lord, I wish to hear the unsurpassed truthfulness displayed by Bahulā long ago. Please explain it to me.
+
+**29.3 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+सौम्य धर्मं प्रवक्ष्यामि सत्यार्जव-गुणान्वितम् । कामरूपस्य व्याघ्रस्य धेन्वा संवादम् उत्तमम् ॥ ३ ॥
+
+**Translation 29.3.** Bhīṣma said: Dear one, I shall tell you a righteous tale characterized by truth and uprightness, the excellent dialogue between a cow and a tiger named Kāmarūpa.
+
+*Textual reading (transcript → adopted):* `व्यात्रस्य` → `व्याघ्रस्य`.
+
+**29.4 — Devanagari mūla**
+
+माथुरे विषये रम्ये धन-धान्य-समाकुले । नाना-जनपदाकीर्णे यज्ञोत्सव-समन्विते ॥ ४ ॥
+
+**Translation 29.4.** In the beautiful Mathurā region, abundant in wealth and grain, full of settlements and marked by sacrifices and festivities,
+
+*Textual reading (transcript → adopted):* `यज्ञो-उत्सवसमन्विते` → `यज्ञोत्सव-समन्विते`.
+
+**29.5 — Devanagari mūla**
+
+तत्र सा नगरी रम्या यमुना-तीरम् आश्रिता । अर्ध-चन्द्र-प्रतीकाशा विद्वज्-जन-निषेविता ॥ ५ ॥
+
+**Translation 29.5.** there was a lovely city on the Yamunā's bank, shaped like a crescent moon and frequented by learned people.
+
+**29.6 — Devanagari mūla**
+
+इन्द्र-यष्टि-ध्वजाकीर्णा गोपुरैर् अभिशोभिता । बहु-द्विज-समाकीर्णा बहु-भाण्ड-सुविक्रिया ॥ ६ ॥
+
+**Translation 29.6.** It was crowded with Indra's ceremonial standards and banners, decorated with gateways, full of Brahmins, and prosperous in the sale of many goods.
+
+**29.7 — Devanagari mūla**
+
+सुप्रमाणा च रम्या च स्वाति-नक्षत्र-निर्मिता । प्राकाराट्टाल-वेदीभिर् दुस्तरा परिखादिभिः ॥ ७ ॥
+
+**Translation 29.7.** Beautiful and well planned, founded under the Svāti constellation, it was defended by walls, towers, raised platforms, and formidable moats.
+
+*Textual reading (transcript → adopted):* `प्राकाराट्टालवेदीभिर्दु- या` → `प्राकाराट्टाल-वेदीभिर् दुस्तरा`.
+
+**29.8 — Devanagari mūla**
+
+देवतायतनैर् दिव्यैः कदली-खण्ड-मण्डितैः । राज-हंस-प्रतीकाशैर् दीप्यते धवलैर्गृहैः ॥ ८ ॥
+
+**Translation 29.8.** It shone with divine temples, groves of plantains, and white houses resembling royal swans.
+
+**29.9 — Devanagari mūla**
+
+पनसैर् वकुलैस् तालैः प्रियालैर् नारिकेलकैः । आम्रातकैः कपित्थैश् च राज-वृक्षैश् च शोभिता ॥ ९ ॥
+
+**Translation 29.9.** It was adorned with jackfruit, bakula, palm, piyāla, coconut, hog-plum, wood-apple, and splendid trees.
+
+**29.10 — Devanagari mūla**
+
+सम्पूर्णा धन-धान्यैश् च गो-धनैर् व्याकुलीकृता । वेदाध्ययन-निर्घोषैः पवित्रीकृत-मण्डपा ॥ १० ॥
+
+**Translation 29.10.** Filled with riches and grain and crowded with cattle, its halls were sanctified by the sound of Vedic study.
+
+*Textual reading (transcript → adopted):* `पवि-- त्रीकृतमंडपा` → `पवित्रीकृत-मण्डपा`.
+
+**29.11 — Devanagari mūla**
+
+वेदी-शृङ्गाटकैर् रम्यैश् चित्र-चत्वर-शोभिता । रावणस्येव रम्या सा लङ्का नाम महा-पुरी ॥ ११ ॥
+
+**Translation 29.11.** Beautiful sacrificial platforms, crossroads, and decorated squares adorned that magnificent city, compared to Rāvaṇa's Laṅkā [the transmitted name is problematic].
+
+**29.12 — Devanagari mūla**
+
+इन्द्रसेनो यत्र नृपो मुनि-वृत्त-समन्वितः । धर्मे ऽभिरतो नित्यं देवतातिथि-पूजकः ॥ १२ ॥
+
+**Translation 29.12.** There King Indrasena, following the way of sages, ever devoted to dharma, worshiped the gods and guests.
+
+*Textual reading (transcript → adopted):* `भिरतो` → `ऽभिरतो`.
+
+**29.13 — Devanagari mūla**
+
+क्षत्र-धर्म-रतः श्रीमान् उमापति-समो गुणैः । तेन सा नगरी रम्या राज-सिंहेन पालिता ॥ १३ ॥
+
+**Translation 29.13.** Glorious in his observance of a warrior's duties and equal in virtues to the lord of Umā, this lion among kings protected the fair city.
+
+**29.14 — Devanagari mūla**
+
+नित्योत्सवैश् च मुदिता वंश-वादित्र-नादिता । सुसङ्गीत-विदग्धैश् च प्रोक्षणीय-समाकुला ॥ १४ ॥
+
+**Translation 29.14.** It rejoiced in unending festivals, the sounds of flutes and other instruments, skilled singing, and crowds gathered for ceremonial sprinkling [reading uncertain].
+
+**29.15 — Devanagari mūla**
+
+अन्तरापण-वीथीभिः सु-विभक्त-चतुष्पथा । दीर्घिका-कूप-वापीभिस् तडागैश् चोपशोभिता ॥ १५ ॥
+
+**Translation 29.15.** Its market streets and four-way intersections were well laid out, and it was graced with tanks, wells, reservoirs, and ponds.
+
+*Textual reading (transcript → adopted):* `सु-: विभक्तचतुष्पथा` → `सु-विभक्त-चतुष्पथा`.
+
+**29.16 — Devanagari mūla**
+
+सभा यत्र समाकीर्णा विवाहोत्सव-सङ्कुला । सुवेषैश् च सुरूपैश् च नर-नारी-गणैर् वृता ॥ १६ ॥
+
+**Translation 29.16.** Its assembly places were crowded; weddings abounded, and well-dressed, handsome men and women filled the city.
+
+**29.17 — Devanagari mūla**
+
+पुरी चन्द्रावती नाम दृष्टा वा यदि वा श्रुता । तस्यां पुर्यां यथा-वृत्तं तच् छृणुष्व युधिष्ठिर ॥ १७ ॥
+
+**Translation 29.17.** The city was called Candrāvatī, whether seen or heard of. Hear, Yudhiṣṭhira, what happened there.
+
+*Textual reading (transcript → adopted):* `पुर्य्या` → `पुर्यां`.
+
+**29.18 — Devanagari mūla**
+
+कस्यचिद् द्विज-मुख्यस्य कल्याणी धेनुर् उत्तमा । हृष्ट-पुत्रा सुसन्तुष्टा बहुला नाम नामतः ॥ १८ ॥
+
+**Translation 29.18.** A distinguished Brahmin owned a fine, auspicious cow, delighted in her calf and contented, whose name was Bahulā.
+
+**29.19 — Devanagari mūla**
+
+गो-मण्डलस्य मुख्या सा हंस-वर्णा घट-स्तनी । दीर्घ-घोणा विभक्ताङ्गी बन्धुराङ्गी तनुत्वचा ॥ १९ ॥
+
+**Translation 29.19.** She was foremost in the herd, white as a swan, with full udder, long muzzle, well-proportioned limbs, graceful body, and delicate skin.
+
+**29.20 — Devanagari mūla**
+
+विस्तीर्ण-जघना दिव्या पीनोन्नत-पयोधरा । सर्व-लक्षण-सम्पूर्णा सर्वावयव-सुन्दरी ॥ २० ॥
+
+**Translation 29.20.** She had broad flanks, beautiful form, ample raised udders, every auspicious mark, and lovely limbs.
+
+**29.21 — Devanagari mūla**
+
+नील-कण्ठी शुभ-ग्रीवा घण्टाली-मधुर-स्वरा । सा च यूथस्य सर्वस्य चचार सुनिर्भया ॥ २१ ॥
+
+**Translation 29.21.** With a dark throat, shapely neck, and sweet sound of her bell, she roamed fearlessly at the head of the entire herd.
+
+*Textual reading (transcript → adopted):* `चचारा:` → `चचार`.
+
+**29.22 — Devanagari mūla**
+
+यद् अध्वानं चिरोच्छिन्नं सा गत्वैव यथा-सुखम् । आर्द्रं प्रकामं सुरभिर् अच्छिन्नं चरते तृणम् ॥ २२ ॥
+
+**Translation 29.22.** Traveling comfortably along paths long unused, the fragrant cow grazed eagerly upon fresh, uncut grass.
+
+**29.23 — Devanagari mūla**
+
+रोहितो नाम तत्रासीत् पर्वतो यमुना-तटे । अनेक-कन्दर-गुहो नाना-निर्झर-शोभितः ॥ २३ ॥
+
+**Translation 29.23.** There was a mountain named Rohita beside the Yamunā, beautiful with numerous hollows, caverns, and waterfalls.
+
+**29.24 — Devanagari mūla**
+
+तस्य पूर्वोत्तरे भागे घोरे तृण-समाकुले । सङ्कटे विषमे घोरे भैरवे लोम-हर्षणे ॥ २४ ॥
+
+**Translation 29.24.** On its northeast side lay a terrible, difficult, uneven area thick with grass and frightening enough to raise one's hair.
+
+*Textual reading (transcript → adopted):* `विषमे : चोरे` → `विषमे घोरे`.
+
+**29.25 — Devanagari mūla**
+
+मृग-सिंह-समाकीर्णे बहु-श्वापद-सेविते । वल्ली-वृक्षादि-गहने शिवात्यन्त-निनादिते ॥ २५ ॥
+
+**Translation 29.25.** It was crowded with deer, lions, and wild beasts, densely covered with vines and trees, and filled with the howling of jackals.
+
+*Textual reading (transcript → adopted):* `वल्लवृक्षादिगहने` → `वल्ली-वृक्षादि-गहने`.
+
+**29.26 — Devanagari mūla**
+
+दुर्गे ऽस्मिन् वसते तत्र कामरूपीति नामतः । व्याघ्रो रौद्रः शोणिताशी महा-दंष्ट्रो महा-बलः ॥ २६ ॥
+
+**Translation 29.26.** In that inaccessible place dwelt a fierce, mighty, long-fanged tiger named Kāmarūpa, who drank blood.
+
+*Textual reading (transcript → adopted):* `व्यात्रो` → `व्याघ्रो`.
+
+**29.27 — Devanagari mūla**
+
+महा-पर्वत-सङ्काशो मेघ-गर्जित-निःस्वनः । महो-[...] महोदरो गुहा-पूर्णस् तीक्ष्ण-दंष्ट्रो नखायुधः ॥ २७ ॥
+
+**Translation 29.27.** He was like a great mountain, roaring like thunder, with a vast belly, sharp fangs, and claws for weapons [one compound is corrupt].
+
+**29.28 — Devanagari mūla**
+
+शर्मिलो नाम धर्मात्मा स गोपो गो-हिते रतः । अच्छिन्नैस् तृणैर् दीर्घैर् गो-धनं परिरक्षते ॥ २८ ॥
+
+**Translation 29.28.** A righteous cowherd named Śarmila, devoted to the cattle's welfare, protected the herd among tall, uncut grasses.
+
+*Textual reading (transcript → adopted):* `अच्छिन्नास्तृणैर्दीर्घेगोंधनं` → `अच्छिन्नैस् तृणैर् दीर्घैर् गो-धनं`.
+
+**29.29 — Devanagari mūla**
+
+तस्य यूथात् परिभ्रष्टा बहुला तृण-तृष्णया । व्याघ्रस्य पुरतः सा गौश् चरन्ती समुपस्थिता ॥ २९ ॥
+
+**Translation 29.29.** Led away from his herd by her craving for grass, Bahulā was grazing when she came before the tiger.
+
+**29.30 — Devanagari mūla**
+
+अभिद्रवंश् च तां व्याघ्रस् तिष्ठ तिष्ठेति च ब्रुवन् । धेनो त्वम् अद्य विहिता भक्ष्यं प्राप्तासि मे ध्रुवम् ॥ ३० ॥
+
+**Translation 29.30.** The tiger charged her, crying, “Stop! Stop! Cow, you have come to me today as my destined prey.”
+
+**29.31 — Devanagari mūla**
+
+त्वाम् अद्य भक्षयिष्यामि दुर्लभं तव जीवितम् । नियतो ऽहं क्षुधार्तश् च कष्ट-काले ऽतिदुःखितः ॥ ३१ ॥
+
+**Translation 29.31.** “I shall eat you today; your survival is unlikely. I am hungry, and have suffered terribly in this harsh time.”
+
+**29.32 — Devanagari mūla**
+
+अद्य तृप्तिं गमिष्यामि तव मांसेन कामतः । तिष्ठ तिष्ठ भयं त्यक्त्वा भीता वा किं करिष्यसि ॥ ३२ ॥
+
+**Translation 29.32.** “Today I shall satisfy my appetite with your flesh. Stay where you are, dismiss fear; even if you are afraid, what can you do?”
+
+**29.33 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+व्याघ्रस्य वचनं श्रुत्वा निष्ठुरं रोमहर्षणम् । तदा सा कम्पिता धेनुर् वायुना कदली यथा ॥ ३३ ॥
+
+**Translation 29.33.** Bhīṣma said: Hearing the tiger's cruel, terrifying words, the cow trembled like a plantain tree in the wind.
+
+**29.34 — Devanagari mūla**
+
+सुस्वरूपान्वितं बालं चन्द्रबिम्ब-सम-प्रभम् । वत्सं स्मरति सा धेनुः स्नेहार्ता भृश-दुःखिता ॥ ३४ ॥
+
+**Translation 29.34.** Torn by affection and grief, she remembered her beautiful calf, radiant as the disk of the moon.
+
+**29.35 — Devanagari mūla**
+
+दहन्ती पुत्र-शोकेन बहुला पुत्र-वत्सला । रुदन्ती करुणं दीना निराशा पुत्र-दर्शने ॥ ३५ ॥
+
+**Translation 29.35.** Bahulā, devoted to her young, burned with grief for her son, wept piteously, and despaired of seeing him again.
+
+**29.36 — Devanagari mūla**
+
+दृष्ट्वा तु बहुलां व्याघ्रः क्रन्दमानां सु-दुःखिताम् । उवाच वचनं घोरं बहुले किं प्ररोदिषि ॥ ३६ ॥
+
+**Translation 29.36.** Seeing Bahulā weep in intense sorrow, the tiger spoke harshly: “Bahulā, why do you cry?”
+
+*Textual reading (transcript → adopted):* `व्यात्रः` → `व्याघ्रः`; `कंदमानां` → `क्रन्दमानां`; `चोरं` → `घोरं`.
+
+**29.37 — Devanagari mūla**
+
+दैवाद् देवो ऽपि यन् नास्ति भक्ष्या त्वं मे यदृच्छया । न रुदन्त्या हसन्त्या वा तवाद्य जीवितं भवेत् ॥ ३७ ॥
+
+**Translation 29.37.** “By fate you have become my prey. Whether you weep or laugh, you cannot keep your life today.”
+
+*Textual reading (transcript → adopted):* `देवादेवोऽपि` → `दैवाद् देवो ऽपि`.
+
+**29.38 — Devanagari mūla**
+
+विहितं भुज्यते लोके स्वयं प्राप्तासि तत् तथा । मृत्युस् ते विहितो घोरे वृथा किम् अनुशोचसि ॥ ३८ ॥
+
+**Translation 29.38.** “In this world each creature undergoes what is ordained. Your death has been decreed here in this fearful place; why mourn in vain?”
+
+**29.39 — Devanagari mūla**
+
+पप्रच्छ च पुनर् व्याघ्रः किमर्थं रुदितं त्वया । कौतूहलं च सञ्जातम् अशेषं कथयस्व मे ॥  
+व्याघ्रस्य वचनं श्रुत्वा बहुला वाक्यम् अब्रवीत् ॥ ३९ ॥
+
+**Translation 29.39.** The curious tiger asked again: “Why are you crying? Tell me everything.” Hearing his question, Bahulā replied.
+
+*Textual reading (transcript → adopted):* `पुन- यत्रः` → `पुनर् व्याघ्रः`.
+
+**29.40 — Devanagari mūla**
+
+बहुलोवाच ॥  
+क्षन्तुम् अर्हसि मे नाथ कामरूप नमो ऽस्तु ते । त्वां समासाद्य लोकस्य परित्राणं न विद्यते ॥ ४० ॥
+
+**Translation 29.40.** Bahulā said: Forgive me, lord Kāmarūpa; I bow to you. Those who encounter you find no escape in this world.
+
+**29.41 — Devanagari mūla**
+
+जीवितार्थं न शोचामि सम्प्राप्तं मरणं मया । जातस्य हि ध्रुवो मृत्युर् ध्रुवं जन्म मृतस्य च ॥ ४१ ॥
+
+**Translation 29.41.** I do not grieve for my own life, since death has come. Death is certain for the born, and rebirth is certain for the dead.
+
+**29.42 — Devanagari mūla**
+
+तस्माद् अपरिहार्ये ऽर्थे न शोचामि मृगाधिप । देवैर् अपि यदा सर्वैर् मर्तव्यम् अवशं ध्रुवम् ॥ ४२ ॥
+
+**Translation 29.42.** Thus I do not mourn what cannot be prevented, lord of beasts, for even all the gods must one day die, powerless to avoid it.
+
+*Textual reading (transcript → adopted):* `मर्त्त- व्यमवशं` → `मर्तव्यम् अवशं`.
+
+**29.43 — Devanagari mūla**
+
+तस्मान् न चाहम् एवैका व्याघ्र शोचामि जीवितुम् । किन्तु स्नेह-वशाद् व्याघ्र सु-दुःखं रुदितं मया ॥ ४३ ॥
+
+**Translation 29.43.** I am not lamenting merely because I wish to survive, tiger; I weep in deep sorrow because of my affection.
+
+*Textual reading (transcript → adopted):* `स्नेहवशाद्वयात्र` → `व्याघ्र`.
+
+**29.44 — Devanagari mūla**
+
+अस्ति मे हृदि सन्तापस् तं च त्वं श्रोतुम् अर्हसि । अग्रे वयसि वर्तन्ती प्रसूताहं मृगाधिप । दृष्ट-प्रथम-बाला वै सुतश् च मम बालकः ॥ ४४ ॥
+
+**Translation 29.44.** There is pain in my heart; hear its cause. I am still young and have only recently calved. My son is my first calf and is very small.
+
+*Textual reading (transcript → adopted):* `वर्त्तती` → `वर्तन्ती`.
+
+**29.45 — Devanagari mūla**
+
+क्षीरपः स च मे वत्सस् तृणं नाद्यापि जिघ्रति । स च मे गोव्रजे बद्धः क्षुधार्तो माम् अवेक्षते ॥ ४५ ॥
+
+**Translation 29.45.** My calf still drinks milk and has not yet learned even to smell grass. He is tied in the cowshed, hungry, and waiting for me.
+
+*Textual reading (transcript → adopted):* `जित्रति` → `जिघ्रति`; `गोत्रजे` → `गोव्रजे`.
+
+**29.46 — Devanagari mūla**
+
+भृशं तम् अनुशोचामि कथं जीविष्यति सुतः । तस्येच्छामि स्तनं दातुं पुत्र-स्नेह-वशं गता ॥ ४६ ॥
+
+**Translation 29.46.** I grieve intensely for my son: how can he live? Overcome by a mother's love, I long to give him my milk.
+
+*Textual reading (transcript → adopted):* `जिविष्यते` → `जीविष्यति`.
+
+**29.47 — Devanagari mūla**
+
+पाययित्वा च तं वत्सम् अवलिह्य च मूर्धनि । सखीनाम् अर्पयित्वा तु सन्दिश्य च हितं वचः ॥ ४७ ॥
+
+**Translation 29.47.** I wish to nurse my calf, lick his head, entrust him to my companions, and give him words of advice.
+
+**29.48 — Devanagari mūla**
+
+पुनः प्रत्यागमिष्यामि यथेष्टं भक्षयिष्यसि । अहम् अद्य गमिष्यामि महाव्याघ्र तवान्तिकात् ॥  
+बहुलाया वचः श्रुत्वा मृगेन्द्रः पुनर् अब्रवीत् ॥ ४८ ॥
+
+**Translation 29.48.** Then I shall return; you may eat me as you wish. Great tiger, grant me leave to go from your presence today. Hearing her, the tiger spoke again.
+
+*Textual reading (transcript → adopted):* `महाव्यात्र` → `महाव्याघ्र`; `पुनरत्रवीत्` → `पुनर् अब्रवीत्`.
+
+**29.49 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+किं ते पुत्रेण कर्तव्यं मरणं किं न बुध्यसे । त्रस्यन्ति सर्व-भूतानि म्रियन्ते मां निरीक्ष्य च ॥ ४९ ॥
+
+**Translation 29.49.** The tiger said: What can your son do for you? Do you not understand that you are about to die? Every creature trembles and dies of fear at the sight of me.
+
+**29.50 — Devanagari mūla**
+
+त्वं पुनः कृपयाविष्टा पुत्र-पुत्रेति भाषसे । न मन्त्रो न तपो दानं न माता न पिता सुतः ॥  
+शक्नुवन्ति परित्रातुम् आगतं मत्-समीपतः ॥ ५० ॥
+
+**Translation 29.50.** Yet you, overcome by pity, keep crying “my son, my son.” Neither mantras, austerities, gifts, mother, father, nor child can rescue one who comes near me.
+
+**29.51 — Devanagari mūla**
+
+कथं त्वं गोकुलं गत्वा गोपी-जन-समाकुलम् । वृषभैर् नादितं रम्यं चलद्-वत्स-समाकुलम् । भूषणं मर्त्य-लोकस्य स्वर्ग-लोको न संशयः ॥ ५१ ॥
+
+**Translation 29.51.** How will you return to me once you have reached your delightful cowshed, crowded with cowherd women, bellowing bulls, and frisking calves—a paradise on earth?
+
+**29.52 — Devanagari mūla**
+
+नित्यं प्रमुदितं रम्यं सर्व-दैवत-पूजितम् । यत् पवित्रं पवित्राणां मङ्गलानां च मङ्गलम् ॥ ५२ ॥
+
+**Translation 29.52.** “Your cowshed is always joyful and beautiful, honored by every deity, pure among pure places and auspicious among auspicious places.
+
+**29.53 — Devanagari mūla**
+
+यत् तीर्थं सर्व-तीर्थानां रम्याणां रम्यम् उत्तमम् । समस्त-रस-सम्पूर्णम् ईश्वरायतनं परम् । यत् प्राप्यं सर्व-सिद्धानां भौमं स्वर्गम् अनुत्तमम् ॥ ५३ ॥
+
+**Translation 29.53.** It is a shrine among all sacred places, the loveliest of lovely places, full of every delight, the supreme abode of the Lord, the unmatched earthly heaven attainable by the accomplished.
+
+**29.54 — Devanagari mūla**
+
+गोपी-मण्डन-शब्देन यत्र लक्ष्मीर् विराजते । यत्र वत्साश् च हुङ्कारान् कुर्वते मातृ-काङ्क्षया । स्रवन्ति मातरश् चापि स्नेहार्द्राः पुत्र-काङ्क्षया ॥ ५४ ॥
+
+**Translation 29.54.** There Lakṣmī shines amid the sounds of the cowherd women; calves bellow for their mothers, and mothers, tender with affection, let their milk flow while longing for their young.
+
+**29.55 — Devanagari mūla**
+
+यद् गोपैः पालितं शूरैर् बहु-युद्ध-परिश्रितैः । प्रगीत-नृत्य-संलाप-क्ष्वेलनास्फोटनादिभिः ॥ ५५ ॥
+
+**Translation 29.55.** It is guarded by brave cowherds experienced in many contests, and filled with song, dance, conversation, games, and clapping.
+
+*Textual reading (transcript → adopted):* `शूरै-` → `शूरैर्`.
+
+**29.56 — Devanagari mūla**
+
+इतस्ततः सृतैर् वत्सैः कूर्दमानैः समन्ततः । सरोवद् राजते गोष्ठं चलद्भिर् इव पङ्कजैः ॥ ५६ ॥
+
+**Translation 29.56.** With calves running and leaping everywhere, the cowshed gleams like a lake full of moving lotuses.
+
+*Textual reading (transcript → adopted):* `चलद्भिवि` → `चलद्भिर् इव`.
+
+**29.57 — Devanagari mūla**
+
+गत्वा निकेतनं रम्यं मातरं भ्रातरं सुतम् । दृष्ट्वा सखी-जनं भूयः कथं प्रत्यागमिष्यसि ॥ ५७ ॥
+
+**Translation 29.57.** Having reached your lovely home and seen your mother, brother, calf, and companions, how will you ever return?
+
+**29.58 — Devanagari mūla**
+
+पञ्च-भूतानि मे भद्रे पिबन्तु रुधिरं तव । न निराशानि भूतानि वाङ्मात्रेण करोम्य् अहम् ॥ ५८ ॥
+
+**Translation 29.58.** May the five elements drink your blood, fair one! I do not let the beings I have promised food go disappointed on mere words [reading uncertain].”
+
+*Textual reading (transcript → adopted):* `निराश्यानि` → `निराशानि`; `करो- म्यहम्` → `करोम्य् अहम्`.
+
+**29.59 — Devanagari mūla**
+
+बहुलोवाच ॥  
+प्रथमं दृष्ट-वत्साहं मृगेन्द्र शृणु मे वचः । दृष्ट्वा सखी-जनं बालं गोपांश् च परिचारकान् ॥ ५९ ॥
+
+**Translation 29.59.** Bahulā said: Lord of beasts, this is my first calf; hear me. Let me see him, my companions, and the cowherds who tend us.
+
+**29.60 — Devanagari mūla**
+
+गोपी-जनं सामन्त्र्य जननीं च विशेषतः । शपथैर् आगमिष्यामि मन्यसे यदि मुञ्च माम् ॥ ६० ॥
+
+**Translation 29.60.** After speaking to the cowherd women and especially to my mother, I shall return, bound by oaths. If you believe me, release me.
+
+*Textual reading (transcript → adopted):* `गोपीजन- सुपामंत्र्य` → `गोपी-जनं सामन्त्र्य`; `मुंचमाम्` → `मुञ्च माम्`.
+
+**29.61 — Devanagari mūla**
+
+यत् पापं ब्रह्म-हत्यायां पितृ-मातृ-वधे तथा । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६१ ॥
+
+**Translation 29.61.** If I do not return, may I incur the sin of killing a Brahmin, father, or mother.
+
+*Textual reading (transcript → adopted):* `नांगमे` → `नागमे46`.
+
+**29.62 — Devanagari mūla**
+
+द्वि-भार्यः पुरुषो यस् तु द्वेषाद् एकां विवर्जयेत् । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६२ ॥
+
+**Translation 29.62.** If I do not return, may I incur the sin of a man with two wives who cruelly rejects one of them.
+
+**29.63 — Devanagari mūla**
+
+गोषु विघ्नं च ये कुर्युः शपन्ते ताडयन्ति च । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६३ ॥
+
+**Translation 29.63.** If I do not return, may I incur the sin of those who obstruct, curse, or strike cattle.
+
+**29.64 — Devanagari mūla**
+
+कथायां कथ्यमानायाम् अन्तरायं करोति यः । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६४ ॥
+
+**Translation 29.64.** If I do not return, may I incur the sin of one who disrupts the telling of a sacred story.
+
+**29.65 — Devanagari mūla**
+
+यः प्रक्षीण-बलीवर्दान् विषमे वाहयेन् नरः । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६५ ॥
+
+**Translation 29.65.** If I do not return, may I incur the sin of a man who forces exhausted oxen to pull through difficult ground.
+
+*Textual reading (transcript → adopted):* `प्रक्षीणबलीवर्द्यान्` → `प्रक्षीण-बलीवर्दान्`; `यदाहं` → `यद्य् अहम्`.
+
+**29.66 — Devanagari mūla**
+
+यति-निन्दा-परो नित्यं वेद-निन्दा-परस् तथा । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६६ ॥
+
+**Translation 29.66.** If I do not return, may I incur the sin of one who habitually reviles ascetics and the Vedas.
+
+**29.67 — Devanagari mūla**
+
+गृहे यस्य गतो विप्रो निराशः प्रतिगच्छति । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६७ ॥
+
+**Translation 29.67.** If I do not return, may I incur the sin of one from whose house a Brahmin leaves disappointed.
+
+**29.68 — Devanagari mūla**
+
+सूतकेषु च यत् पापं पर-द्रव्यापहारके । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६८ ॥
+
+**Translation 29.68.** If I do not return, may I incur the sin connected with ritual impurity and stealing another's property [reading uncertain].
+
+**29.69 — Devanagari mūla**
+
+एकाकी मिष्टम् अश्नाति यः कश्चित् पुरुषाधमः । तेन पापेन लिम्पामि यद्य् अहम् नागमे पुनः ॥ ६९ ॥
+
+**Translation 29.69.** If I do not return, may I incur the sin of the lowest man who eats delicacies all by himself.
+
+*Textual reading (transcript → adopted):* `मिष्टामिनाति` → `मिष्टम् अश्नाति`.
+
+**29.70 — Devanagari mūla**
+
+इत्य् एतत्-पातकैर् घोरैः कुर्वती शपथान् सती । बुद्ध्या सम्प्रत्ययं व्याघ्रः पुनर् वचनम् अब्रवीत् ॥ ७० ॥
+
+**Translation 29.70.** As the truthful cow swore these terrible oaths, the tiger gained confidence and spoke again.
+
+**29.71 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+सञ्जातः प्रत्ययो ऽस्माकं शपथैर् बहुले त्वयि । कदाचिन् मन्यसे गत्वा मूर्खो ऽयं वञ्चितो मया ॥ ७१ ॥
+
+**Translation 29.71.** The tiger said: Your oaths have inspired trust in us, Bahulā. But perhaps, when you return home, you will think, “I deceived that fool.”
+
+**29.72 — Devanagari mūla**
+
+अत्रापि केचिद् वक्ष्यन्ति शपथैर् नास्ति पातकम् । प्राण-त्यागे समुत्पन्ने श्रद्धातव्यं न तत् त्वयि ॥ ७२ ॥
+
+**Translation 29.72.** Some will tell you that breaking such oaths carries no sin and that, when life is threatened, they need not be believed. Do not accept that counsel.
+
+*Textual reading (transcript → adopted):* `केचिद्रक्ष्यंति` → `केचिद् वक्ष्यन्ति`; `शयथैर्नास्ति` → `शपथैर् नास्ति`.
+
+**29.73 — Devanagari mūla**
+
+लोके ऽस्मिन् नास्तिकाः केचिन् मूर्खाः पण्डित-मानिनः । भ्रमयन्ति च ते बुद्धिं चक्रारूढाम् इव क्षितिम् ॥ ७३ ॥
+
+**Translation 29.73.** In this world some foolish unbelievers, imagining themselves learned, turn people's minds round as the earth turns on a wheel.
+
+*Textual reading (transcript → adopted):* `चकारूढामिव` → `चक्रारूढाम् इव`.
+
+**29.74 — Devanagari mūla**
+
+हेतु-पक्षैश् च दृष्टान्तैर् अज्ञानावृत-चक्षुषः । भ्रमयन्ति नराः क्षुद्राः कुत्सितागम-दर्शनाः ॥ ७४ ॥
+
+**Translation 29.74.** With arguments, examples, and corrupt doctrines, base men whose sight is covered by ignorance confuse others.
+
+*Textual reading (transcript → adopted):* `दृष्टांतेरज्ञानावृतचक्षुषः` → `दृष्टान्तैर् अज्ञानावृत-चक्षुषः`.
+
+**29.75 — Devanagari mūla**
+
+अतथ्यान्य् अपि तथ्यानि दर्शयित्वातिपेशलाः । सम-निम्नोन्नतानीच-चित्र-कर्म-विदो जनाः ॥ ७५ ॥
+
+**Translation 29.75.** Skilled and persuasive people can make falsehoods look true, just as painters depict level, sunken, and raised surfaces.
+
+**29.76 — Devanagari mūla**
+
+प्रायः कृतार्थो लोको ऽयं मन्यते नोपकारिणम् । वत्सः क्षीर-क्षयं दृष्ट्वा परित्यजति मातरम् ॥ ७६ ॥
+
+**Translation 29.76.** Once they have got what they want, people usually forget their benefactors; when the milk is gone, even a calf abandons its mother.
+
+**29.77 — Devanagari mūla**
+
+न तं पश्यामि लोके ऽस्मिन् कृते प्रतिकरोति यः । सर्वस्य हि कृतार्थस्य मतिरन्या प्रवर्तते ॥ ७७ ॥
+
+**Translation 29.77.** I scarcely see anyone in this world who repays kindness. Once people have gained their end, their thoughts turn elsewhere.
+
+**29.78 — Devanagari mūla**
+
+ऋषि-देवासुर-नरैः शपथाः कार्य-सिद्धये । कृताः परस्परं पूर्वं तान् न मन्यामहे वयम् ॥ ७८ ॥
+
+**Translation 29.78.** Sages, gods, demons, and men formerly exchanged oaths for achieving their ends; we no longer put confidence in such oaths.
+
+**29.79 — Devanagari mūla**
+
+सत्येनापि शपेद् यस् तु देवाग्निसुर-सन्निधौ । तस्य वैवस्वतो राजा धर्मस्यार्द्धं निकृन्तति ॥ ७९ ॥
+
+**Translation 29.79.** Even a man who swears truthfully in the presence of gods and sacred fire has half his merit in dharma taken away by Yama, son of Vivasvat [reading uncertain].
+
+*Textual reading (transcript → adopted):* `वैवस्वती` → `वैवस्वतो`.
+
+**29.80 — Devanagari mūla**
+
+मा ते बुद्धिर् भवेद् एवम् शपथैर् एव वञ्चितः । सञ्जातः प्रत्ययो ऽस्माकं यथेष्टं कुरु साम्प्रतम् ॥ ८० ॥
+
+**Translation 29.80.** Do not suppose you can deceive us merely with oaths. I have nevertheless come to trust you; now do as you please.
+
+*Textual reading (transcript → adopted):* `बुद्धि- भवेदेवं` → `बुद्धिर् भवेद् एवम्`.
+
+**29.81 — Devanagari mūla**
+
+बहुलोवाच ॥  
+एवम् एतत् त्वया व्याघ्र कस् त्वां वञ्चयितुं क्षमः । आत्मैव वञ्चितस् तेन यः परं वञ्चयिष्यति ॥ ८१ ॥
+
+**Translation 29.81.** Bahulā said: It is indeed as you say, tiger. Who could deceive you? A man who deceives another only deceives himself.
+
+*Textual reading (transcript → adopted):* `एवमेतत्त्वयां व्यात्र` → `एवम् एतत् त्वया व्याघ्र`; `करुत्वां` → `कस् त्वां`.
+
+**29.82 — Devanagari mūla**
+
+अपवादो भवेद् येन येन चाप्रत्ययो भवेत् । निरयो गम्यते येन तत् कर्म न समाचरेत् ॥ ८२ ॥
+
+**Translation 29.82.** One should not perform an act that brings disgrace, destroys trust, and leads to hell.
+
+**29.83 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+बहुले पश्य गच्छ त्वं पुत्रकं पुत्र-वत्सले । पाययित्वा दृढं वत्सम् अवलिह्य च मूर्धनि ॥ ८३ ॥
+
+**Translation 29.83.** The tiger said: Go, Bahulā, loving mother, and see your child. Give him milk until he is full and lick his head.
+
+**29.84 — Devanagari mūla**
+
+भ्रातरं मातरं दृष्ट्वा स्वसृ-स्वजनम् एव च । सत्यम् एवाश्रुतं कृत्वा शीघ्रम् आगमनं कुरु ॥ ८४ ॥
+
+**Translation 29.84.** See your brother, mother, sister, and kin; then fulfill the truth you have promised and return quickly.
+
+*Textual reading (transcript → adopted):* `सत्यमेवाश्रतः` → `एवाश्रुतं47`.
+
+**29.85 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं सा प्रत्ययं कृत्वा बहुला सत्यवादिनी । अनुज्ञाता मृगेन्द्रेण प्रयाता पुत्र-वत्सला ॥ ८५ ॥
+
+**Translation 29.85.** Bhīṣma said: Having given this pledge, truthful Bahulā, tender toward her child, departed with the tiger's permission.
+
+**29.86 — Devanagari mūla**
+
+अश्रु-पूर्ण-मुखी दीना वेपमाना सु-दुःखिता । करुणं निःश्वसन्ती च पतिता शोक-सागरे ॥ ८६ ॥
+
+**Translation 29.86.** Her face was full of tears; trembling in great distress, she sighed pitifully and sank into an ocean of sorrow.
+
+**29.87 — Devanagari mūla**
+
+करिणी पङ्क-लग्नेव विजने वन-गोचरे । अशक्तात्म-परित्राणे विलपन्ती मुहुर्मुहुः ॥ ८७ ॥
+
+**Translation 29.87.** Like a female elephant trapped in mud in a deserted forest, unable to save herself, she lamented again and again.
+
+**29.88 — Devanagari mūla**
+
+अथ सा गोकुलं गत्वा बहुला कृत-निश्चया । दृष्ट्वा तु पुत्रकं क्रोशन्तं त्वरिता प्रययौ मुदा ॥ ८८ ॥
+
+**Translation 29.88.** Resolved to keep her promise, Bahulā reached the cowshed, saw her crying calf, and hurried toward him with joy.
+
+*Textual reading (transcript → adopted):* `कृतनिश्वया` → `कृत-निश्चया`; `क्रोशं` → `क्रोशन्तं`.
+
+**29.89 — Devanagari mūla**
+
+उपासर्पच् च तां वत्सो वाष्प-व्याकुल-लोचनाम् । सम्प्राप्य मातरं वत्सः पप्रच्छ परिशङ्कितः ॥ ८९ ॥
+
+**Translation 29.89.** The calf came near his tearful mother, and, finding her changed, anxiously questioned her.
+
+**29.90 — Devanagari mūla**
+
+वत्स उवाच ॥  
+न ते पश्यामि सौम्यं वै दुर्मुखेवाद्य लक्ष्यसे । उद्विग्नेवाद्य ते दृष्टिर् भीता त्वम् उपलक्ष्यसे ॥ ९० ॥
+
+**Translation 29.90.** The calf said: I do not see your usual gentle expression; your face is troubled today, your eyes are agitated, and you seem afraid.
+
+*Textual reading (transcript → adopted):* `त्वमुप्- लक्ष्यसे` → `त्वम् उपलक्ष्यसे`.
+
+**29.91 — Devanagari mūla**
+
+बहुलोवाच ॥  
+पिब पुत्र पयो मे ऽद्य कारणं यदि पृच्छसि । आगताहं तव स्नेहात् कुरु तृप्तिं यथेप्सिताम् ॥ ९१ ॥
+
+**Translation 29.91.** Bahulā said: Drink my milk today, son. If you ask why I have come, it is out of love for you. Drink until you are satisfied.
+
+**29.92 — Devanagari mūla**
+
+अतः परम् इदं पुत्र दुर्लभं मम दर्शनम् । पयः पिब यथेष्टं मे प्रत्यूषे कस्य पास्यसि ॥ ९२ ॥
+
+**Translation 29.92.** After this, son, it will be difficult for you to see me again. Drink as much milk as you wish; whose milk will you drink tomorrow morning?
+
+**29.93 — Devanagari mūla**
+
+मया हि पुत्र गन्तव्यं शपथैर् आगता ह्य् अहम् । कामरूपस्य व्याघ्रस्य दातव्यं त्वात्म-जीवितम् ॥ ९३ ॥
+
+**Translation 29.93.** I must go, dear child, for I have returned only under oath. I must surrender my life to Kāmarūpa the tiger.
+
+**29.94 — Devanagari mūla**
+
+बहुलाया वचः श्रुत्वा वत्सो वचनम् अब्रवीत् । अहं तत्र गमिष्यामि यत्र त्वं गन्तुम् इच्छसि ॥ ९४ ॥
+
+**Translation 29.94.** Hearing Bahulā, the calf replied: I shall go wherever you intend to go.
+
+**29.95 — Devanagari mūla**
+
+श्लाध्यं ममापि मरणं त्वया सह न संशयः । एकाकिनापि गन्तव्यं मया सद्यस् त्वया विना ॥ ९५ ॥
+
+**Translation 29.95.** To die with you would be an honor for me; even if you go alone, I would soon have to depart without you.
+
+**29.96 — Devanagari mūla**
+
+यदि मां सहितं मात्रा वने व्याघ्रो वधिष्यति । या गतिर् मातृ-भक्तानां ध्रुवं सा मे भविष्यति ॥ ९६ ॥
+
+**Translation 29.96.** If the tiger kills me in the forest together with my mother, I shall surely attain the destination reserved for those devoted to their mothers.
+
+**29.97 — Devanagari mūla**
+
+तस्माद् अवश्यं यास्यामि त्वया सह न संशयः । अथ वा तिष्ठ मातस् त्वं शपथाः सन्तु ते मया ॥ ९७ ॥
+
+**Translation 29.97.** Therefore I shall certainly accompany you. Or remain here, mother, and let me take on the obligations of your oath.
+
+**29.98 — Devanagari mūla**
+
+जनन्या विप्रयुक्तस्य जीवने किं प्रयोजनम् । अनाथस्य वने नित्यं को मे नाथो भविष्यति । नास्ति मातृ-समो बन्धुर् बालानां क्षीर-पायिनाम् ॥ ९८ ॥
+
+**Translation 29.98.** What is the point of living separated from one's mother? Who would protect an orphan in the forest? No relation equals a mother to a milk-drinking child.
+
+**29.99 — Devanagari mūla**
+
+नास्ति मातृ-समो नाथो विषमे पर्यवस्थिते । नास्ति मातृ-समः स्नेहः केवलस्यापि सम्मतः । नास्ति मातृ-समो देव इह लोके परत्र च ॥ ९९ ॥
+
+**Translation 29.99.** There is no protector like a mother in danger, no love comparable to hers for one left alone, and no deity equal to a mother in this world or the next.
+
+*Textual reading (transcript → adopted):* `स्नेही` → `स्नेहः`.
+
+**29.100 — Devanagari mūla**
+
+शतं पितॄणां हित्वापि मात्रा जीवन्ति जन्तवः । एष नः परमो धर्मः प्रजापति-विनिर्मितः ॥  
+सह गच्छन्ति ये मात्रा ते यान्ति परमां गतिम् ॥ १०० ॥
+
+**Translation 29.100.** Even deprived of a hundred fathers, creatures survive through their mothers. This is the supreme law established by Prajāpati: those who accompany their mothers attain the highest state.
+
+*Textual reading (transcript → adopted):* `गच्छति` → `गच्छन्ति`.
+
+**29.101 — Devanagari mūla**
+
+मासान् दशोदर-स्थं या धृत्वा शूलैः समाकुलम् । वेदना-विहितैर् दुःखैः प्रसूयेत विमूर्च्छिता ॥ १०१ ॥
+
+**Translation 29.101.** She carries the child in her belly for ten months, bearing sharp pains, and delivers it amid agonies that leave her faint.
+
+*Textual reading (transcript → adopted):* `विमूच्छिता` → `विमूर्च्छिता`.
+
+**29.102 — Devanagari mūla**
+
+स्तन्यं चामृत-तुल्यं पाययते पुत्र-वत्सला । मल-मूत्र-मये पङ्के मानात् स्नेहाद् विवर्धते ॥ १०२ ॥
+
+**Translation 29.102.** Tender to her child, she feeds it milk like nectar and rears it lovingly even amid the filth of urine and excrement [reading uncertain].
+
+**29.103 — Devanagari mūla**
+
+प्राणैरपि प्रियान् पुत्रान् मनुते पुत्र-वत्सला । कस् तस्या निष्कृतिं कर्तुं शक्तो वर्ष-शतैर् अपि ॥ १०३ ॥
+
+**Translation 29.103.** A devoted mother holds her children dearer even than life itself; who could repay her in a hundred years?
+
+**29.104 — Devanagari mūla**
+
+बहुलोवाच ॥  
+ममैव विहितो मृत्युर् न त्वम् आगन्तुम् अर्हसि । नैवायम् अन्य-जीवानां मृत्युः स्याद् अन्य-मृत्युना ॥ १०४ ॥
+
+**Translation 29.104.** Bahulā said: Death has been ordained for me alone; you must not come. One creature does not die simply because another must die.
+
+*Textual reading (transcript → adopted):* `स्वमागंतुमर्हसि` → `त्वम् आगन्तुम् अर्हसि`.
+
+**29.105 — Devanagari mūla**
+
+अपश्चिमम् इमं पुत्र मातृ-सन्देशम् उत्तमम् । अनुतिष्ठस्व मद्वाक्यं न तु शुश्रूषणं परम् ॥ १०५ ॥
+
+**Translation 29.105.** My son, follow this final and excellent counsel from your mother; obey my words rather than insist on serving me further.
+
+**29.106 — Devanagari mūla**
+
+जले स्थले च विचरन् प्रमादं मा करिष्यसि । प्रमादात् सर्व-भूतानि विनश्यन्ति न संशयः ॥ १०६ ॥
+
+**Translation 29.106.** Whether you roam on land or in water, never be careless. All creatures perish through carelessness; there is no doubt.
+
+*Textual reading (transcript → adopted):* `विनश्यति` → `विनश्यन्ति`.
+
+**29.107 — Devanagari mūla**
+
+चरितव्यं न लोभेन विषम-स्थं तृणं क्वचित् । लोभाद् विनाशः सर्वेषामिह लोके परत्र च ॥ १०७ ॥
+
+**Translation 29.107.** Do not follow greed to grass growing on dangerous ground; greed causes destruction in this world and the next.
+
+**29.108 — Devanagari mūla**
+
+समुद्रम् अटवीं दुर्गे विशन्ति लोभ-मोहिताः । लाभाद् अकार्यम् अत्युग्रं विद्वान् अपि समाचरेत् ॥ १०८ ॥
+
+**Translation 29.108.** Deluded by greed, men enter oceans, forests, and inaccessible places; even a wise man commits dreadful wrongs for gain.
+
+**29.109 — Devanagari mūla**
+
+लोभात् प्रमादाद् विश्वासात् क्षयति वै जगत् । तस्माल् लोभं न कुर्वीत न प्रमादं न विश्वसेत् ॥ १०९ ॥
+
+**Translation 29.109.** The world perishes through greed, carelessness, and misplaced confidence; therefore avoid greed and negligence and do not trust rashly.
+
+*Textual reading (transcript → adopted):* `द्विभात्रिभिः` → `विश्वासात्`.
+
+**29.110 — Devanagari mūla**
+
+तस्मात् सर्वादरेणात्मा रक्षितव्यः प्रयत्नतः । सर्पेभ्यः श्वापदेभ्यश् च म्लेच्छ-चौरादि-सङ्कटात् ॥ ११० ॥
+
+**Translation 29.110.** Protect yourself diligently in every way against serpents, wild beasts, hostile strangers, thieves, and other dangers.
+
+**29.111 — Devanagari mūla**
+
+तिरश्चां पाप-जीवानाम् एकत्र वसताम् अपि । विपरीतानि चित्तानि विज्ञायंते न पुत्रक ॥ १११ ॥
+
+**Translation 29.111.** Even among animals living together, my child, the contrary intentions of harmful creatures are not easily known.
+
+*Textual reading (transcript → adopted):* `तिर` → `तिरश्चां`.
+
+**29.112 — Devanagari mūla**
+
+नदीनां नखिनां चैव शृङ्गिणां शस्त्र-पाणिनाम् । विश्वासो नैव कर्त्तव्यः स्त्रीषु राज-कुलेषु च ॥ ११२ ॥
+
+**Translation 29.112.** One should not place trust in rivers, clawed beasts, horned animals, armed men, women, or royal households [a conventional warning in the source].
+
+**29.113 — Devanagari mūla**
+
+न विश्वसेद् अविश्वस्ते विश्वस्ते नातिविश्वसेत् । विश्वासाद् भयम् उत्पन्नं मूलान्य् अपि च कृन्तति ॥ ११३ ॥
+
+**Translation 29.113.** Do not trust the untrustworthy, and do not trust even the trusted too much; danger springing from trust can sever one's very roots.
+
+**29.114 — Devanagari mūla**
+
+न विश्वसेत् स्व-देहे ऽपि चपलत्वाद् विशेषतः । तद्वद् विमूढम् अत्यर्थं सुप्रमत्तः प्रमादतः ॥ ११४ ॥
+
+**Translation 29.114.** Do not rely entirely even on your own unstable body; delusion and excessive carelessness increase danger [reading uncertain].
+
+**29.115 — Devanagari mūla**
+
+ज्ञातुं गन्धेन सततम् आघ्रातव्यं प्रयत्नतः । गावो गन्धेन पश्यन्ति राजानश् चार-चक्षुषा । शास्त्रेण पण्डिताः पश्यन् ज्ञानेनैव तु योगिनः ॥ ११५ ॥
+
+**Translation 29.115.** Always make careful use of your sense of smell: cows perceive by scent, kings by the eyes of spies, scholars by scripture, and yogins by knowledge.
+
+*Textual reading (transcript → adopted):* `सर्प` → `पश्यन्`.
+
+**29.116 — Devanagari mūla**
+
+नैव तिष्ठेद् वने घोरे धर्मम् एव विचिन्तयेत् । न चोद्वेगस् त्वया कार्यः सर्वस्य मरणं ध्रुवम् ॥ ११६ ॥
+
+**Translation 29.116.** Do not remain in a dreadful forest; keep dharma in mind. Do not be overwhelmed by distress, for death is certain for everyone.
+
+**29.117 — Devanagari mūla**
+
+यत्रानित्यं जगत् सर्वं तत्रैवं शोचसे कथम् । वत्स त्वं शोकम् उत्सृज्य मद्वाक्यम् अनुपालय ॥ ११७ ॥
+
+**Translation 29.117.** Since the entire world is impermanent, why grieve so? My calf, cast off sorrow and follow my instruction.
+
+*Textual reading (transcript → adopted):* `मद्वाक्यमनु- पालय` → `मद्वाक्यम् अनुपालय`.
+
+**29.118 — Devanagari mūla**
+
+ज्ञान-वृद्धास् तपो-वृद्धास् तथैवैश्वर्य-मानिनः । न तेषाम् अहितं कार्यं मनो-वाक-काय-कर्म-जम् ॥ ११८ ॥
+
+**Translation 29.118.** Do no harm in thought, speech, or body to elders in learning and austerity or to those proud of their wealth and power.
+
+*Textual reading (transcript → adopted):* `तेषा- महितं` → `तेषाम् अहितं`.
+
+**29.119 — Devanagari mūla**
+
+एवम् आदिश्य तं वत्सं समालिह्य पुनः पुनः । शोकेन तु समाविष्टा बाष्प-व्याकुल-लोचना ॥ ११९ ॥
+
+**Translation 29.119.** Having advised her calf in this way, she licked him again and again, overcome with sorrow and tears in her eyes.
+
+**29.120 — Devanagari mūla**
+
+विनिश्वसन्ती दुःखार्ता दीर्घम् उष्णं मुहुर्मुहुः । पुत्र-हीनेव पश्यन्ती जगद् अन्धा तथाभवत् ॥ १२० ॥
+
+**Translation 29.120.** She sighed long and hot in anguish; seeing the world as though bereft of her son, she felt blind.
+
+**29.121 — Devanagari mūla**
+
+महा-पाप-निमग्नेव तिष्ठत्य् एवावसीदति । अपुत्रस्य गृहं शून्यं जगच् शून्यं तथैव च । पुत्रेण लोकाञ् जयति श्रुतिरेषा सनातनी ॥ १२१ ॥
+
+**Translation 29.121.** She stood motionless and desolate, as though sunk in great sin. A home without children seems empty, and so does the world; the ancient revelation says that through a son one conquers worlds.
+
+*Textual reading (transcript → adopted):* `तिष्ठत्ये- वावसीदति` → `तिष्ठत्य् एवावसीदति`.
+
+**29.122 — Devanagari mūla**
+
+नास्ति पुत्र-समः स्नेहो नास्ति पुत्र-समं सुखम् । नास्ति पुत्र-समो धर्मो नास्ति पुत्र-समा गतिः ॥ १२२ ॥
+
+**Translation 29.122.** There is no affection like love of a child, no happiness like a child, no dharma like a child, and no destination like that attained through a child [traditional praise].
+
+*Textual reading (transcript → adopted):* `धर्मों` → `धर्मो`.
+
+**29.123 — Devanagari mūla**
+
+लोको ऽनृतं तद् वदति चन्दनं यत् सुशीतलम् । पुत्र-गात्र-परिष्वङ्गः चन्दनाद् अपि शीतलः ॥ १२३ ॥
+
+**Translation 29.123.** People speak falsely when they say sandalwood is exceedingly cool; embracing the body of one's child is cooler even than sandalwood.
+
+**29.124 — Devanagari mūla**
+
+इति पुत्र-गुणान् उक्त्वा तं निरीक्ष्य मुहुर्मुहुः । स्व-मातरं सखीर् गोपाश् च क्रन्दमानो ऽनुगच्छति ॥ १२४ ॥
+
+**Translation 29.124.** Having praised the virtues of her calf and gazed at him repeatedly, she went to her mother, companions, and cowherds while lamenting [the transmitted subject is uncertain].
+
+*Textual reading (transcript → adopted):* `मुहु- मुंहः` → `मुहुर्मुहुः`; `सखीगोंपाकंदमानानुगच्छति` → `सखीर् गोपाश् च क्रन्दमानो ऽनुगच्छति`.
+
+**29.125 — Devanagari mūla**
+
+बहुलोवाच ॥  
+यूथाद् भ्रष्टां वनान्ते माम् आससाद मृगाधिपः । मुक्ताहं तेन शपथैः कुलं दृष्ट्वागमिष्यसि ॥ १२५ ॥
+
+**Translation 29.125.** Bahulā said: Strayed from the herd at the forest's edge, I met the king of beasts. He released me under oaths so that I might see my family and return.
+
+*Textual reading (transcript → adopted):* `यूथाद्रष्टां` → `भ्रष्टां`; `मुक्ताद्दं` → `मुक्ताहं`.
+
+**29.126 — Devanagari mūla**
+
+साहं भगवतीं द्रष्टुं मातरं स्व-कुलं सुतम् । आगता सत्य-वाक्येन पुनर् यास्यामि तत्र तु ॥ १२६ ॥
+
+**Translation 29.126.** I have returned under my pledge of truth to see my venerable mother, family, and calf, and I shall go back there.
+
+**29.127 — Devanagari mūla**
+
+मातः क्षमस्व तत् सर्वं बालिशाद् यत् कृतं मया । न्यासस् तवायं दौहित्रः किम् अत्र अन्यद् ब्रवीम्य् अहम् ॥ १२७ ॥
+
+**Translation 29.127.** Forgive, mother, everything foolish I have done. I entrust this grandson to you; what more can I say?
+
+*Textual reading (transcript → adopted):* `किमत्रान्यद्ववी- म्यहम्` → `अन्यद् ब्रवीम्य् अहम्`.
+
+**29.128 — Devanagari mūla**
+
+विपुले चम्पकोद्दामे भद्रे सुरभि-मालिनि । वसुधाराश्रये नन्दे वसुधारे घट-स्रवे ॥ १२८ ॥
+
+**Translation 29.128.** O Vipulā, Campakoddāmā, Bhadrā, Surabhi, Mālinī, Vasudhārā, Nandā, Vasudhārā, and Ghaṭasravā [names or epithets of cows],
+
+**29.129 — Devanagari mūla**
+
+अज्ञानाज् जानतो वापि यद् उक्तं किञ्चिद् अप्रियम् । तत् क्षमध्वं महाभागे यच् चाप्य् अपकृतं मया ॥ १२९ ॥
+
+**Translation 29.129.** forgive any unpleasant word or wrong I have spoken or committed, whether knowingly or in ignorance, blessed ones.
+
+**29.130 — Devanagari mūla**
+
+सर्वाः सर्व-गुणोपेताः सर्वा लोकस्य मातरः । सर्वाः सर्व-प्रदा नित्यं क्षमध्वं मम बालकम् ॥ १३० ॥
+
+**Translation 29.130.** All of you are endowed with every virtue, mothers of the world, and always givers of everything; please pardon and care for my child.
+
+**29.131 — Devanagari mūla**
+
+अनाथम् अबलं दीनं कृपणं मम पुत्रकम् । मातृ-शोकाभिसन्तप्तं भगिन्यः पालयिष्यथ ॥ १३१ ॥
+
+**Translation 29.131.** Sisters, protect my poor, helpless, weak calf, tormented by grief over his mother.
+
+**29.132 — Devanagari mūla**
+
+भगिनीनाम् अयं पुत्रः साम्प्रतं च विशेषतः । बालो बलेभ्यः सर्वाभिः पोष्यः पाल्यश् च सर्वदा ॥ १३२ ॥
+
+**Translation 29.132.** He is now the son of all his mother's sisters. All of you must always nurture and protect the little one from stronger creatures.
+
+**29.133 — Devanagari mūla**
+
+चरन्तं विषम-स्थाने गच्छन्तं पर-गोकुले । वर्तमानम् अकार्येषु वारयध्वं सुतं मम ॥ १३३ ॥
+
+**Translation 29.133.** If he wanders into dangerous places, enters another herd, or behaves improperly, turn him back.
+
+**29.134 — Devanagari mūla**
+
+पर-पुत्रात्म-पुत्रेषु यासां चित्तं स्थिरं भवेत् । ता धन्यास् ताः कृतार्थाश् च ताः स्त्रियो लोक-मातरः ॥ १३४ ॥
+
+**Translation 29.134.** Those women whose minds are equally disposed toward their own and others' children are blessed, fulfilled, and mothers of the world.
+
+**29.135 — Devanagari mūla**
+
+मोदन्ते देव-लोकेषु ताः सुपुण्य-कृतां वराः । याः पालयन्त्य् अनाथांश् च पर-पुत्रान् स्व-पुत्रवत् ॥ १३५ ॥
+
+**Translation 29.135.** Those especially meritorious women who guard orphaned children as their own rejoice in the divine worlds.
+
+*Textual reading (transcript → adopted):* `मोदते` → `मोदन्ते`.
+
+**29.136 — Devanagari mūla**
+
+तस्माद् अनाथं पुत्रं मे पुत्रवत् पालयिष्यथ । क्षमध्वं च महाभागा यास्यामि वन-गोचरम् ॥ १३६ ॥
+
+**Translation 29.136.** So protect my orphaned calf like your own son. Forgive me, blessed friends; I must return to the forest.
+
+**29.137 — Devanagari mūla**
+
+न चास्मद्-वचनात् कार्यः सख्यो मन्युः कथञ्चन । यतः सर्वस्य जातस्य स्थितं मरणम् अग्रतः ॥ १३७ ॥
+
+**Translation 29.137.** Do not be angry with what I have said, friends, for death stands before everyone who is born.
+
+**29.138 — Devanagari mūla**
+
+श्रुत्वैतद् वघूला-वाक्यं माता सख्यश् च विह्वलाः । [...] विषादं परमं जग्मुर् इदम् ऊचुश् च विस्मिताः ॥ १३८ ॥
+
+**Translation 29.138.** Hearing Bahulā, her mother and companions were overcome and deeply distressed; astonished, they spoke [a phrase is corrupt].
+
+**29.139 — Devanagari mūla**
+
+अहो सुमहद्-आश्चर्यं यद् व्याघ्र-वचनं महत् ॥  
+प्रवेष्टुम् उद्यता भीमं बहुला सत्य-वाक्यतः ॥ १३९ ॥
+
+**Translation 29.139.** Alas, what a great wonder! Bahulā, faithful to her word, is preparing to enter that dreadful tiger's jaws.
+
+*Textual reading (transcript → adopted):* `सुमहदाश्वयै` → `सुमहद्-आश्चर्यं`; `यद्व्याप्रवचनं` → `यद् व्याघ्र-वचनं`.
+
+**29.140 — Devanagari mūla**
+
+शपथैः सत्य-वाक्येन वञ्चयित्वा ततो भयम् ॥  
+नाशितव्यं प्रयत्नेन तत् कथं गम्यते पुनः ॥ १४० ॥
+
+**Translation 29.140.** Having deceived the tiger through oaths and truthful words, one should make every effort to escape danger. Why return to it?
+
+**29.141 — Devanagari mūla**
+
+बहुले नोपगन्तव्यं धर्मो ऽयं कतमस् तव ॥  
+यद् बालं स्व-सुतं त्यक्त्वा सत्य-लोभेन गम्यते ॥ १४१ ॥
+
+**Translation 29.141.** Bahulā, you must not return! What kind of dharma is it to abandon your young child because of an excessive attachment to truth?
+
+**29.142 — Devanagari mūla**
+
+अत्र गाथा पुरा गीता ऋषिभिः सत्य-वादिभिः ॥  
+प्राण-त्यागे समुत्पन्ने शपथैर् नास्ति पातकम् ॥ १४२ ॥
+
+**Translation 29.142.** Sages who speak truth once sang this verse: when one's life is in danger, breaking an oath is not sinful.
+
+**29.143 — Devanagari mūla**
+
+असत्य-वचनं सत्यं नासत्य-वचनं भवेत् ॥  
+यद् भूत-हितम् अत्यन्तं तत् सत्यम् इतरं वृथा ॥ १४३ ॥
+
+**Translation 29.143.** A statement that is literally false can be true in its effect, and one that is literally true can fail to be true; whatever genuinely benefits beings is truth, and the rest is useless.
+
+**29.144 — Devanagari mūla**
+
+उक्ते ऽनृते भवेद् यत्र प्राणिनां प्राण-रक्षणम् ॥  
+अनृतं तत्र सत्यं स्यात् सत्यम् अत्य्-अनृतं भवेत् ॥ १४४ ॥
+
+**Translation 29.144.** Where saying something false preserves the lives of creatures, falsehood becomes truth and literal truth becomes falsehood.
+
+**29.145 — Devanagari mūla**
+
+यद् भूतेषु हितं सत्यं तत् सत्यम् इतरं मृषा ॥ १४५ ॥
+
+**Translation 29.145.** Whatever benefits living beings is truth; what does not is falsehood.
+
+**29.146 — Devanagari mūla**
+
+कामिनीषु विवाहेषु गवां संरक्षणेषु च ॥  
+ब्राह्मणानां विपत्तौ च शपथैर् नास्ति पातकम् ॥ १४६ ॥
+
+**Translation 29.146.** In matters involving women, marriages, protection of cows, and danger to Brahmins, there is no sin in such oaths [according to this passage].
+
+**29.147 — Devanagari mūla**
+
+सर्वस्व-हरणे चैव जीवस्य प्राण-संशये ॥  
+गो-द्विजार्थे विवाहे च नानृतं स्याज् जुगुप्सितम् ॥ १४७ ॥
+
+**Translation 29.147.** When all one's property is being taken, when life is in danger, or for the sake of cows, Brahmins, or marriage, an untrue statement is not blameworthy.
+
+*Textual reading (transcript → adopted):* `गोद्धि- जार्थे` → `गो-द्विजार्थे`.
+
+**29.148 — Devanagari mūla**
+
+बहुलोवाच ॥  
+परेषां प्राण-रक्षार्थं ब्रवीम्य् एवानृतं वचः ॥  
+नात्मार्थम् उत्सहे वक्तुं स्वल्पम् अप्य् अनृतं क्वचित् ॥ १४८ ॥
+
+**Translation 29.148.** Bahulā said: I would indeed utter falsehood to protect another's life, but for my own sake I cannot bring myself to tell even the slightest lie.
+
+*Textual reading (transcript → adopted):* `कचित्` → `स्वल्पम् अप्य् अनृतं क्वचित्`.
+
+**29.149 — Devanagari mūla**
+
+एकः प्रसूयते जन्तुर् एक एव प्रलीयते ॥  
+एको ऽनुभुङ्क्ते सुकृतम् एकश् चाप्नोति दुष्कृतम् ॥ १४९ ॥
+
+**Translation 29.149.** A creature is born alone and dies alone; alone it experiences its good deeds and alone bears the consequences of its evils.
+
+**29.150 — Devanagari mūla**
+
+वदन्ति मुनयः सर्वे नानृतात् पातकं परम् ॥  
+ततः पापतरं नास्ति तस्मात् सत्यं वदाम्य् अहम् ॥ १५० ॥
+
+**Translation 29.150.** All sages declare that no sin exceeds falsehood; there is no wrongdoing worse than that, and therefore I shall speak the truth.
+
+**29.151 — Devanagari mūla**
+
+सत्ये प्रतिष्ठिता लोका धर्मः सत्ये प्रतिष्ठितः ॥  
+उदधिः सत्य-वाक्येन मर्यादां न विलङ्घते ॥ १५१ ॥
+
+**Translation 29.151.** The worlds are established upon truth, and dharma rests upon truth; by fidelity to truth the ocean does not cross its shore.
+
+**29.152 — Devanagari mūla**
+
+विदित्वा विष्णुम् आयान्तं स्व-राज्य-हरणोद्यतम् ॥  
+दत्तवान् वञ्चितस् तेन बलिः सत्य-प्रतिज्ञया ॥ १५२ ॥
+
+**Translation 29.152.** Knowing that Viṣṇu had come to deprive him of his kingdom, Bali nevertheless fulfilled his truthful promise and gave what was requested, although deceived.
+
+**29.153 — Devanagari mūla**
+
+अवाप तत्-प्रसादेन पातालैश्वर्यम् उत्तमम् ॥  
+अनेक-जन्म-सांसिद्धैस् तपोभिश् च दुरासदम् ॥ १५३ ॥
+
+**Translation 29.153.** Through Viṣṇu's favor Bali obtained unrivaled lordship of the subterranean realm, difficult to obtain even through austerities perfected over many lives.
+
+*Textual reading (transcript → adopted):* `सांस- द्वैस्तपोभिश्च` → `अनेक-जन्म-सांसिद्धैस् तपोभिश् च`.
+
+**29.154 — Devanagari mūla**
+
+प्रवर्धमानः शैलेन्द्रः शत-शृङ्ग-समुच्छ्रितः ॥  
+सत्येन संस्थितो विन्ध्यो वर्धन् अपि न वर्धते ॥ १५४ ॥
+
+**Translation 29.154.** Though the mighty Vindhya mountain with its hundred peaks was growing, it ceased growing in accordance with a truthful promise.
+
+*Textual reading (transcript → adopted):* `शतश्रृंगसमु- च्छ्रितः` → `शत-शृङ्ग-समुच्छ्रितः`.
+
+**29.155 — Devanagari mūla**
+
+स्वर्गापवर्ग-नरकाः सर्वे वाचि प्रतिष्ठिताः ॥  
+यस् तां लोपयते वाचम् अशेषं तेन लोपितम् ॥ १५५ ॥
+
+**Translation 29.155.** Heaven, liberation, and hell all depend upon speech; one who destroys the truth of one's word destroys everything.
+
+**29.156 — Devanagari mūla**
+
+यो ऽन्यथा सन्तम् आत्मानम् अन्यथा यस् तु भाषते ॥  
+किं तेन न कृतं पापं चोरेणात्मापहारिणा ॥ १५६ ॥
+
+**Translation 29.156.** What sin has not been committed by the thief of his own self who speaks of himself as other than he really is?
+
+**29.157 — Devanagari mūla**
+
+तस्मान् नैवाहम् आत्मानम् आत्मना च विलोपये ॥  
+यास्यामि निरयं चोरं विलोप्यात्मानम् आत्मना ॥ १५७ ॥
+
+**Translation 29.157.** Therefore I shall not betray my own self. By stealing away my own truth, I would become a thief and go to hell.
+
+**29.158 — Devanagari mūla**
+
+अगाधे विमले शुभ्रे सत्य-तीर्थे क्षमा-ह्रदे ॥  
+स्नात्वा पाप-मलैर् मुक्ता यास्यामि परमां गतिम् ॥ १५८ ॥
+
+**Translation 29.158.** Having bathed in the unfathomable, pure, bright ford of truth within the lake of forgiveness, I shall be released from the dirt of sin and attain the supreme state.
+
+*Textual reading (transcript → adopted):* `क्षमाहदे` → `क्षमा-ह्रदे`.
+
+**29.159 — Devanagari mūla**
+
+अश्वमेध-सहस्रं च सत्यं च तुलया धृतम् ॥  
+अश्वमेध-सहस्राद् हि सत्यम् एव विशिष्यते ॥ १५९ ॥
+
+**Translation 29.159.** If a thousand horse sacrifices and truth are weighed on a balance, truth outweighs the thousand sacrifices.
+
+**29.160 — Devanagari mūla**
+
+सत्यं साधु तपः श्रुतं च परमं क्लेशादिभिर् वर्जितं स्वाधीनं च सुदुर्लभं च जगतः साधारणं भूषणम् ॥  
+साधूनां निकषः सतां कुल-धनं सर्वाश्रमाणां बलम् ॥  
+यन् मोक्षो ऽप्य् अभिधाय गच्छति दिवं संत्यज्यते तत् कथम् ॥ १६० ॥
+
+**Translation 29.160.** Truth is good, austerity, and supreme learning; it is free from much toil, within one's own power, yet very rare, and the common ornament of the world. It tests good people, is the ancestral wealth of the virtuous, and the strength of all orders of life; even liberation depends upon it. How could it be abandoned?
+
+**29.161 — Devanagari mūla**
+
+सख्य ऊचुः ॥  
+बहुले त्वं नमस्कार्या सर्वैर् अपि सुरासुरैः ॥  
+या त्वं परम-सत्येन प्राणांस् त्यक्ष्यसि दुस्त्यजान् ॥ १६१ ॥
+
+**Translation 29.161.** The companions said: Bahulā, you deserve the salutations of gods and demons alike, for you are prepared to surrender your precious life for supreme truth.
+
+**29.162 — Devanagari mūla**
+
+ब्रूमः किम् अत्र कल्याणि सा त्वं धर्म-धुरंधरा ॥  
+त्यागेनानेन नाप्राप्ये त्रैलोक्ये किंचिद् अस्ति ते ॥ १६२ ॥
+
+**Translation 29.162.** What more can we say, auspicious one? You bear the burden of dharma; through this sacrifice nothing in the three worlds is beyond your attainment.
+
+**29.163 — Devanagari mūla**
+
+पुनर्-योगं च पश्यामस् त्यागाद् अस्मात् सुते च ते ॥  
+न हि कल्याण-चित्तानाम् आपदः सन्ति कुत्रचित् ॥ १६३ ॥
+
+**Translation 29.163.** We foresee that you will be reunited with your son through this renunciation. No lasting calamity comes to those whose minds are set upon good.
+
+**29.164 — Devanagari mūla**
+
+एवम् उक्ता सखीभिस् तु धर्माधिष्ठित-मानसा ॥  
+बहुला विरहोद्विग्ना पुत्र-शोक-परिप्लुता ॥ १६४ ॥
+
+**Translation 29.164.** Thus addressed by her friends, Bahulā remained firm in dharma, distressed by separation and overwhelmed by grief for her son.
+
+*Textual reading (transcript → adopted):* `पुत्रशोकपरि- पुता` → `पुत्र-शोक-परिप्लुता`.
+
+**29.165 — Devanagari mūla**
+
+दृष्ट्वा गोपी-कुलं सर्वं परिक्रम्य च गो-कुलम् ॥  
+बहुला प्रस्थिता शोकाद् गोपान् वृद्धांश् च पृच्छती ॥ १६५ ॥
+
+**Translation 29.165.** Having seen all the cowherd women and circumambulated the cowshed, Bahulā set out in sorrow, taking leave of the cowherds and elders.
+
+*Textual reading (transcript → adopted):* `शोकागोपान्वृद्धांश्व` → `शोकाद् गोपान् वृद्धांश् च`.
+
+**29.166 — Devanagari mūla**
+
+क्षितिं वरुणम् अर्कं च वायुम् अग्निं निशा-करम् ॥  
+दश-दिग्-देवताश् चापि नक्षत्राणि ग्रहैः सह ॥ १६६ ॥
+
+**Translation 29.166.** She invoked the earth, Varuṇa, the sun, wind, fire, moon, deities of the ten directions, stars, and planets.
+
+*Textual reading (transcript → adopted):* `वरुण- मकै च` → `वरुणम् अर्कं च`; `वायुमग्रिं` → `वायुम् अग्निं`.
+
+**29.167 — Devanagari mūla**
+
+सर्वान् विज्ञापयाम्य् अद्य प्रणिपत्य मुहुर्-मुहुः ॥  
+स्वैः स्वैः प्रभावैर् रक्षध्वम् ममानाथं मम बालकम् ॥ १६७ ॥
+
+**Translation 29.167.** Again and again I bow and petition you all today: with your own powers protect my helpless little calf.
+
+**29.168 — Devanagari mūla**
+
+करुणा-हत-चित्तानां न स्यात् पर-जनो जनः ॥  
+तस्मात् करुणया बालम् अनाथं पालयिष्यथ ॥ १६८ ॥
+
+**Translation 29.168.** To those whose hearts are touched by compassion, no one is a stranger; therefore kindly protect this orphaned child.
+
+**29.169 — Devanagari mūla**
+
+ये संसृता वने सिद्धाः सर्वाश् च वन-देवताः ॥  
+वने चरन्तं तं बालं रक्षन्तु सततं मम ॥ १६९ ॥
+
+**Translation 29.169.** May all the accomplished beings who roam the forest and all its deities constantly guard my calf as he grazes there.
+
+**29.170 — Devanagari mūla**
+
+चम्पकाशोक-पुन्नाग-सरलार्जुन-किंशुकाः ॥  
+शृण्वन्तु पादपाः सर्वे संदेशं मम विप्लुतम् ॥ १७० ॥
+
+**Translation 29.170.** Campaka, aśoka, punnāga, sarala, arjuna, and kiṃśuka: may all these trees hear my anguished request.
+
+**29.171 — Devanagari mūla**
+
+बालम् एकाकिनं दीनं चरन्तं विषमे वने ॥  
+रक्षध्वं पुत्रकं मे हि स्नेहात् पुत्रम् इवौरसम् ॥ १७१ ॥
+
+**Translation 29.171.** When my poor little calf wanders alone through a dangerous forest, protect him through affection as though he were your own son.
+
+**29.172 — Devanagari mūla**
+
+मात्रा पित्रा विनिर्मुक्तम् अनाथं दीन-मानसम् ॥  
+विचरं-तम् इमां भूमिं दह्यमानं सुदुःखितम् ॥ १७२ ॥
+
+**Translation 29.172.** Deprived of mother and father, helpless and brokenhearted, he will wander on this earth, tormented by deep misery.
+
+*Textual reading (transcript → adopted):* `दमानं` → `दह्यमानं`.
+
+**29.173 — Devanagari mūla**
+
+तस्येह क्रन्दमानस्य मम पुत्रस्य सर्वदा ॥  
+मातृ-शोकाभिभूतस्य क्षुत्-पिपासातुरस्य च ॥ १७३ ॥
+
+**Translation 29.173.** When my child cries, overwhelmed by grief for his mother and suffering from hunger and thirst,
+
+*Textual reading (transcript → adopted):* `कंदमानस्य` → `क्रन्दमानस्य`.
+
+**29.174 — Devanagari mūla**
+
+शून्यस्यैकाकिनः शून्यं जगत् सर्वं प्रपश्यतः ॥  
+चरमाणस्य कर्तव्यं सानुक्रोशस्य रक्षणम् ॥ १७४ ॥
+
+**Translation 29.174.** and when alone he regards the entire world as empty, everyone who has compassion should protect him as he wanders.
+
+**29.175 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवं संदिश्य बहुला पुत्र-शोक-वशं गता ॥  
+शोकाग्निनाभिसंतप्ता छिन्नाशा पुत्र-दर्शने ॥ १७५ ॥
+
+**Translation 29.175.** Bhīṣma said: Having entrusted her child in these ways, Bahulā, overwhelmed by motherly grief, burned in sorrow and lost all hope of seeing him again.
+
+**29.176 — Devanagari mūla**
+
+वियुक्ता चक्रवाकीव लतेव पतिता तरोः ॥  
+अन्धेव दृष्टि-रहिता प्रस्खलन्ती पदे पदे ॥ १७६ ॥
+
+**Translation 29.176.** Like a cakravāka bird parted from its mate, or a vine torn from a tree, she stumbled at each step, as though blind.
+
+**29.177 — Devanagari mūla**
+
+गता हि सा पुनस्तत्र यत्रासौ पिशिताशनः ॥  
+आस्ते विस्फूर्जित-मुखस् तीक्ष्ण-दंष्ट्रो भयावहः ॥  
+व्याघ्रं दृष्ट्वा तु सा धेनुर इदं वचनम् अब्रवीत् ॥ १७७ ॥
+
+**Translation 29.177.** She returned to the place where the flesh-eating tiger waited, jaws open, fierce-fanged and terrifying. Seeing him, the cow spoke.
+
+*Textual reading (transcript → adopted):* `तीक्ष्णदंद्रो` → `तीक्ष्ण-दंष्ट्रो`.
+
+**29.178 — Devanagari mūla**
+
+बहुलोवाच ॥  
+आगताहं महाभाग सत्य-धर्म-व्यवस्थया ॥  
+कुरु तृप्तिं यथान्यायं मम मांसेन साम्प्रतम् ॥  
+त्वं तर्पयस्व भूतानि यथेष्टं शोणितेन मे ॥ १७८ ॥
+
+**Translation 29.178.** Bahulā said: Blessed one, I have returned in accordance with truthful dharma. Now satisfy yourself with my flesh and let all these creatures drink as much of my blood as they desire.
+
+**29.179 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+स्वागतं तव कल्याणि बहुले सत्य-वादिनि ॥  
+न हि सत्यवतां किंचिद् अशुभं विद्यते क्वचित् ॥ १७९ ॥
+
+**Translation 29.179.** The tiger said: Welcome, auspicious, truthful Bahulā. Nothing inauspicious can befall those who uphold truth.
+
+**29.180 — Devanagari mūla**
+
+त्वयोक्तं बहुले पूर्वं सत्यात् प्रत्य्-आगमे पुनः ॥  
+तेन मे कौतुकं जातं प्राप्ता प्रत्य्-आगमे कथम् ॥ १८० ॥
+
+**Translation 29.180.** You said before that you would return true to your word; that made me curious to see whether you really would.
+
+**29.181 — Devanagari mūla**
+
+ततः सत्य-परीक्षार्थं प्रेषितासि मया पुनः ॥  
+अन्यथा मां समासाद्य जीवन्ती यास्यसे कथम् ॥ १८१ ॥
+
+**Translation 29.181.** I sent you away to test your truthfulness; otherwise, after meeting me, how could you possibly have gone away alive?
+
+**29.182 — Devanagari mūla**
+
+तच्च वै कौतुकं पूर्वं दृष्टं सत्यं यतो मया ॥  
+तस्माद् अनेन सत्येन विमुक्तासि मयाधुना ॥ १८२ ॥
+
+**Translation 29.182.** Having now witnessed the truth of your promise, I am satisfied; by that very truth I release you.
+
+**29.183 — Devanagari mūla**
+
+सत्ये प्रतिष्ठिता लोका धर्मः सत्ये प्रतिष्ठितः ॥  
+सत्ये प्रतिष्ठितं ज्ञानं सर्वं सत्ये प्रतिष्ठितम् ॥ १८३ ॥
+
+**Translation 29.183.** The worlds rest upon truth; dharma rests upon truth; knowledge rests upon truth; everything is established in truth.
+
+**29.184 — Devanagari mūla**
+
+सत्येन देवास् तिष्ठन्ति सत्येन पितरस् तथा ॥  
+सत्येन ऋषयः सिद्धाः सर्वे सत्ये प्रतिष्ठिताः ॥ १८४ ॥
+
+**Translation 29.184.** By truth the gods endure, and so do the ancestors; the sages are perfected by truth, and all things are established in truth.
+
+*Textual reading (transcript → adopted):* `देवास्तिष्ठति` → `देवास् तिष्ठन्ति`.
+
+**29.185 — Devanagari mūla**
+
+धन्या गावः क्षितिर् धन्या धन्या त्वम् अपि सुव्रते ॥  
+धन्यः स राजा यस्य त्वं वससे सत्य-वादिनी ॥ १८५ ॥
+
+**Translation 29.185.** Blessed are the cows, blessed the earth, blessed are you, virtuous one, and blessed the king in whose land you live as a truthful cow.
+
+*Textual reading (transcript → adopted):* `यत्वं` → `यस्य त्वं`.
+
+**29.186 — Devanagari mūla**
+
+धन्यं तत्-सकलं राष्ट्रं प्राणि-वृक्ष-जलान्वितम् ॥  
+चचार बहुला यत्र दृष्टा पाप-प्रणाशिनी ॥ १८६ ॥
+
+**Translation 29.186.** Blessed is that entire country, with its creatures, trees, and waters, in which Bahulā roamed, a cow whose very sight dispels sins.
+
+**29.187 — Devanagari mūla**
+
+ते धन्यास् ते कृतार्थास् ते तैर् एव सुकृतं कृतम् ॥  
+तैर् आप्तो जन्मनः सारो ये पिबन्ति गवां पयः ॥ १८७ ॥
+
+**Translation 29.187.** Blessed and fulfilled are those who drink cows' milk: they have performed good works and attained the purpose of birth.
+
+*Textual reading (transcript → adopted):* `ये पिबति गव पयः` → `ये पिबन्ति गवां पयः`.
+
+**29.188 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवम् उक्त्वा ततो व्याघ्रः प्रत्ययाद् विस्मयान्वितः ॥  
+स्वयम् एव परामृश्य पुनर् वचनम् अब्रवीत् ॥ १८८ ॥
+
+**Translation 29.188.** Bhīṣma said: Having spoken so, the astonished tiger considered what her reliability meant and spoke again.
+
+**29.189 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+प्रत्य्-आदेशो ऽयम् अस्माकं सत्यं दैवेन निर्मितः ॥  
+अन्यथा व्याघ्र-निर्मुक्ता पुनर आयाति साम्प्रतम् ॥ १८९ ॥
+
+**Translation 29.189.** The tiger said: This is surely a divine demonstration of truth. Otherwise, how could someone released by a tiger now return to him?
+
+*Textual reading (transcript → adopted):* `व्याध उवाच` → `व्याघ्र उवाच`.
+
+**29.190 — Devanagari mūla**
+
+सत्यं दृष्ट्वा गवां सङ्घे रोचते मे न जीवितम् ॥  
+तत् करिष्याम्यहं कर्म येन मुच्येय कल्मषात् ॥ १९० ॥
+
+**Translation 29.190.** Seeing truthfulness among cattle, I no longer delight in life. I shall undertake an act to free myself from my sins.
+
+*Textual reading (transcript → adopted):* `सधे` → `सङ्घे`.
+
+**29.191 — Devanagari mūla**
+
+मया जीव-सहस्राणि भक्षितानि हतानि च ॥  
+कांस् तु लोकान् गमिष्यामि कृत्वा तत्-कर्म दारुणम् ॥ १९१ ॥
+
+**Translation 29.191.** I have slaughtered and eaten thousands of living creatures. After such dreadful deeds, what worlds can I expect to attain?
+
+**29.192 — Devanagari mūla**
+
+गमिष्ये पुण्य-तीर्थानि करिष्ये पाप-शोधनम् ॥  
+पतिष्ये शृङ्गम् आरुह्य प्रविश्य वा हुताशनम् ॥ १९२ ॥
+
+**Translation 29.192.** I shall visit sacred fords and cleanse my sins; I shall throw myself from a mountain peak or enter a blazing fire.
+
+**29.193 — Devanagari mūla**
+
+बहुले यन् मया कार्यं तपः पाप-विशुद्धये ॥  
+तद् आदिशस्व संक्षेपान् न कालो विस्तरस्य मे ॥ १९३ ॥
+
+**Translation 29.193.** Bahulā, instruct me briefly what austerity I should practice for purification; I have no time for a lengthy discourse.
+
+**29.194 — Devanagari mūla**
+
+बहुलोवाच ॥  
+तपः कृते प्रशंसन्ति त्रेतायां ज्ञानम् उत्तमम् ॥  
+द्वापरे यज्ञम् एवाहुर् दानम् एव कलौ युगे ॥ १९४ ॥
+
+**Translation 29.194.** Bahulā said: Austerity is praised in the Kṛta age, highest knowledge in Tretā, sacrifice in Dvāpara, and giving in the Kali age.
+
+**29.195 — Devanagari mūla**
+
+सर्वेषाम् एव दानानाम् इदम् एवैकमुत्तमम् ॥  
+अभयं सर्व-भूतानां मनो-वाक्-काय-कर्मभिः ॥ १९५ ॥
+
+**Translation 29.195.** Of all gifts, the highest is this one alone: granting every being freedom from fear in mind, speech, body, and action.
+
+**29.196 — Devanagari mūla**
+
+चराणाम् अचराणां च यो भयं न प्रयच्छति ॥  
+स सर्व-भय-निर्मुक्तः परं ब्रह्माधिगच्छति ॥ १९६ ॥
+
+**Translation 29.196.** One who gives neither moving nor unmoving beings cause for fear becomes free from every fear and attains supreme Brahman.
+
+**29.197 — Devanagari mūla**
+
+नास्त्य् अहिंसा-परं पुण्यं नास्त्य् अहिंसा-परं सुखम् ॥  
+नास्त्य् अहिंसा-परं ज्ञानं नास्त्य् अहिंसा-परो दमः ॥ १९७ ॥
+
+**Translation 29.197.** There is no merit higher than nonviolence, no happiness higher than nonviolence, no knowledge higher than nonviolence, and no self-restraint higher than nonviolence.
+
+*Textual reading (transcript → adopted):* `नास्त्यईिसापरं` → `नास्त्य् अहिंसा-परं`.
+
+**29.198 — Devanagari mūla**
+
+यथा हस्ति-पदे नान्यत् पदं सर्वं विधीयते ॥  
+सर्वे धर्मा विलीयन्ते तथा चैव ह्य् अहिंसया ॥ १९८ ॥
+
+**Translation 29.198.** As other footprints fit within the footprint of an elephant, so all forms of dharma are comprehended within nonviolence.
+
+**29.199 — Devanagari mūla**
+
+योग-वृक्षस्य सा छाया ताप-त्रय-विनाशिनी ॥  
+धर्म-ज्ञान-प्रसूनस्य स्वर्ग-मोक्ष-फलस्य च ॥ १९९ ॥
+
+**Translation 29.199.** Nonviolence is the shade of the tree of yoga, which destroys the three kinds of suffering; that tree blooms with dharma and knowledge and bears the fruits of heaven and liberation.
+
+**29.200 — Devanagari mūla**
+
+दुःख-त्रयार्क-संतप्ताश् छायां योग-तरोः स्थिताः ॥  
+न तप्यन्ते पुनर् दुःखैः प्राप्य निर्वाणम् उत्तमम् ॥ २०० ॥
+
+**Translation 29.200.** Those scorched by the sun of threefold suffering who take shelter under the yoga tree's shade and attain supreme release are never again tormented by suffering.
+
+**29.201 — Devanagari mūla**
+
+इत्य् एतत् परमं गुह्यं कीर्तितं ते समासतः ॥  
+ज्ञानम् एव त्वया नूनं कर्तव्यं मां च पृच्छसि ॥  
+व्याघ्र-त्वम् अपि ते मन्ये शापात् प्राप्तम् इदं त्वयि ॥ २०१ ॥
+
+**Translation 29.201.** I have briefly explained this highest secret to you. Surely you must practice knowledge, for you have asked me; I suspect you attained tigerhood through a curse.
+
+**29.202 — Devanagari mūla**
+
+व्याघ्र उवाच ॥  
+अहं देवैः पुरा सर्वैर् व्याघ्र-रूपेण निर्मितः ॥  
+ततः प्राणि-वधैर् घोरैर् अशेषं मम विस्मृतम् ॥ २०२ ॥
+
+**Translation 29.202.** The tiger said: Long ago the gods made me take the shape of a tiger; through my terrible killing of creatures I forgot everything.
+
+*Textual reading (transcript → adopted):* `व्यात्ररूपेण` → `व्याघ्र-रूपेण`; `विस्मृ- तम्` → `अशेषं मम विस्मृतम्`.
+
+**29.203 — Devanagari mūla**
+
+त्वत्-सम्पर्कोपदेशाभ्यां संजातं स्मरणं मम ॥  
+मुक्त-शापस् तु संजातः प्रसादात् तव सुव्रते ॥ २०३ ॥
+
+**Translation 29.203.** Through meeting you and receiving your instruction my memory has returned; through your grace, virtuous one, I have become free of the curse.
+
+*Textual reading (transcript → adopted):* `त्वंसंपकोंपदेशाभ्यां` → `त्वत्-सम्पर्कोपदेशाभ्यां`.
+
+**29.204 — Devanagari mūla**
+
+बहुले तव तुष्टो ऽस्मि पुत्रेण सहिता भव ॥  
+त्वं चाप्य् अनेन सत्येन गमिष्यसि परां गतिम् ॥ २०४ ॥
+
+**Translation 29.204.** Bahulā, I am pleased with you; remain with your son. Through your truthfulness you too will attain the supreme state.
+
+**29.205 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+ततस् तु योगम् आश्रित्य व्याघ्रस् तद्-गत-मानसः ॥  
+प्राणायामैः स्वकं देहं परित्यज्य दिवं गतः ॥ २०५ ॥
+
+**Translation 29.205.** Bhīṣma said: Then the tiger devoted his mind to yoga, abandoned his body through breath control, and went to heaven.
+
+*Textual reading (transcript → adopted):* `व्यात्रस्तद्ग- . तमानसः` → `व्याघ्रस् तद्-गत-मानसः`.
+
+**29.206 — Devanagari mūla**
+
+सर्व-पाप-विशुद्धात्मा योगैश्वर्य-समन्वितः ॥  
+विमानेनातिमहता सेवितश् चाप्सरो-गणैः ॥ २०६ ॥
+
+**Translation 29.206.** With his soul cleansed of every sin and endowed with yogic powers, he traveled in a splendid aerial vehicle attended by groups of celestial nymphs.
+
+**29.207 — Devanagari mūla**
+
+विमानेन गतं दृष्ट्वा विस्मयं परमं गता ॥  
+बहुला हृष्ट-पुष्टाङ्गी गो-कुलं पुनर् आगता ॥ २०७ ॥
+
+**Translation 29.207.** Seeing him ascend in the vehicle, Bahulā was greatly amazed. Restored in body and happy, she returned to the cowshed.
+
+**29.208 — Devanagari mūla**
+
+आगत्य च यथा-वृत्तं व्याघ्र-संवादम् उत्तमम् ॥  
+सखीभ्यः कथयामास पुत्रस्य च विशेषतः ॥ २०८ ॥
+
+**Translation 29.208.** On reaching it she told her companions, and especially her son, everything that had happened in her remarkable dialogue with the tiger.
+
+*Textual reading (transcript → adopted):* `न विशेषतः` → `च विशेषतः`.
+
+**29.209 — Devanagari mūla**
+
+बहुला पुत्र-संयुक्ता सुप्रीता सुनिराकुला ॥  
+गो-धनैर् वृषभैर् वन्यैर् गोप-गोपी-जनैर् अपि ॥ २०९ ॥
+
+**Translation 29.209.** Reunited with her son, Bahulā was joyous and untroubled, surrounded by cows, bulls, woodland creatures, cowherds, and cowherd women.
+
+**29.210 — Devanagari mūla**
+
+विचचाराटवीं सर्वाम् अशेष-भय-वर्जिता ॥  
+समालोक्य च गोपालान् दृष्ट्वा गोपीः स-वत्सकाः ॥ २१० ॥
+
+**Translation 29.210.** She ranged throughout the forest without fear, seeing the cowherds and the cowherd women with their calves.
+
+**29.211 — Devanagari mūla**
+
+यथेष्ट-चेष्टम् अभवद् गो-कुलं तत्-प्रभावतः ॥  
+ततश् चाल्पेन कालेन सत्य-वाक्य-प्रभावतः ॥ २११ ॥
+
+**Translation 29.211.** By her power the whole herd moved freely as it wished, and after a short time, by the force of her truthful word,
+
+**29.212 — Devanagari mūla**
+
+स-राष्ट्र-भृत्यं राजानं सान्तःपुर-परिच्छदम् ॥  
+गोपान् गोपाश्रितान् सर्वान् बहुलातिष्ठिपद् दिवम् ॥ २१२ ॥
+
+**Translation 29.212.** Bahulā raised to heaven the king with his realm, servants, household, and retinue, together with all the cowherds and those dependent on them.
+
+**29.213 — Devanagari mūla**
+
+महा-विमानैः श्रीमद्भिः सखीभिः सर्वतो वृता ॥  
+प्राप्य स्वर्गं क्रमाद् ऊर्ध्वम् अशेषैः सहिता पुनः ॥ २१३ ॥
+
+**Translation 29.213.** Surrounded on every side by her companions in splendid, mighty aerial vehicles, she reached heaven and then ascended gradually farther with all of them.
+
+**29.214 — Devanagari mūla**
+
+स्वर्गाद् उपरि लोकानां गत्वा गो-लोकम् आश्रिता ॥ २१४ ॥
+
+**Translation 29.214.** Having gone beyond heaven to higher worlds, she found refuge in Goloka, the world of cows.
+
+**29.215 — Devanagari mūla**
+
+तत्र सा भोग-सम्पूरैर् असंख्यातैः सुरोत्तमैः ॥  
+क्रीडते सहिता सर्वैर् यावद् आभूत-सम्प्लवम् ॥ २१५ ॥
+
+**Translation 29.215.** There she delights, together with them all, in countless pleasures among excellent heavenly beings until the dissolution of the cosmos.
+
+**29.216 — Devanagari mūla**
+
+इत्य् एतत् सत्य-वाक्यस्य माहात्म्यं समुदाहृतम् ॥  
+यः पठेच् छृणुयाद् वापि स्वर्ग-लोकं स गच्छति ॥ २१६ ॥
+
+**Translation 29.216.** Thus the greatness of truthful speech has been described. Whoever reads or hears it attains the world of heaven.
+
+**29.217 — Devanagari mūla**
+
+बहुला-व्याघ्र-संवादं यः पठेत् सततं नरः ॥  
+शृणुयाद् एक-चित्तस् तु स प्राप्नोति परां गतिम् ॥ २१७ ॥
+
+**Translation 29.217.** Whoever regularly reads the dialogue between Bahulā and the tiger, or listens to it with one-pointed attention, attains the supreme state.
+
+*Textual reading (transcript → adopted):* `बहुलाव्यात्रसंवादं` → `बहुला-व्याघ्र-संवादं`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये बहुलोपाख्यानं नामैकोनत्रिंशो ऽध्यायः ॥ २९ ॥
+
+**Translation of colophon.** Thus ends Chapter 29, concerning The story of Bahulā, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 30 — The dialogue of Suvratā**
+**सुव्रता-संवादोपाख्यानम्**
+
+**30.1 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+शरतल्प-गतं भीष्मं सर्व-शास्त्र-भृतां वरम् ॥  
+देवव्रतं महा-प्राज्ञं पप्रच्छेदं युधिष्ठिरः ॥ १ ॥
+
+**Translation 30.1.** Vaiśampāyana said: Yudhiṣṭhira questioned Devavrata Bhīṣma, wisest of men and master of all the scriptures, as he lay upon his bed of arrows.
+
+**30.2 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+पितामह महा-प्राज्ञ सर्वेषां हि हिते रतः ॥  
+विद्वत्-संरक्षणे यत् स्यात् फलं तद् वद सुव्रत ॥ २ ॥
+
+**Translation 30.2.** Yudhiṣṭhira said: Most wise grandfather, devoted to everyone's welfare, virtuous one, tell me the fruit of protecting learned people.
+
+*Textual reading (transcript → adopted):* `विद्वत्संरक्षणो` → `विद्वत्-संरक्षणे`.
+
+**30.3 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+श्रूयतां तस्य माहात्म्यं विद्वत्-संरक्षणस्य यत् ॥  
+कन्यका सुव्रता नाम वराङ्गी वरवर्णिनी ॥ ३ ॥
+
+**Translation 30.3.** Bhīṣma said: Hear the greatness of protecting the learned. There was a lovely, beautiful girl named Suvratā.
+
+**30.4 — Devanagari mūla**
+
+सुशीला च सुवेषा च सौन्दर्येणेव निर्मिता ॥  
+पिता तस्या महा-प्राज्ञः सर्व-शास्त्रार्थ-तत्त्व-वित् ॥ ४ ॥
+
+**Translation 30.4.** She was well behaved, finely dressed, and seemingly fashioned out of beauty itself. Her father was very wise and knew the essential meanings of all scriptures.
+
+**30.5 — Devanagari mūla**
+
+तत्-पत्नी च महा-साध्वी काल-धर्मेण योजिता ॥  
+ततस् तेनैव दुःखेन गृहस्थाश्रम-निःस्पृहः ॥ ५ ॥
+
+**Translation 30.5.** His exceedingly virtuous wife died in the course of time. Grieving for her, he lost his attachment to the householder's life.
+
+**30.6 — Devanagari mūla**
+
+तपो-वनं जगामाथ विप्रेन्द्रः शंसित-व्रतः ॥  
+ऋषिभिः सेवितं पुण्यं शाक-मूल-फलाशनैः ॥ ६ ॥
+
+**Translation 30.6.** The eminent, vow-observing Brahmin went to a holy forest of austerities inhabited by sages who lived on vegetables, roots, and fruits.
+
+*Textual reading (transcript → adopted):* `विजेंद्रः` → `विप्रेन्द्रः`.
+
+**30.7 — Devanagari mūla**
+
+पुण्यैः सरोभिर् अमलैर् वृक्ष-खण्डैश् च मण्डितम् ॥  
+स तत्र मुनिभिः सार्धं ध्यान-योग-परायणैः ॥ ७ ॥
+
+**Translation 30.7.** It was adorned with pure sacred lakes and groves of trees, and there he dwelt with sages devoted to meditation and yoga.
+
+**30.8 — Devanagari mūla**
+
+निवासं कृतवान् राजन् सुव्रतायाश् च रक्षणम् ॥  
+तेन बाला सुसम्बद्धा सानुक्रोशेन धीमता ॥ ८ ॥
+
+**Translation 30.8.** He established a home there and protected Suvratā; the wise, compassionate father remained closely bound to his young daughter.
+
+**30.9 — Devanagari mūla**
+
+बाल्ये वयसि वर्तन्ती मातृ-हीना विधेर्-वशात् ॥  
+पुत्रकैः कृतकै रेमे क्रीडा-भाण्डैश् च शोभनैः ॥ ९ ॥
+
+**Translation 30.9.** Deprived of her mother by fate while still a child, she played with dolls and pretty toys.
+
+*Textual reading (transcript → adopted):* `क्रीडाभांडेश्व` → `क्रीडा-भाण्डैश् च`.
+
+**30.10 — Devanagari mūla**
+
+अन्यैश् च विविधैर् हृद्यैः पिता समनुलालयन् ॥  
+पालयामास धर्मात्मा पुत्रिकां हृदयोपमाम् ॥ १० ॥
+
+**Translation 30.10.** Her father entertained her with many other delightful things and lovingly cared for the daughter who was as dear as his own heart.
+
+**30.11 — Devanagari mūla**
+
+ताम् एव सततं साध्वीं मन्यमानो महा-तपाः ॥  
+शिशुत्वात् सुव्रतायाश् च पिता दुहितृ-वत्सलः ॥  
+पाणिं न ग्राहयामास मातृहीनेति चिन्तयन् ॥ ११ ॥
+
+**Translation 30.11.** Always regarding Suvratā as virtuous but very young, and mindful that she lacked a mother, her affectionate father did not give her hand in marriage.
+
+**30.12 — Devanagari mūla**
+
+विरक्तो हि महा-प्राज्ञः संसारात् सर्व-धर्म-वित् ॥  
+पुत्रिकापेक्षया सम्यक् संन्यासं नाकरोद् ऋषिः ॥ १२ ॥
+
+**Translation 30.12.** Though thoroughly disenchanted with worldly existence and versed in dharma, the wise sage did not enter renunciation because he felt responsible for his daughter.
+
+*Textual reading (transcript → adopted):* `सम्यक् संन्यासं नाकरोदशी` → `पुत्रिकापेक्षया सम्यक् संन्यासं नाकरोद् ऋषिः`.
+
+**30.13 — Devanagari mūla**
+
+इति संरक्षयन् बालां मातृ-हीनां तपस्विनीम् ॥  
+संयुक्तः काल-धर्मेण पिता स्वर्लोकम् आस्थितः ॥ १३ ॥
+
+**Translation 30.13.** Thus while he was protecting the motherless young ascetic, death came to her father and he went to the heavenly world.
+
+**30.14 — Devanagari mūla**
+
+ततः सा कन्यका दीना पितृ-हीना सुदुःखिता ॥  
+विललापातुरा बाला पतिता शोक-सागरे ॥ १४ ॥
+
+**Translation 30.14.** The poor girl, bereft of her father and in extreme distress, fell into an ocean of sorrow and lamented.
+
+**30.15 — Devanagari mūla**
+
+सुव्रतोवाच ॥  
+अहो मम पिता बालां विवशां दुःख-जीविताम् ॥  
+संत्यज्य गतवान् अद्य दयालुः सर्व-निःस्पृहः ॥ १५ ॥
+
+**Translation 30.15.** Suvratā said: Alas, today my compassionate father, free from attachment, has abandoned me, a helpless child condemned to a painful life.
+
+*Textual reading (transcript → adopted):* `सर्वेनिस्पृहः` → `सर्व-निःस्पृहः`.
+
+**30.16 — Devanagari mūla**
+
+अहो ऽसौ सर्वभूतेषु ममात्यन्त-हिते रतः ॥  
+माम् एवाद्य परित्यज्य पर-लोकम् इतो गतः ॥ १६ ॥
+
+**Translation 30.16.** Alas, he who worked for the good of every being and cared especially for me has left me alone and gone to the next world.
+
+*Textual reading (transcript → adopted):* `सर्वभूतेऽपि` → `सर्वभूतेषु`.
+
+**30.17 — Devanagari mūla**
+
+सा ऽहं परम-दुःखार्ता पितृ-शोकेन विह्वला ॥  
+शरीरं धारयाम्य् एतत् कृपणं व्यर्थ-जीवितम् ॥ १७ ॥
+
+**Translation 30.17.** Tormented by grief for my father, I bear this pitiable body and live a useless life.
+
+*Textual reading (transcript → adopted):* `साहुं` → `सा ऽहं`.
+
+**30.18 — Devanagari mūla**
+
+ब्रह्मज्ञो ऽपि महा-प्राज्ञः परमार्थ-बहिर्मुखः ॥  
+माम् एव पालयामास मातृहीनेति संस्मरन् ॥ १८ ॥
+
+**Translation 30.18.** Though he was a great sage who knew Brahman, he cared for me alone, remembering that I was motherless, and turned aside from his ultimate aim.
+
+**30.19 — Devanagari mūla**
+
+अद्य तातस्य का चाहम् अन्ये च स्थावरादयः ॥  
+तथापि मयि निर्बन्धः कारुण्यम् इह केवलम् ॥ १९ ॥
+
+**Translation 30.19.** Today what am I to my father, or he to me, or any other creature? Yet his concern for me was solely compassion.
+
+**30.20 — Devanagari mūla**
+
+येन संवर्धिता बाल्ये येनास्मि परिरक्षिता ॥  
+तेन पित्रा वियुक्ता ऽहं न जीविष्ये कथञ्चन ॥ २० ॥
+
+**Translation 30.20.** Separated from the father who brought me up and protected me since childhood, I cannot possibly go on living.
+
+**30.21 — Devanagari mūla**
+
+नद्यां वा निपतिष्यामि समिद्धे वा हुताशने ॥  
+सर्वथापि पतिष्यामि पति-हीना निराश्रया ॥ २१ ॥
+
+**Translation 30.21.** I shall throw myself into a river or a blazing fire; without a protector or support, I will die somehow.
+
+**30.22 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इति शोकातुरां बालां विलपन्तीं निराश्रयाम् ॥  
+बोध्यमानां महा-भागैः स-भार्यैर् मुनि-सत्तमैः ॥ २२ ॥
+
+**Translation 30.22.** Bhīṣma said: As the helpless girl lamented in sorrow, excellent sages and their wives tried to console her.
+
+**30.23 — Devanagari mūla**
+
+रुदतीभिश् च कन्याभिर् वयस्याभिः समन्ततः ॥  
+आलिङ्ग्यालिङ्ग्य बहुशः पीड्यमानां सुदुःखिताम् ॥ २३ ॥
+
+**Translation 30.23.** Girls of her own age, themselves weeping, repeatedly embraced her, while she remained overwhelmed with grief.
+
+**30.24 — Devanagari mūla**
+
+आगत्य करुणाविष्टो यमः पर-हिते रतः ॥  
+स्थविरो ब्राह्मणो भूत्वा प्रोवाचेदं वचस् तदा ॥ २४ ॥
+
+**Translation 30.24.** Then Yama, devoted to others' welfare, came in compassion, taking the form of an aged Brahmin, and spoke.
+
+**30.25 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+अलं बाले विशालाक्षि रोदनेनाति-विह्वला ॥  
+न भूयः प्राप्यते तातस् तस्मान् नार्हसि शोचितुम् ॥ २५ ॥
+
+**Translation 30.25.** The Brahmin said: Enough weeping, wide-eyed child; do not be so distraught. Your father cannot be brought back; therefore you should not grieve.
+
+**30.26 — Devanagari mūla**
+
+अनित्यं यौवनं रूपं मानुष्यं द्रव्य-सञ्चयः ॥  
+आरोग्यं प्रिय-संवासस् तस्मान् नार्हसि शोचितुम् ॥ २६ ॥
+
+**Translation 30.26.** Youth, beauty, human life, accumulated wealth, health, and life with loved ones are all impermanent; so do not grieve.
+
+**30.27 — Devanagari mūla**
+
+त्वया चैव कृतं कर्म पूर्व-जन्मनि शोभने ॥  
+येन पित्रा वियोगस् ते जातो ऽयं वन-गोचरे ॥ २७ ॥
+
+**Translation 30.27.** Beautiful girl, an action performed by you in a former birth has brought about separation from your father here in the forest.
+
+**30.28 — Devanagari mūla**
+
+वृद्धः कारुणिको ऽतीव तव तातो महा-यशाः ॥  
+न त्वत्-पाणि-ग्रहं दृष्ट्वा तथा जामातरं शुभे ॥ २८ ॥
+
+**Translation 30.28.** Your renowned old father was deeply compassionate, but, fair one, he did not live to see your marriage or a worthy son-in-law.
+
+**30.29 — Devanagari mūla**
+
+संन्यस्य सर्व-कर्माणि सम-लोष्टाश्म-काञ्चनः ॥  
+यास्यामि परमम् एवाहं परादित्य-करोपमम् ॥ २९ ॥
+
+**Translation 30.29.** “Having renounced all action, regarding earth, stone, and gold alike, I shall attain the supreme realm, radiant beyond the sun's rays”—[the father's former resolve is recalled].
+
+**30.30 — Devanagari mūla**
+
+ततः काल-वशाद् धीमांस्तपस्वी करुणो मृदुः ॥  
+स्वर्ग-लोकं गतो बाले त्वाम् एव परिचिन्तयन् ॥ ३० ॥
+
+**Translation 30.30.** But in the course of time the wise, austere, gentle, compassionate man went to heaven, still thinking of you, child.
+
+**30.31 — Devanagari mūla**
+
+त्वां विहाय गतः क्वापि पश्य बाले विधेर् बलम् ॥  
+इदं कृतम् इदं कार्यम् इदम् अन्यत् कृताकृतम् ॥  
+एवम् ईहा-समायुक्तं कृतान्तः कुरुते वशम् ॥ ३१ ॥
+
+**Translation 30.31.** Behold the power of destiny: he had to leave you. Death rules over those engrossed in plans—“I have done this; I must do that; this other matter remains undone.”
+
+*Textual reading (transcript → adopted):* `विधेवेलम्` → `विधेर् बलम्`.
+
+**30.32 — Devanagari mūla**
+
+तस्मात् त्वं दुःखम् उत्सृज्य श्रोतुमर्हसि सुव्रते ॥  
+पितृभ्यां विप्रयोगो ऽसौ येनासौ कर्मणा तव ॥ ३२ ॥
+
+**Translation 30.32.** Therefore abandon your misery, Suvratā, and listen to the action that caused your separation from your parents.
+
+**30.33 — Devanagari mūla**
+
+पुरा त्वं सुन्दरी नाम वेश्या परम-सुन्दरी ॥  
+नृत्य-गेयादि-निपुणा वेणु-वीणा-विशारदा ॥ ३३ ॥
+
+**Translation 30.33.** Long ago you were a supremely beautiful courtesan named Sundarī, skilled in dancing and singing and expert in flute and vīṇā.
+
+**30.34 — Devanagari mūla**
+
+स्वर्गाद् इव च्युता साक्षाद् रूप-लावण्य-पेशला ॥  
+आद्या च पुण्य-नारीणां भूषण-छादनादिभिः ॥ ३४ ॥
+
+**Translation 30.34.** Graceful and lovely as though fallen from heaven, you were foremost among women adorned with ornaments and garments [the source's wording is uncertain].
+
+**30.35 — Devanagari mūla**
+
+त्वां दृष्ट्वा रूप-सम्पन्नां सुवेषां सु-विभूषिताम् ॥  
+ब्राह्मणो गुण-सम्पन्नः सहसा काम-मोहितः ॥ ३५ ॥
+
+**Translation 30.35.** Seeing you richly beautiful, elegantly dressed, and well adorned, a virtuous Brahmin suddenly became deluded by desire.
+
+**30.36 — Devanagari mūla**
+
+तं तु दृष्ट्वा तथा-भूतं ब्राह्मणं काम-पीडितम् ॥  
+आढ्यं च रूप-संपन्नम् इति मत्वा विमृश्य च ॥ ३६ ॥
+
+**Translation 30.36.** Seeing the Brahmin afflicted with lust, and thinking him wealthy and handsome, you considered the situation.
+
+**30.37 — Devanagari mūla**
+
+आकार्य स्व-गृहं शीघ्रं वशीकृत्य सखी-जनैः ॥  
+समाश्वास्य च तेनैव रमितासि द्विजन्मना ॥ ३७ ॥
+
+**Translation 30.37.** You summoned him quickly to your house, won him over through your companions, reassured him, and enjoyed yourself with him.
+
+**30.38 — Devanagari mūla**
+
+एवं स्व-गृहम् आनीय तेनैव रममाणया ॥  
+हृतार्थ-संपच्चासीद् वै तथा धर्मादयो गुणाः ॥ ३८ ॥
+
+**Translation 30.38.** By bringing him home and consorting with him, you deprived him of his wealth and possessions, and of virtues such as dharma.
+
+**30.39 — Devanagari mūla**
+
+सो ऽपि पाप-मतिर् मूढो ब्राह्मणो विषयात्मकः ॥  
+हतः शूद्रेण केनापि कामिना तव वेश्मनि ॥ ३९ ॥
+
+**Translation 30.39.** That foolish Brahmin, corrupt in mind and devoted to sensual pleasures, was killed by a lustful Śūdra in your house.
+
+**30.40 — Devanagari mūla**
+
+विहाय भार्या कल्याणीम् अप्रौढां नव-वार्षिकीम् ॥  
+प्रयातो नरकं घोरं शूद्र-संसर्ग-दोषतः ॥ ४० ॥
+
+**Translation 30.40.** Having abandoned his good wife, a girl scarcely nine years old, he went to a dreadful hell because of that harmful association [as stated by the source].
+
+**30.41 — Devanagari mūla**
+
+ततस् तस्य पिता विद्वान् माता च वर-वंशजा ॥  
+क्रुद्धौ पुत्र-वियोगेन भार्या च पति-देवता ॥ ४१ ॥
+
+**Translation 30.41.** His learned father, his mother from a noble lineage, and his wife devoted to him became angry because of their separation from their son and husband.
+
+**30.42 — Devanagari mūla**
+
+दुःखाभिभूत-मनसस् त्वाम् अत्यंत-सुदुर्मतिम् ॥  
+आहुः क्रुद्धेन मनसा जानंतस् तव वंचनम् ॥ ४२ ॥
+
+**Translation 30.42.** Overcome with grief, they angrily addressed you, whose deception they knew, as exceedingly wicked-minded.
+
+*Textual reading (transcript → adopted):* `जग- द्धानि` → `जगद्धामनि`.
+
+**30.43 — Devanagari mūla**
+
+मातोवाच ॥  
+औषधानि प्रयुज्यैव वशीकृत्य ममात्मजम् ॥  
+यथास्माकं वियोगाय वंचितो दुष्ट-चारिणि ॥  
+तथा जन्मान्तरे त्वं च मातृ-हीना भविष्यसि ॥ ४३ ॥
+
+**Translation 30.43.** His mother said: Wicked woman, you used drugs to bring my son under your power and deceived him, separating us. In another birth you too shall be motherless.
+
+**30.44 — Devanagari mūla**
+
+पितोवाच ॥  
+यस्मान् ममाद्य पुत्रेण वियोगं कृतवत्यसि ॥  
+तेन जन्मांतरे चंडि पितृ-हीना भविष्यसि ॥ ४४ ॥
+
+**Translation 30.44.** His father said: Since you have caused my separation from my son today, fierce woman, you shall be deprived of your father in another birth.
+
+**30.45 — Devanagari mūla**
+
+बाल्ये वयसि वर्तन्ती पितृ-हीना सुदुःखिता ॥  
+स्व-जनस्य अपि दूर-स्था सा भवत्व् अति-गर्हिता ॥ ४५ ॥
+
+**Translation 30.45.** You shall suffer greatly without a father while still young, be distant from your own people, and become greatly despised.
+
+*Textual reading (transcript → adopted):* `वर्तती` → `वर्तन्ती`; `भवत्वतिगर्हिता` → `भवत्व् अति-गर्हिता`.
+
+**30.46 — Devanagari mūla**
+
+भार्योवाच ॥  
+कन्या भवतु चंडी सा विवाहेन बहिष्कृता ॥  
+अनाथा शोक-संतप्ता सा भवत्व् अति-मोहिता ॥ ४६ ॥
+
+**Translation 30.46.** His wife said: May this fierce woman remain unmarried, without protection and overcome with grief and confusion.
+
+*Textual reading (transcript → adopted):* `भायौवाच` → `भार्योवाच`; `अनाथ।` → `अनाथा`; `भवत्वतिमोहिता` → `भवत्व् अति-मोहिता`.
+
+**30.47 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+एवं माता पिता चैव भार्या च पति-देवता ॥  
+आहुः परम-संक्रुद्धास् त्वाम् अकार्य-प्रवर्तिनीम् ॥ ४७ ॥
+
+**Translation 30.47.** The Brahmin said: Thus the mother, father, and devoted wife spoke with extreme anger against you for undertaking wrongful acts.
+
+*Textual reading (transcript → adopted):* `भार्यां` → `भार्या`.
+
+**30.48 — Devanagari mūla**
+
+तस्मात् पूर्व-कृतेनैव कर्मणा वर-वर्णिनि ॥  
+इत्थं दुःखम् अनुप्राप्ता कन्यका भवती सती ॥ ४८ ॥
+
+**Translation 30.48.** As a result of your own former deeds, beautiful girl, you have undergone these sufferings while living as a maiden.
+
+**30.49 — Devanagari mūla**
+
+सुव्रतोवाच ॥  
+त्वया जन्मांतरे वृत्तं प्रोक्तम् अन्वय-शोभितम् ॥  
+तस्मात् प्रब्रूहि भगवन् पृच्छन्त्याः मम निश्चितम् ॥ ४९ ॥
+
+**Translation 30.49.** Suvratā said: You have recounted a coherent account of a former birth. Therefore, lord, answer my further question decisively.
+
+*Textual reading (transcript → adopted):* `तस्मात्प्रप्रूहि` → `प्रब्रूहि`; `पृच्छंत्या` → `पृच्छन्त्याः`.
+
+**30.50 — Devanagari mūla**
+
+इत्थं सुघोर-कर्माहं पापाचार-रता तथा ॥  
+कथं वा ब्राह्मणस्याहम् उत्पन्ना ब्रह्म-वादिनः ॥ ५० ॥
+
+**Translation 30.50.** If I committed such dreadful acts and was devoted to sin, how was I born the daughter of a Brahmin who taught Brahman?
+
+**30.51 — Devanagari mūla**
+
+दश-सूना-समश् चक्री दश-चक्री-समो ध्वजी ॥  
+दश-ध्वजी-समा वेश्या दश-वेश्या-समो नृपः ॥ ५१ ॥
+
+**Translation 30.51.** They say one oil presser equals ten slaughterhouses, one banner-bearer ten oil pressers, one courtesan ten banner-bearers, and one king ten courtesans [a proverbial hierarchy of culpability in the source].
+
+*Textual reading (transcript → adopted):* `दशसूनासम- श्वकी` → `दश-सूना-समश् चक्री`; `दशचक्रिसमो` → `दश-चक्री-समो`; `दशध्वजिसमा` → `दश-ध्वजी-समा`.
+
+**30.52 — Devanagari mūla**
+
+एवं वदन्ति धर्म-ज्ञा ब्राह्मणाः शंसित-व्रताः ॥  
+तस्माद् द्विजोत्तमाद् अस्मात् कथं जन्माभवन् मम ॥ ५२ ॥
+
+**Translation 30.52.** Thus teach learned Brahmins established in dharma. How then did I receive birth from this excellent twice-born man?
+
+*Textual reading (transcript → adopted):* `दिजोत्तमाद-` → `द्विजोत्तमाद्`.
+
+**30.53 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+पापाचार-रता नित्यं ब्राह्मणानां कुले शुभे ॥  
+उत्पन्ना तस्य वक्ष्यामि हेतुम् अद्य शुचिस्मिते ॥ ५३ ॥
+
+**Translation 30.53.** The Brahmin said: Though you were always engaged in sinful conduct, I shall tell you today why you were born into the family of a worthy Brahmin, smiling one.
+
+**30.54 — Devanagari mūla**
+
+शृणु तस्य महा-प्राज्ञे निमित्तं वदतो मम ॥  
+येन त्वं ब्राह्मण-कुले समुत्पन्ना महात्मनि ॥ ५४ ॥
+
+**Translation 30.54.** Listen, wise girl, while I explain the cause of your birth in that noble Brahmin family.
+
+*Textual reading (transcript → adopted):* `ब्राह्मण कुले:` → `ब्राह्मण-कुले`.
+
+**30.55 — Devanagari mūla**
+
+ब्राह्मणो ज्ञान-संपन्नः सत्य-वाग् अनसूयकः ॥  
+समः सर्वेषु भूतेषु ज्ञान-निर्धूत-पातकः ॥ ५५ ॥
+
+**Translation 30.55.** There was a learned Brahmin, truthful and free from envy, equal-minded toward all creatures, whose sins had been shaken off by knowledge.
+
+**30.56 — Devanagari mūla**
+
+ब्राह्मणे ज्ञान-संपन्ने मूर्खे च गवि हस्तिनि ॥  
+स्थावरेषु च सर्वेषु सम-दृष्टिर् जितेंद्रियः ॥ ५६ ॥
+
+**Translation 30.56.** With subdued senses he viewed alike a learned Brahmin, an ignorant one, a cow, an elephant, and all immobile beings.
+
+**30.57 — Devanagari mūla**
+
+ईश्वरः सर्व-भूतेषु वसत्य् एको निरंजनः ॥  
+तेन व्याप्तम् इदं सर्वं तन्मयत्वेन चिन्तयन् ॥ ५७ ॥
+
+**Translation 30.57.** He contemplated that the stainless Lord dwells as one Self in all beings and that this entire universe is pervaded by him.
+
+*Textual reading (transcript → adopted):* `चितयन्` → `चिन्तयन्`.
+
+**30.58 — Devanagari mūla**
+
+ब्रह्मण्य् अवस्थितो विद्वान् ब्रह्मात्मकम् इदं जगत् ॥  
+येनेदं ब्रह्म विज्ञातं स च ब्रह्मणि संस्थितः ॥ ५८ ॥
+
+**Translation 30.58.** Established in Brahman, he knew the world to be of the nature of Brahman; one who knows it thus abides in Brahman.
+
+**30.59 — Devanagari mūla**
+
+प्रियाप्रियेषु नोद्विग्नः स्थिर-धीर् न च मूढ-धीः ॥  
+बाह्येन्द्रियार्थे निःसंगस् तथात्म-ध्यान-तत्परः ॥  
+संसंस्पर्शजानां भोगानां दुःखोत्पत्तिं च संस्मरन् ॥ ५९ ॥
+
+**Translation 30.59.** Neither elated by pleasant things nor disturbed by unpleasant ones, steadfast and undeluded, detached from external sense objects and intent upon meditation on the Self, he remembered that pleasures born from contact give rise to suffering.
+
+*Textual reading (transcript → adopted):* `बाह्येद्रियार्थे` → `बाह्येन्द्रियार्थे`.
+
+**30.60 — Devanagari mūla**
+
+अनित्यतां तथैवैषां निश्चलो विगत-स्पृहः ॥  
+नियम्य कामं क्रोधं च तथात्म-सुखम् एव च ॥  
+निर्द्वन्द्वः सर्व-भूतेषु सुखे च परिनिष्ठितः ॥ ६० ॥
+
+**Translation 30.60.** Understanding their impermanence, he remained unmoved and without longing, controlling desire and anger, finding happiness in the Self, beyond opposites and established in peace among all beings.
+
+*Textual reading (transcript → adopted):* `निश्वलो` → `निश्चलो`; `निर्द्वद्रः` → `निर्द्वन्द्वः`.
+
+**30.61 — Devanagari mūla**
+
+भय-दर्प-विनिर्मुक्तः सर्व-संग-विवर्जितः ॥  
+समीकृत्य तथा प्राणम् अपानं च यथा-विधि ॥ ६१ ॥
+
+**Translation 30.61.** Free from fear and pride and every attachment, he regulated the upward and downward vital breaths according to the prescribed method.
+
+**30.62 — Devanagari mūla**
+
+चक्षुषी च यथा-भागम् अवस्थाप्य सुनिश्चले ॥  
+ध्यायन् निष्कल्मषं ब्रह्म सर्व-लोक-महेश्वरम् ॥ ६२ ॥
+
+**Translation 30.62.** Keeping his eyes steady in the proper position, he meditated upon stainless Brahman, the great Lord of all worlds.
+
+**30.63 — Devanagari mūla**
+
+उन्मत्त-वेषेणोन्मत्तो विचचार महीम् इमाम् ॥  
+प्राप्तवान् नगरीं रम्यां त्वया जन्मान्तराश्रिताम् ॥ ६३ ॥
+
+**Translation 30.63.** Disguised as a madman he wandered across the earth and came to the lovely city where you lived in your previous birth.
+
+**30.64 — Devanagari mūla**
+
+स कदाचिन् महाभागस् त्वद्गृहं प्राप्य सुव्रते ॥  
+प्राकार-वेदिकां प्राप्य ह्युवास निरवद्य-धीः ॥ ६४ ॥
+
+**Translation 30.64.** One day, blessed Suvratā, he came to your house and rested beside its raised outer platform, his mind free from fault.
+
+*Textual reading (transcript → adopted):* `त्वद्गुहं` → `त्वद्गृहं`.
+
+**30.65 — Devanagari mūla**
+
+चीर-वासा महाभागः कृशाङ्गो मलिनस् तथा ॥  
+निर्द्वन्द्वो भस्मना छन्नो हुताशन इवापरः ॥ ६५ ॥
+
+**Translation 30.65.** Clothed in rags, thin and dusty, untouched by opposites and covered in ashes, the great soul resembled another blazing fire.
+
+*Textual reading (transcript → adopted):* `निर्द्वद्वो` → `निर्द्वन्द्वो`.
+
+**30.66 — Devanagari mūla**
+
+ततो निशीथे संप्राप्ते पुरी-पालन-तत्पराः ॥  
+नराः कवच-सन्नद्धाः खड्ग-शूल-गदा-धराः ॥ ६६ ॥
+
+**Translation 30.66.** At midnight the guards of the city, dressed in armor and bearing swords, spears, and clubs, were on patrol.
+
+**30.67 — Devanagari mūla**
+
+सन्नद्धा बहवः शूरा भेरी-रव-भयंकराः ॥  
+संप्राप्तास् त्वद्गृहाभ्यासं विचरंतो यदृच्छया ॥ ६७ ॥
+
+**Translation 30.67.** Many armed warriors, terrifying with the sound of drums, happened to pass close to your house.
+
+*Textual reading (transcript → adopted):* `त्वद्गुहाभ्यासं` → `त्वद्गृहाभ्यासं`.
+
+**30.68 — Devanagari mūla**
+
+ते पाप-कर्म-निरता ब्राह्मणं वीत-कल्मषम् ॥  
+चौर एवायम् इत्य् उक्त्वा शयानं पर्यबोधयन् ॥ ६८ ॥
+
+**Translation 30.68.** These men, accustomed to evil actions, awakened the sinless Brahmin as he slept, exclaiming, “He must be a thief!”
+
+*Textual reading (transcript → adopted):* `पर्य्यबोध- यन्` → `पर्यबोधयन्`.
+
+**30.69 — Devanagari mūla**
+
+ऊचुश् च तम् अहो त्व् एकः कस् त्वम् अत्य्-अद्भुताकृतिः ॥  
+कुतो वा कस्य चेत्य् एवम् कौतूहल-समन्विताः ॥ ६९ ॥
+
+**Translation 30.69.** Curiously they questioned him: “Who are you, strange-looking man, and where have you come from? To whom do you belong?”
+
+**30.70 — Devanagari mūla**
+
+ततस् तेन च यत्प्रोक्तं ब्राह्मणेन महात्मना ॥  
+चक्रिरे नैव विश्वासं मिथ्या-ज्ञान-वशं गताः ॥ ७० ॥
+
+**Translation 30.70.** Deluded by false understanding, they put no faith in what the great-souled Brahmin told them.
+
+**30.71 — Devanagari mūla**
+
+बबंधुश् च महा-प्राज्ञं रज्ज्वा पाप-विनिश्चयाः ॥  
+नैव कष्टं न चावादीद् ब्राह्मणः पूर्व-कर्मवित् ॥  
+तेन ब्रह्म-विदा प्रोक्तं सत्य-धर्मात्मकं वचः ॥ ७१ ॥
+
+**Translation 30.71.** Resolved upon wrongdoing, they bound the wise man with ropes. Knowing the effects of past action, he did not complain or suffer inwardly, but uttered words of truth and dharma.
+
+*Textual reading (transcript → adopted):* `पापविनिश्वयाः` → `पाप-विनिश्चयाः`.
+
+**30.72 — Devanagari mūla**
+
+श्रुत्वा त्वं तस्य माहात्म्यम् अवगम्य विधेर् वशात् ॥  
+भृत्यवर्गं पुरस्कृत्य गृहान् निःसृत्य सत्वरम् ॥ ७२ ॥
+
+**Translation 30.72.** When you heard of his greatness and understood what had happened, you hurried from your house with your attendants.
+
+*Textual reading (transcript → adopted):* `भृत्यवर्ग` → `भृत्यवर्गं`.
+
+**30.73 — Devanagari mūla**
+
+तिष्ठ तिष्ठेति सा नुक्त्वा दीपम् आदाय वेश्मतः ॥  
+तम् आलोक्य महात्मानम् एवम् उक्तवती तदा ॥ ७३ ॥
+
+**Translation 30.73.** Taking a lamp, you cried “Stop! Stop!” and, upon seeing the great soul, addressed them.
+
+**30.74 — Devanagari mūla**
+
+मुच्यताम् एव धर्मात्मा नरो ऽयं न च पाप-धीः ॥  
+अनेन यत्कृतं चौर्यं तन् मयैव कृतं भवेत् ॥ ७४ ॥
+
+**Translation 30.74.** “Release this righteous man, for he is no criminal. If he has committed any theft, regard it as my own act.”
+
+*Textual reading (transcript → adopted):* `चौय्यै` → `चौर्यं`.
+
+**30.75 — Devanagari mūla**
+
+गच्छतेति च तान् उक्त्वा त्वया पाशेन मोचितः ॥  
+प्रविश्याभ्यंतरे सद्यस् तेन ब्रह्म-विदा सह ॥ ७५ ॥
+
+**Translation 30.75.** You sent the guards away, freed him from his bonds, and brought that knower of Brahman inside your dwelling.
+
+**30.76 — Devanagari mūla**
+
+शयनं निर्मलं योग्यं समर्प्य च हितात्मनः ॥  
+धूप-दीपादिभिश् चैव समाराध्य तपो-निधिम् ॥ ७६ ॥
+
+**Translation 30.76.** You offered the benevolent man a suitable, clean bed and honored that treasure of austerity with incense, lamps, and the rest.
+
+**30.77 — Devanagari mūla**
+
+नमस्कृत्य यथा-न्यायं विषयेष्व् अति-निस्पृहम् ॥  
+अभिधाय पुनश् चैव त्वया धर्मार्थकं वचः ॥ ७७ ॥
+
+**Translation 30.77.** You properly bowed to him, who was utterly detached from sense objects, and spoke words concerning dharma and benefit.
+
+*Textual reading (transcript → adopted):* `पुनःश्चैव` → `पुनश् चैव`.
+
+**30.78 — Devanagari mūla**
+
+प्रार्थितं मनसा सम्यक् प्रस्ताव-सदृशं शुभे ॥  
+आकांक्षा यदि ते ब्रह्मन् भोजनाच्छादनादिषु ॥ ७८ ॥
+
+**Translation 30.78.** Then, respectfully judging what would be appropriate, you asked: “Brahmin, do you desire food, clothing, or anything else?”
+
+**30.79 — Devanagari mūla**
+
+अनुगृह्णीष्व निःशंकं कृशो ऽसि मलिनाम्बरः ॥  
+स्थीयताम् अत्र धर्मज्ञ दिनानि कतिचित् प्रभो ॥  
+शरीरं प्रकृतौ स्थाप्य पुनर्गच्छ यथा-सुखम् ॥ ७९ ॥
+
+**Translation 30.79.** “Please accept my help without hesitation. You are thin and your garments are soiled. Stay here some days, lord, and recover your strength; afterward depart when you wish.”
+
+*Textual reading (transcript → adopted):* `धर्मज्ञे` → `धर्मज्ञ`.
+
+**30.80 — Devanagari mūla**
+
+इत्य् एवम् उक्तो धर्मात्मा त्वया विमल-मानसः ॥  
+उवाच वचनं प्राप्तं विप्रः सर्वार्थ-निस्पृहः ॥ ८० ॥
+
+**Translation 30.80.** Addressed so by you, the righteous, pure-minded Brahmin, unattached to all worldly aims, gave this fitting reply.
+
+**30.81 — Devanagari mūla**
+
+विप्र उवाच ॥  
+न चक्षुषा नैव पिपासया वृतो यदृच्छया केवलम् आगतो ऽस्म्य् अहम् ॥  
+अतः परं नैव ममास्ति कांक्षितं निराकुलं सुंदरि मन्तुम् अर्हसि ॥ ८१ ॥
+
+**Translation 30.81.** The Brahmin said: I came here simply by chance, not because I sought anything with eyes or thirst [reading uncertain]. I desire nothing further; be at ease, beautiful one.
+
+**30.82 — Devanagari mūla**
+
+भजस्व शय्यां बत भर्तृ-संस्कृतां न मे ऽस्ति कृत्यं करुणार्द्र-मानसे ॥  
+त्वया तु मद्-रक्षण-भक्ति-युक्तया वदाद्य मे किं न कृतं शुचिस्मिते ॥ ८२ ॥
+
+**Translation 30.82.** Return to your bed, tenderhearted one, prepared for its rightful occupant [reading uncertain]; I have no further need. By protecting me with such devotion, what kindness have you not already performed, smiling girl?
+
+*Textual reading (transcript → adopted):* `भर्तृसंसृतां` → `भर्तृ-संस्कृतां`; `करुणार्द्वमानसे` → `करुणार्द्र-मानसे`.
+
+**30.83 — Devanagari mūla**
+
+त्वया समः को ऽत्र परात्म-पालने स्व्-अनुष्ठितं सुंदरि कथ्यताम् इह ॥  
+परोपकाराय भवंति साधवो गुणान्विता चंदन-पादपा इव ॥ ८३ ॥
+
+**Translation 30.83.** Who here is your equal in safeguarding others? Tell me, beautiful one, what a noble deed you have performed. Good people, rich in virtues, exist to benefit others, like fragrant sandalwood trees.
+
+*Textual reading (transcript → adopted):* `स्वनुष्ठितं` → `स्व्-अनुष्ठितं`.
+
+**30.84 — Devanagari mūla**
+
+यथा स्व-देहे परिनिष्ठितं मनस् तथा परेषाम् अपि रक्षणोन्मुखम् ॥  
+इदं समालोक्य परो ऽपि शोभने सुरक्षणीयो हितम् इच्छतात्मनः ॥ ८४ ॥
+
+**Translation 30.84.** Just as the mind is steadfast in protecting one's own body, it should be turned toward protecting others; seeing this, one who seeks one's own good should protect even a stranger.
+
+**30.85 — Devanagari mūla**
+
+स एव धन्यः करुणार्द्र-मानसः परोपकारार्थम् इहार्थ-संपदः ॥  
+बिभर्ति यः सर्व-जनाश्रयो जनं फलान्वितः सत्पथ-पादपोपमः ॥ ८५ ॥
+
+**Translation 30.85.** Blessed is the compassionate man who uses his wealth to help others and shelters everyone, like a great roadside tree bearing fruit.
+
+*Textual reading (transcript → adopted):* `करुणार्द्धमानसः` → `करुणार्द्र-मानसः`.
+
+**30.86 — Devanagari mūla**
+
+गृहं समृद्धं धन-धान्य-शोभनं पुरा-कृतैः कर्मभिर् अर्जितं यदि ॥  
+अनाहतातिथ्य-महानिधिः पुमान् कथं वृथा जीवति लोक-गर्हितः ॥ ८६ ॥
+
+**Translation 30.86.** If someone possesses a prosperous home, wealth, and grain earned through past deeds, yet lets needy guests depart neglected, how does that person live without shame?
+
+*Textual reading (transcript → adopted):* `पुराकृतेः` → `पुरा-कृतैः`.
+
+**30.87 — Devanagari mūla**
+
+कृशो ऽपि धन्यः सुजनः स बुद्धिमान् परोपकाराय भवत्य् अहो जनः ॥  
+महापथावस्थित-पादपः शुभः कृशो ऽपि कष्टाय फलान्वितो नु किम् ॥ ८७ ॥
+
+**Translation 30.87.** Even a poor, slight man may be wise and blessed if he exists to help others; is not a slender but fruit-bearing tree beside the highway beneficial even in hardship?
+
+**30.88 — Devanagari mūla**
+
+क्रमेण धर्माश्रित-चित्त-वृत्तयस् तरन्ति संसार-समुद्रम् अश्रमम् ॥  
+भवंति तेषां सुहृदः सदा नराश् चरन्ति ये धर्मम् अनेक-संपदा ॥ ८८ ॥
+
+**Translation 30.88.** Those whose minds are steadily devoted to dharma cross the ocean of worldly existence without toil. People who practice dharma with their various resources find friends everywhere.
+
+*Textual reading (transcript → adopted):* `तरति` → `तरन्ति`; `नराश्वरंति` → `नराश् चरन्ति`.
+
+**30.89 — Devanagari mūla**
+
+धनानि धर्मे ऽभिनिविष्ट-चेतसां प्रयांति वृद्धिं शुभ-वृत्तिनो नराः ॥  
+भोगेन नश्यन्ति न संपदो नृणां शुभं यदा नश्यति नश्यति ध्रुवम् ॥ ८९ ॥
+
+**Translation 30.89.** The wealth of those dedicated to dharma and upright conduct increases. Human prosperity does not perish merely by being enjoyed; it certainly perishes when good merit is exhausted.
+
+*Textual reading (transcript → adopted):* `नइयंति` → `नश्यन्ति`; `धुवम्` → `ध्रुवम्`.
+
+**30.90 — Devanagari mūla**
+
+प्रवृद्ध-तृष्णा-परिहीण-मानसा धनानि नेच्छन्त्य् उपभोगम् आत्मना ॥  
+हरंति तेषाम् अपरे विचक्षणा स्थलेन मत्स्यानिव तीरम् आश्रितान् ॥ ९० ॥
+
+**Translation 30.90.** Those whose minds are ruined by swelling desire accumulate riches without enjoying them; clever strangers eventually carry their wealth off as men take fish from the bank [reading uncertain].
+
+**30.91 — Devanagari mūla**
+
+स्वधर्म-कर्मेतर-संश्रया नरा व्रजंति सर्वे यम-सादनं प्रति ॥  
+तथापि धर्मे विमुखाश् चरन्त्य् अहो विचेतनानां किम् इहास्ति दुष्करम् ॥ ९१ ॥
+
+**Translation 30.91.** Men who resort to actions other than their own duties all go to Yama's abode; yet they turn away from dharma. What is impossible for people devoid of discernment?
+
+*Textual reading (transcript → adopted):* `चरत्यहो` → `चरन्त्य् अहो`.
+
+**30.92 — Devanagari mūla**
+
+धनं शरीरं स्वजनं स्वजीवितं प्रियाणि मित्राणि शरीर-संपदः ॥  
+चिरायुषः पश्यति मूढ-चेतनो न तत्समः कश्चिद् इहास्ति दुर्मतिः ॥ ९२ ॥
+
+**Translation 30.92.** The deluded man regards money, body, family, life, beloved ones, friends, and bodily strength as if they would endure for a long time; none is more foolish.
+
+**30.93 — Devanagari mūla**
+
+53 अनित्यम् एतत् सकलं चराचरं विनष्टम् उत्पन्नम् इतीह पश्यताम् ॥  
+वदामि किं ते बहुना धनानि ये त्यजन्ति धर्माय त एव पंडिताः ॥ ९३ ॥
+
+**Translation 30.93.** This entire moving and unmoving world is impermanent, continually arising and perishing. What need have I to say more? Those who give their wealth for dharma are truly wise.
+
+*Textual reading (transcript → adopted):* `त्यजति` → `त्यजन्ति`.
+
+**30.94 — Devanagari mūla**
+
+ददाति धर्मः समुपार्जितः फलं फलार्थिभिः सुन्दर कथ्यते मया ॥  
+विरुद्धम् अप्यात्म-हितं स्मरन्ति हि गतस्पृहाः संयमिनो ऽपि मानवाः ॥ ९४ ॥
+
+**Translation 30.94.** Accumulated dharma bears fruit, fair one, as I tell those seeking its reward. Even controlled persons free from desires remember what benefits them amid adverse circumstances [reading uncertain].
+
+**30.95 — Devanagari mūla**
+
+भवंति पक्षेषु हि पक्षपातिन इदं प्रकृत्यैव कलेवरं शुभे ॥  
+मलीमसं दुःख-शतावहं तथा शरीर-संस्कार-परा वरानने ॥ ९५ ॥
+
+**Translation 30.95.** People are partial to their own side; this body, fair-faced one, is naturally impure and brings hundreds of sufferings, though people busy themselves adorning it.
+
+**30.96 — Devanagari mūla**
+
+वृथा नरः क्लिश्यति मूढ-चेतनः शरीरिणां पुण्य-निविष्ट-चेतसाम् ॥  
+महात्मनाम् अप्य् अवदात-कर्मणां भवंति दुःखानि तथापि दुर्मतिः ॥ ९६ ॥
+
+**Translation 30.96.** The foolish man suffers vainly in devotion to the body; even great-souled persons devoted to merit and pure actions encounter suffering [syntax uncertain].
+
+**30.97 — Devanagari mūla**
+
+55 शरीर-बंधं न विहातुम् इच्छति यद् अस्य बीजं यद् इहास्य भाजनम् ॥  
+यद् अस्य पारं भव-मृत्युनाकुलं समीक्षमाणः स जहाति निस्पृहः ॥ ९७ ॥
+
+**Translation 30.97.** Yet the unwise person does not wish to cast off bodily bondage. One who sees its origin, its receptacle, and the far shore beyond birth and death abandons attachment.
+
+**30.98 — Devanagari mūla**
+
+शरीरम् अत्यंत-सुखेतरास्पदं कियत्-प्रमाणेन शरीर-धारणम् ॥  
+भवत्य् अलं तत्-परिमाण-भुग् भवेच् शरीरम् अप्य् आत्म-सुबोध-साधनम् ॥ ९८ ॥
+
+**Translation 30.98.** The body is an abode of suffering rather than endless happiness. One should maintain it with only the necessary amount of nourishment; even the body can become an instrument of true self-knowledge.
+
+*Textual reading (transcript → adopted):* `तत्परिमाण- सुग्भवेच्छरीरमप्यात्म` → `भुग् भवेच् शरीरम् अप्य् आत्म-सुबोध-साधनम्`.
+
+**30.99 — Devanagari mūla**
+
+विचित्य तत्त्वार्थ-सुबोधवच् चरेन् महात्मनस् तत्त्व-निविष्ट-चेतसः । प्रयांति नाशं विपरीत-बुद्धयः सतां समालोक्य विशुद्धि-साधनम् ॥ ९९ ॥
+
+**Translation 30.99.** One should discern the nature of reality and act with clear understanding, fixing the mind on truth as the great-souled do; distorted understanding perishes when one observes the purifying practices of the virtuous [reading uncertain].
+
+**30.100 — Devanagari mūla**
+
+किमस्ति नास्तीति विचिन्तयिष्यतो विपर्यय-ज्ञान-मरीचि-मालिनः ॥  
+कथं तमस् तिष्ठति सन्निधौ रवेः सुलोचने दुर्बलतां मनोगतम् ॥ १०० ॥
+
+**Translation 30.100.** For one whose mind is enmeshed in illusory knowledge, debating “does it exist or not?”, how can darkness remain when the sun is near? Recognize the weakness arising in the mind, beautiful-eyed one.
+
+*Textual reading (transcript → adopted):* `विचितयिष्यतो` → `विचिन्तयिष्यतो`.
+
+**30.101 — Devanagari mūla**
+
+विहाय तत्त्वं मनसा विचित्यतां विपर्यय-ज्ञान-विनाशनं यदा ॥  
+करोति तत्त्वे विनिविष्ट-चेतसा तदा नरः सुन्दरि साधु-सत्पथे ॥ १०१ ॥
+
+**Translation 30.101.** When one turns the mind toward reality and destroys mistaken knowledge, one becomes established in truth and proceeds on the good path of the virtuous, beautiful one.
+
+**30.102 — Devanagari mūla**
+
+प्रवर्त्तते यो ऽयम् अलोक-निन्दितः प्रवर्तमानस्य यथोक्त-कर्मणा ॥  
+प्रवृत्त-दोषाः प्रलयं व्रजन्ति हि प्रवृत्ति-दोषेण विना कृतः पुमान् ॥ १०२ ॥
+
+**Translation 30.102.** When a man acts according to proper action without attracting public reproach, his accumulated faults come to an end, and he becomes free from faults born of misdirected activity [reading uncertain].
+
+*Textual reading (transcript → adopted):* `वनंति` → `व्रजन्ति`.
+
+**30.103 — Devanagari mūla**
+
+कथं वियोगं प्रति दुर्मना भवेद् विमुक्त-दोष-ग्रहणस्य चात्मनः ॥  
+कथं हि दुःखानि भवंति देहिनो निविष्ट-दुःखस्य महात्मनस् तथा ॥ १०३ ॥
+
+**Translation 30.103.** How can a person who has cast away faults feel anguish over separation? Why should the great soul who has understood suffering remain afflicted by it? [The verse is damaged.]
+
+**30.104 — Devanagari mūla**
+
+सुखावहा मुक्तिर् अदूरतः स्थिता भवेद् यदा निर्जित-षट्-सपत्नः ॥  
+अवेक्ष्य सम्यग् विनिविष्ट-चेतसा करोति योग-क्रम-शुद्ध-साधनम् ॥ १०४ ॥
+
+**Translation 30.104.** When one conquers the six inner enemies, happiness-giving liberation stands close at hand; carefully contemplating the goal, one practices the purified stages of yoga.
+
+*Textual reading (transcript → adopted):* `सुखावडा` → `सुखावहा`; `सम्यय` → `सम्यग्`.
+
+**30.105 — Devanagari mūla**
+
+प्रयाति सिद्धिं पुरुषो न संशयः क्वचित् प्रमाणं क्वचिद् अप्रमाणम् ॥  
+क्वचिद् विकल्पः क्वचिद् अप्रयोजनं भवत्य् अतत्त्वास्पद-चित्त-वर्त्मनः ॥ १०५ ॥
+
+**Translation 30.105.** Such a person undoubtedly attains perfection. For the mind that does not rest in truth, now one thing seems valid, now invalid, now a doubt, and now useless.
+
+*Textual reading (transcript → adopted):* `क्वचित्प्रमाणां` → `क्वचिद् अप्रमाणम्`.
+
+**30.106 — Devanagari mūla**
+
+यदा तदाकृष्य प्रवृत्ति-पंचकं स्वरूपम् आविश्य सुनिश्चला स्थितिः ॥  
+तदात्म-निष्ठां भजतीति सर्वदा विचार्य पश्चाद् हृदयेन धार्यताम् ॥ १०६ ॥
+
+**Translation 30.106.** When the five outward activities are drawn back and one abides steadily in one's own true nature, one becomes established in the Self. Reflect upon this always and hold it in the heart.
+
+*Textual reading (transcript → adopted):* `पश्चाद्धदयेन` → `हृदयेन`; `धार्य्य- ताम्` → `धार्यताम्`.
+
+**30.107 — Devanagari mūla**
+
+विविक्त-सेवी विषयेषु निःस्पृहः परेण वाभ्यास-बलेन योग-वित् ॥  
+क्रमेण चित्तं विदधाति शोभने स्वरूपसंस्थं परमार्थ-निष्ठितम् ॥ १०७ ॥
+
+**Translation 30.107.** Living in seclusion, free from attachment to sense objects and strengthened by repeated practice, the knower of yoga gradually establishes the mind in its own nature, fixed upon ultimate truth.
+
+*Textual reading (transcript → adopted):* `स्वरूपसंस्थ` → `स्वरूपसंस्थं`.
+
+**30.108 — Devanagari mūla**
+
+यदा तु चित्तं प्रतिरुद्धम् आत्मनि स्वरूप-संस्थानम् उपैति तत्त्वतः ॥  
+तद् अमृतत्वं भजते स योगविद् विनष्ट-बाह्येन्द्रिय-वृत्ति-गोचरः ॥  
+इतीदम् उक्ता परमार्थ-वेदिना विमृश्य तं चोक्तवतीति सुव्रता ॥ १०८ ॥
+
+**Translation 30.108.** When the mind is restrained within the Self and truly abides in its nature, the yogin attains immortality and external sense activities vanish. After this teaching by the knower of ultimate reality, Suvratā reflected and spoke to him [the narrative's names refer to her previous birth].
+
+*Textual reading (transcript → adopted):* `बाह्येद्वि- यवृत्ति` → `विनष्ट-बाह्येन्द्रिय-वृत्ति`; `सुत्रता` → `सुव्रता`.
+
+**30.109 — Devanagari mūla**
+
+सुव्रतोवाच ॥  
+भवान् अहो भृत्य-जने च मद्-विधे करोति कारुण्यम् अशेष-भाजनम् ॥  
+अचिंतितं भृत्य-जनस्य दुःसहं भवद्विधास् तत्त्व-निविष्ट-बुद्धयः ॥  
+वदंति नूनं पुरुषार्थ-साधनं परार्थ-सिद्धि-प्रवणेन चेतसा ॥ १०९ ॥
+
+**Translation 30.109.** Suvratā said: You show boundless compassion to servants and people like me. Those whose minds are fixed upon truth speak of the human goal with concern for others, even where the suffering of servants has never been considered [reading uncertain].
+
+**30.110 — Devanagari mūla**
+
+कथं त्वहं दुष्कृत-कर्म-कारिणी मलीमसी दुष्ट-जनस्य चाश्रया ॥  
+विनष्ट-चित्ता पर-चित्त-हारिणी तरामि संसार-समुद्रम् अश्रमम् ॥ ११० ॥
+
+**Translation 30.110.** But how shall I, stained by evil acts, an abode for wicked men, ruined in mind and a captor of others' hearts, cross the ocean of worldly existence without toil?
+
+**30.111 — Devanagari mūla**
+
+प्रसीद मे भृत्य-जनस्य सर्वदा भवद्विधाः सर्व-जने दयालवः ॥  
+इति ब्रुवाणां पुनरेव मुक्तवांस् तपोनिधिस् तां करुणार्द्र-मानसः ॥ १११ ॥
+
+**Translation 30.111.** Have mercy on your servant; those like you are compassionate to everyone. Thus she pleaded, and that treasure of austerity answered again, his heart moved by pity.
+
+*Textual reading (transcript → adopted):* `करुणा ईमानसः` → `करुणार्द्र-मानसः`.
+
+**30.112 — Devanagari mūla**
+
+यम उवाच ॥  
+शृणुष्व भक्ति-प्रवणेन चेतसा वदामि ते सुन्दरि कांक्षितं त्वया ॥  
+यदुक्तम् अग्रे पुरुषार्थ-साधनं समासतो ऽप्य् एतद् अनुग्रहोचितम् ॥ ११२ ॥
+
+**Translation 30.112.** Yama said: Listen with a mind inclined to devotion, fair one. I shall briefly tell you what you desire—the means to attain the human goal and obtain grace.
+
+**30.113 — Devanagari mūla**
+
+गुरु-प्रमाणीकृत-चित्त-वृत्तयस् तद्-आगमेषु प्रणय-प्रवृत्तयः ॥  
+अमानिनो दंभ-विवर्जिता नरास् तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११३ ॥
+
+**Translation 30.113.** Those who accept the teacher as authority, lovingly follow his teachings, remain humble, and avoid hypocrisy cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `प्रणयप्रवृ- तयः` → `प्रणय-प्रवृत्तयः`; `नरास्तरति` → `नरास् तरन्ति`.
+
+**30.114 — Devanagari mūla**
+
+अहिंसकाः क्षांति-परायणास् तथा सुखेषु दुःखेषु समान-बुद्धयः ॥  
+ऋजु-स्वभावा विषयेषु निस्पृहास् तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११४ ॥
+
+**Translation 30.114.** Those who practice nonviolence and forgiveness, are even-minded in happiness and pain, upright by nature, and without craving for sense objects cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `निस्पृहास्तरति` → `निस्पृहास् तरन्ति`; `संसारसमुद्रपश्रमम्` → `संसार-समुद्रम् अश्रमम्`.
+
+**30.115 — Devanagari mūla**
+
+स्थिर-स्वभावाः शुचयः शुभ-व्रताः गुरु-क्रिया-नित्य-विविक्त-सेविनः ॥  
+अलोक-वार्ताभिरतास् तथा नरास् तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११५ ॥
+
+**Translation 30.115.** Those steadfast and pure, observant of good vows, devoted to serving the teacher and living in seclusion, and turned away from worldly chatter cross the ocean of worldly existence without toil [the phrase may be defective].
+
+*Textual reading (transcript → adopted):* `शुभवता` → `शुभ-व्रताः`; `नरास्तरंति` → `नरास् तरन्ति`.
+
+**30.116 — Devanagari mūla**
+
+यथास्य गर्भे ऽभिनिवेश-पीडनम् विनिर्गमे बाल्यम् अथास्य यौवनम् ॥  
+पुनश् च वार्द्धक्य-विधिं वदन्ति ये तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११६ ॥
+
+**Translation 30.116.** Those who reflect upon the constraints of life in the womb, birth, infancy, youth, and then old age cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `पुनश्चः` → `वार्द्धक्य-विधिं`; `वदति` → `वदन्ति`; `तरति` → `तरन्ति`.
+
+**30.117 — Devanagari mūla**
+
+अखण्ड-मत्या विरता निराकुलास् तथा परे ब्रह्मणि निश्चलं मनः ॥  
+चिराय कुर्वन्ति च ये निरीक्षणं तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११७ ॥
+
+**Translation 30.117.** Those who remain untroubled, firm in undivided understanding, and keep their minds steadily absorbed in supreme Brahman for long periods cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `अखं-- डमध्वांतरिता` → `अखण्ड-मत्या विरता`; `चिराय:` → `चिराय`; `कुवैत` → `कुर्वन्ति`.
+
+**30.118 — Devanagari mūla**
+
+नमो ऽस्तु विश्वेश्वर विश्व-योनये नमश् च लोक-त्रय-कर्म-साक्षिणे ॥  
+इति प्रमाणाभिरतास् त्रिविक्रमे तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११८ ॥
+
+**Translation 30.118.** Those devoted to Trivikrama who pray, “Salutation to the Lord of the universe, source of all; salutation to the witness of actions in the three worlds,” cross the ocean of worldly existence without toil.
+
+**30.119 — Devanagari mūla**
+
+भजंति ये विष्णुम् अनन्य-चेतसा तथैव तत्-कर्म-परायणा जनाः ॥  
+विनष्ट-रागादि-गुणाः विमत्सरास् तरन्ति संसार-समुद्रम् अश्रमम् ॥ ११९ ॥
+
+**Translation 30.119.** Those who worship Viṣṇu with undivided minds, devote themselves to his service, and cast away attachment, envy, and similar faults cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `विमत्सरास्तरति` → `विमत्सरास् तरन्ति`.
+
+**30.120 — Devanagari mūla**
+
+निवृत्त-लोभाः परिहीण-मत्सराः निवृत्त-तृष्णाः विषयेषु निःस्पृहाः ॥  
+क्रमेण धर्मार्जित-चित्त-वृत्तयस् तरन्ति संसार-समुद्रम् अश्रमम् ॥ १२० ॥
+
+**Translation 30.120.** Those who have abandoned greed, envy, craving, and desire for sense objects, gradually establishing their minds in dharma, cross the ocean of worldly existence without toil.
+
+*Textual reading (transcript → adopted):* `परिहीण- मत्सरा` → `परिहीण-मत्सराः`; `निवृत्ततृष्णा` → `निवृत्त-तृष्णाः`.
+
+**30.121 — Devanagari mūla**
+
+ब्राह्मण उवाच ॥  
+इत्थं निवेद्य सत्यात्मा यत्किचित् तद्-अनुग्रहात् ॥  
+यथेमं दुःख-संसारं तरन्तीति विचिन्तयेत् ॥ १२१ ॥
+
+**Translation 30.121.** The Brahmin said: Having explained these matters for her benefit, that truthful soul taught her to consider how beings cross this sorrowful worldly ocean.
+
+*Textual reading (transcript → adopted):* `तरंतीति` → `तरन्तीति`; `विचितयेत्` → `विचिन्तयेत्`.
+
+**30.122 — Devanagari mūla**
+
+तत्रैव वसतिं कृत्वा तद्-अनुग्रह-काम्यया ॥  
+उषस्य्-उषसि चोत्थाय ययौ विद्वान् यथा-गतम् ॥ १२२ ॥
+
+**Translation 30.122.** He stayed there desiring to favor her, and then, rising in the early morning, the learned man departed the way he had come [sequence uncertain].
+
+*Textual reading (transcript → adopted):* `यथौ` → `ययौ`.
+
+**30.123 — Devanagari mūla**
+
+ततः प्रभृति तन्वङ्गी संसारेष्व् अति-निस्पृहा ॥  
+सर्वान् भोगान् परित्यज्य गृहं च सपरिच्छदम् ॥ १२३ ॥
+
+**Translation 30.123.** From that time, slender-limbed woman, you became profoundly detached from worldly existence, abandoning all enjoyments along with your house and belongings.
+
+**30.124 — Devanagari mūla**
+
+वर्त्तमाना यथोक्तेन वाक्येन विगत-स्पृहा ॥  
+सर्वान् कामान् परित्यज्य सम-लोष्टाश्म-काञ्चना ॥ १२४ ॥
+
+**Translation 30.124.** Following the instruction you had received, without longing, you renounced every desire and regarded earth, stone, and gold alike.
+
+**30.125 — Devanagari mūla**
+
+गृह्णन्ती च तथात्मानं पाप-निष्कृति-तत्परा ॥  
+कृच्छ्र-चान्द्रायण-परा ततः काल-वशं गता ॥ १२५ ॥
+
+**Translation 30.125.** Seeking purification from sin and mastery of yourself, you practiced the severe Kṛcchra and Cāndrāyaṇa vows until death came in its course.
+
+*Textual reading (transcript → adopted):* `गृहंती` → `गृह्णन्ती`.
+
+**30.126 — Devanagari mūla**
+
+तस्मात् तेनैव महता कर्मणा वर-वर्णिनि ॥  
+उपदेशेन चान्यस्य स्व्-अल्पेन अपि महात्मनः ॥ १२६ ॥
+
+**Translation 30.126.** Therefore, lovely one, because of that great act and the instruction received from the great soul, even though you understood little of it,
+
+**30.127 — Devanagari mūla**
+
+अनभिज्ञाय तेनोक्तं स्त्रीत्वात् सर्वार्थ-साधकम् ॥  
+तथापि तत्-प्रभावेण वचसा च महात्मनः ॥  
+ब्राह्मणानां कुले जाता सुव्रते ब्रह्म-वादिनाम् ॥ १२७ ॥
+
+**Translation 30.127.** and even though, being then a woman without training [as expressed in the source], you did not grasp his entire teaching, by the efficacy of his words you were born, Suvratā, into a family of Brahmins who teach Brahman.
+
+**30.128 — Devanagari mūla**
+
+तेषां शाप-फलं चापि प्राप्ता अवितथ-वादिनाम् ॥  
+अनुग्रहाद् द्विजेंद्राणां कस्मिंश्चित् समये तदा ॥  
+विमुक्ता कर्म-बंधेन परं ब्रह्माभिगच्छसि ॥ १२८ ॥
+
+**Translation 30.128.** You also experienced the fruits of the curses spoken by those who never lied. Through the grace of eminent Brahmins, at the destined time, you will be freed from the bonds of action and attain supreme Brahman.
+
+*Textual reading (transcript → adopted):* `प्राप्तावितथवादिनाम्` → `प्राप्ता अवितथ-वादिनाम्`.
+
+**30.129 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एतच् छ्रुत्वा महाभाग सुव्रतात्यंत-विस्मिता ॥  
+उवाच दुःख-निर्मुक्ता ब्राह्मणं ब्राह्मणात्मजा ॥ १२९ ॥
+
+**Translation 30.129.** Bhīṣma said: Hearing this, blessed Suvratā was greatly amazed. Freed from grief, the Brahmin's daughter addressed the Brahmin.
+
+*Textual reading (transcript → adopted):* `सुत्रतात्यंतविस्मिता` → `सुव्रतात्यंत-विस्मिता`.
+
+**30.130 — Devanagari mūla**
+
+सुव्रतोवाच ॥  
+भगवन् सर्व-धर्मज्ञ ममापि च हिते रतः ॥  
+कस् त्वम् अत्यंत-तेजस्वी जन्मान्तर-विशारदः ॥ १३० ॥
+
+**Translation 30.130.** Suvratā said: Lord, knower of every dharma, who seek my welfare, who are you, so radiant and conversant with former births?
+
+**30.131 — Devanagari mūla**
+
+भूतं भव्यं भविष्यच् च सूक्ष्मं स्थूलं तथापरम् ॥  
+विप्र कथं व्यवहितं सम्यक् पश्यन्ति योगिनः ॥ १३१ ॥
+
+**Translation 30.131.** How do yogins correctly see the past, present, and future, the subtle and gross, and things hidden from sight?
+
+*Textual reading (transcript → adopted):* `पश्यति` → `पश्यन्ति`.
+
+**30.132 — Devanagari mūla**
+
+इति वेद-विदो ब्रह्मन् वदन्ति विमलाशयाः ॥  
+अनुगृह्णीष्व भद्रं ते यद् वो मनसि वर्तते ॥ १३२ ॥
+
+**Translation 30.132.** So speak the Veda-knowers of pure hearts, Brahmin. Bestow your grace, and may good attend you; reveal what is in your mind [speaker assignment is uncertain].
+
+**30.133 — Devanagari mūla**
+
+सुव्रतोवाच ॥  
+भगवन् मम माता च पिता च निरवद्य-धीः ॥  
+अन्ये च बांधवाः सर्वे सुहृदः सर्व एव च ॥ १३३ ॥
+
+**Translation 30.133.** Suvratā said: Lord, my mother and father of blameless minds, my other relatives, and all my friends—
+
+**30.134 — Devanagari mūla**
+
+प्राप्तास् तव पुरं ये वा निरयादिषु सर्वशः ॥  
+स्वर्गे तिष्ठन्ति भगवन् यावद् आभूत-संप्लवम् ॥ १३४ ॥
+
+**Translation 30.134.** —may all who have come to your city, or are in the hells and elsewhere, dwell in heaven until the dissolution of creation [the form of the petition is uncertain].
+
+**30.135 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+तथेति चोक्त्वा कौंतेय यमः सर्व-हिते रतः ॥  
+अर्चितश् च यथा-न्यायं तत्रैवान्तर्धात् पुनः ॥ १३५ ॥
+
+**Translation 30.135.** Bhīṣma said: Saying “So be it,” Yama, devoted to everyone's welfare, received proper honors and vanished on that very spot, son of Kuntī.
+
+*Textual reading (transcript → adopted):* `तत्रैवांतरधात्पुनः` → `तत्रैवान्तर्धात् पुनः`.
+
+**30.136 — Devanagari mūla**
+
+सुव्रता च महा- भागा विशोका सर्वनिःस्पृहा ॥  
+तपश् चकार तन्वङ्गी तस्मिन् एव तपो-वने ॥ १३६ ॥
+
+**Translation 30.136.** The blessed and slender Suvratā, free from sorrow and every desire, practiced austerities in that same ascetic forest.
+
+**30.137 — Devanagari mūla**
+
+शुश्रूषमाणा ब्रह्मर्षीन् रममाणा सुकर्मसु ॥  
+अचिरेणैव कालेन सम्यग्-ज्ञानम् अवाप्य वै ॥ १३७ ॥
+
+**Translation 30.137.** She served the Brahmarṣis and delighted in righteous deeds; before long she attained right knowledge.
+
+*Textual reading (transcript → adopted):* `ब्रह्मर्षोत्रममाणा` → `ब्रह्मर्षीन् रममाणा`; `सम्यग्र ज्ञानमवाप्य` → `ज्ञानम् अवाप्य`.
+
+**30.138 — Devanagari mūla**
+
+उपदिष्टेन मार्गेण ब्रह्मविद्भिस् तपो-धनैः ॥  
+अनुग्रहेण विप्रस्य महता ब्रह्मवादिनः ॥ १३८ ॥
+
+**Translation 30.138.** Following the way taught by Brahman-knowing sages whose wealth was austerity, and through the grace of that eminent Brahmin teacher,
+
+**30.139 — Devanagari mūla**
+
+वासुदेवे दृढां भक्तिम् उद्वहन्ती दृढव्रता ॥  
+ततः परम् अपश्यन्ती सा सुजाता महामतिः ॥ १३९ ॥
+
+**Translation 30.139.** she maintained unwavering devotion to Vāsudeva and firm vows, her great mind seeing no higher refuge.
+
+*Textual reading (transcript → adopted):* `हृढां` → `दृढां`; `दृढवता` → `दृढव्रता`.
+
+**30.140 — Devanagari mūla**
+
+दानेन महता च अपि विमुक्ता कर्म-बन्धनैः ॥  
+प्राप्ता च तत्-पदं विष्णोर् यत् काङ्क्षन्ति मुमुक्षवः ॥ १४० ॥
+
+**Translation 30.140.** By great generosity, too, she became free from the bondage of deeds and reached the state of Viṣṇu sought by aspirants for liberation.
+
+**30.141 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र बुद्धिम् आस्थाय सात्त्विकीम् ॥  
+विष्णुं ब्रह्मण्य-देवेशं समभ्यर्च्य च भारत ॥ १४१ ॥
+
+**Translation 30.141.** Therefore, O king, cultivate a sāttvic understanding and worship Viṣṇu, lord of the gods and protector of sacred knowledge, descendant of Bharata.
+
+**30.142 — Devanagari mūla**
+
+ब्राह्मणान् सर्व-धर्म-ज्ञान् सत्य-धर्म-परायणान् ॥  
+वासुदेवे जगद्धामनि भक्त्या परमयान्वितान् ॥ १४२ ॥
+
+**Translation 30.142.** Honor Brahmins who know all dharma, adhere to truth and righteousness, and are filled with supreme devotion to Vāsudeva, the abode of the universe.
+
+*Textual reading (transcript → adopted):* `४२ (transmitted verse number)` → `१४२ (sequence-restored verse number)`.
+
+**30.143 — Devanagari mūla**
+
+क्रोध-लोभादि-रहितान् परेषां च हिते रतान् ॥  
+पूजयस्व महा-भक्त्या दान-मानार्चनादिभिः ॥ १४३ ॥
+
+**Translation 30.143.** Honor with heartfelt devotion, gifts, respect, and worship those who lack anger and greed and are devoted to the good of others.
+
+**30.144 — Devanagari mūla**
+
+यस्य विप्राः प्रसीदन्ति तस्य देवः प्रसीदति ॥  
+तस्माद् ब्राह्मण-शुश्रूषुः परं ब्रह्माधिगच्छति ॥ १४४ ॥
+
+**Translation 30.144.** The Lord is pleased with one with whom Brahmins are pleased; therefore the one who serves Brahmins attains supreme Brahman.
+
+*Textual reading (transcript → adopted):* `प्रसीदति` → `प्रसीदन्ति`; `तस्माद्वाह्मणशुश्रूषुः` → `ब्राह्मण-शुश्रूषुः`.
+
+**30.145 — Devanagari mūla**
+
+वेश्या पाप-समाचारा पर-द्रव्यापहारिणी ॥  
+एवं विप्रान् समाराध्य विमुक्ता कर्म-बन्धनैः ॥ १४५ ॥
+
+**Translation 30.145.** A courtesan of sinful habits who had stolen others' wealth was thus freed from karmic bondage by honoring Brahmins.
+
+**30.146 — Devanagari mūla**
+
+पर-हित-निरतानां धर्म-कर्म-प्रियाणां भवति शुभ-गुणानां मुक्तिर् इत्थं क्रमेण ॥  
+इति विमल-मनोभिः कथ्यते ब्रह्मविद्भिर् नृप-वर पर-रक्षा-तत्परो भूः विनिद्रः ॥ १४६ ॥
+
+**Translation 30.146.** Thus those devoted to others' welfare, to righteous acts and good qualities gradually attain liberation, say the pure-minded knowers of Brahman. Best of kings, remain vigilant in protecting others.
+
+*Textual reading (transcript → adopted):* `पररक्षातत्पुरोभूर्विनिद्रः` → `पर-रक्षा-तत्परो भूः विनिद्रः`.
+
+**30.147 — Devanagari mūla**
+
+त्रिभुवन-गुरुम् ईशं केशवं केशि-शत्रुं सरसिज-विमलाक्षं योगिभिर् योग-गम्यम् ॥  
+जनि-मरण-ज-दुःखस्यापहन्तारम् ईड्यं क्षितिप-गुण-गणाढ्यं निर्गुणं संश्रयाद्यम् ॥ १४७ ॥
+
+**Translation 30.147.** Seek refuge in Keśava, the enemy of Keśin, teacher of the three worlds, God of gods, with eyes as pure as lotuses, accessible to yogins through yoga, worthy of praise, remover of suffering caused by birth and death, abounding in sovereign qualities, beyond material attributes, and the primal refuge [the Sanskrit seems elliptical].
+
+*Textual reading (transcript → adopted):* `योगिभियोगगम्यम्` → `योगिभिर् योग-गम्यम्`.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्रीमद्-इतिहास-समुच्चये सुव्रता-संवादोपाख्यानं नाम त्रिंशो ऽध्यायः ॥ ३० ॥
+
+**Translation of colophon.** Thus ends Chapter 30, concerning The dialogue of Suvratā, in the revered Itihāsa-samuccaya.
+
+---
+
+**Chapter 31 — The story of Puṇḍarīka**
+**पुण्डरीकोपाख्यानम्**
+
+**31.1 — Devanagari mūla**
+
+वैशम्पायन उवाच ॥  
+देवव्रतं महा-प्राज्ञं ध्यान-योग-परायणम् ॥  
+आश्रयं सर्व-भूतानां जितेन्द्रियम् अकल्मषम् ॥ १ ॥
+
+**Translation 31.1.** Vaiśampāyana said: Devavrata Bhīṣma was supremely wise, devoted to meditation and yoga, a refuge for all beings, self-controlled and sinless.
+
+*Textual reading (transcript → adopted):* `देवत्रतं` → `देवव्रतं`.
+
+**31.2 — Devanagari mūla**
+
+अनाधृष्यं महा-वीर्यं देवैर् अपि स-वासवैः ॥  
+सत्य-सन्धं जित-क्रोधं समत्वे परिनिष्ठितम् ॥ २ ॥
+
+**Translation 31.2.** Unconquerable and immensely powerful even against Indra and the gods, he was true to his word, had conquered anger, and was firmly established in equanimity.
+
+*Textual reading (transcript → adopted):* `समत्वं` → `समत्वे`.
+
+**31.3 — Devanagari mūla**
+
+नारायणे जगन्नाथे शरण्ये भक्त-वत्सले ॥  
+परां निष्ठाम् अनुप्राप्तं वाङ्-मनः-काय-कर्मभिः ॥ ३ ॥
+
+**Translation 31.3.** Through mind, speech, body, and action he had attained supreme steadfastness in Nārāyaṇa, lord of the universe, refuge and lover of his devotees.
+
+*Textual reading (transcript → adopted):* `निष्टामनुप्राप्तं` → `निष्ठाम् अनुप्राप्तं`.
+
+**31.4 — Devanagari mūla**
+
+गुणानाम् आस्पदं शान्तं भीष्मं कुरु-पितामहम् ॥  
+प्रणम्य शिरसा भूमौ पप्रच्छेदं युधिष्ठिरः ॥ ४ ॥
+
+**Translation 31.4.** Yudhiṣṭhira bowed his head to the ground before peaceful Bhīṣma, the Kuru grandsire and abode of all virtues, and asked him a question.
+
+**31.5 — Devanagari mūla**
+
+युधिष्ठिर उवाच ॥  
+केचिद् आहुः परं धर्मं केचिद् आहुः परं धनम् ॥  
+केचिद् आहुः परं कामं केचिन् मोक्षं प्रचक्षते ॥ ५ ॥
+
+**Translation 31.5.** Yudhiṣṭhira said: Some call dharma supreme; others say wealth is highest, others desire, and still others proclaim liberation.
+
+*Textual reading (transcript → adopted):* `धर्म` → `धर्मं`.
+
+**31.6 — Devanagari mūla**
+
+सत्यं केचित् प्रशंसन्ति तपः शौचं तथा परे ॥  
+शान्तिं केचित् प्रशंसन्ति योगम् एव तथा परे ॥ ६ ॥
+
+**Translation 31.6.** Some praise truth, others austerity and purity; some praise tranquility, while others commend yoga alone.
+
+*Textual reading (transcript → adopted):* `शांति` → `शान्तिं`.
+
+**31.7 — Devanagari mūla**
+
+केचिद् दानं प्रशंसन्ति केचिद् आहुः परं श्रुतम् ॥  
+सम्यग्-ज्ञानं परं केचित् केचिद् वैराग्यम् उत्तमम् ॥ ७ ॥
+
+**Translation 31.7.** Some praise giving, some proclaim learning supreme, some right knowledge, and some the highest dispassion.
+
+*Textual reading (transcript → adopted):* `केचिदानं` → `केचिद् दानं`.
+
+**31.8 — Devanagari mūla**
+
+अग्निष्टोमादिकं कर्म तथा केचित् परं विदुः ॥  
+आत्म-ज्ञानं प्रशंसन्ति सांख्य-तत्त्वार्थ-वेदिनः ॥ ८ ॥
+
+**Translation 31.8.** Some regard rituals such as Agniṣṭoma as supreme, while knowers of the principles of Sāṃkhya praise knowledge of the Self.
+
+**31.9 — Devanagari mūla**
+
+धर्मार्थ-काम-मोक्षाणां चतुर्णाम् एव केवलम् ॥  
+बहुधोपाय-भेदेन बहुधा यः प्रचक्ष्यते ॥ ९ ॥
+
+**Translation 31.9.** The four goals—dharma, wealth, desire, and liberation—are described in many different ways through many different means.
+
+**31.10 — Devanagari mūla**
+
+इत्थं व्यवस्थिते लोके कृत्याकृत्य-विधौ नराः ॥  
+व्यामोहम् एव गच्छन्ति विमुखाः पाप-कर्मभिः ॥ १० ॥
+
+**Translation 31.10.** Since the world is divided about what must and must not be done, people fall into confusion and are turned away by sinful actions.
+
+*Textual reading (transcript → adopted):* `गच्छति` → `गच्छन्ति`.
+
+**31.11 — Devanagari mūla**
+
+यदि तेषां परं कृत्यम् अनुष्ठेयं महात्मभिः ॥  
+वक्तुम् अर्हसि धर्मज्ञ मम सर्वार्थ-साधकम् ॥ ११ ॥
+
+**Translation 31.11.** Tell me, knower of dharma, which supreme practice great souls should follow and which brings about every good.
+
+**31.12 — Devanagari mūla**
+
+यद्य् अहं भवतः सम्यग् अनुग्राह्यः पितामह ॥  
+अनुगृह्णीष्व धर्मज्ञ सर्व-शास्त्र-विशारद ॥ १२ ॥
+
+**Translation 31.12.** If I am truly worthy of your favor, grandfather, grant it to me, knower of dharma and expert in every scripture.
+
+**31.13 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+श्रूयताम् इदम् अत्यन्तं गूढं संसार-मोचकम् ॥  
+श्रोतव्यं च त्वया सम्यग् ज्ञातव्यं च विशाम्पते ॥ १३ ॥
+
+**Translation 31.13.** Bhīṣma said: Hear this exceedingly secret teaching that frees one from saṃsāra; understand it properly, lord of men.
+
+**31.14 — Devanagari mūla**
+
+अत्रैवोदाहरन्तीमम् इतिहासम् पुरातनम् ॥  
+पुण्डरीकस्य संवादं महर्षेर् नारदस्य च ॥ १४ ॥
+
+**Translation 31.14.** On this very subject people recount an ancient narrative, the dialogue between Puṇḍarīka and the great sage Nārada.
+
+**31.15 — Devanagari mūla**
+
+ब्राह्मणः श्रुत-सम्पन्नः पुण्डरीको महीपते । आश्रमे प्रथमे तिष्ठन् गुरूणां वश-गः सदा ॥ १५ ॥
+
+**Translation 31.15.** There was a Brahmin named Puṇḍarīka, versed in sacred learning, who lived in the first stage of life and always obeyed his teachers.
+
+**31.16 — Devanagari mūla**
+
+जितेन्द्रियो जित-क्रोधः संध्योपासन-तत्परः ॥  
+वेद-वेदाङ्ग-निपुणः शास्त्रेषु च विचक्षणः ॥ १६ ॥
+
+**Translation 31.16.** He had conquered the senses and anger, was devoted to the daily twilight worship, and was skilled in the Vedas, Vedāṅgas, and scriptures.
+
+*Textual reading (transcript → adopted):* `जितें- द्वियो` → `जितेन्द्रियो`.
+
+**31.17 — Devanagari mūla**
+
+समिद्भिः साधु-यत्नेन सायं-प्रातर् हुताशनः ॥  
+ध्यात्वा यज्ञ-पतिं विष्णुं सम्यग् आराधयन् विभुम् ॥ १७ ॥
+
+**Translation 31.17.** Carefully tending the sacrificial fire morning and evening with fuel sticks, he meditated upon Viṣṇu, lord of sacrifice, and properly worshiped the all-pervading one.
+
+**31.18 — Devanagari mūla**
+
+तपः-स्वाध्याय-निरतः साक्षाद् ब्रह्म-सुतो यथा ॥  
+उदकेन्धन-पुष्पाद्यैर् असकृत् तर्पयन् गुरुम् ॥ १८ ॥
+
+**Translation 31.18.** Devoted to austerity and recitation as though a son of Brahmā himself, he repeatedly served his teacher with water, firewood, flowers, and other needs.
+
+*Textual reading (transcript → adopted):* `उदकेंधनपुष्पाद्यैर` → `उदकेन्धन-पुष्पाद्यैर्`.
+
+**31.19 — Devanagari mūla**
+
+माता-पितृभ्यां शुश्रूषुर् भिक्षाहारी जन-प्रियः ॥  
+ब्रह्म-विद्याम् अधीयानः प्राणा- यामापरायणः ॥ १९ ॥
+
+**Translation 31.19.** He attended his mother and father, lived upon begged food, was loved by the people, studied Brahman-knowledge, and practiced breath control.
+
+**31.20 — Devanagari mūla**
+
+तस्य सर्वात्म-भूतस्य संसारे ऽत्यन्त-निःस्पृहा ॥  
+बुद्धिर् आसीन् महाराज संसारार्णव-तारिणी ॥ २० ॥
+
+**Translation 31.20.** This great-souled man developed an understanding utterly detached from worldly existence, a wisdom that could carry him across its ocean.
+
+*Textual reading (transcript → adopted):* `निस्पृहा` → `निःस्पृहा`.
+
+**31.21 — Devanagari mūla**
+
+पितरं मातरं चैव भ्रातॄन् अथ पितामहान् ॥  
+मित्राणि मातुलांश् चैव सखीन् सम्बन्धि-बान्धवान् ॥ २१ ॥
+
+**Translation 31.21.** He left behind his father, mother, brothers, grandfathers, friends, maternal uncles, companions, relations, and kinsmen.
+
+*Textual reading (transcript → adopted):* `आतृ- नथ` → `भ्रातॄन् अथ`.
+
+**31.22 — Devanagari mūla**
+
+धन-धान्य-समृद्धिं च गृहं वंश-क्रमागतम् । क्षेत्राणि सुमहार्हाणि सर्व-सस्योद्भवानि च ॥ २२ ॥
+
+**Translation 31.22.** He also relinquished wealth, grain, ancestral home, and valuable fields producing every sort of crop.
+
+*Textual reading (transcript → adopted):* `सुमहाहाणि` → `सुमहार्हाणि`.
+
+**31.23 — Devanagari mūla**
+
+परित्यज्य महोदारस् तृणानीव यथा-सुखम् ॥  
+विचचार महीम् एतां शाक-मूल-फलाशनः ॥ २३ ॥
+
+**Translation 31.23.** Generous of spirit, he abandoned them as casually as blades of grass and wandered the earth, feeding on vegetables, roots, and fruits.
+
+**31.24 — Devanagari mūla**
+
+अनित्यं यौवनं रूपम् आयुष्यं द्रव्य-सञ्चयः ॥  
+इति चिन्तयमानेन त्रैलोक्यं लोष्टवत् स्मृतम् ॥ २४ ॥
+
+**Translation 31.24.** Contemplating the impermanence of youth, beauty, life, and accumulated wealth, he regarded the three worlds as a lump of earth.
+
+**31.25 — Devanagari mūla**
+
+पुराणोचित-मार्गेण सर्व-तीर्थानि पाण्डव । गमिष्यामि यथा-कालम् इति निश्चित-मानसः ॥ २५ ॥
+
+**Translation 31.25.** He resolved in his mind to visit, in due course, all the sacred places by the anciently prescribed path, son of Pāṇḍu.
+
+**31.26 — Devanagari mūla**
+
+गङ्गां च यमुनां चैव गोमतीम् अथ गण्डकीम् ॥  
+शतद्रुं च पयोष्णीं च शरयूं च सरस्वतीम् ॥ २६ ॥
+
+**Translation 31.26.** He would visit the Gaṅgā, Yamunā, Gomatī, Gaṇḍakī, Śatadru, Payoṣṇī, Sarayū, and Sarasvatī.
+
+*Textual reading (transcript → adopted):* `शतढुं` → `शतद्रुं`.
+
+**31.27 — Devanagari mūla**
+
+प्रयागं नर्मदां चैव शोणं चैव महा-नदम् ॥  
+प्रभासं विन्ध्य-तीर्थानि हिमवत्-प्रभवानि च ॥ २७ ॥
+
+**Translation 31.27.** He also planned to visit Prayāga, Narmadā, the great river Śoṇa, Prabhāsa, the sacred places of Vindhya, and those arising from the Himalaya.
+
+*Textual reading (transcript → adopted):* `विघ्यतीर्थानि` → `विन्ध्य-तीर्थानि`.
+
+**31.28 — Devanagari mūla**
+
+आश्रमेषु च यानि स्युर् नैमिषं पुष्कराणि च ॥  
+कुरुक्षेत्रे च यानि स्युस् तथा गोवर्धनादिषु ॥ २८ ॥
+
+**Translation 31.28.** He would visit sacred sites in hermitages, Naimiṣa and Puṣkara, Kurukṣetra, and the places around Govardhana and elsewhere.
+
+**31.29 — Devanagari mūla**
+
+अन्यानि च महा-तेजास् तीर्थानि सुमहा-व्रतः । स चचार महा-बाहुर् यथा-कामं यथा-विधि ॥ २९ ॥
+
+**Translation 31.29.** Thus the mighty, brilliant ascetic visited these and many other great holy places as he wished and in the prescribed manner.
+
+**31.30 — Devanagari mūla**
+
+कदाचित् प्राप्तवान् वीरः शालग्रामं तपो-निधिः ॥  
+पुण्डरीको महा-भागः पुण्य-कर्म-वशानुगः ॥ ३० ॥
+
+**Translation 31.30.** One day, through the force of his virtuous deeds, blessed Puṇḍarīka, that treasure of austerity, reached Śālagrāma.
+
+**31.31 — Devanagari mūla**
+
+आसेव्यमानं मुनिभिस् तत्त्व-विद्भिस् तपो-धनैः ॥  
+मुनीनाम् आस्पदं रम्यं पुराणेषु च विश्रुतम् ॥ ३१ ॥
+
+**Translation 31.31.** The lovely place was frequented by sages rich in austerity and knowledge of truth, and was renowned in the Purāṇas as a dwelling of ascetics.
+
+**31.32 — Devanagari mūla**
+
+भूषितं देव-भवनैश् चक्राङ्कित-शिलातलम् ॥  
+रम्यं विविक्तं विस्तीर्णं सदा चित्त-प्रसादकम् ॥ ३२ ॥
+
+**Translation 31.32.** It was adorned with temples and stone surfaces bearing discus marks, spacious, delightful, secluded, and always pleasing to the mind.
+
+**31.33 — Devanagari mūla**
+
+केचिच् चक्राङ्कितास् तत्र प्राणिनः पुण्य-दर्शनाः ॥  
+विचरन्ति यथा-कामं पुण्य-तीर्थ-प्रसङ्गतः ॥ ३३ ॥
+
+**Translation 31.33.** Even some creatures there bore auspicious discus marks and roamed freely because of the power of that sacred place.
+
+**31.34 — Devanagari mūla**
+
+तस्मिन् क्षेत्रे महा-पुण्ये शालग्रामे महा-मुनिः ॥  
+पुण्डरीकः प्रसन्नात्मा तीर्थानि समसेवत ॥ ३४ ॥
+
+**Translation 31.34.** There in that most holy region of Śālagrāma, serene Puṇḍarīka visited its sacred bathing places.
+
+**31.35 — Devanagari mūla**
+
+स्नात्वा देवह्रदे तीर्थे सरस्वत्यां च सुव्रतः ॥  
+जाह्नव्यां चक्र-कुण्डे च तथा वै वामनाश्रमे ॥ ३५ ॥
+
+**Translation 31.35.** The virtuous man bathed at Devahrada, Sarasvatī, Jāhnavī, Cakra-kuṇḍa, and the hermitage of Vāmana.
+
+*Textual reading (transcript → adopted):* `देवहदे` → `देवह्रदे`.
+
+**31.36 — Devanagari mūla**
+
+विष्णु-कुण्डेषु सर्वेषु चक्र-नद्याश्रमेषु च ॥  
+तथा अन्यान्य् अपि तीर्थानि तस्मिन् एव चचार सः ॥ ३६ ॥
+
+**Translation 31.36.** He also visited all the Viṣṇu pools, hermitages by the Cakra river, and the other holy sites in that region.
+
+**31.37 — Devanagari mūla**
+
+ततः क्षेत्र-प्रभावेन तीर्थानां चैव तेजसा ॥  
+मनः-प्रसाद- मगमत् तस्मिन् एव महात्मनः ॥ ३७ ॥
+
+**Translation 31.37.** By the influence of the sacred region and the power of its holy waters, the great soul attained purity and serenity of mind.
+
+**31.38 — Devanagari mūla**
+
+सो ऽपि तीर्थ-विशुद्धात्मा ध्यान-योग-परायणः ॥  
+तत्रैव सिद्धिम् आकाङ्क्षन् समाराध्य जगत्-पतिम् ॥ ३८ ॥
+
+**Translation 31.38.** Purified by his pilgrimages and devoted to meditation and yoga, he worshiped the Lord of the universe there, longing for spiritual perfection.
+
+*Textual reading (transcript → adopted):* `घ्यानयो- गपरायणः` → `ध्यान-योग-परायणः`.
+
+**31.39 — Devanagari mūla**
+
+शास्त्रोक्तेन विधानेन भक्त्या परमया युतः ॥  
+उवास चिरम् एकाकी निर्द्वन्द्वः स जितेन्द्रियः ॥ ३९ ॥
+
+**Translation 31.39.** With supreme devotion, following the scriptural injunctions, he remained for a long time alone, beyond the pairs of opposites and master of his senses.
+
+*Textual reading (transcript → adopted):* `निर्देद्रः` → `निर्द्वन्द्वः`.
+
+**31.40 — Devanagari mūla**
+
+शाक-मूल-फलाहारः सन्तुष्टः सम-दर्शनः ॥  
+यमैश् च नियमैश् चैव तथा चासन-बन्धनैः ॥ ४० ॥
+
+**Translation 31.40.** Content on vegetables, roots, and fruits, equal-minded, he observed the restraints, disciplines, and prescribed postures.
+
+**31.41 — Devanagari mūla**
+
+प्राणायामैः सुतीक्ष्णैश् च प्रत्याहारैश् च सन्ततैः ॥  
+धारणाभिस् तथा ध्यानैः समाधिभिर् अतन्द्रितः ॥ ४१ ॥
+
+**Translation 31.41.** With vigorous breathing practices, sustained withdrawal of the senses, concentration, meditation, and absorption, he remained tirelessly devoted.
+
+**31.42 — Devanagari mūla**
+
+योगाभ्यासं तदा तस्मिंश् चक्रे विगत-कल्मषः ॥  
+वैदिकैस् तान्त्रिकैश् चैव तथा पौराणिकैर् अपि ॥ ४२ ॥
+
+**Translation 31.42.** Free from sin, he then practiced yoga using Vedic, Tantric, and Purāṇic methods.
+
+**31.43 — Devanagari mūla**
+
+आराध्य ध्येय-भावाच् च ततः सिद्धिम् अवाप्य सः ॥  
+राग-द्वेष-विनिर्मुक्तः शान्तो दान्तश् च शीलवान् ॥ ४३ ॥
+
+**Translation 31.43.** By worshiping and making the object of meditation his sole concern he attained accomplishment, becoming free from attachment and hatred, calm, restrained, and virtuous.
+
+**31.44 — Devanagari mūla**
+
+आराध्य देव-देवेशं तद्-गतेनान्तरात्मना ॥  
+पुण्डरीको महा-भागः पुरुषार्थ-विशारदः ॥ ४४ ॥
+
+**Translation 31.44.** Blessed Puṇḍarīka, skilled in the aims of human life, worshiped the Lord of gods with his entire inner being directed toward him.
+
+**31.45 — Devanagari mūla**
+
+प्रसादं परम् आकाङ्क्षन् विष्णोस् तद्-गत-मानसः ॥  
+तस्य तस्मिन् निवसतः शालिग्रामे महात्मनः ॥ ४५ ॥
+
+**Translation 31.45.** His mind fixed upon Viṣṇu, he longed for the highest grace; such was the great soul's life in Śālagrāma.
+
+**31.46 — Devanagari mūla**
+
+ततः कदाचित् तं देशं नारदः परमार्थ-वित् ॥  
+जगाम सुमहा-तेजाः साक्षाद् आदित्य-सन्निभः ॥ ४६ ॥
+
+**Translation 31.46.** Then one day Nārada, knower of ultimate reality, came to that place, radiant as the sun itself.
+
+**31.47 — Devanagari mūla**
+
+तं द्रष्टु-कामो देवर्षिः पुण्डरीकं तपो-निधिम् ॥  
+विष्णु-भक्ति-परीतात्मा वैष्णवानां हिते रतः ॥ ४७ ॥
+
+**Translation 31.47.** The divine sage wished to see Puṇḍarīka, that treasure of austerity; Nārada was filled with devotion to Viṣṇu and concerned for the welfare of Vaiṣṇavas.
+
+**31.48 — Devanagari mūla**
+
+स दृष्ट्वा नारदं प्राप्तं सर्व-तेजो-ऽभिभावितम् ॥  
+महा-मतिं महा-प्राज्ञं सर्व-तेजैक-भाजनम् ॥ ४८ ॥
+
+**Translation 31.48.** Puṇḍarīka saw Nārada arrive, a great-minded, wise sage whose brilliance surpassed all other radiance.
+
+**31.49 — Devanagari mūla**
+
+प्राञ्जलिः प्रयतो भूत्वा प्रहृष्टेनान्तरात्मना ॥  
+अर्घ्यं दत्त्वा यथा-योग्यं प्रणामम् अकरोत् तदा ॥ ४९ ॥
+
+**Translation 31.49.** With folded hands, purified and delighted in heart, he offered water for respectful reception and made a proper bow.
+
+*Textual reading (transcript → adopted):* `अयै` → `अर्घ्यं`.
+
+**31.50 — Devanagari mūla**
+
+को ऽयम् अत्यद्भुताकारस् तेजस्वी हृद्य-वेष-धृक् ॥  
+आतोद्य-हस्तः सुमुखो जटा-मण्डल-भूषणः ॥ ५० ॥
+
+**Translation 31.50.** “Who is this wondrous, radiant figure, attractively dressed, with a musical instrument in hand, a handsome face, and matted locks as an ornament?”
+
+**31.51 — Devanagari mūla**
+
+विवस्वान् अथवा वह्निर् इन्द्रो वरुण एव च ॥  
+इति संचिन्तयन् विप्रः पप्रच्छ परम-द्युतिः ॥ ५१ ॥
+
+**Translation 31.51.** “Is he the sun, fire, Indra, or Varuṇa?” Thinking thus, the radiant Brahmin asked him.
+
+**31.52 — Devanagari mūla**
+
+को भवान् इह सम्प्राप्तः कुतो वा परम-द्युते ॥  
+त्वद्-दर्शनं ह्य् अपुण्यानां प्रायेण भुवि दुर्लभम् ॥ ५२ ॥
+
+**Translation 31.52.** “Who are you, so brilliant, and from where have you come? On earth it is rare for those lacking merit to behold you.”
+
+*Textual reading (transcript → adopted):* `कृतो` → `कुतो`.
+
+**31.53 — Devanagari mūla**
+
+स्वप्नो ऽयम् इति वेत्त्य् एवम् चिन्तयानस्य मे ऽनघ ॥  
+वक्तुम् अर्हस्य् अशेषेण यत् पृष्टो ऽसि मम प्रभो ॥ ५३ ॥
+
+**Translation 31.53.** “I wonder whether this is a dream, sinless one. Lord, please tell me fully what I have asked.”
+
+*Textual reading (transcript → adopted):* `चिंतायानस्य` → `चिन्तयानस्य`.
+
+**31.54 — Devanagari mūla**
+
+नारद उवाच ॥  
+नारदो ऽहम् अनुप्राप्तस् त्वद्-दर्शन-कुतूहलात् ॥  
+प्रभावाद् भगवद्-भक्तेस् त्वादृशः सततं द्विज ॥ ५४ ॥
+
+**Translation 31.54.** Nārada said: I am Nārada. I have come out of a desire to see you, Brahmin, for such is the power of devotion to the Lord in someone like you.
+
+**31.55 — Devanagari mūla**
+
+स्मृतः सम्भाषितो वापि पूजितो वा द्विजोत्तमः ॥  
+पुनाति भगवद्-भक्तश् चाण्डालो ऽपि यदृच्छया ॥ ५५ ॥
+
+**Translation 31.55.** A devotee of the Lord purifies others merely by being remembered, spoken to, or worshiped, best of Brahmins, even if that devotee is born a Caṇḍāla.
+
+**31.56 — Devanagari mūla**
+
+दासो ऽहं वासुदेवस्य देव-देवस्य चक्रिणः ॥  
+शङ्ख-चक्र-गदा-पाणेस् त्रैलोक्यस्यैक-चक्षुषः ॥ ५६ ॥
+
+**Translation 31.56.** I am the servant of Vāsudeva, God of gods, bearer of the discus, whose hands hold conch, discus, and mace, the sole eye of the three worlds.
+
+*Textual reading (transcript → adopted):* `वासुदेवस्यः` → `देव-देवस्य`; `शंखचक्रगदापाणस्त्रैलोक्यस्यैकचक्षुषः` → `शङ्ख-चक्र-गदा-पाणेस् त्रैलोक्यस्यैक-चक्षुषः`.
+
+**31.57 — Devanagari mūla**
+
+इत्य् उक्तो नारदेनासौ भक्ति-पर्याकुलात्मना । प्रोवाच मधुरं विप्रस् तस्य दर्शन-विस्मितः ॥ ५७ ॥
+
+**Translation 31.57.** When Nārada had spoken thus with a heart filled with devotion, the astonished Brahmin spoke sweetly, marveling at the sight of him.
+
+**31.58 — Devanagari mūla**
+
+पुण्डरीक उवाच ॥  
+धन्यो ऽहं देहिनाम् अद्य सम्पूज्यो ऽहं सुरैर् अपि ॥  
+कृतार्थाः पितरो मे ऽद्य सम्प्राप्तं जन्मनः फलम् ॥ ५८ ॥
+
+**Translation 31.58.** Puṇḍarīka said: Today I am blessed among embodied beings, worthy even of the gods' honor. My ancestors have been fulfilled, and the fruit of my birth has been attained.
+
+**31.59 — Devanagari mūla**
+
+अनुगृहीष्व देवर्षे त्वद्-भक्तस्य विशेषतः ॥  
+किं करिष्यामीत्य् अहं विद्वन् भ्राम्यमाणः स्व-कर्मभिः ॥ ५९ ॥
+
+**Translation 31.59.** Divine sage, especially favor one devoted to you. What am I to do, learned one, as I wander under the influence of my own deeds?
+
+**31.60 — Devanagari mūla**
+
+कर्तव्यम् अपरं गुह्यम् उपदेष्टुं त्वम् अर्हसि ॥  
+त्वं गतिः सर्व-लोकस्य वैष्णवस्य विशेषतः ॥ ६० ॥
+
+**Translation 31.60.** Please instruct me in any further secret practice that must be done. You are the refuge of all the world and especially of Vaiṣṇavas.
+
+**31.61 — Devanagari mūla**
+
+नारद उवाच ॥  
+अनेकानि इह शास्त्राणि कर्माणि च तथा द्विज ॥  
+धर्म-मार्गाश् च बहुधा तथैव प्राणिनां स्मृताः ॥ ६१ ॥
+
+**Translation 31.61.** Nārada said: There are many scriptures and prescribed acts in this world, Brahmin, and many paths of dharma for living beings.
+
+**31.62 — Devanagari mūla**
+
+वैलक्षण्यं च जगतस् तस्माद् एव द्विजोत्तम ॥  
+अन्यथा सर्व-भूतानां सुखं वा दुःखम् एव वा ॥ ६२ ॥
+
+**Translation 31.62.** Hence the world displays great diversity, best of Brahmins, and creatures experience happiness and misery in many different ways.
+
+**31.63 — Devanagari mūla**
+
+विज्ञातम् एकं क्षणिकं निरात्मकम् इदं जगत् ॥  
+इति किञ्चित प्रतिज्ञात-बाह्यार्थैर् निरपेक्षया ॥ ६३ ॥
+
+**Translation 31.63.** Some maintain that the world is momentary and without self, and deny the independent reality of external objects [the philosophical terminology is uncertain].
+
+*Textual reading (transcript → adopted):* `प्रतिज्ञातबाह्यार्थी` → `प्रतिज्ञात-बाह्यार्थैर्`.
+
+**31.64 — Devanagari mūla**
+
+इत्य् एवं प्राहुर् अपरे तत्रैव लयम् एव च ॥  
+आत्मनो बहवः प्रोक्ता नित्याः सर्व-गतास् तथा ॥ ६४ ॥
+
+**Translation 31.64.** Others say that all things dissolve into that alone; still others proclaim many eternal, all-pervading selves.
+
+**31.65 — Devanagari mūla**
+
+अन्यैर् मतिमतां श्रेष्ठैस् तत्त्वालोकन-तत्परैः ॥  
+यावच् छरीरम् आत्मानं प्रतिपन्नास् तथापरे ॥ ६५ ॥
+
+**Translation 31.65.** Other eminent thinkers devoted to examining reality maintain different views, and some identify the self with the body alone.
+
+**31.66 — Devanagari mūla**
+
+हस्ति-कीटादि-देहेषु महान्तम् अणुम् एव च ॥  
+यथात्र जगतो वृत्तिस् तथा लोकान्तरेष्व् अपि ॥ ६६ ॥
+
+**Translation 31.66.** Some say that the self is great or minute according to the bodies of elephants, insects, and other beings, and that things proceed in other worlds as in this one.
+
+**31.67 — Devanagari mūla**
+
+प्रवाहो नित्यमेवैष इति केषांचिद् आग्रहः ॥  
+यद् यत् प्रत्यक्ष-विषयं तद् अशून्यं न विद्यते ॥ ६७ ॥
+
+**Translation 31.67.** Some insist that this stream of existence is eternally continuous, while others say that whatever is an object of perception is not devoid of reality [reading uncertain].
+
+**31.68 — Devanagari mūla**
+
+कुतः स्वर्गादयो सन्तीत्य् अन्ये निश्चित-मानसाः ॥  
+निरीश्वरम् इदं प्राहुः सेश्वरं च जगत्-पते ॥ ६८ ॥
+
+**Translation 31.68.** Other resolute thinkers ask how heaven and the other worlds can exist; some call the universe godless, and others say that it has a Lord.
+
+*Textual reading (transcript → adopted):* `संतीत्यन्ये` → `सन्तीत्य् अन्ये`.
+
+**31.69 — Devanagari mūla**
+
+अत्यन्त-भिन्न-मतयः परमार्थ-पराङ्मुखाः ॥  
+एवम् अन्ये तु संचिन्त्य यथा-मति यथा-श्रुतम् ॥  
+वदन्ति विविधोपायैः सुगुणेषु परस्परम् ॥ ६९ ॥
+
+**Translation 31.69.** Holding radically different views and turning away from ultimate truth, people reason according to their capacities and what they have heard, proclaiming diverse methods and debating the virtues of their own positions.
+
+**31.70 — Devanagari mūla**
+
+तर्को ऽप्रतिष्ठः श्रुतयो विभिन्ना नाना-ऋषेर् दर्शनम् अस्ति भिन्नम् ॥  
+धर्मस्य तत्त्वं निहितं गुहायां महाजनो येन गतः स पन्थाः ॥ ७० ॥
+
+**Translation 31.70.** Reasoning has no firm foundation; scriptures differ, and the opinions of sages vary. The truth of dharma lies hidden in a cave; the path is that followed by the great.
+
+**31.71 — Devanagari mūla**
+
+नारद उवाच ॥  
+शृणुष्वावहितो ब्रह्मन् कथ- यामि तवानघ ॥  
+परमार्थम् इमं गुह्यं घोर-संसार-नाशनम् ॥ ७१ ॥
+
+**Translation 31.71.** Nārada said: Listen attentively, Brahmin, sinless one, as I explain this supreme, secret reality that destroys the misery of saṃsāra.
+
+**31.72 — Devanagari mūla**
+
+अनागतम् अतीतं च विप्रकृष्टम् अतीव यत् ॥  
+न गृह्णाति नृणां दृष्टिर् वर्तमानार्थ-निष्ठितम् ॥ ७२ ॥
+
+**Translation 31.72.** Human sight, fixed on present objects, does not apprehend what is future, past, or very far away.
+
+*Textual reading (transcript → adopted):* `वर्तमानार्थंनिष्ठितम्` → `वर्तमानार्थ-निष्ठितम्`.
+
+**31.73 — Devanagari mūla**
+
+निर्मूलम् अनुमानाच् च कथं देवा-दयो नरैः ॥  
+प्रमाणेनोपलभ्यन्ते दुष्प्रमाण-विमोहितैः ॥ ७३ ॥
+
+**Translation 31.73.** How then could men bewildered by inadequate proofs establish the gods and other invisible beings merely through rootless inference?
+
+**31.74 — Devanagari mūla**
+
+आगमो मुनिभिः प्रोक्तो गुरु-पूर्व-क्रमागतः ॥  
+प्रमाणम् अनुविज्ञेयः परमार्थ-प्रकाशकः ॥ ७४ ॥
+
+**Translation 31.74.** The tradition handed down by a succession of teachers is declared by the sages to be a valid means of knowledge revealing ultimate truth.
+
+**31.75 — Devanagari mūla**
+
+तद्-अभ्यास-बलाज् ज्ञानं राग-द्वेष-मलापहम् ॥  
+उत्पद्यते द्विज-श्रेष्ठ सो ऽयम् आगम-संश्रयः ॥ ७५ ॥
+
+**Translation 31.75.** Through repeated study of that tradition, knowledge arises and removes the impurities of attachment and hatred; such is reliance upon authoritative teaching, best of Brahmins.
+
+*Textual reading (transcript → adopted):* `आगमसंशयः` → `आगम-संश्रयः`.
+
+**31.76 — Devanagari mūla**
+
+एकम् एव सदानन्दं निर्गुणं परम् अव्ययम् । अव्यक्तं व्यक्त-रूपेण विश्वं व्याप्य व्यवस्थितम् ॥ ७६ ॥
+
+**Translation 31.76.** The one supreme, imperishable reality is always blissful, free from limiting qualities, unmanifest, yet pervades the whole universe in manifest form.
+
+**31.77 — Devanagari mūla**
+
+व्यापको विष्णुर आख्यातो ऽभिन्नो भिन्नवद् आस्थितः ॥  
+योगि-ध्येयो ह्य् अविज्ञेयः परमार्थ-पराङ्मुखैः ॥  
+तथापि भेद-रूपेण लक्ष्यते दुष्प्रबोधकैः ॥ ७७ ॥
+
+**Translation 31.77.** That all-pervading one is called Viṣṇu, undivided though appearing divided, an object of yogic meditation, unknown to those turned away from ultimate truth. The ignorant perceive him in divided forms.
+
+**31.78 — Devanagari mūla**
+
+शृणुष्वावहितस् तात कथयामि तवानघ ॥  
+यत् प्रोक्तं ब्रह्मणा पूर्वं पृच्छतो मम सुव्रत ॥ ७८ ॥
+
+**Translation 31.78.** Listen attentively, my son, to what Brahmā once told me when I questioned him, virtuous one.
+
+**31.79 — Devanagari mūla**
+
+कदाचिद् ब्रह्म-लोक-स्थं पद्म-योनिं प्रजा-पतिम् । प्रणिपत्य यथा-न्यायं पृष्टवान् अहम् अव्ययम् ॥ ७९ ॥
+
+**Translation 31.79.** Once in Brahmā's world I properly bowed before Prajāpati, lotus-born Brahmā, and asked that imperishable one.
+
+**31.80 — Devanagari mūla**
+
+किं तज् ज्ञानं परं चास्ति कश् च योगः परस् तथा ॥  
+एतन् मे पृच्छतः सर्वं ममाचक्ष्व पितामह ॥ ८० ॥
+
+**Translation 31.80.** What is the highest knowledge and what is the highest yoga? Grandfather, tell me completely what I ask.
+
+**31.81 — Devanagari mūla**
+
+ब्रह्मोवाच ॥  
+शृणुष्वावहितस् तात ज्ञान-योगम् अनुत्तमम् ॥  
+अल्प-ग्रन्थं प्रभूतार्थं न दुःखोत्पादक-क्रियम् ॥ ८१ ॥
+
+**Translation 31.81.** Brahmā said: Listen carefully, son, to this unsurpassed knowledge and yoga, expressed briefly but rich in meaning and not requiring painful observances.
+
+**31.82 — Devanagari mūla**
+
+यः परः प्रकृतेः प्रोक्तः स एषः पञ्चविंशकः ॥  
+स एव सर्व-भूतात्मा नर इत्य् अभिधीयते ॥ ८२ ॥
+
+**Translation 31.82.** The principle spoken of as transcending prakṛti is the twenty-fifth principle; it is the Self of all beings and is called Nara.
+
+**31.83 — Devanagari mūla**
+
+नराज् जातानि भूतानि नाराणीति तथा विदुः ॥  
+तान्य् एव चायनं यस्मात् तेन नारायणः स्मृतः ॥ ८३ ॥
+
+**Translation 31.83.** Beings originate from Nara and are therefore called nāra; since they have him as their resting place, he is remembered as Nārāyaṇa.
+
+*Textual reading (transcript → adopted):* `तानेव` → `तान्य् एव`.
+
+**31.84 — Devanagari mūla**
+
+नारायणाज् जगत् सर्वं स्वर्ग-लोकः प्रजायते ॥  
+तस्मिन् एव पुनस् तत्र प्रलये सम्प्रलीयते ॥ ८४ ॥
+
+**Translation 31.84.** From Nārāyaṇa arise the entire universe and the heavenly world; into him they dissolve again at cosmic dissolution.
+
+**31.85 — Devanagari mūla**
+
+नारायणः परं ब्रह्म तत्त्वं नारायणः परम् ॥  
+नारायणः परं ज्योतिर् आत्मा नारायणः परः ॥ ८५ ॥
+
+**Translation 31.85.** Nārāyaṇa is supreme Brahman; Nārāyaṇa is supreme reality; Nārāyaṇa is supreme light; Nārāyaṇa is the highest Self.
+
+**31.86 — Devanagari mūla**
+
+पराद् अपि परश्वासौ तस्मान् नास्ति परात्परम् । स एव हि परो देवः स एव परमाक्षरः ॥ ८६ ॥
+
+**Translation 31.86.** He is beyond what is called the beyond, and there is nothing higher than him; he alone is the supreme God and the highest imperishable reality.
+
+**31.87 — Devanagari mūla**
+
+स एव परमं व्यक्तं स एव पुरुषः परः ॥  
+यच् च किञ्चिज् जगत्य् अस्मिन् दृश्यते श्रूयते ऽपि वा ॥  
+अन्तर् बहिश्च तत् सर्वं व्याप्य नारायणः स्थितः ॥ ८७ ॥
+
+**Translation 31.87.** He alone is the supreme manifest reality and the supreme Person; whatever is seen or heard in the world is pervaded by Nārāyaṇa, within and without.
+
+*Textual reading (transcript → adopted):* `अंतर्बहिश्व` → `बहिश्च`.
+
+**31.88 — Devanagari mūla**
+
+एवं हि विदितं देवम् ओङ्कारं व्याहरन् मुहुः ॥  
+नमो नारायणायेति मन्त्रः सर्वार्थ-साधकः ॥ ८८ ॥
+
+**Translation 31.88.** Knowing the Lord in this way and repeatedly uttering Oṃ, the mantra “Namo Nārāyaṇāya” accomplishes every aim [the verse's syntax is abbreviated].
+
+**31.89 — Devanagari mūla**
+
+किं तस्य तीर्थैः किं दानैः किं तपोभिः किम् अध्वरैः ॥  
+देवं ध्यायति यो नित्यं नारायणम् अनन्य-धीः ॥ ८९ ॥
+
+**Translation 31.89.** What need has one for sacred bathing places, gifts, austerities, or sacrifices if one continually meditates upon Lord Nārāyaṇa with an undivided mind?
+
+*Textual reading (transcript → adopted):* `तीथैः` → `तीर्थैः`.
+
+**31.90 — Devanagari mūla**
+
+तज् ज्ञानं परमं तात योगश् चैव परस् तथा ॥  
+परस्पर-विशुद्धार्थैः किम् अन्यच् शास्त्र-विस्तरैः ॥ ९० ॥
+
+**Translation 31.90.** That is the highest knowledge, my son, and likewise the highest yoga. If they purify each other, what use is a multitude of other scriptures?
+
+**31.91 — Devanagari mūla**
+
+बहवो ऽपि यथा मार्गा विशन्त्य् एकं महत् पुरम् ॥  
+तथा ज्ञानानि सर्वाणि विशन्त्य् एकं तम् ईश्वरम् ॥ ९१ ॥
+
+**Translation 31.91.** As many roads enter one great city, so all forms of knowledge converge upon that one Lord.
+
+**31.92 — Devanagari mūla**
+
+स हि सर्व-गतो देवः सूक्ष्मो ऽव्यक्तः सनातनः ॥  
+जगद्-आदिर् अनाद्यन्तः स्वयम्भूर् भव-भावनः ॥ ९२ ॥
+
+**Translation 31.92.** That God pervades all, subtle, unmanifest, eternal, beginning of the world, without beginning or end, self-existent, and producer of existence.
+
+**31.93 — Devanagari mūla**
+
+विष्णुर् विभुर् अमेयात्मा नित्यः सदसदात्मकः ॥  
+वासुदेवो जगद्-व्यापी पुरुषः कविर् अव्ययः ॥ ९३ ॥
+
+**Translation 31.93.** He is Viṣṇu, the all-pervading, immeasurable Self, eternal, comprising being and nonbeing, Vāsudeva who pervades the world, the imperishable, all-seeing Person.
+
+**31.94 — Devanagari mūla**
+
+यस्मात् प्राप्तं स्थितं कृत्स्नं त्रैलोक्यं स-चराचरम् ॥  
+तस्मात् स भगवान् देवो विष्णुर इत्य् अभिधीयते ॥ ९४ ॥
+
+**Translation 31.94.** Because the entire threefold world with moving and unmoving creatures comes from him and abides in him, the blessed Lord is called Viṣṇu.
+
+**31.95 — Devanagari mūla**
+
+यद्वा सर्वेषु भूतेषु वसत्य् एष युग-क्षये ॥  
+वसन्ति तस्मिंस् तान्य् एव वासुदेवस् तु तत् स्मृतः ॥ ९५ ॥
+
+**Translation 31.95.** Or, because he dwells in all beings at the end of the age and they dwell in him, he is remembered as Vāsudeva.
+
+**31.96 — Devanagari mūla**
+
+तम् आहुः पुरुषं केचित् केचिद् ईश्वरम् अव्ययम् ॥  
+केचित् कालम् अनाद्यन्तं केचिज् जीवं सनातनम् ॥ ९६ ॥
+
+**Translation 31.96.** Some call him the Person, others the imperishable Lord, others Time without beginning or end, and others the eternal individual self.
+
+**31.97 — Devanagari mūla**
+
+केचिच् च परमात्मानं केचिच् च एवम् अनामयम् ॥  
+केचित् क्षेत्रज्ञम् इत्य् आहुः केचित् षड्विंशकं तथा ॥  
+अङ्गुष्ठ-मात्रं केचित् च केचित् पद्म-रजो-निभम् ॥ ९७ ॥
+
+**Translation 31.97.** Some call him the Supreme Self, others the flawless one, the knower of the field, or the twenty-sixth principle; some say he is thumb-sized and others as minute as lotus pollen.
+
+*Textual reading (transcript → adopted):* `पड़िशकं` → `षड्विंशकं`.
+
+**31.98 — Devanagari mūla**
+
+एते चान्ये च मुनिभिः संज्ञा-भेदाः प्रकीर्तिताः ॥  
+शास्त्रेषु कथिता विष्णोर् लोक-व्यामोह-कारकाः ॥ ९८ ॥
+
+**Translation 31.98.** These and other differences of names for Viṣṇu, recounted by sages in scriptures, can produce confusion among people.
+
+**31.99 — Devanagari mūla**
+
+एवं यदि भवेज्ज्ञानं ज्ञानं निःसंशयं भवेत् ॥  
+बहुत्वाद् यदि शास्त्राणां ज्ञान-तत्त्वं सुदुर्लभम् ॥ ९९ ॥
+
+**Translation 31.99.** If knowledge were defined by all such statements, knowledge would be doubtful; in the multiplicity of scriptures the true essence of knowledge is difficult to discern [reading uncertain].
+
+*Textual reading (transcript → adopted):* `भवेदस्त्रं` → `भवेज्ज्ञानं`.
+
+**31.100 — Devanagari mūla**
+
+आलोच्य सर्व-शास्त्राणि विचार्य च पुनः पुनः ॥  
+इदम् एव परं ज्ञेयं ध्येयो नारायणः सदा ॥ १०० ॥
+
+**Translation 31.100.** Having considered all the scriptures and reflected repeatedly, know this as the highest truth: Nārāyaṇa is always the one to be meditated upon.
+
+**31.101 — Devanagari mūla**
+
+तस्माद् व्यामोहनान् सर्वान् त्यक्त्वा शास्त्रार्थ-निर्णयान् ॥  
+अनन्य-चेतास् सन्ध्याय नारायणम् अतन्द्रितः ॥ १०१ ॥
+
+**Translation 31.101.** Therefore abandon all confusing scriptural disputes and meditate tirelessly upon Nārāyaṇa with an undivided mind.
+
+**31.102 — Devanagari mūla**
+
+सो ऽपि सद्-गतिम् आप्नोति नारायण-परायणः ॥  
+यो ऽनिशं भजते भक्त्या भव-भीति-भञ्जनं विभुम् ॥ १०२ ॥
+
+**Translation 31.102.** One devoted to Nārāyaṇa who constantly worships with devotion the all-pervading destroyer of the fear of existence attains the good destination.
+
+*Textual reading (transcript → adopted):* `भवभीभञ्जनं` → `भव-भीति-भञ्जनं`.
+
+**31.103 — Devanagari mūla**
+
+एवं ज्ञात्वा तु सततं देव-देवं तम् अव्ययम् ॥  
+क्षिप्रं यास्यसि तस्यैव सायुज्यं ... नात्र संशयः ॥ १०३ ॥
+
+**Translation 31.103.** Knowing that imperishable God of gods in this way and holding him always in mind, you will swiftly attain union with him; of this there is no doubt.
+
+*Textual reading (transcript → adopted):* `एवं` → `...`.
+
+**31.104 — Devanagari mūla**
+
+श्रुत्वैवम् ब्रह्मणा प्रोक्तम् ज्ञानयोगम् सुदुर्लभम् ॥  
+ततो ऽहमासम् विप्रेन्द्र नारायणपरायणः ॥ १०४ ॥
+
+**Translation 31.104.** When I heard this exceedingly rare teaching on knowledge and yoga from Brahmā, best of Brahmins, I became wholly devoted to Nārāyaṇa.
+
+**31.105 — Devanagari mūla**
+
+नमो नारायणायेति ये विदुर्ब्रह्म शाश्वतम् ॥  
+अन्तकाले जपन्न् एतद् एति विष्णोः परम् पदम् ॥ १०५ ॥
+
+**Translation 31.105.** Those who know eternal Brahman through “Namo Nārāyaṇāya” and recite it at life's end reach Viṣṇu's supreme abode.
+
+**31.106 — Devanagari mūla**
+
+तस्मान् नारायणस् तात परमात्मा सनातनः ॥  
+अनन्य-मनसा नित्यम् ध्यायते तत्त्व-चिन्तकैः ॥ १०६ ॥
+
+**Translation 31.106.** Therefore, my son, Nārāyaṇa is the eternal Supreme Self; seekers of truth should meditate upon him constantly with an undivided mind.
+
+**31.107 — Devanagari mūla**
+
+नारायणो जगद्-व्यापी परमात्मा सनातनः ॥  
+जगतः सृष्टि-संहार-परिपालन-तत्परः ॥ १०७ ॥
+
+**Translation 31.107.** Nārāyaṇa is the world-pervading eternal Supreme Self, engaged in creating, dissolving, and preserving the universe.
+
+**31.108 — Devanagari mūla**
+
+श्रवणात् स्मरणाच् चैव निदध्यात् सततम् शिवम् ॥  
+आराध्य सर्वथा ब्रह्मन् पुरुषेण हितेषिणा ॥ १०८ ॥
+
+**Translation 31.108.** One who wishes for one's own welfare should always meditate on and worship that auspicious Lord by hearing of and remembering him, Brahmin.
+
+**31.109 — Devanagari mūla**
+
+निःस्पृहा नित्य-सन्तुष्टा ज्ञानिनः संयतेन्द्रियाः ॥  
+निर्ममा निरहङ्कारा राग-द्वेष-विवर्जिताः ॥ १०९ ॥
+
+**Translation 31.109.** The wise who desire nothing, are always content, control their senses, abandon possessiveness and egoism, and are free from attachment and hatred,
+
+**31.110 — Devanagari mūla**
+
+अपक्षपातिनः शान्ताः सर्व-सङ्कल्प-वर्जिताः ॥  
+ध्यान-योग-परा ब्रह्मंस् ते पश्यन्ति जगद्-गुरुम् ॥ ११० ॥
+
+**Translation 31.110.** who are impartial, peaceful, free of every worldly scheme, and devoted to meditation and yoga, behold the teacher of the world, Brahmin.
+
+**31.111 — Devanagari mūla**
+
+यथा जगद् अवच्छाद्यम् तथा कालान्तरादिभिः ॥  
+भूतम् भव्यम् भविष्यद् वा विप्रकृष्टम् तथैव च ॥ १११ ॥
+
+**Translation 31.111.** The past, the present, the future, and things far away are veiled to the world by time and other limitations.
+
+**31.112 — Devanagari mūla**
+
+स्थूलम् सूक्ष्मम् तथा सर्वम् पश्यन्ति परमार्थतः ॥  
+तद्-गतेनैव मनसा नारायण-परायणाः ॥ ११२ ॥
+
+**Translation 31.112.** But those wholly devoted to Nārāyaṇa, whose minds rest in him, see truly all of these, whether gross or subtle.
+
+**31.113 — Devanagari mūla**
+
+अन्यथा मन्द-बुद्धीनाम् प्रतिभाति दुरात्मनाम् ॥  
+कुतर्क-ज्ञान-दुष्टानाम् विभ्रान्तेन्द्रिय-वाजिनाम् ॥ ११३ ॥
+
+**Translation 31.113.** To the foolish and wicked, misled by bad reasoning and the unruly horses of the senses, everything appears otherwise.
+
+**31.114 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र नारायण-परो भव ॥  
+तद् अन्यः को महोदारः प्रार्थितम् दातुम् ईश्वरः ॥ ११४ ॥
+
+**Translation 31.114.** Therefore you too, O king, should be devoted to Nārāyaṇa. Who else is generous and powerful enough to grant what is asked?
+
+**31.115 — Devanagari mūla**
+
+पितरम् मातरम् चैव तम् एव पुरुषोत्तमम् ॥  
+परिगृह्णीष्व देवेशम् देव-देवम् जगत्पतिम् ॥ ११५ ॥
+
+**Translation 31.115.** Accept that same Puruṣottama as your father and mother, lord of gods, God of gods, and lord of the universe.
+
+**31.116 — Devanagari mūla**
+
+अग्नि-कार्यम् जपम् स्नानम् तपः-स्वाध्यायम् एव च ॥  
+तम् एवोद्दिश्य देवेशम् कुरु नित्यम् अतन्द्रितः ॥ ११६ ॥
+
+**Translation 31.116.** Perform fire rites, recitation, bathing, austerity, and sacred study daily and without sloth, directing them all toward that lord of gods.
+
+**31.117 — Devanagari mūla**
+
+किम् तत्र बहुभिर् मन्त्रैः ॥  
+किम् तत्र बहुभिर् व्रतैः ॥  
+नमो नारायणायेति मन्त्रः सर्वार्थ-साधकः ॥ ११७ ॥
+
+**Translation 31.117.** What need is there of many mantras or many vows? The mantra “Namo Nārāyaṇāya” accomplishes every aim.
+
+*Textual reading (transcript → adopted):* `बहुभिर्मत्रः` → `बहुभिर् मन्त्रैः`; `तंत्र` → `तत्र`.
+
+**31.118 — Devanagari mūla**
+
+चीर-वासा जटी वापि त्रिदण्डी मुण्ड एव च ॥  
+भूषितो ऽपि द्विज-श्रेष्ठ न लिङ्गम् धर्म-कारणम् ॥ ११८ ॥
+
+**Translation 31.118.** Whether one wears bark garments, matted hair, the triple staff, a shaven head, or rich ornaments, best of Brahmins, outward marks do not in themselves cause dharma.
+
+**31.119 — Devanagari mūla**
+
+ये मानवा दुरात्मानः पापाचार-रताः सदा ॥  
+ते ऽपि यान्ति परम् स्थानम् मुदा नारायणाश्रयाः ॥ ११९ ॥
+
+**Translation 31.119.** Even evil-minded people habitually given to sinful conduct reach the supreme abode when they joyfully seek refuge in Nārāyaṇa.
+
+**31.120 — Devanagari mūla**
+
+लिप्यन्ते न च पापेन वैष्णवा वीत-कल्मषाः ॥  
+पुनन्ति सकलान् लोकान् सहस्रांशुर् इवोदितः ॥ १२० ॥
+
+**Translation 31.120.** Vaiṣṇavas freed from corruption are not stained by sin and purify all the worlds like the rising sun.
+
+**31.121 — Devanagari mūla**
+
+जन्मान्तर-सहस्रेषु यस्य स्याद् बुद्धिर् ईदृशी ॥  
+दासो ऽहम् वासुदेवस्य सर्वलोक-महात्मनः ॥ १२१ ॥
+
+**Translation 31.121.** If, after thousands of births, someone develops the understanding, “I am the servant of Vāsudeva, the great Self of all worlds,”
+
+**31.122 — Devanagari mūla**
+
+स याति विष्णु-सालोक्यम् पुरुषो नात्र संशयः ॥  
+किम् पुनस् तद्-गत-प्राणाः पुरुषाः संयतेन्द्रियाः ॥ १२२ ॥
+
+**Translation 31.122.** that person attains residence in Viṣṇu's world; there is no doubt. How much more those whose very life is fixed on him and whose senses are restrained?
+
+**31.123 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इत्य् उक्त्वा तम् स देवर्षिस् तत्रैवान्तर्दधे विभुः ॥  
+परोपकार-निरत-त्रैलोक्यस्यैक-भूषणः ॥ १२३ ॥
+
+**Translation 31.123.** Bhīṣma said: Having spoken thus, the mighty divine sage, intent on helping others and sole ornament of the three worlds, vanished from that place.
+
+**31.124 — Devanagari mūla**
+
+पुण्डरीको ऽपि धर्मात्मा नारायण-परायणः ॥  
+नमो ऽस्तु केशवायेति पुनः पुनर् उदीरयन् ॥ १२४ ॥
+
+**Translation 31.124.** Righteous Puṇḍarīka, devoted to Nārāyaṇa, repeatedly proclaimed, “Salutations to Keśava!”
+
+**31.125 — Devanagari mūla**
+
+प्रसीदस्व महा-योगिन्न् इतीवोच्चार्य्यम् सर्वदा ॥  
+हृत्-पुण्डरीके गोविन्दम् प्रतिजाप्य जनार्दनम् ॥ १२५ ॥
+
+**Translation 31.125.** Ever calling, “Be gracious, great yogin,” he repeated the names of Govinda and Janārdana, contemplating him in the lotus of the heart.
+
+**31.126 — Devanagari mūla**
+
+तपः-सिद्धिकरे रम्ये शालग्राम-तपोवने ॥  
+उवास चिरम् एकाकी पुरुषार्थ-विचक्षणः ॥ १२६ ॥
+
+**Translation 31.126.** He lived for a long time alone in the delightful ascetic forest of Śālagrāma, which confers perfection in austerity, knowing the human goal.
+
+**31.127 — Devanagari mūla**
+
+स्वप्ने ऽपि केशवाद् अन्यम् न पश्यति महातपाः ॥  
+निद्रापि तस्य नैवासीत् पुरुषार्थावरोधिनी ॥ १२७ ॥
+
+**Translation 31.127.** That great ascetic never saw anyone other than Keśava, even in dreams; even sleep did not obstruct his pursuit of the highest aim.
+
+**31.128 — Devanagari mūla**
+
+तपसा ब्रह्मचर्येण शौचेन च विशेषतः ॥  
+जन्म-जन्मान्तरारूढ-संस्कारेण च स द्विजः ॥ १२८ ॥
+
+**Translation 31.128.** Through austerity, celibacy, special purity, and impressions cultivated over many births, the Brahmin was prepared.
+
+**31.129 — Devanagari mūla**
+
+प्रसादाद् देव-देवस्य सर्वलोकैक-साक्षिणः ॥  
+अवाप परमाम प्रीतिम् वैष्णवो वीत-कल्मषः ॥ १२९ ॥
+
+**Translation 31.129.** Through the grace of the God of gods, sole witness of all worlds, that sinless Vaiṣṇava attained supreme delight.
+
+**31.130 — Devanagari mūla**
+
+शङ्ख-चक्र-गदा-पाणिम् पीत-वाससम् अच्युतम् ॥  
+श्यामलम् पुण्डरीकाक्षम् सदा पश्यन् हृदि स्थितम् ॥ १३० ॥
+
+**Translation 31.130.** He constantly saw in his heart Acyuta, the lotus-eyed dark Lord in yellow garments, holding conch, discus, and mace.
+
+**31.131 — Devanagari mūla**
+
+सिंह-व्याघ्रास् तथान्ये च मृगाः प्राणि-विहिंसकाः ॥  
+विरोधम् सहजम् हित्वा समेतास् तस्य संनिधौ ॥ १३१ ॥
+
+**Translation 31.131.** Lions, tigers, and other creatures that ordinarily injure living beings abandoned their inborn hostility and gathered in his presence.
+
+**31.132 — Devanagari mūla**
+
+विचरन्ति यथा-कामम् प्रशान्तेन्द्रिय-वृत्तयः ॥  
+परस्पर-हितम् सम्यग् ध्यायन्ते पाण्डु-नन्दन ॥ १३२ ॥
+
+**Translation 31.132.** They roamed freely with peaceful senses and considered one another's welfare, son of Pāṇḍu.
+
+**31.133 — Devanagari mūla**
+
+यथा प्रसन्नान् अम्भांसि सरसाम् सरिताम् अपि ॥  
+दिशः प्रसेदुर् गगनम् विमल-ग्रह-तारकम् ॥ १३३ ॥
+
+**Translation 31.133.** The waters of lakes and rivers grew clear, the directions became serene, and the sky shone spotless with stars and planets.
+
+*Textual reading (transcript → adopted):* `प्रसन्नान्यभांसि` → `अम्भांसि`; `गंगनं` → `गगनम्`.
+
+**31.134 — Devanagari mūla**
+
+मरुतश् च सुख-स्पर्शा वृक्षाः पुष्प-फलान्विताः ॥  
+अनुकूलम् ययुः सर्वे पदार्थास् तस्य धीमतः ॥ १३४ ॥
+
+**Translation 31.134.** The winds were pleasant to the touch; trees bore flowers and fruits; all things became favorable to that wise man.
+
+**31.135 — Devanagari mūla**
+
+प्रसन्नो देव-देवेशो विष्णुः सुहृद्-वत्सलः ॥  
+ततः कदाचिद् भगवान् पुण्डरीकस्य धीमतः ॥ १३५ ॥
+
+**Translation 31.135.** Viṣṇu, Lord of the gods and tender toward his friends, was pleased; then at one time the blessed Lord appeared before wise Puṇḍarīka.
+
+**31.136 — Devanagari mūla**
+
+प्रादुर् आसीज् जगन्नाथः पुण्डरीकायतेक्षणः ॥  
+शङ्ख-चक्र-गदा-पाणिः पीत-वासाश् चतुर्भुजः ॥ १३६ ॥
+
+**Translation 31.136.** The Lord of the universe appeared, lotus-eyed, four-armed, wearing yellow garments and holding conch, discus, and mace.
+
+**31.137 — Devanagari mūla**
+
+पुण्डरीक-विशालाक्ष उद्यच्चन्द्र-निभाननः ॥  
+किरीटी कुण्डली हारी केयूरी कटि-सूत्रवान् ॥ १३७ ॥
+
+**Translation 31.137.** His eyes were wide as lotuses and his face resembled the rising moon; he wore a crown, earrings, necklace, armlets, and a jeweled waist girdle.
+
+*Textual reading (transcript → adopted):* `उद्यचंद्रनिभाननः` → `उद्यच्चन्द्र-निभाननः`.
+
+**31.138 — Devanagari mūla**
+
+श्रीवत्सवक्षाः श्री-वासः कौस्तुभेन विभूषितः ॥  
+वनमाला-परीताङ्गः स्फुरन्-मकर-कुण्डलः ॥ १३८ ॥
+
+**Translation 31.138.** On his chest was the Śrīvatsa mark and the dwelling of Śrī; he was adorned with the Kaustubha gem, garlanded with forest flowers, and wore glittering makara-shaped earrings.
+
+*Textual reading (transcript → adopted):* `बनमालापरीतांगः` → `वनमाला-परीताङ्गः`.
+
+**31.139 — Devanagari mūla**
+
+स्फुरता ब्रह्म-सूत्रेण मुक्ता-गण-विभूषिणा ॥  
+प्रोद्भासमानैर् अन्यैश् च भूषणैर् अचिन्त्योज्ज्वलैः ॥ १३९ ॥
+
+**Translation 31.139.** His radiant sacred thread was adorned with pearls, and many other ornaments shone with unimaginable brilliance.
+
+*Textual reading (transcript → adopted):* `अंचितोज्ज्वलैः` → `अचिन्त्योज्ज्वलैः`.
+
+**31.140 — Devanagari mūla**
+
+आरुह्य गरुडम् श्रीमान् अञ्जनाचल-सन्निभः ॥  
+मेरु-शृङ्ग-समारूढ-काल-मेघ-सम-द्युतिः ॥ १४० ॥
+
+**Translation 31.140.** The splendid Lord mounted Garuḍa; dark as a mountain of collyrium, he shone like a black cloud resting on Meru's peak.
+
+*Textual reading (transcript → adopted):* `अंजनाचे लसन्निभः` → `अञ्जनाचल-सन्निभः`.
+
+**31.141 — Devanagari mūla**
+
+राजतेनातपत्रेण मुक्ता-दाम-विलम्बिना ॥  
+विराजमानो देवेशश् चामर-व्यजनादिभिः ॥ १४१ ॥
+
+**Translation 31.141.** He glittered beneath a silver parasol hung with strings of pearls, attended by fly-whisks, fans, and other royal emblems.
+
+**31.142 — Devanagari mūla**
+
+देवैः सेन्द्रैस् तथा सिद्धैर् गन्धर्व-मुनि-किन्नरैः ॥  
+वैश्वानर-समूहैश् च भक्तैर् भागवतैर् अपि ॥  
+सेव्यमानो ऽप्सरोभिश च पुण्यैश् च परमर्षिभिः ॥ १४२ ॥
+
+**Translation 31.142.** He was served by Indra and the gods, accomplished beings, Gandharvas, sages, Kinnaras, hosts of shining beings, his devotees, celestial nymphs, and holy seers.
+
+*Textual reading (transcript → adopted):* `समूहेश्व` → `समूहैश् च`; `भक्तैभगवतैरपि` → `भक्तैर् भागवतैर् अपि`.
+
+**31.143 — Devanagari mūla**
+
+तम् दृष्ट्वा देव-देवेशम् पुण्डरीकः कृताञ्जलिः ॥  
+पपात सहसा भूमौ साध्वसावनतस् तदा ॥ १४३ ॥
+
+**Translation 31.143.** Seeing that Lord of the gods, Puṇḍarīka folded his hands and suddenly fell to the ground, overcome with reverence.
+
+**31.144 — Devanagari mūla**
+
+पिबन्न् इव हृषीकेशम् नयनाभ्याम् समाकुलः ॥  
+आलिङ्ग्यालिङ्ग्य बाहुभ्याम् लिहन्न् इव च जिह्वया ॥ १४४ ॥
+
+**Translation 31.144.** Distraught with joy, he seemed to drink Hṛṣīkeśa with his eyes, embrace him again and again with his arms, and lick him with his tongue.
+
+**31.145 — Devanagari mūla**
+
+वदन्न् इव वचः किंचिद् जिघ्रन्न् इव च केवलम् ॥  
+जगाम महतीम् प्रीतिम् पुण्डरीकस् तदानघ ॥ १४५ ॥
+
+**Translation 31.145.** As if trying to speak, or simply to inhale his fragrance, Puṇḍarīka experienced overwhelming delight, sinless one.
+
+**31.146 — Devanagari mūla**
+
+पपात भूमौ सानन्दस् तुष्टाव च जनार्दनम् ॥  
+प्राञ्जलिः प्रयतो भूत्वा प्रहृष्टेनान्तरात्मना ॥ १४६ ॥
+
+**Translation 31.146.** Falling on the ground in bliss, he praised Janārdana, hands joined and heart purified and overjoyed.
+
+**31.147 — Devanagari mūla**
+
+पुण्डरीक उवाच ॥  
+नमो ऽस्तु विष्णवे नित्यम् सर्वलोकैक-चक्षुषे ॥  
+निरञ्जनाय नित्याय निर्गुणाय गुणात्मने ॥ १४७ ॥
+
+**Translation 31.147.** Puṇḍarīka said: Eternal salutations to Viṣṇu, the sole eye of every world, stainless, everlasting, beyond material qualities and the source of all qualities.
+
+**31.148 — Devanagari mūla**
+
+त्वाम् आहुर् जगद्-आधारम् अनाधारम् अतीन्द्रियम् ॥  
+जात्यादिभिर् असंस्पृष्टम् चिन्मात्रम् परमव्ययम् ॥ १४८ ॥
+
+**Translation 31.148.** They call you the support of the universe, yourself unsupported, beyond the senses, untouched by birth and similar distinctions, pure consciousness, and supremely imperishable.
+
+*Textual reading (transcript → adopted):* `अनाघीरमतींद्रियम्` → `अनाधारम् अतीन्द्रियम्`.
+
+**31.149 — Devanagari mūla**
+
+त्वम् अकारो जगद्-वन्द्यस् त्वम् वषट्कार-संज्ञितः ॥  
+त्वम् ईशः सर्वलोकानाम् तथैव च निरीश्वरः ॥ १४९ ॥
+
+**Translation 31.149.** You are the syllable A, worshiped by the world; you are the vaṣaṭ invocation. You are the ruler of all worlds and yourself without a ruler above you.
+
+**31.150 — Devanagari mūla**
+
+नमः परार्ति-नाशाय गोविन्दाय नमो नमः ॥  
+अनुग्रहाय भक्तानाम् आकार-त्रय-धारिणे ॥ १५० ॥
+
+**Translation 31.150.** Salutations to the destroyer of others' suffering; repeated salutations to Govinda, who assumes three forms to show favor to devotees.
+
+**31.151 — Devanagari mūla**
+
+त्वयि सर्वम् इदम् प्राहुस् त्वन्-मयम् चैव केवलम् ॥  
+त्वम् अस्मिंस् त्वद्-अभिन्नम् च त्वद्-अधीनम् जगत् सदा ॥ १५१ ॥
+
+**Translation 31.151.** They declare that all this is in you and consists of you alone; you are within it, it is not separate from you, and the world is always dependent on you.
+
+**31.152 — Devanagari mūla**
+
+नमो नमस्ते भगवन् नलिनायत-लोचन ॥  
+समस्त-वेद-वेदान्त-विस्तृतायात्म-भूतये ॥ १५२ ॥
+
+**Translation 31.152.** Repeated salutations, Lord with lotus-wide eyes, whose nature and Self are expounded throughout all the Vedas and Vedānta.
+
+**31.153 — Devanagari mūla**
+
+त्वम् एव मम लोकेश शरणम् शरणात्मकः ॥  
+प्रसीद हृदयावास शङ्ख-चक्र-गदा-धर ॥ १५३ ॥
+
+**Translation 31.153.** Lord of the world, you alone are my refuge and the essence of refuge. Be gracious, indweller of my heart, bearer of conch, discus, and mace.
+
+**31.154 — Devanagari mūla**
+
+नमः समस्त-भूताणाम् आदि-नाथाय भू-भृते ॥  
+अनेकरूपरूपाय विष्णवे प्रभविष्णवे ॥ १५४ ॥
+
+**Translation 31.154.** Salutations to Viṣṇu, mighty Lord of many forms, first protector of all beings and upholder of the earth.
+
+**31.155 — Devanagari mūla**
+
+वाचाम् अगोचरश् चैव महिमास्ति तवाच्युत ॥  
+सत्त्वादिभिर् असंस्पृष्टः कथम् ज्ञेयो ऽसि तत्त्वतः ॥ १५५ ॥
+
+**Translation 31.155.** Acyuta, your greatness is beyond the reach of speech. Untouched by sattva and the other guṇas, how can you be known in truth?
+
+**31.156 — Devanagari mūla**
+
+तथापि भेद-रूपेण भक्तानाम् अनुकम्पया ॥  
+ब्रह्मादि-रूपैर् बहुभिर् दृश्यसे पुरुषोत्तम ॥ १५६ ॥
+
+**Translation 31.156.** Yet out of compassion for devotees, you, Puruṣottama, appear in many differentiated forms, such as that of Brahmā.
+
+**31.157 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+इति दिव्यैर् वचोभिस् तम् अतोषयन् मधुसूदनम् ॥  
+तम् एवालोकयन् धीरः किंचित्-प्रार्थित-लक्षणः ॥ १५७ ॥
+
+**Translation 31.157.** Bhīṣma said: With these divine words the steadfast Puṇḍarīka pleased Madhusūdana, gazing upon him alone, as though about to make a request.
+
+*Textual reading (transcript → adopted):* `तमस्तोषोन्` → `तम् अतोषयन्`.
+
+**31.158 — Devanagari mūla**
+
+ततस् तम् आह भगवान् पद्मनाभस् त्रिविक्रमः ॥  
+पुण्डरीकम् महाभागम् तदा गम्भीरया गिरा ॥ १५८ ॥
+
+**Translation 31.158.** Then blessed Padmanābha, Trivikrama, addressed Puṇḍarīka, the great soul, in a deep voice.
+
+**31.159 — Devanagari mūla**
+
+श्रीभगवानुवाच ॥  
+प्रीतो ऽस्मि वत्स भद्रम् ते पुण्डरीक महामते ॥  
+वरम् वृणीष्व दास्यामि यत् ते मनसि वर्तते ॥ १५९ ॥
+
+**Translation 31.159.** The Lord said: I am pleased with you, my child. May good be yours, wise Puṇḍarīka. Choose a boon; I shall grant what is in your mind.
+
+**31.160 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एतच् छ्रुत्वा तु वचनम् देव-देवेन भाषितम् ॥  
+इदम् विज्ञापयामास पुण्डरीको महामतिः ॥ १६० ॥
+
+**Translation 31.160.** Bhīṣma said: Hearing the words spoken by the Lord of gods, wise Puṇḍarīka made this supplication.
+
+**31.161 — Devanagari mūla**
+
+पुण्डरीक उवाच ॥  
+क्व् अहम् अत्यन्त-दुर्बुद्धिः क्व भवन्तो हितैषिणः ॥  
+यद् हितम् देव-देवेश तद् आज्ञापय माधव ॥ १६१ ॥
+
+**Translation 31.161.** Puṇḍarīka said: What am I, exceedingly dull in understanding, compared with you who seek my good? Command what is beneficial, lord of gods, Mādhava.
+
+*Textual reading (transcript → adopted):* `काहमत्यंत` → `क्व् अहम् अत्यन्त`; `क` → `क्व`.
+
+**31.162 — Devanagari mūla**
+
+एवम् उक्तस् तु भगवान् सुप्रीतः पुनर् अब्रवीत् ॥  
+पुण्डरीकम् महाभागम् कृताञ्जलिम् उपस्थितम् ॥ १६२ ॥
+
+**Translation 31.162.** The blessed Lord, greatly pleased by these words, again addressed Puṇḍarīka as he stood before him with folded hands.
+
+**31.163 — Devanagari mūla**
+
+आगतम् कुशलम् ते ऽस्तु सखेव त्वम् च सुव्रत ॥  
+मद्रूपधारी नित्यात्मा मम पार्श्वे सदा वस ॥ १६३ ॥
+
+**Translation 31.163.** May all be well with you, virtuous one. Be as a friend; take on a form like mine, live eternally, and dwell always at my side.
+
+**31.164 — Devanagari mūla**
+
+भीष्म उवाच ॥  
+एवम् उक्तवति प्रीत्या श्रीधरे भक्त-वत्सले ॥  
+देव-दुन्दुभयो नेदुः पुष्प-वृष्टिः पपात च ॥ १६४ ॥
+
+**Translation 31.164.** Bhīṣma said: When Śrīdhara, tender toward devotees, spoke so affectionately, divine drums resounded and a rain of flowers fell.
+
+**31.165 — Devanagari mūla**
+
+देवाः सेन्द्रास् तथा सिद्धाः साधु साध्व् इत्य् अथाब्रुवन् ॥  
+यज्ञाश् च सिद्ध-गन्धर्वाः किन्नराश् च विशेषतः ॥ १६५ ॥
+
+**Translation 31.165.** The gods with Indra, the accomplished beings, sacrificial powers, Gandharvas, and especially Kinnaras exclaimed, “Well done! Well done!” [the list is textually awkward].
+
+*Textual reading (transcript → adopted):* `किन्नराच` → `किन्नराश् च`.
+
+**31.166 — Devanagari mūla**
+
+तथैव समुपादाय वासुदेवो जगत्पतिः ॥  
+जगाम गरुडारूढः सर्व-देव-नमस्कृतः ॥ १६६ ॥
+
+**Translation 31.166.** Then Vāsudeva, lord of the universe, took Puṇḍarīka with him and departed mounted on Garuḍa, honored by all the gods.
+
+**31.167 — Devanagari mūla**
+
+तस्मात् त्वम् अपि राजेन्द्र विष्णु-भक्ति-समन्वितः ॥  
+तच्-चित्तस् तद्-गत-प्राणस् तद्-भक्तानाम् हिते रतः ॥ १६७ ॥
+
+**Translation 31.167.** Therefore, great king, you too should be endowed with devotion to Viṣṇu, your mind and life fixed on him, engaged in benefiting his devotees.
+
+**31.168 — Devanagari mūla**
+
+अर्चयित्वा यथायोग्यम् भजस्व पुरुषोत्तमम् ॥  
+शृणुष्व तत्-कथाः पुण्याः सर्व-पाप-प्रणाशिनीः ॥ १६८ ॥
+
+**Translation 31.168.** Worship Puruṣottama properly, serve him, and listen to his holy stories, which remove all sins.
+
+**31.169 — Devanagari mūla**
+
+येनोपायेन राजेन्द्र विष्णुः सर्व-सुरेश्वरः ॥  
+प्रीतो भवति विश्वात्मा तत् कुरुष्व सविस्तरम् ॥ १६९ ॥
+
+**Translation 31.169.** Whatever practice pleases Viṣṇu, lord of all the gods and Self of the universe, perform that thoroughly, O king.
+
+**31.170 — Devanagari mūla**
+
+अश्वमेध-शतैर् इष्ट्वा वाजपेय-शतैर् अपि ॥  
+न प्राप्नुवन्ति ताम् प्रीतिम् नारायण-परा हि या ॥ १७० ॥
+
+**Translation 31.170.** Even by performing a hundred horse sacrifices and a hundred Vājapeya sacrifices people do not obtain the special delight that belongs to those devoted to Nārāyaṇa.
+
+**31.171 — Devanagari mūla**
+
+अजरम् अमरम् एकम् ध्येयम् आद्यन्त-शून्यम् सगुण-निलय-साध्यम् स्थूलम् अत्यन्त-सूक्ष्मम् ॥  
+अमृतम् अनुपमेयम् योगि-विज्ञान-गम्यम् त्रिभुवन-गुरुम् ईशम् त्वाम् प्रपन्नो ऽस्मि विष्णो ॥ १७१ ॥
+
+**Translation 31.171.** O Viṣṇu, I seek refuge in you, the ageless, deathless, one reality, worthy of meditation, without beginning or end, repository of divine attributes, appearing gross yet supremely subtle, immortal, incomparable, known through yogic realization, Lord and teacher of the three worlds.
+
+**31.172 — Devanagari mūla**
+
+सकृद् उच्चरितम् येन हरिर् इत्य् अक्षर-द्वयम् ॥  
+बद्धः परिकरस् तेन मोक्षाय गमनम् प्रति ॥ १७२ ॥
+
+**Translation 31.172.** Whoever utters even once the two syllables “Hari” has equipped himself for the journey toward liberation.
+
+**Chapter colophon — Devanagari mūla**
+
+इति श्री-महाभारते शतसाहस्र्याम् संहितायाम् इतिहास-समुच्चये पुण्डरीकोपाख्यानम् नामैकत्रिंशत्तमो ऽध्यायः ॥ ३१ ॥
+
+**Translation of colophon.** Thus ends Chapter 31, the story of Puṇḍarīka, in the Itihāsa-samuccaya, in the hundred-thousand-verse collection of the revered Mahābhārata.
+
+---
+</details>
+
+</details>

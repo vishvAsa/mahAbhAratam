@@ -115,3 +115,92 @@ title = "०३ वेदादीनां नारायणपरत्वा
 > नैवेह किञ्चनाग्र आसीदमूलमनाधारमिमाः प्रजायन्ते दिव्यो देव एको नारायणः चक्षुश्च द्रष्टव्यञ्च नारायणः 
 
 इति षष्ठखण्डोपक्रमवाक्ये प्रथमद्वितीयखण्डोक्तसृष्टिप्रलयसङ्ग्रहानुवादरूपे नारायणस्य तत्तद्वस्त्वैक्ये निदानं तत्तदुपादानत्वमेवेत्यभिप्रेतम्, एवं तत्रैव सप्तमखण्डे "अन्तश्शरीरे निहितो गुहायामज एको नित्यः; यस्य पृथिवी शरीरम्" इत्यारभ्य "एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः" इत्यन्तसन्दर्भे नारायणस्य सर्वभूतैक्यनिदानं सर्वभूतान्तरात्मत्वमेव विवक्षितामिति बोधितम् । अन्तर्यामिब्राह्मणेऽपि (बृ. आ. ५-७) 'वेत्थनुत्वं काप्य तमन्तर्यामिणं य इमं च लोकं परं च लोकं सर्वाणि च भूतानि योऽन्तरो यमयति' 'यो वै तत्काप्यसूत्रं विद्यात्तं चान्तर्यामिणमिति सब्रह्मवित्सलोकवित्सवेदवित्सभूतवित्स आत्मवित्स सर्ववित्' इत्य् उपक्रम्य पृथिव्यादिसर्वशरीकत्वमधाय 'नान्योऽतोऽस्ति द्रष्टा' इत्युपसंहारे सर्वलोकसर्वभूतान्तर्यामिवेद
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+The text continues:
+
+> The Vedas have Narayana as their highest purport; the sacrifices are constituted by Narayana. Tapas has Narayana as its goal, and the means of attainment has Narayana as its goal. (80)
+>
+> Truth has Narayana as its highest purport; Rta is constituted by Narayana. The dharma from which return is difficult has Narayana as its highest purport. (81)
+>
+> The dharma characterized by worldly activity is also constituted by Narayana. The fragrance of earth, considered its most excellent quality, is constituted by Narayana. (82)
+>
+> The qualities of the waters, O king—the tastes—are constituted by Narayana. The supreme form of luminous things is remembered as constituted by Narayana. (83)
+>
+> Touch, the quality of air, is constituted by Narayana; and sound, produced from space, is constituted by Narayana. (84)
+
+The *Talavakara* teaching had said that the support of the knowledge of Brahman is tapas, restraint, action, the Vedas together with all their limbs, and truth as its abode. The present passage indicates that the Brahman intended there is Narayana and explicitly relates all those auxiliaries to him.
+
+Among them the Vedas are mentioned first because of their primacy. Their “having Narayana as the highest purport” means that Narayana, who is both the goal to be attained and the means to it, is their principal subject. This is explicit in the Katha context: “all the Vedas declare that station” and “he reaches the end of the road, the supreme station of Vishnu.” The same is taught by “having entered within, the ruler of beings,” “being one, he moves in many ways,” and “where all the Vedas become one,” and by the *Suvarna Dharma* passage prescribed for the worship of Vasudeva in the *Bhagavata*. The Gita too says, “By all the Vedas I alone am to be known.” Thus the Kaivalya statement “I alone am to be known through the many Vedas” refers to Narayana, the supreme Purusha introduced in “the knower reaches the Purusha higher than the high.” This removes the error of those who suppose Narayana to be subordinate.
+
+By the same principle, even where the *Devi Bhagavata* speaks in its ninth skandha of Krishna inseparable from his Shakti as supreme, the principal purport remains Krishna, who is nondifferent from Narayana; there is only a subsidiary purport concerning his Shakti.
+
+“Sacrifices are constituted by Narayana” shows that the earlier, ritual portion of the Veda also has Narayana as its purport. The sacrifices taught there are such that Narayana is their *atman*, meaning their receiver as the true object of worship, in accordance with the explanation of *atman* as “that which reaches and takes.” Shruti says, “the hub of the universe, bearing the many forms of what has been offered and completed,” and “where the four Hotrs attain completion with the gods,” and so forth. This indicates the single scriptural body of Mimamsa and Vedanta already implied by the earlier statements concerning knowers of the Veda.
+
+*Tapas* includes disciplines such as Krcchra and Candrayana; their having Narayana as their highest end means that they are forms of worship directed toward him. *Gati* is a feminine abstract from the root *gam* and means the means of reaching him, namely bhakti and prapatti. Shruti says “having known him alone…” and “one who thus knows him….” The *tat* in those passages has already been shown to refer to the great Purusha Narayana.
+
+“Truth and Rta”: here *satya* may mean truthful speech, while *rta* means impartial, right conduct; or *satya* may mean fact and *rta* the livelihood of gleaning, both being constituted by Narayana as before. The dharma “from which return is difficult” is the nivrtti-dharma through whose practice return to samsara becomes difficult. The “dharma characterized by pravrtti” is that whose fruit is continued worldly relation. Even though sacrifice belongs among these dharmas, it is separately mentioned, following the Vedic enumeration of twelve disciplines—truth, tapas, restraint, tranquility, giving, dharma, procreation, the sacred fires, sacrifice, mental worship, and renunciation—where sacrifice is mentioned separately from dharma. Thus all twelve are indicated as having Narayana for their end.
+
+The Talavakara statement “This indeed is the Brahmic Upanishad; tapas, restraint, and action are its support; the Vedas and all their limbs are its foundation; truth is its abode” therefore uses *Brahman* in its principal, etymologically grounded sense for Narayana. The *Garuda Purana* says:
+
+> Because the word occurs abundantly in the Veda and because all the defining qualities are united in the wielder of Sharnga, the word *Brahman* has its principal force in him alone, O great sage….
+>
+> Where, upon application of the word, the full conjunction of the qualities is present, there alone it has its primary denotation; elsewhere its use is secondary.
+
+It has already been shown from “He is the Self; the other deities are his limbs” and the Mahabharata’s “all the gods are limbs of Narayana” that Brahman there is Narayana alone.
+
+The *Subala Upanishad*, after summarizing creation and dissolution with “nothing whatsoever was here in the beginning, rootless and unsupported; from him these creatures were born; the divine God, Narayana alone,” proceeds: “the eye and what is seen are Narayana; the ear and what is heard are Narayana; the nose and what is smelled are Narayana; the tongue and what is tasted are Narayana; the skin and what is touched are Narayana; the mind and what is thought are Narayana….” The present text explains this by saying that fragrance, taste, form, touch, and sound are “constituted by Narayana.”
+
+*Narayanatmaka* means “having Narayana as its Self.” In the *Uttara Tapaniya* it is said that the form of the letter A abides in the Self, in Nrsimha Brahman, and Smriti explains *atman* by “that which reaches and takes.” Alternatively *atman* is derived as “that to which a thing is inseparably related.” Thus “constituted by Narayana” means “inseparably established in Narayana.” The use of *atman* recalls the Shruti “in whom heaven, earth, and space are woven together with mind and all the pranas—know that one alone as the Self.” The restriction “that one alone” does not deny that earth and its fragrance are objects of knowledge; it denies their independence from the Self.
+
+“Fragrance” here is the quality itself, not merely the subtle element; the genitive “of earth” shows its distinction from earth, and the following “qualities of the waters” confirms the usage. Though fragrance is perceived as inseparably related to earth, earth is inseparably related to Narayana, and hence fragrance too is inseparably related to Narayana through it. “Most excellent” means either the quality peculiar to earth or the quality perceptible even though its substrate is itself perceived. Thus even though Narayana himself is not an ordinary sensory object, there is no contradiction in the direct perception of a world inseparably related to him, just as an inseparable quality such as fragrance is perceived in relation to its substrate. The order begins with fragrance, rather than creation-order, precisely to bring out this point.
+
+“Sound produced from space” rejects the Bhatta view that sound, comparable to fragrance, is itself an all-pervading substance. “Mind also” means that the mind too is constituted by Narayana; “also” collects the external senses. It further gathers the sentient self not yet explicitly mentioned. In the *Subala Upanishad*, after “mind and what is thought are Narayana,” come “intellect and what is understood are Narayana, ego and what is appropriated as ‘I’ are Narayana, citta and what is contemplated are Narayana.” These are not separate inner organs but names of the one mind according to its differing functions—determination, appropriation, and recollective thought—as shown by the Brihadaranyaka enumeration beginning “desire, resolve…” and ending “all this is mind.”
+
+The placement of *bhuta* after mind excludes the claim that mind itself is a gross element; as an instrument for resolve, memory, and the like, mind belongs, with the sense-organs, to the class of organs produced from sattvika ahamkara. “The element characterized by the qualities of the unmanifest” may refer collectively to the elemental order. The particle *api* should most naturally gather also the sentient self, because the Shrutis declare the jiva too to be the body of the Supreme Self.
+
+The five elements introduced earlier in “whatever embodied thing is in this world is pervaded by the five elements produced by the Lord’s intelligence” are intended by *bhuta*. The unmanifest has sattva, rajas, and tamas as its defining qualities. Thus even though the unmanifest, mahat, ahamkara, and the rest are supersensuous, the *Subala Upanishad* establishes their Narayana-constituted character through the prior creation and dissolution passages in which they stand as inseparable effects and causes.
+
+The Shruti “the eye and what is seen are Narayana,” and so on, also establishes difference between quality and qualified substance, and between means of knowledge and object known. In the first case, direct experience such as “I touch what I see” recognizes distinct properties in one substance; in the second, the sense-organ serving as means of cognition and earth or other external objects serving as objects are distinct and do not stand to one another as material cause and effect. Thus the Buddhist denial of substance distinct from qualities is rejected, as is the theory that cognition itself, distorted, merely appears as the triplicity of knower, known, and knowing.
+
+“The measure of lights is Narayana-directed”: time has Narayana as its superior and therefore is constituted by him. By using *Narayana-para* rather than *Narayana-atmaka* the text indicates that all-pervading Time, which exists even in the eternal realm, does not transform like Prakriti. The courses or cycles of the heavenly lights likewise have Narayana as their support, as the *Subala Upanishad* says: “Aryaman, the moon, Kala, Kavi, Dhatr, Brahma, Prajapati, the seasons, days, nights, kalpas, the upper direction, and all—are Narayana.” The *Vishnu Purana* similarly teaches that sun, moon, stars, planets, and constellations are bound within the wind-shaped cosmic order and that Narayana is the resting place and support of the celestial Shishumara.
+
+Having indicated at the beginning “the God accompanied by Vidya,” the text now confirms the Goddess’s eternal relation to the Lord through her several manifestations: “fame has Narayana as its highest end,” and so forth. The word “deities” indicates that these are powers belonging to Hari. By saying that Sankhya and Yoga too have Narayana as their highest goal, Vyasa’s intention is the same as in the statement later cited in the Sri-bhashya’s Pancaratra discussion:
+
+> Sankhya, Yoga, the Veda, and the Aranyaka are one integrated body; the Pancaratra is also taught as belonging to this same order.
+
+The dialogues of Kapila and others make clear that the genuine Sankhya ultimately teaches the twenty-sixth principle; this was explained earlier and will again be discussed under “for those wishing to know Reality.”
+
+The statement “the unmanifest dissolves into the imperishable” has already been explained as including the sentient self in the state called imperishable. Thus in “mind also, and thereafter the element characterized by the qualities of the unmanifest,” the construction allows the sentient self as well. Hence, because both sentient and insentient realities are inseparably related to Narayana, his universal material causality is established.
+
+The text next describes Narayana’s ruling relation to them and, in the light of Shruti statements such as “this is all” and “Narayana alone,” establishes one Reality qualified by sentient and insentient beings. With the *Shvetashvatara* statements “What is the cause, Brahman? whence are we born?”, “the one God rules the perishable and the self,” and “knowing the enjoyer, the enjoyed, and the ruler, this threefold Brahman has been taught in its fullness,” it says:
+
+> The Purusha is the cause of these; Pradhana also is a cause. Nature and actions, and the divine factor, are causes for them. (87)
+>
+> The seat, the agent, the various instruments, the various activities, and the divine factor here as the fifth. (88)
+>
+> Among the causes counted as five, Hari indeed is everywhere their final ground.
+
+“Purusha” here means the jiva. In accordance with the *Vishnu Purana* statement that reality consists of both sentient and insentient entities from Pradhana onward, sentient reality too is intended. The particles joining Pradhana gather what has already been mentioned and also Narayana as the unspoken final cause. Some manuscripts add the verse “nature, actions, and the divine factor are causes”; the commentator notes that it is awkward in this precise place and absent from several copies.
+
+The five causes—“the seat, the agent, the instrument of various kinds, the diverse activity, and the divine factor as the fifth”—are the instrumental causes taught in the Gita. Among them Hari, as the divine factor, is the principal efficient cause. In the wider field of material causality represented by Purusha and Pradhana, Hari is the final foundation, the inner ruler of both sentient and insentient reality; *vai* is restrictive: Hari alone is the principal cause.
+
+The opening “the Lord indeed is creator of the world,” “the inner Self of beings,” and the earlier statement that everything embodied is pervaded by the five elements are thereby established through “fragrance is constituted by Narayana” and the succeeding verses. Narayana’s possession of everything as his body is established by the Vajasaneyi “whose body is the earth” and the Subala “who moves within the earth, whose body is the earth.” The *Narayaniya* itself says, “Vasudeva has become the Self of all beings” and “having arisen, he moves the body.” Thus the condition of possessing all as his body, which makes universal material causality possible, also entails the effect-state when he is the inner ruler of all gross entities.
+
+The use of the word *Hari* here recalls the *Suvarna Dharma* passage “having entered within, the ruler of beings” and “where all the Vedas become one,” and shows that the causality of sentient and insentient things terminates in the Supreme Self.
+
+Accordingly, in the *Prakrtyadhikarana* the Brahma-sutra “because of transformation” establishes, in harmony with Shruti statements on the threefold Brahman, that Brahman inseparably qualified by subtle sentient and insentient reality is the cause, while Brahman inseparably qualified by gross sentient and insentient reality is the effect. The ancient Vakya-author says, “Transformation is indeed possible, as in milk and curd,” a statement also cited by Bhaskara. The example does not mean transformation in the essential nature of Brahman; just as the state “milk” is relinquished and the state “curd” is obtained, the condition of being inner ruler of subtle sentient and insentient reality gives way to the condition of being inner ruler of gross sentient and insentient reality.
+
+Similarly, in the *Vaky-anvayadhikarana*, the sutra “because he abides [within], says Kashakrtsna” teaches that the Supreme Self is denoted by the word *jiva* because he abides as Self in the individual soul that is his body. In the Janaka-Yajnavalkya dialogue of the *Moksha-dharma*, “because of his abiding in them, the good perceive them as one” refers to the same basis for speaking of jiva and Supreme as one; the same principle applies to insentient Brahman-qualified reality. The exact meaning of “because of his abiding in them” will be explained under the next verse.
+
+Thus in the sixth section of the *Subala Upanishad*, the summary “nothing whatsoever was here in the beginning… from him these creatures arise; the divine God Narayana alone; the eye and what is seen are Narayana” deliberately presents the cause of Narayana’s unity with all reality as his material-causal relation to the creation and dissolution described earlier. In the seventh section, beginning “hidden within the body, in the cave, unborn, one, eternal, whose body is the earth,” and ending “this is the inner Self of all beings, free from sin, the divine God Narayana alone,” the ground of his unity with all beings is explicitly his being their inner Self.
+
+The *Antaryami Brahmana* likewise begins by asking, “Do you know that Inner Controller who inwardly rules this world, the other world, and all beings?” and “He who knows that thread and that Inner Controller is a knower of Brahman, worlds, Veda, beings, Self—he is a knower of all.” It then declares earth and all the rest to be his bodies and concludes, “there is no other seer than he.” By attributing knowledge of all worlds and beings to the knower of the Brahman that the Veda teaches and by denying any inner ruler distinct from him, the unity of the Inner Controller in all is intended.
+
+Having established this, the text confirms the earlier “the Vedas have Narayana as their highest purport” through the verse:
+</details>
+
+</details>

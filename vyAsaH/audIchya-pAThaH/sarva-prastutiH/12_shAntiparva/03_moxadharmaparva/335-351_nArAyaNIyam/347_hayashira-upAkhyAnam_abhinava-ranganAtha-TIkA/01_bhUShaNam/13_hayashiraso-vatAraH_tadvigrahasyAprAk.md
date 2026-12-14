@@ -436,3 +436,417 @@ title = "१३ हयशिरसोऽवतारः"
 ## हयशिरसश्शुक्लयजुर्वेदोपदष्टृतो तच्छक्त्यनुग्रहात् तत्-प्रतिभानम्
 
 'विद्यासहायवान्' इत्यत्र विद्याशब्देन 'द्वितीयां, तनुम्' इति पदद्वयेन च विश्वकर्मसूक्तद्वयप्रत्यभिज्ञापनमुखेन याज्ञवल्क्याय शुक्लयजुर्वेदमुपदेष्टुरादित्यस्य हयरूपस्य वाग्देवीस्वरूपस्य च निर्धारणं बृहादारण्यकैतरीयोपनिषत्प्रघट्टकयोः हयशिरोऽवतारमूलप्रमाणत्वव्यञ्जनं च कृतं भवति1 ॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.6 Sol.</summary>
+
+The narrative now turns to the Horse-headed incarnation. It does so by following the Taittiriya *Vishvakarman* passage, cited after the *Nasadiya* and the verses beginning "In the morning Agni...": "He became the first Gandharva; the second...." It also reads the Aitareya and Shvetashvatara texts as intending Hayashiras, and therefore says:
+
+> Through sovereign Yoga he assumed a second body.  
+> With a beautiful nose and a body radiant like the moon,  
+> the Lord fashioned the Horse-head, the repository of the Vedas.
+
+**[Editorial reconstruction: the opening words of the verse are corrupt in the transcript; the sense follows the immediately succeeding commentary and the parallel readings cited there.]**
+
+In "through sovereignty," sovereignty means lordship inseparably connected with the power of regulation. "Through Yoga" may mean "through a connection of supreme intensity," that is, through an extraordinarily intimate relation. The instrumental in *aishvaryena* may express qualification: although sovereignty is eternally related to him in all Vibhava incarnations, he does not fall away from it when he assumes the horse-headed body. Or the instrumental may be causal: the sole cause of his assumption of the Hayashiras body is his eternally inherent sovereignty, not karma or any other external cause.
+
+Alternatively, *aishvarya* means precisely the independent agency defined in the *Ahirbudhnya* and related texts:
+
+> That which is called his agency, augmented by complete independence,  
+> is called sovereignty by those who contemplate the reality of the divine qualities.
+
+This excludes the view of later teachers who suppose that the favor of some external Shakti was the cause of his attaining the horse-headed form. Some manuscripts read "through sovereign Yoga." On that reading *Yoga* can, according to lexicons, mean equipment, means, meditation, conjunction, or relation, and may refer to the body itself; the instrumental then expresses identity: he assumed a body non-different from the non-material Vasudeva form. Or the instrumental may express material causality, joining syntactically with the verb "assumed"; the result is again that the Hayashiras body is non-material. This is also suggested by passages previously cited under expressions such as "desiring" and "Vivasvat."
+
+"A second body" means a second, Vibhava-type form in relation to the previously described Vyuha form:
+
+> He assumed the personal body known as the manifestation of the universe.
+
+The construction "he assumed a body" is transitive in the way explained by grammarians: even verbs otherwise intransitive may take an object when a state, place, path, or condition is brought about through an intervening action. We have discussed this in our commentary on the *Ishavasya*.
+
+The word "second" also recalls the first *Vishvakarman* hymn of the Taittiriya:
+
+> He first bore that embryo in which all the gods assembled.  
+> In the navel of the unborn one was fixed the One upon whom this universe rests.  
+> Vishvakarman, the God, was born; the first Gandharva became the second.  
+> The third was the father, the begetter of the herbs; he placed [the seed] in many places in the womb of the waters.
+
+The phrase "the first Gandharva became the second" is thus recognized as the Vedic source. Since *gandharva* can denote a horse, the word refers to the Horse-headed Lord. This is why Parashara in the *Vishnu Purana* says:
+
+> He who, unborn, maintained the universe in the forms of Fish, Tortoise, Boar, Horse, Lion, and others  
+> will today speak to me.
+
+And the *Srimukha-stuti* likewise refers to Hayashiras with a word denoting a horse. Thus the interpretation is coherent.
+
+The word "body" (*tanu*) also recalls the second *Vishvakarman* hymn:
+
+> O Vishvakarman, those abodes of yours which are highest, those which are middle, and those which are lowest -  
+> instruct your companions in the oblation; possessing the oblation, sacrifice yourself.  
+> May Vachaspati Vishvakarman come for our welfare.
+
+By the employment of the two hymns in the same ritual, the Taittiriya says, in the context of Indra's slaying of Vritra, that Indra incurred the sin of Brahmin-slaying and "through the Vishvakarman [offering] he was released from sin." It adds that one who desires release from such sin should make the prescribed offering. Since both hymns serve a single sacrificial act, the *Gandharva* of one and the *Vachaspati-Vishvakarman* of the other have one referent: the Horse-headed Lord.
+
+Moreover, at the beginning, middle, and end of the relevant teaching we find expressions such as "the personal body," "through sovereign Yoga he assumed a second body," and "whatever body the God desires...." Such scripturally established use of *tanu* in the *Katha*, *Mundaka*, *Maitrayaniya*, and other Upanishads removes the suspicion that the Lord's body is a karmically produced object merely intended as a support for meditation.
+
+The *Katha Upanishad* begins its answer concerning the object to be attained with, "The goal which all the Vedas declare - that I shall tell you briefly: it is Om." Then it teaches the attainability of the divine auspicious form in the words:
+
+> This Self is not attained through discourse.... The Self whom he chooses - by him he is attained; to him this Self reveals his own body.
+
+It then teaches the attainability of the place:
+
+> He reaches the end of the path; that is the supreme abode of Vishnu.
+
+and concludes the supreme attainability of Para-Vasudeva:
+
+> There is nothing higher than the Person; that is the limit, that is the supreme goal.
+
+In "that supreme abode of Vishnu," the word *pada* means a place; this is explicit in the *Vedanta-sara* on the sutra "and because of specification" and in the commentary on the hymn beginning "within and beyond the cosmic egg...." Therefore what is to be attained is Para-Vasudeva, qualified by his divine auspicious body in a non-material realm, not bare Brahman devoid of all such qualification. This is the conclusion intended by those who seek the supreme goal.
+
+In the *Tatparya-candrika* on Bhagavad Gita chapter 11, at "by undivided devotion alone...," two possible understandings are mentioned: if *tanu* means body, the nature and other attributes of the Lord are understood along with it; if it means essential nature, the body and the rest are understood along with that. The acharyas' settled preference is the first interpretation. For in the stotra commentary, at "the supreme abode of Vishnu," they accept the natural force of *pada* as denoting a place; similarly, the natural force of *tanu* should be respected. There is independent scriptural authority both for the attainability of the place and for the attainability of the divine auspicious body. Moreover, the attainability of the Lord's essential nature is separately expressed by "there is nothing higher than the Person." In "he reveals his own body," the feminine possessive *svam*, naturally referring to what belongs to him, also supports this; otherwise, if *sva* alone were sufficient, the word *tanu* would be pointless.
+
+The *Shruta-prakashika* on the sutra "and because of possibility" says that the words "he reveals his own body" imply both that the Lord is the one who grants attainment and that he himself, including that body, is the object attained. The same understanding should therefore be adopted in the present hymn.
+
+The *Mundaka* likewise says:
+
+> He knows that supreme abode of Brahman in which the whole universe is established and which shines pure.  
+> Those desireless persons who worship the Person cross beyond this shining [world].
+
+and:
+
+> This Self is not attained by discourse, nor by intelligence, nor by much hearing.  
+> He whom this Self chooses, by him he is attained; to him this Self reveals his own body.
+
+and later:
+
+> Thus the knower, freed from name and form, reaches the divine Person higher than the high.
+
+and:
+
+> He who knows that supreme Brahman becomes Brahman indeed.
+
+From beginning, middle, and end, the word *tanu* must therefore bear the sense already explained.
+
+The *Maitrayaniya* gives a similar teaching. When questioned, "Agni, Vayu, Aditya, Kala, Prana, Food, Brahma, Rudra, Vishnu - some meditate upon one, some upon another; tell us which is highest," the teacher replies in substance:
+
+> These are only the foremost bodies of Brahman, of that supreme, immortal, bodiless reality. In their respective worlds a man rejoices attached to whichever one he worships. Yet the teaching is: Brahman indeed is this whole universe. One should meditate upon, praise, and then reject these foremost bodies of it; through them one moves higher and higher through the worlds, but when all karma is exhausted one attains unity with the Person of persons.
+
+This too indicates the attainability of the body of Para-Vasudeva, the referent of *Person*, precisely by first distinguishing it from merely material forms.
+
+The sixth chapter of the *Maitrayaniya* also speaks of two forms of the Brahman-light, one peaceful and one abundant, and describes a distinction of Para and Vyuha. It says in effect: "Like a flash of lightning in the highest sky are the rays of his glory; dark and beautiful through the force of their support. These two indeed are the forms of the Brahman-light: the one peaceful, the other abundant. Space is the support of the peaceful; this world is the food of the abundant." Then, after beginning, "This indeed is that form belonging to the one whose limit is the sky, the supreme splendor," it concludes:
+
+> With one quarter he moves among three; with three quarters he moves in the higher realm.  
+> For the experience of truth and untruth, the Great Self assumes a twofold condition.
+
+Thus the fruit of the supreme Lord's becoming twofold through the Vyuha manifestation is also stated. And the fourth chapter of the *Maitrayaniya* culminates in the "unity with the Person of persons" just described.
+
+Vyasa makes the same point explicit in the *Narayaniya*. Beginning with "At the end of the universe the divine Earth enters into the waters," it proceeds through the successive dissolution of principles and concludes:
+
+> The Unmanifest merges into Brahman, the inactive Person.  
+> There is nothing higher than that eternal Person.  
+> Nothing in this universe, moving or unmoving, is eternal  
+> except that one eternal Person, Vasudeva.
+
+The revered acharya states the same in the *Tattva-mukta-kalapa*: "The sage declares in the *Moksha-dharma* the eternality of the body called Vasudeva." In the *Sarvartha-siddhi*, after citing this passage, he explains: "The word *bhuta* here denotes the effect-aspect. Therefore the dissolution of the individual self is only figurative. *Vasudeva* here means the Supreme qualified by the transcendent body, for the essential nature of the self is equally eternal in the jivas; the dissolution of the qualified whole is possible even in Vasudeva as qualified by the universe. The statement of the eternality of the supreme body also implies the eternality of what is inseparably connected with it."
+
+In the *Narayaniya*, Vasudeva had already told Narada:
+
+> He is never touched by auspicious or inauspicious karma.  
+> Nothing in this universe, moving or unmoving, is eternal  
+> except that one eternal Person, Vasudeva.  
+> I have correctly explained to you my fourfold manifestation.  
+> I became Hayashiras....
+
+It is therefore clear to learned readers that the very same teaching is summarized in the present *Hayashira Upakhyana* by the sequence beginning, "He assumed the personal body known as the manifestation of the universe," and continuing, "through sovereign Yoga he assumed a second body."
+
+The *Mahabharata* itself, speaking of Krishna, says:
+
+> The body of this Supreme Self is not constituted by an aggregate of material elements.  
+> His form is not material, made from flesh, marrow, and bone.  
+> He did not enter a womb, nor did the Lord dwell in a birth-channel.
+
+The *Brahma-vaivarta Purana*, in the opening of the *Brahma-khanda*, similarly speaks of the Lord as:
+
+> Auspiciousness itself, the source of auspiciousness, Lord of auspiciousness,  
+> supreme ruler beyond Prakriti, beyond the gunas, possessing an eternal body.
+
+And in the *Prakriti-khanda*:
+
+> Above that is Vaikuntha, outside the cosmic egg.  
+> It is of the nature of truth and eternal, as is Narayana.  
+> From Brahma down to a blade of grass, everything else is material;  
+> whatever is seen in Prakriti is perishable.  
+> Know the one primordial source of creation to be true, eternal, and beginningless:  
+> the supreme Brahman, existing by its own will, beyond all material qualities.  
+> Without material adjunct or material form, yet possessing a form for the grace of devotees,  
+> exceedingly beautiful, resembling a fresh rain-cloud.
+
+The phrase "possessing a form for the grace of devotees" reveals the purport of the Shruti:
+
+> Dwelling in all beings, and yet beyond them,  
+> because I am the benefactor of all, I am Vasudeva; that indeed am I, Vasudeva.
+
+In the Krishna-birth section, in a dialogue between Bhagavan and Sanatkumara, an objection is raised:
+
+> Whatever is called a body is remembered as material.  
+> O Brahmana, no body can be eternal apart from Prakriti.
+
+Sanatkumara replies:
+
+> Bodies born from blood and seed are indeed remembered as material;  
+> but how can the body of the Lord of Prakriti, the causal source, be material?
+
+Krishna says:
+
+> At present I am Vasudeva, bearing a body associated with blood and wind.  
+> How then, O Brahmana, am I not material...?
+
+Sanatkumara answers:
+
+> He is the dwelling place of all beings, and universes are contained in his pores.  
+> His body is the supreme Brahman; therefore he is called Vasudeva.  
+> This name "Vasudeva," O Four-faced One, is declared in the Vedas.
+
+Earlier in the same text it is said:
+
+> A body is of two kinds, O Shambhu: eternal and material.  
+> The eternal is free from destruction; the material is always perishable.
+
+The third section too says:
+
+> Who, relying only on worldly usage, can make a final determination?  
+> Vedic usage is stronger than ordinary usage; whose ordinary convention could override it?  
+> Krishna, the creator of all, manifests in part as the Person associated with qualities;  
+> that Person is greater than Prakriti, and she is not greater than him.  
+> Bearing conch, discus, and mace, heroic, four-armed,  
+> beloved of Lakshmi and Sarasvati, peaceful, captivating the mind....
+
+and:
+
+> Without Shakti I too am unable to perform creation.  
+> Creation in which Shakti is primary is accepted by all philosophers.  
+> I am the Self, the governor, the seer and witness of embodied beings.  
+> All other bodies are material, perishable, and made of the five elements.  
+> I, however, possess an eternal body, radiant like the sun.
+
+**[Editorial reconstruction: the final epithet in the transcript is corrupt; the commentary itself gives the reading "radiant like the sun" (*bhanu-vigraha*).]**
+
+The expression "sun-like body" recalls the Shruti description of the Person within the sun: "the golden Person who is within the sun...." The *Vishnudharmottara*, after beginning with meditation on Narayana, similarly says that the twenty-fifth Person is without a form of the material kind. The argument is therefore not that the Lord lacks all form, but that his form is not a product of Prakriti.
+
+The *Vishnudharmottara* says of the supreme Person:
+
+> Neither sound nor smell nor touch is predicated of him.  
+> No measure can be assigned to him; how then could there be a beginning or end?  
+> He has hands and feet everywhere, eyes, heads, and faces everywhere....
+
+One should not object that such passages deny form. Even though the divine auspicious body possesses form and other characteristics, the divine Self as such is without material form and the like; and statements denying limitation apply to his all-pervading essential nature. This is why the text does not say that he is bodiless; on the contrary, it says that he has hands and feet everywhere. Vyasa explicitly describes the form of Vasudeva seen by Narada in the *Narayaniya*. The *Satvata* likewise says:
+
+> The God whose body consists of the six qualities, blazing with a network of radiance,  
+> with hands and feet everywhere...
+
+and concludes, "This supreme one has been described as the single, all-supporting, all-pervading Lord."
+
+The *Vishnudharmottara* itself later speaks very explicitly of a particular divine auspicious form. In chapter 44, after saying, "O king, hear the construction of divine forms," it describes forms for worship. Then in chapter 46 a question is raised:
+
+> You have said that the Person is devoid of form, smell, taste, sound, and touch.  
+> How then can this be his form?
+
+Markandeya answers:
+
+> The Supreme Self has two aspects, Prakriti and Vikriti.  
+> His imperceptible aspect is called Prakriti. (2)  
+> The shaped, differentiated aspect is known as Vikriti; the entire universe is remembered as that.  
+> Worship, meditation, and similar acts are possible only with regard to one possessing form. (3)  
+> Therefore the form of the God himself is to be worshipped according to rule;  
+> for this reason Bhagavan, by his own will, has revealed that form.  
+> Even at his manifestations the gods enter that form.
+
+Thus the Lord's form is produced by his own natural will. The text then describes the universe as his form, saying "that too is his form," and in chapter 47 declares:
+
+> This entire transformation in samsara belongs to the Supreme Person.  
+> Every transformation is Krishna's; therefore he is the cause of samsara.  
+> The creator of beings, Bhagavan, assumes a pure form.  
+> Brahma himself has taught that Hari bears every ornament.  
+> Bhagavan Hari bears knowledge upon his chest in the form of the Kaustubha.
+
+It then describes the distinctive forms of Vasudeva and the other three Vyuhas. The description beginning "he bears upon his chest..." is expanded in the twenty-second chapter of the first part of the *Vishnu Purana*, beginning with "the ornaments are of his own nature" and culminating in the explanation of the arrangement of his weapons and ornaments as expressions of his own reality. In the seventh chapter of the sixth part the *Vishnu Purana* says:
+
+> O lord of men, through his own sport he assumes forms constituted by all his powers -  
+> forms of gods, animals, and human beings, endowed with activity -  
+> for the welfare of the worlds. They are not produced by karma.
+
+This indicates that in the *Ishavasya* prayer "May I behold your most auspicious form," *auspiciousness* includes freedom from subjection to karma.
+
+The *Brihan-Naradiya* likewise says:
+
+> The Self is free from the gunas, pure, and possesses a body whose nature is consciousness and bliss.  
+> Free from all limiting adjuncts, he moves within the awareness of yogins.
+
+and:
+
+> One should meditate upon Narayana, supreme bliss, established in Pranava,  
+> incomparable, of the nature of sound, abiding in the half-matra.
+
+Thus the "auspiciousness" of the form in the previously cited Shruti means that it is of the nature of knowledge and bliss, not inert matter. Consequently the Chandogya statement is also established as referring to a divine auspicious body:
+
+> The golden Person seen within the sun has a golden beard and golden hair and is entirely golden down to the tips of his nails. His eyes are like a lotus reddened by the sun. His name is *Ut*, for he has risen above all evil.
+
+The *Vishnudharma* states this explicitly:
+
+> Hear, O tiger among men, the settled teaching of Veda and Vedanta.  
+> The Lord of sacrifice, the sacrificial Person, is called the Lotus-eyed One.  
+> That Vishnu is the supreme Brahman, from whom there is no return. (99.27)  
+> He is this Rudra, the Moon, Agni, the Sun, Vaishravana, Yama,  
+> Brahma, Prajapati, Time, the Unfathomable, and Intelligence itself.  
+> The wise designate the same Kshetrajna and others by various names.  
+> Yet no finite designation or circumscribed form belongs to him as such;  
+> the eternal Supreme Self pervades all beings.
+
+Here the Lotus-eyed Lord himself is said to be denoted by all these words because all are his body. What is denied is only a limited name and form like that of Rudra, the moon, and the others, not the Lord's own unlimited divine form.
+
+The *Varaha Purana* similarly records the question:
+
+> O great sage, you have spoken of that supreme Brahman.  
+> Even great yogins do not know its form.  
+> It is said to be without name or lineage, incorporeal, devoid of ordinary embodiment.  
+> How then is Brahman, devoid of name and form, to be known?  
+> Tell me its designation, O teacher, by which I may know it.
+
+Durvasa replies:
+
+> That supreme Brahman which is proclaimed in Veda and Shastra  
+> is the God Lotus-eyed, Narayana himself, Hari.
+
+The *Bhishma Parvan* likewise says:
+
+> Vasudeva alone is to be worshipped; he is the one great Lord of all. (66.13)  
+> This is sung as the reality designated by the word *Purusha*, though it is not grasped by ordinary cognition. (16)  
+> Vasudeva is the Great Being, the God of all deities.  
+> Nothing higher than the Lotus-eyed One is heard of, O bull of the Bharatas. (67.2)  
+> Nothing has been or will be higher than the Lotus-eyed One.  
+> From his mouth he created the Brahmanas and from his arms the Kshatriyas....
+
+Thus a divine auspicious body whose nature is knowledge and bliss and which is not produced by karma is established.
+
+For this very reason, in the third brahmana of the fourth chapter of the *Brihadaranyaka*, after introducing the form of the Person in the words "the form of that Person is like a saffron-colored robe," the fifth *Madhu Brahmana* teaches the incomparable bliss and universal indwelling of that same Person qualified by his form:
+
+> This indeed is that honey which Dadhyang Atharvana taught to the Ashvins; the seer, seeing it, said:  
+> He made cities for bipeds; he made cities for quadrupeds. Becoming the bird, the Person entered the cities.  
+> This Person indeed lies in all cities; nothing is uncovered by him, nothing is unpervaded by him.  
+> This indeed is that honey which Dadhyang Atharvana taught to the Ashvins. The seer, seeing it, said:  
+> "Form after form he became corresponding to each form; that form of his is for the sake of being seen.  
+> Indra moves manifold through his Mayas; hundreds and tens are his yoked steeds."  
+> This indeed is the ten and the hundreds, the thousands, many and endless.  
+> This Brahman has no before or after, no inside or outside; this Self is Brahman, perceiving all. Such is the instruction.
+
+The teaching that he possesses infinitely many forms thus fits perfectly. Bhagavan sings the same in the Gita:
+
+> Behold my forms, O Partha, by hundreds and thousands,  
+> manifold, divine, of many colors and shapes. (11.5)
+
+The *Tatparya-candrika* observes that the Shruti "form after form he became corresponding to each form" may be intended here as well. The revered acharya likewise says in the *Sarvartha-siddhi* that "Indra moves manifold through his Mayas" must refer to the manifestation of forms through special divine powers; otherwise the context cannot be connected. Nor can the passage be about an ordinary Indra and others, because that would conflict with the section's purpose of praising the Supreme. How else could the adjoining words, "hundreds and tens are his yoked steeds," and "the shaper himself shines," be coherent?
+
+In the commentary on the *Tattva-mukta-kalapa* statement, "He is also proclaimed in the Vishnushikha as the Person of the measure of the half-matra," the *Sarvartha-siddhi* explains: in the analysis of Pranava, the first three matras, distinguished by letters, are assigned to the three deities, while the fourth, the half-matra, has the all-Person as its deity. That Person is the very Janardana described earlier as "the maker of creation, maintenance, and dissolution." The Shruti also describes the Person as possessing bodies of every color in "the form of that Person is like a saffron robe, like white wool, like the indragopa insect...." The *Mahabharata* and other texts explicitly describe this in the Lord's assumption of the universal form.
+
+The reference to the *Mahabharata* here particularly intends the *Narayaniya*, where it is said:
+
+> Bhagavan Hari, knower of the universe and embodied in all forms,  
+> showed the sage that supreme form. (347.1)
+
+Then, after describing him as in one part purer than the moon, in another more splendid than the moon, in another of the color of fire, it continues:
+
+> Glorious, with a thousand eyes, a hundred heads, a thousand feet,  
+> with a thousand bellies and arms; in one place he appeared unmanifest.  
+> From one mouth he uttered Om and the Savitri in due sequence;  
+> from the remaining mouths he poured forth the four Vedas in abundance.  
+> The divine Hari Narayana, the master, recited the Aranyaka.
+
+After giving in sequence the forms of Vasudeva, Sankarshana, Pradyumna, Aniruddha, Hayashiras, and the ten incarnations beginning with the Fish, it says:
+
+> Many manifestations of the Great Self have already passed. (348.57)  
+> The manifestations that will arise here in the future have also been told. (350.52)
+
+This supports the expressions of the *Hayashira Upakhyana*: "Vishvaksena, Hari, the Lord," "a personal body," "a second body," and:
+
+> Whatever body the God may desire for some divine purpose,  
+> that body he fashions, transforming himself by himself.
+
+The *Vishvakarman* hymn likewise, in "those supreme abodes of yours," speaks of the non-material supreme body. Therefore the word *Vachaspati* in the immediately following mantra, "Vachaspati Vishvakarman," must designate Hayashiras possessed of that very body.
+
+In *Vachaspati*, the word *vac* means the supreme Goddess Speech, not ordinary speech. The *Vagambhrini Sukta* describes the Goddess Speech as possessing unsurpassed greatness, and in "my womb is within the waters, in the ocean" gives her dwelling in the interior of the cosmic ocean. In the final mantra of the preceding hymn, "they call the companion of the frightful ones the Swan, moving in the friendship of the divine waters," the husband of that Goddess Speech is likewise described as related to that same abode. The *Aitareya Aranyaka*, after praising this mantra, says, "thereby they placed the Indra-like prana in Speech," showing the intimate relation of the two.
+
+Furthermore, the section "beyond heaven, beyond this earth," which occurs in the *Vagambhrini* hymn, is recited again in the following *Vishvakarman* hymn before the mantra "He first bore that embryo in the waters," in which the husband is described as dwelling in the ocean. The next verse, "you do not know him who generated these things; something else has entered between you," teaches that the husband is their inner Self. Hence the Dharma hymn's statement, "as far as Brahman extends, so far extends Speech," is coherent.
+
+The entire sequence beginning "Vishvakarman was born as God..." and ending with the teaching of the one Vyuha, two Vyuhas, three Vyuhas, and four Vyuhas - concluding that Hari alone is the Kshetrajna, free from possessiveness and partlessness - thus has the same purport as the *Brihadaranyaka*. The repeated use of the word *Hari* in many of these passages strengthens the fact that they elaborate the Aranyaka's own use of *Hari*.
+
+Accordingly, passages of the Taittiriya Aranyaka such as "one who knows the golden *gharma*," "the Self of Indra moving tenfold," "moving with the mind within the ocean," and "Brahman discovered the Horse..." are all to be understood within the same doctrinal network.
+
+The *Vishnutilaka Samhita*, when beginning the teaching of the Hamsa-mantra, says:
+
+> I bow to Hayagriva, resembling a mountain of crystal,  
+> abiding in the disk of the moon and accompanied by Sarasvati.
+
+Another Samhita says:
+
+> This is the supreme secret: the Hamsa is Hari Hayashiras.  
+> At the time of teaching the Veda he awakened me and instructed me.  
+> Seating the Goddess Speech upon his lap and assuming the position of the acharya,  
+> he applies himself to explaining the meaning and truth of Veda, Vedanta, and Shastra.
+
+And in a Hamsa-sahasranama passage spoken by the four-faced Brahma:
+
+> On that day the great imperishable Hamsa came;  
+> that Lord of Speech ordains his own manifestation for the worlds.
+
+In the *Harivamsha* also, the opening and concluding statements of the relevant section make it explicit that *Hamsa* and *Vac* refer to Hayashiras and his Shakti. That Vyasa himself accepts *Hamsa* in the *Narayaniya* as a name of Hayashiras was established earlier.
+
+Ahirbudhnya too, explaining the two Taittiriya Aranyaka mantras "O Vachaspati, by your name..." connected with the Dashahotri and Saptahotri sections, says, "Speech by name is the Vaishnavi Shakti" and "Vachaspati is her Lord." He also teaches that "Heaven and Earth are the parents; the ultimate parents are Sri and her Lord." Therefore *Vachaspati* has precisely the meaning stated above.
+
+The expression "a second body" in the source determines the sense of the word *second* in the Taittiriya mantra "Vishvakarman, the God, was born; the first Gandharva became the second": Hayashiras is second relative to Aniruddha, denoted by the word *unborn* in the preceding mantra, "in the navel of the Unborn." Thus the four-faced Brahma, whose birth is described by "Vishvakarman was born as God," is a middle body of the type denoted by "your middle abodes"; Rudra and the rest are likewise. The Lord of all bodies determined by "those abodes of yours" is the one God, and this identity underlying the many birth-words is reinforced by the statement "the one who bears the names of the gods."
+
+The heart-mantras of the Dashahotri, beginning "the Hotr at the battle...," and those of the Saptahotri, including "he is the best finder of wealth" and "hundreds upon hundreds are his yoked steeds," have the same meaning as the *Brihadaranyaka* statement "hundreds and tens are his yoked steeds." Thus Hayashiras is established as the subject of the *Madhu Brahmana*.
+
+The statements already discussed under "the God accompanied by Vidya" - Vishnu's reclining upon the waters, Brahma's birth from the lotus, and so forth - are exceedingly well known and are made explicit in the *Matsya Purana* and *Harivamsha*. In the *Matsya*, the Hamsa is clearly the subject of the Aranyaka teaching; in the *Harivamsha*, *Hamsa* and *Vakpati* are clearly used with one meaning.
+
+In the *Matsya Purana*, Manu asks:
+
+> How, in the great Padma Kalpa, did the universe become lotus-formed?  
+> How was it born here in the navel of Janardana lying in the ocean of waters? (163.4)  
+> Through the power of Padmanabha sleeping in the ocean,  
+> how did the gods and hosts of seers formerly arise upon the lotus?
+
+The glorious son of Parashara, the guru Dvaipayana, replies, "I shall tell you this...." Then Matsya's answer begins:
+
+> When the one ocean had become all-pervading and the world was covered by water,  
+> Narayana was then the Hamsa.... (166.1-2)
+
+It continues:
+
+> The supreme knowledge of reality, the true doctrine of Brahman,  
+> the secret Aranyaka teaching and what is heard in the Upanishad:  
+> "The Person is Brahman" - that is proclaimed as supreme.  
+> Where there is no other Person, he alone is the Supreme Person.
+
+After describing the slaying of Madhu and Kaitabha, it says:
+
+> Brahma, the Lord, then did not delight in being alone and performed tapas.  
+> From half of his body he brought forth auspicious Maya. (170.21)  
+> Through tapas, splendor, speech, and discipline,  
+> the creator of the worlds made the Goddess equal to himself.
+
+Here *rahasya* denotes the secret Vedic tradition, a synonym of the Ekayani branch; by extension it includes the Samhitas based upon it, the *Vishvakarman*, *Nasadiya*, and other hymns teaching the Supreme Self, and in effect the whole body of relevant teaching. *Aranyaka* refers to the *Brihadaranyaka*, Aitareya Aranyaka, and Taittiriya Aranyaka. *Upanishad* refers especially to the *Shvetashvatara*.
+
+The *Harivamsha* says, "While he slept, a lotus arising from his navel shone forth," and then describes the creation of the four-faced Brahma and others. After saying, "Brahma himself does not know that [sleep]...," it teaches that even Brahma and the other gods cannot comprehend Bhagavan when he has entered the yogic sleep associated with Lakshmi. It adds:
+
+> Who is awake here, who lies asleep, and who, though powerful, does not move?  
+> They were unable to seek him out, either through his action or through his birth.  
+> Whatever the self-born activity of this God of gods may be,  
+> by that these Shrutis, Vedic and worldly alike, are pervaded. (21)
+
+We have already explained that the passages in the third parvan containing the words *Hamsa* and *Vakpati* have the same meaning as those of the first parvan. This removes the delusion of those who cling only to the superficial appearance of the *Madhu Brahmana* of the *Brihadaranyaka*.
+
+**Hayashiras as the Teacher of the Shukla Yajur Veda**
+
+In the phrase "the God accompanied by Vidya," and through the two expressions "second" and "body," the text deliberately evokes the two *Vishvakarman* hymns. By doing so it identifies the solar form that taught the Shukla Yajur Veda to Yajnavalkya as Hayashiras, and identifies the Goddess Speech as his consort. It also indicates that the *Brihadaranyaka* and Aitareya Upanishadic traditions are primary scriptural authorities for the Horse-headed incarnation.
+</details>
+
+</details>
